@@ -1,0 +1,693 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-019",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Direct OEM and exact Swiss approval configurations for additional regional and historical model IDs",
+  "production_eligible": false,
+  "notes": [
+    "Model identifiers not merged. Source market/identity scope remains explicit; no inferred parts applicability."
+  ],
+  "sources": {
+    "oem-hyundai_h_1_grand_starex": {
+      "publisher": "Hyundai",
+      "url": "https://www.hyundai.com/content/dam/hyundai/kr/ko/html/pdf/en-cn-catalog/en-catalog/grand-starex-catalog-eng.pdf#page=12",
+      "locator": "Grand Starex English brochure, 2.5 diesel Urban/Wagon column"
+    },
+    "oem-toyota_innova": {
+      "publisher": "Toyota Intercom dealer",
+      "url": "https://www.toyotaintercom.com/assets/brosur/catalog_innova_compressed_compressed.pdf#page=8",
+      "locator": "Indonesia Innova brochure, diesel engine specification"
+    },
+    "oem-suzuki_apv": {
+      "publisher": "Suzuki Vanuatu",
+      "url": "https://suzukivanuatu.com/wp-content/uploads/2018/01/apv_ebrochure.pdf#page=3",
+      "locator": "APV dealer-hosted specification brochure"
+    },
+    "oem-suzuki_dzire_swift_dzire": {
+      "publisher": "Maruti Suzuki",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+      "locator": "2026 Dzire brochure, engine type"
+    },
+    "oem-isuzu_ftr": {
+      "publisher": "Isuzu",
+      "url": "https://isuzu-intl.com/wp-content/uploads/2024/05/Eng-Isuzu-Trucks-All-in-one-Catalog-Africa-compressed.pdf#page=20",
+      "locator": "Africa F-series truck specifications, FTR90 rows"
+    },
+    "oem-isuzu_f_series": {
+      "publisher": "Isuzu",
+      "url": "https://isuzu-intl.com/wp-content/uploads/2024/05/Eng-Isuzu-Trucks-All-in-one-Catalog-Africa-compressed.pdf#page=20",
+      "locator": "Africa F-series specification table, FTR90 named example"
+    },
+    "oem-isuzu_fvm": {
+      "publisher": "Isuzu Philippines",
+      "url": "https://www.isuzuphil.com/storage/app/uploads/public/640/5af/076/6405af076e2f2600539071.pdf#page=2",
+      "locator": "F-series flyer engine table, FVM34T/FVM34W"
+    },
+    "oem-isuzu_n_series_elf": {
+      "publisher": "Isuzu",
+      "url": "https://www.isuzu.co.jp/faq/car/",
+      "locator": "Isuzu Japan vehicle FAQ, ELF diesel engine designation"
+    },
+    "isuzu-truck-identity": {
+      "publisher": "Isuzu",
+      "url": "https://www.isuzu.co.jp/world/product/truck/",
+      "locator": "N-Series introduction: ELF in Japan"
+    },
+    "oem-force_motors_gurkha": {
+      "publisher": "Force Motors",
+      "url": "https://forcegurkha.co.in/wp-content/themes/force-motors/assets/pdf/All%20New%20Gurkha%20E-Brochure.pdf#page=4",
+      "locator": "Technical specifications, power train"
+    },
+    "oem-mahindra_scorpio": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/SCORPIO-CLASSIC/Scorpio-Classic-Owner-Manual.html",
+      "locator": "Owner manual section 2.7 Technical Specifications"
+    },
+    "oem-mahindra_xuv500": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/xuv500-gasoline-AT/xuv500-gasoline-AT.html",
+      "locator": "Gasoline AT owner manual section 2.7"
+    },
+    "oem-mahindra_xuv700": {
+      "publisher": "Mahindra",
+      "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw4d5ff14a/XUV700/pdfs/25-04-AUTO-12325807-2WX1-H-DESKTOP-BROCHURE-R6.pdf#page=11",
+      "locator": "XUV700 brochure engine performance specs, MT row"
+    },
+    "oem-mahindra_xylo": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/Xylo-H-Series/owners-manual-XYLO-H-SERIES.html",
+      "locator": "Owner manual technical specification"
+    },
+    "oem-mahindra_bolero_pickup": {
+      "publisher": "Mahindra",
+      "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/en_IN/-/media/project/mahindra/dotcom/mahindra/download-brochure/bolero-pick-up-brochure/pik-up/pikup-english-bro.pdf#page=4",
+      "locator": "Bolero Pik-Up brochure, 2WD column"
+    },
+    "oem-mahindra_pik_up": {
+      "publisher": "Mahindra",
+      "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/en_IN/-/media/project/mahindra/dotcom/mahindra/in-news---home/pr/io--pr/Tanzania%20Press%20Release_Mahindra%20Expands%20to%20Tanzania.pdf#page=2",
+      "locator": "Tanzania market launch press release, Pik-Up powertrain"
+    },
+    "oem-mahindra_genio": {
+      "publisher": "Mahindra",
+      "url": "https://www.mahindra.com/resources/investor-reports/FY18/Events%20Update/M-and-M-IR-Day-Presentations-MRV-Chennai-14th-March-2018.pdf#page=13",
+      "locator": "2018 investor presentation, engine platform chart Genio and Xylo"
+    },
+    "oem-nissan_civilian": {
+      "publisher": "Nissan",
+      "url": "https://history.nissan.co.jp/CIVILIAN/W41/0806/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/civilian/1805/pdf/civilian_specsheet.pdf#page=1",
+      "locator": "Archived Civilian W41 specification sheet, engine specification"
+    },
+    "oem-nissan_diesel_ud_condor": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/latinamerica/news-and-stories/news/ud-trucks-corporation-has-added-a-heavy-duty-model",
+      "locator": "2010 introduction of Condor heavy-duty model; former Nissan Diesel Motor identity explicit"
+    },
+    "oem-fuso_super_great": {
+      "publisher": "Mitsubishi Fuso",
+      "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/10/25/mitsubishi-fuso-unveils-the-fully-remodeled-heavy-duty-super-great-truck/",
+      "locator": "2023-10-25 launch, 12.8L engine"
+    },
+    "fedro-tas-2026-12": {
+      "publisher": "Swiss Federal Roads Office (FEDRO / ASTRA)",
+      "url": "https://opendata.astra.admin.ch/ivzod/4000-Typengenehmigungen_TAS/4300-Datensaetze/TAS_Automobil.xlsb",
+      "locator": "TAS_Automobil.xlsb, Daten worksheet; row and Swiss approval number in each profile; December 2026 snapshot",
+      "snapshot_sha256": "1a54e3cbef8962580cbf8428118c64d45c166385e1dbeb8bb3a703e5ef1340d3",
+      "terms_url": "https://opendata.astra.admin.ch/ivzod/5000-Newsletter/2026_1/Newsletter_Fahrzeugdaten_1_2026_EN.pdf",
+      "license": "Open government data; cite FEDRO"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "KR-HYUNDAI_H_1_GRAND_STAREX-OEM019",
+      "canonical_model_id_candidate": "HYUNDAI_H_1_GRAND_STAREX",
+      "market": "KR",
+      "model": "Grand Starex Urban/Wagon",
+      "engine": "2.5 CRDi",
+      "source_ids": [
+        "oem-hyundai_h_1_grand_starex"
+      ],
+      "document_scope": "Grand Starex English brochure, 2.5 diesel Urban/Wagon column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.5,
+        "fuel": "diesel",
+        "notes": "Grand Starex name only; no inference across H-1 trims."
+      }
+    },
+    {
+      "profile_key": "ID-TOYOTA_INNOVA-OEM019",
+      "canonical_model_id_candidate": "TOYOTA_INNOVA",
+      "market": "ID",
+      "model": "Innova diesel",
+      "engine": "2GD-FTV",
+      "source_ids": [
+        "oem-toyota_innova"
+      ],
+      "document_scope": "Indonesia Innova brochure, diesel engine specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "cylinders": 4,
+        "valves": 16,
+        "engine_description": "DOHC VNT intercooled"
+      }
+    },
+    {
+      "profile_key": "VU-SUZUKI_APV-OEM019",
+      "canonical_model_id_candidate": "SUZUKI_APV",
+      "market": "VU",
+      "model": "APV",
+      "engine": "1.6L 4-cylinder",
+      "source_ids": [
+        "oem-suzuki_apv"
+      ],
+      "document_scope": "APV dealer-hosted specification brochure",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.6,
+        "cylinders": 4
+      }
+    },
+    {
+      "profile_key": "IN-SUZUKI_DZIRE_SWIFT_DZIRE-OEM019",
+      "canonical_model_id_candidate": "SUZUKI_DZIRE_SWIFT_DZIRE",
+      "market": "IN",
+      "model": "Dzire",
+      "engine": "Z12E with ISS",
+      "source_ids": [
+        "oem-suzuki_dzire_swift_dzire"
+      ],
+      "document_scope": "2026 Dzire brochure, engine type",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "notes": "Dzire designation only; not older Swift Dzire engine."
+      }
+    },
+    {
+      "profile_key": "AFRICA_EXPORT-ISUZU_FTR-OEM019",
+      "canonical_model_id_candidate": "ISUZU_FTR",
+      "market": "AFRICA_EXPORT",
+      "model": "FTR90",
+      "engine": "4HK1-TCS",
+      "source_ids": [
+        "oem-isuzu_ftr"
+      ],
+      "document_scope": "Africa F-series truck specifications, FTR90 rows",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "transmission": "6-speed",
+        "final_gear_ratio": 4.555,
+        "brake_type": "air over hydraulic"
+      }
+    },
+    {
+      "profile_key": "AFRICA_EXPORT-ISUZU_F_SERIES-OEM019",
+      "canonical_model_id_candidate": "ISUZU_F_SERIES",
+      "market": "AFRICA_EXPORT",
+      "model": "F-series FTR90",
+      "engine": "4HK1-TCS",
+      "source_ids": [
+        "oem-isuzu_f_series"
+      ],
+      "document_scope": "Africa F-series specification table, FTR90 named example",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "transmission": "6-speed",
+        "notes": "F-series family covers a specific FTR90 configuration; not all F-series applications; overlaps FTR model ID."
+      }
+    },
+    {
+      "profile_key": "PH-ISUZU_FVM-OEM019",
+      "canonical_model_id_candidate": "ISUZU_FVM",
+      "market": "PH",
+      "model": "FVM34T / FVM34W",
+      "engine": "6HK1 family",
+      "source_ids": [
+        "oem-isuzu_fvm"
+      ],
+      "document_scope": "F-series flyer engine table, FVM34T/FVM34W",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "cylinders": 6,
+        "fuel": "diesel",
+        "fuel_system": "common rail DI"
+      }
+    },
+    {
+      "profile_key": "JP-ISUZU_N_SERIES_ELF-OEM019",
+      "canonical_model_id_candidate": "ISUZU_N_SERIES_ELF",
+      "market": "JP",
+      "model": "N-series (ELF in Japan)",
+      "engine": "4JZ1",
+      "source_ids": [
+        "oem-isuzu_n_series_elf",
+        "isuzu-truck-identity"
+      ],
+      "document_scope": "Isuzu Japan vehicle FAQ, ELF diesel engine designation",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "notes": "N-Series/ELF name mapping independently confirmed at https://www.isuzu.co.jp/world/product/truck/ ; avoid global interchange."
+      }
+    },
+    {
+      "profile_key": "IN-FORCE_MOTORS_GURKHA-OEM019",
+      "canonical_model_id_candidate": "FORCE_MOTORS_GURKHA",
+      "market": "IN",
+      "model": "Force Gurkha",
+      "engine": "FM2.6 CR CD",
+      "source_ids": [
+        "oem-force_motors_gurkha"
+      ],
+      "document_scope": "Technical specifications, power train",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2596,
+        "cylinders": 4,
+        "power_ps": 140,
+        "torque_nm": 320,
+        "fuel": "diesel"
+      }
+    },
+    {
+      "profile_key": "IN-MAHINDRA_SCORPIO-OEM019",
+      "canonical_model_id_candidate": "MAHINDRA_SCORPIO",
+      "market": "IN",
+      "model": "Scorpio Classic",
+      "engine": "Eagle II 2.2L",
+      "source_ids": [
+        "oem-mahindra_scorpio"
+      ],
+      "document_scope": "Owner manual section 2.7 Technical Specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.2,
+        "power_hp": 130
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-MAHINDRA_XUV500-OEM019",
+      "canonical_model_id_candidate": "MAHINDRA_XUV500",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "XUV500 gasoline AT",
+      "engine": "mHawk",
+      "source_ids": [
+        "oem-mahindra_xuv500"
+      ],
+      "document_scope": "Gasoline AT owner manual section 2.7",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2179,
+        "power_kw": 103,
+        "torque_nm": 320,
+        "transmission": "6AT",
+        "fuel": "gasoline"
+      }
+    },
+    {
+      "profile_key": "IN-MAHINDRA_XUV700-OEM019",
+      "canonical_model_id_candidate": "MAHINDRA_XUV700",
+      "market": "IN",
+      "model": "XUV700 mHawk 185 PS MT",
+      "engine": "mHawk diesel",
+      "source_ids": [
+        "oem-mahindra_xuv700"
+      ],
+      "document_scope": "XUV700 brochure engine performance specs, MT row",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_kw": 136,
+        "power_ps": 185,
+        "torque_nm": 420,
+        "transmission": "MT",
+        "fuel": "diesel"
+      }
+    },
+    {
+      "profile_key": "IN-MAHINDRA_XYLO-OEM019",
+      "canonical_model_id_candidate": "MAHINDRA_XYLO",
+      "market": "IN",
+      "model": "Xylo H Series",
+      "engine": "mHawk CRDe",
+      "source_ids": [
+        "oem-mahindra_xylo"
+      ],
+      "document_scope": "Owner manual technical specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2179,
+        "cylinders": 4,
+        "power_kw": 91,
+        "torque_nm": 280,
+        "transmission": "5MT",
+        "emissions": "BSIV"
+      }
+    },
+    {
+      "profile_key": "IN-MAHINDRA_BOLERO_PICKUP-OEM019",
+      "canonical_model_id_candidate": "MAHINDRA_BOLERO_PICKUP",
+      "market": "IN",
+      "model": "Bolero Pik-Up 2WD",
+      "engine": "m2Di",
+      "source_ids": [
+        "oem-mahindra_bolero_pickup"
+      ],
+      "document_scope": "Bolero Pik-Up brochure, 2WD column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2523,
+        "cylinders": 4,
+        "drive": "2WD"
+      }
+    },
+    {
+      "profile_key": "TZ-MAHINDRA_PIK_UP-OEM019",
+      "canonical_model_id_candidate": "MAHINDRA_PIK_UP",
+      "market": "TZ",
+      "model": "Pik-Up",
+      "engine": "mHawk turbo diesel",
+      "source_ids": [
+        "oem-mahindra_pik_up"
+      ],
+      "document_scope": "Tanzania market launch press release, Pik-Up powertrain",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.2,
+        "cylinders": 4,
+        "power_kw": 103,
+        "torque_nm": 320,
+        "fuel": "diesel"
+      }
+    },
+    {
+      "profile_key": "IN-MAHINDRA_GENIO-OEM019",
+      "canonical_model_id_candidate": "MAHINDRA_GENIO",
+      "market": "IN",
+      "model": "Genio",
+      "engine": "NEF / Mustang",
+      "source_ids": [
+        "oem-mahindra_genio"
+      ],
+      "document_scope": "2018 investor presentation, engine platform chart Genio and Xylo",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "cylinders": 4,
+        "nominal_displacement_l_approx": 2.5,
+        "power_kw_approx": 74,
+        "notes": "Chart approximations; platform not full engine code."
+      }
+    },
+    {
+      "profile_key": "JP-NISSAN_CIVILIAN-OEM019",
+      "canonical_model_id_candidate": "NISSAN_CIVILIAN",
+      "market": "JP",
+      "model": "Civilian W41",
+      "engine": "TB45E",
+      "source_ids": [
+        "oem-nissan_civilian"
+      ],
+      "document_scope": "Archived Civilian W41 specification sheet, engine specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_series": "W41"
+      }
+    },
+    {
+      "profile_key": "JP-NISSAN_DIESEL_UD_CONDOR-OEM019",
+      "canonical_model_id_candidate": "NISSAN_DIESEL_UD_CONDOR",
+      "market": "JP",
+      "model": "Condor heavy duty 2010",
+      "engine": "GH7",
+      "source_ids": [
+        "oem-nissan_diesel_ud_condor"
+      ],
+      "document_scope": "2010 introduction of Condor heavy-duty model; former Nissan Diesel Motor identity explicit",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "notes": "UD-branded model launch, not all earlier Nissan Diesel Condor vehicles."
+      }
+    },
+    {
+      "profile_key": "JP-FUSO_SUPER_GREAT-OEM019",
+      "canonical_model_id_candidate": "FUSO_SUPER_GREAT",
+      "market": "JP",
+      "model": "Super Great 2023 redesign",
+      "engine": "6R30",
+      "source_ids": [
+        "oem-fuso_super_great"
+      ],
+      "document_scope": "2023-10-25 launch, 12.8L engine",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 12.8,
+        "notes": "Separate ID retained; likely overlap with Mitsubishi Fuso Super Great, no merge."
+      }
+    },
+    {
+      "profile_key": "CH-INFINITI_G-OEM019",
+      "canonical_model_id_candidate": "INFINITI_G",
+      "market": "CH",
+      "model": "G37",
+      "engine": "VQ37",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "document_scope": "Exact Swiss approval source designation and model family",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 51426,
+        "source_make": "INFINITI",
+        "swiss_approval_number": "1IA827",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "JN1BCAV36........",
+        "engine_marking_as_reported": "VQ37",
+        "displacement_cc": 3696.0,
+        "net_power_kw": 235.0,
+        "type_as_reported": "V36",
+        "variant_as_reported": "M",
+        "notes": "No universal VIN rules; model family candidate only. Fiat Strada N1 pickup not historic hatchback. MG4 EV separate ID overlap requires review."
+      }
+    },
+    {
+      "profile_key": "CH-MINI_COUPE-OEM019",
+      "canonical_model_id_candidate": "MINI_COUPE",
+      "market": "CH",
+      "model": "Cooper S Coupé",
+      "engine": "N18B16A",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "document_scope": "Exact Swiss approval source designation and model family",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 64668,
+        "source_make": "MINI",
+        "swiss_approval_number": "1MP876",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "WMWSX31..........",
+        "engine_marking_as_reported": "N18B16A",
+        "displacement_cc": 1598.0,
+        "net_power_kw": 135.0,
+        "type_as_reported": "UKL-C",
+        "variant_as_reported": "SX31",
+        "notes": "No universal VIN rules; model family candidate only. Fiat Strada N1 pickup not historic hatchback. MG4 EV separate ID overlap requires review."
+      }
+    },
+    {
+      "profile_key": "CH-MERCEDES_BENZ_V_CLASS-OEM019",
+      "canonical_model_id_candidate": "MERCEDES_BENZ_V_CLASS",
+      "market": "CH",
+      "model": "V220d",
+      "engine": "OM654DE20LA (MU4+MO6)",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "document_scope": "Exact Swiss approval source designation and model family",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 67137,
+        "source_make": "MERCEDES-BENZ",
+        "swiss_approval_number": "1MX402",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "W1V4478.........., W1VVL............",
+        "engine_marking_as_reported": "654",
+        "displacement_cc": 1950.0,
+        "net_power_kw": 120.0,
+        "type_as_reported": "639/2",
+        "variant_as_reported": "KLU4L????XX",
+        "notes": "No universal VIN rules; model family candidate only. Fiat Strada N1 pickup not historic hatchback. MG4 EV separate ID overlap requires review."
+      }
+    },
+    {
+      "profile_key": "CH-MG_4_EV-OEM019",
+      "canonical_model_id_candidate": "MG_4_EV",
+      "market": "CH",
+      "model": "MG4 EV",
+      "engine": "TZ180XS1001",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "document_scope": "Exact Swiss approval source designation and model family",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 67214,
+        "source_make": "MG",
+        "swiss_approval_number": "1MZ309",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "LSJEB..........., NA, NA, NA, NA, NA, NA",
+        "engine_marking_as_reported": "TZ180XS1001",
+        "displacement_cc": null,
+        "net_power_kw": 110.0,
+        "type_as_reported": "AH4E",
+        "variant_as_reported": "AB1EE",
+        "notes": "No universal VIN rules; model family candidate only. Fiat Strada N1 pickup not historic hatchback. MG4 EV separate ID overlap requires review."
+      }
+    },
+    {
+      "profile_key": "CH-FIAT_STRADA-OEM019",
+      "canonical_model_id_candidate": "FIAT_STRADA",
+      "market": "CH",
+      "model": "Strada 1.3MJ",
+      "engine": "199B1000",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "document_scope": "Exact Swiss approval source designation and model family",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 136295,
+        "source_make": "FIAT",
+        "swiss_approval_number": "3FC187",
+        "vehicle_category": "N1",
+        "vin_pattern_as_reported": "ZFA278000........",
+        "engine_marking_as_reported": "199B1000",
+        "displacement_cc": 1248.0,
+        "net_power_kw": 70.0,
+        "type_as_reported": "278",
+        "variant_as_reported": "AYR1A",
+        "notes": "No universal VIN rules; model family candidate only. Fiat Strada N1 pickup not historic hatchback. MG4 EV separate ID overlap requires review."
+      }
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
