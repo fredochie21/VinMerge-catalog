@@ -1,0 +1,3345 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-028",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Sparse dated Japanese supplier maintenance references and selected oil-filter application candidates",
+  "production_eligible": false,
+  "notes": [
+    "Supplier warns capacities and viscosities are estimates; check vehicle manual and service context. No automatic filling or production recommendation."
+  ],
+  "sources": {
+    "cap-oil-2024": {
+      "publisher": "CAP Style Co., Ltd.",
+      "url": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "Japanese filter application catalogue Vol.1, March 2024 data; oil-only and oil-plus-filter columns; per-record page and configuration",
+      "snapshot_sha256": "4e7d275cb4b6359b89f7706c7a4567cb3075fdba490d008242f19a22938f7e01"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "CAP-OIL-DAIHATSU_COPEN-028",
+      "canonical_model_id_candidate": "DAIHATSU_COPEN",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "Copen",
+      "engine": "KFVET",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 55,
+        "frame_code_as_reported": "LA400K",
+        "engine_code_as_reported": "KFVET",
+        "build_from": "2014-06",
+        "build_to": "2016-04",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-DAIHATSU_ROCKY-028",
+      "canonical_model_id_candidate": "DAIHATSU_ROCKY",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "Rocky",
+      "engine": "1KRVET",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 59,
+        "frame_code_as_reported": "A210S",
+        "engine_code_as_reported": "1KRVET",
+        "build_from": "2021-11",
+        "build_to": "2022-10",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_ACCORD-028",
+      "canonical_model_id_candidate": "HONDA_ACCORD",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "ACCORD",
+      "engine": "LFB-H4",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 30,
+        "frame_code_as_reported": "CV3",
+        "engine_code_as_reported": "LFB-H4",
+        "build_from": "2020-02",
+        "build_to": "2024-03",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_ACTY-028",
+      "canonical_model_id_candidate": "HONDA_ACTY",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "ACTY",
+      "engine": "E07Z",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 30,
+        "frame_code_as_reported": "HH5",
+        "engine_code_as_reported": "E07Z",
+        "build_from": "2015-03",
+        "build_to": "2018-07",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_CIVIC-028",
+      "canonical_model_id_candidate": "HONDA_CIVIC",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CIVIC",
+      "engine": "L15B",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 33,
+        "frame_code_as_reported": "FC1",
+        "engine_code_as_reported": "L15B",
+        "build_from": "2017-09",
+        "build_to": "2021-09",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_CR_V-028",
+      "canonical_model_id_candidate": "HONDA_CR_V",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CR-V",
+      "engine": "R20A",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 33,
+        "frame_code_as_reported": "RM1",
+        "engine_code_as_reported": "R20A",
+        "build_from": "2011-12",
+        "build_to": "2016-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_CR_Z-028",
+      "canonical_model_id_candidate": "HONDA_CR_Z",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CR-Z",
+      "engine": "LEA-MF6",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 33,
+        "frame_code_as_reported": "ZF2",
+        "engine_code_as_reported": "LEA-MF6",
+        "build_from": "2012-09",
+        "build_to": "2017-01",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_FIT_SHUTTLE-028",
+      "canonical_model_id_candidate": "HONDA_FIT_SHUTTLE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "FIT SHUTTLE",
+      "engine": "LDA-MF6",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 35,
+        "frame_code_as_reported": "GP2",
+        "engine_code_as_reported": "LDA-MF6",
+        "build_from": "2011-06",
+        "build_to": "2015-04",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_FREED-028",
+      "canonical_model_id_candidate": "HONDA_FREED",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "FREED",
+      "engine": "LEA-MF6",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 36,
+        "frame_code_as_reported": "GP3",
+        "engine_code_as_reported": "LEA-MF6",
+        "build_from": "2014-04",
+        "build_to": "2022-06",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_INSIGHT-028",
+      "canonical_model_id_candidate": "HONDA_INSIGHT",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "INSIGHT",
+      "engine": "LDA-MF6",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 30,
+        "frame_code_as_reported": "ZE2",
+        "engine_code_as_reported": "LDA-MF6",
+        "build_from": "2009-02",
+        "build_to": "2011-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_ODYSSEY-028",
+      "canonical_model_id_candidate": "HONDA_ODYSSEY",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "ODYSSEY",
+      "engine": "LFA-H4",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 32,
+        "frame_code_as_reported": "RC4",
+        "engine_code_as_reported": "LFA-H4",
+        "build_from": "2020-11",
+        "build_to": "2023-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-HONDA_VEZEL_HR_V-028",
+      "canonical_model_id_candidate": "HONDA_VEZEL_HR_V",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "VEZEL",
+      "engine": "L15B",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 30,
+        "frame_code_as_reported": "RU1",
+        "engine_code_as_reported": "L15B",
+        "build_from": "2019-01",
+        "build_to": "2021-04",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-LEXUS_CT-028",
+      "canonical_model_id_candidate": "LEXUS_CT",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CT",
+      "engine": "2ZRFXE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 21,
+        "frame_code_as_reported": "ZWA10",
+        "engine_code_as_reported": "2ZRFXE",
+        "build_from": "2020-08",
+        "build_to": "2022-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MAZDA_BIANTE-028",
+      "canonical_model_id_candidate": "MAZDA_BIANTE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "BIANTE",
+      "engine": "LFVD",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 46,
+        "frame_code_as_reported": "CCEAW",
+        "engine_code_as_reported": "LFVD",
+        "build_from": "2013-05",
+        "build_to": "2018-02",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MAZDA_CAROL-028",
+      "canonical_model_id_candidate": "MAZDA_CAROL",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CAROL",
+      "engine": "R06A",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 44,
+        "frame_code_as_reported": "HB36S",
+        "engine_code_as_reported": "R06A",
+        "build_from": "2015-01",
+        "build_to": "2018-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MAZDA_CX_30-028",
+      "canonical_model_id_candidate": "MAZDA_CX_30",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CX-30",
+      "engine": "PEVPS",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 45,
+        "frame_code_as_reported": "DMEP",
+        "engine_code_as_reported": "PEVPS",
+        "build_from": "2019-10",
+        "build_to": "2022-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MAZDA_CX_5-028",
+      "canonical_model_id_candidate": "MAZDA_CX_5",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CX-5",
+      "engine": "PEVPS",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 44,
+        "frame_code_as_reported": "KFEP",
+        "engine_code_as_reported": "PEVPS",
+        "build_from": "2018-11",
+        "build_to": "2022-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MAZDA_CX_8-028",
+      "canonical_model_id_candidate": "MAZDA_CX_8",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CX-8",
+      "engine": "PYVPS",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 44,
+        "frame_code_as_reported": "KG5P",
+        "engine_code_as_reported": "PYVPS",
+        "build_from": "2019-11",
+        "build_to": "2022-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MAZDA_DEMIO_MAZDA2-028",
+      "canonical_model_id_candidate": "MAZDA_DEMIO_MAZDA2",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "Demio",
+      "engine": "P5VPS",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 45,
+        "frame_code_as_reported": "DJLFS",
+        "engine_code_as_reported": "P5VPS",
+        "build_from": "2015-10",
+        "build_to": "2018-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MAZDA_PREMACY-028",
+      "canonical_model_id_candidate": "MAZDA_PREMACY",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "PREMACY",
+      "engine": "LFVE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 47,
+        "frame_code_as_reported": "CREW",
+        "engine_code_as_reported": "LFVE",
+        "build_from": "2007-09",
+        "build_to": "2010-07",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MAZDA_TITAN-028",
+      "canonical_model_id_candidate": "MAZDA_TITAN",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "TITAN",
+      "engine": "FE-E",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 49,
+        "frame_code_as_reported": "SYE6T",
+        "engine_code_as_reported": "FE-E",
+        "build_from": "2000-10",
+        "build_to": "2010-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MITSUBISHI_ECLIPSE_CROSS-028",
+      "canonical_model_id_candidate": "MITSUBISHI_ECLIPSE_CROSS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "ECLIPSE CROSS",
+      "engine": "4B40-T",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 39,
+        "frame_code_as_reported": "GK1W",
+        "engine_code_as_reported": "4B40-T",
+        "build_from": "2020-12",
+        "build_to": "2022-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MITSUBISHI_MIRAGE-028",
+      "canonical_model_id_candidate": "MITSUBISHI_MIRAGE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "MIRAGE",
+      "engine": "3A92",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 42,
+        "frame_code_as_reported": "A03A",
+        "engine_code_as_reported": "3A92",
+        "build_from": "2020-04",
+        "build_to": "2022-06",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-MITSUBISHI_OUTLANDER-028",
+      "canonical_model_id_candidate": "MITSUBISHI_OUTLANDER",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "OUTLANDER",
+      "engine": "4J11",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 37,
+        "frame_code_as_reported": "GF7W",
+        "engine_code_as_reported": "4J11",
+        "build_from": "2019-09",
+        "build_to": "2020-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_CARAVAN-028",
+      "canonical_model_id_candidate": "NISSAN_CARAVAN",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "CARAVAN",
+      "engine": "QR20DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 24,
+        "frame_code_as_reported": "VR2E26",
+        "engine_code_as_reported": "QR20DE",
+        "build_from": "2021-10",
+        "build_to": "2022-07",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_ELGRAND-028",
+      "canonical_model_id_candidate": "NISSAN_ELGRAND",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "ELGRAND",
+      "engine": "VQ35DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 23,
+        "frame_code_as_reported": "PNE52",
+        "engine_code_as_reported": "VQ35DE",
+        "build_from": "2018-12",
+        "build_to": "2020-10",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_FUGA-028",
+      "canonical_model_id_candidate": "NISSAN_FUGA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "FUGA",
+      "engine": "VQ25HR",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 28,
+        "frame_code_as_reported": "Y51",
+        "engine_code_as_reported": "VQ25HR",
+        "build_from": "2019-12",
+        "build_to": "2022-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_JUKE-028",
+      "canonical_model_id_candidate": "NISSAN_JUKE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "JUKE",
+      "engine": "HR15DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 25,
+        "frame_code_as_reported": "YF15",
+        "engine_code_as_reported": "HR15DE",
+        "build_from": "2018-05",
+        "build_to": "2020-06",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_KICKS-028",
+      "canonical_model_id_candidate": "NISSAN_KICKS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "KICKS",
+      "engine": "HR12DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 24,
+        "frame_code_as_reported": "P15",
+        "engine_code_as_reported": "HR12DE",
+        "build_from": "2020-06",
+        "build_to": "2022-07",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_LATIO-028",
+      "canonical_model_id_candidate": "NISSAN_LATIO",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "LATIO",
+      "engine": "HR12DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 29,
+        "frame_code_as_reported": "N17",
+        "engine_code_as_reported": "HR12DE",
+        "build_from": "2012-10",
+        "build_to": "2016-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_MARCH_MICRA-028",
+      "canonical_model_id_candidate": "NISSAN_MARCH_MICRA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "MARCH",
+      "engine": "HR12DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 28,
+        "frame_code_as_reported": "K13",
+        "engine_code_as_reported": "HR12DE",
+        "build_from": "2020-07",
+        "build_to": "2022-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_MURANO-028",
+      "canonical_model_id_candidate": "NISSAN_MURANO",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "MURANO",
+      "engine": "VQ35DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 29,
+        "frame_code_as_reported": "PNZ51",
+        "engine_code_as_reported": "VQ35DE",
+        "build_from": "2008-09",
+        "build_to": "2015-04",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_NOTE-028",
+      "canonical_model_id_candidate": "NISSAN_NOTE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "NOTE",
+      "engine": "HR12DDR",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 27,
+        "frame_code_as_reported": "E12",
+        "engine_code_as_reported": "HR12DDR",
+        "build_from": "2018-07",
+        "build_to": "2020-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_SERENA-028",
+      "canonical_model_id_candidate": "NISSAN_SERENA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "SERENA",
+      "engine": "MR20DD",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 26,
+        "frame_code_as_reported": "C27",
+        "engine_code_as_reported": "MR20DD",
+        "build_from": "2016-08",
+        "build_to": "2019-07",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_SYLPHY-028",
+      "canonical_model_id_candidate": "NISSAN_SYLPHY",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "SYLPHY",
+      "engine": "MRA8DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 25,
+        "frame_code_as_reported": "TB17",
+        "engine_code_as_reported": "MRA8DE",
+        "build_from": "2012-12",
+        "build_to": "2021-10",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_TEANA-028",
+      "canonical_model_id_candidate": "NISSAN_TEANA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "TEANA",
+      "engine": "QR25DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 26,
+        "frame_code_as_reported": "L33",
+        "engine_code_as_reported": "QR25DE",
+        "build_from": "2016-04",
+        "build_to": "2020-07",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_TIIDA-028",
+      "canonical_model_id_candidate": "NISSAN_TIIDA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "TIIDA",
+      "engine": "MR18DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 27,
+        "frame_code_as_reported": "JC11",
+        "engine_code_as_reported": "MR18DE",
+        "build_from": "2005-01",
+        "build_to": "2012-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_WINGROAD-028",
+      "canonical_model_id_candidate": "NISSAN_WINGROAD",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "WINGROAD",
+      "engine": "HR15DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 22,
+        "frame_code_as_reported": "Y12",
+        "engine_code_as_reported": "HR15DE",
+        "build_from": "2014-09",
+        "build_to": "2018-03",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-NISSAN_X_TRAIL-028",
+      "canonical_model_id_candidate": "NISSAN_X_TRAIL",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "X-TRAIL",
+      "engine": "QR25DE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 22,
+        "frame_code_as_reported": "TNT31",
+        "engine_code_as_reported": "QR25DE",
+        "build_from": "2007-08",
+        "build_to": "2013-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUBARU_FORESTER-028",
+      "canonical_model_id_candidate": "SUBARU_FORESTER",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "FORESTER",
+      "engine": "CB18",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 53,
+        "frame_code_as_reported": "SK5",
+        "engine_code_as_reported": "CB18",
+        "build_from": "2020-10",
+        "build_to": "2022-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUBARU_LEVORG-028",
+      "canonical_model_id_candidate": "SUBARU_LEVORG",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "LEVORG",
+      "engine": "CB18",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 54,
+        "frame_code_as_reported": "VN5",
+        "engine_code_as_reported": "CB18",
+        "build_from": "2020-10",
+        "build_to": "2021-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUBARU_WRX_STI-028",
+      "canonical_model_id_candidate": "SUBARU_WRX_STI",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "WRX STI",
+      "engine": "EJ20",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 52,
+        "frame_code_as_reported": "VAB",
+        "engine_code_as_reported": "EJ20",
+        "build_from": "2018-06",
+        "build_to": "2019-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUZUKI_BALENO-028",
+      "canonical_model_id_candidate": "SUZUKI_BALENO",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "BALENO",
+      "engine": "K10C",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 64,
+        "frame_code_as_reported": "WB42S",
+        "engine_code_as_reported": "K10C",
+        "build_from": "2018-05",
+        "build_to": "2020-07",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUZUKI_GRAND_VITARA_ESCUDO-028",
+      "canonical_model_id_candidate": "SUZUKI_GRAND_VITARA_ESCUDO",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "ESCUDO",
+      "engine": "K15C",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 60,
+        "frame_code_as_reported": "YEH1S",
+        "engine_code_as_reported": "K15C",
+        "build_from": "2022-04",
+        "build_to": "2024-04",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUZUKI_HUSTLER-028",
+      "canonical_model_id_candidate": "SUZUKI_HUSTLER",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "HUSTLER",
+      "engine": "R06A",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 63,
+        "frame_code_as_reported": "MR31S",
+        "engine_code_as_reported": "R06A",
+        "build_from": "2018-11",
+        "build_to": "2020-01",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUZUKI_IGNIS-028",
+      "canonical_model_id_candidate": "SUZUKI_IGNIS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "IGNIS",
+      "engine": "K12C",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 60,
+        "frame_code_as_reported": "FF21S",
+        "engine_code_as_reported": "K12C",
+        "build_from": "2016-02",
+        "build_to": "2020-02",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUZUKI_JIMNY_SIERRA-028",
+      "canonical_model_id_candidate": "SUZUKI_JIMNY_SIERRA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "Jimny・SIERRA",
+      "engine": "K6A",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 61,
+        "frame_code_as_reported": "JB23W",
+        "engine_code_as_reported": "K6A",
+        "build_from": "2000-04",
+        "build_to": "2018-07",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUZUKI_SWIFT-028",
+      "canonical_model_id_candidate": "SUZUKI_SWIFT",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "SWIFT",
+      "engine": "K10C",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 62,
+        "frame_code_as_reported": "ZC13S",
+        "engine_code_as_reported": "K10C",
+        "build_from": "2017-01",
+        "build_to": "2020-05",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUZUKI_SWIFT_SPORT-028",
+      "canonical_model_id_candidate": "SUZUKI_SWIFT_SPORT",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "SWIFT SPORT",
+      "engine": "K14C",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 62,
+        "frame_code_as_reported": "ZC33S",
+        "engine_code_as_reported": "K14C",
+        "build_from": "2017-09",
+        "build_to": null,
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-SUZUKI_WAGON_R_STINGRAY-028",
+      "canonical_model_id_candidate": "SUZUKI_WAGON_R_STINGRAY",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "WAGON R・STINGRAY",
+      "engine": "K6A",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 65,
+        "frame_code_as_reported": "MH23S",
+        "engine_code_as_reported": "K6A",
+        "build_from": "2008-09",
+        "build_to": "2012-09",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_4RUNNER_SURF-028",
+      "canonical_model_id_candidate": "TOYOTA_4RUNNER_SURF",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "HILUX SURF",
+      "engine": "1GRFE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 16,
+        "frame_code_as_reported": "GRN215W",
+        "engine_code_as_reported": "1GRFE",
+        "build_from": "2005-08",
+        "build_to": "2009-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_ALLION-028",
+      "canonical_model_id_candidate": "TOYOTA_ALLION",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "ALLION",
+      "engine": "3ZRFAE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 9,
+        "frame_code_as_reported": "ZRT261",
+        "engine_code_as_reported": "3ZRFAE",
+        "build_from": "2016-06",
+        "build_to": "2021-03",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_ALPHARD-028",
+      "canonical_model_id_candidate": "TOYOTA_ALPHARD",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "ALPHARD",
+      "engine": "2AZFXE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 3,
+        "frame_code_as_reported": "ATH20W",
+        "engine_code_as_reported": "2AZFXE",
+        "build_from": "2011-11",
+        "build_to": "2015-01",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_AQUA-028",
+      "canonical_model_id_candidate": "TOYOTA_AQUA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "AQUA",
+      "engine": "1NZFXE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 3,
+        "frame_code_as_reported": "NHP10",
+        "engine_code_as_reported": "1NZFXE",
+        "build_from": "2013-12",
+        "build_to": "2017-06",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_AURIS-028",
+      "canonical_model_id_candidate": "TOYOTA_AURIS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "AURIS",
+      "engine": "2ZRFAE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 11,
+        "frame_code_as_reported": "ZRE186H",
+        "engine_code_as_reported": "2ZRFAE",
+        "build_from": "2016-05",
+        "build_to": "2018-03",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_BELTA-028",
+      "canonical_model_id_candidate": "TOYOTA_BELTA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "BELTA",
+      "engine": "1KRFE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 18,
+        "frame_code_as_reported": "KSP92",
+        "engine_code_as_reported": "1KRFE",
+        "build_from": "2005-11",
+        "build_to": "2012-06",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_COROLLA-028",
+      "canonical_model_id_candidate": "TOYOTA_COROLLA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "COROLLA",
+      "engine": "2ZRFAE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 12,
+        "frame_code_as_reported": "ZRE212",
+        "engine_code_as_reported": "2ZRFAE",
+        "build_from": "2020-10",
+        "build_to": "2022-10",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_COROLLA_AXIO-028",
+      "canonical_model_id_candidate": "TOYOTA_COROLLA_AXIO",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "COROLLA AXIO",
+      "engine": "2NRFKE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 12,
+        "frame_code_as_reported": "NRE161",
+        "engine_code_as_reported": "2NRFKE",
+        "build_from": "2021-09",
+        "build_to": "2022-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_COROLLA_FIELDER-028",
+      "canonical_model_id_candidate": "TOYOTA_COROLLA_FIELDER",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "COROLLA FIELDER",
+      "engine": "2NRFKE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 13,
+        "frame_code_as_reported": "NRE161G",
+        "engine_code_as_reported": "2NRFKE",
+        "build_from": "2021-09",
+        "build_to": "2022-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_C_HR-028",
+      "canonical_model_id_candidate": "TOYOTA_C_HR",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "C-HR",
+      "engine": "8NRFTS",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 14,
+        "frame_code_as_reported": "NGX10",
+        "engine_code_as_reported": "8NRFTS",
+        "build_from": "2020-08",
+        "build_to": "2023-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_HARRIER-028",
+      "canonical_model_id_candidate": "TOYOTA_HARRIER",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "HARRIER",
+      "engine": "3MZFE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 16,
+        "frame_code_as_reported": "MHU38W",
+        "engine_code_as_reported": "3MZFE",
+        "build_from": "2005-03",
+        "build_to": "2013-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_HIACE-028",
+      "canonical_model_id_candidate": "TOYOTA_HIACE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "HIACE",
+      "engine": "1KDFTV",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 16,
+        "frame_code_as_reported": "223B",
+        "engine_code_as_reported": "1KDFTV",
+        "build_from": "2007-09",
+        "build_to": "2010-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_PREMIO-028",
+      "canonical_model_id_candidate": "TOYOTA_PREMIO",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "PREMIO",
+      "engine": "3ZRFAE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 18,
+        "frame_code_as_reported": "ZRT261",
+        "engine_code_as_reported": "3ZRFAE",
+        "build_from": "2016-06",
+        "build_to": "2021-03",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_PRIUS-028",
+      "canonical_model_id_candidate": "TOYOTA_PRIUS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "PRIUS",
+      "engine": "2ZRFXE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 17,
+        "frame_code_as_reported": "ZVW30",
+        "engine_code_as_reported": "2ZRFXE",
+        "build_from": "2009-05",
+        "build_to": "2015-12",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_PROBOX-028",
+      "canonical_model_id_candidate": "TOYOTA_PROBOX",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "Probox",
+      "engine": "1NRFE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 18,
+        "frame_code_as_reported": "NSP160V",
+        "engine_code_as_reported": "1NRFE",
+        "build_from": "2018-12",
+        "build_to": "2022-01",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_RACTIS-028",
+      "canonical_model_id_candidate": "TOYOTA_RACTIS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "RACTIS",
+      "engine": "2SZFE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 19,
+        "frame_code_as_reported": "SCP100",
+        "engine_code_as_reported": "2SZFE",
+        "build_from": "2005-10",
+        "build_to": "2010-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_RAIZE-028",
+      "canonical_model_id_candidate": "TOYOTA_RAIZE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "RAIZE",
+      "engine": "1KRVET",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 19,
+        "frame_code_as_reported": "A210A",
+        "engine_code_as_reported": "1KRVET",
+        "build_from": "2021-11",
+        "build_to": "2022-11",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_SIENTA-028",
+      "canonical_model_id_candidate": "TOYOTA_SIENTA",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "SIENTA",
+      "engine": "1NZFE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 14,
+        "frame_code_as_reported": "NCP175G",
+        "engine_code_as_reported": "1NZFE",
+        "build_from": "2021-06",
+        "build_to": "2022-08",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_SUCCEED-028",
+      "canonical_model_id_candidate": "TOYOTA_SUCCEED",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "SUCCEED",
+      "engine": "1NZFXE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 14,
+        "frame_code_as_reported": "NHP160V",
+        "engine_code_as_reported": "1NZFXE",
+        "build_from": "2018-12",
+        "build_to": "2020-05",
+        "source_cutoff": "2024-03"
+      }
+    },
+    {
+      "profile_key": "CAP-OIL-TOYOTA_VELLFIRE-028",
+      "canonical_model_id_candidate": "TOYOTA_VELLFIRE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "model": "VELLFIRE",
+      "engine": "2AZFXE",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "document_scope": "Specific Japanese frame/engine, supplier reference only",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 10,
+        "frame_code_as_reported": "ATH20W",
+        "engine_code_as_reported": "2AZFXE",
+        "build_from": "2011-11",
+        "build_to": "2015-01",
+        "source_cutoff": "2024-03"
+      }
+    }
+  ],
+  "fitments": [
+    {
+      "model_id": "NISSAN_KICKS",
+      "profile_key": "CAP-OIL-NISSAN_KICKS-028",
+      "frame_codes": [
+        "P15"
+      ],
+      "engine": "HR12DE",
+      "category": "Oil filter",
+      "brand": "CAP Style",
+      "manufacturer_part_number": "PX-5",
+      "oe_reference": null,
+      "from_month": "2020-06",
+      "to_month": "2022-07",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 24; KICKS; P15; HR12DE; 2020-06 to 2022-07",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; exact VIN/frame/engine and rights require verification."
+    },
+    {
+      "model_id": "SUBARU_WRX_STI",
+      "profile_key": "CAP-OIL-SUBARU_WRX_STI-028",
+      "frame_codes": [
+        "VAB"
+      ],
+      "engine": "EJ20",
+      "category": "Oil filter",
+      "brand": "CAP Style",
+      "manufacturer_part_number": "PX-7",
+      "oe_reference": null,
+      "from_month": "2018-06",
+      "to_month": "2019-11",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 52; WRX STI; VAB; EJ20; 2018-06 to 2019-11",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; exact VIN/frame/engine and rights require verification."
+    }
+  ],
+  "images": [],
+  "maintenance": [
+    {
+      "model_id": "DAIHATSU_COPEN",
+      "profile_key": "CAP-OIL-DAIHATSU_COPEN-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 55; Copen; LA400K; KFVET; 2014-06 to 2016-04",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "LA400K"
+      ],
+      "engine": "KFVET",
+      "from_month": "2014-06",
+      "to_month": "2016-04",
+      "oil_only_l": 2.7,
+      "oil_and_filter_l": 2.9,
+      "viscosity_tokens_as_reported": [
+        "5W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "DAIHATSU_ROCKY",
+      "profile_key": "CAP-OIL-DAIHATSU_ROCKY-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 59; Rocky; A210S; 1KRVET; 2021-11 to 2022-10",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "A210S"
+      ],
+      "engine": "1KRVET",
+      "from_month": "2021-11",
+      "to_month": "2022-10",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.1,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_ACCORD",
+      "profile_key": "CAP-OIL-HONDA_ACCORD-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 30; ACCORD; CV3; LFB-H4; 2020-02 to 2024-03",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "CV3"
+      ],
+      "engine": "LFB-H4",
+      "from_month": "2020-02",
+      "to_month": "2024-03",
+      "oil_only_l": 3.5,
+      "oil_and_filter_l": 3.8,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_ACTY",
+      "profile_key": "CAP-OIL-HONDA_ACTY-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 30; ACTY; HH5; E07Z; 2015-03 to 2018-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "HH5"
+      ],
+      "engine": "E07Z",
+      "from_month": "2015-03",
+      "to_month": "2018-07",
+      "oil_only_l": 2.5,
+      "oil_and_filter_l": 2.7,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_CIVIC",
+      "profile_key": "CAP-OIL-HONDA_CIVIC-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 33; CIVIC; FC1; L15B; 2017-09 to 2021-09",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "FC1"
+      ],
+      "engine": "L15B",
+      "from_month": "2017-09",
+      "to_month": "2021-09",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.5,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_CR_V",
+      "profile_key": "CAP-OIL-HONDA_CR_V-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 33; CR-V; RM1; R20A; 2011-12 to 2016-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "RM1"
+      ],
+      "engine": "R20A",
+      "from_month": "2011-12",
+      "to_month": "2016-08",
+      "oil_only_l": 3.5,
+      "oil_and_filter_l": 3.7,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_CR_Z",
+      "profile_key": "CAP-OIL-HONDA_CR_Z-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 33; CR-Z; ZF2; LEA-MF6; 2012-09 to 2017-01",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZF2"
+      ],
+      "engine": "LEA-MF6",
+      "from_month": "2012-09",
+      "to_month": "2017-01",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.6,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "CAP-OIL-HONDA_FIT_SHUTTLE-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 35; FIT SHUTTLE; GP2; LDA-MF6; 2011-06 to 2015-04",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GP2"
+      ],
+      "engine": "LDA-MF6",
+      "from_month": "2011-06",
+      "to_month": "2015-04",
+      "oil_only_l": 3.0,
+      "oil_and_filter_l": 3.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_FREED",
+      "profile_key": "CAP-OIL-HONDA_FREED-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 36; FREED; GP3; LEA-MF6; 2014-04 to 2022-06",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GP3"
+      ],
+      "engine": "LEA-MF6",
+      "from_month": "2014-04",
+      "to_month": "2022-06",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.6,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "CAP-OIL-HONDA_INSIGHT-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 30; INSIGHT; ZE2; LDA-MF6; 2009-02 to 2011-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA-MF6",
+      "from_month": "2009-02",
+      "to_month": "2011-11",
+      "oil_only_l": 3.0,
+      "oil_and_filter_l": 3.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_ODYSSEY",
+      "profile_key": "CAP-OIL-HONDA_ODYSSEY-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 32; ODYSSEY; RC4; LFA-H4; 2020-11 to 2023-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "RC4"
+      ],
+      "engine": "LFA-H4",
+      "from_month": "2020-11",
+      "to_month": "2023-12",
+      "oil_only_l": 3.5,
+      "oil_and_filter_l": 3.8,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "HONDA_VEZEL_HR_V",
+      "profile_key": "CAP-OIL-HONDA_VEZEL_HR_V-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 30; VEZEL; RU1; L15B; 2019-01 to 2021-04",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "RU1"
+      ],
+      "engine": "L15B",
+      "from_month": "2019-01",
+      "to_month": "2021-04",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.5,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "LEXUS_CT",
+      "profile_key": "CAP-OIL-LEXUS_CT-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 21; CT; ZWA10; 2ZRFXE; 2020-08 to 2022-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZWA10"
+      ],
+      "engine": "2ZRFXE",
+      "from_month": "2020-08",
+      "to_month": "2022-11",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MAZDA_BIANTE",
+      "profile_key": "CAP-OIL-MAZDA_BIANTE-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 46; BIANTE; CCEAW; LFVD; 2013-05 to 2018-02",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "CCEAW"
+      ],
+      "engine": "LFVD",
+      "from_month": "2013-05",
+      "to_month": "2018-02",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.3,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MAZDA_CAROL",
+      "profile_key": "CAP-OIL-MAZDA_CAROL-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 44; CAROL; HB36S; R06A; 2015-01 to 2018-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "HB36S"
+      ],
+      "engine": "R06A",
+      "from_month": "2015-01",
+      "to_month": "2018-12",
+      "oil_only_l": 2.4,
+      "oil_and_filter_l": 2.6,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MAZDA_CX_30",
+      "profile_key": "CAP-OIL-MAZDA_CX_30-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 45; CX-30; DMEP; PEVPS; 2019-10 to 2022-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "DMEP"
+      ],
+      "engine": "PEVPS",
+      "from_month": "2019-10",
+      "to_month": "2022-08",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "profile_key": "CAP-OIL-MAZDA_CX_5-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 44; CX-5; KFEP; PEVPS; 2018-11 to 2022-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "KFEP"
+      ],
+      "engine": "PEVPS",
+      "from_month": "2018-11",
+      "to_month": "2022-11",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MAZDA_CX_8",
+      "profile_key": "CAP-OIL-MAZDA_CX_8-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 44; CX-8; KG5P; PYVPS; 2019-11 to 2022-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "KG5P"
+      ],
+      "engine": "PYVPS",
+      "from_month": "2019-11",
+      "to_month": "2022-12",
+      "oil_only_l": 4.3,
+      "oil_and_filter_l": 4.5,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MAZDA_DEMIO_MAZDA2",
+      "profile_key": "CAP-OIL-MAZDA_DEMIO_MAZDA2-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 45; Demio; DJLFS; P5VPS; 2015-10 to 2018-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "DJLFS"
+      ],
+      "engine": "P5VPS",
+      "from_month": "2015-10",
+      "to_month": "2018-08",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MAZDA_PREMACY",
+      "profile_key": "CAP-OIL-MAZDA_PREMACY-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 47; PREMACY; CREW; LFVE; 2007-09 to 2010-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "CREW"
+      ],
+      "engine": "LFVE",
+      "from_month": "2007-09",
+      "to_month": "2010-07",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.3,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MAZDA_TITAN",
+      "profile_key": "CAP-OIL-MAZDA_TITAN-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 49; TITAN; SYE6T; FE-E; 2000-10 to 2010-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "SYE6T"
+      ],
+      "engine": "FE-E",
+      "from_month": "2000-10",
+      "to_month": "2010-08",
+      "oil_only_l": 3.6,
+      "oil_and_filter_l": 3.9,
+      "viscosity_tokens_as_reported": [
+        "10W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MITSUBISHI_ECLIPSE_CROSS",
+      "profile_key": "CAP-OIL-MITSUBISHI_ECLIPSE_CROSS-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 39; ECLIPSE CROSS; GK1W; 4B40-T; 2020-12 to 2022-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GK1W"
+      ],
+      "engine": "4B40-T",
+      "from_month": "2020-12",
+      "to_month": "2022-11",
+      "oil_only_l": 4.1,
+      "oil_and_filter_l": 4.3,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MITSUBISHI_MIRAGE",
+      "profile_key": "CAP-OIL-MITSUBISHI_MIRAGE-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 42; MIRAGE; A03A; 3A92; 2020-04 to 2022-06",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "A03A"
+      ],
+      "engine": "3A92",
+      "from_month": "2020-04",
+      "to_month": "2022-06",
+      "oil_only_l": 2.8,
+      "oil_and_filter_l": 3.0,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "MITSUBISHI_OUTLANDER",
+      "profile_key": "CAP-OIL-MITSUBISHI_OUTLANDER-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 37; OUTLANDER; GF7W; 4J11; 2019-09 to 2020-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GF7W"
+      ],
+      "engine": "4J11",
+      "from_month": "2019-09",
+      "to_month": "2020-11",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.3,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_CARAVAN",
+      "profile_key": "CAP-OIL-NISSAN_CARAVAN-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 24; CARAVAN; VR2E26; QR20DE; 2021-10 to 2022-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "VR2E26"
+      ],
+      "engine": "QR20DE",
+      "from_month": "2021-10",
+      "to_month": "2022-07",
+      "oil_only_l": 4.9,
+      "oil_and_filter_l": 5.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_ELGRAND",
+      "profile_key": "CAP-OIL-NISSAN_ELGRAND-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 23; ELGRAND; PNE52; VQ35DE; 2018-12 to 2020-10",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "PNE52"
+      ],
+      "engine": "VQ35DE",
+      "from_month": "2018-12",
+      "to_month": "2020-10",
+      "oil_only_l": 4.3,
+      "oil_and_filter_l": 4.6,
+      "viscosity_tokens_as_reported": [
+        "5W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_FUGA",
+      "profile_key": "CAP-OIL-NISSAN_FUGA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 28; FUGA; Y51; VQ25HR; 2019-12 to 2022-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "Y51"
+      ],
+      "engine": "VQ25HR",
+      "from_month": "2019-12",
+      "to_month": "2022-08",
+      "oil_only_l": 4.4,
+      "oil_and_filter_l": 4.7,
+      "viscosity_tokens_as_reported": [],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_JUKE",
+      "profile_key": "CAP-OIL-NISSAN_JUKE-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 25; JUKE; YF15; HR15DE; 2018-05 to 2020-06",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "YF15"
+      ],
+      "engine": "HR15DE",
+      "from_month": "2018-05",
+      "to_month": "2020-06",
+      "oil_only_l": 2.8,
+      "oil_and_filter_l": 3.0,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_KICKS",
+      "profile_key": "CAP-OIL-NISSAN_KICKS-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 24; KICKS; P15; HR12DE; 2020-06 to 2022-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "P15"
+      ],
+      "engine": "HR12DE",
+      "from_month": "2020-06",
+      "to_month": "2022-07",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.4,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_LATIO",
+      "profile_key": "CAP-OIL-NISSAN_LATIO-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 29; LATIO; N17; HR12DE; 2012-10 to 2016-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "N17"
+      ],
+      "engine": "HR12DE",
+      "from_month": "2012-10",
+      "to_month": "2016-12",
+      "oil_only_l": 2.8,
+      "oil_and_filter_l": 3.0,
+      "viscosity_tokens_as_reported": [],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_MARCH_MICRA",
+      "profile_key": "CAP-OIL-NISSAN_MARCH_MICRA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 28; MARCH; K13; HR12DE; 2020-07 to 2022-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "K13"
+      ],
+      "engine": "HR12DE",
+      "from_month": "2020-07",
+      "to_month": "2022-12",
+      "oil_only_l": 2.8,
+      "oil_and_filter_l": 3.0,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_MURANO",
+      "profile_key": "CAP-OIL-NISSAN_MURANO-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 29; MURANO; PNZ51; VQ35DE; 2008-09 to 2015-04",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "PNZ51"
+      ],
+      "engine": "VQ35DE",
+      "from_month": "2008-09",
+      "to_month": "2015-04",
+      "oil_only_l": 4.3,
+      "oil_and_filter_l": 4.6,
+      "viscosity_tokens_as_reported": [
+        "5W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_NOTE",
+      "profile_key": "CAP-OIL-NISSAN_NOTE-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 27; NOTE; E12; HR12DDR; 2018-07 to 2020-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "E12"
+      ],
+      "engine": "HR12DDR",
+      "from_month": "2018-07",
+      "to_month": "2020-12",
+      "oil_only_l": 3.3,
+      "oil_and_filter_l": 3.5,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_SERENA",
+      "profile_key": "CAP-OIL-NISSAN_SERENA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 26; SERENA; C27; MR20DD; 2016-08 to 2019-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "C27"
+      ],
+      "engine": "MR20DD",
+      "from_month": "2016-08",
+      "to_month": "2019-07",
+      "oil_only_l": 3.6,
+      "oil_and_filter_l": 3.8,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_SYLPHY",
+      "profile_key": "CAP-OIL-NISSAN_SYLPHY-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 25; SYLPHY; TB17; MRA8DE; 2012-12 to 2021-10",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "TB17"
+      ],
+      "engine": "MRA8DE",
+      "from_month": "2012-12",
+      "to_month": "2021-10",
+      "oil_only_l": 3.7,
+      "oil_and_filter_l": 3.9,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_TEANA",
+      "profile_key": "CAP-OIL-NISSAN_TEANA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 26; TEANA; L33; QR25DE; 2016-04 to 2020-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "L33"
+      ],
+      "engine": "QR25DE",
+      "from_month": "2016-04",
+      "to_month": "2020-07",
+      "oil_only_l": 4.6,
+      "oil_and_filter_l": 4.7,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_TIIDA",
+      "profile_key": "CAP-OIL-NISSAN_TIIDA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 27; TIIDA; JC11; MR18DE; 2005-01 to 2012-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "JC11"
+      ],
+      "engine": "MR18DE",
+      "from_month": "2005-01",
+      "to_month": "2012-08",
+      "oil_only_l": 3.7,
+      "oil_and_filter_l": 3.9,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_WINGROAD",
+      "profile_key": "CAP-OIL-NISSAN_WINGROAD-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 22; WINGROAD; Y12; HR15DE; 2014-09 to 2018-03",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "Y12"
+      ],
+      "engine": "HR15DE",
+      "from_month": "2014-09",
+      "to_month": "2018-03",
+      "oil_only_l": 2.8,
+      "oil_and_filter_l": 3.0,
+      "viscosity_tokens_as_reported": [],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "CAP-OIL-NISSAN_X_TRAIL-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 22; X-TRAIL; TNT31; QR25DE; 2007-08 to 2013-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "TNT31"
+      ],
+      "engine": "QR25DE",
+      "from_month": "2007-08",
+      "to_month": "2013-12",
+      "oil_only_l": 4.3,
+      "oil_and_filter_l": 4.6,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUBARU_FORESTER",
+      "profile_key": "CAP-OIL-SUBARU_FORESTER-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 53; FORESTER; SK5; CB18; 2020-10 to 2022-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "SK5"
+      ],
+      "engine": "CB18",
+      "from_month": "2020-10",
+      "to_month": "2022-08",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUBARU_LEVORG",
+      "profile_key": "CAP-OIL-SUBARU_LEVORG-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 54; LEVORG; VN5; CB18; 2020-10 to 2021-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "VN5"
+      ],
+      "engine": "CB18",
+      "from_month": "2020-10",
+      "to_month": "2021-11",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUBARU_WRX_STI",
+      "profile_key": "CAP-OIL-SUBARU_WRX_STI-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 52; WRX STI; VAB; EJ20; 2018-06 to 2019-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "VAB"
+      ],
+      "engine": "EJ20",
+      "from_month": "2018-06",
+      "to_month": "2019-11",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.3,
+      "viscosity_tokens_as_reported": [],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUZUKI_BALENO",
+      "profile_key": "CAP-OIL-SUZUKI_BALENO-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 64; BALENO; WB42S; K10C; 2018-05 to 2020-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "WB42S"
+      ],
+      "engine": "K10C",
+      "from_month": "2018-05",
+      "to_month": "2020-07",
+      "oil_only_l": 2.7,
+      "oil_and_filter_l": 2.9,
+      "viscosity_tokens_as_reported": [
+        "5W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUZUKI_GRAND_VITARA_ESCUDO",
+      "profile_key": "CAP-OIL-SUZUKI_GRAND_VITARA_ESCUDO-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 60; ESCUDO; YEH1S; K15C; 2022-04 to 2024-04",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "YEH1S"
+      ],
+      "engine": "K15C",
+      "from_month": "2022-04",
+      "to_month": "2024-04",
+      "oil_only_l": 3.1,
+      "oil_and_filter_l": 3.3,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUZUKI_HUSTLER",
+      "profile_key": "CAP-OIL-SUZUKI_HUSTLER-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 63; HUSTLER; MR31S; R06A; 2018-11 to 2020-01",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "MR31S"
+      ],
+      "engine": "R06A",
+      "from_month": "2018-11",
+      "to_month": "2020-01",
+      "oil_only_l": 2.4,
+      "oil_and_filter_l": 2.6,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUZUKI_IGNIS",
+      "profile_key": "CAP-OIL-SUZUKI_IGNIS-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 60; IGNIS; FF21S; K12C; 2016-02 to 2020-02",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "FF21S"
+      ],
+      "engine": "K12C",
+      "from_month": "2016-02",
+      "to_month": "2020-02",
+      "oil_only_l": 3.1,
+      "oil_and_filter_l": 3.3,
+      "viscosity_tokens_as_reported": [],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUZUKI_JIMNY_SIERRA",
+      "profile_key": "CAP-OIL-SUZUKI_JIMNY_SIERRA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 61; Jimny・SIERRA; JB23W; K6A; 2000-04 to 2018-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "JB23W"
+      ],
+      "engine": "K6A",
+      "from_month": "2000-04",
+      "to_month": "2018-07",
+      "oil_only_l": 2.8,
+      "oil_and_filter_l": 3.0,
+      "viscosity_tokens_as_reported": [
+        "10W-30",
+        "5W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUZUKI_SWIFT",
+      "profile_key": "CAP-OIL-SUZUKI_SWIFT-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 62; SWIFT; ZC13S; K10C; 2017-01 to 2020-05",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZC13S"
+      ],
+      "engine": "K10C",
+      "from_month": "2017-01",
+      "to_month": "2020-05",
+      "oil_only_l": 2.7,
+      "oil_and_filter_l": 2.9,
+      "viscosity_tokens_as_reported": [
+        "5W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUZUKI_SWIFT_SPORT",
+      "profile_key": "CAP-OIL-SUZUKI_SWIFT_SPORT-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 62; SWIFT SPORT; ZC33S; K14C; 2017-09 to March 2024 snapshot",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZC33S"
+      ],
+      "engine": "K14C",
+      "from_month": "2017-09",
+      "to_month": null,
+      "oil_only_l": 3.1,
+      "oil_and_filter_l": 3.3,
+      "viscosity_tokens_as_reported": [
+        "5W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "SUZUKI_WAGON_R_STINGRAY",
+      "profile_key": "CAP-OIL-SUZUKI_WAGON_R_STINGRAY-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 65; WAGON R・STINGRAY; MH23S; K6A; 2008-09 to 2012-09",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "MH23S"
+      ],
+      "engine": "K6A",
+      "from_month": "2008-09",
+      "to_month": "2012-09",
+      "oil_only_l": 2.7,
+      "oil_and_filter_l": 2.9,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_4RUNNER_SURF",
+      "profile_key": "CAP-OIL-TOYOTA_4RUNNER_SURF-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 16; HILUX SURF; GRN215W; 1GRFE; 2005-08 to 2009-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GRN215W"
+      ],
+      "engine": "1GRFE",
+      "from_month": "2005-08",
+      "to_month": "2009-08",
+      "oil_only_l": 4.9,
+      "oil_and_filter_l": 5.2,
+      "viscosity_tokens_as_reported": [
+        "5W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_ALLION",
+      "profile_key": "CAP-OIL-TOYOTA_ALLION-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 9; ALLION; ZRT261; 3ZRFAE; 2016-06 to 2021-03",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZRT261"
+      ],
+      "engine": "3ZRFAE",
+      "from_month": "2016-06",
+      "to_month": "2021-03",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_ALPHARD",
+      "profile_key": "CAP-OIL-TOYOTA_ALPHARD-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 3; ALPHARD; ATH20W; 2AZFXE; 2011-11 to 2015-01",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ATH20W"
+      ],
+      "engine": "2AZFXE",
+      "from_month": "2011-11",
+      "to_month": "2015-01",
+      "oil_only_l": 4.1,
+      "oil_and_filter_l": 4.3,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_AQUA",
+      "profile_key": "CAP-OIL-TOYOTA_AQUA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 3; AQUA; NHP10; 1NZFXE; 2013-12 to 2017-06",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "NHP10"
+      ],
+      "engine": "1NZFXE",
+      "from_month": "2013-12",
+      "to_month": "2017-06",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.7,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_AURIS",
+      "profile_key": "CAP-OIL-TOYOTA_AURIS-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 11; AURIS; ZRE186H; 2ZRFAE; 2016-05 to 2018-03",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZRE186H"
+      ],
+      "engine": "2ZRFAE",
+      "from_month": "2016-05",
+      "to_month": "2018-03",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "CAP-OIL-TOYOTA_BELTA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 18; BELTA; KSP92; 1KRFE; 2005-11 to 2012-06",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "KSP92"
+      ],
+      "engine": "1KRFE",
+      "from_month": "2005-11",
+      "to_month": "2012-06",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.1,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "CAP-OIL-TOYOTA_COROLLA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 12; COROLLA; ZRE212; 2ZRFAE; 2020-10 to 2022-10",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZRE212"
+      ],
+      "engine": "2ZRFAE",
+      "from_month": "2020-10",
+      "to_month": "2022-10",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA_AXIO",
+      "profile_key": "CAP-OIL-TOYOTA_COROLLA_AXIO-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 12; COROLLA AXIO; NRE161; 2NRFKE; 2021-09 to 2022-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "NRE161"
+      ],
+      "engine": "2NRFKE",
+      "from_month": "2021-09",
+      "to_month": "2022-08",
+      "oil_only_l": 3.0,
+      "oil_and_filter_l": 3.3,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA_FIELDER",
+      "profile_key": "CAP-OIL-TOYOTA_COROLLA_FIELDER-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 13; COROLLA FIELDER; NRE161G; 2NRFKE; 2021-09 to 2022-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "NRE161G"
+      ],
+      "engine": "2NRFKE",
+      "from_month": "2021-09",
+      "to_month": "2022-08",
+      "oil_only_l": 3.0,
+      "oil_and_filter_l": 3.3,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_C_HR",
+      "profile_key": "CAP-OIL-TOYOTA_C_HR-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 14; C-HR; NGX10; 8NRFTS; 2020-08 to 2023-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "NGX10"
+      ],
+      "engine": "8NRFTS",
+      "from_month": "2020-08",
+      "to_month": "2023-08",
+      "oil_only_l": 3.7,
+      "oil_and_filter_l": 4.0,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_HARRIER",
+      "profile_key": "CAP-OIL-TOYOTA_HARRIER-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 16; HARRIER; MHU38W; 3MZFE; 2005-03 to 2013-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "MHU38W"
+      ],
+      "engine": "3MZFE",
+      "from_month": "2005-03",
+      "to_month": "2013-12",
+      "oil_only_l": 4.5,
+      "oil_and_filter_l": 4.7,
+      "viscosity_tokens_as_reported": [
+        "5W-20",
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_HIACE",
+      "profile_key": "CAP-OIL-TOYOTA_HIACE-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 16; HIACE; 223B; 1KDFTV; 2007-09 to 2010-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "223B"
+      ],
+      "engine": "1KDFTV",
+      "from_month": "2007-09",
+      "to_month": "2010-08",
+      "oil_only_l": 5.4,
+      "oil_and_filter_l": 5.6,
+      "viscosity_tokens_as_reported": [
+        "5W-30"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_PREMIO",
+      "profile_key": "CAP-OIL-TOYOTA_PREMIO-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 18; PREMIO; ZRT261; 3ZRFAE; 2016-06 to 2021-03",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZRT261"
+      ],
+      "engine": "3ZRFAE",
+      "from_month": "2016-06",
+      "to_month": "2021-03",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_PRIUS",
+      "profile_key": "CAP-OIL-TOYOTA_PRIUS-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 17; PRIUS; ZVW30; 2ZRFXE; 2009-05 to 2015-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZVW30"
+      ],
+      "engine": "2ZRFXE",
+      "from_month": "2009-05",
+      "to_month": "2015-12",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_PROBOX",
+      "profile_key": "CAP-OIL-TOYOTA_PROBOX-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 18; Probox; NSP160V; 1NRFE; 2018-12 to 2022-01",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "NSP160V"
+      ],
+      "engine": "1NRFE",
+      "from_month": "2018-12",
+      "to_month": "2022-01",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.4,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_RACTIS",
+      "profile_key": "CAP-OIL-TOYOTA_RACTIS-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 19; RACTIS; SCP100; 2SZFE; 2005-10 to 2010-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "SCP100"
+      ],
+      "engine": "2SZFE",
+      "from_month": "2005-10",
+      "to_month": "2010-11",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_RAIZE",
+      "profile_key": "CAP-OIL-TOYOTA_RAIZE-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 19; RAIZE; A210A; 1KRVET; 2021-11 to 2022-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "A210A"
+      ],
+      "engine": "1KRVET",
+      "from_month": "2021-11",
+      "to_month": "2022-11",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.1,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "CAP-OIL-TOYOTA_SIENTA-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 14; SIENTA; NCP175G; 1NZFE; 2021-06 to 2022-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "NCP175G"
+      ],
+      "engine": "1NZFE",
+      "from_month": "2021-06",
+      "to_month": "2022-08",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.7,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_SUCCEED",
+      "profile_key": "CAP-OIL-TOYOTA_SUCCEED-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 14; SUCCEED; NHP160V; 1NZFXE; 2018-12 to 2020-05",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "NHP160V"
+      ],
+      "engine": "1NZFXE",
+      "from_month": "2018-12",
+      "to_month": "2020-05",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.7,
+      "viscosity_tokens_as_reported": [
+        "0W-16"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    },
+    {
+      "model_id": "TOYOTA_VELLFIRE",
+      "profile_key": "CAP-OIL-TOYOTA_VELLFIRE-028",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 10; VELLFIRE; ATH20W; 2AZFXE; 2011-11 to 2015-01",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ATH20W"
+      ],
+      "engine": "2AZFXE",
+      "from_month": "2011-11",
+      "to_month": "2015-01",
+      "oil_only_l": 4.1,
+      "oil_and_filter_l": 4.3,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier estimates, not direct OEM authority. Confirm exact VIN/frame/engine and owner/service manual; viscosity tokens alone are not complete lubricant approval. Verify final level by prescribed procedure."
+    }
+  ]
+}
