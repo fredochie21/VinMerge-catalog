@@ -1,0 +1,218 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-007",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Small supplier application sample: exact named Isuzu configurations, not extrapolated to East African OEM models",
+  "production_eligible": false,
+  "notes": [
+    "Only specific factual application records; not wholesale catalogue reproduction. Commercial reuse and any release require assessment."
+  ],
+  "sources": {
+    "mann-hu7074x": {
+      "publisher": "MANN-FILTER",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu7074x_mann-filter.html",
+      "locator": "Vehicles / Applications; ISUZU named model tables"
+    },
+    "mann-wk11075z": {
+      "publisher": "MANN-FILTER",
+      "url": "https://www.mann-filter.com/sg-en/catalog/search-results/product.html/wk11075z_mann-filter.html",
+      "locator": "Vehicles / Applications; NLR (N35)"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "MEA-ISUZU_NLR-FILTER007",
+      "canonical_model_id_candidate": "ISUZU_NLR",
+      "market": "SUPPLIER_CATALOGUE_MEA",
+      "document_scope": "Supplier listing only; country/build applicability not independently confirmed",
+      "model": "NLR85L/AL",
+      "engine": "4JJ1-TC/TCS Euro4/5/6/EEV",
+      "source_ids": [
+        "mann-hu7074x"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2999,
+        "power_kw": 110,
+        "source_application_start_month": "2006-10",
+        "model_designations_as_reported": "NLR85L/AL",
+        "notes": "Supplier configuration, not OEM approval; no Kenya or Japan interchange implied."
+      }
+    },
+    {
+      "profile_key": "MEA-ISUZU_NMR-FILTER007",
+      "canonical_model_id_candidate": "ISUZU_NMR",
+      "market": "SUPPLIER_CATALOGUE_MEA",
+      "document_scope": "Supplier listing only; country/build applicability not independently confirmed",
+      "model": "NMR250",
+      "engine": "4JJ1-TC",
+      "source_ids": [
+        "mann-hu7074x"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2999,
+        "power_kw": 96,
+        "source_application_start_month": "2008-09",
+        "model_designations_as_reported": "NMR250",
+        "notes": "Supplier configuration, not OEM approval; no Kenya or Japan interchange implied."
+      }
+    },
+    {
+      "profile_key": "MEA-ISUZU_NPR-FILTER007",
+      "canonical_model_id_candidate": "ISUZU_NPR",
+      "market": "SUPPLIER_CATALOGUE_MEA",
+      "document_scope": "Supplier listing only; country/build applicability not independently confirmed",
+      "model": "NPR85 (N50SC2 + N62DC/SC)",
+      "engine": "4JJ1-TC Euro 4/5/EEV/6",
+      "source_ids": [
+        "mann-hu7074x"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2999,
+        "power_kw": 110,
+        "source_application_start_month": "2006-06",
+        "model_designations_as_reported": "NPR85 (N50SC2 + N62DC/SC)",
+        "notes": "Supplier configuration, not OEM approval; no Kenya or Japan interchange implied."
+      }
+    },
+    {
+      "profile_key": "MEA-ISUZU_FORWARD-FILTER007",
+      "canonical_model_id_candidate": "ISUZU_FORWARD",
+      "market": "SUPPLIER_CATALOGUE_MEA",
+      "document_scope": "Supplier listing only; country/build applicability not independently confirmed",
+      "model": "Forward (N55.150, N65.150, N75.150)",
+      "engine": "4JJ1-TC Euro 4/5/6/EEV",
+      "source_ids": [
+        "mann-hu7074x"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2999,
+        "power_kw": 110,
+        "source_application_start_month": "2006-06",
+        "model_designations_as_reported": "Forward (N55.150, N65.150, N75.150)",
+        "notes": "Supplier configuration, not OEM approval; no Kenya or Japan interchange implied."
+      }
+    }
+  ],
+  "fitments": [
+    {
+      "model_id": "ISUZU_NLR",
+      "profile_key": "MEA-ISUZU_NLR-FILTER007",
+      "frame_codes": [],
+      "source_model_designations_as_reported": "NLR85L/AL",
+      "engine": "4JJ1-TC/TCS Euro4/5/6/EEV",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 7074 x",
+      "oe_reference": null,
+      "from_month": "2006-10",
+      "to_month": null,
+      "quantity": null,
+      "source_id": "mann-hu7074x",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier-listed configuration only. Model designations are not verified frame prefixes. Open end is not indefinite compatibility. Do not apply to the Kenya NLR77E or NMR85H in batch 006; inspect exact VIN, build, emission standard and OE part before release."
+    },
+    {
+      "model_id": "ISUZU_NLR",
+      "profile_key": "MEA-ISUZU_NLR-FILTER007",
+      "frame_codes": [],
+      "source_model_designations_as_reported": "NLR85L/AL",
+      "engine": "4JJ1-TC/TCS Euro4/5/6/EEV",
+      "category": "Fuel filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "WK 11 075 z",
+      "oe_reference": null,
+      "from_month": "2006-10",
+      "to_month": null,
+      "quantity": null,
+      "source_id": "mann-wk11075z",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier-listed configuration only. Model designations are not verified frame prefixes. Open end is not indefinite compatibility. Do not apply to the Kenya NLR77E or NMR85H in batch 006; inspect exact VIN, build, emission standard and OE part before release."
+    },
+    {
+      "model_id": "ISUZU_NMR",
+      "profile_key": "MEA-ISUZU_NMR-FILTER007",
+      "frame_codes": [],
+      "source_model_designations_as_reported": "NMR250",
+      "engine": "4JJ1-TC",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 7074 x",
+      "oe_reference": null,
+      "from_month": "2008-09",
+      "to_month": null,
+      "quantity": null,
+      "source_id": "mann-hu7074x",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier-listed configuration only. Model designations are not verified frame prefixes. Open end is not indefinite compatibility. Do not apply to the Kenya NLR77E or NMR85H in batch 006; inspect exact VIN, build, emission standard and OE part before release."
+    },
+    {
+      "model_id": "ISUZU_NPR",
+      "profile_key": "MEA-ISUZU_NPR-FILTER007",
+      "frame_codes": [],
+      "source_model_designations_as_reported": "NPR85 (N50SC2 + N62DC/SC)",
+      "engine": "4JJ1-TC Euro 4/5/EEV/6",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 7074 x",
+      "oe_reference": null,
+      "from_month": "2006-06",
+      "to_month": null,
+      "quantity": null,
+      "source_id": "mann-hu7074x",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier-listed configuration only. Model designations are not verified frame prefixes. Open end is not indefinite compatibility. Do not apply to the Kenya NLR77E or NMR85H in batch 006; inspect exact VIN, build, emission standard and OE part before release."
+    },
+    {
+      "model_id": "ISUZU_FORWARD",
+      "profile_key": "MEA-ISUZU_FORWARD-FILTER007",
+      "frame_codes": [],
+      "source_model_designations_as_reported": "Forward (N55.150, N65.150, N75.150)",
+      "engine": "4JJ1-TC Euro 4/5/6/EEV",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 7074 x",
+      "oe_reference": null,
+      "from_month": "2006-06",
+      "to_month": null,
+      "quantity": null,
+      "source_id": "mann-hu7074x",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier-listed configuration only. Model designations are not verified frame prefixes. Open end is not indefinite compatibility. Do not apply to the Kenya NLR77E or NMR85H in batch 006; inspect exact VIN, build, emission standard and OE part before release."
+    }
+  ],
+  "images": []
+}
