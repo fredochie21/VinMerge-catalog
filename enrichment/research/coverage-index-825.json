@@ -72,6 +72,18 @@
     {
       "id": "MASTER-EVIDENCE-2026-12-06-015",
       "path": "enrichment/research/master-evidence-2026-12-06-015.json"
+    },
+    {
+      "id": "MASTER-EVIDENCE-2026-12-06-016",
+      "path": "enrichment/research/master-evidence-2026-12-06-016.json"
+    },
+    {
+      "id": "MASTER-EVIDENCE-2026-12-06-017",
+      "path": "enrichment/research/master-evidence-2026-12-06-017.json"
+    },
+    {
+      "id": "MASTER-EVIDENCE-2026-12-06-018",
+      "path": "enrichment/research/master-evidence-2026-12-06-018.json"
     }
   ],
   "method": "Exact one-to-one ID reconciliation between prior phase1 and phase2 records. Prior discovery matches are not verified. Evidence references actual review-only batches. Priority 1 is a rollout-oriented research assumption based on prior DDS focus; not measured fleet demand. Priority 2 includes all remaining makes; no exclusion.",
@@ -85,9 +97,9 @@
       "not_found": 2
     },
     "phase2_preexisting_research_slices_planned": 5775,
-    "models_with_source_documented_configuration": 606,
-    "models_with_alias_only_evidence": 16,
-    "models_with_any_new_evidence": 622,
+    "models_with_source_documented_configuration": 687,
+    "models_with_alias_only_evidence": 8,
+    "models_with_any_new_evidence": 695,
     "models_with_fitment_evidence": 61,
     "fitment_evidence_records": 83,
     "models_with_image_candidates": 402,
@@ -1411,12 +1423,18 @@
       "identifier_baseline_status": "CHASSIS_FIRST_WITH_ENGINE",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-HONDA_AIRWAVE-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -1429,12 +1447,18 @@
       "identifier_baseline_status": "CHASSIS_FIRST_WITH_ENGINE",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "MY-HONDA_CITY-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -1659,13 +1683,18 @@
           "key": "IMAGE-IDENTITY-HONDA_MOBILIO-013",
           "batch": "MASTER-EVIDENCE-2026-12-06-013",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-HONDA_MOBILIO-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -1979,16 +2008,21 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "AFRICA_EXPORT-HYUNDAI_CRETA-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-HYUNDAI_CRETA-013",
           "batch": "MASTER-EVIDENCE-2026-12-06-013",
           "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -2223,16 +2257,21 @@
       "prior_discovery_source_count": 2,
       "evidence_profiles": [
         {
+          "key": "EXPORT_UNSPECIFIED-HYUNDAI_MIGHTY-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-HYUNDAI_MIGHTY-013",
           "batch": "MASTER-EVIDENCE-2026-12-06-013",
           "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -2279,13 +2318,18 @@
           "key": "IMAGE-IDENTITY-HYUNDAI_PORTER-013",
           "batch": "MASTER-EVIDENCE-2026-12-06-013",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "KR-HYUNDAI_PORTER-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -2722,12 +2766,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "AU-ISUZU_N_SERIES-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -2970,12 +3020,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "KR-KIA_BONGO-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -3070,12 +3126,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "PH-KIA_K2500_K2700-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -3217,13 +3279,18 @@
           "key": "IMAGE-IDENTITY-KIA_SONET-013",
           "batch": "MASTER-EVIDENCE-2026-12-06-013",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-KIA_SONET-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -5540,13 +5607,18 @@
           "key": "IMAGE-IDENTITY-NISSAN_MAGNITE-014",
           "batch": "MASTER-EVIDENCE-2026-12-06-014",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "ZA-NISSAN_MAGNITE-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -5887,13 +5959,18 @@
           "key": "IMAGE-IDENTITY-NISSAN_TERRA-014",
           "batch": "MASTER-EVIDENCE-2026-12-06-014",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "PH-NISSAN_TERRA-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -6504,13 +6581,18 @@
           "key": "IMAGE-IDENTITY-SUZUKI_CIAZ-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN_MADE-SUZUKI_CIAZ-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -6546,13 +6628,18 @@
           "key": "IMAGE-IDENTITY-SUZUKI_ERTIGA-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN_MADE-SUZUKI_ERTIGA-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -6647,12 +6734,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN_MADE-SUZUKI_GRAND_VITARA_HYBRID-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -6747,12 +6840,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-SUZUKI_JIMNY_SIERRA-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -6987,12 +7086,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "matched_wikipedia",
       "prior_discovery_source_count": 1,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-SUZUKI_WAGON_R_STINGRAY-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -7005,12 +7110,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN_MADE-SUZUKI_XL6-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -7158,13 +7269,18 @@
           "key": "IMAGE-IDENTITY-TOYOTA_BELTA-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_BELTA-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -7428,13 +7544,18 @@
           "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "PH-TOYOTA_FORTUNER-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -7890,13 +8011,18 @@
           "key": "IMAGE-IDENTITY-TOYOTA_SUCCEED-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_SUCCEED-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8685,12 +8811,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-ASHOK_LEYLAND_BOSS-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8726,13 +8858,18 @@
           "key": "IMAGE-IDENTITY-ASHOK_LEYLAND_DOST-012",
           "batch": "MASTER-EVIDENCE-2026-12-06-012",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-ASHOK_LEYLAND_DOST-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8745,12 +8882,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-ASHOK_LEYLAND_ECOMET-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8781,12 +8924,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-ASHOK_LEYLAND_MITR-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8799,12 +8948,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched_wikipedia",
       "prior_discovery_source_count": 1,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-ASHOK_LEYLAND_OYSTER-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8817,12 +8972,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-ASHOK_LEYLAND_PARTNER-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8840,13 +9001,18 @@
           "key": "IMAGE-IDENTITY-ASHOK_LEYLAND_VIKING-012",
           "batch": "MASTER-EVIDENCE-2026-12-06-012",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-ASHOK_LEYLAND_VIKING-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8861,16 +9027,21 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "CN_SPEC-BAIC_BJ40-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-BAIC_BJ40-012",
           "batch": "MASTER-EVIDENCE-2026-12-06-012",
           "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8903,16 +9074,21 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "EXPORT_UNSPECIFIED-BAIC_BJ80-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-BAIC_BJ80-012",
           "batch": "MASTER-EVIDENCE-2026-12-06-012",
           "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -8961,12 +9137,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched_wikipedia",
       "prior_discovery_source_count": 1,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "EXPORT_UNSPECIFIED-BAIC_X35-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -9154,6 +9336,11 @@
       "prior_discovery_source_count": 1,
       "evidence_profiles": [
         {
+          "key": "CO-BYD_SONG_PLUS-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-BYD_SONG_PLUS-012",
           "batch": "MASTER-EVIDENCE-2026-12-06-012",
           "scope": "IMAGE_IDENTITY_ONLY"
@@ -9164,11 +9351,11 @@
           "scope": "MODEL_ALIAS_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 1,
       "fitment_evidence_count": 2,
       "image_candidate_count": 1,
-      "technical_status": "ALIAS_DOCUMENTED_ONLY",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -9212,16 +9399,21 @@
       "prior_discovery_source_count": 1,
       "evidence_profiles": [
         {
+          "key": "AMERICAS_EXPORT-BYD_YUAN_PLUS-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "SUPPLIER-BYD_YUAN_PLUS-011",
           "batch": "MASTER-EVIDENCE-2026-12-06-011",
           "scope": "MODEL_ALIAS_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 1,
       "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "ALIAS_DOCUMENTED_ONLY",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -9545,16 +9737,21 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "CN-CHANGAN_CS35_PLUS-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "SUPPLIER-CHANGAN_CS35_PLUS-011",
           "batch": "MASTER-EVIDENCE-2026-12-06-011",
           "scope": "MODEL_ALIAS_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 1,
       "fitment_evidence_count": 2,
       "image_candidate_count": 0,
-      "technical_status": "ALIAS_DOCUMENTED_ONLY",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -9569,16 +9766,21 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "MX-CHANGAN_CS55_PLUS-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "SUPPLIER-CHANGAN_CS55_PLUS-011",
           "batch": "MASTER-EVIDENCE-2026-12-06-011",
           "scope": "MODEL_ALIAS_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 1,
       "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "ALIAS_DOCUMENTED_ONLY",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -11076,12 +11278,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "NL-DAF_XG-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -12072,12 +12280,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-FORCE_MOTORS_TRAX-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -12791,12 +13005,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "CL-GAC_EMPOW-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -12809,12 +13029,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "PH-GAC_GN6-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -12827,12 +13053,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "MY-GAC_GS3-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -12881,12 +13113,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "AE-GAC_GS8-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -12941,12 +13179,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "EXPORT_UNSPECIFIED-GEELY_COOLRAY-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -12961,6 +13205,11 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "CN-GEELY_EMGRAND-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-GEELY_EMGRAND-013",
           "batch": "MASTER-EVIDENCE-2026-12-06-013",
           "scope": "IMAGE_IDENTITY_ONLY"
@@ -12971,11 +13220,11 @@
           "scope": "MODEL_ALIAS_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 1,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
-      "technical_status": "ALIAS_DOCUMENTED_ONLY",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -13360,12 +13609,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "AU-GWM_CANNON-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -13402,12 +13657,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "AE-GWM_WINGLE_5-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -13438,12 +13699,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "AE-GWM_WINGLE_7-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -13456,12 +13723,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "KW-HAVAL_DARGO-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -13484,13 +13757,18 @@
           "key": "SUPPLIER-HAVAL_H2-011",
           "batch": "MASTER-EVIDENCE-2026-12-06-011",
           "scope": "MODEL_ALIAS_ONLY"
+        },
+        {
+          "key": "ZA-HAVAL_H2-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 1,
       "fitment_evidence_count": 2,
       "image_candidate_count": 1,
-      "technical_status": "ALIAS_DOCUMENTED_ONLY",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -13513,13 +13791,18 @@
           "key": "SUPPLIER-HAVAL_H6-011",
           "batch": "MASTER-EVIDENCE-2026-12-06-011",
           "scope": "MODEL_ALIAS_ONLY"
+        },
+        {
+          "key": "ZA-HAVAL_H6-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 1,
       "fitment_evidence_count": 2,
       "image_candidate_count": 1,
-      "technical_status": "ALIAS_DOCUMENTED_ONLY",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -13561,12 +13844,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "AU-HAVAL_JOLION-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -14862,16 +15151,21 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "EXPORT_UNSPECIFIED-JETOUR_X70-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-JETOUR_X70-013",
           "batch": "MASTER-EVIDENCE-2026-12-06-013",
           "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -14886,6 +15180,11 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "EXPORT_UNSPECIFIED-JETOUR_X70_PLUS-OEM018",
+          "batch": "MASTER-EVIDENCE-2026-12-06-018",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-JETOUR_X70_PLUS-013",
           "batch": "MASTER-EVIDENCE-2026-12-06-013",
           "scope": "IMAGE_IDENTITY_ONLY"
@@ -14896,11 +15195,11 @@
           "scope": "MODEL_ALIAS_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 1,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
-      "technical_status": "ALIAS_DOCUMENTED_ONLY",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -15273,12 +15572,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched_wikipedia",
       "prior_discovery_source_count": 1,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-MAHINDRA_BOLERO-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -15333,12 +15638,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-MAHINDRA_JEETO-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -15446,12 +15757,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-MAHINDRA_SCORPIO_N-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -15553,12 +15870,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "EXPORT_UNSPECIFIED-MAN_LION'S_COACH-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -15869,12 +16192,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN_MADE-MARUTI_SUZUKI_VITARA_BREZZA-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -16575,12 +16904,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-MITSUBISHI_FUSO_FIGHTER-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -16593,12 +16928,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-MITSUBISHI_FUSO_ROSA-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -16611,12 +16952,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched_wikipedia",
       "prior_discovery_source_count": 1,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-MITSUBISHI_FUSO_SUPER_GREAT-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -17858,12 +18205,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched_wikipedia",
       "prior_discovery_source_count": 1,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "MY-PROTON_IRIZ-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -17923,13 +18276,18 @@
           "key": "IMAGE-IDENTITY-PROTON_X50-014",
           "batch": "MASTER-EVIDENCE-2026-12-06-014",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "MY-PROTON_X50-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -17947,13 +18305,18 @@
           "key": "IMAGE-IDENTITY-PROTON_X70-014",
           "batch": "MASTER-EVIDENCE-2026-12-06-014",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "MY-PROTON_X70-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -18417,16 +18780,21 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "EXPORT_UNSPECIFIED-RENAULT_TRUCKS_K-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-RENAULT_TRUCKS_K-014",
           "batch": "MASTER-EVIDENCE-2026-12-06-014",
           "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -18641,12 +19009,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "KE-SCANIA_G_SERIES-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -18731,12 +19105,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "UK-SCANIA_S_SERIES-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19101,13 +19481,18 @@
           "key": "IMAGE-IDENTITY-TATA_HARRIER-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-TATA_HARRIER-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19196,13 +19581,18 @@
           "key": "IMAGE-IDENTITY-TATA_NANO-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-TATA_NANO-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19220,13 +19610,18 @@
           "key": "IMAGE-IDENTITY-TATA_NEXON-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-TATA_NEXON-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19239,12 +19634,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-TATA_PRIMA-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19262,13 +19663,18 @@
           "key": "IMAGE-IDENTITY-TATA_PUNCH-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-TATA_PUNCH-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19310,12 +19716,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-TATA_SUMO-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19330,16 +19742,21 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "BO-TATA_SUPER_ACE-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
           "key": "IMAGE-IDENTITY-TATA_SUPER_ACE-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19375,13 +19792,18 @@
           "key": "IMAGE-IDENTITY-TATA_TIAGO-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-TATA_TIAGO-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19399,13 +19821,18 @@
           "key": "IMAGE-IDENTITY-TATA_TIGOR-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-TATA_TIGOR-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19418,12 +19845,18 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "IN-TATA_ULTRA-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19441,13 +19874,18 @@
           "key": "IMAGE-IDENTITY-TATA_WINGER-015",
           "batch": "MASTER-EVIDENCE-2026-12-06-015",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "IN-TATA_WINGER-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 0,
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 1,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19460,12 +19898,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "MEA-TATA_XENON-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19608,12 +20052,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "EXPORT_UNSPECIFIED-UD_TRUCKS_CRONER-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19650,12 +20100,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "EXPORT_UNSPECIFIED-UD_TRUCKS_KUZER-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
@@ -19668,12 +20124,18 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "SG-UD_TRUCKS_QUON-OEM017",
+          "batch": "MASTER-EVIDENCE-2026-12-06-017",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 0,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "RESEARCH_REQUIRED",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
