@@ -1,0 +1,631 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-006",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Named OEM configurations in Kenya, India, EU/Australia and export-specific brochure records; image rights candidates",
+  "production_eligible": false,
+  "notes": [
+    "OEM dimensional specifications are hints and requirements, not supplier part application evidence. Fitments deliberately empty.",
+    "Only source-documented facts are stored. Source photos not downloaded and no image rights approval implied."
+  ],
+  "sources": {
+    "isuzu-nlr77e": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/nlr77e/",
+      "locator": "NLR77E specifications table"
+    },
+    "isuzu-nmr85h": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/nmr85h/",
+      "locator": "NMR85H specifications table"
+    },
+    "isuzu-nqr81k": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/nqr81k/",
+      "locator": "NQR81K specifications table"
+    },
+    "isuzu-nps81h": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/nps81h/",
+      "locator": "NPS81H specifications table"
+    },
+    "isuzu-frr90n": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/frr90n/",
+      "locator": "FRR90N specifications table"
+    },
+    "isuzu-fvr90l": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/fvr90l/",
+      "locator": "FVR90L specifications table"
+    },
+    "isuzu-mux": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/mu-x-range/",
+      "locator": "mu-X LS-T row"
+    },
+    "isuzu-dmax": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/d-max-double-cab-range/",
+      "locator": "TFS 87 4X4 D/C M/T"
+    },
+    "maruti-engine": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/corporate/technology/engine",
+      "locator": "Named engine and vehicle application sections"
+    },
+    "maruti-alto": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/documents/Arena-Alto-K10-Brochure.pdf#page=5",
+      "locator": "Brochure technical specifications, PDF page 5; variant-specific"
+    },
+    "maruti-dzire": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+      "locator": "Brochure technical specifications, PDF page 5; variant-specific"
+    },
+    "maruti-ertiga": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/ertiga/document/ErtigaBrochure_6_Pgs_High_Res.pdf#page=5",
+      "locator": "Brochure technical specifications, PDF page 5; variant-specific"
+    },
+    "maruti-wagon_r": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/documents/Arena-Wagon-r-Brochure.pdf#page=5",
+      "locator": "Brochure technical specifications, PDF page 5; variant-specific"
+    },
+    "byd-atto3": {
+      "publisher": "BYD Australia",
+      "url": "https://www.byd.com/content/dam/byd-site/au/product/atto3/new-added%282024%29/24_atto3/20240603_2024%20ATTO%203%20brochure.pdf#page=2",
+      "locator": "2024 brochure, PDF page 2 standard range column"
+    },
+    "byd-dolphin": {
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/material/byd-site/eu/pdfs/dolphin/DOLPHIN%202025-0625-BPS-EN-V2.pdf#page=1",
+      "locator": "2025 technical specifications page 1, Comfort"
+    },
+    "byd-seal": {
+      "publisher": "BYD",
+      "url": "https://www.byd.com/material/byd-site/america-public/flyer/seal-flyer-en-20230626.pdf#page=2",
+      "locator": "2023 English export brochure PDF page 2, RWD; country unspecified"
+    },
+    "byd-tang": {
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/content/dam/byd-site/eu/product/tang/BYD%20TANG.pdf#page=3",
+      "locator": "European technical data PDF page 3, battery"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "KE-ISUZU_NLR-OEM006",
+      "canonical_model_id_candidate": "ISUZU_NLR",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "NLR77E",
+      "engine": "4JJ1 – TC",
+      "source_ids": [
+        "isuzu-nlr77e"
+      ],
+      "claims": {
+        "displacement_cc": 2999,
+        "transmission_as_reported": "MSB-5S",
+        "axle_layout": "4x2",
+        "gross_vehicle_weight_kg": 4100,
+        "oem_clutch_diameter_mm": 300,
+        "notes": "OEM dimensional specification; does not identify part number, spline, disc assembly, or exact build applicability. Conflicting power labels omitted."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "KE-ISUZU_NMR-OEM006",
+      "canonical_model_id_candidate": "ISUZU_NMR",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "NMR85H",
+      "engine": "4JJ1 – TC",
+      "source_ids": [
+        "isuzu-nmr85h"
+      ],
+      "claims": {
+        "displacement_cc": 2999,
+        "transmission_as_reported": "MYY-5M",
+        "axle_layout": "4x2",
+        "gross_vehicle_weight_kg": 5500,
+        "oem_clutch_diameter_mm": 300,
+        "notes": "OEM dimensional specification; does not identify part number, spline, disc assembly, or exact build applicability. Conflicting power labels omitted."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "KE-ISUZU_NQR-OEM006",
+      "canonical_model_id_candidate": "ISUZU_NQR",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "NQR81K",
+      "engine": "4HL1-TCS",
+      "source_ids": [
+        "isuzu-nqr81k"
+      ],
+      "claims": {
+        "displacement_cc": 4778,
+        "transmission_as_reported": "MYY-6S",
+        "axle_layout": "4x2",
+        "gross_vehicle_weight_kg": 8000,
+        "oem_clutch_diameter_mm": 325,
+        "notes": "OEM dimensional specification; does not identify part number, spline, disc assembly, or exact build applicability. Conflicting power labels omitted."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "KE-ISUZU_NPS-OEM006",
+      "canonical_model_id_candidate": "ISUZU_NPS",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "NPS81H",
+      "engine": "4HL1-TCS",
+      "source_ids": [
+        "isuzu-nps81h"
+      ],
+      "claims": {
+        "displacement_cc": 4778,
+        "transmission_as_reported": "MYY-5T",
+        "axle_layout": "4x4",
+        "gross_vehicle_weight_kg": 7500,
+        "oem_clutch_diameter_mm": 325,
+        "notes": "OEM dimensional specification; does not identify part number, spline, disc assembly, or exact build applicability. Conflicting power labels omitted."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "KE-ISUZU_FRR-OEM006",
+      "canonical_model_id_candidate": "ISUZU_FRR",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "FRR90N",
+      "engine": "4HK1-TCC",
+      "source_ids": [
+        "isuzu-frr90n"
+      ],
+      "claims": {
+        "displacement_cc": 5193,
+        "transmission_as_reported": "6 speed",
+        "axle_layout": "4x2",
+        "gross_vehicle_weight_kg": 11000,
+        "oem_clutch_diameter_mm": 355,
+        "notes": "OEM dimensional specification; does not identify part number, spline, disc assembly, or exact build applicability. Conflicting power labels omitted."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "KE-ISUZU_FVR-OEM006",
+      "canonical_model_id_candidate": "ISUZU_FVR",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "FVR90L",
+      "engine": "4HK1-TCS",
+      "source_ids": [
+        "isuzu-fvr90l"
+      ],
+      "claims": {
+        "displacement_cc": 5193,
+        "transmission_as_reported": "6 speed",
+        "axle_layout": "4x2",
+        "gross_vehicle_weight_kg": 15000,
+        "oem_clutch_diameter_mm": 355,
+        "notes": "OEM dimensional specification; does not identify part number, spline, disc assembly, or exact build applicability. Conflicting power labels omitted."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "KE-ISUZU_MU_X-OEM006",
+      "canonical_model_id_candidate": "ISUZU_MU_X",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "mu-X LS-T",
+      "engine": "4JJ3-TCX",
+      "source_ids": [
+        "isuzu-mux"
+      ],
+      "claims": {
+        "displacement_cc": 2999,
+        "transmission_as_reported": "6-speed automatic",
+        "axle_layout": "4x4",
+        "oem_tyre_size": "265/60 R18",
+        "oem_wheel_size": "18 x 7.5J",
+        "notes": "Tyre size only; verify load and speed ratings and exact build. Inconsistent power data omitted."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": "LS-T"
+    },
+    {
+      "profile_key": "KE-ISUZU_D_MAX-OEM006",
+      "canonical_model_id_candidate": "ISUZU_D_MAX",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "TFS 87 4X4 D/C M/T",
+      "engine": "RZ4E-MID",
+      "source_ids": [
+        "isuzu-dmax"
+      ],
+      "claims": {
+        "displacement_cc": 1898,
+        "transmission_as_reported": "6-speed manual",
+        "axle_layout": "4x4",
+        "gross_vehicle_weight_kg": 3000,
+        "oem_wheel_size": "17 x 7.0J-33",
+        "notes": "Wheel dimensions as reported; no interchange claim."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": "Double Cab manual"
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_BALENO-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_BALENO",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Baleno",
+      "engine": "12N",
+      "source_ids": [
+        "maruti-engine"
+      ],
+      "claims": {
+        "notes": "OEM page title reports 12N; do not expand to a different engine code without confirming brochure."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_CIAZ-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_CIAZ",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Ciaz",
+      "engine": "K15B",
+      "source_ids": [
+        "maruti-engine"
+      ],
+      "claims": {
+        "fuel": "petrol mild hybrid"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_GRAND_VITARA-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_GRAND_VITARA",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Grand Vitara",
+      "engine": "K15C",
+      "source_ids": [
+        "maruti-engine"
+      ],
+      "claims": {
+        "fuel": "petrol mild hybrid"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_JIMNY-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_JIMNY",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Jimny",
+      "engine": "K15B",
+      "source_ids": [
+        "maruti-engine"
+      ],
+      "claims": {
+        "fuel": "petrol",
+        "idle_start_stop": true
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_SWIFT-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_SWIFT",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Swift",
+      "engine": "Z12",
+      "source_ids": [
+        "maruti-engine"
+      ],
+      "claims": {
+        "fuel": "petrol",
+        "notes": "OEM engine family label Z12; exact suffix not inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_ALTO-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_ALTO",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Alto K10 petrol",
+      "engine": "K10C",
+      "source_ids": [
+        "maruti-alto"
+      ],
+      "claims": {
+        "displacement_cc": 998,
+        "transmission_as_reported": "5MT / AGS",
+        "oem_tyre_size": "145/80 R13",
+        "notes": "No exact chassis, model year, replacement SKU, load/speed index or interchange implied."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_DZIRE-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_DZIRE",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Dzire petrol",
+      "engine": "Z12E",
+      "source_ids": [
+        "maruti-dzire"
+      ],
+      "claims": {
+        "displacement_cc": 1197,
+        "transmission_as_reported": "5MT / 5AMT",
+        "oem_tyre_size": null,
+        "notes": "No exact chassis, model year, replacement SKU, load/speed index or interchange implied."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_ERTIGA-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_ERTIGA",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Ertiga petrol Smart Hybrid",
+      "engine": "K15C",
+      "source_ids": [
+        "maruti-ertiga"
+      ],
+      "claims": {
+        "displacement_cc": 1462,
+        "transmission_as_reported": "5MT / 6AT",
+        "oem_tyre_size": "185/65 R15",
+        "notes": "No exact chassis, model year, replacement SKU, load/speed index or interchange implied."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IN-MARUTI_SUZUKI_WAGON_R-OEM006",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_WAGON_R",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Wagon R 1.0L petrol LXi",
+      "engine": "K10C",
+      "source_ids": [
+        "maruti-wagon_r"
+      ],
+      "claims": {
+        "displacement_cc": 998,
+        "transmission_as_reported": "MT",
+        "oem_tyre_size": "155/80 R13",
+        "notes": "No exact chassis, model year, replacement SKU, load/speed index or interchange implied."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "AU-BYD_ATTO_3-OEM006",
+      "canonical_model_id_candidate": "BYD_ATTO_3",
+      "market": "AU",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "ATTO 3 Standard Range",
+      "engine": null,
+      "source_ids": [
+        "byd-atto3"
+      ],
+      "claims": {
+        "powertrain": "BEV",
+        "motor_type": "Permanent magnet synchronous",
+        "motor_power_kw": 150,
+        "battery_capacity_kwh": 49.92,
+        "drive": "FWD",
+        "oem_tyre_size": "235/50 R18",
+        "notes": "Exact motor code and battery assembly SKU absent; no interchange inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": "Standard Range"
+    },
+    {
+      "profile_key": "EU-BYD_DOLPHIN-OEM006",
+      "canonical_model_id_candidate": "BYD_DOLPHIN",
+      "market": "EU",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Dolphin Comfort",
+      "engine": null,
+      "source_ids": [
+        "byd-dolphin"
+      ],
+      "claims": {
+        "powertrain": "BEV",
+        "motor_type": "Permanent magnet synchronous",
+        "motor_power_kw": 150,
+        "battery_capacity_kwh": 60.4,
+        "drive": "FWD",
+        "notes": "Motor code not stated."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": "Comfort"
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-BYD_SEAL-OEM006",
+      "canonical_model_id_candidate": "BYD_SEAL",
+      "market": "EXPORT_UNSPECIFIED",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Seal RWD",
+      "engine": null,
+      "source_ids": [
+        "byd-seal"
+      ],
+      "claims": {
+        "powertrain": "BEV",
+        "motor_power_kw": 150,
+        "battery_capacity_kwh": 61.44,
+        "drive": "RWD",
+        "notes": "Export brochure market not assumed; motor code not stated."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": "RWD"
+    },
+    {
+      "profile_key": "EU-BYD_TANG-OEM006",
+      "canonical_model_id_candidate": "BYD_TANG",
+      "market": "EU",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Tang",
+      "engine": null,
+      "source_ids": [
+        "byd-tang"
+      ],
+      "claims": {
+        "powertrain": "BEV",
+        "battery_capacity_kwh": 86.4,
+        "battery_nominal_voltage_v": 640,
+        "notes": "Battery configuration only; motor code and trim not stated. No parts compatibility implied."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [],
+  "images": [
+    {
+      "model_id": "BYD_ATTO_3",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2024_BYD_Atto_3_4.jpg",
+      "creator": "Calreyn88",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "description": "Atto 3; photographed 2024 in UK; AU trim not established",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "scope": "MODEL_FAMILY_ONLY",
+      "notes": "Source metadata reviewed, image itself not visually matched to exact configuration. Check attribution, dimensions, visual identity, trademark and any share-alike obligations before release."
+    },
+    {
+      "model_id": "BYD_DOLPHIN",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2024-08_BYD_Dolphin.jpg",
+      "creator": "Wikisympathisant",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Dolphin photographed in Germany, August 2024; trim not established",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "scope": "MODEL_FAMILY_ONLY",
+      "notes": "Source metadata reviewed, image itself not visually matched to exact configuration. Check attribution, dimensions, visual identity, trademark and any share-alike obligations before release."
+    },
+    {
+      "model_id": "BYD_SEAL",
+      "source_page": "https://commons.wikimedia.org/wiki/File:BYD_Seal.jpg",
+      "creator": "Ganesh Mohan T",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "description": "Seal in India, June 2024; RWD trim not established",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "scope": "MODEL_FAMILY_ONLY",
+      "notes": "Source metadata reviewed, image itself not visually matched to exact configuration. Check attribution, dimensions, visual identity, trademark and any share-alike obligations before release."
+    }
+  ]
+}
