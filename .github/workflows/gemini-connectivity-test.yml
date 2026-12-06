@@ -1,0 +1,43 @@
+name: Gemini isolated connectivity
+on:
+  push:
+    branches: [test/gemini-connectivity-20261206]
+    paths: [.github/workflows/gemini-connectivity-test.yml]
+permissions: {}
+jobs:
+  connectivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Test secret and Google API without logging credentials
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        shell: python
+        run: |
+          import os, json, urllib.request, urllib.error
+          key = os.environ.get("GEMINI_API_KEY")
+          if not key:
+              raise SystemExit("FAIL: GEMINI_API_KEY secret is absent or inaccessible")
+          print("PASS: secret available")
+          base = "https://generativelanguage.googleapis.com/v1beta/"
+          headers = {"x-goog-api-key": key, "Content-Type": "application/json"}
+          def call(path, data=None):
+              req = urllib.request.Request(base + path, data=None if data is None else json.dumps(data).encode(), headers=headers)
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as exc:
+                  raise SystemExit("FAIL: Google API HTTP " + str(exc.code)) from None
+              except Exception:
+                  raise SystemExit("FAIL: Google API network or response error") from None
+          models = call("models")
+          print("PASS: authenticated model listing")
+          allowed = ("models/gemini-3.1-flash-lite", "models/gemini-2.5-flash-lite", "models/gemini-2.5-flash")
+          available = {m["name"] for m in models.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])}
+          model = next((m for m in allowed if m in available), None)
+          if not model:
+              raise SystemExit("FAIL: no allowlisted free-tier model found")
+          result = call(model + ":generateContent", {"contents":[{"parts":[{"text":"Reply with OK only."}]}],"generationConfig":{"maxOutputTokens":8}})
+          if not result.get("candidates"):
+              raise SystemExit("FAIL: no generation candidate")
+          print("PASS: Gemini generation accepted using " + model)
