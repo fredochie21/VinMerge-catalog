@@ -1,0 +1,894 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-017",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Direct OEM commercial and passenger-car configuration specifications",
+  "production_eligible": false,
+  "notes": [
+    "Market and source locator retained. No inferred codes, regional equivalence, exact build dates, or part interchange."
+  ],
+  "sources": {
+    "oem-mitsubishi_fuso_fighter": {
+      "publisher": "Mitsubishi Fuso",
+      "url": "https://www.mitsubishi-fuso.com/en/product/fighter/",
+      "locator": "Fighter product page, 6M60 engine"
+    },
+    "oem-mitsubishi_fuso_rosa": {
+      "publisher": "Mitsubishi Fuso",
+      "url": "https://www.mitsubishi-fuso.com/en/product/fuso-rosa/",
+      "locator": "Rosa product page, 4P10 engine"
+    },
+    "oem-mitsubishi_fuso_super_great": {
+      "publisher": "Mitsubishi Fuso",
+      "url": "https://assets.mitsubishi-fuso.com/fusoassets/2024/05/MY24_Super_Great_CARGO_Brochure_Web_D796045.pdf#page=34",
+      "locator": "MY24 cargo brochure engine specs"
+    },
+    "oem-ud_trucks_croner": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf#page=318",
+      "locator": "Croner owner manual engine specification"
+    },
+    "oem-ud_trucks_kuzer": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/sites/default/files/2025-06/01_Kuzer%20SKE155_FAOL.pdf#page=2",
+      "locator": "Kuzer SKE155 product specification"
+    },
+    "oem-ud_trucks_quon": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/singapore/trucks/quon/specs",
+      "locator": "Quon CGB specification section"
+    },
+    "oem-isuzu_n_series": {
+      "publisher": "Isuzu Australia",
+      "url": "https://www.isuzu.com.au/media/s55atuk0/iszs2036_next_gen_n_series_brochure_2024_web.pdf#page=9",
+      "locator": "N Series Australian brochure powertrain range"
+    },
+    "oem-hyundai_mighty": {
+      "publisher": "Hyundai",
+      "url": "https://trucknbus.hyundai.com/global/products/truck/mighty",
+      "locator": "Mighty global product page, maintenance / efficient section"
+    },
+    "oem-hyundai_porter": {
+      "publisher": "Hyundai",
+      "url": "https://www.hyundai.com/contents/repn-car/catalog_en/porter2-electric-catalog.pdf#page=5",
+      "locator": "Porter II catalogue, diesel engine description"
+    },
+    "oem-kia_k2500_k2700": {
+      "publisher": "Kia",
+      "url": "https://www.kia.com/content/dam/kwcms/ph/en/pdf/K2700-brochure.pdf#page=2",
+      "locator": "K2700 specification, not K2500"
+    },
+    "oem-kia_bongo": {
+      "publisher": "Kia",
+      "url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/en_brochure/en_catalog_bongo3-ev.pdf#page=8",
+      "locator": "2026-11 Bongo III catalogue 1-ton Ultra Long Standard Cab row"
+    },
+    "oem-man_lion's_coach": {
+      "publisher": "MAN",
+      "url": "https://www.man.eu/global/en/bus/coaches/the-man-lion_s-coach/technology-and-specifications/man-lion_s-coach-technical-data.html",
+      "locator": "Lion’s Coach technical data, D26 engine section"
+    },
+    "oem-scania_g_series": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/ke/en/home/products/trucks/g-series/g-series-specifications.html",
+      "locator": "Kenya website, Euro 6 Super 13-litre table"
+    },
+    "oem-scania_s_series": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/uk/en/home/products/trucks/s-series/s-series-specifications.html",
+      "locator": "S-series specifications 16-litre table"
+    },
+    "oem-daf_xg": {
+      "publisher": "DAF",
+      "url": "https://press.daf.com/api/feature/specsheet/download?container=76fc1d3a-432b-4ada-8d33-b6b40f45a5a5&filename=TSNLNL003F0329RAAA202217.pdf#page=1",
+      "locator": "2022-01-14 XG 450 FAN 6x2 low deck spec sheet"
+    },
+    "oem-renault_trucks_k": {
+      "publisher": "Renault Trucks",
+      "url": "https://www.renault-trucks.com/en/newsroom/press-releases/new-powertrain",
+      "locator": "2026 powertrain update for T, T High, C and K"
+    },
+    "oem-honda_city": {
+      "publisher": "Honda Malaysia",
+      "url": "https://www.honda.com.my/index.php/model/city/spec",
+      "locator": "City specification 1.5 E"
+    },
+    "oem-ashok_leyland_dost": {
+      "publisher": "Ashok Leyland",
+      "url": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-2/specification?variant=lightvehicles%2Fsmallcommercialvechicles%2Fdost-xl-2",
+      "locator": "DOST + XL engine specification"
+    },
+    "oem-tata_harrier": {
+      "publisher": "Tata Motors",
+      "url": "https://cars.tatamotors.com/content/dam/tml/pv/products/harrier/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=25",
+      "locator": "2025 brochure, powertrain description"
+    },
+    "oem-tata_nano": {
+      "publisher": "Tata Motors",
+      "url": "https://www.tatamotors.com/press-releases/the-tata-nano-arrives/",
+      "locator": "2009 launch release, original petrol engine"
+    },
+    "oem-tata_nexon": {
+      "publisher": "Tata Motors",
+      "url": "https://cars.tatamotors.com/content/dam/tml/pv/products/nexon/year-2025/ice/promoting-vc/brochures/jan-2025/main-brouchure.pdf#page=21",
+      "locator": "2025 brochure petrol specification"
+    },
+    "oem-tata_punch": {
+      "publisher": "Tata Motors",
+      "url": "https://www.tatamotors.com/wp-content/uploads/2023/11/press-04oct21-product-note.pdf#page=3",
+      "locator": "2021 launch technical specification"
+    },
+    "oem-tata_prima": {
+      "publisher": "Tata Motors",
+      "url": "https://tatatrucks.tatamotors.com/tatatrucks-campaign/pdf/Prima-3530.K-Leaflet.pdf#page=2",
+      "locator": "Prima 3530.K technical specs"
+    },
+    "oem-tata_sumo": {
+      "publisher": "Tata Motors",
+      "url": "https://testcv.tatamotors.com/assets/cv/files/investors/2023/12/20F-2005.pdf#page=28",
+      "locator": "2005 Form 20-F; vehicle specifications table"
+    },
+    "oem-tata_super_ace": {
+      "publisher": "Tata Motors",
+      "url": "https://bolivia.countrysites-uat.tatamotors.com/product/small-trucks/cargo/super-ace/",
+      "locator": "Bolivia site, Super Ace specs"
+    },
+    "oem-tata_tiago": {
+      "publisher": "Tata Motors",
+      "url": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2024/09/product-note-tiago-22jan20.pdf#page=2",
+      "locator": "2020 product note specs"
+    },
+    "oem-tata_tigor": {
+      "publisher": "Tata Motors",
+      "url": "https://www.tatamotors.com/wp-content/uploads/2024/09/product-note-tigor-22jan20.pdf#page=2",
+      "locator": "2020 product note specs"
+    },
+    "oem-tata_ultra": {
+      "publisher": "Tata Motors",
+      "url": "https://trucks.tatamotors.com/assets/trucks/files/2026-01/tata-ultra-t19.pdf?VersionId=tsmzbSyqjSMPDtCByQ5.qcsvpTWOy5Vr#page=1",
+      "locator": "Ultra T.19 January 2026 product sheet"
+    },
+    "oem-tata_winger": {
+      "publisher": "Tata Motors",
+      "url": "https://busesandvans.tatamotors.com/assets/buses/files/2025-10/Winger%20Ambulance%20-%20Brochure%20Low-res_6.pdf?VersionId=PEOBnl6Z8bKLrxhdbIs0iC1Ej70.Qe_8#page=1",
+      "locator": "Winger Ambulance technical specifications"
+    },
+    "oem-tata_xenon": {
+      "publisher": "Tata Motors",
+      "url": "https://me.tatamotors.com/sites/middleeast/files/product/brochure/Xenon%20SingleSC44.pdf#page=2",
+      "locator": "Xenon single cab 4x4 specification"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "JP-MITSUBISHI_FUSO_FIGHTER-OEM017",
+      "canonical_model_id_candidate": "MITSUBISHI_FUSO_FIGHTER",
+      "market": "JP",
+      "model": "Fighter",
+      "engine": "6M60",
+      "source_ids": [
+        "oem-mitsubishi_fuso_fighter"
+      ],
+      "document_scope": "Fighter product page, 6M60 engine",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "cylinders": 6,
+        "gvw_range_t": [
+          8,
+          20
+        ]
+      }
+    },
+    {
+      "profile_key": "JP-MITSUBISHI_FUSO_ROSA-OEM017",
+      "canonical_model_id_candidate": "MITSUBISHI_FUSO_ROSA",
+      "market": "JP",
+      "model": "Rosa",
+      "engine": "4P10",
+      "source_ids": [
+        "oem-mitsubishi_fuso_rosa"
+      ],
+      "document_scope": "Rosa product page, 4P10 engine",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "emissions_technology": "BlueTec"
+      }
+    },
+    {
+      "profile_key": "JP-MITSUBISHI_FUSO_SUPER_GREAT-OEM017",
+      "canonical_model_id_candidate": "MITSUBISHI_FUSO_SUPER_GREAT",
+      "market": "JP",
+      "model": "Super Great",
+      "engine": "6R30(T1)",
+      "source_ids": [
+        "oem-mitsubishi_fuso_super_great"
+      ],
+      "document_scope": "MY24 cargo brochure engine specs",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "engine_description": "turbo diesel with intercooler"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-UD_TRUCKS_CRONER-OEM017",
+      "canonical_model_id_candidate": "UD_TRUCKS_CRONER",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "Croner",
+      "engine": "GH5E",
+      "source_ids": [
+        "oem-ud_trucks_croner"
+      ],
+      "document_scope": "Croner owner manual engine specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "notes": "Engine family only, exact application VIN pending."
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-UD_TRUCKS_KUZER-OEM017",
+      "canonical_model_id_candidate": "UD_TRUCKS_KUZER",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "Kuzer SKE155",
+      "engine": "4HK1-TC",
+      "source_ids": [
+        "oem-ud_trucks_kuzer"
+      ],
+      "document_scope": "Kuzer SKE155 product specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 5193,
+        "cylinders": 4,
+        "power_ps": 155,
+        "torque_nm": 419,
+        "transmission": "MYY6S 6MT OD",
+        "emissions": "Euro 4"
+      }
+    },
+    {
+      "profile_key": "SG-UD_TRUCKS_QUON-OEM017",
+      "canonical_model_id_candidate": "UD_TRUCKS_QUON",
+      "market": "SG",
+      "model": "Quon CGB",
+      "engine": "GH11",
+      "source_ids": [
+        "oem-ud_trucks_quon"
+      ],
+      "document_scope": "Quon CGB specification section",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "axle_config": "8x4",
+        "power_ps_range": [
+          360,
+          420
+        ],
+        "gvw_t_range": [
+          21,
+          35
+        ],
+        "transmission_options": [
+          "ESCOT-VI",
+          "7MT",
+          "12MT"
+        ]
+      }
+    },
+    {
+      "profile_key": "AU-ISUZU_N_SERIES-OEM017",
+      "canonical_model_id_candidate": "ISUZU_N_SERIES",
+      "market": "AU",
+      "model": "N Series",
+      "engine": "common rail intercooled turbo diesel",
+      "source_ids": [
+        "oem-isuzu_n_series"
+      ],
+      "document_scope": "N Series Australian brochure powertrain range",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_kw_range": [
+          110,
+          140
+        ],
+        "torque_nm_range": [
+          375,
+          513
+        ],
+        "notes": "Range of three powertrain options, not individual pairing or interchangeable engines."
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-HYUNDAI_MIGHTY-OEM017",
+      "canonical_model_id_candidate": "HYUNDAI_MIGHTY",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "Mighty 170 PS",
+      "engine": "D4GA17",
+      "source_ids": [
+        "oem-hyundai_mighty"
+      ],
+      "document_scope": "Mighty global product page, maintenance / efficient section",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_ps": 170,
+        "cylinders": 4,
+        "transmission": "6MT",
+        "drive": "RWD"
+      }
+    },
+    {
+      "profile_key": "KR-HYUNDAI_PORTER-OEM017",
+      "canonical_model_id_candidate": "HYUNDAI_PORTER",
+      "market": "KR",
+      "model": "Porter II",
+      "engine": "2.5 CRDi",
+      "source_ids": [
+        "oem-hyundai_porter"
+      ],
+      "document_scope": "Porter II catalogue, diesel engine description",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.5,
+        "emissions": "Euro 6"
+      }
+    },
+    {
+      "profile_key": "PH-KIA_K2500_K2700-OEM017",
+      "canonical_model_id_candidate": "KIA_K2500_K2700",
+      "market": "PH",
+      "model": "K2700",
+      "engine": "4-cylinder OHV",
+      "source_ids": [
+        "oem-kia_k2500_k2700"
+      ],
+      "document_scope": "K2700 specification, not K2500",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2665,
+        "cylinders": 4,
+        "power_ps": 80,
+        "transmission": "5MT",
+        "drive_options": [
+          "2WD",
+          "4WD"
+        ]
+      }
+    },
+    {
+      "profile_key": "KR-KIA_BONGO-OEM017",
+      "canonical_model_id_candidate": "KIA_BONGO",
+      "market": "KR",
+      "model": "Bongo III 1-ton Ultra Long 2WD",
+      "engine": "SmartStream LPG 2.5 Turbo",
+      "source_ids": [
+        "oem-kia_bongo"
+      ],
+      "document_scope": "2026-11 Bongo III catalogue 1-ton Ultra Long Standard Cab row",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2469,
+        "fuel": "LPG",
+        "transmission_options": [
+          "AT",
+          "MT"
+        ],
+        "power_ps_by_transmission": {
+          "AT": 159,
+          "MT": 138
+        }
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-MAN_LION'S_COACH-OEM017",
+      "canonical_model_id_candidate": "MAN_LION'S_COACH",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "Lion’s Coach",
+      "engine": "D26",
+      "source_ids": [
+        "oem-man_lion's_coach"
+      ],
+      "document_scope": "Lion’s Coach technical data, D26 engine section",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 12.4,
+        "cylinders": 6,
+        "fuel": "diesel",
+        "power_hp_range": [
+          440,
+          520
+        ]
+      }
+    },
+    {
+      "profile_key": "KE-SCANIA_G_SERIES-OEM017",
+      "canonical_model_id_candidate": "SCANIA_G_SERIES",
+      "market": "KE",
+      "model": "G-series Super 13-litre 420 hp",
+      "engine": "Super 13-litre",
+      "source_ids": [
+        "oem-scania_g_series"
+      ],
+      "document_scope": "Kenya website, Euro 6 Super 13-litre table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 13,
+        "cylinders": 6,
+        "power_hp": 420,
+        "torque_nm": 2300,
+        "fuel_as_reported": "diesel/HVO",
+        "emissions": "Euro 6 Twin SCR"
+      }
+    },
+    {
+      "profile_key": "UK-SCANIA_S_SERIES-OEM017",
+      "canonical_model_id_candidate": "SCANIA_S_SERIES",
+      "market": "UK",
+      "model": "S-series 770 hp",
+      "engine": "DC16 123",
+      "source_ids": [
+        "oem-scania_s_series"
+      ],
+      "document_scope": "S-series specifications 16-litre table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 16,
+        "power_hp": 770,
+        "torque_nm": 3700,
+        "fuel_as_reported": "diesel/HVO",
+        "emissions": "SCR"
+      }
+    },
+    {
+      "profile_key": "NL-DAF_XG-OEM017",
+      "canonical_model_id_candidate": "DAF_XG",
+      "market": "NL",
+      "model": "New Generation XG 450 FAN 6X2",
+      "engine": "MX-11",
+      "source_ids": [
+        "oem-daf_xg"
+      ],
+      "document_scope": "2022-01-14 XG 450 FAN 6x2 low deck spec sheet",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_kw": 330,
+        "axle_config": "6x2",
+        "gvm_kg": 26499
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-RENAULT_TRUCKS_K-OEM017",
+      "canonical_model_id_candidate": "RENAULT_TRUCKS_K",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "K range",
+      "engine": "DE13 R",
+      "source_ids": [
+        "oem-renault_trucks_k"
+      ],
+      "document_scope": "2026 powertrain update for T, T High, C and K",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "transmission": "Optidriver, new generation"
+      }
+    },
+    {
+      "profile_key": "MY-HONDA_CITY-OEM017",
+      "canonical_model_id_candidate": "HONDA_CITY",
+      "market": "MY",
+      "model": "City 1.5 E",
+      "engine": "1.5L",
+      "source_ids": [
+        "oem-honda_city"
+      ],
+      "document_scope": "City specification 1.5 E",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "transmission": "CVT"
+      }
+    },
+    {
+      "profile_key": "IN-ASHOK_LEYLAND_DOST-OEM017",
+      "canonical_model_id_candidate": "ASHOK_LEYLAND_DOST",
+      "market": "IN",
+      "model": "DOST + XL",
+      "engine": "1.5L diesel",
+      "source_ids": [
+        "oem-ashok_leyland_dost"
+      ],
+      "document_scope": "DOST + XL engine specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "cylinders": 3,
+        "fuel": "diesel",
+        "engine_description": "turbocharged and intercooled"
+      }
+    },
+    {
+      "profile_key": "IN-TATA_HARRIER-OEM017",
+      "canonical_model_id_candidate": "TATA_HARRIER",
+      "market": "IN",
+      "model": "Harrier 2025 diesel",
+      "engine": "Kryotec",
+      "source_ids": [
+        "oem-tata_harrier"
+      ],
+      "document_scope": "2025 brochure, powertrain description",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0,
+        "power_ps": 170,
+        "transmission_options": [
+          "6MT",
+          "6AT"
+        ],
+        "emissions": "BS6 phase 2"
+      }
+    },
+    {
+      "profile_key": "IN-TATA_NANO-OEM017",
+      "canonical_model_id_candidate": "TATA_NANO",
+      "market": "IN",
+      "model": "Nano original launch",
+      "engine": "624 cc MPFI petrol",
+      "source_ids": [
+        "oem-tata_nano"
+      ],
+      "document_scope": "2009 launch release, original petrol engine",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 624,
+        "cylinders": 2,
+        "transmission": "4MT",
+        "emissions": "BS III"
+      }
+    },
+    {
+      "profile_key": "IN-TATA_NEXON-OEM017",
+      "canonical_model_id_candidate": "TATA_NEXON",
+      "market": "IN",
+      "model": "Nexon 2025 petrol",
+      "engine": "1.2 turbo Revotron",
+      "source_ids": [
+        "oem-tata_nexon"
+      ],
+      "document_scope": "2025 brochure petrol specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "fuel": "petrol",
+        "tyre_size_candidates": [
+          "195/60 R16",
+          "215/60 R16"
+        ]
+      }
+    },
+    {
+      "profile_key": "IN-TATA_PUNCH-OEM017",
+      "canonical_model_id_candidate": "TATA_PUNCH",
+      "market": "IN",
+      "model": "Punch 2021 petrol",
+      "engine": "1.2 Revotron NA",
+      "source_ids": [
+        "oem-tata_punch"
+      ],
+      "document_scope": "2021 launch technical specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "power_kw": 63,
+        "torque_nm": 113,
+        "transmission_options": [
+          "5AMT",
+          "5MT"
+        ],
+        "emissions": "BS6"
+      }
+    },
+    {
+      "profile_key": "IN-TATA_PRIMA-OEM017",
+      "canonical_model_id_candidate": "TATA_PRIMA",
+      "market": "IN",
+      "model": "Prima 3530.K",
+      "engine": "Cummins ISBe 6.7",
+      "source_ids": [
+        "oem-tata_prima"
+      ],
+      "document_scope": "Prima 3530.K technical specs",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 6.7,
+        "power_kw": 225,
+        "torque_nm": 1100,
+        "transmission": "ZF1115 TD 9-speed with crawler",
+        "emissions": "BS6"
+      }
+    },
+    {
+      "profile_key": "IN-TATA_SUMO-OEM017",
+      "canonical_model_id_candidate": "TATA_SUMO",
+      "market": "IN",
+      "model": "Tata Sumo SE+",
+      "engine": "483 DL",
+      "source_ids": [
+        "oem-tata_sumo"
+      ],
+      "document_scope": "2005 Form 20-F; vehicle specifications table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1948,
+        "cylinders": 4,
+        "power_hp": 68,
+        "transmission": "G-76 5-speed",
+        "seats": 10,
+        "fuel": "diesel"
+      }
+    },
+    {
+      "profile_key": "BO-TATA_SUPER_ACE-OEM017",
+      "canonical_model_id_candidate": "TATA_SUPER_ACE",
+      "market": "BO",
+      "model": "Super Ace",
+      "engine": "475 SI MPFI",
+      "source_ids": [
+        "oem-tata_super_ace"
+      ],
+      "document_scope": "Bolivia site, Super Ace specs",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1396
+      }
+    },
+    {
+      "profile_key": "IN-TATA_TIAGO-OEM017",
+      "canonical_model_id_candidate": "TATA_TIAGO",
+      "market": "IN",
+      "model": "Tiago MT/AMT",
+      "engine": "1.2 Revotron",
+      "source_ids": [
+        "oem-tata_tiago"
+      ],
+      "document_scope": "2020 product note specs",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.2,
+        "cylinders": 3,
+        "transmission_options": [
+          "MT",
+          "AMT"
+        ],
+        "emissions": "BS6"
+      }
+    },
+    {
+      "profile_key": "IN-TATA_TIGOR-OEM017",
+      "canonical_model_id_candidate": "TATA_TIGOR",
+      "market": "IN",
+      "model": "Tigor MT/AMT",
+      "engine": "1.2 Revotron",
+      "source_ids": [
+        "oem-tata_tigor"
+      ],
+      "document_scope": "2020 product note specs",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.2,
+        "cylinders": 3,
+        "transmission_options": [
+          "MT",
+          "AMT"
+        ],
+        "emissions": "BS6"
+      }
+    },
+    {
+      "profile_key": "IN-TATA_ULTRA-OEM017",
+      "canonical_model_id_candidate": "TATA_ULTRA",
+      "market": "IN",
+      "model": "Ultra T.19",
+      "engine": "3.6L engine",
+      "source_ids": [
+        "oem-tata_ultra"
+      ],
+      "document_scope": "Ultra T.19 January 2026 product sheet",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 3.6,
+        "power_hp": 168,
+        "torque_nm": 600,
+        "gvw_kg": 18500,
+        "transmission": "GBS 550 MK II 6-speed",
+        "tyre_size_candidates": [
+          "295/90 R20"
+        ]
+      }
+    },
+    {
+      "profile_key": "IN-TATA_WINGER-OEM017",
+      "canonical_model_id_candidate": "TATA_WINGER",
+      "market": "IN",
+      "model": "Winger Ambulance 3200",
+      "engine": "TATA DICOR 2.2",
+      "source_ids": [
+        "oem-tata_winger"
+      ],
+      "document_scope": "Winger Ambulance technical specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.2,
+        "fuel": "diesel",
+        "transmission": "TA-70 5MT",
+        "emissions": "BS6 RDE"
+      }
+    },
+    {
+      "profile_key": "MEA-TATA_XENON-OEM017",
+      "canonical_model_id_candidate": "TATA_XENON",
+      "market": "MEA",
+      "model": "Xenon X2 extended single cab chassis",
+      "engine": "2.2L E-IV",
+      "source_ids": [
+        "oem-tata_xenon"
+      ],
+      "document_scope": "Xenon single cab 4x4 specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.2,
+        "drive": "4WD",
+        "emissions_as_reported": "E-IV",
+        "vehicle_category": "N1"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
