@@ -40,7 +40,7 @@ def main():
         require(rec["make"] == phase1_by_id[ident]["make"], f"Make mismatch: {ident}")
         require(rec["identifier_baseline_status"] == phase1_by_id[ident]["identifier_enrichment_status"], f"Identifier status mismatch: {ident}")
         require(rec["release_status"] == "NOT_APPROVED", "Research queue cannot approve production")
-    details = {i: {"profiles": [], "fitments": 0, "images": 0} for i in ids}
+    details = {i: {"profiles": [], "fitments": 0, "images": 0, "maintenance": 0} for i in ids}
     batches = []
     seen_batches = set()
     seen_profiles = set()
@@ -63,13 +63,17 @@ def main():
             seen_profiles.add(key)
             local_profiles[key] = ident
             details[ident]["profiles"].append({"key": key, "batch": bid, "scope": scope})
-        for field in ("fitments", "images"):
-            for item in batch[field]:
+        for field in ("fitments", "images", "maintenance"):
+            for item in batch.get(field, []):
                 ident = item.get("model_id") or local_profiles.get(item.get("profile_key"))
                 require(ident in local_profiles.values(), f"Unlinked {field} record in {bid}")
+                if item.get("profile_key"):
+                    require(local_profiles.get(item["profile_key"]) == ident, f"Incorrect profile link in {bid}")
+                if field == "maintenance":
+                    require(item.get("profile_key") and item.get("category") and item.get("source_locator"), f"Missing maintenance scope in {bid}")
                 require(item["status"] == "PENDING_REVIEW" and item["production_eligible"] is False, f"Non-review {field} record in {bid}")
-                if field == "fitments":
-                    require(item["source_id"] in batch["sources"], f"Missing application evidence in {bid}")
+                if field in ("fitments", "maintenance"):
+                    require(item["source_id"] in batch["sources"], f"Missing application/maintenance evidence in {bid}")
                 else:
                     require(item.get("source_page") and item.get("creator") and item.get("license"), f"Missing image provenance in {bid}")
                 details[ident][field] += 1
@@ -79,9 +83,11 @@ def main():
         alias = sum(p["scope"] == "MODEL_ALIAS_ONLY" for p in detail["profiles"])
         fit = detail["fitments"]
         image = detail["images"]
+        maintenance = detail["maintenance"]
         expected = {"evidence_profiles": sorted(detail["profiles"], key=lambda p: p["key"]),
                     "documented_configuration_count": conf, "alias_only_count": alias,
-                    "fitment_evidence_count": fit, "image_candidate_count": image,
+                    "fitment_evidence_count": fit, "image_candidate_count": image, "maintenance_evidence_count": maintenance,
+                    "maintenance_status": "EVIDENCE_PENDING_REVIEW" if maintenance else "RESEARCH_REQUIRED",
                     "technical_status": "SOURCE_DOCUMENTED_PARTIAL" if conf else "ALIAS_DOCUMENTED_ONLY" if alias else "RESEARCH_REQUIRED",
                     "fitment_status": "EVIDENCE_PENDING_REVIEW" if fit else "RESEARCH_REQUIRED",
                     "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW" if image else "RESEARCH_REQUIRED"}
@@ -104,6 +110,8 @@ def main():
         "fitment_evidence_records": sum(r["fitment_evidence_count"] for r in records),
         "models_with_image_candidates": sum(r["image_candidate_count"] > 0 for r in records),
         "image_candidates": sum(r["image_candidate_count"] for r in records),
+        "models_with_maintenance_evidence": sum(r["maintenance_evidence_count"] > 0 for r in records),
+        "maintenance_evidence_records": sum(r["maintenance_evidence_count"] for r in records),
         "release_approved_models": 0, "priority_counts": dict(Counter(str(r["priority"]) for r in records)),
     }
     if args.write:
