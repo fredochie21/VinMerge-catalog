@@ -1,0 +1,992 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-022",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Regional OEM brochures, manuals and explicit supplier configuration tables",
+  "production_eligible": false,
+  "notes": [
+    "Market-specific configurations only; no inference of a universal engine or fitment. Archived OEM brochure provenance and supplier applications require independent review."
+  ],
+  "sources": {
+    "oem-geely_atlas": {
+      "publisher": "Geely Russia",
+      "url": "https://www.geely-motors.com/%D0%91%D1%80%D0%BE%D1%88%D1%8E%D1%80%D0%B0%20GeelyAtlas%204WD_14085579019240667596_8430156216892138951.pdf#page=14",
+      "locator": "Atlas brochure powertrain row"
+    },
+    "oem-geely_azkarra": {
+      "publisher": "Geely Qatar",
+      "url": "https://buy.geely.com.qa/media/catalog/product/file/AZKARRA-Broc_ENG.pdf#page=1",
+      "locator": "Azkarra 4WD specifications"
+    },
+    "oem-geely_geometry_c": {
+      "publisher": "Geely Lebanon",
+      "url": "https://geelylb.com/vehicles/geometry-c/",
+      "locator": "Geometry C technical specifications"
+    },
+    "oem-geely_gx3_pro": {
+      "publisher": "Geely Saudi Arabia",
+      "url": "https://www.geelyksa.com/wp-content/uploads/2025/02/GX3Pro-Brochure-ENG-2024-Final_2.pdf#page=14",
+      "locator": "2024 brochure, powertrain specifications"
+    },
+    "oem-geely_okavango": {
+      "publisher": "Geely brochure",
+      "url": "https://geely.e-motionagency.net/en/file/348/5f5a5ae4/okavango%2Bscreen%2Bbrochure.pdf#page=2",
+      "locator": "Specifications, engine capacity"
+    },
+    "oem-hongqi_h9": {
+      "publisher": "Hongqi",
+      "url": "https://www.hongqi-auto.com/pages/cartype/cartype_h9.html",
+      "locator": "H9 2.0T Luxury grade"
+    },
+    "oem-hongqi_hs5": {
+      "publisher": "Hongqi",
+      "url": "https://www.hongqi-auto.com/pages/cartype/cartype_hs5_new.html",
+      "locator": "Engine displacement specifications"
+    },
+    "oem-hongqi_hs7": {
+      "publisher": "Hongqi Oman",
+      "url": "https://hongqi-oman.com/uploads/1750769124_HS7_EN.pdf#page=1",
+      "locator": "2025 HS7 technical table"
+    },
+    "oem-force_motors_urbania": {
+      "publisher": "Force Urbania",
+      "url": "https://forceurbania.co.in/wp-content/themes/force-urbania-v2/UB.pdf#page=8",
+      "locator": "Powertrain and variants"
+    },
+    "oem-force_motors_traveller": {
+      "publisher": "Force Motors UAE",
+      "url": "https://forcemotors-uae.com/downloadpdf/12102016044716_traveller_delivery_van_white.pdf#page=2",
+      "locator": "Engine specification table"
+    },
+    "oem-changan_hunter": {
+      "publisher": "Changan Kenya",
+      "url": "https://www.changan.co.ke/vehicles/brand/hunter-4wd/",
+      "locator": "Hunter 4WD product highlights"
+    },
+    "oem-changan_cs95": {
+      "publisher": "Changan Philippines brochure (archive)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2021/11/Changan-CS95-2020-PH.pdf#page=2",
+      "locator": "2020 CS95 brochure engine table"
+    },
+    "oem-tata_ace": {
+      "publisher": "Tata Motors",
+      "url": "https://smalltruckstest.tatamotors.com/assets/smalltrucks/files/2025-01/Ace%20Diesel%20NA%20Final.pdf?VersionId=FiPKj.BWlzM5mbVjEDf3fHHKJfoDhUqu#page=2",
+      "locator": "Ace Diesel NA specification table"
+    },
+    "oem-haval_h9": {
+      "publisher": "Haval UAE",
+      "url": "https://www.haval-uae.com/Static/pdf/H9.pdf#page=2",
+      "locator": "2023 H9 Super Dignity engine specification"
+    },
+    "oem-renault_duster": {
+      "publisher": "Renault South Africa",
+      "url": "https://cms.renault.co.za/sites/default/files/2026-02/Renault-Duster-eBrochure_SA_2025.pdf#page=6",
+      "locator": "2025 brochure powertrain description"
+    },
+    "oem-renault_sandero": {
+      "publisher": "GUD Filters",
+      "url": "https://www.gud.co.za/wp-content/uploads/pdftemp/Part_INTANK_e9b73bccd1762555582b513ff9d02492.pdf#page=57",
+      "locator": "Supplier application table, Renault Sandero II 2014 onward"
+    },
+    "oem-jetour_dashing": {
+      "publisher": "Jetour",
+      "url": "https://cms.jetourglobal.com/dashing/specificationdashingen/",
+      "locator": "Dashing specification, Travel version"
+    },
+    "oem-jetour_x90": {
+      "publisher": "Jetour Saudi Arabia brochure (archive)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/08/Jetour-X90-2024-SA.pdf#page=12",
+      "locator": "2024 X90 powertrain table"
+    },
+    "oem-neta_v": {
+      "publisher": "NETA",
+      "url": "https://netaauto.co/resource/upload/User%27s%20Manual%20of%20NETA%20V.pdf#page=101",
+      "locator": "User manual, drive motor parameters"
+    },
+    "oem-neta_aya": {
+      "publisher": "NETA brochure (Singapore archive)",
+      "url": "https://i.i-sgcm.com/new_cars/cars/21958/brochures/brochure_20241223111700.pdf#page=2",
+      "locator": "NETA AYA configuration, motor power"
+    },
+    "oem-dfsk_glory_560": {
+      "publisher": "DFSK brochure (Indonesia archive)",
+      "url": "https://imgcdn.oto.com/brochures/111/2053/dfsk-glory-560-487291.pdf#page=1",
+      "locator": "B-type specifications"
+    },
+    "oem-gac_gs4": {
+      "publisher": "GAC Motor specification sheet (dealer-hosted)",
+      "url": "https://gf-css-files-production.s3-eu-west-1.amazonaws.com/autov10/f99c41942d9c48c1d40d8b393f62e1e5f80b1510/pdfs/All-New-%20GS4-GL-specification.pdf#page=1",
+      "locator": "GS4 GL specification title"
+    },
+    "oem-gac_gs5": {
+      "publisher": "GAC Motor specification sheet (dealer-hosted)",
+      "url": "https://gf-css-files-production.s3-eu-west-1.amazonaws.com/autov10/f99c41942d9c48c1d40d8b393f62e1e5f80b1510/pdfs/GS5_21MY-Spec-sheet.pdf#page=1",
+      "locator": "21MY GS5 GL specifications"
+    },
+    "oem-maxus_v80": {
+      "publisher": "Maxus Saudi Arabia",
+      "url": "https://maxus.sa/wp-content/uploads/2024/05/MAXUS-V80-BUS-BROCHURE-ENGLISH.pdf#page=2",
+      "locator": "V80 performance and safety section"
+    },
+    "oem-foton_tunland": {
+      "publisher": "Foton Africa",
+      "url": "https://www.foton-africa.com/products/foton-tunland-e-blue/",
+      "locator": "Engine specification"
+    },
+    "oem-omoda_c7": {
+      "publisher": "Omoda South Africa",
+      "url": "https://www.omoda.co.za/c7/c7-brochure.pdf#page=5",
+      "locator": "C7 performance, petrol version"
+    },
+    "oem-exeed_lx": {
+      "publisher": "EXEED Al Ghurair brochure",
+      "url": "https://development.al-ghurair.com/dx/api/dam/v1/collections/75a72273-14e9-46ee-b02b-5685a52bf69a/items/34be7fd4-9e03-459c-b4a3-7651e5621c99/renditions/ccf3f420-c7ff-4482-885e-3864ac2a7430?binary=true#page=2",
+      "locator": "LX powertrain options"
+    },
+    "oem-jmc_carrying": {
+      "publisher": "JMC",
+      "url": "https://www.jmcmotors-global.com/Vehicles_detail/CARRYING.html",
+      "locator": "Carrying engine description"
+    },
+    "oem-jac_n_series": {
+      "publisher": "JAC Motors",
+      "url": "https://jacen.jac.com.cn/spec-NewlightDutyTruck/",
+      "locator": "Engine model and displacement rows"
+    },
+    "oem-hyundai_county": {
+      "publisher": "Hyundai brochure (regional dealer host)",
+      "url": "https://hyundaisd.com/wp-content/uploads/2025/01/2020-CS-County.pdf#page=8",
+      "locator": "County powertrain section, D4DD engine label"
+    },
+    "oem-dongfeng_captain": {
+      "publisher": "Dongfeng Malaysia",
+      "url": "https://dongfeng.my/wp-content/uploads/2024/11/5.-DFAC-CAPTAIN_Final-1-1.pdf#page=2",
+      "locator": "Captain E engine table"
+    },
+    "oem-dongfeng_kl": {
+      "publisher": "Dongfeng Mexico",
+      "url": "https://dongfengtruck.com.mx/uploads/acd6de6c-d973-4abb-88d7-1ff46429877e.pdf#page=1",
+      "locator": "KL 6x4 technical specifications"
+    },
+    "oem-dongfeng_kr": {
+      "publisher": "Dongfeng Motor import/export product page",
+      "url": "https://www.cndfmiec.com/products/dongfeng-kr-cargo-truck",
+      "locator": "Model parameters"
+    },
+    "oem-dongfeng_kx": {
+      "publisher": "Dongfeng Camiones Mexico",
+      "url": "https://dongfengcamiones.com.mx/wp-content/uploads/2025/07/FICHA-TECNICA-KX-Final_compressed-1.pdf#page=2",
+      "locator": "KX motor table; inconsistent power line excluded"
+    },
+    "oem-faw_j6": {
+      "publisher": "FAW Trucks",
+      "url": "https://www.fawtrucks-global.com/uploads/file/20210305/642ef19964950e4ae89798c337d98d79.pdf#page=1",
+      "locator": "J6L 4x2 specification, CA5180 (1) column"
+    },
+    "oem-faw_jh6": {
+      "publisher": "FAW Trucks",
+      "url": "https://www.fawtrucks-global.com/uploads/file/20210305/0882f73b608e4ef8c6bbbdd3397e69f1.pdf#page=1",
+      "locator": "Dump Truck JH6 6x4 variant 1 engine field"
+    },
+    "oem-faw_tiger": {
+      "publisher": "FAW Trucks",
+      "url": "https://www.fawtrucks-global.com/uploads/file/20210305/85797bca4c145a597e12e5f6bc508c12.pdf#page=1",
+      "locator": "Tiger VH CA1041 column"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "RU-GEELY_ATLAS-OEM022",
+      "canonical_model_id_candidate": "GEELY_ATLAS",
+      "market": "RU",
+      "model": "Atlas 2.0T 2WD",
+      "engine": "2.0T",
+      "source_ids": [
+        "oem-geely_atlas"
+      ],
+      "document_scope": "Atlas brochure powertrain row",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_ps": 200,
+        "transmission": "7DCT",
+        "drive": "2WD"
+      }
+    },
+    {
+      "profile_key": "QA-GEELY_AZKARRA-OEM022",
+      "canonical_model_id_candidate": "GEELY_AZKARRA",
+      "market": "QA",
+      "model": "Azkarra 4WD",
+      "engine": null,
+      "source_ids": [
+        "oem-geely_azkarra"
+      ],
+      "document_scope": "Azkarra 4WD specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_hp_as_reported": 177,
+        "drive": "4WD"
+      }
+    },
+    {
+      "profile_key": "LB-GEELY_GEOMETRY_C-OEM022",
+      "canonical_model_id_candidate": "GEELY_GEOMETRY_C",
+      "market": "LB",
+      "model": "Geometry C",
+      "engine": "Electric motor",
+      "source_ids": [
+        "oem-geely_geometry_c"
+      ],
+      "document_scope": "Geometry C technical specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_kw": 150,
+        "fuel": "electric"
+      }
+    },
+    {
+      "profile_key": "SA-GEELY_GX3_PRO-OEM022",
+      "canonical_model_id_candidate": "GEELY_GX3_PRO",
+      "market": "SA",
+      "model": "GX3 Pro",
+      "engine": "1.5L DVVT",
+      "source_ids": [
+        "oem-geely_gx3_pro"
+      ],
+      "document_scope": "2024 brochure, powertrain specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-GEELY_OKAVANGO-OEM022",
+      "canonical_model_id_candidate": "GEELY_OKAVANGO",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "Okavango",
+      "engine": "1.5T + 48V EMS Hybrid",
+      "source_ids": [
+        "oem-geely_okavango"
+      ],
+      "document_scope": "Specifications, engine capacity",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "cylinders": 3,
+        "hybrid_voltage_v": 48
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-HONGQI_H9-OEM022",
+      "canonical_model_id_candidate": "HONGQI_H9",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "H9 2.0T Luxury",
+      "engine": "2.0T",
+      "source_ids": [
+        "oem-hongqi_h9"
+      ],
+      "document_scope": "H9 2.0T Luxury grade",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-HONGQI_HS5-OEM022",
+      "canonical_model_id_candidate": "HONGQI_HS5",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "New HS5",
+      "engine": "2.0T",
+      "source_ids": [
+        "oem-hongqi_hs5"
+      ],
+      "document_scope": "Engine displacement specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1989
+      }
+    },
+    {
+      "profile_key": "OM-HONGQI_HS7-OEM022",
+      "canonical_model_id_candidate": "HONGQI_HS7",
+      "market": "OM",
+      "model": "HS7 2025",
+      "engine": "2.0T L4 TGDI",
+      "source_ids": [
+        "oem-hongqi_hs7"
+      ],
+      "document_scope": "2025 HS7 technical table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0,
+        "cylinders": 4
+      }
+    },
+    {
+      "profile_key": "IN-FORCE_MOTORS_URBANIA-OEM022",
+      "canonical_model_id_candidate": "FORCE_MOTORS_URBANIA",
+      "market": "IN",
+      "model": "Urbania",
+      "engine": "FM2.6CR ED",
+      "source_ids": [
+        "oem-force_motors_urbania"
+      ],
+      "document_scope": "Powertrain and variants",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "fuel": "diesel",
+        "engine_description": "turbocharged intercooled diesel"
+      }
+    },
+    {
+      "profile_key": "AE-FORCE_MOTORS_TRAVELLER-OEM022",
+      "canonical_model_id_candidate": "FORCE_MOTORS_TRAVELLER",
+      "market": "AE",
+      "model": "Traveller delivery van",
+      "engine": "TD 2650 FTI BS-III VE",
+      "source_ids": [
+        "oem-force_motors_traveller"
+      ],
+      "document_scope": "Engine specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "cylinders": 4,
+        "engine_description": "direct injection turbocharged intercooled"
+      }
+    },
+    {
+      "profile_key": "KE-CHANGAN_HUNTER-OEM022",
+      "canonical_model_id_candidate": "CHANGAN_HUNTER",
+      "market": "KE",
+      "model": "Hunter 4WD",
+      "engine": "1.9L turbo diesel",
+      "source_ids": [
+        "oem-changan_hunter"
+      ],
+      "document_scope": "Hunter 4WD product highlights",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.9,
+        "fuel": "diesel",
+        "drive": "4WD"
+      }
+    },
+    {
+      "profile_key": "PH-CHANGAN_CS95-OEM022",
+      "canonical_model_id_candidate": "CHANGAN_CS95",
+      "market": "PH",
+      "model": "CS95",
+      "engine": "2.0L Turbocharged",
+      "source_ids": [
+        "oem-changan_cs95"
+      ],
+      "document_scope": "2020 CS95 brochure engine table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0
+      }
+    },
+    {
+      "profile_key": "IN-TATA_ACE-OEM022",
+      "canonical_model_id_candidate": "TATA_ACE",
+      "market": "IN",
+      "model": "Ace Diesel NA",
+      "engine": "702cc direct injection common rail diesel",
+      "source_ids": [
+        "oem-tata_ace"
+      ],
+      "document_scope": "Ace Diesel NA specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 702,
+        "fuel": "diesel",
+        "power_kw": 14.7
+      }
+    },
+    {
+      "profile_key": "AE-HAVAL_H9-OEM022",
+      "canonical_model_id_candidate": "HAVAL_H9",
+      "market": "AE",
+      "model": "2023 H9 Super Dignity",
+      "engine": "2.0L turbo direct injection",
+      "source_ids": [
+        "oem-haval_h9"
+      ],
+      "document_scope": "2023 H9 Super Dignity engine specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0
+      }
+    },
+    {
+      "profile_key": "ZA-RENAULT_DUSTER-OEM022",
+      "canonical_model_id_candidate": "RENAULT_DUSTER",
+      "market": "ZA",
+      "model": "Duster TCe 150",
+      "engine": "TCe 150",
+      "source_ids": [
+        "oem-renault_duster"
+      ],
+      "document_scope": "2025 brochure powertrain description",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_kw": 113
+      }
+    },
+    {
+      "profile_key": "ZA-RENAULT_SANDERO-OEM022",
+      "canonical_model_id_candidate": "RENAULT_SANDERO",
+      "market": "ZA",
+      "model": "Sandero II",
+      "engine": "H4B",
+      "source_ids": [
+        "oem-renault_sandero"
+      ],
+      "document_scope": "Supplier application table, Renault Sandero II 2014 onward",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 898,
+        "cylinders": 3,
+        "power_kw": 66,
+        "fuel": "petrol",
+        "start_year": 2014
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-JETOUR_DASHING-OEM022",
+      "canonical_model_id_candidate": "JETOUR_DASHING",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "Dashing Travel version",
+      "engine": "1.6TGDI",
+      "source_ids": [
+        "oem-jetour_dashing"
+      ],
+      "document_scope": "Dashing specification, Travel version",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.6
+      }
+    },
+    {
+      "profile_key": "SA-JETOUR_X90-OEM022",
+      "canonical_model_id_candidate": "JETOUR_X90",
+      "market": "SA",
+      "model": "X90",
+      "engine": "1.6TGDI",
+      "source_ids": [
+        "oem-jetour_x90"
+      ],
+      "document_scope": "2024 X90 powertrain table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.6,
+        "transmission": "7DCT"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-NETA_V-OEM022",
+      "canonical_model_id_candidate": "NETA_V",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "NETA V",
+      "engine": "Permanent magnet synchronous motor",
+      "source_ids": [
+        "oem-neta_v"
+      ],
+      "document_scope": "User manual, drive motor parameters",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "motor_manufacturer": "Zhuzhou CRRC",
+        "rated_power_kw_options": [
+          30,
+          24
+        ],
+        "peak_power_kw_options": [
+          70,
+          50
+        ],
+        "fuel": "electric"
+      }
+    },
+    {
+      "profile_key": "SG-NETA_AYA-OEM022",
+      "canonical_model_id_candidate": "NETA_AYA",
+      "market": "SG",
+      "model": "NETA AYA",
+      "engine": "Electric motor",
+      "source_ids": [
+        "oem-neta_aya"
+      ],
+      "document_scope": "NETA AYA configuration, motor power",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_kw": 70,
+        "fuel": "electric"
+      }
+    },
+    {
+      "profile_key": "ID-DFSK_GLORY_560-OEM022",
+      "canonical_model_id_candidate": "DFSK_GLORY_560",
+      "market": "ID",
+      "model": "Glory 560 B type",
+      "engine": "1.5L Turbo",
+      "source_ids": [
+        "oem-dfsk_glory_560"
+      ],
+      "document_scope": "B-type specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "transmission": "6MT"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-GAC_GS4-OEM022",
+      "canonical_model_id_candidate": "GAC_GS4",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "All New GS4 GL",
+      "engine": "1.5T GDI",
+      "source_ids": [
+        "oem-gac_gs4"
+      ],
+      "document_scope": "GS4 GL specification title",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "transmission": "6AT"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-GAC_GS5-OEM022",
+      "canonical_model_id_candidate": "GAC_GS5",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "GS5 GL 2021",
+      "engine": "1.5T",
+      "source_ids": [
+        "oem-gac_gs5"
+      ],
+      "document_scope": "21MY GS5 GL specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "fuel_system": "GDI"
+      }
+    },
+    {
+      "profile_key": "SA-MAXUS_V80-OEM022",
+      "canonical_model_id_candidate": "MAXUS_V80",
+      "market": "SA",
+      "model": "V80 Cargo and Bus",
+      "engine": "2.5 turbo diesel",
+      "source_ids": [
+        "oem-maxus_v80"
+      ],
+      "document_scope": "V80 performance and safety section",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.5,
+        "fuel": "diesel",
+        "transmission": "6MT",
+        "torque_nm": 330
+      }
+    },
+    {
+      "profile_key": "AFRICA_EXPORT-FOTON_TUNLAND-OEM022",
+      "canonical_model_id_candidate": "FOTON_TUNLAND",
+      "market": "AFRICA_EXPORT",
+      "model": "Tunland E Blue",
+      "engine": "2.0L turbo intercooled diesel",
+      "source_ids": [
+        "oem-foton_tunland"
+      ],
+      "document_scope": "Engine specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0,
+        "cylinders": 4,
+        "fuel": "diesel"
+      }
+    },
+    {
+      "profile_key": "ZA-OMODA_C7-OEM022",
+      "canonical_model_id_candidate": "OMODA_C7",
+      "market": "ZA",
+      "model": "C7 petrol",
+      "engine": "1.6TGDI",
+      "source_ids": [
+        "oem-omoda_c7"
+      ],
+      "document_scope": "C7 performance, petrol version",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.6,
+        "transmission": "7DCT",
+        "power_kw": 145,
+        "torque_nm": 290
+      }
+    },
+    {
+      "profile_key": "AE-EXEED_LX-OEM022",
+      "canonical_model_id_candidate": "EXEED_LX",
+      "market": "AE",
+      "model": "LX 2026",
+      "engine": "1.5T",
+      "source_ids": [
+        "oem-exeed_lx"
+      ],
+      "document_scope": "LX powertrain options",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-JMC_CARRYING-OEM022",
+      "canonical_model_id_candidate": "JMC_CARRYING",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "Carrying",
+      "engine": "JX493",
+      "source_ids": [
+        "oem-jmc_carrying"
+      ],
+      "document_scope": "Carrying engine description",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {}
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-JAC_N_SERIES-OEM022",
+      "canonical_model_id_candidate": "JAC_N_SERIES",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "N-series truck",
+      "engine": "2.2CTI",
+      "source_ids": [
+        "oem-jac_n_series"
+      ],
+      "document_scope": "Engine model and displacement rows",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2183
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-HYUNDAI_COUNTY-OEM022",
+      "canonical_model_id_candidate": "HYUNDAI_COUNTY",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "County",
+      "engine": "D4DD Euro 3 TCI",
+      "source_ids": [
+        "oem-hyundai_county"
+      ],
+      "document_scope": "County powertrain section, D4DD engine label",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "emissions": "Euro 3"
+      }
+    },
+    {
+      "profile_key": "MY-DONGFENG_CAPTAIN-OEM022",
+      "canonical_model_id_candidate": "DONGFENG_CAPTAIN",
+      "market": "MY",
+      "model": "Captain E",
+      "engine": "JE493ZLQ4",
+      "source_ids": [
+        "oem-dongfeng_captain"
+      ],
+      "document_scope": "Captain E engine table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2771,
+        "cylinders": 4,
+        "fuel": "diesel"
+      }
+    },
+    {
+      "profile_key": "MX-DONGFENG_KL-OEM022",
+      "canonical_model_id_candidate": "DONGFENG_KL",
+      "market": "MX",
+      "model": "KL 6x4",
+      "engine": "CUMMINS-L9EVID340",
+      "source_ids": [
+        "oem-dongfeng_kl"
+      ],
+      "document_scope": "KL 6x4 technical specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 8900,
+        "cylinders": 6,
+        "drive": "6x4",
+        "emissions": "Euro VI"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-DONGFENG_KR-OEM022",
+      "canonical_model_id_candidate": "DONGFENG_KR",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "KR Cargo Truck DFH5180XXYB1",
+      "engine": "ISB220 50",
+      "source_ids": [
+        "oem-dongfeng_kr"
+      ],
+      "document_scope": "Model parameters",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_type_code": "DFH5180XXYB1",
+        "drive": "4x2",
+        "power_hp": 220,
+        "torque_nm": 800,
+        "emissions": "Euro V"
+      }
+    },
+    {
+      "profile_key": "MX-DONGFENG_KX-OEM022",
+      "canonical_model_id_candidate": "DONGFENG_KX",
+      "market": "MX",
+      "model": "KX 6x4",
+      "engine": "Cummins Z14",
+      "source_ids": [
+        "oem-dongfeng_kx"
+      ],
+      "document_scope": "KX motor table; inconsistent power line excluded",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 14,
+        "cylinders": 6,
+        "fuel": "diesel",
+        "drive": "6x4",
+        "emissions": "Euro VI"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-FAW_J6-OEM022",
+      "canonical_model_id_candidate": "FAW_J6",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "J6L 4x2 CA5180 (1)",
+      "engine": "DEUTZ CA6DH1-22E5",
+      "source_ids": [
+        "oem-faw_j6"
+      ],
+      "document_scope": "J6L 4x2 specification, CA5180 (1) column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_type_code": "CA5180",
+        "drive": "4x2"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-FAW_JH6-OEM022",
+      "canonical_model_id_candidate": "FAW_JH6",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "JH6 dump 6x4 variant 1",
+      "engine": "Weichai WP10.380E22",
+      "source_ids": [
+        "oem-faw_jh6"
+      ],
+      "document_scope": "Dump Truck JH6 6x4 variant 1 engine field",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "drive": "6x4"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-FAW_TIGER-OEM022",
+      "canonical_model_id_candidate": "FAW_TIGER",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "Tiger VH CA1041",
+      "engine": "Dachai CA498E3-12",
+      "source_ids": [
+        "oem-faw_tiger"
+      ],
+      "document_scope": "Tiger VH CA1041 column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_type_code": "CA1041"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
