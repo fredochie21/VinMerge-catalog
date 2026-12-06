@@ -1,0 +1,1693 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-010",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "UK registration descriptors, exact Swiss Volvo passenger-car approvals with OEM identity evidence and India OEM configuration specifications",
+  "production_eligible": false,
+  "notes": [
+    "UK data support model designation, fuel and size band only; not exact engine codes or VIN rules. Volvo Cars IDs retained separately; reconcile duplicates before release.",
+    "No fitment or image assertions."
+  ],
+  "sources": {
+    "uk-dvla-veh0220": {
+      "publisher": "UK Department for Transport and DVLA",
+      "url": "https://assets.publishing.service.gov.uk/media/69ef3ea808ecdb5c6f34afad/df_VEH0220.csv",
+      "locator": "df_VEH0220, CSV row number and registration designation per profile, year-end 2014–2025",
+      "landing_page": "https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files",
+      "snapshot_sha256": "ca8cceb116106dcbe6a5f7ce50286ad3f704dd4a10d7105cc970ad5fd89f1a12"
+    },
+    "fedro-tas-2026-12": {
+      "publisher": "Swiss Federal Roads Office (FEDRO / ASTRA)",
+      "url": "https://opendata.astra.admin.ch/ivzod/4000-Typengenehmigungen_TAS/4300-Datensaetze/TAS_Automobil.xlsb",
+      "locator": "TAS_Automobil.xlsb, Daten worksheet; row and Swiss approval number in each profile; December 2026 snapshot",
+      "snapshot_sha256": "1a54e3cbef8962580cbf8428118c64d45c166385e1dbeb8bb3a703e5ef1340d3",
+      "terms_url": "https://opendata.astra.admin.ch/ivzod/5000-Newsletter/2026_1/Newsletter_Fahrzeugdaten_1_2026_EN.pdf",
+      "license": "Open government data; cite FEDRO"
+    },
+    "volvocars-rescue-guide": {
+      "publisher": "Volvo Cars",
+      "url": "https://www.volvocars.com/images/v/-/media/market-assets/germany/applications/local-pages/zubehoer-und-services/rettungsleitfaeden/230817_Volvo_Rettungsdatenblaetter.pdf#page=3",
+      "locator": "Version 2.7 July 2023, model names and vehicle series index (German market)"
+    },
+    "tata-altroz": {
+      "publisher": "Tata Motors",
+      "url": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2024/09/product-note-altroz-22jan20.pdf#page=3",
+      "locator": "2020 product note technical specifications, petrol column"
+    },
+    "mahindra-kuv100": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/KUV100/owners-manual-KUV100.html",
+      "locator": "Technical Specifications, petrol column"
+    },
+    "mahindra-thar": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/Owner%27s-Manual/THAR%20OG%20HTML_12OCT2026/default1.html",
+      "locator": "October 2026 manual, section 1.12, 2.2 litre diesel column"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "UK-DVLA-CHRYSLER_TOWN_COUNTRY-010",
+      "canonical_model_id_candidate": "CHRYSLER_TOWN_COUNTRY",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "TOWN & COUNTRY 2WD AUTO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 43058,
+        "source_make": "CHRYSLER",
+        "source_generic_model": "CHRYSLER TOWN & COUNTRY",
+        "source_model": "TOWN & COUNTRY 2WD AUTO",
+        "body_type": "Buses and coaches",
+        "fuel_as_reported": "GAS",
+        "engine_size_band_as_reported": "3601cc to 3700cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 1,
+          "2023": 1,
+          "2024": 1,
+          "2025": 1
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-CITROEN_JUMPER_RELAY-010",
+      "canonical_model_id_candidate": "CITROEN_JUMPER_RELAY",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "RELAY 35 L3H2 ENTERPRISE HDI",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 50417,
+        "source_make": "CITROEN",
+        "source_generic_model": "CITROEN RELAY",
+        "source_model": "RELAY 35 L3H2 ENTERPRISE HDI",
+        "body_type": "Light goods vehicles",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "2101cc to 2200cc",
+        "licensed_counts_by_year": {
+          "2014": 5357,
+          "2015": 7887,
+          "2016": 9796,
+          "2017": 9582,
+          "2018": 9231,
+          "2019": 8869,
+          "2020": 8558,
+          "2021": 8398,
+          "2022": 8057,
+          "2023": 7647,
+          "2024": 7175,
+          "2025": 6727
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-CITROEN_JUMPY_DISPATCH-010",
+      "canonical_model_id_candidate": "CITROEN_JUMPY_DISPATCH",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "DISPATCH 1000 EN-PRISE BHDI SS",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 48163,
+        "source_make": "CITROEN",
+        "source_generic_model": "CITROEN DISPATCH",
+        "source_model": "DISPATCH 1000 EN-PRISE BHDI SS",
+        "body_type": "Light goods vehicles",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "1501cc to 1600cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 456,
+          "2017": 2269,
+          "2018": 4569,
+          "2019": 6837,
+          "2020": 8802,
+          "2021": 10170,
+          "2022": 10110,
+          "2023": 9933,
+          "2024": 9579,
+          "2025": 9395
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-DAEWOO_TACUMA_REZZO-010",
+      "canonical_model_id_candidate": "DAEWOO_TACUMA_REZZO",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "TACUMA SX",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 54824,
+        "source_make": "DAEWOO",
+        "source_generic_model": "DAEWOO TACUMA",
+        "source_model": "TACUMA SX",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1501cc to 1600cc",
+        "licensed_counts_by_year": {
+          "2014": 1189,
+          "2015": 830,
+          "2016": 524,
+          "2017": 305,
+          "2018": 190,
+          "2019": 119,
+          "2020": 78,
+          "2021": 48,
+          "2022": 32,
+          "2023": 24,
+          "2024": 17,
+          "2025": 10
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-DFSK_EC35-010",
+      "canonical_model_id_candidate": "DFSK_EC35",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "EC35 AUTO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 61057,
+        "source_make": "DFSK",
+        "source_generic_model": "DFSK EC35",
+        "source_model": "EC35 AUTO",
+        "body_type": "Light goods vehicles",
+        "fuel_as_reported": "BATTERY ELECTRIC",
+        "engine_size_band_as_reported": "[z]",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 41,
+          "2023": 45,
+          "2024": 367,
+          "2025": 169
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-FIAT_UNO-010",
+      "canonical_model_id_candidate": "FIAT_UNO",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "UNO 1.0 IE START",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 78921,
+        "source_make": "FIAT",
+        "source_generic_model": "FIAT UNO",
+        "source_model": "UNO 1.0 IE START",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "901cc to 1000cc",
+        "licensed_counts_by_year": {
+          "2014": 68,
+          "2015": 58,
+          "2016": 45,
+          "2017": 40,
+          "2018": 32,
+          "2019": 26,
+          "2020": 22,
+          "2021": 22,
+          "2022": 16,
+          "2023": 14,
+          "2024": 12,
+          "2025": 13
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-GWM_POER-010",
+      "canonical_model_id_candidate": "GWM_POER",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "POER300 ULTRA D AUTO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 108778,
+        "source_make": "GWM",
+        "source_generic_model": "GWM POER300",
+        "source_model": "POER300 ULTRA D AUTO",
+        "body_type": "Light goods vehicles",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "2301cc to 2400cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 0,
+          "2023": 0,
+          "2024": 0,
+          "2025": 37
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-HYUNDAI_ELANTRA_AVANTE-010",
+      "canonical_model_id_candidate": "HYUNDAI_ELANTRA_AVANTE",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "ELANTRA CDX CRTD",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 125353,
+        "source_make": "HYUNDAI",
+        "source_generic_model": "HYUNDAI ELANTRA",
+        "source_model": "ELANTRA CDX CRTD",
+        "body_type": "Cars",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "1901cc to 2000cc",
+        "licensed_counts_by_year": {
+          "2014": 1118,
+          "2015": 967,
+          "2016": 820,
+          "2017": 640,
+          "2018": 473,
+          "2019": 326,
+          "2020": 224,
+          "2021": 155,
+          "2022": 127,
+          "2023": 89,
+          "2024": 59,
+          "2025": 44
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-MG_MG5-010",
+      "canonical_model_id_candidate": "MG_MG5",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "5 EXCLUSIVE",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 202231,
+        "source_make": "MG",
+        "source_generic_model": "MG 5",
+        "source_model": "5 EXCLUSIVE",
+        "body_type": "Cars",
+        "fuel_as_reported": "BATTERY ELECTRIC",
+        "engine_size_band_as_reported": "[z]",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 200,
+          "2021": 3889,
+          "2022": 8376,
+          "2023": 8554,
+          "2024": 8395,
+          "2025": 8346
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-MG_MG6-010",
+      "canonical_model_id_candidate": "MG_MG6",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "6 TSE GT TURBO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 202270,
+        "source_make": "MG",
+        "source_generic_model": "MG 6",
+        "source_model": "6 TSE GT TURBO",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1701cc to 1800cc",
+        "licensed_counts_by_year": {
+          "2014": 399,
+          "2015": 407,
+          "2016": 404,
+          "2017": 406,
+          "2018": 399,
+          "2019": 382,
+          "2020": 377,
+          "2021": 351,
+          "2022": 337,
+          "2023": 307,
+          "2024": 259,
+          "2025": 224
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-OMODA_E5-010",
+      "canonical_model_id_candidate": "OMODA_E5",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "E5 NOBLE",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 223074,
+        "source_make": "OMODA",
+        "source_generic_model": "OMODA E5 COMFORT",
+        "source_model": "E5 NOBLE",
+        "body_type": "Cars",
+        "fuel_as_reported": "BATTERY ELECTRIC",
+        "engine_size_band_as_reported": "[z]",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 0,
+          "2023": 0,
+          "2024": 686,
+          "2025": 5998
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-PROTON_PERSONA-010",
+      "canonical_model_id_candidate": "PROTON_PERSONA",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "PERSONA 16V AUTO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 252535,
+        "source_make": "PROTON",
+        "source_generic_model": "PROTON PERSONA",
+        "source_model": "PERSONA 16V AUTO",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1501cc to 1600cc",
+        "licensed_counts_by_year": {
+          "2014": 60,
+          "2015": 60,
+          "2016": 58,
+          "2017": 48,
+          "2018": 50,
+          "2019": 48,
+          "2020": 48,
+          "2021": 38,
+          "2022": 38,
+          "2023": 36,
+          "2024": 28,
+          "2025": 22
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-RENAULT_TRUCKS_C-010",
+      "canonical_model_id_candidate": "RENAULT_TRUCKS_C",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "C E-TECH EV",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 268896,
+        "source_make": "RENAULT TRUCKS",
+        "source_generic_model": "RENAULT TRUCKS C E-TECH EV",
+        "source_model": "C E-TECH EV",
+        "body_type": "Heavy goods vehicles",
+        "fuel_as_reported": "BATTERY ELECTRIC",
+        "engine_size_band_as_reported": "[z]",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 0,
+          "2023": 0,
+          "2024": 1,
+          "2025": 6
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-RENAULT_TRUCKS_D-010",
+      "canonical_model_id_candidate": "RENAULT_TRUCKS_D",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "D E-TECH EV",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 268898,
+        "source_make": "RENAULT TRUCKS",
+        "source_generic_model": "RENAULT TRUCKS D SERIES",
+        "source_model": "D E-TECH EV",
+        "body_type": "Heavy goods vehicles",
+        "fuel_as_reported": "BATTERY ELECTRIC",
+        "engine_size_band_as_reported": "[z]",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 8,
+          "2023": 65,
+          "2024": 81,
+          "2025": 86
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-RENAULT_TRUCKS_MASTER-010",
+      "canonical_model_id_candidate": "RENAULT_TRUCKS_MASTER",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "MASTER 35 LWB",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 269168,
+        "source_make": "RENAULT TRUCKS",
+        "source_generic_model": "RENAULT TRUCKS MASTER",
+        "source_model": "MASTER 35 LWB",
+        "body_type": "Light goods vehicles",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "2201cc to 2300cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 637,
+          "2018": 1551,
+          "2019": 2470,
+          "2020": 3303,
+          "2021": 5166,
+          "2022": 6688,
+          "2023": 8323,
+          "2024": 9461,
+          "2025": 9546
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-RENAULT_TRUCKS_T-010",
+      "canonical_model_id_candidate": "RENAULT_TRUCKS_T",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "T E-TECH EV",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 269420,
+        "source_make": "RENAULT TRUCKS",
+        "source_generic_model": "RENAULT TRUCKS T E-TECH EV",
+        "source_model": "T E-TECH EV",
+        "body_type": "Heavy goods vehicles",
+        "fuel_as_reported": "BATTERY ELECTRIC",
+        "engine_size_band_as_reported": "[z]",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 0,
+          "2023": 0,
+          "2024": 4,
+          "2025": 29
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-SSANGYONG_RODIUS_STAVIC-010",
+      "canonical_model_id_candidate": "SSANGYONG_RODIUS_STAVIC",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "RODIUS TURISMO ELX 4X4 AUTO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 289153,
+        "source_make": "SSANGYONG",
+        "source_generic_model": "SSANGYONG RODIUS",
+        "source_model": "RODIUS TURISMO ELX 4X4 AUTO",
+        "body_type": "Cars",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "2101cc to 2200cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 41,
+          "2016": 277,
+          "2017": 605,
+          "2018": 843,
+          "2019": 848,
+          "2020": 823,
+          "2021": 838,
+          "2022": 839,
+          "2023": 833,
+          "2024": 800,
+          "2025": 797
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_ASTRA-010",
+      "canonical_model_id_candidate": "VAUXHALL_ASTRA",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "ASTRA SRI",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 316280,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL ASTRA",
+        "source_model": "ASTRA SRI",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1501cc to 1600cc",
+        "licensed_counts_by_year": {
+          "2014": 28254,
+          "2015": 31038,
+          "2016": 31694,
+          "2017": 31496,
+          "2018": 31083,
+          "2019": 30717,
+          "2020": 30124,
+          "2021": 29436,
+          "2022": 28481,
+          "2023": 27086,
+          "2024": 24931,
+          "2025": 22453
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_COMBO-010",
+      "canonical_model_id_candidate": "VAUXHALL_COMBO",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "COMBO 2300 PRIME TURBO D",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 318639,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL COMBO",
+        "source_model": "COMBO 2300 PRIME TURBO D",
+        "body_type": "Light goods vehicles",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "1401cc to 1500cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 0,
+          "2023": 0,
+          "2024": 5955,
+          "2025": 8840
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_CORSA-010",
+      "canonical_model_id_candidate": "VAUXHALL_CORSA",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "CORSA ENERGY AC ECOFLEX",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 319877,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL CORSA",
+        "source_model": "CORSA ENERGY AC ECOFLEX",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1301cc to 1400cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 2459,
+          "2016": 20251,
+          "2017": 33495,
+          "2018": 33385,
+          "2019": 33588,
+          "2020": 33280,
+          "2021": 33351,
+          "2022": 33270,
+          "2023": 33003,
+          "2024": 32775,
+          "2025": 32390
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_CROSSLAND-010",
+      "canonical_model_id_candidate": "VAUXHALL_CROSSLAND",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "CROSSLAND ULTIMATE TURBO AUTO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 321555,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL CROSSLAND",
+        "source_model": "CROSSLAND ULTIMATE TURBO AUTO",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1101cc to 1200cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 959,
+          "2022": 4152,
+          "2023": 6036,
+          "2024": 9116,
+          "2025": 9112
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_GRANDLAND-010",
+      "canonical_model_id_candidate": "VAUXHALL_GRANDLAND",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "GRANDLAND ULTIMATE TURBO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 322170,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL GRANDLAND",
+        "source_model": "GRANDLAND ULTIMATE TURBO",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1101cc to 1200cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 1220,
+          "2023": 4954,
+          "2024": 11647,
+          "2025": 11497
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_INSIGNIA-010",
+      "canonical_model_id_candidate": "VAUXHALL_INSIGNIA",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "INSIGNIA ELITE NAV CDTI ECO SS",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 322535,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL INSIGNIA",
+        "source_model": "INSIGNIA ELITE NAV CDTI ECO SS",
+        "body_type": "Cars",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "1901cc to 2000cc",
+        "licensed_counts_by_year": {
+          "2014": 5165,
+          "2015": 7777,
+          "2016": 8673,
+          "2017": 8596,
+          "2018": 8551,
+          "2019": 8497,
+          "2020": 8362,
+          "2021": 8287,
+          "2022": 8054,
+          "2023": 7755,
+          "2024": 7373,
+          "2025": 6882
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_MOKKA-010",
+      "canonical_model_id_candidate": "VAUXHALL_MOKKA",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "MOKKA ULTIMATE TURBO AUTO",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 324347,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL MOKKA",
+        "source_model": "MOKKA ULTIMATE TURBO AUTO",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1101cc to 1200cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 0,
+          "2021": 0,
+          "2022": 1099,
+          "2023": 8178,
+          "2024": 12040,
+          "2025": 18377
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_MOVANO-010",
+      "canonical_model_id_candidate": "VAUXHALL_MOVANO",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "MOVANO L3H2 F3500 CDTI",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 325234,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL MOVANO",
+        "source_model": "MOVANO L3H2 F3500 CDTI",
+        "body_type": "Light goods vehicles",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "2201cc to 2300cc",
+        "licensed_counts_by_year": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 69,
+          "2017": 640,
+          "2018": 1175,
+          "2019": 2589,
+          "2020": 4532,
+          "2021": 7142,
+          "2022": 6921,
+          "2023": 6602,
+          "2024": 6428,
+          "2025": 6338
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_VIVARO-010",
+      "canonical_model_id_candidate": "VAUXHALL_VIVARO",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "VIVARO 2900 SPORTIVE CDTI",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 328962,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL VIVARO",
+        "source_model": "VIVARO 2900 SPORTIVE CDTI",
+        "body_type": "Light goods vehicles",
+        "fuel_as_reported": "DIESEL",
+        "engine_size_band_as_reported": "1501cc to 1600cc",
+        "licensed_counts_by_year": {
+          "2014": 822,
+          "2015": 8838,
+          "2016": 12943,
+          "2017": 16331,
+          "2018": 22872,
+          "2019": 23578,
+          "2020": 23441,
+          "2021": 22934,
+          "2022": 22752,
+          "2023": 22116,
+          "2024": 21589,
+          "2025": 20986
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "UK-DVLA-VAUXHALL_ZAFIRA-010",
+      "canonical_model_id_candidate": "VAUXHALL_ZAFIRA",
+      "market": "UK",
+      "document_scope": "Registered model designation, fuel and engine capacity band; not technical type approval or VIN decoding",
+      "model": "ZAFIRA EXCLUSIV",
+      "engine": null,
+      "source_ids": [
+        "uk-dvla-veh0220"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_csv_row": 329956,
+        "source_make": "VAUXHALL",
+        "source_generic_model": "VAUXHALL ZAFIRA",
+        "source_model": "ZAFIRA EXCLUSIV",
+        "body_type": "Cars",
+        "fuel_as_reported": "PETROL",
+        "engine_size_band_as_reported": "1501cc to 1600cc",
+        "licensed_counts_by_year": {
+          "2014": 38450,
+          "2015": 37790,
+          "2016": 37671,
+          "2017": 37204,
+          "2018": 36374,
+          "2019": 35095,
+          "2020": 33773,
+          "2021": 32009,
+          "2022": 29934,
+          "2023": 27536,
+          "2024": 24477,
+          "2025": 21172
+        },
+        "notes": "UK administrative record only; size band is not exact displacement. No implied engine code, year of manufacture or part interchange."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_S40-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_S40",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "S40 DRIVE",
+      "engine": "D4162T",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 106743,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "1XE288",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1MS84F1........",
+        "type_as_reported": "M",
+        "variant_as_reported": "MS84",
+        "engine_marking_as_reported": "D4162T",
+        "displacement_cc": 1560.0,
+        "net_power_kw": 84.0,
+        "fuel_code_as_reported": "D",
+        "tyre_size_candidates_from_approval": [
+          "195/65R15",
+          "195/60R16",
+          "205/55R16",
+          "205/50R17"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_S60-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_S60",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "S60 T8 TE",
+      "engine": "B4204T56",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 211210,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "AXA869",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "7JRZSH7.........., LVYZSH7..........",
+        "type_as_reported": "Z",
+        "variant_as_reported": "ZSH7",
+        "engine_marking_as_reported": "B4204T56",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 228.0,
+        "fuel_code_as_reported": "C",
+        "tyre_size_candidates_from_approval": [
+          "235/45R18",
+          "235/40R19",
+          "245/35R20"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_S80-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_S80",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "S80 D4",
+      "engine": "D4204T5",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 91282,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "1VB225",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1AS738.........",
+        "type_as_reported": "A",
+        "variant_as_reported": "AS73",
+        "engine_marking_as_reported": "D4204T5",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 133.0,
+        "fuel_code_as_reported": "D",
+        "tyre_size_candidates_from_approval": [
+          "205/60R16"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_S90-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_S90",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "S90 T8 TE",
+      "engine": "B4204T56",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 211042,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "AXA699",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1PSH5.........., LVYPSH5..........",
+        "type_as_reported": "P",
+        "variant_as_reported": "PSH5",
+        "engine_marking_as_reported": "B4204T56",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 228.0,
+        "fuel_code_as_reported": "C",
+        "tyre_size_candidates_from_approval": [
+          "245/45R18",
+          "255/40R19",
+          "245/40R20"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_V40-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_V40",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "V40 T3",
+      "engine": "B4154T2",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 92146,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "1VC197",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1MV32T0........",
+        "type_as_reported": "M",
+        "variant_as_reported": "MV32",
+        "engine_marking_as_reported": "B4154T2",
+        "displacement_cc": 1498.0,
+        "net_power_kw": 112.0,
+        "fuel_code_as_reported": "B",
+        "tyre_size_candidates_from_approval": [
+          "205/50R17",
+          "225/40R18"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_V60-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_V60",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "V60 B4",
+      "engine": "D420T8",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 211003,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "AXA660",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1ZWK5..........",
+        "type_as_reported": "Z",
+        "variant_as_reported": "ZWK5",
+        "engine_marking_as_reported": "D420T8",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 145.0,
+        "fuel_code_as_reported": "F",
+        "tyre_size_candidates_from_approval": [
+          "215/60R16",
+          "225/50R17",
+          "235/45R18",
+          "235/40R19"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_V70-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_V70",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "V70 D4",
+      "engine": "D4204T5",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 91337,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "1VB280",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1BW73C.........",
+        "type_as_reported": "B",
+        "variant_as_reported": "BW73",
+        "engine_marking_as_reported": "D4204T5",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 133.0,
+        "fuel_code_as_reported": "D",
+        "tyre_size_candidates_from_approval": [
+          "205/60R16",
+          "225/55R16",
+          "225/50R17",
+          "235/40R18",
+          "235/40R19"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_V90-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_V90",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "V90 T6 eAWD",
+      "engine": "B4204T52",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 211232,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "AXA891",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1PWH1..........",
+        "type_as_reported": "P",
+        "variant_as_reported": "PWH1",
+        "engine_marking_as_reported": "B4204T52",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 186.0,
+        "fuel_code_as_reported": "C",
+        "tyre_size_candidates_from_approval": [
+          "245/45R18",
+          "255/40R19",
+          "245/40R20"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_XC40-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_XC40",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "XC40 B3",
+      "engine": "B420T4",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 211353,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "AXB114",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1XZK7.........., LYVXZK7..........",
+        "type_as_reported": "X",
+        "variant_as_reported": "XZK7",
+        "engine_marking_as_reported": "B420T4",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 120.0,
+        "fuel_code_as_reported": "C",
+        "tyre_size_candidates_from_approval": [
+          "235/60R17",
+          "235/55R18",
+          "235/50R19",
+          "245/45R20",
+          "245/40R21"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_XC60-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_XC60",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "XC60 T6 eAWD",
+      "engine": "B4204T52",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 211337,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "AXA997",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1UZH4.........., LYVUZH4..........",
+        "type_as_reported": "U",
+        "variant_as_reported": "UZH4",
+        "engine_marking_as_reported": "B4204T52",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 186.0,
+        "fuel_code_as_reported": "C",
+        "tyre_size_candidates_from_approval": [
+          "235/60R18",
+          "235/55R19",
+          "255/45R20",
+          "255/40R21",
+          "265/35R22"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_XC70-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_XC70",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "XC70 D5 AWD",
+      "engine": "D5244T20",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 114453,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "1XN877",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1BZ97C6........",
+        "type_as_reported": "B",
+        "variant_as_reported": "BZ97",
+        "engine_marking_as_reported": "D5244T20",
+        "displacement_cc": 2400.0,
+        "net_power_kw": 162.0,
+        "fuel_code_as_reported": "D",
+        "tyre_size_candidates_from_approval": [
+          "215/65R16",
+          "235/55R17",
+          "235/45R19",
+          "235/50R18"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVOCARS-VOLVO_CARS_XC90-010",
+      "canonical_model_id_candidate": "VOLVO_CARS_XC90",
+      "market": "CH",
+      "document_scope": "Swiss passenger-car approval; Volvo Cars OEM model designation confirms passenger-car marque, not a truck or same-ID merge",
+      "model": "XC90 T8 eAWD",
+      "engine": "B4204T56",
+      "source_ids": [
+        "fedro-tas-2026-12",
+        "volvocars-rescue-guide"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_row_1_based": 211256,
+        "source_make": "VOLVO",
+        "swiss_approval_number": "AXA916",
+        "vehicle_category": "M1",
+        "vin_pattern_as_reported": "YV1LFH7..........",
+        "type_as_reported": "L",
+        "variant_as_reported": "LFH7",
+        "engine_marking_as_reported": "B4204T56",
+        "displacement_cc": 1969.0,
+        "net_power_kw": 228.0,
+        "fuel_code_as_reported": "C",
+        "tyre_size_candidates_from_approval": [
+          "235/55R19",
+          "275/45R20",
+          "275/40R21",
+          "275/35R22"
+        ],
+        "notes": "Separate baseline ID preserved; Volvo/Volvo Cars duplicate identity requires reconciliation before release. Raw Swiss pattern not universal VIN decode rule."
+      }
+    },
+    {
+      "profile_key": "IN-OEM-TATA_ALTROZ-010",
+      "canonical_model_id_candidate": "TATA_ALTROZ",
+      "market": "IN",
+      "document_scope": "OEM publication configuration; specific document revision, not all trims",
+      "model": "Altroz petrol",
+      "engine": "1.2 L Revotron",
+      "source_ids": [
+        "tata-altroz"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "fuel": "petrol",
+        "transmission": "5MT",
+        "power_ps": 86,
+        "tyre_size_candidates": [
+          "165/80 R14",
+          "195/55 R16"
+        ]
+      }
+    },
+    {
+      "profile_key": "IN-OEM-MAHINDRA_KUV100-010",
+      "canonical_model_id_candidate": "MAHINDRA_KUV100",
+      "market": "IN",
+      "document_scope": "OEM publication configuration; specific document revision, not all trims",
+      "model": "KUV100 petrol",
+      "engine": "mFalcon G80",
+      "source_ids": [
+        "mahindra-kuv100"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1198,
+        "cylinders": 3,
+        "fuel": "petrol",
+        "transmission": "5MT",
+        "power_kw": 61,
+        "tyre_size_candidates": [
+          "185/65 R14"
+        ]
+      }
+    },
+    {
+      "profile_key": "IN-OEM-MAHINDRA_THAR-010",
+      "canonical_model_id_candidate": "MAHINDRA_THAR",
+      "market": "IN",
+      "document_scope": "OEM publication configuration; specific document revision, not all trims",
+      "model": "All New Thar 2.2 L diesel",
+      "engine": "mHawk Diesel Gen-II",
+      "source_ids": [
+        "mahindra-thar"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2184,
+        "cylinders": 4,
+        "fuel": "diesel",
+        "transmission": "6 speed MT or AT",
+        "power_hp": 150,
+        "tyre_size_candidates": [
+          "255/65 R18",
+          "255/60 R19"
+        ]
+      }
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
