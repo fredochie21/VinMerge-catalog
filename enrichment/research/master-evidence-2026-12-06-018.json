@@ -1,0 +1,473 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-018",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Direct OEM and regional brand specification publications for remaining Asian vehicles",
+  "production_eligible": false,
+  "notes": [
+    "Country-specific sources, no inferred engine codes or regional fitment. Where a brand dealer hosts a brochure, publisher and scope are expressly recorded."
+  ],
+  "sources": {
+    "oem-byd_song_plus": {
+      "publisher": "BYD",
+      "url": "https://www.byd.com/content/dam/byd-site/co/support/new-owners-manual/SONGPLUSDMi-MANUAL-DE-USUARIO-CO.pdf#page=286",
+      "locator": "Colombia owner manual, vehicle and motor data, pp 286–287"
+    },
+    "oem-byd_yuan_plus": {
+      "publisher": "BYD",
+      "url": "https://www.byd.com/material/byd-site/america-public/flyer/yuan-plus-flyer-en-20230525.pdf#page=2",
+      "locator": "2023-05-25 English flyer, motor specification"
+    },
+    "oem-changan_cs55_plus": {
+      "publisher": "Changan",
+      "url": "https://www.globalchangan.com/static/clientlibs/changancms/pdf/2026_Changan_Global_Testing_Season_Hits_Mexico_with_Four_New_Models.pdf#page=1",
+      "locator": "2026-03-12 Mexico launch, CS55 Plus"
+    },
+    "oem-baic_x35": {
+      "publisher": "BAIC",
+      "url": "https://www.baicglobal.com/file/upload/2022/08/16/X35%20Specifications_20220816135448A008.pdf#page=1",
+      "locator": "2022 X35 specification table, 1.5T+6MT/1.5T+CVT"
+    },
+    "oem-jetour_x70": {
+      "publisher": "Jetour",
+      "url": "https://jetourglobal.com/x70/",
+      "locator": "X70 global product page"
+    },
+    "oem-jetour_x70_plus": {
+      "publisher": "Jetour",
+      "url": "https://jetourglobal.com/x70Plus/",
+      "locator": "X70 Plus global product page, nominal engine options"
+    },
+    "oem-haval_h2": {
+      "publisher": "Haval dealer brochure",
+      "url": "https://www.havalpmb.co.za/downloads/Haval_H2_brochure.pdf#page=16",
+      "locator": "South Africa brand brochure, 1.5-litre turbo engine"
+    },
+    "oem-haval_h6": {
+      "publisher": "GWM South Africa",
+      "url": "https://www.gwm.co.za/models/haval-h6",
+      "locator": "H6 product page, 2.0L turbo"
+    },
+    "oem-haval_jolion": {
+      "publisher": "GWM Australia",
+      "url": "https://assets.gwmanz.com/f/256395/x/a54f7f25d0/gwma0307-jolion-brochure-au-16-04-26.pdf#page=18",
+      "locator": "April 2026 Australia brochure, Premium Petrol engine column"
+    },
+    "oem-haval_dargo": {
+      "publisher": "Haval Kuwait",
+      "url": "https://www.haval.com.kw/media/specifications-haval/haval-2025-specs-sticker-price/dargo.pdf#page=1",
+      "locator": "Dargo Medium specification"
+    },
+    "oem-gwm_wingle_5": {
+      "publisher": "GWM UAE",
+      "url": "https://www.gwmuae.com/Static/pdf/Brochure_wingle5.pdf#page=2",
+      "locator": "2026 single cabin petrol 4x2 brochure"
+    },
+    "oem-gwm_wingle_7": {
+      "publisher": "GWM UAE",
+      "url": "https://www.gwmuae.com/Static/pdf/Brochure_wingle7_4x2.pdf#page=2",
+      "locator": "2025 Wingle 7 luxury double cabin brochure"
+    },
+    "oem-gwm_cannon": {
+      "publisher": "GWM Australia",
+      "url": "https://www.gwmanz.com/au/models/ute/cannon/",
+      "locator": "Cannon performance, diesel powertrain"
+    },
+    "oem-gac_empow": {
+      "publisher": "GAC Motor Chile",
+      "url": "https://gacmotor.cl/wp-content/uploads/2026/02/FT_GAC_Motor_Empow.pdf#page=2",
+      "locator": "Chile Empow model specification"
+    },
+    "oem-gac_gn6": {
+      "publisher": "GAC Philippines",
+      "url": "https://www.gacgroup.com/en-ph/configuration/gac-gn6/2026",
+      "locator": "GN6 2026 configuration, engine type"
+    },
+    "oem-gac_gs3": {
+      "publisher": "GAC Motor Malaysia",
+      "url": "https://gacmotor.com.my/wp-content/uploads/2025/07/GAC-GS3-EMZOOM-CKD-Spec-Sheet.pdf#page=2",
+      "locator": "Malaysia GS3 Emzoom CKD specification sheet"
+    },
+    "oem-gac_gs8": {
+      "publisher": "GAC Motor UAE distributor",
+      "url": "https://www.gargashgacmotor.com/static/pdf/gs8.pdf#page=1",
+      "locator": "GS8 2.0TGDI+8AT specification"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "CO-BYD_SONG_PLUS-OEM018",
+      "canonical_model_id_candidate": "BYD_SONG_PLUS",
+      "market": "CO",
+      "model": "Song Plus DM-i 1.5T GL",
+      "engine": "476ZQC",
+      "source_ids": [
+        "oem-byd_song_plus"
+      ],
+      "document_scope": "Colombia owner manual, vehicle and motor data, pp 286–287",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1498,
+        "engine_rated_kw": 102,
+        "engine_net_kw": 96,
+        "traction_motor": "TZ220XYS",
+        "motor_peak_kw": 150,
+        "motor_rated_kw": 70,
+        "drive": "FWD"
+      }
+    },
+    {
+      "profile_key": "AMERICAS_EXPORT-BYD_YUAN_PLUS-OEM018",
+      "canonical_model_id_candidate": "BYD_YUAN_PLUS",
+      "market": "AMERICAS_EXPORT",
+      "model": "Yuan Plus",
+      "engine": "Permanent magnet synchronous motor",
+      "source_ids": [
+        "oem-byd_yuan_plus"
+      ],
+      "document_scope": "2023-05-25 English flyer, motor specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "motor_peak_kw": 150
+      }
+    },
+    {
+      "profile_key": "MX-CHANGAN_CS55_PLUS-OEM018",
+      "canonical_model_id_candidate": "CHANGAN_CS55_PLUS",
+      "market": "MX",
+      "model": "New CS55 Plus",
+      "engine": "BlueCore 3.0",
+      "source_ids": [
+        "oem-changan_cs55_plus"
+      ],
+      "document_scope": "2026-03-12 Mexico launch, CS55 Plus",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "transmission": "7DCT"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-BAIC_X35-OEM018",
+      "canonical_model_id_candidate": "BAIC_X35",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "X35 1.5T",
+      "engine": "1.5T",
+      "source_ids": [
+        "oem-baic_x35"
+      ],
+      "document_scope": "2022 X35 specification table, 1.5T+6MT/1.5T+CVT",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "transmission_options": [
+          "6MT",
+          "CVT"
+        ]
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-JETOUR_X70-OEM018",
+      "canonical_model_id_candidate": "JETOUR_X70",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "X70",
+      "engine": "1.5T",
+      "source_ids": [
+        "oem-jetour_x70"
+      ],
+      "document_scope": "X70 global product page",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "wheelbase_mm": 2720
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-JETOUR_X70_PLUS-OEM018",
+      "canonical_model_id_candidate": "JETOUR_X70_PLUS",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "X70 Plus",
+      "engine": "1.5T / 1.6T",
+      "source_ids": [
+        "oem-jetour_x70_plus"
+      ],
+      "document_scope": "X70 Plus global product page, nominal engine options",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "engine_options_l": [
+          1.5,
+          1.6
+        ]
+      }
+    },
+    {
+      "profile_key": "ZA-HAVAL_H2-OEM018",
+      "canonical_model_id_candidate": "HAVAL_H2",
+      "market": "ZA",
+      "model": "H2 1.5 turbo",
+      "engine": "1.5L Turbo",
+      "source_ids": [
+        "oem-haval_h2"
+      ],
+      "document_scope": "South Africa brand brochure, 1.5-litre turbo engine",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5
+      }
+    },
+    {
+      "profile_key": "ZA-HAVAL_H6-OEM018",
+      "canonical_model_id_candidate": "HAVAL_H6",
+      "market": "ZA",
+      "model": "H6 2.0 Turbo",
+      "engine": "2.0T",
+      "source_ids": [
+        "oem-haval_h6"
+      ],
+      "document_scope": "H6 product page, 2.0L turbo",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0
+      }
+    },
+    {
+      "profile_key": "AU-HAVAL_JOLION-OEM018",
+      "canonical_model_id_candidate": "HAVAL_JOLION",
+      "market": "AU",
+      "model": "Jolion Premium Petrol",
+      "engine": null,
+      "source_ids": [
+        "oem-haval_jolion"
+      ],
+      "document_scope": "April 2026 Australia brochure, Premium Petrol engine column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "fuel": "petrol",
+        "power_kw": 105
+      }
+    },
+    {
+      "profile_key": "KW-HAVAL_DARGO-OEM018",
+      "canonical_model_id_candidate": "HAVAL_DARGO",
+      "market": "KW",
+      "model": "Dargo Medium",
+      "engine": "2.0L turbo",
+      "source_ids": [
+        "oem-haval_dargo"
+      ],
+      "document_scope": "Dargo Medium specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0,
+        "cylinders": 4,
+        "transmission": "7DCT",
+        "power_hp": 196,
+        "torque_nm": 325,
+        "drive": "2WD"
+      }
+    },
+    {
+      "profile_key": "AE-GWM_WINGLE_5-OEM018",
+      "canonical_model_id_candidate": "GWM_WINGLE_5",
+      "market": "AE",
+      "model": "2026 Wingle 5 single cabin petrol 4x2",
+      "engine": "4G69S4N",
+      "source_ids": [
+        "oem-gwm_wingle_5"
+      ],
+      "document_scope": "2026 single cabin petrol 4x2 brochure",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.4,
+        "cylinders": 4,
+        "fuel": "petrol",
+        "drive": "4x2"
+      }
+    },
+    {
+      "profile_key": "AE-GWM_WINGLE_7-OEM018",
+      "canonical_model_id_candidate": "GWM_WINGLE_7",
+      "market": "AE",
+      "model": "2025 Wingle 7 luxury double cabin 4x2",
+      "engine": "2.4L petrol",
+      "source_ids": [
+        "oem-gwm_wingle_7"
+      ],
+      "document_scope": "2025 Wingle 7 luxury double cabin brochure",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2378,
+        "cylinders": 4,
+        "fuel": "petrol",
+        "drive": "4x2"
+      }
+    },
+    {
+      "profile_key": "AU-GWM_CANNON-OEM018",
+      "canonical_model_id_candidate": "GWM_CANNON",
+      "market": "AU",
+      "model": "Cannon diesel",
+      "engine": "2.4L turbo diesel",
+      "source_ids": [
+        "oem-gwm_cannon"
+      ],
+      "document_scope": "Cannon performance, diesel powertrain",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.4,
+        "fuel": "diesel",
+        "power_kw": 135,
+        "torque_nm": 480,
+        "transmission": "9AT"
+      }
+    },
+    {
+      "profile_key": "CL-GAC_EMPOW-OEM018",
+      "canonical_model_id_candidate": "GAC_EMPOW",
+      "market": "CL",
+      "model": "Empow",
+      "engine": "1.5 Turbo",
+      "source_ids": [
+        "oem-gac_empow"
+      ],
+      "document_scope": "Chile Empow model specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5
+      }
+    },
+    {
+      "profile_key": "PH-GAC_GN6-OEM018",
+      "canonical_model_id_candidate": "GAC_GN6",
+      "market": "PH",
+      "model": "All-New GN6 2026",
+      "engine": "1.5 TG",
+      "source_ids": [
+        "oem-gac_gn6"
+      ],
+      "document_scope": "GN6 2026 configuration, engine type",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5
+      }
+    },
+    {
+      "profile_key": "MY-GAC_GS3-OEM018",
+      "canonical_model_id_candidate": "GAC_GS3",
+      "market": "MY",
+      "model": "GS3 Emzoom CKD",
+      "engine": "1.5 turbo GDI",
+      "source_ids": [
+        "oem-gac_gs3"
+      ],
+      "document_scope": "Malaysia GS3 Emzoom CKD specification sheet",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "fuel": "petrol"
+      }
+    },
+    {
+      "profile_key": "AE-GAC_GS8-OEM018",
+      "canonical_model_id_candidate": "GAC_GS8",
+      "market": "AE",
+      "model": "GS8 2.0 TGDI",
+      "engine": "2.0TGDI",
+      "source_ids": [
+        "oem-gac_gs8"
+      ],
+      "document_scope": "GS8 2.0TGDI+8AT specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0,
+        "transmission": "8AT"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
