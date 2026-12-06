@@ -20,6 +20,10 @@
     {
       "id": "MASTER-EVIDENCE-2026-12-06-002",
       "path": "enrichment/research/master-evidence-2026-12-06-002.json"
+    },
+    {
+      "id": "MASTER-EVIDENCE-2026-12-06-003",
+      "path": "enrichment/research/master-evidence-2026-12-06-003.json"
     }
   ],
   "method": "Exact one-to-one ID reconciliation between prior phase1 and phase2 records. Prior discovery matches are not verified. Evidence references actual review-only batches. Priority 1 is a rollout-oriented research assumption based on prior DDS focus; not measured fleet demand. Priority 2 includes all remaining makes; no exclusion.",
@@ -33,13 +37,13 @@
       "not_found": 2
     },
     "phase2_preexisting_research_slices_planned": 5775,
-    "models_with_source_documented_configuration": 16,
+    "models_with_source_documented_configuration": 32,
     "models_with_alias_only_evidence": 2,
-    "models_with_any_new_evidence": 18,
-    "models_with_fitment_evidence": 11,
-    "fitment_evidence_records": 12,
-    "models_with_image_candidates": 9,
-    "image_candidates": 9,
+    "models_with_any_new_evidence": 34,
+    "models_with_fitment_evidence": 27,
+    "fitment_evidence_records": 29,
+    "models_with_image_candidates": 20,
+    "image_candidates": 20,
     "release_approved_models": 0,
     "priority_counts": {
       "1": 319,
@@ -696,14 +700,20 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-DAIHATSU_BOON-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -822,14 +832,20 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-DAIHATSU_ROCKY-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -1038,14 +1054,20 @@
       "identifier_baseline_status": "CHASSIS_FIRST_WITH_ENGINE",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-HONDA_FIT_JAZZ-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -1080,13 +1102,19 @@
       "identifier_baseline_status": "CHASSIS_FIRST_WITH_ENGINE",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-HONDA_FREED-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
@@ -3456,13 +3484,19 @@
       "identifier_baseline_status": "CHASSIS_FIRST",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-MITSUBISHI_DELICA-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
@@ -3564,13 +3598,19 @@
       "identifier_baseline_status": "CHASSIS_FIRST",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-MITSUBISHI_OUTLANDER-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
@@ -3942,14 +3982,20 @@
       "identifier_baseline_status": "CHASSIS_FIRST",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-NISSAN_NOTE-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -4014,14 +4060,25 @@
       "identifier_baseline_status": "CHASSIS_FIRST_WITH_ENGINE",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-NISSAN_SERENA-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "JP-NISSAN_SERENA-002",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 2,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 2,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -4218,13 +4275,19 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-SUBARU_EXIGA-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
@@ -4236,14 +4299,20 @@
       "identifier_baseline_status": "CHASSIS_FIRST",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-SUBARU_FORESTER-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -4254,14 +4323,20 @@
       "identifier_baseline_status": "CHASSIS_FIRST",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-SUBARU_IMPREZA-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -4272,13 +4347,19 @@
       "identifier_baseline_status": "MAKE_WMI_ROUTING_ONLY",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-SUBARU_JUSTY-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
@@ -4416,14 +4497,20 @@
       "identifier_baseline_status": "CHASSIS_FIRST",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-SUBARU_XV_CROSSTREK-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -4776,14 +4863,20 @@
       "identifier_baseline_status": "CHASSIS_FIRST",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-SUZUKI_SWIFT-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -5364,14 +5457,20 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-TOYOTA_PASSO-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
@@ -5460,14 +5559,20 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "matched",
       "prior_discovery_source_count": 2,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "JP-TOYOTA_RAIZE-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
-      "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "fitment_evidence_count": 1,
+      "image_candidate_count": 1,
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
     },
