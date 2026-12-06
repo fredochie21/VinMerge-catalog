@@ -1,0 +1,1259 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-004",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Selected Japanese market configurations across 13 master IDs, scoped parts evidence and Hilux manual maintenance evidence",
+  "production_eligible": false,
+  "notes": [
+    "Source-documented facts are review-only; no exact VIN-level approval or commercial catalog reuse rights asserted.",
+    "Glow plug evidence is historical, not a claim of stock availability. Serial constraints and installation checks are mandatory.",
+    "Image candidates remain unapproved and un-ingested. Maintenance evidence is within the Hilux profile only, not a complete maintenance module or approval."
+  ],
+  "sources": {
+    "prado": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/en/newsroom/toyota/23825616.html",
+      "locator": "September 2009 Japanese launch, 2.7 litre petrol 4WD"
+    },
+    "pradoCoil": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/list.pdf#page=15",
+      "locator": "TRJ150W 2TR-FE row; historical catalogue"
+    },
+    "probox": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/en/detail/3737378",
+      "locator": "August 2014 update, Japanese gasoline 1.3/1.5 with CVT"
+    },
+    "proboxCoil": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/search/vehicle_type/result?car=%E3%83%97%E3%83%AD%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9&cc=&maker=%E3%83%88%E3%83%A8%E3%82%BF&product=2&type=1",
+      "locator": "NSP160V, NCP160V, NCP165V applications"
+    },
+    "harrier13": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/en/newsroom/toyota/22802526.html",
+      "locator": "2013 Japanese Harrier release"
+    },
+    "harrier20": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/jp/newsroom/toyota/32732514.html",
+      "locator": "June 2020 Harrier petrol and hybrid specifications"
+    },
+    "harrierCoil": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/image/upload/NR22-005.pdf",
+      "locator": "U5145 OE table p1 and Harrier applications p4"
+    },
+    "rav4": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/en/newsroom/toyota/27541875.html",
+      "locator": "2019 RAV4 Japan petrol powertrain table"
+    },
+    "toyotaPlug": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/image/upload/NR24-001.pdf#page=2",
+      "locator": "RAV4 and Harrier original-equivalent standard plug column; not RX upgrade"
+    },
+    "hilux23": {
+      "publisher": "Toyota",
+      "url": "https://toyota.jp/pages/contents/carlineup/archive/hilux/2023-12/pdf/hilux_main_s_202312.pdf#page=13",
+      "locator": "December 2023 Japan specification table GUN125 2GD-FTV"
+    },
+    "hilux17": {
+      "publisher": "Toyota",
+      "url": "https://toyota.jp/pages/contents/carlineup/archive/hilux/2017-09/pdf/hilux_main_s_201709.pdf#page=3",
+      "locator": "September 2017 Japan GUN125 engine and grades"
+    },
+    "hiluxManual": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/pdf/hilux/HILUX_OM_JP_M0K795_1_2308.pdf",
+      "locator": "Japanese owner manual edition 2308 printed pp381–383; maintenance quantities and specified fluids"
+    },
+    "dualis": {
+      "publisher": "Nissan",
+      "url": "https://global.nissannews.com/en/releases/070523-01-e?origin=channel-NNG1467",
+      "locator": "May 2007 Japanese Dualis launch"
+    },
+    "dualisCoil": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/list.pdf#page=20",
+      "locator": "Separate J10/NJ10 and KJ10/KNJ10 MR20DE applications"
+    },
+    "dualisO2": {
+      "publisher": "NTK",
+      "url": "https://ngk-sparkplugs.jp/ntk/o2_sensor/list.pdf#page=46",
+      "locator": "Dualis position-specific O2 sensor applications"
+    },
+    "juke": {
+      "publisher": "Nissan",
+      "url": "https://global.nissannews.com/en/releases/100609-01-e?origin=channel-NNG1449",
+      "locator": "June 2010 launch HR15DE"
+    },
+    "jukeCap": {
+      "publisher": "NTK",
+      "url": "https://www.ngk-sparkplugs.jp/ntk/radiator_cap/list.pdf#page=40",
+      "locator": "YF15 HR15DE historical cap application"
+    },
+    "cx5": {
+      "publisher": "Mazda",
+      "url": "https://newsroom.mazda.com/ja/publicity/release/2012/201202/120216a.html",
+      "locator": "2012 Japan CX-5 launch with SKYACTIV-D 2.2"
+    },
+    "cx3": {
+      "publisher": "Mazda",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2015/201502/150227b.html",
+      "locator": "2015 Japan launch SKYACTIV-D 1.5"
+    },
+    "axela": {
+      "publisher": "Mazda",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2013/201310/131009a.html",
+      "locator": "2013 Axela/Mazda3 announcement; diesel variant"
+    },
+    "atenza": {
+      "publisher": "Mazda",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2012/201211/121120a.html",
+      "locator": "2012 Atenza launch with 2.2 diesel"
+    },
+    "mazdaGlow": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/glow_plugs/list.pdf#page=19",
+      "locator": "Historical Mazda glow plug application list pp19–20; domestic aftermarket sales ended March 2023; chassis serial and monthly bounds"
+    },
+    "mitsubishi": {
+      "publisher": "Mitsubishi Motors",
+      "url": "https://www.mitsubishi-motors.com/jp/newsroom/important/detailg420_jp/pdf/entity_list_02.pdf#page=1",
+      "locator": "Manufacturer model/engine table for Pajero and RVR, 2016 revision"
+    },
+    "pajeroCoil": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/image/upload/NR24-005.pdf#page=1",
+      "locator": "2024 bulletin U5222 OE and V83W/V93W application"
+    },
+    "rvrCoil": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/search/vehicle_type/result?car=%EF%BC%B2%EF%BC%B6%EF%BC%B2&cc=&maker=%E4%B8%89%E8%8F%B1&product=2&type=1",
+      "locator": "GA3W 4B10 application"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "JP-TOYOTA_LAND_CRUISER_PRADO-001",
+      "canonical_model_id_candidate": "TOYOTA_LAND_CRUISER_PRADO",
+      "market": "JP",
+      "document_scope": "2009 Japanese 2.7 petrol configuration",
+      "model": "Toyota Land Cruiser Prado",
+      "engine": "2TR-FE",
+      "source_ids": [
+        "prado",
+        "pradoCoil"
+      ],
+      "claims": {
+        "frame_codes": [
+          "TRJ150W"
+        ],
+        "drivetrain": "4WD",
+        "transmission": "4AT at launch",
+        "notes": "Not later 6AT or diesel."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_PROBOX-001",
+      "canonical_model_id_candidate": "TOYOTA_PROBOX",
+      "market": "JP",
+      "document_scope": "2014 Japan update, 1.5 gasoline",
+      "model": "Toyota Probox",
+      "engine": "1NZ-FE",
+      "source_ids": [
+        "probox",
+        "proboxCoil"
+      ],
+      "claims": {
+        "frame_codes": [
+          "NCP160V",
+          "NCP165V"
+        ],
+        "transmission": "CVT"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_PROBOX-002",
+      "canonical_model_id_candidate": "TOYOTA_PROBOX",
+      "market": "JP",
+      "document_scope": "2014 Japan update, 1.3 gasoline",
+      "model": "Toyota Probox",
+      "engine": "1NR-FE",
+      "source_ids": [
+        "probox",
+        "proboxCoil"
+      ],
+      "claims": {
+        "frame_codes": [
+          "NSP160V"
+        ],
+        "transmission": "CVT"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_HARRIER-001",
+      "canonical_model_id_candidate": "TOYOTA_HARRIER",
+      "market": "JP",
+      "document_scope": "December 2013 Japanese gasoline configuration",
+      "model": "Toyota Harrier",
+      "engine": "3ZR-FAE",
+      "source_ids": [
+        "harrier13",
+        "harrierCoil"
+      ],
+      "claims": {
+        "frame_codes": [
+          "ZSU60W",
+          "ZSU65W"
+        ]
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_HARRIER-002",
+      "canonical_model_id_candidate": "TOYOTA_HARRIER",
+      "market": "JP",
+      "document_scope": "June 2020 Japanese gasoline version",
+      "model": "Toyota Harrier",
+      "engine": "M20A-FKS",
+      "source_ids": [
+        "harrier20",
+        "toyotaPlug"
+      ],
+      "claims": {
+        "frame_codes": [
+          "MXUA80",
+          "MXUA85"
+        ],
+        "transmission": "Direct Shift-CVT",
+        "drivetrain": "FWD/4WD"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_RAV4-001",
+      "canonical_model_id_candidate": "TOYOTA_RAV4",
+      "market": "JP",
+      "document_scope": "April 2019 Japanese gasoline configuration",
+      "model": "Toyota RAV4",
+      "engine": "M20A-FKS",
+      "source_ids": [
+        "rav4",
+        "toyotaPlug"
+      ],
+      "claims": {
+        "frame_codes": [
+          "MXAA52",
+          "MXAA54"
+        ],
+        "transmission": "Direct Shift-CVT",
+        "drivetrain": "FWD/4WD",
+        "notes": "Not A25A-FXS hybrid."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_HILUX-001",
+      "canonical_model_id_candidate": "TOYOTA_HILUX",
+      "market": "JP",
+      "document_scope": "Japan 2017 and 2023 specification snapshots; 2023 owner manual only for maintenance claims",
+      "model": "Toyota Hilux",
+      "engine": "2GD-FTV",
+      "source_ids": [
+        "hilux17",
+        "hilux23",
+        "hiluxManual"
+      ],
+      "claims": {
+        "frame_codes": [
+          "GUN125"
+        ],
+        "displacement_cc": 2393,
+        "fuel": "diesel",
+        "maintenance_evidence": {
+          "source_id": "hiluxManual",
+          "manual_edition": "2308",
+          "market": "JP",
+          "status": "PENDING_REVIEW",
+          "production_eligible": false,
+          "scope_note": "Do not extend to other markets, years or engines. Confirm manual and emissions configuration.",
+          "engine_oil": {
+            "without_filter_l": 7,
+            "with_filter_l": 7.5,
+            "recommended": "ACEA C5 SAE 0W-20",
+            "alternatives_if_unavailable": [
+              "JASO DL-1 SAE 0W-30",
+              "JASO DL-1 SAE 5W-30"
+            ],
+            "quantity_basis": "OEM reference for oil change; verify dipstick level"
+          },
+          "automatic_transmission": {
+            "fluid": "Toyota ATF WS",
+            "reference_capacity_l": 9.5,
+            "quantity_basis": "OEM reference capacity, NOT drain-and-fill or service quantity",
+            "notes": "Manual refers replacement to Toyota dealer"
+          }
+        }
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-NISSAN_QASHQAI_DUALIS-001",
+      "canonical_model_id_candidate": "NISSAN_QASHQAI_DUALIS",
+      "market": "JP",
+      "document_scope": "Japanese Dualis MR20DE only",
+      "model": "Nissan Dualis",
+      "engine": "MR20DE",
+      "source_ids": [
+        "dualis",
+        "dualisCoil",
+        "dualisO2"
+      ],
+      "claims": {
+        "frame_codes": [
+          "J10",
+          "NJ10",
+          "KJ10",
+          "KNJ10"
+        ],
+        "notes": "Do not extend to all overseas Qashqai engines or generations."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-NISSAN_JUKE-001",
+      "canonical_model_id_candidate": "NISSAN_JUKE",
+      "market": "JP",
+      "document_scope": "2010 Japan 1.5 gasoline",
+      "model": "Nissan Juke",
+      "engine": "HR15DE",
+      "source_ids": [
+        "juke",
+        "jukeCap"
+      ],
+      "claims": {
+        "frame_codes": [
+          "YF15"
+        ]
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MAZDA_CX_3-001",
+      "canonical_model_id_candidate": "MAZDA_CX_3",
+      "market": "JP",
+      "document_scope": "2015 Japanese SKYACTIV-D 1.5",
+      "model": "Mazda CX-3",
+      "engine": "S5-DPTS",
+      "source_ids": [
+        "cx3",
+        "mazdaGlow"
+      ],
+      "claims": {
+        "frame_codes": [
+          "DK5FW",
+          "DK5AW"
+        ],
+        "fuel": "diesel"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MAZDA_CX_5-001",
+      "canonical_model_id_candidate": "MAZDA_CX_5",
+      "market": "JP",
+      "document_scope": "2012 Japanese SKYACTIV-D 2.2",
+      "model": "Mazda CX-5",
+      "engine": "SH-VPTS",
+      "source_ids": [
+        "cx5",
+        "mazdaGlow"
+      ],
+      "claims": {
+        "frame_codes": [
+          "KE2FW",
+          "KE2AW"
+        ],
+        "fuel": "diesel",
+        "notes": "Separate serial thresholds for 2WD and AWD."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MAZDA_AXELA_MAZDA3-002",
+      "canonical_model_id_candidate": "MAZDA_AXELA_MAZDA3",
+      "market": "JP",
+      "document_scope": "2013 announcement for Japanese 2.2 diesel; supplier interval is not retail launch",
+      "model": "Mazda Axela Sport",
+      "engine": "SH-VPTR",
+      "source_ids": [
+        "axela",
+        "mazdaGlow"
+      ],
+      "claims": {
+        "frame_codes": [
+          "BM2FS"
+        ],
+        "fuel": "diesel",
+        "notes": "Axela is the regional Mazda3 name; not all Mazda3 diesel variants."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MAZDA_ATENZA_MAZDA6-002",
+      "canonical_model_id_candidate": "MAZDA_ATENZA_MAZDA6",
+      "market": "JP",
+      "document_scope": "2012 Japanese 2.2 diesel sedan",
+      "model": "Mazda Atenza sedan",
+      "engine": "SH-VPTR",
+      "source_ids": [
+        "atenza",
+        "mazdaGlow"
+      ],
+      "claims": {
+        "frame_codes": [
+          "GJ2FP"
+        ],
+        "fuel": "diesel"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MITSUBISHI_PAJERO_MONTERO-001",
+      "canonical_model_id_candidate": "MITSUBISHI_PAJERO_MONTERO",
+      "market": "JP",
+      "document_scope": "Japanese 2006-generation 3.0 gasoline (not diesel or Pajero Sport)",
+      "model": "Mitsubishi Pajero",
+      "engine": "6G72",
+      "source_ids": [
+        "mitsubishi",
+        "pajeroCoil"
+      ],
+      "claims": {
+        "frame_codes": [
+          "V83W",
+          "V93W"
+        ]
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MITSUBISHI_RVR_ASX-001",
+      "canonical_model_id_candidate": "MITSUBISHI_RVR_ASX",
+      "market": "JP",
+      "document_scope": "Japanese RVR 1.8 gasoline 2010 configuration",
+      "model": "Mitsubishi RVR",
+      "engine": "4B10",
+      "source_ids": [
+        "mitsubishi",
+        "rvrCoil"
+      ],
+      "claims": {
+        "frame_codes": [
+          "GA3W"
+        ],
+        "transmission": "CVT",
+        "drivetrain": "2WD/4WD",
+        "notes": "No blanket ASX or later GA4W mapping."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [
+    {
+      "model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "frame_codes": [
+        "TRJ150W"
+      ],
+      "engine": "2TR-FE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5166",
+      "oe_reference": "90919-02260",
+      "from_month": "2009-09",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "pradoCoil",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical list, open end not proof of indefinite coverage. Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "TOYOTA_PROBOX",
+      "frame_codes": [
+        "NCP160V",
+        "NCP165V"
+      ],
+      "engine": "1NZ-FE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5166",
+      "oe_reference": "90919-02260",
+      "from_month": "2014-08",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "proboxCoil",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": " Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "TOYOTA_PROBOX",
+      "frame_codes": [
+        "NSP160V"
+      ],
+      "engine": "1NR-FE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5281",
+      "oe_reference": "90919-02257",
+      "from_month": "2014-08",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "proboxCoil",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": " Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "TOYOTA_HARRIER",
+      "frame_codes": [
+        "ZSU60W",
+        "ZSU65W"
+      ],
+      "engine": "3ZR-FAE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5145",
+      "oe_reference": "90919-02258",
+      "from_month": "2013-12",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "harrierCoil",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical 2022 bulletin. Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "TOYOTA_HARRIER",
+      "frame_codes": [
+        "MXUA80",
+        "MXUA85"
+      ],
+      "engine": "M20A-FKS",
+      "category": "Spark plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "DILKAR7S8",
+      "oe_reference": null,
+      "from_month": "2020-06",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "toyotaPlug",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Standard plug column, not an RX upgrade number; OE unresolved. Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "TOYOTA_RAV4",
+      "frame_codes": [
+        "MXAA52",
+        "MXAA54"
+      ],
+      "engine": "M20A-FKS",
+      "category": "Spark plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "DILKAR7S8",
+      "oe_reference": null,
+      "from_month": "2019-04",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "toyotaPlug",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Standard plug column; OE unresolved. Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "NISSAN_QASHQAI_DUALIS",
+      "frame_codes": [
+        "J10",
+        "NJ10"
+      ],
+      "engine": "MR20DE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5280",
+      "oe_reference": "22448-1KT0A",
+      "from_month": "2007-05",
+      "to_month": "2014-03",
+      "quantity": 4,
+      "source_id": "dualisCoil",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": " Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "NISSAN_QASHQAI_DUALIS",
+      "frame_codes": [
+        "KJ10",
+        "KNJ10"
+      ],
+      "engine": "MR20DE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5280",
+      "oe_reference": "22448-1KT0A",
+      "from_month": "2007-12",
+      "to_month": "2014-03",
+      "quantity": 4,
+      "source_id": "dualisCoil",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": " Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "NISSAN_QASHQAI_DUALIS",
+      "frame_codes": [
+        "J10",
+        "NJ10"
+      ],
+      "engine": "MR20DE",
+      "category": "Oxygen sensor",
+      "brand": "NTK",
+      "manufacturer_part_number": "OZA603-EN4",
+      "oe_reference": "22690-EN200",
+      "from_month": "2007-05",
+      "to_month": null,
+      "quantity": 1,
+      "source_id": "dualisO2",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Manifold position; never substitute muffler sensor. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "position": "exhaust_manifold"
+    },
+    {
+      "model_id": "NISSAN_QASHQAI_DUALIS",
+      "frame_codes": [
+        "J10",
+        "NJ10"
+      ],
+      "engine": "MR20DE",
+      "category": "Oxygen sensor",
+      "brand": "NTK",
+      "manufacturer_part_number": "OZA603-EN8",
+      "oe_reference": "226A0-EN21A",
+      "from_month": "2007-05",
+      "to_month": null,
+      "quantity": 1,
+      "source_id": "dualisO2",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Muffler position per supplier. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "position": "muffler"
+    },
+    {
+      "model_id": "NISSAN_QASHQAI_DUALIS",
+      "frame_codes": [
+        "KJ10",
+        "KNJ10"
+      ],
+      "engine": "MR20DE",
+      "category": "Oxygen sensor",
+      "brand": "NTK",
+      "manufacturer_part_number": "OZA603-EN4",
+      "oe_reference": "22690-EN200",
+      "from_month": "2007-12",
+      "to_month": "2010-08",
+      "quantity": 1,
+      "source_id": "dualisO2",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Later manifold row has no part specified; must not extrapolate. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "position": "exhaust_manifold"
+    },
+    {
+      "model_id": "NISSAN_QASHQAI_DUALIS",
+      "frame_codes": [
+        "KJ10",
+        "KNJ10"
+      ],
+      "engine": "MR20DE",
+      "category": "Oxygen sensor",
+      "brand": "NTK",
+      "manufacturer_part_number": "OZA603-EN8",
+      "oe_reference": "226A0-EN21A",
+      "from_month": "2007-12",
+      "to_month": null,
+      "quantity": 1,
+      "source_id": "dualisO2",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Source has pre/post 2010-08 rows with same muffler part; source leaves latter open. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "position": "muffler"
+    },
+    {
+      "model_id": "NISSAN_JUKE",
+      "frame_codes": [
+        "YF15"
+      ],
+      "engine": "HR15DE",
+      "category": "Radiator cap",
+      "brand": "NTK",
+      "manufacturer_part_number": "P539A",
+      "oe_reference": "21430-7995B",
+      "from_month": "2010-07",
+      "to_month": null,
+      "quantity": null,
+      "source_id": "jukeCap",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Verify exact cooling system and cap pressure; do not infer sales launch from supplier start. Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "MAZDA_CX_3",
+      "frame_codes": [
+        "DK5FW"
+      ],
+      "engine": "S5-DPTS",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ115",
+      "oe_reference": "S550-18-601",
+      "from_month": "2015-02",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "DK5FW",
+        "min_inclusive": 100001,
+        "max_inclusive": null
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_CX_3",
+      "frame_codes": [
+        "DK5AW"
+      ],
+      "engine": "S5-DPTS",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ115",
+      "oe_reference": "S550-18-601",
+      "from_month": "2015-02",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "DK5AW",
+        "min_inclusive": 100001,
+        "max_inclusive": null
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "frame_codes": [
+        "KE2FW"
+      ],
+      "engine": "SH-VPTS",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ113",
+      "oe_reference": "SH01-18-601A",
+      "from_month": "2012-02",
+      "to_month": "2015-01",
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "KE2FW",
+        "min_inclusive": 100001,
+        "max_inclusive": 139891
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "frame_codes": [
+        "KE2FW"
+      ],
+      "engine": "SH-VPTS",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ115",
+      "oe_reference": "S550-18-601",
+      "from_month": "2012-02",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "KE2FW",
+        "min_inclusive": 139892,
+        "max_inclusive": null
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "frame_codes": [
+        "KE2AW"
+      ],
+      "engine": "SH-VPTS",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ113",
+      "oe_reference": "SH01-18-601A",
+      "from_month": "2012-02",
+      "to_month": "2015-01",
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "KE2AW",
+        "min_inclusive": 100001,
+        "max_inclusive": 131721
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "frame_codes": [
+        "KE2AW"
+      ],
+      "engine": "SH-VPTS",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ115",
+      "oe_reference": "S550-18-601",
+      "from_month": "2012-02",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "KE2AW",
+        "min_inclusive": 131722,
+        "max_inclusive": null
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_AXELA_MAZDA3",
+      "frame_codes": [
+        "BM2FS"
+      ],
+      "engine": "SH-VPTR",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ113",
+      "oe_reference": "SH01-18-601A",
+      "from_month": "2013-11",
+      "to_month": "2014-07",
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "BM2FS",
+        "min_inclusive": 100001,
+        "max_inclusive": null
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_AXELA_MAZDA3",
+      "frame_codes": [
+        "BM2FS"
+      ],
+      "engine": "SH-VPTR",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ115",
+      "oe_reference": "S550-18-601",
+      "from_month": "2014-08",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "BM2FS",
+        "min_inclusive": 100001,
+        "max_inclusive": null
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_ATENZA_MAZDA6",
+      "frame_codes": [
+        "GJ2FP"
+      ],
+      "engine": "SH-VPTR",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ113",
+      "oe_reference": "SH01-18-601A",
+      "from_month": "2012-11",
+      "to_month": "2014-11",
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "GJ2FP",
+        "min_inclusive": 100001,
+        "max_inclusive": 111065
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MAZDA_ATENZA_MAZDA6",
+      "frame_codes": [
+        "GJ2FP"
+      ],
+      "engine": "SH-VPTR",
+      "category": "Glow plug",
+      "brand": "NGK",
+      "manufacturer_part_number": "CZ115",
+      "oe_reference": "S550-18-601",
+      "from_month": "2014-11",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "mazdaGlow",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Historical evidence only; domestic aftermarket sales ended March 2023. Confirm installed plug part number and electrical specification. Chassis serial ranges are supplier application boundaries, not actual vehicle IDs. Supplier date scope only; verify original part, vehicle configuration and current application before release.",
+      "chassis_serial_constraint": {
+        "frame_code": "GJ2FP",
+        "min_inclusive": 111066,
+        "max_inclusive": null
+      },
+      "supplier_availability_status": "HISTORICAL_JP_AFTERMARKET_SALES_ENDED_2023_03",
+      "match_requirements": [
+        "frame_code",
+        "engine_code",
+        "chassis_serial",
+        "installed_part_number",
+        "electrical_specification"
+      ]
+    },
+    {
+      "model_id": "MITSUBISHI_PAJERO_MONTERO",
+      "frame_codes": [
+        "V83W",
+        "V93W"
+      ],
+      "engine": "6G72",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5222",
+      "oe_reference": "1832A031",
+      "from_month": "2006-08",
+      "to_month": "2019-08",
+      "quantity": 6,
+      "source_id": "pajeroCoil",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": " Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    },
+    {
+      "model_id": "MITSUBISHI_RVR_ASX",
+      "frame_codes": [
+        "GA3W"
+      ],
+      "engine": "4B10",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5311",
+      "oe_reference": "1832A016",
+      "from_month": "2010-02",
+      "to_month": "2012-09",
+      "quantity": 4,
+      "source_id": "rvrCoil",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": " Supplier date scope only; verify original part, vehicle configuration and current application before release."
+    }
+  ],
+  "images": [
+    {
+      "model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "scope": "TRJ150W TX Argento Cross 4WD, front; 2015 photo not 2009 launch styling",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_LAND_CRUISER_PRADO_TX_%22Argento_Cross%22_4WD_(TRJ150W)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PROBOX",
+      "scope": "NSP160V DX, 2014 front",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_PROBOX_DX_(NSP160V)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_HARRIER",
+      "scope": "ZSU60W Elegance 2014 front; not MXUA series",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_ELEGANCE_(ZSU60W)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_RAV4",
+      "scope": "MXAA54 Adventure, 2019 front",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Adventure_(6BA-MXAA54-ANXVB)_front.jpg",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_HILUX",
+      "scope": "QDF-GUN125-DTTHH Z, 2017 front",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_HILUX_Z_(QDF-GUN125-DTTHH)_front.jpg",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "scope": "KE2FW XD, 2014 front",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mazda_CX-5_XD_(KE2FW)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "MAZDA_CX_3",
+      "scope": "DK5FW XD, 2015 front",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mazda_CX-3_XD_(DK5FW)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    }
+  ]
+}
