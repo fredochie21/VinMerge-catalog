@@ -1,0 +1,1171 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-049",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Japanese-market vehicle-specific supplier oil-only and oil-plus-filter reference quantities",
+  "production_eligible": false,
+  "notes": [
+    "Supplier warns that oil quantities can differ even where type and year match; confirm OEM manual, exact engine and level. No specification, service interval or universal capacity inferred. The locator includes the explicit model heading, frame, engine and original date range."
+  ],
+  "sources": {
+    "joyfull-mag-power-v1v2": {
+      "publisher": "Joyfull",
+      "url": "https://www.joy-full.co.jp/assets/download/magnet-power-oil-filter-vol1ver2.pdf",
+      "locator": "Magnet Power Oil Filter catalogue; model-specific table heading and frame/engine row retained"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "JOYFULL-DAIHATSU_ATRAI-049",
+      "canonical_model_id_candidate": "DAIHATSU_ATRAI",
+      "model": "ATRAI WAGON",
+      "engine": "KF-VET turbo",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "ATRAI WAGON heading, S700V, KF-VET turbo, R3.12 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "S700V",
+        "date_range_as_reported": "R3.12 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-DAIHATSU_BOON-049",
+      "canonical_model_id_candidate": "DAIHATSU_BOON",
+      "model": "BOON",
+      "engine": "1KR-FE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "BOON heading, M700S, 1KR-FE, R4.9 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "M700S",
+        "date_range_as_reported": "R4.9 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-DAIHATSU_HIJET-049",
+      "canonical_model_id_candidate": "DAIHATSU_HIJET",
+      "model": "HIJET TRUCK",
+      "engine": "KF-VE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "HIJET TRUCK heading, S500P, KF-VE, H26.9 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "S500P",
+        "date_range_as_reported": "H26.9 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-DAIHATSU_TANTO-049",
+      "canonical_model_id_candidate": "DAIHATSU_TANTO",
+      "model": "TANTO",
+      "engine": "KF-VE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "TANTO heading, LA650S, KF-VE, R1.7 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "LA650S",
+        "date_range_as_reported": "R1.7 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-DAIHATSU_WAKE-049",
+      "canonical_model_id_candidate": "DAIHATSU_WAKE",
+      "model": "WAKE",
+      "engine": "KF-VE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "WAKE heading, LA700S, KF-VE, H26.11–R4.8; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "LA700S",
+        "date_range_as_reported": "H26.11–R4.8"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_AIRWAVE-049",
+      "canonical_model_id_candidate": "HONDA_AIRWAVE",
+      "model": "AIRWAVE",
+      "engine": "L15A",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "AIRWAVE heading, GJ1, L15A, H17.4–H22.8; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "GJ1",
+        "date_range_as_reported": "H17.4–H22.8"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_GRACE-049",
+      "canonical_model_id_candidate": "HONDA_GRACE",
+      "model": "GRACE",
+      "engine": "L15B",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "GRACE heading, GM6, L15B, H27.6–R2.7; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "GM6",
+        "date_range_as_reported": "H27.6–R2.7"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_FIT_JAZZ-049",
+      "canonical_model_id_candidate": "HONDA_FIT_JAZZ",
+      "model": "FIT",
+      "engine": "L13A",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "FIT heading, GE6, L13A, H19.10–H25.9; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "GE6",
+        "date_range_as_reported": "H19.10–H25.9"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_MOBILIO-049",
+      "canonical_model_id_candidate": "HONDA_MOBILIO",
+      "model": "MOBILIO",
+      "engine": "L15A",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "MOBILIO heading, GB1, L15A, H17.12–H20.6; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "GB1",
+        "date_range_as_reported": "H17.12–H20.6"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_N_BOX-049",
+      "canonical_model_id_candidate": "HONDA_N_BOX",
+      "model": "N-BOX",
+      "engine": "S07B",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "N-BOX heading, JF5, S07B, R5.10 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "JF5",
+        "date_range_as_reported": "R5.10 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_N_ONE-049",
+      "canonical_model_id_candidate": "HONDA_N_ONE",
+      "model": "N-ONE",
+      "engine": "S07B",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "N-ONE heading, JG3, S07B, R2.11 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "JG3",
+        "date_range_as_reported": "R2.11 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_N_WGN-049",
+      "canonical_model_id_candidate": "HONDA_N_WGN",
+      "model": "N-WGN",
+      "engine": "S07B",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "N-WGN heading, JH3, S07B, R1.8 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "JH3",
+        "date_range_as_reported": "R1.8 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_SHUTTLE-049",
+      "canonical_model_id_candidate": "HONDA_SHUTTLE",
+      "model": "SHUTTLE",
+      "engine": "L15B",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "SHUTTLE heading, GK8, L15B, H27.5–R4.11; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "GK8",
+        "date_range_as_reported": "H27.5–R4.11"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-HONDA_STEPWGN-049",
+      "canonical_model_id_candidate": "HONDA_STEPWGN",
+      "model": "STEP WGN",
+      "engine": "K20A",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "STEP WGN heading, RG1, K20A, H17.5–H21.10; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "RG1",
+        "date_range_as_reported": "H17.5–H21.10"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-LEXUS_ES-049",
+      "canonical_model_id_candidate": "LEXUS_ES",
+      "model": "LEXUS ES",
+      "engine": "A25A-FXS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "LEXUS ES heading, AXZH10, A25A-FXS, H30.10–R2.8; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "AXZH10",
+        "date_range_as_reported": "H30.10–R2.8"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-LEXUS_NX-049",
+      "canonical_model_id_candidate": "LEXUS_NX",
+      "model": "LEXUS NX",
+      "engine": "T24A-FTS turbo",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "LEXUS NX heading, TAZA25, T24A-FTS turbo, R3.11 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "TAZA25",
+        "date_range_as_reported": "R3.11 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-LEXUS_RX-049",
+      "canonical_model_id_candidate": "LEXUS_RX",
+      "model": "LEXUS RX",
+      "engine": "T24A-FTS turbo",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "LEXUS RX heading, TALA10, T24A-FTS turbo, R4.11 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "TALA10",
+        "date_range_as_reported": "R4.11 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-LEXUS_UX-049",
+      "canonical_model_id_candidate": "LEXUS_UX",
+      "model": "LEXUS UX",
+      "engine": "M20A-FKS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "LEXUS UX heading, MZAA10, M20A-FKS, H30.11 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "MZAA10",
+        "date_range_as_reported": "H30.11 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-TOYOTA_CROWN-049",
+      "canonical_model_id_candidate": "TOYOTA_CROWN",
+      "model": "CROWN HYBRID",
+      "engine": "A25A-FXS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "CROWN HYBRID heading, AZSH20, A25A-FXS, H30.6–R4.7; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "AZSH20",
+        "date_range_as_reported": "H30.6–R4.7"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-TOYOTA_PASSO-049",
+      "canonical_model_id_candidate": "TOYOTA_PASSO",
+      "model": "PASSO",
+      "engine": "1KR-FE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PASSO heading, M700A, 1KR-FE, R4.9–R5.10; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "M700A",
+        "date_range_as_reported": "R4.9–R5.10"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-TOYOTA_NOAH-049",
+      "canonical_model_id_candidate": "TOYOTA_NOAH",
+      "model": "NOAH HYBRID",
+      "engine": "2ZR-FXE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "NOAH HYBRID heading, ZWR90W, 2ZR-FXE, R4.1 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "ZWR90W",
+        "date_range_as_reported": "R4.1 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-TOYOTA_VOXY-049",
+      "canonical_model_id_candidate": "TOYOTA_VOXY",
+      "model": "VOXY HYBRID",
+      "engine": "2ZR-FXE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "VOXY HYBRID heading, ZWR80G, 2ZR-FXE, H29.9–R4.1; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "ZWR80G",
+        "date_range_as_reported": "H29.9–R4.1"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-TOYOTA_LAND_CRUISER_PRADO-049",
+      "canonical_model_id_candidate": "TOYOTA_LAND_CRUISER_PRADO",
+      "model": "LAND CRUISER PRADO 3DOOR",
+      "engine": "3RZ-FE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "LAND CRUISER PRADO 3DOOR heading, RZJ125W, 3RZ-FE, H14.10–H16.8; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "RZJ125W",
+        "date_range_as_reported": "H14.10–H16.8"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-TOYOTA_VITZ_YARIS-049",
+      "canonical_model_id_candidate": "TOYOTA_VITZ_YARIS",
+      "model": "YARIS",
+      "engine": "M15A-FKS",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "YARIS heading, MXPA10, M15A-FKS, R2.2 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "MXPA10",
+        "date_range_as_reported": "R2.2 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-SUZUKI_EVERY-049",
+      "canonical_model_id_candidate": "SUZUKI_EVERY",
+      "model": "EVERY VAN",
+      "engine": "R06A",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "EVERY VAN heading, DA17V, R06A, H27.2 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "DA17V",
+        "date_range_as_reported": "H27.2 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-SUZUKI_SOLIO-049",
+      "canonical_model_id_candidate": "SUZUKI_SOLIO",
+      "model": "SOLIO",
+      "engine": "K12C",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "SOLIO heading, MA27S, K12C, R2.12 onward; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "MA27S",
+        "date_range_as_reported": "R2.12 onward"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-SUZUKI_WAGON_R-049",
+      "canonical_model_id_candidate": "SUZUKI_WAGON_R",
+      "model": "WAGON R",
+      "engine": "R06A",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "WAGON R heading, MH35S, R06A, H29.2–R2.1; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "MH35S",
+        "date_range_as_reported": "H29.2–R2.1"
+      }
+    },
+    {
+      "profile_key": "JOYFULL-SUZUKI_SPACIA-049",
+      "canonical_model_id_candidate": "SUZUKI_SPACIA",
+      "model": "SPACIA",
+      "engine": "R06A",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact stated frame and engine row; supplier reference",
+      "source_ids": [
+        "joyfull-mag-power-v1v2"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "SPACIA heading, MK53S, R06A, H29.12–R5.11; oil-only and oil-plus-filter columns",
+        "frame_code_as_reported": "MK53S",
+        "date_range_as_reported": "H29.12–R5.11"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": [],
+  "maintenance": [
+    {
+      "model_id": "DAIHATSU_ATRAI",
+      "profile_key": "JOYFULL-DAIHATSU_ATRAI-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "ATRAI WAGON heading, S700V, KF-VET turbo, R3.12 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "S700V"
+      ],
+      "engine": "KF-VET turbo",
+      "from_month": "2021-12",
+      "to_month": null,
+      "oil_only_l": 3.15,
+      "oil_and_filter_l": 3.35,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "DAIHATSU_BOON",
+      "profile_key": "JOYFULL-DAIHATSU_BOON-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "BOON heading, M700S, 1KR-FE, R4.9 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "M700S"
+      ],
+      "engine": "1KR-FE",
+      "from_month": "2022-09",
+      "to_month": null,
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.1,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "DAIHATSU_HIJET",
+      "profile_key": "JOYFULL-DAIHATSU_HIJET-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "HIJET TRUCK heading, S500P, KF-VE, H26.9 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "S500P"
+      ],
+      "engine": "KF-VE",
+      "from_month": "2014-09",
+      "to_month": null,
+      "oil_only_l": 3.15,
+      "oil_and_filter_l": 3.35,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "DAIHATSU_TANTO",
+      "profile_key": "JOYFULL-DAIHATSU_TANTO-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "TANTO heading, LA650S, KF-VE, R1.7 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "LA650S"
+      ],
+      "engine": "KF-VE",
+      "from_month": "2019-07",
+      "to_month": null,
+      "oil_only_l": 3.05,
+      "oil_and_filter_l": 3.25,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "DAIHATSU_WAKE",
+      "profile_key": "JOYFULL-DAIHATSU_WAKE-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "WAKE heading, LA700S, KF-VE, H26.11–R4.8; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "LA700S"
+      ],
+      "engine": "KF-VE",
+      "from_month": "2014-11",
+      "to_month": "2022-08",
+      "oil_only_l": 2.7,
+      "oil_and_filter_l": 2.9,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_AIRWAVE",
+      "profile_key": "JOYFULL-HONDA_AIRWAVE-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "AIRWAVE heading, GJ1, L15A, H17.4–H22.8; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GJ1"
+      ],
+      "engine": "L15A",
+      "from_month": "2005-04",
+      "to_month": "2010-08",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.6,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_GRACE",
+      "profile_key": "JOYFULL-HONDA_GRACE-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "GRACE heading, GM6, L15B, H27.6–R2.7; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GM6"
+      ],
+      "engine": "L15B",
+      "from_month": "2015-06",
+      "to_month": "2020-07",
+      "oil_only_l": 3.1,
+      "oil_and_filter_l": 3.3,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_FIT_JAZZ",
+      "profile_key": "JOYFULL-HONDA_FIT_JAZZ-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "FIT heading, GE6, L13A, H19.10–H25.9; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GE6"
+      ],
+      "engine": "L13A",
+      "from_month": "2007-10",
+      "to_month": "2013-09",
+      "oil_only_l": 3.0,
+      "oil_and_filter_l": 3.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_MOBILIO",
+      "profile_key": "JOYFULL-HONDA_MOBILIO-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "MOBILIO heading, GB1, L15A, H17.12–H20.6; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GB1"
+      ],
+      "engine": "L15A",
+      "from_month": "2005-12",
+      "to_month": "2008-06",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.6,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_N_BOX",
+      "profile_key": "JOYFULL-HONDA_N_BOX-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "N-BOX heading, JF5, S07B, R5.10 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "JF5"
+      ],
+      "engine": "S07B",
+      "from_month": "2023-10",
+      "to_month": null,
+      "oil_only_l": 2.4,
+      "oil_and_filter_l": 2.8,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_N_ONE",
+      "profile_key": "JOYFULL-HONDA_N_ONE-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "N-ONE heading, JG3, S07B, R2.11 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "JG3"
+      ],
+      "engine": "S07B",
+      "from_month": "2020-11",
+      "to_month": null,
+      "oil_only_l": 2.4,
+      "oil_and_filter_l": 2.8,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_N_WGN",
+      "profile_key": "JOYFULL-HONDA_N_WGN-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "N-WGN heading, JH3, S07B, R1.8 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "JH3"
+      ],
+      "engine": "S07B",
+      "from_month": "2019-08",
+      "to_month": null,
+      "oil_only_l": 2.4,
+      "oil_and_filter_l": 2.8,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_SHUTTLE",
+      "profile_key": "JOYFULL-HONDA_SHUTTLE-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "SHUTTLE heading, GK8, L15B, H27.5–R4.11; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GK8"
+      ],
+      "engine": "L15B",
+      "from_month": "2015-05",
+      "to_month": "2022-11",
+      "oil_only_l": 3.1,
+      "oil_and_filter_l": 3.3,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "HONDA_STEPWGN",
+      "profile_key": "JOYFULL-HONDA_STEPWGN-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "STEP WGN heading, RG1, K20A, H17.5–H21.10; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "RG1"
+      ],
+      "engine": "K20A",
+      "from_month": "2005-05",
+      "to_month": "2009-10",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "LEXUS_ES",
+      "profile_key": "JOYFULL-LEXUS_ES-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "LEXUS ES heading, AXZH10, A25A-FXS, H30.10–R2.8; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "AXZH10"
+      ],
+      "engine": "A25A-FXS",
+      "from_month": "2018-10",
+      "to_month": "2020-08",
+      "oil_only_l": 4.2,
+      "oil_and_filter_l": 4.5,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "LEXUS_NX",
+      "profile_key": "JOYFULL-LEXUS_NX-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "LEXUS NX heading, TAZA25, T24A-FTS turbo, R3.11 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "TAZA25"
+      ],
+      "engine": "T24A-FTS turbo",
+      "from_month": "2021-11",
+      "to_month": null,
+      "oil_only_l": 5.0,
+      "oil_and_filter_l": 5.3,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "LEXUS_RX",
+      "profile_key": "JOYFULL-LEXUS_RX-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "LEXUS RX heading, TALA10, T24A-FTS turbo, R4.11 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "TALA10"
+      ],
+      "engine": "T24A-FTS turbo",
+      "from_month": "2022-11",
+      "to_month": null,
+      "oil_only_l": 5.0,
+      "oil_and_filter_l": 5.3,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "LEXUS_UX",
+      "profile_key": "JOYFULL-LEXUS_UX-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "LEXUS UX heading, MZAA10, M20A-FKS, H30.11 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "MZAA10"
+      ],
+      "engine": "M20A-FKS",
+      "from_month": "2018-11",
+      "to_month": null,
+      "oil_only_l": 4.3,
+      "oil_and_filter_l": 4.6,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "TOYOTA_CROWN",
+      "profile_key": "JOYFULL-TOYOTA_CROWN-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "CROWN HYBRID heading, AZSH20, A25A-FXS, H30.6–R4.7; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "AZSH20"
+      ],
+      "engine": "A25A-FXS",
+      "from_month": "2018-06",
+      "to_month": "2022-07",
+      "oil_only_l": 4.6,
+      "oil_and_filter_l": 5.0,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "JOYFULL-TOYOTA_PASSO-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "PASSO heading, M700A, 1KR-FE, R4.9–R5.10; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "M700A"
+      ],
+      "engine": "1KR-FE",
+      "from_month": "2022-09",
+      "to_month": "2023-10",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.1,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "TOYOTA_NOAH",
+      "profile_key": "JOYFULL-TOYOTA_NOAH-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "NOAH HYBRID heading, ZWR90W, 2ZR-FXE, R4.1 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZWR90W"
+      ],
+      "engine": "2ZR-FXE",
+      "from_month": "2022-01",
+      "to_month": null,
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "TOYOTA_VOXY",
+      "profile_key": "JOYFULL-TOYOTA_VOXY-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "VOXY HYBRID heading, ZWR80G, 2ZR-FXE, H29.9–R4.1; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZWR80G"
+      ],
+      "engine": "2ZR-FXE",
+      "from_month": "2017-09",
+      "to_month": "2022-01",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "profile_key": "JOYFULL-TOYOTA_LAND_CRUISER_PRADO-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "LAND CRUISER PRADO 3DOOR heading, RZJ125W, 3RZ-FE, H14.10–H16.8; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "RZJ125W"
+      ],
+      "engine": "3RZ-FE",
+      "from_month": "2002-10",
+      "to_month": "2004-08",
+      "oil_only_l": 4.4,
+      "oil_and_filter_l": 5.1,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "TOYOTA_VITZ_YARIS",
+      "profile_key": "JOYFULL-TOYOTA_VITZ_YARIS-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "YARIS heading, MXPA10, M15A-FKS, R2.2 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "MXPA10"
+      ],
+      "engine": "M15A-FKS",
+      "from_month": "2020-02",
+      "to_month": null,
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.4,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "SUZUKI_EVERY",
+      "profile_key": "JOYFULL-SUZUKI_EVERY-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "EVERY VAN heading, DA17V, R06A, H27.2 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "DA17V"
+      ],
+      "engine": "R06A",
+      "from_month": "2015-02",
+      "to_month": null,
+      "oil_only_l": 2.7,
+      "oil_and_filter_l": 2.8,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "SUZUKI_SOLIO",
+      "profile_key": "JOYFULL-SUZUKI_SOLIO-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "SOLIO heading, MA27S, K12C, R2.12 onward; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "MA27S"
+      ],
+      "engine": "K12C",
+      "from_month": "2020-12",
+      "to_month": null,
+      "oil_only_l": 3.1,
+      "oil_and_filter_l": 3.3,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "SUZUKI_WAGON_R",
+      "profile_key": "JOYFULL-SUZUKI_WAGON_R-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "WAGON R heading, MH35S, R06A, H29.2–R2.1; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "MH35S"
+      ],
+      "engine": "R06A",
+      "from_month": "2017-02",
+      "to_month": "2020-01",
+      "oil_only_l": 2.4,
+      "oil_and_filter_l": 2.6,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    },
+    {
+      "model_id": "SUZUKI_SPACIA",
+      "profile_key": "JOYFULL-SUZUKI_SPACIA-049",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "joyfull-mag-power-v1v2",
+      "source_locator": "SPACIA heading, MK53S, R06A, H29.12–R5.11; oil-only and oil-plus-filter columns",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "MK53S"
+      ],
+      "engine": "R06A",
+      "from_month": "2017-12",
+      "to_month": "2023-11",
+      "oil_only_l": 2.4,
+      "oil_and_filter_l": 2.6,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only, not OEM-confirmed; verify service manual and final dipstick/level procedure."
+    }
+  ]
+}
