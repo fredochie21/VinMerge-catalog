@@ -36,10 +36,23 @@ def search(r):
  if not hits:return i,None,'no qualifying exact title'
  _,_,p,v,m=min(hits,key=lambda h:h[:2]);return i,dict(search_label=name,file_title=p['title'],pageid=p['pageid'],imageinfo={k:z for k,z in v.items() if k!='extmetadata'},metadata=m),None
 outpath=C/'commons-title-candidates.json';out=json.loads(outpath.read_text()) if outpath.exists() else {};errpath=C/'commons-title-attempts.json';errors=json.loads(errpath.read_text()) if errpath.exists() else {}
-# Process priority 1 first; checkpoint every response.
-with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
- for i,r,e in ex.map(search,[x for x in pending if x['model_id'] not in out and x['model_id'] not in errors]):
-  if r:out[i]=r
-  else:errors[i]=e
-  outpath.write_text(json.dumps(out,ensure_ascii=False,indent=2));errpath.write_text(json.dumps(errors,ensure_ascii=False,indent=2))
-  print(i,'candidate' if r else e,'totals',len(out),len(errors),flush=True)
+# Bounded request groups. Pause immediately on HTTP 429 and allow a later
+# invocation (after provider cooldown) to retry temporary errors.
+targets=[x for x in pending if x['model_id'] not in out and
+         (x['model_id'] not in errors or "429" in errors[x['model_id']] or "timed out" in errors[x['model_id']])]
+for off in range(0,len(targets),3):
+    throttled=False
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
+        for i,r,e in ex.map(search,targets[off:off+3]):
+            if r:
+                out[i]=r
+                errors.pop(i,None)
+            else:
+                errors[i]=e
+                if "429" in (e or ""):throttled=True
+            outpath.write_text(json.dumps(out,ensure_ascii=False,indent=2));errpath.write_text(json.dumps(errors,ensure_ascii=False,indent=2))
+            print(i,'candidate' if r else e,'totals',len(out),len(errors),flush=True)
+    if throttled:
+        print("Paused on provider rate limit. Do not retry until cooldown.",flush=True)
+        break
+    time.sleep(2)
