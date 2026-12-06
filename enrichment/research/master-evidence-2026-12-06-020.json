@@ -1,0 +1,545 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-020",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Additional regional OEM and branded technical brochures",
+  "production_eligible": false,
+  "notes": [
+    "Source facts and market only; missing engine code not inferred. Archived or dealer sources explicitly labelled; no publication approval."
+  ],
+  "sources": {
+    "oem-baic_bj60": {
+      "publisher": "BAIC Saudi Arabia",
+      "url": "https://baic.sa/wp-content/uploads/2024/09/BJ60-ENGLISH-2024.pdf#page=4",
+      "locator": "2024 BJ60 specification table"
+    },
+    "oem-baic_d20": {
+      "publisher": "BAIC brochure via archive",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2021/08/Baic-D20-2020-ZA.pdf#page=7",
+      "locator": "Archived South African brand brochure powertrain table"
+    },
+    "oem-changan_alsvin": {
+      "publisher": "Changan Kenya",
+      "url": "https://www.changan.co.ke/alsvin/",
+      "locator": "Kenya brand model page engine heading"
+    },
+    "oem-changan_cs75_plus": {
+      "publisher": "Changan Europe",
+      "url": "https://www.changaneurope.com/Portals/9/adam/ContentBlocks/Y0SsGDHUo0q52B6IH3_VLg/Path/Changan_CS75PLUS_broszura.pdf#page=4",
+      "locator": "Polish brochure technical specification table"
+    },
+    "oem-changan_eado": {
+      "publisher": "Changan Egypt",
+      "url": "https://changan.com.eg/wp-content/uploads/2026/02/EADO-Brochure.pdf#page=12",
+      "locator": "2026 Eado performance brochure"
+    },
+    "oem-chery_arrizo_3": {
+      "publisher": "Chery Peru",
+      "url": "https://www.chery.com.pe/docs/fichas_tecnicas/arrizo3.pdf#page=2",
+      "locator": "Arrizo 3 specification, 1.5 MT COM; conflicting power units omitted"
+    },
+    "oem-chery_arrizo_5": {
+      "publisher": "Chery Egypt",
+      "url": "https://www.chery-eg.com/media/files/ARRIZO_5brochure_2025-08-26_120912.728777.pdf#page=6",
+      "locator": "2025 Arrizo 5 specifications"
+    },
+    "oem-chery_arrizo_8": {
+      "publisher": "Chery Argentina",
+      "url": "https://chery.com.ar/wp-content/uploads/2026/03/MY26-ARRIZO-8-HYBRID-1.pdf#page=2",
+      "locator": "MY26 hybrid specification sheet"
+    },
+    "oem-chery_tiggo_3": {
+      "publisher": "Chery Tunisia",
+      "url": "https://www.chery-tunisie.tn/BROCHURE/tiggo-3.pdf#page=2",
+      "locator": "Tiggo 3 technical specifications"
+    },
+    "oem-dfsk_glory_500": {
+      "publisher": "DFSK Peru",
+      "url": "https://www.dfsk.com.pe/dfsk/site/docs/20220913/20220913151448/ft_glory_500.pdf#page=2",
+      "locator": "Glory 500 engine and transmission table"
+    },
+    "oem-dfsk_glory_580": {
+      "publisher": "DFSK Argentina",
+      "url": "https://dfsk.ar/wp-content/uploads/2025/10/Brochure_Glory_v580.pdf#page=5",
+      "locator": "Glory 580 brochure, motor/transmission table"
+    },
+    "oem-hongqi_h5": {
+      "publisher": "Hongqi",
+      "url": "https://www.hongqi-auto.com/pages/cartype/cartype_h5.html",
+      "locator": "H5 specifications, 1.5T Basic"
+    },
+    "oem-exeed_txl": {
+      "publisher": "EXEED Saudi Arabia",
+      "url": "https://exeedksa.com/wp-content/uploads/2025/04/EXEED_TXLFL_Brochure_KSA_v1.2.pdf#page=2",
+      "locator": "2025 comfort specification column"
+    },
+    "oem-exeed_vx": {
+      "publisher": "EXEED Saudi Arabia",
+      "url": "https://exeedksa.com/wp-content/uploads/2025/04/EXEED_VX_Brochure_KSA_v1.2.pdf#page=2",
+      "locator": "2025 VX technical specifications"
+    },
+    "oem-jac_t6": {
+      "publisher": "JAC",
+      "url": "https://jacen.jac.com.cn/spec-t6/",
+      "locator": "T6 Single Cab specification table"
+    },
+    "oem-jac_t8": {
+      "publisher": "JAC Bangladesh",
+      "url": "https://jacmotors.com.bd/wp-content/uploads/2025/06/JAC-T8.pdf#page=2",
+      "locator": "T8 model and engine type specification"
+    },
+    "oem-jac_x200": {
+      "publisher": "JAC Costa Rica",
+      "url": "https://www.jac.cr/jac/site/docs/20240816/20240816143406/ficha_tecnica_x200.pdf#page=2",
+      "locator": "X200 technical datasheet"
+    },
+    "oem-jmc_conquer": {
+      "publisher": "JMC Group",
+      "url": "https://www.jmcg-global.com/products_details_2/3.html",
+      "locator": "All New Conquer product specifications"
+    },
+    "oem-omoda_c5": {
+      "publisher": "Omoda South Africa",
+      "url": "https://www.omoda.co.za/c5/omoda-c5-spec-sheet.pdf#page=1",
+      "locator": "C5 specifications, petrol TCI column"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "SA-BAIC_BJ60-OEM020",
+      "canonical_model_id_candidate": "BAIC_BJ60",
+      "market": "SA",
+      "model": "BJ60 2024",
+      "engine": "2.0T",
+      "source_ids": [
+        "oem-baic_bj60"
+      ],
+      "document_scope": "2024 BJ60 specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0,
+        "induction": "turbo"
+      }
+    },
+    {
+      "profile_key": "ZA-BAIC_D20-OEM020",
+      "canonical_model_id_candidate": "BAIC_D20",
+      "market": "ZA",
+      "model": "D20 sedan 2020",
+      "engine": "4A91",
+      "source_ids": [
+        "oem-baic_d20"
+      ],
+      "document_scope": "Archived South African brand brochure powertrain table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "notes": "Original brochure mirrored by third party; archival source, not current availability."
+      }
+    },
+    {
+      "profile_key": "KE-CHANGAN_ALSVIN-OEM020",
+      "canonical_model_id_candidate": "CHANGAN_ALSVIN",
+      "market": "KE",
+      "model": "Alsvin",
+      "engine": "1.5 TGDI Euro-6 Turbo",
+      "source_ids": [
+        "oem-changan_alsvin"
+      ],
+      "document_scope": "Kenya brand model page engine heading",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "emissions_as_reported": "Euro 6",
+        "notes": "Local page wording preserved; verify VIN/engine independently, not a decoder rule."
+      }
+    },
+    {
+      "profile_key": "PL-CHANGAN_CS75_PLUS-OEM020",
+      "canonical_model_id_candidate": "CHANGAN_CS75_PLUS",
+      "market": "PL",
+      "model": "CS75 Plus 1.5T",
+      "engine": "BlueCore 1.5T",
+      "source_ids": [
+        "oem-changan_cs75_plus"
+      ],
+      "document_scope": "Polish brochure technical specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1494,
+        "cylinders": 4,
+        "transmission": "8AT",
+        "net_power_kw": 133,
+        "torque_nm": 280
+      }
+    },
+    {
+      "profile_key": "EG-CHANGAN_EADO-OEM020",
+      "canonical_model_id_candidate": "CHANGAN_EADO",
+      "market": "EG",
+      "model": "Eado",
+      "engine": "1.5L",
+      "source_ids": [
+        "oem-changan_eado"
+      ],
+      "document_scope": "2026 Eado performance brochure",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "power_hp": 109,
+        "torque_nm": 152,
+        "transmission": "7-speed wet DCT"
+      }
+    },
+    {
+      "profile_key": "PE-CHERY_ARRIZO_3-OEM020",
+      "canonical_model_id_candidate": "CHERY_ARRIZO_3",
+      "market": "PE",
+      "model": "Arrizo 3 1.5 MT COM",
+      "engine": "1.5 DOHC",
+      "source_ids": [
+        "oem-chery_arrizo_3"
+      ],
+      "document_scope": "Arrizo 3 specification, 1.5 MT COM; conflicting power units omitted",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1497,
+        "cylinders": 4,
+        "valves": 16,
+        "fuel": "petrol",
+        "transmission": "5MT",
+        "drive": "FWD",
+        "tyre_size_candidates": [
+          "185/60 R15"
+        ],
+        "emissions": "Euro V"
+      }
+    },
+    {
+      "profile_key": "EG-CHERY_ARRIZO_5-OEM020",
+      "canonical_model_id_candidate": "CHERY_ARRIZO_5",
+      "market": "EG",
+      "model": "Arrizo 5",
+      "engine": "1.5L",
+      "source_ids": [
+        "oem-chery_arrizo_5"
+      ],
+      "document_scope": "2025 Arrizo 5 specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5
+      }
+    },
+    {
+      "profile_key": "AR-CHERY_ARRIZO_8-OEM020",
+      "canonical_model_id_candidate": "CHERY_ARRIZO_8",
+      "market": "AR",
+      "model": "Arrizo 8 Hybrid MY26",
+      "engine": "4-cylinder turbo",
+      "source_ids": [
+        "oem-chery_arrizo_8"
+      ],
+      "document_scope": "MY26 hybrid specification sheet",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "cylinders": 4,
+        "induction": "turbo",
+        "powertrain": "hybrid"
+      }
+    },
+    {
+      "profile_key": "TN-CHERY_TIGGO_3-OEM020",
+      "canonical_model_id_candidate": "CHERY_TIGGO_3",
+      "market": "TN",
+      "model": "Tiggo 3",
+      "engine": "1.6L",
+      "source_ids": [
+        "oem-chery_tiggo_3"
+      ],
+      "document_scope": "Tiggo 3 technical specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1598
+      }
+    },
+    {
+      "profile_key": "PE-DFSK_GLORY_500-OEM020",
+      "canonical_model_id_candidate": "DFSK_GLORY_500",
+      "market": "PE",
+      "model": "Glory 500",
+      "engine": "SFG15A",
+      "source_ids": [
+        "oem-dfsk_glory_500"
+      ],
+      "document_scope": "Glory 500 engine and transmission table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1498,
+        "cylinders": 4,
+        "drive": "FWD",
+        "transmission": "5MT",
+        "power_kw": 85,
+        "torque_nm": 147.5,
+        "emissions": "Euro 5"
+      }
+    },
+    {
+      "profile_key": "AR-DFSK_GLORY_580-OEM020",
+      "canonical_model_id_candidate": "DFSK_GLORY_580",
+      "market": "AR",
+      "model": "Glory 580",
+      "engine": "SFG18",
+      "source_ids": [
+        "oem-dfsk_glory_580"
+      ],
+      "document_scope": "Glory 580 brochure, motor/transmission table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1794,
+        "cylinders": 4,
+        "fuel": "petrol",
+        "power_kw": 97,
+        "torque_nm": 176,
+        "tyre_size_candidates": [
+          "225/60 R17"
+        ],
+        "emissions": "Euro 5"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-HONGQI_H5-OEM020",
+      "canonical_model_id_candidate": "HONGQI_H5",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "H5 Basic 1.5T",
+      "engine": "1.5T",
+      "source_ids": [
+        "oem-hongqi_h5"
+      ],
+      "document_scope": "H5 specifications, 1.5T Basic",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5
+      }
+    },
+    {
+      "profile_key": "SA-EXEED_TXL-OEM020",
+      "canonical_model_id_candidate": "EXEED_TXL",
+      "market": "SA",
+      "model": "TXL Comfort",
+      "engine": "1.6TGDI",
+      "source_ids": [
+        "oem-exeed_txl"
+      ],
+      "document_scope": "2025 comfort specification column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1598,
+        "net_power_kw": 143,
+        "transmission": "7DCT",
+        "drive": "FWD"
+      }
+    },
+    {
+      "profile_key": "SA-EXEED_VX-OEM020",
+      "canonical_model_id_candidate": "EXEED_VX",
+      "market": "SA",
+      "model": "VX",
+      "engine": "2.0TGDI",
+      "source_ids": [
+        "oem-exeed_vx"
+      ],
+      "document_scope": "2025 VX technical specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-JAC_T6-OEM020",
+      "canonical_model_id_candidate": "JAC_T6",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "T6 single cab",
+      "engine": "HFC4GA3-4D",
+      "source_ids": [
+        "oem-jac_t6"
+      ],
+      "document_scope": "T6 Single Cab specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1997,
+        "drive": "4x2",
+        "transmission": "LC6T32 6MT",
+        "fuel": "gasoline",
+        "max_power_kw": 140,
+        "net_power_kw": 130,
+        "torque_nm": 290,
+        "tyre_size_candidates": [
+          "245/65 R17"
+        ],
+        "emissions": "Euro V"
+      }
+    },
+    {
+      "profile_key": "BD-JAC_T8-OEM020",
+      "canonical_model_id_candidate": "JAC_T8",
+      "market": "BD",
+      "model": "T8 HFC1037D4KST",
+      "engine": "4-cylinder turbo common-rail diesel",
+      "source_ids": [
+        "oem-jac_t8"
+      ],
+      "document_scope": "T8 model and engine type specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "cylinders": 4,
+        "fuel": "diesel",
+        "source_model_designation": "HFC1037D4KST"
+      }
+    },
+    {
+      "profile_key": "CR-JAC_X200-OEM020",
+      "canonical_model_id_candidate": "JAC_X200",
+      "market": "CR",
+      "model": "X200",
+      "engine": "HFC4DA1-1A",
+      "source_ids": [
+        "oem-jac_x200"
+      ],
+      "document_scope": "X200 technical datasheet",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "torque_nm": 216,
+        "drive": "4x2"
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-JMC_CONQUER-OEM020",
+      "canonical_model_id_candidate": "JMC_CONQUER",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "All New Conquer",
+      "engine": "JX4D30",
+      "source_ids": [
+        "oem-jmc_conquer"
+      ],
+      "document_scope": "All New Conquer product specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_kw": 120,
+        "torque_nm": 450,
+        "transmission": "WLY 6G46 6MT"
+      }
+    },
+    {
+      "profile_key": "ZA-OMODA_C5-OEM020",
+      "canonical_model_id_candidate": "OMODA_C5",
+      "market": "ZA",
+      "model": "OMODA C5 1.5 TCI",
+      "engine": "1.5 TCI petrol",
+      "source_ids": [
+        "oem-omoda_c5"
+      ],
+      "document_scope": "C5 specifications, petrol TCI column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "fuel": "petrol"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
