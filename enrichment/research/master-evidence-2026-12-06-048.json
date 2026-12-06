@@ -1,0 +1,659 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-048",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Existing OEM or automobile club tyre specification documented in prior model-specific profile; explicit maintenance classification",
+  "production_eligible": false,
+  "notes": [
+    "Only nonempty existing source claims are copied; original configuration, source, trim and market retained. These are tyre-size candidates, not universal replacement specs; confirm axle, tyre placard, load and speed rating."
+  ],
+  "sources": {
+    "MASTER-EVIDENCE-2026-12-06-006-isuzu-mux": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/mu-x-range/",
+      "locator": "mu-X LS-T row"
+    },
+    "MASTER-EVIDENCE-2026-12-06-006-maruti-alto": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/documents/Arena-Alto-K10-Brochure.pdf#page=5",
+      "locator": "Brochure technical specifications, PDF page 5; variant-specific"
+    },
+    "MASTER-EVIDENCE-2026-12-06-006-maruti-ertiga": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/ertiga/document/ErtigaBrochure_6_Pgs_High_Res.pdf#page=5",
+      "locator": "Brochure technical specifications, PDF page 5; variant-specific"
+    },
+    "MASTER-EVIDENCE-2026-12-06-006-maruti-wagon_r": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/documents/Arena-Wagon-r-Brochure.pdf#page=5",
+      "locator": "Brochure technical specifications, PDF page 5; variant-specific"
+    },
+    "MASTER-EVIDENCE-2026-12-06-010-tata-altroz": {
+      "publisher": "Tata Motors",
+      "url": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2024/09/product-note-altroz-22jan20.pdf#page=3",
+      "locator": "2020 product note technical specifications, petrol column"
+    },
+    "MASTER-EVIDENCE-2026-12-06-016-oem-geely_emgrand": {
+      "publisher": "Geely",
+      "url": "https://global.geely.com/-/media/project/web-portal/parallel-car/dihao/the-4th-generation-emgrand-2025-specification-table.pdf#page=1",
+      "locator": "2025 Emgrand specification table"
+    },
+    "MASTER-EVIDENCE-2026-12-06-017-oem-tata_nexon": {
+      "publisher": "Tata Motors",
+      "url": "https://cars.tatamotors.com/content/dam/tml/pv/products/nexon/year-2025/ice/promoting-vc/brochures/jan-2025/main-brouchure.pdf#page=21",
+      "locator": "2025 brochure petrol specification"
+    },
+    "MASTER-EVIDENCE-2026-12-06-017-oem-tata_ultra": {
+      "publisher": "Tata Motors",
+      "url": "https://trucks.tatamotors.com/assets/trucks/files/2026-01/tata-ultra-t19.pdf?VersionId=tsmzbSyqjSMPDtCByQ5.qcsvpTWOy5Vr#page=1",
+      "locator": "Ultra T.19 January 2026 product sheet"
+    },
+    "MASTER-EVIDENCE-2026-12-06-020-oem-chery_arrizo_3": {
+      "publisher": "Chery Peru",
+      "url": "https://www.chery.com.pe/docs/fichas_tecnicas/arrizo3.pdf#page=2",
+      "locator": "Arrizo 3 specification, 1.5 MT COM; conflicting power units omitted"
+    },
+    "MASTER-EVIDENCE-2026-12-06-020-oem-dfsk_glory_580": {
+      "publisher": "DFSK Argentina",
+      "url": "https://dfsk.ar/wp-content/uploads/2025/10/Brochure_Glory_v580.pdf#page=5",
+      "locator": "Glory 580 brochure, motor/transmission table"
+    },
+    "MASTER-EVIDENCE-2026-12-06-020-oem-jac_t6": {
+      "publisher": "JAC",
+      "url": "https://jacen.jac.com.cn/spec-t6/",
+      "locator": "T6 Single Cab specification table"
+    },
+    "MASTER-EVIDENCE-2026-12-06-021-oem-foton_auman": {
+      "publisher": "Foton Africa",
+      "url": "https://www.foton-africa.com/products/foton-auman-truck-specifications/",
+      "locator": "Auman truck specification table"
+    },
+    "MASTER-EVIDENCE-2026-12-06-021-oem-mg_marvel_r": {
+      "publisher": "ADAC",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mg/marvel-r/1generation/320043/",
+      "locator": "ADAC German model catalogue 10/2021–03/2022 Comfort"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "TYRE-RECLASS-ISUZU_MU_X-048",
+      "canonical_model_id_candidate": "ISUZU_MU_X",
+      "market": "KE",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "mu-X LS-T",
+      "engine": "4JJ3-TCX",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-006-isuzu-mux"
+      ],
+      "claims": {
+        "displacement_cc": 2999,
+        "transmission_as_reported": "6-speed automatic",
+        "axle_layout": "4x4",
+        "oem_tyre_size": "265/60 R18",
+        "oem_wheel_size": "18 x 7.5J",
+        "notes": "Tyre size only; verify load and speed ratings and exact build. Inconsistent power data omitted.",
+        "prior_evidence_profile_key": "KE-ISUZU_MU_X-OEM006"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": "LS-T"
+    },
+    {
+      "profile_key": "TYRE-RECLASS-MARUTI_SUZUKI_ALTO-048",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_ALTO",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Alto K10 petrol",
+      "engine": "K10C",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-006-maruti-alto"
+      ],
+      "claims": {
+        "displacement_cc": 998,
+        "transmission_as_reported": "5MT / AGS",
+        "oem_tyre_size": "145/80 R13",
+        "notes": "No exact chassis, model year, replacement SKU, load/speed index or interchange implied.",
+        "prior_evidence_profile_key": "IN-MARUTI_SUZUKI_ALTO-OEM006"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "TYRE-RECLASS-MARUTI_SUZUKI_ERTIGA-048",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_ERTIGA",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Ertiga petrol Smart Hybrid",
+      "engine": "K15C",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-006-maruti-ertiga"
+      ],
+      "claims": {
+        "displacement_cc": 1462,
+        "transmission_as_reported": "5MT / 6AT",
+        "oem_tyre_size": "185/65 R15",
+        "notes": "No exact chassis, model year, replacement SKU, load/speed index or interchange implied.",
+        "prior_evidence_profile_key": "IN-MARUTI_SUZUKI_ERTIGA-OEM006"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "TYRE-RECLASS-MARUTI_SUZUKI_WAGON_R-048",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_WAGON_R",
+      "market": "IN",
+      "document_scope": "Named OEM configuration; source accessed 2026-12-06; exact build date and VIN not established",
+      "model": "Wagon R 1.0L petrol LXi",
+      "engine": "K10C",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-006-maruti-wagon_r"
+      ],
+      "claims": {
+        "displacement_cc": 998,
+        "transmission_as_reported": "MT",
+        "oem_tyre_size": "155/80 R13",
+        "notes": "No exact chassis, model year, replacement SKU, load/speed index or interchange implied.",
+        "prior_evidence_profile_key": "IN-MARUTI_SUZUKI_WAGON_R-OEM006"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "TYRE-RECLASS-TATA_ALTROZ-048",
+      "canonical_model_id_candidate": "TATA_ALTROZ",
+      "market": "IN",
+      "document_scope": "OEM publication configuration; specific document revision, not all trims",
+      "model": "Altroz petrol",
+      "engine": "1.2 L Revotron",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-010-tata-altroz"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "fuel": "petrol",
+        "transmission": "5MT",
+        "power_ps": 86,
+        "tyre_size_candidates": [
+          "165/80 R14",
+          "195/55 R16"
+        ],
+        "prior_evidence_profile_key": "IN-OEM-TATA_ALTROZ-010"
+      }
+    },
+    {
+      "profile_key": "TYRE-RECLASS-GEELY_EMGRAND-048",
+      "canonical_model_id_candidate": "GEELY_EMGRAND",
+      "market": "CN",
+      "model": "4th generation Emgrand 2025",
+      "engine": "1.5D",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-016-oem-geely_emgrand"
+      ],
+      "document_scope": "2025 Emgrand specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "power_kw": 93,
+        "tyre_size_candidates": [
+          "195/65 R15",
+          "195/55 R16",
+          "205/50 R17"
+        ],
+        "prior_evidence_profile_key": "CN-GEELY_EMGRAND-OEM016"
+      }
+    },
+    {
+      "profile_key": "TYRE-RECLASS-TATA_NEXON-048",
+      "canonical_model_id_candidate": "TATA_NEXON",
+      "market": "IN",
+      "model": "Nexon 2025 petrol",
+      "engine": "1.2 turbo Revotron",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-017-oem-tata_nexon"
+      ],
+      "document_scope": "2025 brochure petrol specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "fuel": "petrol",
+        "tyre_size_candidates": [
+          "195/60 R16",
+          "215/60 R16"
+        ],
+        "prior_evidence_profile_key": "IN-TATA_NEXON-OEM017"
+      }
+    },
+    {
+      "profile_key": "TYRE-RECLASS-TATA_ULTRA-048",
+      "canonical_model_id_candidate": "TATA_ULTRA",
+      "market": "IN",
+      "model": "Ultra T.19",
+      "engine": "3.6L engine",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-017-oem-tata_ultra"
+      ],
+      "document_scope": "Ultra T.19 January 2026 product sheet",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 3.6,
+        "power_hp": 168,
+        "torque_nm": 600,
+        "gvw_kg": 18500,
+        "transmission": "GBS 550 MK II 6-speed",
+        "tyre_size_candidates": [
+          "295/90 R20"
+        ],
+        "prior_evidence_profile_key": "IN-TATA_ULTRA-OEM017"
+      }
+    },
+    {
+      "profile_key": "TYRE-RECLASS-CHERY_ARRIZO_3-048",
+      "canonical_model_id_candidate": "CHERY_ARRIZO_3",
+      "market": "PE",
+      "model": "Arrizo 3 1.5 MT COM",
+      "engine": "1.5 DOHC",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-020-oem-chery_arrizo_3"
+      ],
+      "document_scope": "Arrizo 3 specification, 1.5 MT COM; conflicting power units omitted",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1497,
+        "cylinders": 4,
+        "valves": 16,
+        "fuel": "petrol",
+        "transmission": "5MT",
+        "drive": "FWD",
+        "tyre_size_candidates": [
+          "185/60 R15"
+        ],
+        "emissions": "Euro V",
+        "prior_evidence_profile_key": "PE-CHERY_ARRIZO_3-OEM020"
+      }
+    },
+    {
+      "profile_key": "TYRE-RECLASS-DFSK_GLORY_580-048",
+      "canonical_model_id_candidate": "DFSK_GLORY_580",
+      "market": "AR",
+      "model": "Glory 580",
+      "engine": "SFG18",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-020-oem-dfsk_glory_580"
+      ],
+      "document_scope": "Glory 580 brochure, motor/transmission table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1794,
+        "cylinders": 4,
+        "fuel": "petrol",
+        "power_kw": 97,
+        "torque_nm": 176,
+        "tyre_size_candidates": [
+          "225/60 R17"
+        ],
+        "emissions": "Euro 5",
+        "prior_evidence_profile_key": "AR-DFSK_GLORY_580-OEM020"
+      }
+    },
+    {
+      "profile_key": "TYRE-RECLASS-JAC_T6-048",
+      "canonical_model_id_candidate": "JAC_T6",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "T6 single cab",
+      "engine": "HFC4GA3-4D",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-020-oem-jac_t6"
+      ],
+      "document_scope": "T6 Single Cab specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1997,
+        "drive": "4x2",
+        "transmission": "LC6T32 6MT",
+        "fuel": "gasoline",
+        "max_power_kw": 140,
+        "net_power_kw": 130,
+        "torque_nm": 290,
+        "tyre_size_candidates": [
+          "245/65 R17"
+        ],
+        "emissions": "Euro V",
+        "prior_evidence_profile_key": "EXPORT_UNSPECIFIED-JAC_T6-OEM020"
+      }
+    },
+    {
+      "profile_key": "TYRE-RECLASS-FOTON_AUMAN-048",
+      "canonical_model_id_candidate": "FOTON_AUMAN",
+      "market": "AFRICA_EXPORT",
+      "model": "Auman 8x4 Euro III",
+      "engine": "Cummins ISG 430",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-021-oem-foton_auman"
+      ],
+      "document_scope": "Auman truck specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "drive": "8x4",
+        "power_hp": 430,
+        "transmission": "HW23712",
+        "emissions": "Euro III",
+        "tyre_size_candidates": [
+          "13R22.5 18PR Mixed"
+        ],
+        "prior_evidence_profile_key": "AFRICA_EXPORT-FOTON_AUMAN-OEM021"
+      }
+    },
+    {
+      "profile_key": "TYRE-RECLASS-MG_MARVEL_R-048",
+      "canonical_model_id_candidate": "MG_MARVEL_R",
+      "market": "DE",
+      "model": "Marvel R Electric Comfort",
+      "engine": "Electric drive",
+      "source_ids": [
+        "MASTER-EVIDENCE-2026-12-06-021-oem-mg_marvel_r"
+      ],
+      "document_scope": "ADAC German model catalogue 10/2021–03/2022 Comfort",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "system_power_kw": 132,
+        "tyre_size_candidates": [
+          "215/55R18"
+        ],
+        "notes": "Independent automobile club configuration; not OEM part applicability.",
+        "prior_evidence_profile_key": "DE-MG_MARVEL_R-OEM021"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": [],
+  "maintenance": [
+    {
+      "model_id": "ISUZU_MU_X",
+      "profile_key": "TYRE-RECLASS-ISUZU_MU_X-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-006-isuzu-mux",
+      "source_locator": "mu-X LS-T row",
+      "market": "KE",
+      "frame_codes": [],
+      "engine": "4JJ3-TCX",
+      "tyre_size_candidates_as_reported": [
+        "265/60 R18"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_ALTO",
+      "profile_key": "TYRE-RECLASS-MARUTI_SUZUKI_ALTO-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-006-maruti-alto",
+      "source_locator": "Brochure technical specifications, PDF page 5; variant-specific",
+      "market": "IN",
+      "frame_codes": [],
+      "engine": "K10C",
+      "tyre_size_candidates_as_reported": [
+        "145/80 R13"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_ERTIGA",
+      "profile_key": "TYRE-RECLASS-MARUTI_SUZUKI_ERTIGA-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-006-maruti-ertiga",
+      "source_locator": "Brochure technical specifications, PDF page 5; variant-specific",
+      "market": "IN",
+      "frame_codes": [],
+      "engine": "K15C",
+      "tyre_size_candidates_as_reported": [
+        "185/65 R15"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_WAGON_R",
+      "profile_key": "TYRE-RECLASS-MARUTI_SUZUKI_WAGON_R-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-006-maruti-wagon_r",
+      "source_locator": "Brochure technical specifications, PDF page 5; variant-specific",
+      "market": "IN",
+      "frame_codes": [],
+      "engine": "K10C",
+      "tyre_size_candidates_as_reported": [
+        "155/80 R13"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "TATA_ALTROZ",
+      "profile_key": "TYRE-RECLASS-TATA_ALTROZ-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-010-tata-altroz",
+      "source_locator": "2020 product note technical specifications, petrol column",
+      "market": "IN",
+      "frame_codes": [],
+      "engine": "1.2 L Revotron",
+      "tyre_size_candidates_as_reported": [
+        "165/80 R14",
+        "195/55 R16"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "GEELY_EMGRAND",
+      "profile_key": "TYRE-RECLASS-GEELY_EMGRAND-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-016-oem-geely_emgrand",
+      "source_locator": "2025 Emgrand specification table",
+      "market": "CN",
+      "frame_codes": [],
+      "engine": "1.5D",
+      "tyre_size_candidates_as_reported": [
+        "195/65 R15",
+        "195/55 R16",
+        "205/50 R17"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "TATA_NEXON",
+      "profile_key": "TYRE-RECLASS-TATA_NEXON-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-017-oem-tata_nexon",
+      "source_locator": "2025 brochure petrol specification",
+      "market": "IN",
+      "frame_codes": [],
+      "engine": "1.2 turbo Revotron",
+      "tyre_size_candidates_as_reported": [
+        "195/60 R16",
+        "215/60 R16"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "TATA_ULTRA",
+      "profile_key": "TYRE-RECLASS-TATA_ULTRA-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-017-oem-tata_ultra",
+      "source_locator": "Ultra T.19 January 2026 product sheet",
+      "market": "IN",
+      "frame_codes": [],
+      "engine": "3.6L engine",
+      "tyre_size_candidates_as_reported": [
+        "295/90 R20"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "CHERY_ARRIZO_3",
+      "profile_key": "TYRE-RECLASS-CHERY_ARRIZO_3-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-020-oem-chery_arrizo_3",
+      "source_locator": "Arrizo 3 specification, 1.5 MT COM; conflicting power units omitted",
+      "market": "PE",
+      "frame_codes": [],
+      "engine": "1.5 DOHC",
+      "tyre_size_candidates_as_reported": [
+        "185/60 R15"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "DFSK_GLORY_580",
+      "profile_key": "TYRE-RECLASS-DFSK_GLORY_580-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-020-oem-dfsk_glory_580",
+      "source_locator": "Glory 580 brochure, motor/transmission table",
+      "market": "AR",
+      "frame_codes": [],
+      "engine": "SFG18",
+      "tyre_size_candidates_as_reported": [
+        "225/60 R17"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "JAC_T6",
+      "profile_key": "TYRE-RECLASS-JAC_T6-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-020-oem-jac_t6",
+      "source_locator": "T6 Single Cab specification table",
+      "market": "EXPORT_UNSPECIFIED",
+      "frame_codes": [],
+      "engine": "HFC4GA3-4D",
+      "tyre_size_candidates_as_reported": [
+        "245/65 R17"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "FOTON_AUMAN",
+      "profile_key": "TYRE-RECLASS-FOTON_AUMAN-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-021-oem-foton_auman",
+      "source_locator": "Auman truck specification table",
+      "market": "AFRICA_EXPORT",
+      "frame_codes": [],
+      "engine": "Cummins ISG 430",
+      "tyre_size_candidates_as_reported": [
+        "13R22.5 18PR Mixed"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    },
+    {
+      "model_id": "MG_MARVEL_R",
+      "profile_key": "TYRE-RECLASS-MG_MARVEL_R-048",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "MASTER-EVIDENCE-2026-12-06-021-oem-mg_marvel_r",
+      "source_locator": "ADAC German model catalogue 10/2021–03/2022 Comfort",
+      "market": "DE",
+      "frame_codes": [],
+      "engine": "Electric drive",
+      "tyre_size_candidates_as_reported": [
+        "215/55R18"
+      ],
+      "service_condition": "Specific documented configuration only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact build, wheel/axle compatibility, load/speed index and tyre placard; no substitution or installer approval."
+    }
+  ]
+}
