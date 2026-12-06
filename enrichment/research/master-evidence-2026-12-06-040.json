@@ -1,0 +1,894 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-040",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Exact supplier catalogue applications, curated European and online rows",
+  "production_eligible": false,
+  "notes": [
+    "Source model, engine and stated dates retained. Open end means not stated, not current applicability. All fitments require VIN/build/market and data-rights review."
+  ],
+  "sources": {
+    "mann-eu-2024-26": {
+      "publisher": "MANN+HUMMEL / MANN-FILTER",
+      "url": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf",
+      "locator": "Exact model and engine application rows; see individual record"
+    },
+    "mann-mini-hu6004x": {
+      "publisher": "MANN+HUMMEL / MANN-FILTER",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu6004x_mann-filter.html",
+      "locator": "Exact model and engine application rows; see individual record"
+    },
+    "mann-au-hu6047z": {
+      "publisher": "MANN+HUMMEL / MANN-FILTER",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/hu6047z_mann-filter.html",
+      "locator": "Exact model and engine application rows; see individual record"
+    },
+    "mann-pal-cuk24017": {
+      "publisher": "MANN+HUMMEL / MANN-FILTER",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/cuk24017_mann-filter.html",
+      "locator": "Exact model and engine application rows; see individual record"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "MANN-DAEWOO_LEGANZA-040",
+      "canonical_model_id_candidate": "DAEWOO_LEGANZA",
+      "model": "Leganza",
+      "engine": "T 20 SED",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 121; combined CHEVROLET EUROPE / DAEWOO (GM) heading; Leganza; 2.0i 16V; T 20 SED; 93 (126); oil filter column",
+        "variant_as_reported": "2.0i 16V",
+        "power_as_reported": "93 (126)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-KIA_BONGO-040",
+      "canonical_model_id_candidate": "KIA_BONGO",
+      "model": "Bongo III",
+      "engine": "D4BH",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 225; Bongo III; 2.4 TDCi; D4BH; 69 (94); oil filter column",
+        "variant_as_reported": "2.4 TDCi",
+        "power_as_reported": "69 (94)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-KIA_K2500_K2700-040",
+      "canonical_model_id_candidate": "KIA_K2500_K2700",
+      "model": "K-Serie",
+      "engine": "D4CB",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 227; K-Serie; K 2500 2.5 CRDi; D4CB; 95 (129); oil filter column",
+        "variant_as_reported": "K 2500 2.5 CRDi",
+        "power_as_reported": "95 (129)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-KIA_STONIC-040",
+      "canonical_model_id_candidate": "KIA_STONIC",
+      "model": "Stonic (YB)",
+      "engine": "G4LF",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 233; Stonic (YB); 1.2 CVVT (YB); G4LF; 62 (84); oil filter column",
+        "variant_as_reported": "1.2 CVVT (YB)",
+        "power_as_reported": "62 (84)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-MG_HS-040",
+      "canonical_model_id_candidate": "MG_HS",
+      "model": "HS",
+      "engine": "15E4E",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 302; HS; 1.5 EHS Hybrid; 15E4E; 209 (284); oil filter column",
+        "variant_as_reported": "1.5 EHS Hybrid",
+        "power_as_reported": "209 (284)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-MG_TF-040",
+      "canonical_model_id_candidate": "MG_TF",
+      "model": "MG TF",
+      "engine": "K1.6",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 385; MG TF; 115; K1.6; 85 (115); oil filter column",
+        "variant_as_reported": "115",
+        "power_as_reported": "85 (115)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-OPEL_MOKKA-040",
+      "canonical_model_id_candidate": "OPEL_MOKKA",
+      "model": "Mokka, Mokka X",
+      "engine": "B14XFT",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 334; Mokka, Mokka X; 1.4 Turbo; B14XFT; 112 (152); oil filter column",
+        "variant_as_reported": "1.4 Turbo",
+        "power_as_reported": "112 (152)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-VAUXHALL_MOKKA-040",
+      "canonical_model_id_candidate": "VAUXHALL_MOKKA",
+      "model": "Mokka, Mokka X",
+      "engine": "B14XFT",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 448; Mokka, Mokka X; 1.4 Turbo; B14XFT; 112 (152); oil filter column",
+        "variant_as_reported": "1.4 Turbo",
+        "power_as_reported": "112 (152)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-VAUXHALL_VIVARO-040",
+      "canonical_model_id_candidate": "VAUXHALL_VIVARO",
+      "model": "Vivaro Life (K0)",
+      "engine": "DW10FDDU",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 449; Vivaro Life (K0); 2.0 (K0); DW10FDDU; 106 (144); oil filter column",
+        "variant_as_reported": "2.0 (K0)",
+        "power_as_reported": "106 (144)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-VOLVO_CARS_S90-040",
+      "canonical_model_id_candidate": "VOLVO_CARS_S90",
+      "model": "S90 II",
+      "engine": "D 4204 T14",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 462; combined heading S90 II / V90 II / V90 II Cross Country; 2.0 D4; D 4204 T14; oil filter column",
+        "variant_as_reported": "2.0 D4",
+        "power_as_reported": "140 (190)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-VOLVO_CARS_V90-040",
+      "canonical_model_id_candidate": "VOLVO_CARS_V90",
+      "model": "V90 II",
+      "engine": "D 4204 T14",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 462; combined heading S90 II / V90 II / V90 II Cross Country; 2.0 D4; D 4204 T14; oil filter column",
+        "variant_as_reported": "2.0 D4",
+        "power_as_reported": "140 (190)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-VOLVO_CARS_V60-040",
+      "canonical_model_id_candidate": "VOLVO_CARS_V60",
+      "model": "V60 II",
+      "engine": "D 4204 T14",
+      "market": "EUROPEAN_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-eu-2024-26"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 464; combined heading S60 III / V60 II / V60 II Cross Country; 2.0 D4; D 4204 T14; oil filter column",
+        "variant_as_reported": "2.0 D4",
+        "power_as_reported": "140 (190)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-MINI_HATCH-040",
+      "canonical_model_id_candidate": "MINI_HATCH",
+      "model": "MINI hatch",
+      "engine": "N47C20A",
+      "market": "MEA_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-mini-hu6004x"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Product application row, combined frame list; dates refer to entire row, not individual production span",
+        "variant_as_reported": "2.0 SD Diesel (R55,R56,R57,R58,R59,R60,R61)",
+        "power_as_reported": "105 kW",
+        "frame_codes_as_reported": [
+          "R56"
+        ]
+      }
+    },
+    {
+      "profile_key": "MANN-MINI_CONVERTIBLE-040",
+      "canonical_model_id_candidate": "MINI_CONVERTIBLE",
+      "model": "MINI convertible",
+      "engine": "N47C20A",
+      "market": "MEA_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-mini-hu6004x"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Product application row, combined frame list; dates refer to entire row, not individual production span",
+        "variant_as_reported": "2.0 SD Diesel (R55,R56,R57,R58,R59,R60,R61)",
+        "power_as_reported": "105 kW",
+        "frame_codes_as_reported": [
+          "R57"
+        ]
+      }
+    },
+    {
+      "profile_key": "MANN-MINI_COUPE-040",
+      "canonical_model_id_candidate": "MINI_COUPE",
+      "model": "MINI coupe",
+      "engine": "N47C20A",
+      "market": "MEA_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-mini-hu6004x"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Product application row, combined frame list; dates refer to entire row, not individual production span",
+        "variant_as_reported": "2.0 SD Diesel (R55,R56,R57,R58,R59,R60,R61)",
+        "power_as_reported": "105 kW",
+        "frame_codes_as_reported": [
+          "R58"
+        ]
+      }
+    },
+    {
+      "profile_key": "MANN-MINI_ROADSTER-040",
+      "canonical_model_id_candidate": "MINI_ROADSTER",
+      "model": "MINI roadster",
+      "engine": "N47C20A",
+      "market": "MEA_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-mini-hu6004x"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Product application row, combined frame list; dates refer to entire row, not individual production span",
+        "variant_as_reported": "2.0 SD Diesel (R55,R56,R57,R58,R59,R60,R61)",
+        "power_as_reported": "105 kW",
+        "frame_codes_as_reported": [
+          "R59"
+        ]
+      }
+    },
+    {
+      "profile_key": "MANN-GENESIS_G80-040",
+      "canonical_model_id_candidate": "GENESIS_G80",
+      "model": "G80 II (RG)",
+      "engine": "D4HF",
+      "market": "AU_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-au-hu6047z"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Product application row G80 II (RG); 2.2; D4HF; 154 kW",
+        "variant_as_reported": "2.2",
+        "power_as_reported": "154 kW",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-GENESIS_GV70-040",
+      "canonical_model_id_candidate": "GENESIS_GV70",
+      "model": "GV70",
+      "engine": "D4HF",
+      "market": "AU_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-au-hu6047z"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Product application row GV70; 2.2; D4HF; 148 kW",
+        "variant_as_reported": "2.2",
+        "power_as_reported": "148 kW",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-ISUZU_TF_TFR_TFS-040",
+      "canonical_model_id_candidate": "ISUZU_TF_TFR_TFS",
+      "model": "TFR/TFS",
+      "engine": "RZ4E-TC",
+      "market": "AU_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-au-hu6047z"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Product application row TFR/TFS; 1.9 DDI; RZ4E-TC; 110 kW",
+        "variant_as_reported": "1.9 DDI",
+        "power_as_reported": "110 kW",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "MANN-HYUNDAI_PALISADE-040",
+      "canonical_model_id_candidate": "HYUNDAI_PALISADE",
+      "model": "Palisade",
+      "engine": "G6DN",
+      "market": "MEA_CATALOGUE",
+      "document_scope": "Exact named catalogue variant; no individual VIN; combined headings retain source scope",
+      "source_ids": [
+        "mann-pal-cuk24017"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Palisade 3.8 GDI V6 application row",
+        "variant_as_reported": "3.8 GDI V6",
+        "power_as_reported": "217 kW",
+        "frame_codes_as_reported": []
+      }
+    }
+  ],
+  "fitments": [
+    {
+      "model_id": "DAEWOO_LEGANZA",
+      "profile_key": "MANN-DAEWOO_LEGANZA-040",
+      "frame_codes": [],
+      "engine": "T 20 SED",
+      "variant_as_reported": "2.0i 16V",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 712/75",
+      "oe_reference": null,
+      "from_month": "2000-07",
+      "to_month": "2004-04",
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 121; combined CHEVROLET EUROPE / DAEWOO (GM) heading; Leganza; 2.0i 16V; T 20 SED; 93 (126); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "KIA_BONGO",
+      "profile_key": "MANN-KIA_BONGO-040",
+      "frame_codes": [],
+      "engine": "D4BH",
+      "variant_as_reported": "2.4 TDCi",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 930/26",
+      "oe_reference": null,
+      "from_month": "2004-01",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 225; Bongo III; 2.4 TDCi; D4BH; 69 (94); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "KIA_K2500_K2700",
+      "profile_key": "MANN-KIA_K2500_K2700-040",
+      "frame_codes": [],
+      "engine": "D4CB",
+      "variant_as_reported": "K 2500 2.5 CRDi",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 930/26",
+      "oe_reference": null,
+      "from_month": "2010-01",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 227; K-Serie; K 2500 2.5 CRDi; D4CB; 95 (129); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "KIA_STONIC",
+      "profile_key": "MANN-KIA_STONIC-040",
+      "frame_codes": [],
+      "engine": "G4LF",
+      "variant_as_reported": "1.2 CVVT (YB)",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 811/80",
+      "oe_reference": null,
+      "from_month": "2021-11",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 233; Stonic (YB); 1.2 CVVT (YB); G4LF; 62 (84); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "MG_HS",
+      "profile_key": "MANN-MG_HS-040",
+      "frame_codes": [],
+      "engine": "15E4E",
+      "variant_as_reported": "1.5 EHS Hybrid",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 7030",
+      "oe_reference": null,
+      "from_month": "2023-01",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 302; HS; 1.5 EHS Hybrid; 15E4E; 209 (284); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "MG_TF",
+      "profile_key": "MANN-MG_TF-040",
+      "frame_codes": [],
+      "engine": "K1.6",
+      "variant_as_reported": "115",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 713/28",
+      "oe_reference": null,
+      "from_month": "2002-03",
+      "to_month": "2009-12",
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 385; MG TF; 115; K1.6; 85 (115); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "OPEL_MOKKA",
+      "profile_key": "MANN-OPEL_MOKKA-040",
+      "frame_codes": [],
+      "engine": "B14XFT",
+      "variant_as_reported": "1.4 Turbo",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 7056",
+      "oe_reference": null,
+      "from_month": "2016-09",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 334; Mokka, Mokka X; 1.4 Turbo; B14XFT; 112 (152); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "VAUXHALL_MOKKA",
+      "profile_key": "MANN-VAUXHALL_MOKKA-040",
+      "frame_codes": [],
+      "engine": "B14XFT",
+      "variant_as_reported": "1.4 Turbo",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 7056",
+      "oe_reference": null,
+      "from_month": "2016-09",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 448; Mokka, Mokka X; 1.4 Turbo; B14XFT; 112 (152); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "VAUXHALL_VIVARO",
+      "profile_key": "MANN-VAUXHALL_VIVARO-040",
+      "frame_codes": [],
+      "engine": "DW10FDDU",
+      "variant_as_reported": "2.0 (K0)",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 7063",
+      "oe_reference": null,
+      "from_month": "2020-09",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 449; Vivaro Life (K0); 2.0 (K0); DW10FDDU; 106 (144); oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "VOLVO_CARS_S90",
+      "profile_key": "MANN-VOLVO_CARS_S90-040",
+      "frame_codes": [],
+      "engine": "D 4204 T14",
+      "variant_as_reported": "2.0 D4",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 8014 z",
+      "oe_reference": null,
+      "from_month": "2016-03",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 462; combined heading S90 II / V90 II / V90 II Cross Country; 2.0 D4; D 4204 T14; oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "VOLVO_CARS_V90",
+      "profile_key": "MANN-VOLVO_CARS_V90-040",
+      "frame_codes": [],
+      "engine": "D 4204 T14",
+      "variant_as_reported": "2.0 D4",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 8014 z",
+      "oe_reference": null,
+      "from_month": "2016-03",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 462; combined heading S90 II / V90 II / V90 II Cross Country; 2.0 D4; D 4204 T14; oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "VOLVO_CARS_V60",
+      "profile_key": "MANN-VOLVO_CARS_V60-040",
+      "frame_codes": [],
+      "engine": "D 4204 T14",
+      "variant_as_reported": "2.0 D4",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 8014 z",
+      "oe_reference": null,
+      "from_month": "2018-06",
+      "to_month": null,
+      "source_id": "mann-eu-2024-26",
+      "source_locator": "PDF page 464; combined heading S60 III / V60 II / V60 II Cross Country; 2.0 D4; D 4204 T14; oil filter column",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "MINI_HATCH",
+      "profile_key": "MANN-MINI_HATCH-040",
+      "frame_codes": [
+        "R56"
+      ],
+      "engine": "N47C20A",
+      "variant_as_reported": "2.0 SD Diesel (R55,R56,R57,R58,R59,R60,R61)",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 6004 x",
+      "oe_reference": null,
+      "from_month": "2011-03",
+      "to_month": "2016-10",
+      "source_id": "mann-mini-hu6004x",
+      "source_locator": "Product application row, combined frame list; dates refer to entire row, not individual production span",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "MINI_CONVERTIBLE",
+      "profile_key": "MANN-MINI_CONVERTIBLE-040",
+      "frame_codes": [
+        "R57"
+      ],
+      "engine": "N47C20A",
+      "variant_as_reported": "2.0 SD Diesel (R55,R56,R57,R58,R59,R60,R61)",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 6004 x",
+      "oe_reference": null,
+      "from_month": "2011-03",
+      "to_month": "2016-10",
+      "source_id": "mann-mini-hu6004x",
+      "source_locator": "Product application row, combined frame list; dates refer to entire row, not individual production span",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "MINI_COUPE",
+      "profile_key": "MANN-MINI_COUPE-040",
+      "frame_codes": [
+        "R58"
+      ],
+      "engine": "N47C20A",
+      "variant_as_reported": "2.0 SD Diesel (R55,R56,R57,R58,R59,R60,R61)",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 6004 x",
+      "oe_reference": null,
+      "from_month": "2011-03",
+      "to_month": "2016-10",
+      "source_id": "mann-mini-hu6004x",
+      "source_locator": "Product application row, combined frame list; dates refer to entire row, not individual production span",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "MINI_ROADSTER",
+      "profile_key": "MANN-MINI_ROADSTER-040",
+      "frame_codes": [
+        "R59"
+      ],
+      "engine": "N47C20A",
+      "variant_as_reported": "2.0 SD Diesel (R55,R56,R57,R58,R59,R60,R61)",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 6004 x",
+      "oe_reference": null,
+      "from_month": "2011-03",
+      "to_month": "2016-10",
+      "source_id": "mann-mini-hu6004x",
+      "source_locator": "Product application row, combined frame list; dates refer to entire row, not individual production span",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "GENESIS_G80",
+      "profile_key": "MANN-GENESIS_G80-040",
+      "frame_codes": [],
+      "engine": "D4HF",
+      "variant_as_reported": "2.2",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 6047 z",
+      "oe_reference": null,
+      "from_month": "2021-06",
+      "to_month": null,
+      "source_id": "mann-au-hu6047z",
+      "source_locator": "Product application row G80 II (RG); 2.2; D4HF; 154 kW",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "GENESIS_GV70",
+      "profile_key": "MANN-GENESIS_GV70-040",
+      "frame_codes": [],
+      "engine": "D4HF",
+      "variant_as_reported": "2.2",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 6047 z",
+      "oe_reference": null,
+      "from_month": "2022-05",
+      "to_month": null,
+      "source_id": "mann-au-hu6047z",
+      "source_locator": "Product application row GV70; 2.2; D4HF; 148 kW",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "ISUZU_TF_TFR_TFS",
+      "profile_key": "MANN-ISUZU_TF_TFR_TFS-040",
+      "frame_codes": [],
+      "engine": "RZ4E-TC",
+      "variant_as_reported": "1.9 DDI",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 6047 z",
+      "oe_reference": null,
+      "from_month": "2021-10",
+      "to_month": null,
+      "source_id": "mann-au-hu6047z",
+      "source_locator": "Product application row TFR/TFS; 1.9 DDI; RZ4E-TC; 110 kW",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    },
+    {
+      "model_id": "HYUNDAI_PALISADE",
+      "profile_key": "MANN-HYUNDAI_PALISADE-040",
+      "frame_codes": [],
+      "engine": "G6DN",
+      "variant_as_reported": "3.8 GDI V6",
+      "category": "Cabin air filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "CUK 24 017",
+      "oe_reference": null,
+      "from_month": "2018-12",
+      "to_month": null,
+      "source_id": "mann-pal-cuk24017",
+      "source_locator": "Palisade 3.8 GDI V6 application row",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application only; confirm actual VIN, engine, chassis and market before use."
+    }
+  ],
+  "images": [],
+  "maintenance": []
+}
