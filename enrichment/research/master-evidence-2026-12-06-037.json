@@ -1,0 +1,233 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-037",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Chinese vehicle distributor catalogue application leads",
+  "production_eligible": false,
+  "notes": [
+    "Distributor catalogue only, not manufacturer or OE verification. Reference number may be a supplier cross-reference and is not established as OE or manufacturer part number. Row year range and exact listed variant retained."
+  ],
+  "sources": {
+    "powerhmd-cn": {
+      "publisher": "Power HMD catalogue hosted by Benitomo",
+      "url": "https://benitomo.com/wp-content/uploads/2025/01/CATALOGO-DE-REPUESTO-AUTOS-CHINOS.pdf",
+      "locator": "Application column, catalogue reference and item ID; PDF page in each record"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "POWERHMD-GAC_GS4-037",
+      "canonical_model_id_candidate": "GAC_GS4",
+      "model": "GAC GS4",
+      "engine": null,
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Distributor application list, exact described variant only",
+      "source_ids": [
+        "powerhmd-cn"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 2; item 330980; reference 10110442010100; GAC GS4; 2023 onward",
+        "year_range_as_reported": "2023 onward"
+      }
+    },
+    {
+      "profile_key": "POWERHMD-JAC_T6-037",
+      "canonical_model_id_candidate": "JAC_T6",
+      "model": "JAC T6",
+      "engine": null,
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Distributor application list, exact described variant only",
+      "source_ids": [
+        "powerhmd-cn"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 3; item 331011; reference 1109130P3030; JAC T6; 2020–2023",
+        "year_range_as_reported": "2020–2023"
+      }
+    },
+    {
+      "profile_key": "POWERHMD-JAC_T8-037",
+      "canonical_model_id_candidate": "JAC_T8",
+      "model": "JAC T8",
+      "engine": null,
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Distributor application list, exact described variant only",
+      "source_ids": [
+        "powerhmd-cn"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 3; item 331011; reference 1109130P3030; JAC T8; 2020–2023",
+        "year_range_as_reported": "2020–2023"
+      }
+    },
+    {
+      "profile_key": "POWERHMD-CHANGAN_HUNTER-037",
+      "canonical_model_id_candidate": "CHANGAN_HUNTER",
+      "model": "Changan Hunter",
+      "engine": null,
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Distributor application list, exact described variant only",
+      "source_ids": [
+        "powerhmd-cn"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 4; item 330976; reference 8119030-BU02; Changan Hunter; 2023 onward",
+        "year_range_as_reported": "2023 onward"
+      }
+    },
+    {
+      "profile_key": "POWERHMD-CHERY_TIGGO_2-037",
+      "canonical_model_id_candidate": "CHERY_TIGGO_2",
+      "model": "Chery Tiggo 2 Pro",
+      "engine": null,
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Distributor application list, exact described variant only",
+      "source_ids": [
+        "powerhmd-cn"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 6; item 331012; reference B14-1117110; Chery Tiggo 2 Pro; year not stated",
+        "year_range_as_reported": null
+      }
+    }
+  ],
+  "fitments": [
+    {
+      "model_id": "GAC_GS4",
+      "profile_key": "POWERHMD-GAC_GS4-037",
+      "engine": null,
+      "frame_codes": [],
+      "variant_as_reported": "GAC GS4",
+      "category": "Oil filter",
+      "brand": "POWER HMD (catalogue publisher)",
+      "manufacturer_part_number": null,
+      "oe_reference": null,
+      "catalogue_reference": "10110442010100",
+      "catalogue_item_id": "330980",
+      "from_month": null,
+      "to_month": null,
+      "source_id": "powerhmd-cn",
+      "source_locator": "PDF page 2; item 330980; reference 10110442010100; GAC GS4; 2023 onward",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Distributor-listed applicability only; obtain OE reference, exact build, engine and dimensions before release."
+    },
+    {
+      "model_id": "JAC_T6",
+      "profile_key": "POWERHMD-JAC_T6-037",
+      "engine": null,
+      "frame_codes": [],
+      "variant_as_reported": "JAC T6",
+      "category": "Engine air filter",
+      "brand": "POWER HMD (catalogue publisher)",
+      "manufacturer_part_number": null,
+      "oe_reference": null,
+      "catalogue_reference": "1109130P3030",
+      "catalogue_item_id": "331011",
+      "from_month": null,
+      "to_month": null,
+      "source_id": "powerhmd-cn",
+      "source_locator": "PDF page 3; item 331011; reference 1109130P3030; JAC T6; 2020–2023",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Distributor-listed applicability only; obtain OE reference, exact build, engine and dimensions before release."
+    },
+    {
+      "model_id": "JAC_T8",
+      "profile_key": "POWERHMD-JAC_T8-037",
+      "engine": null,
+      "frame_codes": [],
+      "variant_as_reported": "JAC T8",
+      "category": "Engine air filter",
+      "brand": "POWER HMD (catalogue publisher)",
+      "manufacturer_part_number": null,
+      "oe_reference": null,
+      "catalogue_reference": "1109130P3030",
+      "catalogue_item_id": "331011",
+      "from_month": null,
+      "to_month": null,
+      "source_id": "powerhmd-cn",
+      "source_locator": "PDF page 3; item 331011; reference 1109130P3030; JAC T8; 2020–2023",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Distributor-listed applicability only; obtain OE reference, exact build, engine and dimensions before release."
+    },
+    {
+      "model_id": "CHANGAN_HUNTER",
+      "profile_key": "POWERHMD-CHANGAN_HUNTER-037",
+      "engine": null,
+      "frame_codes": [],
+      "variant_as_reported": "Changan Hunter",
+      "category": "Cabin air filter",
+      "brand": "POWER HMD (catalogue publisher)",
+      "manufacturer_part_number": null,
+      "oe_reference": null,
+      "catalogue_reference": "8119030-BU02",
+      "catalogue_item_id": "330976",
+      "from_month": null,
+      "to_month": null,
+      "source_id": "powerhmd-cn",
+      "source_locator": "PDF page 4; item 330976; reference 8119030-BU02; Changan Hunter; 2023 onward",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Distributor-listed applicability only; obtain OE reference, exact build, engine and dimensions before release."
+    },
+    {
+      "model_id": "CHERY_TIGGO_2",
+      "profile_key": "POWERHMD-CHERY_TIGGO_2-037",
+      "engine": null,
+      "frame_codes": [],
+      "variant_as_reported": "Chery Tiggo 2 Pro",
+      "category": "Fuel filter",
+      "brand": "POWER HMD (catalogue publisher)",
+      "manufacturer_part_number": null,
+      "oe_reference": null,
+      "catalogue_reference": "B14-1117110",
+      "catalogue_item_id": "331012",
+      "from_month": null,
+      "to_month": null,
+      "source_id": "powerhmd-cn",
+      "source_locator": "PDF page 6; item 331012; reference B14-1117110; Chery Tiggo 2 Pro; year not stated",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Distributor-listed applicability only; obtain OE reference, exact build, engine and dimensions before release."
+    }
+  ],
+  "images": [],
+  "maintenance": []
+}
