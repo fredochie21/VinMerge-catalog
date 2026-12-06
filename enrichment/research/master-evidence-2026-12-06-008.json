@@ -1,0 +1,2083 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-008",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "French official current and historical passenger vehicle configurations and Japanese commercial type-approval records",
+  "production_eligible": false,
+  "notes": [
+    "Exact normalized make/model or explicitly reviewed source label; no fuzzy matching.",
+    "No fitment or imagery implied; review required."
+  ],
+  "sources": {
+    "fr-ademe-current": {
+      "publisher": "ADEME",
+      "url": "https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling/raw",
+      "locator": "Source CSV, current snapshot as retrieved 2026-12-06; data portal: https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "snapshot_sha256": "3e1c25363bebcd910327f617a392fb1bceb9f7a027317a03114d93de70136a0b",
+      "license": "Licence Ouverte 2.0"
+    },
+    "fr-ademe-2015": {
+      "publisher": "ADEME / UTAC",
+      "url": "https://static.data.gouv.fr/resources/emissions-de-co2-et-de-polluants-des-vehicules-commercialises-en-france/20151015-121340/fic_etiq_edition_40-mars-2015.zip",
+      "locator": "2015 edition; data portal https://www.data.gouv.fr/datasets/emissions-de-co2-et-de-polluants-des-vehicules-commercialises-en-france",
+      "snapshot_sha256": "ffd87cbcb91392e4892bb514414234bfe4ddd83c52302e12f3434110ddcd315f",
+      "license": "Licence Ouverte"
+    },
+    "mlit-2026-heavy-trucks": {
+      "publisher": "Japan MLIT",
+      "url": "https://www.mlit.go.jp/jidosha/content/10.1.truck_jh25.xlsx",
+      "locator": "March 2026 annual type-approval table; JH25; worksheet & row below",
+      "snapshot_sha256": "00e707f88722d6bcd7c874456edeeee97e7105c38d98c50da878e1c917feeac9",
+      "license": null
+    },
+    "mlit-2026-heavy-buses": {
+      "publisher": "Japan MLIT",
+      "url": "https://www.mlit.go.jp/jidosha/content/9.1.bus_jh25.xlsx",
+      "locator": "March 2026 annual type-approval table; JH25; worksheet & row below",
+      "snapshot_sha256": "557e845ca3a0d12060bec9d54933a2cc41e6bd0fd477a406966dd116478feb7e",
+      "license": null
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "FR-ALFA_ROMEO_159-REG008",
+      "canonical_model_id_candidate": "ALFA_ROMEO_159",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "159 1750 Tbi (200ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2,
+        "source_make": "ALFA ROMEO",
+        "source_model": "159",
+        "source_description": "159 1750 Tbi (200ch)",
+        "french_cnit": "M10ALFVP000G340",
+        "type_variant_version": "939AXN1B52C",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 147.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "juin-14",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-ALFA_ROMEO_GIULIETTA-REG008",
+      "canonical_model_id_candidate": "ALFA_ROMEO_GIULIETTA",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "GIULIETTA 1.4 T-jet (120ch) S/S",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 23,
+        "source_make": "ALFA ROMEO",
+        "source_model": "GIULIETTA",
+        "source_description": "GIULIETTA 1.4 T-jet (120ch) S/S",
+        "french_cnit": "M10ALFVP0003169",
+        "type_variant_version": "940FXA1A00",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 88.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "juin-14",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-ALFA_ROMEO_MITO-REG008",
+      "canonical_model_id_candidate": "ALFA_ROMEO_MITO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "MITO 1.6 JTDm (120ch) S/S",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 127,
+        "source_make": "ALFA ROMEO",
+        "source_model": "MITO",
+        "source_description": "MITO 1.6 JTDm (120ch) S/S",
+        "french_cnit": "M10ALFVP0009175",
+        "type_variant_version": "955AXC1B02G",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 88.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "juin-14",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-CITROEN_C1-REG008",
+      "canonical_model_id_candidate": "CITROEN_C1",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "nouvelle C1 3P Vti (82ch) BVM5",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 1856,
+        "source_make": "CITROEN",
+        "source_model": "C1",
+        "source_description": "nouvelle C1 3P Vti (82ch) BVM5",
+        "french_cnit": "M10CTRVP016J596",
+        "type_variant_version": "PAHMTB-B1A000",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 60.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-CITROEN_C5-REG008",
+      "canonical_model_id_candidate": "CITROEN_C5",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "C5 HDi (200ch) BVA6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2013,
+        "source_make": "CITROEN",
+        "source_model": "C5",
+        "source_description": "C5 HDi (200ch) BVA6",
+        "french_cnit": "M10CTRVP016J887",
+        "type_variant_version": "RD4HLA",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 150.0,
+        "transmission_as_reported": "A 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-DACIA_DUSTER-REG008",
+      "canonical_model_id_candidate": "DACIA_DUSTER",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "DUSTER 10 ans 1.6 16V (105ch) GPL 4x2",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2141,
+        "source_make": "DACIA",
+        "source_model": "DUSTER",
+        "source_description": "DUSTER 10 ans 1.6 16V (105ch) GPL 4x2",
+        "french_cnit": "M10DACVP0008731",
+        "type_variant_version": "HSD855",
+        "fuel_code_as_reported": "ES/GP",
+        "power_kw": 77.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-DACIA_JOGGER-REG008",
+      "canonical_model_id_candidate": "DACIA_JOGGER",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "JOGGER (101ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 363,
+        "source_make": "DACIA",
+        "source_model": "JOGGER",
+        "source_description": "JOGGER (101ch)",
+        "fuel_as_reported": "ESS+G.P.L.",
+        "displacement_cc": 999.0,
+        "power_kw": 67.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 6.0,
+        "body_type_as_reported": "BREAK",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-DACIA_LOGAN-REG008",
+      "canonical_model_id_candidate": "DACIA_LOGAN",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "LOGAN dCi (75ch) eco2",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2161,
+        "source_make": "DACIA",
+        "source_model": "LOGAN",
+        "source_description": "LOGAN dCi (75ch) eco2",
+        "french_cnit": "M10DACVP000R653",
+        "type_variant_version": "4SDA45",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 55.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-DACIA_SANDERO-REG008",
+      "canonical_model_id_candidate": "DACIA_SANDERO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "SANDERO (91ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 71,
+        "source_make": "DACIA",
+        "source_model": "SANDERO",
+        "source_description": "SANDERO (91ch)",
+        "fuel_as_reported": "ESSENCE",
+        "displacement_cc": 999.0,
+        "power_kw": 67.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 5.0,
+        "body_type_as_reported": "BERLINE",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-DACIA_SPRING-REG008",
+      "canonical_model_id_candidate": "DACIA_SPRING",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "SPRING (19Kw)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 544,
+        "source_make": "DACIA",
+        "source_model": "SPRING",
+        "source_description": "SPRING (19Kw)",
+        "fuel_as_reported": "ELECTRIC",
+        "displacement_cc": 0.0,
+        "power_kw": null,
+        "nominal_electric_power_kw": 18.6,
+        "transmission_as_reported": "VARIATION ELECTRIQUE",
+        "gear_count": 0.0,
+        "body_type_as_reported": "BERLINE",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FIAT_BRAVO-REG008",
+      "canonical_model_id_candidate": "FIAT_BRAVO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "BRAVO 1.4 (90ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2373,
+        "source_make": "FIAT",
+        "source_model": "BRAVO",
+        "source_description": "BRAVO 1.4 (90ch)",
+        "french_cnit": "M10FATVP000P693",
+        "type_variant_version": "198AXA1B00E",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 66.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "juin-14",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FIAT_DOBLO-REG008",
+      "canonical_model_id_candidate": "FIAT_DOBLO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "DOBLO 1.4 (95ch) Start/Stop",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2403,
+        "source_make": "FIAT",
+        "source_model": "DOBLO",
+        "source_description": "DOBLO 1.4 (95ch) Start/Stop",
+        "french_cnit": "M10FATVP0006843",
+        "type_variant_version": "263AXA1A00B",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 70.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "juin-14",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FIAT_DUCATO-REG008",
+      "canonical_model_id_candidate": "FIAT_DUCATO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "Panorama 3.0 - C H1 - 2.3 Mjt (130ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2455,
+        "source_make": "FIAT",
+        "source_model": "DUCATO",
+        "source_description": "Panorama 3.0 - C H1 - 2.3 Mjt (130ch)",
+        "french_cnit": "M10FATVP009W109",
+        "type_variant_version": "250AMAPA84",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 96.0,
+        "transmission_as_reported": "A 6",
+        "source_update_label": "juin-14",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FIAT_FIORINO-REG008",
+      "canonical_model_id_candidate": "FIAT_FIORINO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "FIORINO Combi 1.3 MultiJet (75ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2606,
+        "source_make": "FIAT",
+        "source_model": "FIORINO",
+        "source_description": "FIORINO Combi 1.3 MultiJet (75ch)",
+        "french_cnit": "M10FATVP014X299",
+        "type_variant_version": "225AXD1105",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 55.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "juin-14",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FIAT_PANDA-REG008",
+      "canonical_model_id_candidate": "FIAT_PANDA",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "PANDA 1.0 BSG (70ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 36,
+        "source_make": "FIAT",
+        "source_model": "PANDA",
+        "source_description": "PANDA 1.0 BSG (70ch)",
+        "fuel_as_reported": "ESS+ELEC HNR",
+        "displacement_cc": 999.0,
+        "power_kw": 51.5,
+        "nominal_electric_power_kw": 1.37,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 6.0,
+        "body_type_as_reported": "BERLINE",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FIAT_PUNTO-REG008",
+      "canonical_model_id_candidate": "FIAT_PUNTO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "PUNTO 1.4 Dualogic (77ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2668,
+        "source_make": "FIAT",
+        "source_model": "PUNTO",
+        "source_description": "PUNTO 1.4 Dualogic (77ch)",
+        "french_cnit": "M10FATVP000L592",
+        "type_variant_version": "199AXB1115G",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 57.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "juin-14",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FORD_KUGA-REG008",
+      "canonical_model_id_candidate": "FORD_KUGA",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "KUGA 2.5 Duratec I-AWD Hybrid (190ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 28,
+        "source_make": "FORD",
+        "source_model": "KUGA",
+        "source_description": "KUGA 2.5 Duratec I-AWD Hybrid (190ch)",
+        "fuel_as_reported": "ESS+ELEC HNR",
+        "displacement_cc": 2488.0,
+        "power_kw": 112.0,
+        "nominal_electric_power_kw": 29.0,
+        "transmission_as_reported": "VARIATION CONTINUE",
+        "gear_count": 0.0,
+        "body_type_as_reported": "TS TERRAINS/CHEMINS",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FORD_MONDEO-REG008",
+      "canonical_model_id_candidate": "FORD_MONDEO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "NOUVELLE MONDEO 5P TDCi ECOnetic (115ch) BVM6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2823,
+        "source_make": "FORD",
+        "source_model": "MONDEO",
+        "source_description": "NOUVELLE MONDEO 5P TDCi ECOnetic (115ch) BVM6",
+        "french_cnit": "M10FRDVP0825540",
+        "type_variant_version": "BA7NGCA1E5BCENG",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 85.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FORD_TOURNEO-REG008",
+      "canonical_model_id_candidate": "FORD_TOURNEO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "TOURNEO CONNECT 1600 (150ch) BVA",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2847,
+        "source_make": "FORD",
+        "source_model": "TOURNEO",
+        "source_description": "TOURNEO CONNECT 1600 (150ch) BVA",
+        "french_cnit": "M10FRDVP0585395",
+        "type_variant_version": "PJ2JQGA1BBXB5BAAZBASAPC",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 110.0,
+        "transmission_as_reported": "A 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FORD_TRANSIT-REG008",
+      "canonical_model_id_candidate": "FORD_TRANSIT",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "TRANSIT KOMBI 310 L1H2 2200 TDCi (125ch) S&S",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 2899,
+        "source_make": "FORD",
+        "source_model": "TRANSIT",
+        "source_description": "TRANSIT KOMBI 310 L1H2 2200 TDCi (125ch) S&S",
+        "french_cnit": "M10FRDVP0826929",
+        "type_variant_version": "FADCYF51ECXE9VJBZCBSAUA",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 92.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-FORD_TRANSIT_CUSTOM-REG008",
+      "canonical_model_id_candidate": "FORD_TRANSIT_CUSTOM",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "TRANSIT CUSTOM 2.0 EcoBlue (130ch) BVA6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 34,
+        "source_make": "FORD",
+        "source_model": "TRANSIT CUSTOM",
+        "source_description": "TRANSIT CUSTOM 2.0 EcoBlue (130ch) BVA6",
+        "fuel_as_reported": "GAZOLE",
+        "displacement_cc": 1995.0,
+        "power_kw": 95.6,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "AUTOMATIQUE",
+        "gear_count": 6.0,
+        "body_type_as_reported": "MINIBUS",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-FUSO_CANTER-REG008",
+      "canonical_model_id_candidate": "FUSO_CANTER",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "ふそうキャンター",
+      "engine": "4P10",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "Fuso",
+        "source_row_1_based": 255,
+        "manufacturer_type_approval_code": "2PG-FEB90",
+        "engine_code_as_reported": "4P10",
+        "displacement_l": 2.998,
+        "power_kw": 129.0,
+        "transmission_as_reported": "5MT",
+        "gross_vehicle_weight_kg": 7822.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-FUSO_FIGHTER-REG008",
+      "canonical_model_id_candidate": "FUSO_FIGHTER",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "ふそうファイター",
+      "engine": "6M60",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "Fuso",
+        "source_row_1_based": 223,
+        "manufacturer_type_approval_code": "2KG-FK72FY",
+        "engine_code_as_reported": "6M60",
+        "displacement_l": 7.545,
+        "power_kw": 177.0,
+        "transmission_as_reported": "6MT",
+        "gross_vehicle_weight_kg": 10509.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-FUSO_ROSA-REG008",
+      "canonical_model_id_candidate": "FUSO_ROSA",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "ふそうローザ",
+      "engine": "4P10",
+      "source_ids": [
+        "mlit-2026-heavy-buses"
+      ],
+      "claims": {
+        "source_sheet": "Fuso",
+        "source_row_1_based": 30,
+        "manufacturer_type_approval_code": "2RG-BE740E",
+        "engine_code_as_reported": "4P10",
+        "displacement_l": 2.998,
+        "power_kw": 129.0,
+        "transmission_as_reported": "5MT",
+        "gross_vehicle_weight_kg": 5276.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-HINO_300_DUTRO-REG008",
+      "canonical_model_id_candidate": "HINO_300_DUTRO",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "日野デュトロ",
+      "engine": "N04C",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "Hino",
+        "source_row_1_based": 11,
+        "manufacturer_type_approval_code": "2WG-XZU606N",
+        "engine_code_as_reported": "N04C",
+        "displacement_l": 4.009,
+        "power_kw": 110.0,
+        "transmission_as_reported": "6AT",
+        "gross_vehicle_weight_kg": 4661.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-HINO_500_RANGER-REG008",
+      "canonical_model_id_candidate": "HINO_500_RANGER",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "日野レンジャー",
+      "engine": "A05C",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "Hino",
+        "source_row_1_based": 364,
+        "manufacturer_type_approval_code": "2PG-FC2ABA",
+        "engine_code_as_reported": "A05C",
+        "displacement_l": 5.123,
+        "power_kw": 177.0,
+        "transmission_as_reported": "6MT",
+        "gross_vehicle_weight_kg": 7822.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-HINO_700_PROFIA-REG008",
+      "canonical_model_id_candidate": "HINO_700_PROFIA",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "日野プロフィア",
+      "engine": "A09C",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "Hino",
+        "source_row_1_based": 458,
+        "manufacturer_type_approval_code": "2DG-FH1AGE",
+        "engine_code_as_reported": "A09C",
+        "displacement_l": 8.866,
+        "power_kw": 265.0,
+        "transmission_as_reported": "6MT",
+        "gross_vehicle_weight_kg": 14522.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-HINO_LIESSE-REG008",
+      "canonical_model_id_candidate": "HINO_LIESSE",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "日野リエッセＩＩ",
+      "engine": "1GD",
+      "source_ids": [
+        "mlit-2026-heavy-buses"
+      ],
+      "claims": {
+        "source_sheet": "Hino",
+        "source_row_1_based": 9,
+        "manufacturer_type_approval_code": "2KG-GDB60M",
+        "engine_code_as_reported": "1GD",
+        "displacement_l": 2.754,
+        "power_kw": 110.0,
+        "transmission_as_reported": "6AT(E･LTC)",
+        "gross_vehicle_weight_kg": 5276.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-HYUNDAI_I10-REG008",
+      "canonical_model_id_candidate": "HYUNDAI_I10",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "Nouvelle i10 1.0 ECO 4PL",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 475,
+        "source_make": "HYUNDAI",
+        "source_model": "I 10",
+        "source_description": "Nouvelle i10 1.0 ECO 4PL",
+        "fuel_as_reported": "ESSENCE",
+        "displacement_cc": 998.0,
+        "power_kw": 49.3,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 5.0,
+        "body_type_as_reported": "BERLINE",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-HYUNDAI_I20-REG008",
+      "canonical_model_id_candidate": "HYUNDAI_I20",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "i20 Coupé 1.1 CRDi (75ch) Initia / Intuitive",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 3061,
+        "source_make": "HYUNDAI",
+        "source_model": "I 20",
+        "source_description": "i20 Coupé 1.1 CRDi (75ch) Initia / Intuitive",
+        "french_cnit": "M10HMCVP0019945",
+        "type_variant_version": "GBB5D11M62AY1",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 55.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-HYUNDAI_I30-REG008",
+      "canonical_model_id_candidate": "HYUNDAI_I30",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "i30 T-GDi (120ch) iBVM 48V N Line",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 446,
+        "source_make": "HYUNDAI",
+        "source_model": "I 30",
+        "source_description": "i30 T-GDi (120ch) iBVM 48V N Line",
+        "fuel_as_reported": "ESS+ELEC HNR",
+        "displacement_cc": 998.0,
+        "power_kw": 88.3,
+        "nominal_electric_power_kw": 7.94,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 6.0,
+        "body_type_as_reported": "BERLINE",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-ISUZU_GIGA-REG008",
+      "canonical_model_id_candidate": "ISUZU_GIGA",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "ギガ",
+      "engine": "6UZ1",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "Isuzu",
+        "source_row_1_based": 991,
+        "manufacturer_type_approval_code": "2RG-CXE77D",
+        "engine_code_as_reported": "6UZ1",
+        "displacement_l": 9.839,
+        "power_kw": 279.0,
+        "transmission_as_reported": "6MT×2",
+        "gross_vehicle_weight_kg": 19529.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-KIA_CARENS-REG008",
+      "canonical_model_id_candidate": "KIA_CARENS",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "CARENS 1.7 diesel (115ch) CRDI BVM6 5PL jantes 16\"",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 3216,
+        "source_make": "KIA",
+        "source_model": "CARENS",
+        "source_description": "CARENS 1.7 diesel (115ch) CRDI BVM6 5PL jantes 16\"",
+        "french_cnit": "M10K1AVP0020240",
+        "type_variant_version": "RPC5D11M64AZ1",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 85.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-KIA_PICANTO-REG008",
+      "canonical_model_id_candidate": "KIA_PICANTO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "PICANTO 1.0 essence T-GDi (100ch) ISG BVM5",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 65,
+        "source_make": "KIA",
+        "source_model": "PICANTO",
+        "source_description": "PICANTO 1.0 essence T-GDi (100ch) ISG BVM5",
+        "fuel_as_reported": "ESSENCE",
+        "displacement_cc": 998.0,
+        "power_kw": 73.6,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 5.0,
+        "body_type_as_reported": "BERLINE",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-KIA_STONIC-REG008",
+      "canonical_model_id_candidate": "KIA_STONIC",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "STONIC 1.0 essence T-GDi (120ch) MHEV iBVM6 GT-line Premium",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 134,
+        "source_make": "KIA",
+        "source_model": "STONIC",
+        "source_description": "STONIC 1.0 essence T-GDi (120ch) MHEV iBVM6 GT-line Premium",
+        "fuel_as_reported": "ESS+ELEC HNR",
+        "displacement_cc": 998.0,
+        "power_kw": 88.3,
+        "nominal_electric_power_kw": 7.94,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 6.0,
+        "body_type_as_reported": "TS TERRAINS/CHEMINS",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MAZDA_TITAN-REG008",
+      "canonical_model_id_candidate": "MAZDA_TITAN",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "タイタン",
+      "engine": "4JZ1",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "Mazda",
+        "source_row_1_based": 9,
+        "manufacturer_type_approval_code": "2TG-LJR88AF",
+        "engine_code_as_reported": "4JZ1",
+        "displacement_l": 2.999,
+        "power_kw": 110.0,
+        "transmission_as_reported": "9AT",
+        "gross_vehicle_weight_kg": 4661.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-MERCEDES_BENZ_SPRINTER-REG008",
+      "canonical_model_id_candidate": "MERCEDES_BENZ_SPRINTER",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "SPRINTER 213 CDI (129ch) 4x2 Version moyenne Toit surélevé",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 14599,
+        "source_make": "MERCEDES BENZ",
+        "source_model": "SPRINTER",
+        "source_description": "SPRINTER 213 CDI (129ch) 4x2 Version moyenne Toit surélevé",
+        "french_cnit": "M10MCDVPPB09577",
+        "type_variant_version": "906AC30KMMC1319NMEA14UX9",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 95.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-MERCEDES_BENZ_VITO-REG008",
+      "canonical_model_id_candidate": "MERCEDES_BENZ_VITO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "VITO Tourer long 116 CDI (163ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 17296,
+        "source_make": "MERCEDES BENZ",
+        "source_model": "VITO",
+        "source_description": "VITO Tourer long 116 CDI (163ch)",
+        "french_cnit": "M10MCDVPLK5N703",
+        "type_variant_version": "639/2KOA3L280V2FKP1S27BE",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 120.0,
+        "transmission_as_reported": "A 7",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-MG_ZS-REG008",
+      "canonical_model_id_candidate": "MG_ZS",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "ZS - 1.5L VTI-Tech (106ch) BVM5",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 2055,
+        "source_make": "M.G.",
+        "source_model": "ZS",
+        "source_description": "ZS - 1.5L VTI-Tech (106ch) BVM5",
+        "fuel_as_reported": "ESSENCE",
+        "displacement_cc": 1498.0,
+        "power_kw": 78.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 5.0,
+        "body_type_as_reported": "TS TERRAINS/CHEMINS",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-OPEL_ASTRA-REG008",
+      "canonical_model_id_candidate": "OPEL_ASTRA",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "ASTRA BERLINE 1.4 Turbo (140ch) Start/Stop BVM6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 18801,
+        "source_make": "OPEL",
+        "source_model": "ASTRA",
+        "source_description": "ASTRA BERLINE 1.4 Turbo (140ch) Start/Stop BVM6",
+        "french_cnit": "M10PELVP320W543",
+        "type_variant_version": "P-JAADLC12BA2J1JDWJ5",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 103.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-OPEL_COMBO-REG008",
+      "canonical_model_id_candidate": "OPEL_COMBO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "COMBO TOUR 1.6 CDTI (105ch) Start/Stop BVM6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 18833,
+        "source_make": "OPEL",
+        "source_model": "COMBO",
+        "source_description": "COMBO TOUR 1.6 CDTI (105ch) Start/Stop BVM6",
+        "french_cnit": "M10PELVP252T644",
+        "type_variant_version": "Combo-DAXD1B02AC",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 77.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-OPEL_CORSA-REG008",
+      "canonical_model_id_candidate": "OPEL_CORSA",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "CORSA-E (57Kw)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 13,
+        "source_make": "OPEL",
+        "source_model": "CORSA",
+        "source_description": "CORSA-E (57Kw)",
+        "fuel_as_reported": "ELECTRIC",
+        "displacement_cc": 0.0,
+        "power_kw": null,
+        "nominal_electric_power_kw": 57.0,
+        "transmission_as_reported": "VARIATION ELECTRIQUE",
+        "gear_count": 1.0,
+        "body_type_as_reported": "BERLINE",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-OPEL_GRANDLAND-REG008",
+      "canonical_model_id_candidate": "OPEL_GRANDLAND",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "GRANDLAND (130ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 167,
+        "source_make": "OPEL",
+        "source_model": "GRANDLAND",
+        "source_description": "GRANDLAND (130ch)",
+        "fuel_as_reported": "GAZOLE",
+        "displacement_cc": 1499.0,
+        "power_kw": 96.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "AUTOMATIQUE",
+        "gear_count": 8.0,
+        "body_type_as_reported": "TS TERRAINS/CHEMINS",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-OPEL_INSIGNIA-REG008",
+      "canonical_model_id_candidate": "OPEL_INSIGNIA",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "INSIGNIA 5P 1.4 Turbo (140ch) Start/Stop BVM6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 18880,
+        "source_make": "OPEL",
+        "source_model": "INSIGNIA",
+        "source_description": "INSIGNIA 5P 1.4 Turbo (140ch) Start/Stop BVM6",
+        "french_cnit": "M10PELVP317J145",
+        "type_variant_version": "0G-ACADLC12BA1J3JDWJ5",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 103.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-OPEL_MOKKA-REG008",
+      "canonical_model_id_candidate": "OPEL_MOKKA",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "MOKKA (130ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 150,
+        "source_make": "OPEL",
+        "source_model": "MOKKA",
+        "source_description": "MOKKA (130ch)",
+        "fuel_as_reported": "ESSENCE",
+        "displacement_cc": 1199.0,
+        "power_kw": 96.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 6.0,
+        "body_type_as_reported": "TS TERRAINS/CHEMINS",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-OPEL_MOVANO-REG008",
+      "canonical_model_id_candidate": "OPEL_MOVANO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "MOVANO COMBI 2.3 CDTI (125ch) BVM6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 18993,
+        "source_make": "OPEL",
+        "source_model": "MOVANO",
+        "source_description": "MOVANO COMBI 2.3 CDTI (125ch) BVM6",
+        "french_cnit": "M10PELVP204K938",
+        "type_variant_version": "MWJ0SA51ACA9",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 92.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-OPEL_VIVARO-REG008",
+      "canonical_model_id_candidate": "OPEL_VIVARO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "VIVARO COMBI C1 1.6 CDTI Biturbo (140ch) ecoFLEX Start & Stop BVM5",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 19002,
+        "source_make": "OPEL",
+        "source_model": "VIVARO",
+        "source_description": "VIVARO COMBI C1 1.6 CDTI Biturbo (140ch) ecoFLEX Start & Stop BVM5",
+        "french_cnit": "M10PELVP315H533",
+        "type_variant_version": "X831200SJABC9",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 103.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-PEUGEOT_207-REG008",
+      "canonical_model_id_candidate": "PEUGEOT_207",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "207 CC 1.6 Vti BVM5",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 19092,
+        "source_make": "PEUGEOT",
+        "source_model": "207",
+        "source_description": "207 CC 1.6 Vti BVM5",
+        "french_cnit": "M10PGTVP009K250",
+        "type_variant_version": "WB5FS0/1",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 88.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-PEUGEOT_4008-REG008",
+      "canonical_model_id_candidate": "PEUGEOT_4008",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "4008 1.8 HDi STT 150CH FAP BVM6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 19184,
+        "source_make": "PEUGEOT",
+        "source_model": "4008",
+        "source_description": "4008 1.8 HDi STT 150CH FAP BVM6",
+        "french_cnit": "M10PGTVP014G726",
+        "type_variant_version": "BU6HZB/S",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 110.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-PEUGEOT_BOXER-REG008",
+      "canonical_model_id_candidate": "PEUGEOT_BOXER",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "NOUVEAU BOXER COMBI 8PL 2.2 HDi (110ch) 330 L1H1",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 19248,
+        "source_make": "PEUGEOT",
+        "source_model": "BOXER",
+        "source_description": "NOUVEAU BOXER COMBI 8PL 2.2 HDi (110ch) 330 L1H1",
+        "french_cnit": "M10PGTVP014L573",
+        "type_variant_version": "YASMRA/GY8",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 81.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-PEUGEOT_EXPERT-REG008",
+      "canonical_model_id_candidate": "PEUGEOT_EXPERT",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "EXPERT Tepee 5/6/8/9 PL COURT 2.0 HDi FAP (98ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 19266,
+        "source_make": "PEUGEOT",
+        "source_model": "EXPERT",
+        "source_description": "EXPERT Tepee 5/6/8/9 PL COURT 2.0 HDi FAP (98ch)",
+        "french_cnit": "M10PGTVP013J536",
+        "type_variant_version": "XCAHY8",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 72.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-PEUGEOT_PARTNER-REG008",
+      "canonical_model_id_candidate": "PEUGEOT_PARTNER",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "PARTNER Tepee 1.6 VTi (120ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 19275,
+        "source_make": "PEUGEOT",
+        "source_model": "PARTNER",
+        "source_description": "PARTNER Tepee 1.6 VTi (120ch)",
+        "french_cnit": "M10PGTVP0136196",
+        "type_variant_version": "7J5FS0",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 88.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-RENAULT_KOLEOS-REG008",
+      "canonical_model_id_candidate": "RENAULT_KOLEOS",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "KOLEOS (158ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 1747,
+        "source_make": "RENAULT",
+        "source_model": "KOLEOS",
+        "source_description": "KOLEOS (158ch)",
+        "fuel_as_reported": "ESSENCE",
+        "displacement_cc": 1332.0,
+        "power_kw": 116.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "AUTOMATIQUE",
+        "gear_count": 7.0,
+        "body_type_as_reported": "TS TERRAINS/CHEMINS",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-RENAULT_LAGUNA-REG008",
+      "canonical_model_id_candidate": "RENAULT_LAGUNA",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "LAGUNA Berline dCi (110ch) eco2",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 19618,
+        "source_make": "RENAULT",
+        "source_model": "LAGUNA",
+        "source_description": "LAGUNA Berline dCi (110ch) eco2",
+        "french_cnit": "M10RENVP3340335",
+        "type_variant_version": "BT12C6",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 81.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-RENAULT_MASTER-REG008",
+      "canonical_model_id_candidate": "RENAULT_MASTER",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "MASTER Transport de Personnes COMBI L1H1 dCi (110ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 19641,
+        "source_make": "RENAULT",
+        "source_model": "MASTER",
+        "source_description": "MASTER Transport de Personnes COMBI L1H1 dCi (110ch)",
+        "french_cnit": "M10RENVP425W628",
+        "type_variant_version": "MLJ0RA",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 81.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-RENAULT_MEGANE-REG008",
+      "canonical_model_id_candidate": "RENAULT_MEGANE",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "MEGANE Estate (158ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 47,
+        "source_make": "RENAULT",
+        "source_model": "MEGANE",
+        "source_description": "MEGANE Estate (158ch)",
+        "fuel_as_reported": "ESSENCE",
+        "displacement_cc": 1332.0,
+        "power_kw": 116.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "AUTOMATIQUE",
+        "gear_count": 7.0,
+        "body_type_as_reported": "BREAK",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-RENAULT_TRAFIC-REG008",
+      "canonical_model_id_candidate": "RENAULT_TRAFIC",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "TRAFIC (149ch)",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 31,
+        "source_make": "RENAULT",
+        "source_model": "TRAFIC",
+        "source_description": "TRAFIC (149ch)",
+        "fuel_as_reported": "GAZOLE",
+        "displacement_cc": 1997.0,
+        "power_kw": 110.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "MECANIQUE",
+        "gear_count": 6.0,
+        "body_type_as_reported": "MINIBUS",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-SSANGYONG_KORANDO-REG008",
+      "canonical_model_id_candidate": "SSANGYONG_KORANDO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "KORANDO XDI 2WD BVM6 LOW EMISSION",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 20085,
+        "source_make": "SSANGYONG",
+        "source_model": "KORANDO",
+        "source_description": "KORANDO XDI 2WD BVM6 LOW EMISSION",
+        "french_cnit": "M10SSYVP0002113",
+        "type_variant_version": "CKAS2LASD13",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 109.6,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-SSANGYONG_REXTON-REG008",
+      "canonical_model_id_candidate": "SSANGYONG_REXTON",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "REXTON XDI 4WD BVM6",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 20087,
+        "source_make": "SSANGYONG",
+        "source_model": "REXTON",
+        "source_description": "REXTON XDI 4WD BVM6",
+        "french_cnit": "M10SSYVP0009120",
+        "type_variant_version": "RJRDPLATA11",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 114.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-SUZUKI_CELERIO-REG008",
+      "canonical_model_id_candidate": "SUZUKI_CELERIO",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "CELERIO 1.0",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 20106,
+        "source_make": "SUZUKI",
+        "source_model": "CELERIO",
+        "source_description": "CELERIO 1.0",
+        "french_cnit": "M10SUZVP000C896",
+        "type_variant_version": "LFE62SMT24S",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 50.0,
+        "transmission_as_reported": "M 5",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-SUZUKI_SWIFT_SPORT-REG008",
+      "canonical_model_id_candidate": "SUZUKI_SWIFT_SPORT",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "Nouvelle SWIFT Sport 3P",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 20110,
+        "source_make": "SUZUKI",
+        "source_model": "SWIFT SPORT",
+        "source_description": "Nouvelle SWIFT Sport 3P",
+        "french_cnit": "M10SUZVP000F608",
+        "type_variant_version": "NZA32SMT",
+        "fuel_code_as_reported": "ES",
+        "power_kw": 100.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_COASTER-REG008",
+      "canonical_model_id_candidate": "TOYOTA_COASTER",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "トヨタコースター",
+      "engine": "1GD",
+      "source_ids": [
+        "mlit-2026-heavy-buses"
+      ],
+      "claims": {
+        "source_sheet": "Toyota",
+        "source_row_1_based": 9,
+        "manufacturer_type_approval_code": "2KG-GDB60",
+        "engine_code_as_reported": "1GD",
+        "displacement_l": 2.754,
+        "power_kw": 110.0,
+        "transmission_as_reported": "6AT\n(E･LTC)",
+        "gross_vehicle_weight_kg": 5276.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-UD_TRUCKS_CONDOR-REG008",
+      "canonical_model_id_candidate": "UD_TRUCKS_CONDOR",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "コンドル",
+      "engine": "4HK1",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "UD",
+        "source_row_1_based": 198,
+        "manufacturer_type_approval_code": "2PG-BRR90S3",
+        "engine_code_as_reported": "4HK1",
+        "displacement_l": 5.193,
+        "power_kw": 140.0,
+        "transmission_as_reported": "6MT",
+        "gross_vehicle_weight_kg": 6715.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-UD_TRUCKS_KAZET-REG008",
+      "canonical_model_id_candidate": "UD_TRUCKS_KAZET",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "カゼット",
+      "engine": "4JZ1",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "UD",
+        "source_row_1_based": 9,
+        "manufacturer_type_approval_code": "2TG-BJR88AF",
+        "engine_code_as_reported": "4JZ1",
+        "displacement_l": 2.999,
+        "power_kw": 110.0,
+        "transmission_as_reported": "9AT",
+        "gross_vehicle_weight_kg": 4661.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-VOLKSWAGEN_CADDY-REG008",
+      "canonical_model_id_candidate": "VOLKSWAGEN_CADDY",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "CADDY 5 Caddy/Life/Style 2.0 TDI (122ch) DSG7",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-current"
+      ],
+      "claims": {
+        "source_row_1_based": 43,
+        "source_make": "VOLKSWAGEN",
+        "source_model": "CADDY",
+        "source_description": "CADDY 5 Caddy/Life/Style 2.0 TDI (122ch) DSG7",
+        "fuel_as_reported": "GAZOLE",
+        "displacement_cc": 1968.0,
+        "power_kw": 90.0,
+        "nominal_electric_power_kw": null,
+        "transmission_as_reported": "AUTOMATIQUE",
+        "gear_count": 7.0,
+        "body_type_as_reported": "COMBISPACE",
+        "notes": "No engine code, exact vehicle year, approval number or fitment inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "FR-VOLKSWAGEN_CRAFTER-REG008",
+      "canonical_model_id_candidate": "VOLKSWAGEN_CRAFTER",
+      "market": "FR",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "CRAFTER COMBI 30 L1H2 TDI (109ch) BlueMotion",
+      "engine": null,
+      "source_ids": [
+        "fr-ademe-2015"
+      ],
+      "claims": {
+        "source_member": "fic_etiq_edition_40-mars-2015.csv",
+        "source_row_1_based": 20335,
+        "source_make": "VOLKSWAGEN",
+        "source_model": "CRAFTER",
+        "source_description": "CRAFTER COMBI 30 L1H2 TDI (109ch) BlueMotion",
+        "french_cnit": "M10VWGVPG282440",
+        "type_variant_version": "2EC1KM4B1319NNEB15UA7",
+        "fuel_code_as_reported": "GO",
+        "power_kw": 80.0,
+        "transmission_as_reported": "M 6",
+        "source_update_label": "mars-15",
+        "notes": "TVV and CNIT are as reported; not inferred chassis/VIN prefixes. No engine code or year inferred."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-VOLVO_TRUCKS_FH-REG008",
+      "canonical_model_id_candidate": "VOLVO_TRUCKS_FH",
+      "market": "JP",
+      "document_scope": "Named source configuration only; publication snapshot, not build date",
+      "model": "FH",
+      "engine": "D13",
+      "source_ids": [
+        "mlit-2026-heavy-trucks"
+      ],
+      "claims": {
+        "source_sheet": "Volvo",
+        "source_row_1_based": 9,
+        "manufacturer_type_approval_code": "2PG-4S2TDA1",
+        "engine_code_as_reported": "D13",
+        "displacement_l": 12.777,
+        "power_kw": 345.0,
+        "transmission_as_reported": "6AMT×2",
+        "gross_vehicle_weight_kg": 41841.0,
+        "notes": "Approval code is not a verified chassis prefix. Nameplate alias candidates stay separate; no regional interchange."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
