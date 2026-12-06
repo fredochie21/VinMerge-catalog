@@ -1,0 +1,721 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-051",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "CAP Style Japanese supplier reference refill amounts for explicitly mapped model families and frame expressions",
+  "production_eligible": false,
+  "notes": [
+    "Supplier warns quantities are estimates. Compound frame codes are verbatim source expressions, not expanded or normalized. Exact frame/engine verification and OEM manual required."
+  ],
+  "sources": {
+    "cap-oil-2024": {
+      "publisher": "CAP Style Co., Ltd.",
+      "url": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "Vol.1, March 2024 data; oil-only and oil-plus-filter columns",
+      "snapshot_sha256": "4e7d275cb4b6359b89f7706c7a4567cb3075fdba490d008242f19a22938f7e01"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "CAP-TOYOTA_WISH-051",
+      "canonical_model_id_candidate": "TOYOTA_WISH",
+      "model": "WISH",
+      "engine": "1ZZFE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 10,
+        "source_locator": "PDF page 10; WISH; ZNE10･14G; 1ZZFE; 2005-09 to 2009-04",
+        "frame_expression_as_reported": "ZNE10･14G"
+      }
+    },
+    {
+      "profile_key": "CAP-TOYOTA_RUSH-051",
+      "canonical_model_id_candidate": "TOYOTA_RUSH",
+      "model": "RUSH",
+      "engine": "3SZVE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 19,
+        "source_locator": "PDF page 19; RUSH; J200･210E; 3SZVE; 2006-01 to 2016-03",
+        "frame_expression_as_reported": "J200･210E"
+      }
+    },
+    {
+      "profile_key": "CAP-NISSAN_AD-051",
+      "canonical_model_id_candidate": "NISSAN_AD",
+      "model": "AD・EXPERT",
+      "engine": "CR12DE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 22,
+        "source_locator": "PDF page 22; AD・EXPERT; VAY12; CR12DE; 2007-01 to 2013-05",
+        "frame_expression_as_reported": "VAY12"
+      }
+    },
+    {
+      "profile_key": "CAP-NISSAN_NV350_CARAVAN-051",
+      "canonical_model_id_candidate": "NISSAN_NV350_CARAVAN",
+      "model": "CARAVAN van",
+      "engine": "QR20DE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 24,
+        "source_locator": "PDF page 24; CARAVAN van; VR2E26; QR20DE; 2021-10 to 2022-07",
+        "frame_expression_as_reported": "VR2E26"
+      }
+    },
+    {
+      "profile_key": "CAP-NISSAN_SKYLINE-051",
+      "canonical_model_id_candidate": "NISSAN_SKYLINE",
+      "model": "SKYLINE",
+      "engine": "VQ25HR",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 25,
+        "source_locator": "PDF page 25; SKYLINE; V･NV36; VQ25HR; 2006-11 to 2013-11",
+        "frame_expression_as_reported": "V･NV36"
+      }
+    },
+    {
+      "profile_key": "CAP-MITSUBISHI_RVR_ASX-051",
+      "canonical_model_id_candidate": "MITSUBISHI_RVR_ASX",
+      "model": "RVR",
+      "engine": "4B10",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 37,
+        "source_locator": "PDF page 37; RVR; GA3W; 4B10; 2010-02 to 2012-10",
+        "frame_expression_as_reported": "GA3W"
+      }
+    },
+    {
+      "profile_key": "CAP-MITSUBISHI_PAJERO_MONTERO-051",
+      "canonical_model_id_candidate": "MITSUBISHI_PAJERO_MONTERO",
+      "model": "PAJERO 4WD",
+      "engine": "6G72",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 40,
+        "source_locator": "PDF page 40; PAJERO 4WD; V83･93W; 6G72; 2006-10 to 2014-07",
+        "frame_expression_as_reported": "V83･93W"
+      }
+    },
+    {
+      "profile_key": "CAP-MITSUBISHI_DELICA-051",
+      "canonical_model_id_candidate": "MITSUBISHI_DELICA",
+      "model": "DELICA D:5",
+      "engine": "4B11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 40,
+        "source_locator": "PDF page 40; DELICA D:5; CV4W; 4B11; 2010-01 to 2011-12",
+        "frame_expression_as_reported": "CV4W"
+      }
+    },
+    {
+      "profile_key": "CAP-MAZDA_AXELA_MAZDA3-051",
+      "canonical_model_id_candidate": "MAZDA_AXELA_MAZDA3",
+      "model": "AXELA・SPORT",
+      "engine": "PEVPR",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 43,
+        "source_locator": "PDF page 43; AXELA・SPORT; BMEFS; PEVPR; 2013-11 to 2016-07",
+        "frame_expression_as_reported": "BMEFS"
+      }
+    },
+    {
+      "profile_key": "CAP-MAZDA_ATENZA_MAZDA6-051",
+      "canonical_model_id_candidate": "MAZDA_ATENZA_MAZDA6",
+      "model": "ATENZA・SPORT・WAGON",
+      "engine": "PEVPR",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 43,
+        "source_locator": "PDF page 43; ATENZA・SPORT・WAGON; GJEFP･FW; PEVPR; 2012-11 to 2018-06",
+        "frame_expression_as_reported": "GJEFP･FW"
+      }
+    },
+    {
+      "profile_key": "CAP-MAZDA_FAMILIA-051",
+      "canonical_model_id_candidate": "MAZDA_FAMILIA",
+      "model": "FAMILIA VAN",
+      "engine": "CR12DE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 46,
+        "source_locator": "PDF page 46; FAMILIA VAN; BVAY12; CR12DE; 2007-01 to 2013-05",
+        "frame_expression_as_reported": "BVAY12"
+      }
+    },
+    {
+      "profile_key": "CAP-MAZDA_BONGO-051",
+      "canonical_model_id_candidate": "MAZDA_BONGO",
+      "model": "BONGO",
+      "engine": "F8",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 47,
+        "source_locator": "PDF page 47; BONGO; SK82V･M･T･L; F8; 1999-05 to 2010-08",
+        "frame_expression_as_reported": "SK82V･M･T･L"
+      }
+    },
+    {
+      "profile_key": "CAP-SUBARU_EXIGA-051",
+      "canonical_model_id_candidate": "SUBARU_EXIGA",
+      "model": "EXIGA・CROSSOVER7",
+      "engine": "EJ25",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 51,
+        "source_locator": "PDF page 51; EXIGA・CROSSOVER7; YA9; EJ25; 2009-02 to 2012-07",
+        "frame_expression_as_reported": "YA9"
+      }
+    },
+    {
+      "profile_key": "CAP-SUBARU_XV_CROSSTREK-051",
+      "canonical_model_id_candidate": "SUBARU_XV_CROSSTREK",
+      "model": "XV AWD",
+      "engine": "FB20",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 51,
+        "source_locator": "PDF page 51; XV AWD; GP7; FB20; 2012-10 to 2017-05",
+        "frame_expression_as_reported": "GP7"
+      }
+    },
+    {
+      "profile_key": "CAP-SUBARU_SAMBAR-051",
+      "canonical_model_id_candidate": "SUBARU_SAMBAR",
+      "model": "SAMBAR VAN・TRUCK",
+      "engine": "KFVE",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 51,
+        "source_locator": "PDF page 51; SAMBAR VAN・TRUCK; S500･510J; KFVE; 2014-09 to 2018-06",
+        "frame_expression_as_reported": "S500･510J"
+      }
+    },
+    {
+      "profile_key": "CAP-SUBARU_WRX-051",
+      "canonical_model_id_candidate": "SUBARU_WRX",
+      "model": "WRX S4 turbo 4WD",
+      "engine": "FA20",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 52,
+        "source_locator": "PDF page 52; WRX S4 turbo 4WD; VAG; FA20; 2014-08 to 2016-05",
+        "frame_expression_as_reported": "VAG"
+      }
+    },
+    {
+      "profile_key": "CAP-SUZUKI_CARRY-051",
+      "canonical_model_id_candidate": "SUZUKI_CARRY",
+      "model": "CARRY・SUPER CARRY",
+      "engine": "R06A",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "document_scope": "Exact dated source row; family mapping limited to named variant",
+      "source_ids": [
+        "cap-oil-2024"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "pdf_page": 61,
+        "source_locator": "PDF page 61; CARRY・SUPER CARRY; DA16T; R06A; 2013-09 to 2015-08",
+        "frame_expression_as_reported": "DA16T"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": [],
+  "maintenance": [
+    {
+      "model_id": "TOYOTA_WISH",
+      "profile_key": "CAP-TOYOTA_WISH-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 10; WISH; ZNE10･14G; 1ZZFE; 2005-09 to 2009-04",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "ZNE10･14G"
+      ],
+      "engine": "1ZZFE",
+      "from_month": "2005-09",
+      "to_month": "2009-04",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": "CAP-TOYOTA_RUSH-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 19; RUSH; J200･210E; 3SZVE; 2006-01 to 2016-03",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "J200･210E"
+      ],
+      "engine": "3SZVE",
+      "from_month": "2006-01",
+      "to_month": "2016-03",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "NISSAN_AD",
+      "profile_key": "CAP-NISSAN_AD-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 22; AD・EXPERT; VAY12; CR12DE; 2007-01 to 2013-05",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "VAY12"
+      ],
+      "engine": "CR12DE",
+      "from_month": "2007-01",
+      "to_month": "2013-05",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.4,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "NISSAN_NV350_CARAVAN",
+      "profile_key": "CAP-NISSAN_NV350_CARAVAN-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 24; CARAVAN van; VR2E26; QR20DE; 2021-10 to 2022-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "VR2E26"
+      ],
+      "engine": "QR20DE",
+      "from_month": "2021-10",
+      "to_month": "2022-07",
+      "oil_only_l": 4.9,
+      "oil_and_filter_l": 5.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "NISSAN_SKYLINE",
+      "profile_key": "CAP-NISSAN_SKYLINE-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 25; SKYLINE; V･NV36; VQ25HR; 2006-11 to 2013-11",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "V･NV36"
+      ],
+      "engine": "VQ25HR",
+      "from_month": "2006-11",
+      "to_month": "2013-11",
+      "oil_only_l": 4.6,
+      "oil_and_filter_l": 4.9,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "MITSUBISHI_RVR_ASX",
+      "profile_key": "CAP-MITSUBISHI_RVR_ASX-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 37; RVR; GA3W; 4B10; 2010-02 to 2012-10",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GA3W"
+      ],
+      "engine": "4B10",
+      "from_month": "2010-02",
+      "to_month": "2012-10",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.3,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "MITSUBISHI_PAJERO_MONTERO",
+      "profile_key": "CAP-MITSUBISHI_PAJERO_MONTERO-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 40; PAJERO 4WD; V83･93W; 6G72; 2006-10 to 2014-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "V83･93W"
+      ],
+      "engine": "6G72",
+      "from_month": "2006-10",
+      "to_month": "2014-07",
+      "oil_only_l": 4.3,
+      "oil_and_filter_l": 4.6,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "MITSUBISHI_DELICA",
+      "profile_key": "CAP-MITSUBISHI_DELICA-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 40; DELICA D:5; CV4W; 4B11; 2010-01 to 2011-12",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "CV4W"
+      ],
+      "engine": "4B11",
+      "from_month": "2010-01",
+      "to_month": "2011-12",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.3,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "MAZDA_AXELA_MAZDA3",
+      "profile_key": "CAP-MAZDA_AXELA_MAZDA3-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 43; AXELA・SPORT; BMEFS; PEVPR; 2013-11 to 2016-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "BMEFS"
+      ],
+      "engine": "PEVPR",
+      "from_month": "2013-11",
+      "to_month": "2016-07",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "MAZDA_ATENZA_MAZDA6",
+      "profile_key": "CAP-MAZDA_ATENZA_MAZDA6-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 43; ATENZA・SPORT・WAGON; GJEFP･FW; PEVPR; 2012-11 to 2018-06",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GJEFP･FW"
+      ],
+      "engine": "PEVPR",
+      "from_month": "2012-11",
+      "to_month": "2018-06",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "MAZDA_FAMILIA",
+      "profile_key": "CAP-MAZDA_FAMILIA-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 46; FAMILIA VAN; BVAY12; CR12DE; 2007-01 to 2013-05",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "BVAY12"
+      ],
+      "engine": "CR12DE",
+      "from_month": "2007-01",
+      "to_month": "2013-05",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.4,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "MAZDA_BONGO",
+      "profile_key": "CAP-MAZDA_BONGO-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 47; BONGO; SK82V･M･T･L; F8; 1999-05 to 2010-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "SK82V･M･T･L"
+      ],
+      "engine": "F8",
+      "from_month": "1999-05",
+      "to_month": "2010-08",
+      "oil_only_l": 3.6,
+      "oil_and_filter_l": 3.9,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "SUBARU_EXIGA",
+      "profile_key": "CAP-SUBARU_EXIGA-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 51; EXIGA・CROSSOVER7; YA9; EJ25; 2009-02 to 2012-07",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "YA9"
+      ],
+      "engine": "EJ25",
+      "from_month": "2009-02",
+      "to_month": "2012-07",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "SUBARU_XV_CROSSTREK",
+      "profile_key": "CAP-SUBARU_XV_CROSSTREK-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 51; XV AWD; GP7; FB20; 2012-10 to 2017-05",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "GP7"
+      ],
+      "engine": "FB20",
+      "from_month": "2012-10",
+      "to_month": "2017-05",
+      "oil_only_l": 4.6,
+      "oil_and_filter_l": 4.8,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "SUBARU_SAMBAR",
+      "profile_key": "CAP-SUBARU_SAMBAR-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 51; SAMBAR VAN・TRUCK; S500･510J; KFVE; 2014-09 to 2018-06",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "S500･510J"
+      ],
+      "engine": "KFVE",
+      "from_month": "2014-09",
+      "to_month": "2018-06",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.4,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "SUBARU_WRX",
+      "profile_key": "CAP-SUBARU_WRX-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 52; WRX S4 turbo 4WD; VAG; FA20; 2014-08 to 2016-05",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "VAG"
+      ],
+      "engine": "FA20",
+      "from_month": "2014-08",
+      "to_month": "2016-05",
+      "oil_only_l": 4.9,
+      "oil_and_filter_l": 5.1,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    },
+    {
+      "model_id": "SUZUKI_CARRY",
+      "profile_key": "CAP-SUZUKI_CARRY-051",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "cap-oil-2024",
+      "source_locator": "PDF page 61; CARRY・SUPER CARRY; DA16T; R06A; 2013-09 to 2015-08",
+      "market": "JP_SUPPLIER_CATALOGUE",
+      "frame_codes": [
+        "DA16T"
+      ],
+      "engine": "R06A",
+      "from_month": "2013-09",
+      "to_month": "2015-08",
+      "oil_only_l": 2.8,
+      "oil_and_filter_l": 3.0,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Supplier reference only. Frame expression retained exactly as printed (may be a shorthand for multiple codes); verify OEM documentation and exact frame/engine."
+    }
+  ]
+}
