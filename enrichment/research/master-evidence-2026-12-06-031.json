@@ -1,0 +1,527 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-031",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Targeted supplier application and manufacturer document confirmation for specific vehicle examples",
+  "production_eligible": false,
+  "notes": [
+    "Supplier application does not establish actual individual VIN. Manufacturer references require market/variant and service conditions. Archived Nissan/Toyota documents are not separately licensed or authenticity-certified."
+  ],
+  "sources": {
+    "mann-x5": {
+      "publisher": "MANN-FILTER",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu823x_mann-filter.html",
+      "locator": "BMW X5 (E70), 4.8i, N62B48B, 11/06–06/10"
+    },
+    "mann-x1": {
+      "publisher": "MANN-FILTER",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu815/2x_mann-filter.html",
+      "locator": "BMW X1 (E84) 18i, N46 B20A, 03/10–06/15"
+    },
+    "mann-c230": {
+      "publisher": "MANN-FILTER",
+      "url": "https://www.mann-filter.com/in-en/catalogue/search-results/product.html/hu7075z_mann-filter.html",
+      "locator": "C 230 (204.052/085/252/285), M 272.921, 08/07–10/09"
+    },
+    "mann-cx5": {
+      "publisher": "MANN-FILTER",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/w6018_mann-filter.html",
+      "locator": "CX-5 (KF/KL), 2.0 PE-VPS 114kW, 11/16 onward in source"
+    },
+    "mann-xtrail": {
+      "publisher": "MANN-FILTER",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/w67/1_mann-filter.html",
+      "locator": "X-Trail III (T32) 2.0 MR20DD, 106kW, 09/14 onward in source"
+    },
+    "mazda-ca": {
+      "publisher": "Mazda Canada",
+      "url": "https://www.mazda.ca/en/digital-owners-manual/2017/cx-5/contents/10020104.html",
+      "locator": "2017 CX-5 manual, specifications > capacities"
+    },
+    "toyota-au": {
+      "publisher": "Toyota Australia manual hosted by Toyota Manuals",
+      "url": "https://toyotamanuals.com.au/docs/hilux-owners-manual-dec-17-jun-18/#page=520",
+      "locator": "Hilux owner manual Dec 2017–Jun 2018, section 9-1, PDF p520"
+    },
+    "nissan-t32": {
+      "publisher": "Nissan service manual, archived copy",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Nissan/X-Trail/T32%20X-Trail%20%282015%29/2015%20X-Trail%20T32%20Service%20Manual/LU.pdf#page=17",
+      "locator": "LU-17, MR20DD Periodical Maintenance Specification, INFOID 0000000010783298"
+    },
+    "bmw-press-e70": {
+      "publisher": "BMW Group press technical specifications",
+      "url": "https://www.press.bmwgroup.com/japan/article/attachment/T0018889JA/37037#page=65",
+      "locator": "X5 E70 technical table, 4.8i, cooling system including heater; ECE specification"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "TARGET-BMW_X5-01-031",
+      "canonical_model_id_candidate": "BMW_X5",
+      "model": "X5 4.8i (E70)",
+      "engine": "N62B48B",
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Exact supplier application row; no VIN match",
+      "source_ids": [
+        "mann-x5"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "BMW X5 (E70), 4.8i, N62B48B, 11/06–06/10",
+        "build_from": "2006-11",
+        "build_to": "2010-06",
+        "frame_codes_as_reported": [
+          "E70"
+        ]
+      }
+    },
+    {
+      "profile_key": "TARGET-BMW_X1-02-031",
+      "canonical_model_id_candidate": "BMW_X1",
+      "model": "X1 18i (E84)",
+      "engine": "N46 B20A",
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Exact supplier application row; no VIN match",
+      "source_ids": [
+        "mann-x1"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "BMW X1 (E84) 18i, N46 B20A, 03/10–06/15",
+        "build_from": "2010-03",
+        "build_to": "2015-06",
+        "frame_codes_as_reported": [
+          "E84"
+        ]
+      }
+    },
+    {
+      "profile_key": "TARGET-MERCEDES_BENZ_C_CLASS-03-031",
+      "canonical_model_id_candidate": "MERCEDES_BENZ_C_CLASS",
+      "model": "C 230",
+      "engine": "M 272.921",
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Exact supplier application row; no VIN match",
+      "source_ids": [
+        "mann-c230"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "C 230 (204.052/085/252/285), M 272.921, 08/07–10/09",
+        "build_from": "2007-08",
+        "build_to": "2009-10",
+        "frame_codes_as_reported": [
+          "204.052",
+          "204.085",
+          "204.252",
+          "204.285"
+        ]
+      }
+    },
+    {
+      "profile_key": "TARGET-MAZDA_CX_5-04-031",
+      "canonical_model_id_candidate": "MAZDA_CX_5",
+      "model": "CX-5 2.0 114kW",
+      "engine": "PE-VPS",
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Exact supplier application row; no VIN match",
+      "source_ids": [
+        "mann-cx5"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "CX-5 (KF/KL), 2.0 PE-VPS 114kW, 11/16 onward in source",
+        "build_from": "2016-11",
+        "build_to": null,
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "TARGET-NISSAN_X_TRAIL-05-031",
+      "canonical_model_id_candidate": "NISSAN_X_TRAIL",
+      "model": "X-Trail III 2.0 (T32)",
+      "engine": "MR20DD",
+      "market": "SUPPLIER_APPLICATION_MARKET_AS_LISTED",
+      "document_scope": "Exact supplier application row; no VIN match",
+      "source_ids": [
+        "mann-xtrail"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "X-Trail III (T32) 2.0 MR20DD, 106kW, 09/14 onward in source",
+        "build_from": "2014-09",
+        "build_to": null,
+        "frame_codes_as_reported": [
+          "T32"
+        ]
+      }
+    },
+    {
+      "profile_key": "TARGET-MAZDA_CX_5-06-031",
+      "canonical_model_id_candidate": "MAZDA_CX_5",
+      "model": "2017 CX-5",
+      "engine": "SKYACTIV-G 2.0",
+      "market": "CANADA_OWNER_MANUAL",
+      "document_scope": "Manufacturer document for explicitly specified market/model/engine; not individual VIN",
+      "source_ids": [
+        "mazda-ca"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "2017 CX-5 manual, specifications > capacities; SKYACTIV-G 2.0",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "TARGET-MAZDA_CX_5-07-031",
+      "canonical_model_id_candidate": "MAZDA_CX_5",
+      "model": "2017 CX-5",
+      "engine": "SKYACTIV-G 2.5",
+      "market": "CANADA_OWNER_MANUAL",
+      "document_scope": "Manufacturer document for explicitly specified market/model/engine; not individual VIN",
+      "source_ids": [
+        "mazda-ca"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "2017 CX-5 manual, specifications > capacities; SKYACTIV-G 2.5",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "TARGET-TOYOTA_HILUX-08-031",
+      "canonical_model_id_candidate": "TOYOTA_HILUX",
+      "model": "Hilux",
+      "engine": "1GD-FTV",
+      "market": "AUSTRALIA_MANUAL_DEC2017_JUN2018",
+      "document_scope": "Manufacturer document for explicitly specified market/model/engine; not individual VIN",
+      "source_ids": [
+        "toyota-au"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Hilux owner manual Dec 2017–Jun 2018, section 9-1, PDF p520; 1GD-FTV",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "TARGET-TOYOTA_HILUX-09-031",
+      "canonical_model_id_candidate": "TOYOTA_HILUX",
+      "model": "Hilux",
+      "engine": "2GD-FTV",
+      "market": "AUSTRALIA_MANUAL_DEC2017_JUN2018",
+      "document_scope": "Manufacturer document for explicitly specified market/model/engine; not individual VIN",
+      "source_ids": [
+        "toyota-au"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Hilux owner manual Dec 2017–Jun 2018, section 9-1, PDF p520; 2GD-FTV",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "TARGET-NISSAN_X_TRAIL-10-031",
+      "canonical_model_id_candidate": "NISSAN_X_TRAIL",
+      "model": "2015 X-Trail T32",
+      "engine": "MR20DD",
+      "market": "ARCHIVED_T32_SERVICE_MANUAL_MARKET_NOT_VERIFIED",
+      "document_scope": "Manufacturer document for explicitly specified market/model/engine; not individual VIN",
+      "source_ids": [
+        "nissan-t32"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "LU-17, MR20DD Periodical Maintenance Specification, INFOID 0000000010783298",
+        "frame_codes_as_reported": [
+          "T32"
+        ]
+      }
+    },
+    {
+      "profile_key": "TARGET-BMW_X5-11-031",
+      "canonical_model_id_candidate": "BMW_X5",
+      "model": "X5 E70 4.8i",
+      "engine": null,
+      "market": "ECE_SPECIFICATION",
+      "document_scope": "Manufacturer document for explicitly specified market/model/engine; not individual VIN",
+      "source_ids": [
+        "bmw-press-e70"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "X5 E70 technical table, 4.8i, cooling system including heater; ECE specification",
+        "frame_codes_as_reported": [
+          "E70"
+        ]
+      }
+    }
+  ],
+  "fitments": [
+    {
+      "model_id": "BMW_X5",
+      "profile_key": "TARGET-BMW_X5-01-031",
+      "frame_codes": [
+        "E70"
+      ],
+      "engine": "N62B48B",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 823 x",
+      "oe_reference": null,
+      "from_month": "2006-11",
+      "to_month": "2010-06",
+      "source_id": "mann-x5",
+      "source_locator": "BMW X5 (E70), 4.8i, N62B48B, 11/06–06/10",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier row only, verify OEM cross-reference, actual VIN, build date, market and data reuse. Open end means source listing, not unlimited future applicability."
+    },
+    {
+      "model_id": "BMW_X1",
+      "profile_key": "TARGET-BMW_X1-02-031",
+      "frame_codes": [
+        "E84"
+      ],
+      "engine": "N46 B20A",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 815/2 x",
+      "oe_reference": null,
+      "from_month": "2010-03",
+      "to_month": "2015-06",
+      "source_id": "mann-x1",
+      "source_locator": "BMW X1 (E84) 18i, N46 B20A, 03/10–06/15",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier row only, verify OEM cross-reference, actual VIN, build date, market and data reuse. Open end means source listing, not unlimited future applicability."
+    },
+    {
+      "model_id": "MERCEDES_BENZ_C_CLASS",
+      "profile_key": "TARGET-MERCEDES_BENZ_C_CLASS-03-031",
+      "frame_codes": [
+        "204.052",
+        "204.085",
+        "204.252",
+        "204.285"
+      ],
+      "engine": "M 272.921",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "HU 7075 z",
+      "oe_reference": null,
+      "from_month": "2007-08",
+      "to_month": "2009-10",
+      "source_id": "mann-c230",
+      "source_locator": "C 230 (204.052/085/252/285), M 272.921, 08/07–10/09",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier row only, verify OEM cross-reference, actual VIN, build date, market and data reuse. Open end means source listing, not unlimited future applicability."
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "profile_key": "TARGET-MAZDA_CX_5-04-031",
+      "frame_codes": [],
+      "engine": "PE-VPS",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 6018",
+      "oe_reference": null,
+      "from_month": "2016-11",
+      "to_month": null,
+      "source_id": "mann-cx5",
+      "source_locator": "CX-5 (KF/KL), 2.0 PE-VPS 114kW, 11/16 onward in source",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier row only, verify OEM cross-reference, actual VIN, build date, market and data reuse. Open end means source listing, not unlimited future applicability."
+    },
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "TARGET-NISSAN_X_TRAIL-05-031",
+      "frame_codes": [
+        "T32"
+      ],
+      "engine": "MR20DD",
+      "category": "Oil filter",
+      "brand": "MANN-FILTER",
+      "manufacturer_part_number": "W 67/1",
+      "oe_reference": null,
+      "from_month": "2014-09",
+      "to_month": null,
+      "source_id": "mann-xtrail",
+      "source_locator": "X-Trail III (T32) 2.0 MR20DD, 106kW, 09/14 onward in source",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier row only, verify OEM cross-reference, actual VIN, build date, market and data reuse. Open end means source listing, not unlimited future applicability."
+    }
+  ],
+  "images": [],
+  "maintenance": [
+    {
+      "model_id": "MAZDA_CX_5",
+      "profile_key": "TARGET-MAZDA_CX_5-06-031",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "mazda-ca",
+      "source_locator": "2017 CX-5 manual, specifications > capacities; SKYACTIV-G 2.0",
+      "market": "CANADA_OWNER_MANUAL",
+      "frame_codes": [],
+      "engine": "SKYACTIV-G 2.0",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Use only for the stated model, market and service condition; verify VIN, correct OEM procedure and final level. Not release approved.",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.2
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "profile_key": "TARGET-MAZDA_CX_5-07-031",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "mazda-ca",
+      "source_locator": "2017 CX-5 manual, specifications > capacities; SKYACTIV-G 2.5",
+      "market": "CANADA_OWNER_MANUAL",
+      "frame_codes": [],
+      "engine": "SKYACTIV-G 2.5",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Use only for the stated model, market and service condition; verify VIN, correct OEM procedure and final level. Not release approved.",
+      "oil_only_l": 4.3,
+      "oil_and_filter_l": 4.5
+    },
+    {
+      "model_id": "TOYOTA_HILUX",
+      "profile_key": "TARGET-TOYOTA_HILUX-08-031",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-au",
+      "source_locator": "Hilux owner manual Dec 2017–Jun 2018, section 9-1, PDF p520; 1GD-FTV",
+      "market": "AUSTRALIA_MANUAL_DEC2017_JUN2018",
+      "frame_codes": [],
+      "engine": "1GD-FTV",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Use only for the stated model, market and service condition; verify VIN, correct OEM procedure and final level. Not release approved.",
+      "oil_only_l": 7.0,
+      "oil_and_filter_l": 7.5,
+      "oil_grade": "ACEA C2",
+      "viscosity_tokens_as_reported": [
+        "0W-30",
+        "5W-30"
+      ]
+    },
+    {
+      "model_id": "TOYOTA_HILUX",
+      "profile_key": "TARGET-TOYOTA_HILUX-09-031",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-au",
+      "source_locator": "Hilux owner manual Dec 2017–Jun 2018, section 9-1, PDF p520; 2GD-FTV",
+      "market": "AUSTRALIA_MANUAL_DEC2017_JUN2018",
+      "frame_codes": [],
+      "engine": "2GD-FTV",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Use only for the stated model, market and service condition; verify VIN, correct OEM procedure and final level. Not release approved.",
+      "oil_only_l": 7.0,
+      "oil_and_filter_l": 7.5,
+      "oil_grade": "ACEA C2",
+      "viscosity_tokens_as_reported": [
+        "0W-30",
+        "5W-30"
+      ]
+    },
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "TARGET-NISSAN_X_TRAIL-10-031",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "nissan-t32",
+      "source_locator": "LU-17, MR20DD Periodical Maintenance Specification, INFOID 0000000010783298",
+      "market": "ARCHIVED_T32_SERVICE_MANUAL_MARKET_NOT_VERIFIED",
+      "frame_codes": [
+        "T32"
+      ],
+      "engine": "MR20DD",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Use only for the stated model, market and service condition; verify VIN, correct OEM procedure and final level. Not release approved.",
+      "oil_only_l": 3.6,
+      "oil_and_filter_l": 3.8,
+      "dry_overhaul_l": 4.4
+    },
+    {
+      "model_id": "BMW_X5",
+      "profile_key": "TARGET-BMW_X5-11-031",
+      "category": "COOLING_SYSTEM_TOTAL_CAPACITY_REFERENCE",
+      "source_id": "bmw-press-e70",
+      "source_locator": "X5 E70 technical table, 4.8i, cooling system including heater; ECE specification",
+      "market": "ECE_SPECIFICATION",
+      "frame_codes": [
+        "E70"
+      ],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Use only for the stated model, market and service condition; verify VIN, correct OEM procedure and final level. Not release approved.",
+      "cooling_system_including_heater_l": 14.7,
+      "service_refill_l": null,
+      "condition": "Total system capacity, not routine drain/refill"
+    }
+  ]
+}
