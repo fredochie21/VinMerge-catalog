@@ -1,0 +1,664 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-034",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "India OEM owner manual maintenance and tyre specifications",
+  "production_eligible": false,
+  "notes": [
+    "Manual-specific values only; actual vehicle/manual and service conditions must be confirmed. No automatic substitutions or fitment approval. Capacity does not imply refill amount."
+  ],
+  "sources": {
+    "oem-in-mahindra_thar-01-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/Thar/owners-manual-thar.html",
+      "locator": "Lubrication and capacities, CRDe manual"
+    },
+    "oem-in-mahindra_scorpio-02-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/SCORPIO-LCCR/owners-manual-SCORPIO-LCCR.html",
+      "locator": "Lubrication and capacities, LCCR S2 manual"
+    },
+    "oem-in-mahindra_bolero-03-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/BOLERO-ZLX-SLX-SLE-LX/owners-manual-BOLERO-ZLX-SLX-SLE-LX.html",
+      "locator": "Lubrication and capacities; this manual only; other Bolero manual versions report different values"
+    },
+    "oem-in-mahindra_xuv500-04-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/XUV500-W6-W8/owners-manual-XUV500-W6-W8.html",
+      "locator": "Lubrication and capacities, W6/W8 manual"
+    },
+    "oem-in-mahindra_xylo-05-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/Xylo-H-Series/owners-manual-XYLO-H-SERIES.html",
+      "locator": "Lubrication and capacities, H series manual"
+    },
+    "oem-in-mahindra_quanto-06-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/QUANTO/owners-manual-QUANTO.html",
+      "locator": "Section 2.3, Lubrication and Capacities"
+    },
+    "oem-in-mahindra_kuv100-07-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/KUVNXT/KUV100Trip.html",
+      "locator": "Lubrication and capacities; mFalcon D75 (diesel)"
+    },
+    "oem-in-mahindra_kuv100-08-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/KUVNXT/KUV100Trip.html",
+      "locator": "Lubrication and capacities; mFalcon G80 (petrol)"
+    },
+    "oem-in-mahindra_kuv100-09-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/KUVNXT/KUV100Trip.html",
+      "locator": "Lubrication and capacities; mFalcon G80 (bi-fuel)"
+    },
+    "oem-in-mahindra_xuv700-10-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/XUV700/XUV700-Owners-Manual.html",
+      "locator": "Wheel and tyre technical specifications"
+    },
+    "oem-in-mahindra_scorpio_n-11-034": {
+      "publisher": "Mahindra",
+      "url": "https://mvault-cloudfront.mahindra.com/Owner%27s-Manual/Scorpio%20N_HTML_31Aug2026_Z111/file3Dc405Busers5B500103205Bdownloads5B-z111-scorpio-n_om.ditamap.html",
+      "locator": "Section 10.1.2, tyre ratings"
+    },
+    "oem-in-maruti_suzuki_dzire-12-034": {
+      "publisher": "Maruti Suzuki",
+      "url": "https://www.marutisuzuki.com/-/media/files/maruti/owners-mannual-pdfs/tour-s-owners-manual-_99011m74l53-74e.ashx?hash=9417EE4C088B2435D68B0F3CE4BCABEE5FD7FC08&la=en&modified=20180509133340#page=156",
+      "locator": "PDF page 156, specifications, Tour S only"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "OEM-IN-MAHINDRA_THAR-01-034",
+      "canonical_model_id_candidate": "MAHINDRA_THAR",
+      "model": "Thar CRDe",
+      "engine": "NEF CRDe",
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_thar-01-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Lubrication and capacities, CRDe manual",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_SCORPIO-02-034",
+      "canonical_model_id_candidate": "MAHINDRA_SCORPIO",
+      "model": "Scorpio LCCR S2",
+      "engine": null,
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_scorpio-02-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Lubrication and capacities, LCCR S2 manual",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_BOLERO-03-034",
+      "canonical_model_id_candidate": "MAHINDRA_BOLERO",
+      "model": "Bolero ZLX/SLX/SLE/LX",
+      "engine": null,
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_bolero-03-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Lubrication and capacities; this manual only; other Bolero manual versions report different values",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_XUV500-04-034",
+      "canonical_model_id_candidate": "MAHINDRA_XUV500",
+      "model": "XUV500 W6/W8",
+      "engine": null,
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_xuv500-04-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Lubrication and capacities, W6/W8 manual",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_XYLO-05-034",
+      "canonical_model_id_candidate": "MAHINDRA_XYLO",
+      "model": "Xylo H series",
+      "engine": null,
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_xylo-05-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Lubrication and capacities, H series manual",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_QUANTO-06-034",
+      "canonical_model_id_candidate": "MAHINDRA_QUANTO",
+      "model": "Quanto",
+      "engine": null,
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_quanto-06-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Section 2.3, Lubrication and Capacities",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_KUV100-07-034",
+      "canonical_model_id_candidate": "MAHINDRA_KUV100",
+      "model": "KUV100 NXT",
+      "engine": "mFalcon D75 (diesel)",
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_kuv100-07-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Lubrication and capacities; mFalcon D75 (diesel)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_KUV100-08-034",
+      "canonical_model_id_candidate": "MAHINDRA_KUV100",
+      "model": "KUV100 NXT",
+      "engine": "mFalcon G80 (petrol)",
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_kuv100-08-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Lubrication and capacities; mFalcon G80 (petrol)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_KUV100-09-034",
+      "canonical_model_id_candidate": "MAHINDRA_KUV100",
+      "model": "KUV100 NXT",
+      "engine": "mFalcon G80 (bi-fuel)",
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_kuv100-09-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Lubrication and capacities; mFalcon G80 (bi-fuel)",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_XUV700-10-034",
+      "canonical_model_id_candidate": "MAHINDRA_XUV700",
+      "model": "XUV700",
+      "engine": null,
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_xuv700-10-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Wheel and tyre technical specifications",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MAHINDRA_SCORPIO_N-11-034",
+      "canonical_model_id_candidate": "MAHINDRA_SCORPIO_N",
+      "model": "Scorpio N",
+      "engine": null,
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-mahindra_scorpio_n-11-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "Section 10.1.2, tyre ratings",
+        "frame_codes_as_reported": []
+      }
+    },
+    {
+      "profile_key": "OEM-IN-MARUTI_SUZUKI_DZIRE-12-034",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_DZIRE",
+      "model": "Dzire Tour S",
+      "engine": null,
+      "market": "INDIA_OEM_MANUAL",
+      "document_scope": "Exact manual version scope; no individual VIN",
+      "source_ids": [
+        "oem-in-maruti_suzuki_dzire-12-034"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_locator": "PDF page 156, specifications, Tour S only",
+        "frame_codes_as_reported": []
+      }
+    }
+  ],
+  "fitments": [],
+  "images": [],
+  "maintenance": [
+    {
+      "model_id": "MAHINDRA_THAR",
+      "profile_key": "OEM-IN-MAHINDRA_THAR-01-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_thar-01-034",
+      "source_locator": "Lubrication and capacities, CRDe manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": "NEF CRDe",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 6,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_THAR",
+      "profile_key": "OEM-IN-MAHINDRA_THAR-01-034",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_thar-01-034",
+      "source_locator": "Lubrication and capacities, CRDe manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": "NEF CRDe",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 8,
+      "approximate": true
+    },
+    {
+      "model_id": "MAHINDRA_THAR",
+      "profile_key": "OEM-IN-MAHINDRA_THAR-01-034",
+      "category": "MANUAL_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_thar-01-034",
+      "source_locator": "Lubrication and capacities, CRDe manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": "NEF CRDe",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 1.75
+    },
+    {
+      "model_id": "MAHINDRA_SCORPIO",
+      "profile_key": "OEM-IN-MAHINDRA_SCORPIO-02-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_scorpio-02-034",
+      "source_locator": "Lubrication and capacities, LCCR S2 manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 7,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_SCORPIO",
+      "profile_key": "OEM-IN-MAHINDRA_SCORPIO-02-034",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_scorpio-02-034",
+      "source_locator": "Lubrication and capacities, LCCR S2 manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 7.5,
+      "approximate": true
+    },
+    {
+      "model_id": "MAHINDRA_SCORPIO",
+      "profile_key": "OEM-IN-MAHINDRA_SCORPIO-02-034",
+      "category": "MANUAL_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_scorpio-02-034",
+      "source_locator": "Lubrication and capacities, LCCR S2 manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 2
+    },
+    {
+      "model_id": "MAHINDRA_BOLERO",
+      "profile_key": "OEM-IN-MAHINDRA_BOLERO-03-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_bolero-03-034",
+      "source_locator": "Lubrication and capacities; this manual only; other Bolero manual versions report different values",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 6,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_BOLERO",
+      "profile_key": "OEM-IN-MAHINDRA_BOLERO-03-034",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_bolero-03-034",
+      "source_locator": "Lubrication and capacities; this manual only; other Bolero manual versions report different values",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 5,
+      "approximate": true
+    },
+    {
+      "model_id": "MAHINDRA_XUV500",
+      "profile_key": "OEM-IN-MAHINDRA_XUV500-04-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_xuv500-04-034",
+      "source_locator": "Lubrication and capacities, W6/W8 manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 6,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_XUV500",
+      "profile_key": "OEM-IN-MAHINDRA_XUV500-04-034",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_xuv500-04-034",
+      "source_locator": "Lubrication and capacities, W6/W8 manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 8,
+      "approximate": true
+    },
+    {
+      "model_id": "MAHINDRA_XYLO",
+      "profile_key": "OEM-IN-MAHINDRA_XYLO-05-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_xylo-05-034",
+      "source_locator": "Lubrication and capacities, H series manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 6,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_XYLO",
+      "profile_key": "OEM-IN-MAHINDRA_XYLO-05-034",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_xylo-05-034",
+      "source_locator": "Lubrication and capacities, H series manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 8,
+      "approximate": true
+    },
+    {
+      "model_id": "MAHINDRA_XYLO",
+      "profile_key": "OEM-IN-MAHINDRA_XYLO-05-034",
+      "category": "MANUAL_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_xylo-05-034",
+      "source_locator": "Lubrication and capacities, H series manual",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 2.25
+    },
+    {
+      "model_id": "MAHINDRA_QUANTO",
+      "profile_key": "OEM-IN-MAHINDRA_QUANTO-06-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_quanto-06-034",
+      "source_locator": "Section 2.3, Lubrication and Capacities",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 5,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_QUANTO",
+      "profile_key": "OEM-IN-MAHINDRA_QUANTO-06-034",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_quanto-06-034",
+      "source_locator": "Section 2.3, Lubrication and Capacities",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 7,
+      "approximate": true
+    },
+    {
+      "model_id": "MAHINDRA_QUANTO",
+      "profile_key": "OEM-IN-MAHINDRA_QUANTO-06-034",
+      "category": "MANUAL_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_quanto-06-034",
+      "source_locator": "Section 2.3, Lubrication and Capacities",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 2.25
+    },
+    {
+      "model_id": "MAHINDRA_KUV100",
+      "profile_key": "OEM-IN-MAHINDRA_KUV100-07-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_kuv100-07-034",
+      "source_locator": "Lubrication and capacities; mFalcon D75 (diesel)",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": "mFalcon D75 (diesel)",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 3.5,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_KUV100",
+      "profile_key": "OEM-IN-MAHINDRA_KUV100-08-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_kuv100-08-034",
+      "source_locator": "Lubrication and capacities; mFalcon G80 (petrol)",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": "mFalcon G80 (petrol)",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 3.5,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_KUV100",
+      "profile_key": "OEM-IN-MAHINDRA_KUV100-09-034",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "source_id": "oem-in-mahindra_kuv100-09-034",
+      "source_locator": "Lubrication and capacities; mFalcon G80 (bi-fuel)",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": "mFalcon G80 (bi-fuel)",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "capacity_l": 3.5,
+      "service_condition": "Capacity table; filter replacement condition not established"
+    },
+    {
+      "model_id": "MAHINDRA_XUV700",
+      "profile_key": "OEM-IN-MAHINDRA_XUV700-10-034",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "oem-in-mahindra_xuv700-10-034",
+      "source_locator": "Wheel and tyre technical specifications",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "sizes_as_reported": [
+        "235/65 R17",
+        "235/60 R18"
+      ],
+      "scope_note": "Alternative by variant; verify exact tyre rating and vehicle placard"
+    },
+    {
+      "model_id": "MAHINDRA_SCORPIO_N",
+      "profile_key": "OEM-IN-MAHINDRA_SCORPIO_N-11-034",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "oem-in-mahindra_scorpio_n-11-034",
+      "source_locator": "Section 10.1.2, tyre ratings",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "sizes_as_reported": [
+        "245/65 R17 107H",
+        "255/60 R18 108H"
+      ],
+      "scope_note": "Alternative by variant; verify exact vehicle placard"
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_DZIRE",
+      "profile_key": "OEM-IN-MARUTI_SUZUKI_DZIRE-12-034",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "oem-in-maruti_suzuki_dzire-12-034",
+      "source_locator": "PDF page 156, specifications, Tour S only",
+      "market": "INDIA_OEM_MANUAL",
+      "frame_codes": [],
+      "engine": null,
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Match vehicle variant and correct manual before use. Confirm OEM procedure and final fluid level or tyre placard; not release approved.",
+      "sizes_as_reported": [
+        "165/80 R14"
+      ],
+      "rim_as_reported": "14 x 5J"
+    }
+  ]
+}
