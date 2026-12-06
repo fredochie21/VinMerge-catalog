@@ -58,7 +58,7 @@ def main():
             scope = p.get("scope_level", "DOCUMENTED_CONFIGURATION")
             require(ident in ids and key and key not in seen_profiles, f"Invalid/duplicate profile: {key}")
             require(p["publication_status"] == "PENDING_REVIEW" and p.get("production_eligible", False) is False, f"Profile is not review-only: {key}")
-            require(scope in ("DOCUMENTED_CONFIGURATION", "MODEL_ALIAS_ONLY"), f"Unknown scope: {key}")
+            require(scope in ("DOCUMENTED_CONFIGURATION", "MODEL_ALIAS_ONLY", "IMAGE_IDENTITY_ONLY"), f"Unknown scope: {key}")
             require(p.get("source_ids") and all(s in batch["sources"] for s in p["source_ids"]), f"Missing profile evidence: {key}")
             seen_profiles.add(key)
             local_profiles[key] = ident
@@ -99,7 +99,7 @@ def main():
         "phase2_discovery_status": dict(Counter(r["prior_discovery_status"] for r in records)),
         "models_with_source_documented_configuration": sum(r["documented_configuration_count"] > 0 for r in records),
         "models_with_alias_only_evidence": sum(r["alias_only_count"] > 0 and not r["documented_configuration_count"] for r in records),
-        "models_with_any_new_evidence": sum(bool(r["evidence_profiles"]) for r in records),
+        "models_with_any_new_evidence": sum(any(p["scope"] != "IMAGE_IDENTITY_ONLY" for p in r["evidence_profiles"]) for r in records),
         "models_with_fitment_evidence": sum(r["fitment_evidence_count"] > 0 for r in records),
         "fitment_evidence_records": sum(r["fitment_evidence_count"] for r in records),
         "models_with_image_candidates": sum(r["image_candidate_count"] > 0 for r in records),
