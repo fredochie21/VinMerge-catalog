@@ -1,0 +1,193 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-024",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Final outstanding canonical IDs: specific documented examples for broad family labels, regional distributor specifications and archived manuals",
+  "production_eligible": false,
+  "notes": [
+    "Family labels DFAC, Besturn and Hino Bus are ambiguous. Example configurations are not universal applications; require explicit submodel identity and separate review before release."
+  ],
+  "sources": {
+    "oem-dongfeng_dfac": {
+      "publisher": "Dongfeng Automobile Co. operational manual (archived copy)",
+      "url": "https://site-90526.mozfiles.com/files/90526/DFA1101GZ5AD6J-907_Operational_Manual-200606_English.pdf#page=2",
+      "locator": "Foreword and engine parameter table, exact DFA1101GZ5AD6J-907"
+    },
+    "oem-dongfeng_rich": {
+      "publisher": "Peru vehicle disposal resolution, attached period vehicle specification sheet",
+      "url": "https://www.amsac.pe/wp-content/uploads/2024/03/Resolucion_037-2015-AM_GG_Aprobacion_de_baja_de_camioneta_pick_up.pdf#page=24",
+      "locator": "Light commercial vehicle specification table, Dongfeng Rich 4x2 Full GSL"
+    },
+    "oem-faw_besturn": {
+      "publisher": "FAW Besturn B50 training manual (archived copy)",
+      "url": "https://cargeek.live/docs/Besturn_B50_ServiceManual.pdf#page=38",
+      "locator": "B50 training manual section 1.4 technical parameters of engine BWH"
+    },
+    "oem-hino_bus": {
+      "publisher": "Hino Indonesia",
+      "url": "https://www.hino.co.id/product-detail/euro4/4/rm-280-abs-retarder",
+      "locator": "HINO Bus Series RM 280 ABS Retarder engine specifications"
+    },
+    "oem-hongqi_e_hs9": {
+      "publisher": "HBI Norge AS Hongqi specification sheet",
+      "url": "https://assets.ctfassets.net/mt8w0y3iajsh/6EmwUJ7HcqOLRKVpYdHCbT/54ba122b5db6d19f3934e99333882569/HONGQI_E-HS9_spesifikasjoner_4.6.2021.pdf#page=1",
+      "locator": "2021 E-HS9 specifications, 84 kWh battery column"
+    },
+    "oem-sinotruk_howo_howo_a7": {
+      "publisher": "CFAO Mobility Kenya",
+      "url": "https://sinotruk.co.ke/mixer-truck/a7-mixer-truck/",
+      "locator": "A7 mixer truck specification engine and chassis model"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-DONGFENG_DFAC-OEM024",
+      "canonical_model_id_candidate": "DONGFENG_DFAC",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "DFAC DFA1101GZ5AD6J-907",
+      "engine": "EQB140-20",
+      "source_ids": [
+        "oem-dongfeng_dfac"
+      ],
+      "document_scope": "Foreword and engine parameter table, exact DFA1101GZ5AD6J-907",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_type_code": "DFA1101GZ5AD6J-907",
+        "nominal_displacement_l": 3.92,
+        "power_kw": 103,
+        "cylinders": 4,
+        "emissions": "Euro II",
+        "scope_limitation": "DFAC is a manufacturer/family label in the master; specific example only, no automatic assignment to all DFAC vehicles."
+      }
+    },
+    {
+      "profile_key": "PE-DONGFENG_RICH-OEM024",
+      "canonical_model_id_candidate": "DONGFENG_RICH",
+      "market": "PE",
+      "model": "Rich 4x2 Full GSL",
+      "engine": null,
+      "source_ids": [
+        "oem-dongfeng_rich"
+      ],
+      "document_scope": "Light commercial vehicle specification table, Dongfeng Rich 4x2 Full GSL",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 2438,
+        "drive": "4x2",
+        "transmission": "5MT",
+        "fuel_system": "MPFI"
+      }
+    },
+    {
+      "profile_key": "CN-FAW_BESTURN-OEM024",
+      "canonical_model_id_candidate": "FAW_BESTURN",
+      "market": "CN",
+      "model": "Besturn B50",
+      "engine": "BWH",
+      "source_ids": [
+        "oem-faw_besturn"
+      ],
+      "document_scope": "B50 training manual section 1.4 technical parameters of engine BWH",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.595,
+        "power_kw": 74,
+        "torque_nm": 145,
+        "emissions": "EU4",
+        "scope_limitation": "Besturn is a brand/family label in master; B50 specific example only, not a claim about every Besturn model."
+      }
+    },
+    {
+      "profile_key": "ID-HINO_BUS-OEM024",
+      "canonical_model_id_candidate": "HINO_BUS",
+      "market": "ID",
+      "model": "Hino Bus Series RM 280 ABS Retarder",
+      "engine": "J08E-WD",
+      "source_ids": [
+        "oem-hino_bus"
+      ],
+      "document_scope": "HINO Bus Series RM 280 ABS Retarder engine specifications",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 7684,
+        "cylinders": 6,
+        "power_ps": 280,
+        "transmission": "MX07",
+        "scope_limitation": "Bus is a family label; exact RM 280 configuration only, not all Hino buses, and not an alias for AK or RK."
+      }
+    },
+    {
+      "profile_key": "NO-HONGQI_E_HS9-OEM024",
+      "canonical_model_id_candidate": "HONGQI_E_HS9",
+      "market": "NO",
+      "model": "E-HS9 84 kWh",
+      "engine": "Dual electric motors",
+      "source_ids": [
+        "oem-hongqi_e_hs9"
+      ],
+      "document_scope": "2021 E-HS9 specifications, 84 kWh battery column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "battery_capacity_gross_kwh": 84,
+        "battery_capacity_net_kwh": 76.5,
+        "motor_power_kw": [
+          160,
+          160
+        ],
+        "fuel": "electric"
+      }
+    },
+    {
+      "profile_key": "KE-SINOTRUK_HOWO_HOWO_A7-OEM024",
+      "canonical_model_id_candidate": "SINOTRUK_HOWO_HOWO_A7",
+      "market": "KE",
+      "model": "HOWO A7 mixer 371 hp 6x4",
+      "engine": "D10.38.43",
+      "source_ids": [
+        "oem-sinotruk_howo_howo_a7"
+      ],
+      "document_scope": "A7 mixer truck specification engine and chassis model",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_type_code": "ZZ1257N4047V",
+        "nominal_displacement_l": 9.726,
+        "cylinders": 6,
+        "power_hp_as_reported": 371,
+        "drive": "6x4",
+        "emissions": "Euro II"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
