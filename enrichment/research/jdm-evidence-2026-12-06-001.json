@@ -1,0 +1,346 @@
+{
+  "batch_id": "JDM-EVIDENCE-2026-12-06-001",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Research evidence intake only; not a master catalogue, runtime feed, or approval",
+  "production_eligible": false,
+  "source_policy": "Original factual summaries and links only; no third-party catalog copies. Review commercial reuse terms and reconcile canonical IDs before ingestion. Source-documented claims are not production-verified fitments.",
+  "integration": "Map checked rows to existing part/product/fitment contracts in draft PR #12 and existing visual sidecar; reconcile against master/phase1, and use learning/research contracts in draft PR #10. Do not merge or change DDS.",
+  "sources": {
+    "HondaGG7": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/factbook/auto/fitshuttle/201106/P23-24.pdf",
+      "locator": "June 2011 fact book, major specifications table, DBA-GG7 columns",
+      "kind": "OEM_SPECIFICATION"
+    },
+    "HondaZE2": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/factbook/auto/INSIGHT/200902/19.html",
+      "locator": "February 2009 fact book, major specifications table",
+      "kind": "OEM_SPECIFICATION"
+    },
+    "NissanNT32": {
+      "publisher": "Nissan",
+      "url": "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/x-trail/1712/pdf/x-trail_specifications.pdf",
+      "locator": "December 2017 specs, DBA-NT32 columns and MR20DD engine table",
+      "kind": "OEM_SPECIFICATION"
+    },
+    "ToyotaFJA": {
+      "publisher": "Toyota",
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/landcruiser300/landcruiser300_main_202210.pdf#page=130",
+      "locator": "2022 brochure p.130, diesel ZX and GR SPORT engine and drivetrain specifications",
+      "kind": "OEM_SPECIFICATION"
+    },
+    "ToyotaCode": {
+      "publisher": "Toyota",
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/landcruiser300/landcruiser300_main_202505.pdf#page=55",
+      "locator": "May 2025 major specifications chart, diesel model code",
+      "kind": "OEM_SPECIFICATION"
+    },
+    "NGKGG7": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/list.pdf#page=26",
+      "locator": "Fit Shuttle GG7/GG8 L15A application row",
+      "kind": "COMPONENT_MANUFACTURER_APPLICATION"
+    },
+    "NGKZE2": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/search/vehicle_type/result?car=%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88&cc=&maker=%E3%83%9B%E3%83%B3%E3%83%80&product=2&type=1",
+      "locator": "Insight ZE2 LDA front and rear ignition coil rows",
+      "kind": "COMPONENT_MANUFACTURER_APPLICATION"
+    },
+    "NTKNT32": {
+      "publisher": "NTK",
+      "url": "https://www.ngk-sparkplugs.jp/ntk/radiator_cap/list.pdf#page=38",
+      "locator": "November 2024 application data, X-Trail NT32/T32 MR20DD entry",
+      "kind": "COMPONENT_MANUFACTURER_APPLICATION"
+    },
+    "DensoFJA": {
+      "publisher": "DENSO",
+      "url": "https://am.denso.com/search/sof/soundList.cgi?Line=8&maker=01toyota",
+      "locator": "Land Cruiser FJA300W F33A-FTV diesel 4WD row",
+      "kind": "COMPONENT_MANUFACTURER_OE_REFERENCE"
+    }
+  },
+  "profiles": [
+    {
+      "key": "JP-HONDA-GG7",
+      "canonical_model_id_candidate": "HONDA_FIT_SHUTTLE",
+      "other_catalog_id_requiring_reconciliation": "HONDA_SHUTTLE",
+      "frame_prefix": "GG7",
+      "type_code": "DBA-GG7",
+      "model": "Honda Fit Shuttle",
+      "market": "JP",
+      "document_scope": "2011-06 launch specification",
+      "engine": "L15A",
+      "fuel": "petrol",
+      "drive": "FWD",
+      "transmission": "CVT",
+      "documented_grades": [
+        "15C",
+        "15X"
+      ],
+      "source_ids": [
+        "HondaGG7"
+      ],
+      "notes": "GG7 is not GG8 (4WD) or GP2 (hybrid); no exact trim/build date inferred from frame prefix.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "key": "JP-HONDA-ZE2",
+      "canonical_model_id_candidate": "HONDA_INSIGHT",
+      "frame_prefix": "ZE2",
+      "type_code": "DAA-ZE2",
+      "model": "Honda Insight",
+      "market": "JP",
+      "document_scope": "2009-02 launch specification",
+      "engine": "LDA",
+      "motor": "MF6",
+      "displacement_cc": 1339,
+      "fuel": "petrol hybrid",
+      "drive": "FWD",
+      "transmission": "CVT",
+      "documented_grades": [
+        "G",
+        "L",
+        "LS"
+      ],
+      "source_ids": [
+        "HondaZE2"
+      ],
+      "notes": "Do not map ZE3 or infer specific grade/build date.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "key": "JP-NISSAN-NT32",
+      "canonical_model_id_candidate": "NISSAN_X_TRAIL",
+      "frame_prefix": "NT32",
+      "type_code": "DBA-NT32",
+      "model": "Nissan X-Trail T32",
+      "market": "JP",
+      "document_scope": "2017-12 specification",
+      "engine": "MR20DD",
+      "displacement_cc": 1997,
+      "fuel": "petrol",
+      "drive": "4WD",
+      "transmission": "Xtronic CVT",
+      "documented_grades": [
+        "20S",
+        "20X",
+        "20Xi"
+      ],
+      "source_ids": [
+        "NissanNT32"
+      ],
+      "notes": "Do not collapse NT32 into T32 or HNT32 hybrid; grades limited to cited document.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "key": "JP-TOYOTA-FJA300",
+      "canonical_model_id_candidate": "TOYOTA_LAND_CRUISER",
+      "frame_prefix": "FJA300",
+      "type_code": "3DA-FJA300W",
+      "model": "Toyota Land Cruiser 300",
+      "market": "JP",
+      "document_scope": "2022-10 and 2025-05 brochures",
+      "engine": "F33A-FTV",
+      "displacement_cc": 3345,
+      "fuel": "diesel",
+      "drive": "4WD",
+      "transmission": "10-speed automatic",
+      "documented_grades": [
+        "ZX",
+        "GR SPORT"
+      ],
+      "source_ids": [
+        "ToyotaFJA",
+        "ToyotaCode"
+      ],
+      "notes": "Do not infer the grade or actual production month. Distinguish VJA300 petrol; FJA300 is frame-family routing, not proof of Japanese-market configuration.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [
+    {
+      "profile_key": "JP-HONDA-GG7",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5167",
+      "stock_number": "48543",
+      "oe_reference": "30520-RB0-S01",
+      "engine": "L15A",
+      "from_month": "2011-06",
+      "to_month": "2015-03",
+      "quantity": 4,
+      "position": null,
+      "source_id": "NGKGG7",
+      "notes": "Source also lists GG8; no inference for GP2.",
+      "market": "JP",
+      "evidence_status": "SOURCE_DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "canonical_part_id": null,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "profile_key": "JP-HONDA-ZE2",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5268",
+      "stock_number": "48884",
+      "oe_reference": "30520-RBJ-S01",
+      "engine": "LDA",
+      "from_month": "2009-02",
+      "to_month": "2014-03",
+      "quantity": 4,
+      "position": "front",
+      "source_id": "NGKZE2",
+      "notes": "Not interchangeable with rear coil.",
+      "market": "JP",
+      "evidence_status": "SOURCE_DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "canonical_part_id": null,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "profile_key": "JP-HONDA-ZE2",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5267",
+      "stock_number": "48883",
+      "oe_reference": "30521-RBJ-S01",
+      "engine": "LDA",
+      "from_month": "2009-02",
+      "to_month": "2014-03",
+      "quantity": 4,
+      "position": "rear",
+      "source_id": "NGKZE2",
+      "notes": "Not interchangeable with front coil.",
+      "market": "JP",
+      "evidence_status": "SOURCE_DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "canonical_part_id": null,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "profile_key": "JP-NISSAN-NT32",
+      "category": "Radiator cap",
+      "brand": "NTK",
+      "manufacturer_part_number": "P539A",
+      "oe_reference": "21430-7999C",
+      "engine": "MR20DD",
+      "from_month": "2013-12",
+      "to_month": "2022-07",
+      "quantity": null,
+      "position": null,
+      "source_id": "NTKNT32",
+      "notes": "Application row also lists T32; confirm cap and pressure against vehicle before safety-critical fitment.",
+      "market": "JP",
+      "evidence_status": "SOURCE_DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "canonical_part_id": null,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "profile_key": "JP-TOYOTA-FJA300",
+      "category": "Oil filter",
+      "brand": "Toyota",
+      "manufacturer_part_number": null,
+      "oe_reference": "90915-10010",
+      "engine": "F33A-FTV",
+      "from_month": "2021-08",
+      "to_month": null,
+      "quantity": null,
+      "position": null,
+      "source_id": "DensoFJA",
+      "notes": "OE number reported by DENSO; no DENSO sports filter is listed for this row. Do not infer a DENSO equivalent or indefinite applicability. Requires OEM cross-check and current supersession verification.",
+      "market": "JP",
+      "evidence_status": "SOURCE_DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "canonical_part_id": null,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    }
+  ],
+  "images": [
+    {
+      "profile_key": "JP-HONDA-GG7",
+      "scope": "15X GG7 front, not all trims",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Honda_FIT_SHUTTLE_15X_(GG7)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "identity_scope": "documented chassis and grade",
+      "source_license_status": "DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false,
+      "notes": "Review actual image, other rights/privacy, attribution and license obligations; ingest through existing visual pipeline, not as a competing visual index."
+    },
+    {
+      "profile_key": "JP-HONDA-ZE2",
+      "scope": "2009 Insight ZE2 generation reference only; market and grade unconfirmed",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Honda_Insight_20090809_front.JPG",
+      "creator": "M 93",
+      "license": "Attribution (copyright holder permits commercial use with credit)",
+      "license_url": null,
+      "identity_scope": "generation reference only",
+      "source_license_status": "DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false,
+      "notes": "Review actual image, other rights/privacy, attribution and license obligations; ingest through existing visual pipeline, not as a competing visual index."
+    },
+    {
+      "profile_key": "JP-NISSAN-NT32",
+      "scope": "20X 4WD DBA-NT32 front only",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nissan_X-TRAIL_20X_4WD_(DBA-NT32)_front.jpg",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "identity_scope": "documented chassis and grade",
+      "source_license_status": "DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false,
+      "notes": "Review actual image, other rights/privacy, attribution and license obligations; ingest through existing visual pipeline, not as a competing visual index."
+    },
+    {
+      "profile_key": "JP-TOYOTA-FJA300",
+      "scope": "ZX diesel 3DA-FJA300W-GMUZY front only",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_LAND_CRUISER_ZX_(3DA-FJA300W-GMUZY)_front.jpg",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "identity_scope": "documented chassis and grade",
+      "source_license_status": "DOCUMENTED",
+      "status": "PENDING_REVIEW",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false,
+      "notes": "Review actual image, other rights/privacy, attribution and license obligations; ingest through existing visual pipeline, not as a competing visual index."
+    }
+  ]
+}
