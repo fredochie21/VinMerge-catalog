@@ -1,0 +1,4942 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-009",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Swiss FEDRO historical and current type approvals; uniquely matching named vehicles from remaining IDs only",
+  "production_eligible": false,
+  "notes": [
+    "FEDRO source attribution retained. No fuzzy matching. Explicit source label patterns are reviewed candidates, not aliases or interchange approvals.",
+    "Tyre size hints are not replacement part application records. Vehicle market and approval scope retained."
+  ],
+  "sources": {
+    "fedro-tas-2026-12": {
+      "publisher": "Swiss Federal Roads Office (FEDRO / ASTRA)",
+      "url": "https://opendata.astra.admin.ch/ivzod/4000-Typengenehmigungen_TAS/4300-Datensaetze/TAS_Automobil.xlsb",
+      "locator": "TAS_Automobil.xlsb, Daten worksheet; row and Swiss approval number in each profile; December 2026 snapshot",
+      "snapshot_sha256": "1a54e3cbef8962580cbf8428118c64d45c166385e1dbeb8bb3a703e5ef1340d3",
+      "terms_url": "https://opendata.astra.admin.ch/ivzod/5000-Newsletter/2026_1/Newsletter_Fahrzeugdaten_1_2026_EN.pdf",
+      "license": "Open government data; cite FEDRO"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "CH-ALFA_ROMEO_147-TAS009",
+      "canonical_model_id_candidate": "ALFA_ROMEO_147",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "147 1.6 TS 16V",
+      "engine": "AR37203",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 104678,
+        "source_make": "ALFA ROMEO",
+        "source_commercial_name": "147 1.6 TS 16V",
+        "swiss_approval_number": "1XB902",
+        "approval_date": "2011-06-22",
+        "eu_approval_number": "e3*70/156-98/14*0070",
+        "vehicle_category": "M1",
+        "type_as_reported": "937",
+        "variant_as_reported": "AXA1A",
+        "version_as_reported": "00L, BXA1A/05L",
+        "vin_pattern_as_reported": "ZAR937000........",
+        "engine_type_as_reported": "AR37203",
+        "engine_marking_as_reported": "AR37203",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1598.0,
+        "cylinders": 4.0,
+        "net_power_kw": 77.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "185/65R15",
+          "195/60R15",
+          "205/55R16",
+          "215/45R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-ALFA_ROMEO_156-TAS009",
+      "canonical_model_id_candidate": "ALFA_ROMEO_156",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "156 1.9 JTD 16V",
+      "engine": "937A5000",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 205,
+        "source_make": "ALFA ROMEO",
+        "source_commercial_name": "156 1.9 JTD 16V",
+        "swiss_approval_number": "1AA306",
+        "approval_date": "2006-03-17",
+        "eu_approval_number": "e3*70/156-98/14*0034",
+        "vehicle_category": "M1",
+        "type_as_reported": "932",
+        "variant_as_reported": "AXN00",
+        "version_as_reported": "71B       150HP",
+        "vin_pattern_as_reported": "ZAR932000........",
+        "engine_type_as_reported": "937A5000",
+        "engine_marking_as_reported": "937A5000",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1910.0,
+        "cylinders": 4.0,
+        "net_power_kw": 110.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "185/65 R15",
+          "205/60R15",
+          "205/55 R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-ALFA_ROMEO_166-TAS009",
+      "canonical_model_id_candidate": "ALFA_ROMEO_166",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "166 2.4 JTD 20V",
+      "engine": "936B000",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 197,
+        "source_make": "ALFA ROMEO",
+        "source_commercial_name": "166 2.4 JTD 20V",
+        "swiss_approval_number": "1AA297",
+        "approval_date": "2006-02-07",
+        "eu_approval_number": "e3*70/156-98/14*0041",
+        "vehicle_category": "M1",
+        "type_as_reported": "936",
+        "variant_as_reported": "AXG00",
+        "version_as_reported": "22",
+        "vin_pattern_as_reported": "ZAR936000........",
+        "engine_type_as_reported": "936B000",
+        "engine_marking_as_reported": "936B000",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2387.0,
+        "cylinders": 5.0,
+        "net_power_kw": 136.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "205/55R16",
+          "215/55R16",
+          "235/40R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-BAIC_X55-TAS009",
+      "canonical_model_id_candidate": "BAIC_X55",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "X55",
+      "engine": "A156T2H",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 210385,
+        "source_make": "BAIC",
+        "source_commercial_name": "X55",
+        "swiss_approval_number": "ABJ103",
+        "approval_date": "2026-02-25",
+        "eu_approval_number": "e49*KS18/858-2018/858*00023",
+        "vehicle_category": "M1",
+        "type_as_reported": "C52X",
+        "variant_as_reported": "A3F1PA",
+        "version_as_reported": "WA5LDP",
+        "vin_pattern_as_reported": "LNBMCUAK........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "A156T2H",
+        "engine_marking_as_reported": "A156T2H",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1498.0,
+        "cylinders": 4.0,
+        "net_power_kw": 130.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a7"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "225/60R18",
+          "225/55R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-BAIC_X7-TAS009",
+      "canonical_model_id_candidate": "BAIC_X7",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "X7",
+      "engine": "A156T2H",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 210384,
+        "source_make": "BAIC",
+        "source_commercial_name": "X7",
+        "swiss_approval_number": "ABJ102",
+        "approval_date": "2024-09-20",
+        "eu_approval_number": "e49*KS18/858-2018/858*00024",
+        "vehicle_category": "M1",
+        "type_as_reported": "C62X",
+        "variant_as_reported": "A3F1PA",
+        "version_as_reported": "WA5LDP",
+        "vin_pattern_as_reported": "LNBMCUAK........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "A156T2H",
+        "engine_marking_as_reported": "A156T2H",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1498.0,
+        "cylinders": 4.0,
+        "net_power_kw": 130.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a7"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "235/60R18",
+          "235/55R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-BYD_SHARK-TAS009",
+      "canonical_model_id_candidate": "BYD_SHARK",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Shark",
+      "engine": "BYD476ZQK",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 127874,
+        "source_make": "BYD",
+        "source_commercial_name": "Shark",
+        "swiss_approval_number": "3BB403",
+        "approval_date": "2026-10-16",
+        "eu_approval_number": "e9*2018/858-2018/858*11881",
+        "vehicle_category": "N1",
+        "type_as_reported": "PAH",
+        "variant_as_reported": "B2D1C",
+        "version_as_reported": "1A1H5CB4L",
+        "vin_pattern_as_reported": "LPE.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "BYD476ZQK",
+        "engine_marking_as_reported": "BYD476ZQK",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1497.0,
+        "cylinders": 4.0,
+        "net_power_kw": 110.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "265/65R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-CHERY_TIGGO_4-TAS009",
+      "canonical_model_id_candidate": "CHERY_TIGGO_4",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TIGGO 4 Hybrid",
+      "engine": "SQRG4G15B",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 39600,
+        "source_make": "CHERY",
+        "source_commercial_name": "TIGGO 4 Hybrid",
+        "swiss_approval_number": "1CO104",
+        "approval_date": "2026-10-07",
+        "eu_approval_number": "e9*2018/858-2026/699*11756",
+        "vehicle_category": "M1",
+        "type_as_reported": "T3X1",
+        "variant_as_reported": "DHL4BL",
+        "version_as_reported": "50E021A",
+        "vin_pattern_as_reported": "LNN.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "SQRG4G15B",
+        "engine_marking_as_reported": "SQRG4G15B",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1498.0,
+        "cylinders": 4.0,
+        "net_power_kw": 70.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a2"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "215/60R17",
+          "215/55R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-CHERY_TIGGO_7-TAS009",
+      "canonical_model_id_candidate": "CHERY_TIGGO_7",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TIGGO 7 CSH",
+      "engine": "SQRH4J15",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 39598,
+        "source_make": "CHERY",
+        "source_commercial_name": "TIGGO 7 CSH",
+        "swiss_approval_number": "1CO102",
+        "approval_date": "2026-10-01",
+        "eu_approval_number": "e9*2018/858-2024/1689*11688",
+        "vehicle_category": "M1",
+        "type_as_reported": "T321",
+        "variant_as_reported": "DHL4BL",
+        "version_as_reported": "52E044A",
+        "vin_pattern_as_reported": "LNN.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "SQRH4J15",
+        "engine_marking_as_reported": "SQRH4J15",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1499.0,
+        "cylinders": 4.0,
+        "net_power_kw": 105.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a2"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "225/60R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-CHERY_TIGGO_8-TAS009",
+      "canonical_model_id_candidate": "CHERY_TIGGO_8",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TIGGO 8",
+      "engine": "SQRH4J15",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 39601,
+        "source_make": "CHERY",
+        "source_commercial_name": "TIGGO 8",
+        "swiss_approval_number": "1CO105",
+        "approval_date": "2026-10-06",
+        "eu_approval_number": "e9*2018/858-2024/1689*11695",
+        "vehicle_category": "M1",
+        "type_as_reported": "T311",
+        "variant_as_reported": "FHL4BL",
+        "version_as_reported": "71E064A",
+        "vin_pattern_as_reported": "LNN.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "SQRH4J15",
+        "engine_marking_as_reported": "SQRH4J15",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1499.0,
+        "cylinders": 4.0,
+        "net_power_kw": 105.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a2"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "235/50R19",
+          "235/55R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-CHRYSLER_GRAND_VOYAGER-TAS009",
+      "canonical_model_id_candidate": "CHRYSLER_GRAND_VOYAGER",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Grand Voyager 3.3",
+      "engine": "R00",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 33912,
+        "source_make": "CHRYSLER",
+        "source_commercial_name": "Grand Voyager 3.3",
+        "swiss_approval_number": "1CB821",
+        "approval_date": "1997-11-18",
+        "eu_approval_number": "e11*70/156-93/81*0027",
+        "vehicle_category": "M1",
+        "type_as_reported": "YB4R / YB5R",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "1C4GYB4R..U......, 1C4GYB5R..U......",
+        "engine_type_as_reported": "R00",
+        "engine_marking_as_reported": "-",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 3301.0,
+        "cylinders": 6.0,
+        "net_power_kw": 116.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a4"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "215/65R15",
+          "215/65R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-CITROEN_C2-TAS009",
+      "canonical_model_id_candidate": "CITROEN_C2",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "C2 1.6HDI 16V FAP",
+      "engine": "9HZ / 9H01",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 34620,
+        "source_make": "CITROEN",
+        "source_commercial_name": "C2 1.6HDI 16V FAP",
+        "swiss_approval_number": "1CD813",
+        "approval_date": "2007-03-08",
+        "eu_approval_number": "e2*70/156-2001/116*0339",
+        "vehicle_category": "M1",
+        "type_as_reported": "J",
+        "variant_as_reported": "JM9HZC",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF7JM9HZC........",
+        "engine_type_as_reported": "9HZ / 9H01",
+        "engine_marking_as_reported": "9HZ / 9H01",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1560.0,
+        "cylinders": 4.0,
+        "net_power_kw": 80.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "195/45R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DAEWOO_MATIZ-TAS009",
+      "canonical_model_id_candidate": "DAEWOO_MATIZ",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Matiz",
+      "engine": "F8CV",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 39705,
+        "source_make": "DAEWOO",
+        "source_commercial_name": "Matiz",
+        "swiss_approval_number": "1DA205",
+        "approval_date": "2002-12-20",
+        "eu_approval_number": "e4*70/156-98/14*0028",
+        "vehicle_category": "M1",
+        "type_as_reported": "KLYA",
+        "variant_as_reported": "MH1",
+        "version_as_reported": "111",
+        "vin_pattern_as_reported": "KLA4M11CD........",
+        "engine_type_as_reported": "F8CV",
+        "engine_marking_as_reported": "F8CV",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 796.0,
+        "cylinders": 3.0,
+        "net_power_kw": 37.5,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "145/70R13",
+          "155/65R13",
+          "175/60R13"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DAF_CF-TAS009",
+      "canonical_model_id_candidate": "DAF_CF",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "CF 450 6x2",
+      "engine": "MX-11 330 H4",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 134030,
+        "source_make": "DAF",
+        "source_commercial_name": "CF 450 6x2",
+        "swiss_approval_number": "3DA774",
+        "approval_date": "2022-12-05",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "M4?N3",
+        "variant_as_reported": "F?? CF                       AKAE",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "XLR..M41.........",
+        "engine_type_as_reported": "MX-11 330 H4",
+        "engine_marking_as_reported": "MX-11 330 H4",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 10837.0,
+        "cylinders": 6.0,
+        "net_power_kw": 330.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?",
+          "m?a",
+          "a?"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "295/60R22.5",
+          "295/80R22.5",
+          "315/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DAF_LF-TAS009",
+      "canonical_model_id_candidate": "DAF_LF",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "LF 150 H?? 4x2",
+      "engine": "PX-5 112 K3",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 134004,
+        "source_make": "DAF",
+        "source_commercial_name": "LF 150 H?? 4x2",
+        "swiss_approval_number": "3DA748",
+        "approval_date": "2022-08-11",
+        "eu_approval_number": null,
+        "vehicle_category": "N2",
+        "type_as_reported": "AKAE",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "XLRAEL.5.........",
+        "engine_type_as_reported": "PX-5 112 K3",
+        "engine_marking_as_reported": "PX-5 112 K3",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 4500.0,
+        "cylinders": 4.0,
+        "net_power_kw": 112.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6",
+          "m6a",
+          "a?"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DAF_XF-TAS009",
+      "canonical_model_id_candidate": "DAF_XF",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "XF 480 6x2",
+      "engine": "MX-13 355 H4",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 134055,
+        "source_make": "DAF",
+        "source_commercial_name": "XF 480 6x2",
+        "swiss_approval_number": "3DA799",
+        "approval_date": "2024-02-26",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "H4?N3",
+        "variant_as_reported": "F?? XF                       AKAE",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "XLR..H43.........",
+        "engine_type_as_reported": "MX-13 355 H4",
+        "engine_marking_as_reported": "MX-13 355 H4",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 12902.0,
+        "cylinders": 6.0,
+        "net_power_kw": 355.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?",
+          "m?a",
+          "a6"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "295/60R22.5",
+          "295/80R22.5",
+          "315/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DAIHATSU_SIRION-TAS009",
+      "canonical_model_id_candidate": "DAIHATSU_SIRION",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Sirion 1.0",
+      "engine": "1KR",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 39780,
+        "source_make": "DAIHATSU",
+        "source_commercial_name": "Sirion 1.0",
+        "swiss_approval_number": "1DB159",
+        "approval_date": "2011-01-31",
+        "eu_approval_number": "e13*70/156-2001/116*0147",
+        "vehicle_category": "M1",
+        "type_as_reported": "M3",
+        "variant_as_reported": "M300L(R)S",
+        "version_as_reported": "GMNEW",
+        "vin_pattern_as_reported": "JDAM300..........",
+        "engine_type_as_reported": "1KR",
+        "engine_marking_as_reported": "1KR",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 998.0,
+        "cylinders": 3.0,
+        "net_power_kw": 51.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "175/65R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DAIHATSU_TERIOS-TAS009",
+      "canonical_model_id_candidate": "DAIHATSU_TERIOS",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Terios 2WD",
+      "engine": "3SZ",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 39777,
+        "source_make": "DAIHATSU",
+        "source_commercial_name": "Terios 2WD",
+        "swiss_approval_number": "1DB156",
+        "approval_date": "2010-12-06",
+        "eu_approval_number": "e13*70/156-2007/37*0179",
+        "vehicle_category": "M1",
+        "type_as_reported": "J2",
+        "variant_as_reported": "J200LG",
+        "version_as_reported": "GMDFW, -/GQDFW",
+        "vin_pattern_as_reported": "JDAJ200..........",
+        "engine_type_as_reported": "3SZ",
+        "engine_marking_as_reported": "3SZ",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1495.0,
+        "cylinders": 4.0,
+        "net_power_kw": 75.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5",
+          "a4"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "215/65R16",
+          "235/60R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DFSK_C31-TAS009",
+      "canonical_model_id_candidate": "DFSK_C31",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "C31",
+      "engine": "DK15-06",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 134364,
+        "source_make": "DFSK",
+        "source_commercial_name": "C31",
+        "swiss_approval_number": "3DD340",
+        "approval_date": "2018-05-24",
+        "eu_approval_number": "e4*2007/46-1171/2014*1126",
+        "vehicle_category": "N1",
+        "type_as_reported": "C31",
+        "variant_as_reported": "C31",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "LVZBR21B.........",
+        "engine_type_as_reported": "DK15-06",
+        "engine_marking_as_reported": "DK15-06",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1493.0,
+        "cylinders": 4.0,
+        "net_power_kw": 74.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "185/80R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DFSK_C32-TAS009",
+      "canonical_model_id_candidate": "DFSK_C32",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "C32",
+      "engine": "DK15-06",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 134365,
+        "source_make": "DFSK",
+        "source_commercial_name": "C32",
+        "swiss_approval_number": "3DD341",
+        "approval_date": "2018-05-24",
+        "eu_approval_number": "e4*2007/46-1171/2014*1126",
+        "vehicle_category": "N1",
+        "type_as_reported": "C31",
+        "variant_as_reported": "C32",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "LVZDR21B.........",
+        "engine_type_as_reported": "DK15-06",
+        "engine_marking_as_reported": "DK15-06",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1493.0,
+        "cylinders": 4.0,
+        "net_power_kw": 74.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "185/80R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-DFSK_C35-TAS009",
+      "canonical_model_id_candidate": "DFSK_C35",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "C35",
+      "engine": "DK15-06",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 134367,
+        "source_make": "DFSK",
+        "source_commercial_name": "C35",
+        "swiss_approval_number": "3DD343",
+        "approval_date": "2019-04-18",
+        "eu_approval_number": "e4*2007/46-1171/2014*1040",
+        "vehicle_category": "N1",
+        "type_as_reported": "C35",
+        "variant_as_reported": "C35KQS?P",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "LVZMR2AB.........",
+        "engine_type_as_reported": "DK15-06",
+        "engine_marking_as_reported": "DK15-06",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1493.0,
+        "cylinders": 4.0,
+        "net_power_kw": 74.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "185/80R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-FIAT_PALIO-TAS009",
+      "canonical_model_id_candidate": "FIAT_PALIO",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Palio W. 1.2 8V",
+      "engine": "188A4000",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 41761,
+        "source_make": "FIAT",
+        "source_commercial_name": "Palio W. 1.2 8V",
+        "swiss_approval_number": "1FA994",
+        "approval_date": "2002-04-24",
+        "eu_approval_number": "e3*70/156-98/14*0033",
+        "vehicle_category": "M1",
+        "type_as_reported": "178",
+        "variant_as_reported": "DYA1A",
+        "version_as_reported": "05C, -/05D, -/05E",
+        "vin_pattern_as_reported": "ZFA178000........",
+        "engine_type_as_reported": "188A4000",
+        "engine_marking_as_reported": "188A4000",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1242.0,
+        "cylinders": 4.0,
+        "net_power_kw": 44.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "175/70R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-FIAT_TIPO-TAS009",
+      "canonical_model_id_candidate": "FIAT_TIPO",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Tipo 1.5 MHEV",
+      "engine": "46347813",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 210810,
+        "source_make": "FIAT",
+        "source_commercial_name": "Tipo 1.5 MHEV",
+        "swiss_approval_number": "AXA465",
+        "approval_date": "2024-04-09",
+        "eu_approval_number": "e3*2007/46-2019/543*0373",
+        "vehicle_category": "M1",
+        "type_as_reported": "356",
+        "variant_as_reported": "WXS12",
+        "version_as_reported": "NEBA(?)BE, -/NEBA(?)CE",
+        "vin_pattern_as_reported": "ZFA356000........, ZFA.F............",
+        "engine_type_as_reported": "46347813",
+        "engine_marking_as_reported": "46347813",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1469.0,
+        "cylinders": 4.0,
+        "net_power_kw": 96.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m7a"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "225/40R18",
+          "205/55R16",
+          "215/60R16",
+          "215/55R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-GEELY_MONJARO-TAS009",
+      "canonical_model_id_candidate": "GEELY_MONJARO",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Monjaro EM-i AWD",
+      "engine": "BHE15-DFZ",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 49733,
+        "source_make": "GEELY",
+        "source_commercial_name": "Monjaro EM-i AWD",
+        "swiss_approval_number": "1GA508",
+        "approval_date": "2026-10-20",
+        "eu_approval_number": "e9*2018/858-2026/699*11934",
+        "vehicle_category": "M1",
+        "type_as_reported": "P155",
+        "variant_as_reported": "2PAF",
+        "version_as_reported": "H56LADDDB     ",
+        "vin_pattern_as_reported": "LB3KX............, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "BHE15-DFZ",
+        "engine_marking_as_reported": "BHE15-DFZ",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1499.0,
+        "cylinders": 4.0,
+        "net_power_kw": 102.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a3"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "235/50R19",
+          "245/45R20"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-GEELY_STARRAY-TAS009",
+      "canonical_model_id_candidate": "GEELY_STARRAY",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Starray EM-i",
+      "engine": "BHE15-DFN",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 49728,
+        "source_make": "GEELY",
+        "source_commercial_name": "Starray EM-i",
+        "swiss_approval_number": "1GA503",
+        "approval_date": "2026-10-22",
+        "eu_approval_number": "e2*2018/858-2026/699*11777",
+        "vehicle_category": "M1",
+        "type_as_reported": "P145",
+        "variant_as_reported": "2PLLW1",
+        "version_as_reported": "5S6?A  (18.4kW)     ",
+        "vin_pattern_as_reported": "LB3P1............, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "BHE15-DFN",
+        "engine_marking_as_reported": "BHE15-DFN",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1499.0,
+        "cylinders": 4.0,
+        "net_power_kw": 73.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a1"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "225/55R18",
+          "235/50R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-HONDA_STREAM-TAS009",
+      "canonical_model_id_candidate": "HONDA_STREAM",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Stream 2.0 VTEC",
+      "engine": "K20A1",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 49905,
+        "source_make": "HONDA",
+        "source_commercial_name": "Stream 2.0 VTEC",
+        "swiss_approval_number": "1HA273",
+        "approval_date": "2004-01-21",
+        "eu_approval_number": "e6*70/156-98/14*0082",
+        "vehicle_category": "M1",
+        "type_as_reported": "RN3",
+        "variant_as_reported": " 1",
+        "version_as_reported": "15, 1/17",
+        "vin_pattern_as_reported": "JHMRN3...........",
+        "engine_type_as_reported": "K20A1",
+        "engine_marking_as_reported": "K20A1",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1998.0,
+        "cylinders": 4.0,
+        "net_power_kw": 115.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5",
+          "a5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "195/65R15"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-HYUNDAI_GETZ-TAS009",
+      "canonical_model_id_candidate": "HYUNDAI_GETZ",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Getz 1.4",
+      "engine": "G4EE-G",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 103602,
+        "source_make": "HYUNDAI",
+        "source_commercial_name": "Getz 1.4",
+        "swiss_approval_number": "1XA715",
+        "approval_date": "2009-01-22",
+        "eu_approval_number": "e4*70/156-2001/116*0123",
+        "vehicle_category": "M1",
+        "type_as_reported": "TBI",
+        "variant_as_reported": "F5P21",
+        "version_as_reported": "M52?Z1",
+        "vin_pattern_as_reported": "MALB..1DP.M......",
+        "engine_type_as_reported": "G4EE-G",
+        "engine_marking_as_reported": "G4EE",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1399.0,
+        "cylinders": 4.0,
+        "net_power_kw": 71.3,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "165/65R14",
+          "175/65R14",
+          "185/55R15"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-HYUNDAI_H_1-TAS009",
+      "canonical_model_id_candidate": "HYUNDAI_H_1",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "H-1 2.5 CRDI",
+      "engine": "D4CB-W-6",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 147627,
+        "source_make": "HYUNDAI",
+        "source_commercial_name": "H-1 2.5 CRDI",
+        "swiss_approval_number": "3HA160",
+        "approval_date": "2018-07-17",
+        "eu_approval_number": "e4*2007/46-65/2012*0091",
+        "vehicle_category": "N1",
+        "type_as_reported": "TQ",
+        "variant_as_reported": "V3D62",
+        "version_as_reported": "M53AZ1",
+        "vin_pattern_as_reported": "KMFWBX..A.U......",
+        "engine_type_as_reported": "D4CB-W-6",
+        "engine_marking_as_reported": "D4CB",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2497.0,
+        "cylinders": 4.0,
+        "net_power_kw": 100.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-HYUNDAI_STARIA-TAS009",
+      "canonical_model_id_candidate": "HYUNDAI_STARIA",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Staria EV",
+      "engine": "EM16",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 51344,
+        "source_make": "HYUNDAI",
+        "source_commercial_name": "Staria EV",
+        "swiss_approval_number": "1HC690",
+        "approval_date": "2026-06-24",
+        "eu_approval_number": "e4*2018/858-2018/858*00055",
+        "vehicle_category": "M1",
+        "type_as_reported": "US4",
+        "variant_as_reported": "F?E12",
+        "version_as_reported": "D11B13",
+        "vin_pattern_as_reported": "KMHY.8.E..U......, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "EM16",
+        "engine_marking_as_reported": "EM16",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 160.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-INFINITI_EX-TAS009",
+      "canonical_model_id_candidate": "INFINITI_EX",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "EX30d",
+      "engine": "V9X",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 51438,
+        "source_make": "INFINITI",
+        "source_commercial_name": "EX30d",
+        "swiss_approval_number": "1IA839",
+        "approval_date": "2012-11-08",
+        "eu_approval_number": "e1*70/156-2007/37*0477",
+        "vehicle_category": "M1",
+        "type_as_reported": "J50",
+        "variant_as_reported": "L",
+        "version_as_reported": "L01",
+        "vin_pattern_as_reported": "JN1TCNJ50........",
+        "engine_type_as_reported": "V9X",
+        "engine_marking_as_reported": "V9X",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2993.0,
+        "cylinders": 6.0,
+        "net_power_kw": 175.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a7"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "215/55R18",
+          "225/55R18",
+          "245/45R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-INFINITI_FX-TAS009",
+      "canonical_model_id_candidate": "INFINITI_FX",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "FX30d",
+      "engine": "V9X",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 108498,
+        "source_make": "INFINITI",
+        "source_commercial_name": "FX30d",
+        "swiss_approval_number": "1XG261",
+        "approval_date": "2013-10-23",
+        "eu_approval_number": "e1*70/156-2007/37*0479",
+        "vehicle_category": "M1",
+        "type_as_reported": "S51",
+        "variant_as_reported": "F",
+        "version_as_reported": "F01",
+        "vin_pattern_as_reported": "JN1TDNS51........",
+        "engine_type_as_reported": "V9X",
+        "engine_marking_as_reported": "V9X",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2993.0,
+        "cylinders": 6.0,
+        "net_power_kw": 175.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a7"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "265/50R20",
+          "265/45R21"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-INFINITI_M-TAS009",
+      "canonical_model_id_candidate": "INFINITI_M",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "M",
+      "engine": "VQ37",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 51434,
+        "source_make": "INFINITI",
+        "source_commercial_name": "M",
+        "swiss_approval_number": "1IA835",
+        "approval_date": "2012-05-29",
+        "eu_approval_number": "e13*2007/46-678/2011*1105",
+        "vehicle_category": "M1",
+        "type_as_reported": "Y51",
+        "variant_as_reported": "A",
+        "version_as_reported": "A01, B/B01",
+        "vin_pattern_as_reported": "JN1BB.Y51........",
+        "engine_type_as_reported": "VQ37",
+        "engine_marking_as_reported": "VQ37",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 3696.0,
+        "cylinders": 6.0,
+        "net_power_kw": 235.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a7"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "245/50R18",
+          "245/40R20"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-ISUZU_FSR-TAS009",
+      "canonical_model_id_candidate": "ISUZU_FSR",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "FSR34",
+      "engine": "6HK1E4N",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 150920,
+        "source_make": "ISUZU",
+        "source_commercial_name": "FSR34",
+        "swiss_approval_number": "3IE171",
+        "approval_date": "2008-09-18",
+        "eu_approval_number": null,
+        "vehicle_category": "N2",
+        "type_as_reported": "FSR34S-J AN, FSR34S-M AN",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "JALFSR34.........",
+        "engine_type_as_reported": "6HK1E4N",
+        "engine_marking_as_reported": "6HK1",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 7790.0,
+        "cylinders": 6.0,
+        "net_power_kw": 177.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "245/70R19.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-ISUZU_TF_TFR_TFS-TAS009",
+      "canonical_model_id_candidate": "ISUZU_TF_TFR_TFS",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TFR86",
+      "engine": "4JK1E4C-L",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 150942,
+        "source_make": "ISUZU",
+        "source_commercial_name": "TFR86",
+        "swiss_approval_number": "3IE193",
+        "approval_date": "2011-09-22",
+        "eu_approval_number": "e4*2007/46-79/2009*0321",
+        "vehicle_category": "N1",
+        "type_as_reported": "TFR",
+        "variant_as_reported": "86C",
+        "version_as_reported": "SMA017?2A      Regular Cab  4x2",
+        "vin_pattern_as_reported": "MPATFR86H........",
+        "engine_type_as_reported": "4JK1E4C-L",
+        "engine_marking_as_reported": "4JK1",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2499.0,
+        "cylinders": 4.0,
+        "net_power_kw": 100.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-IVECO_DAILY-TAS009",
+      "canonical_model_id_candidate": "IVECO_DAILY",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "35S14 Daily Eco",
+      "engine": "F1AGL411B",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 150847,
+        "source_make": "IVECO",
+        "source_commercial_name": "35S14 Daily Eco",
+        "swiss_approval_number": "3ID630",
+        "approval_date": "2026-10-30",
+        "eu_approval_number": "e3*2007/46-2019/543*0118",
+        "vehicle_category": "N1",
+        "type_as_reported": "IS35SI2AA",
+        "variant_as_reported": " ID21A1F",
+        "version_as_reported": "ZN4CA??D???",
+        "vin_pattern_as_reported": "ZCFC.35A........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "F1AGL411B",
+        "engine_marking_as_reported": "F1AGL411B*H???",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2287.0,
+        "cylinders": 4.0,
+        "net_power_kw": 100.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6",
+          "a8"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "225/65R16",
+          "235/65R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-IVECO_EUROCARGO-TAS009",
+      "canonical_model_id_candidate": "IVECO_EUROCARGO",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "160E28G Eurocargo",
+      "engine": "F4AFE601A",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 150807,
+        "source_make": "IVECO",
+        "source_commercial_name": "160E28G Eurocargo",
+        "swiss_approval_number": "3ID589",
+        "approval_date": "2026-06-19",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "IG160EG2CA",
+        "variant_as_reported": " ICR?116A",
+        "version_as_reported": "????0AEB?2",
+        "vin_pattern_as_reported": "ZCFAG1MM........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "F4AFE601A",
+        "engine_marking_as_reported": "F4AFE601A*Z???",
+        "fuel_code_as_reported": "N",
+        "displacement_cc": 6728.0,
+        "cylinders": 6.0,
+        "net_power_kw": 206.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a6",
+          "a8"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "285/70R19.5",
+          "305/70R19.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-IVECO_STRALIS-TAS009",
+      "canonical_model_id_candidate": "IVECO_STRALIS",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "260S40 Stralis",
+      "engine": "F2CFE601E",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 149885,
+        "source_make": "IVECO",
+        "source_commercial_name": "260S40 Stralis",
+        "swiss_approval_number": "3IC558",
+        "approval_date": "2019-09-27",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "2Y3C",
+        "variant_as_reported": "ICG9",
+        "version_as_reported": "?BC?VS????B???MP??",
+        "vin_pattern_as_reported": "WJME62RR.........",
+        "engine_type_as_reported": "F2CFE601E",
+        "engine_marking_as_reported": "F2CFE601E*J???",
+        "fuel_code_as_reported": "N",
+        "displacement_cc": 8710.0,
+        "cylinders": 6.0,
+        "net_power_kw": 294.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "295/60R22.5",
+          "295/80R22.5",
+          "305/70R22.5",
+          "315/60R22.5",
+          "315/70R22.5",
+          "315/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-IVECO_S_WAY-TAS009",
+      "canonical_model_id_candidate": "IVECO_S_WAY",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "190S58 S-Way",
+      "engine": "F3XGE611A",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 150808,
+        "source_make": "IVECO",
+        "source_commercial_name": "190S58 S-Way",
+        "swiss_approval_number": "3ID590",
+        "approval_date": "2026-06-19",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "1A3C",
+        "variant_as_reported": " BA12",
+        "version_as_reported": "?BESDS????Z00UMX?M",
+        "vin_pattern_as_reported": "ZCFA...X........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "F3XGE611A",
+        "engine_marking_as_reported": "F3XGE611A*P???",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 12928.0,
+        "cylinders": 6.0,
+        "net_power_kw": 426.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "295/60R22.5",
+          "295/80R22.5",
+          "305/70R22.5",
+          "315/60R22.5",
+          "315/70R22.5",
+          "315/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-IVECO_TRAKKER-TAS009",
+      "canonical_model_id_candidate": "IVECO_TRAKKER",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "190T45W Trakker",
+      "engine": "F3HGE611R",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 150587,
+        "source_make": "IVECO",
+        "source_commercial_name": "190T45W Trakker",
+        "swiss_approval_number": "3ID367",
+        "approval_date": "2024-07-08",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "TKG02",
+        "variant_as_reported": "2A13W",
+        "version_as_reported": "?????R3E?17??S9",
+        "vin_pattern_as_reported": "WJMB1............, WJMB.1...........",
+        "engine_type_as_reported": "F3HGE611R",
+        "engine_marking_as_reported": "F3HGE611R*P???",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 12882.0,
+        "cylinders": 6.0,
+        "net_power_kw": 332.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "315/80R22.5",
+          "385/65R22.5",
+          "365/85R20",
+          "395/85R20"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-JAC_SUNRAY-TAS009",
+      "canonical_model_id_candidate": "JAC_SUNRAY",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Sunray EV Pro",
+      "engine": "TZ202XSM03",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 151224,
+        "source_make": "JAC",
+        "source_commercial_name": "Sunray EV Pro",
+        "swiss_approval_number": "3JA204",
+        "approval_date": "2026-09-28",
+        "eu_approval_number": "e4*2018/858-2024/1610*00315",
+        "vehicle_category": "N1",
+        "type_as_reported": "ME11",
+        "variant_as_reported": " BP2F1C",
+        "version_as_reported": "1NZ8E3E002N2",
+        "vin_pattern_as_reported": "LJ1EK............, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "TZ202XSM03",
+        "engine_marking_as_reported": "TZ202XSM03",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 150.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "215/75R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-JAECOO_J7-TAS009",
+      "canonical_model_id_candidate": "JAECOO_J7",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "7 PHEV 4X4",
+      "engine": "SQRH4J15",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 52974,
+        "source_make": "JAECOO",
+        "source_commercial_name": "7 PHEV 4X4",
+        "swiss_approval_number": "1JC205",
+        "approval_date": "2026-11-20",
+        "eu_approval_number": "e9*2018/858-2026/699*11671",
+        "vehicle_category": "M1",
+        "type_as_reported": "T351",
+        "variant_as_reported": "DHL4GL",
+        "version_as_reported": "51E05CA",
+        "vin_pattern_as_reported": "LNN.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "SQRH4J15",
+        "engine_marking_as_reported": "SQRH4J15",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1499.0,
+        "cylinders": 4.0,
+        "net_power_kw": 105.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "215/55R18",
+          "235/55R18",
+          "235/50R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-JAECOO_J8-TAS009",
+      "canonical_model_id_candidate": "JAECOO_J8",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "8 PHEV",
+      "engine": "SQRH4J15",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 52970,
+        "source_make": "JAECOO",
+        "source_commercial_name": "8 PHEV",
+        "swiss_approval_number": "1JC201",
+        "approval_date": "2026-09-24",
+        "eu_approval_number": "e4*2018/858-2024/1689*00266",
+        "vehicle_category": "M1",
+        "type_as_reported": "T421",
+        "variant_as_reported": "FHL4GL",
+        "version_as_reported": "?2E046A",
+        "vin_pattern_as_reported": "LNN.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "SQRH4J15",
+        "engine_marking_as_reported": "SQRH4J15",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1499.0,
+        "cylinders": 4.0,
+        "net_power_kw": 105.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a3"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "235/55R19",
+          "245/50R20"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-LAND_ROVER_RANGE_ROVER_VELAR-TAS009",
+      "canonical_model_id_candidate": "LAND_ROVER_RANGE_ROVER_VELAR",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "RR Velar ePHEV",
+      "engine": "PT204",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 211854,
+        "source_make": "LAND ROVER",
+        "source_commercial_name": "RR Velar ePHEV",
+        "swiss_approval_number": "AXB620",
+        "approval_date": "2026-08-13",
+        "eu_approval_number": "e5*2007/46-2020/1181*1057",
+        "vehicle_category": "M1",
+        "type_as_reported": "LY",
+        "variant_as_reported": "HMCFCO",
+        "version_as_reported": "50C?000",
+        "vin_pattern_as_reported": "SALYA2BY........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "PT204",
+        "engine_marking_as_reported": "PT204",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1997.0,
+        "cylinders": 4.0,
+        "net_power_kw": 221.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a8"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "255/55R19",
+          "255/50R20",
+          "265/45R21"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-LEAPMOTOR_C10-TAS009",
+      "canonical_model_id_candidate": "LEAPMOTOR_C10",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "C10  AWD",
+      "engine": "TZ220XY028 + TZ220XY014",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 212016,
+        "source_make": "LEAPMOTOR",
+        "source_commercial_name": "C10  AWD",
+        "swiss_approval_number": "AXB783",
+        "approval_date": "2026-11-27",
+        "eu_approval_number": "e5*2018/858-2024/1689*00324",
+        "vehicle_category": "M1",
+        "type_as_reported": "B11",
+        "variant_as_reported": "0010",
+        "version_as_reported": "D885008  (81,9kWh)",
+        "vin_pattern_as_reported": "LFZ.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "TZ220XY028 + TZ220XY014",
+        "engine_marking_as_reported": "siehe Bemerkungen",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 440.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "235/55R18",
+          "245/45R20"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-LEAPMOTOR_T03-TAS009",
+      "canonical_model_id_candidate": "LEAPMOTOR_T03",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "T03",
+      "engine": "TZ180XS007",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 211777,
+        "source_make": "LEAPMOTOR",
+        "source_commercial_name": "T03",
+        "swiss_approval_number": "AXB542",
+        "approval_date": "2026-06-24",
+        "eu_approval_number": "e13*2018/858-2018/858*00811",
+        "vehicle_category": "M1",
+        "type_as_reported": "T03D",
+        "variant_as_reported": " 0010",
+        "version_as_reported": "C874007?",
+        "vin_pattern_as_reported": "LFZ..............",
+        "engine_type_as_reported": "TZ180XS007",
+        "engine_marking_as_reported": "TZ180XS007",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 70.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "165/65R15"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MAN_TGL-TAS009",
+      "canonical_model_id_candidate": "MAN_TGL",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TGL 12.250",
+      "engine": "D0836LFLBK/-BN/-BP",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 165176,
+        "source_make": "MAN",
+        "source_commercial_name": "TGL 12.250",
+        "swiss_approval_number": "3MU938",
+        "approval_date": "2026-05-07",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "04D/14D",
+        "variant_as_reported": "4x2     D0836LFLBK",
+        "version_as_reported": "-BN/-BP AKAE",
+        "vin_pattern_as_reported": "WMA.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "D0836LFLBK/-BN/-BP",
+        "engine_marking_as_reported": "D0836LFLBK/-BN",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 6871.0,
+        "cylinders": 6.0,
+        "net_power_kw": 184.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m9",
+          "m?a",
+          "a8"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "225/75R17.5",
+          "245/70R17.5",
+          "265/70R17.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MAN_TGM-TAS009",
+      "canonical_model_id_candidate": "MAN_TGM",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TGM 15.320",
+      "engine": "D0836LFLBI/-BL",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 165184,
+        "source_make": "MAN",
+        "source_commercial_name": "TGM 15.320",
+        "swiss_approval_number": "3MU946",
+        "approval_date": "2026-05-07",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "08D/18D",
+        "variant_as_reported": "4x2  Motor: D0836LFLBI",
+        "version_as_reported": "-BL AKAE",
+        "vin_pattern_as_reported": "WMA.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "D0836LFLBI/-BL",
+        "engine_marking_as_reported": "D0836LFLBI/-BL",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 6871.0,
+        "cylinders": 6.0,
+        "net_power_kw": 235.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m9",
+          "m?a",
+          "a6",
+          "a8"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "275/80R22.5",
+          "295/80R22.5",
+          "315/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MAN_TGS-TAS009",
+      "canonical_model_id_candidate": "MAN_TGS",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TGS 28.360",
+      "engine": "D1556LF18/-21",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 165138,
+        "source_make": "MAN",
+        "source_commercial_name": "TGS 28.360",
+        "swiss_approval_number": "3MU899",
+        "approval_date": "2026-04-13",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "84E",
+        "variant_as_reported": " 6x4 NL  Motor:D1556LF18",
+        "version_as_reported": "-21 AKAE",
+        "vin_pattern_as_reported": "WMA.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "D1556LF18/-21",
+        "engine_marking_as_reported": "D1556LF18/-21",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 9037.0,
+        "cylinders": 6.0,
+        "net_power_kw": 265.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a",
+          "a6",
+          "m?"
+        ],
+        "drive_code_as_reported": "G",
+        "tyre_size_candidates_from_approval": [
+          "295/80R22.5",
+          "315/80R22.5",
+          "385/65R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MAN_TGX-TAS009",
+      "canonical_model_id_candidate": "MAN_TGX",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TGX 41.540",
+      "engine": "D3876LF17",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 165072,
+        "source_make": "MAN",
+        "source_commercial_name": "TGX 41.540",
+        "swiss_approval_number": "3MU833",
+        "approval_date": "2026-04-13",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "86K/87K",
+        "variant_as_reported": " 8x4 VL Motor:D3876LF17 AKAE",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "WMA.............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "D3876LF17",
+        "engine_marking_as_reported": "D3876LF17",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 15256.0,
+        "cylinders": 6.0,
+        "net_power_kw": 397.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "315/80R22.5",
+          "385/65R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MAXUS_DELIVER_9-TAS009",
+      "canonical_model_id_candidate": "MAXUS_DELIVER_9",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Deliver 9",
+      "engine": "SC20M150Q6",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 164740,
+        "source_make": "MAXUS",
+        "source_commercial_name": "Deliver 9",
+        "swiss_approval_number": "3MS924",
+        "approval_date": "2026-11-02",
+        "eu_approval_number": "e4*2018/858-2020/683*00073",
+        "vehicle_category": "N1",
+        "type_as_reported": "SV63C-C",
+        "variant_as_reported": " G369",
+        "version_as_reported": "000307V",
+        "vin_pattern_as_reported": "LSFAL11A..A......, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "SC20M150Q6",
+        "engine_marking_as_reported": "SC20M150Q6",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1996.0,
+        "cylinders": 4.0,
+        "net_power_kw": 108.5,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MAXUS_MIFA_9-TAS009",
+      "canonical_model_id_candidate": "MAXUS_MIFA_9",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "MIFA 9",
+      "engine": "TZ204XS1351",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 211463,
+        "source_make": "MAXUS",
+        "source_commercial_name": "MIFA 9",
+        "swiss_approval_number": "AXB225",
+        "approval_date": "2025-10-17",
+        "eu_approval_number": "e4*2018/858-2021/1445*00108",
+        "vehicle_category": "M1",
+        "type_as_reported": "EPX1A",
+        "variant_as_reported": " 0200",
+        "version_as_reported": "8237124",
+        "vin_pattern_as_reported": "LSKG48.1..D......",
+        "engine_type_as_reported": "TZ204XS1351",
+        "engine_marking_as_reported": "TZ204XS1351",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 180.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "225/60R18",
+          "235/55R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MAXUS_T60-TAS009",
+      "canonical_model_id_candidate": "MAXUS_T60",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "T60",
+      "engine": "SC20M218Q6A",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 195760,
+        "source_make": "MAXUS",
+        "source_commercial_name": "T60",
+        "swiss_approval_number": "3XA847",
+        "approval_date": "2026-04-09",
+        "eu_approval_number": "e5*KS18/858-2021/1445*00005",
+        "vehicle_category": "N1",
+        "type_as_reported": "SK8C",
+        "variant_as_reported": "8840",
+        "version_as_reported": "83A567N",
+        "vin_pattern_as_reported": "LSFAM1....A......, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "SC20M218Q6A",
+        "engine_marking_as_reported": "SC20M218Q6A",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1996.0,
+        "cylinders": 4.0,
+        "net_power_kw": 158.5,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a8"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "265/60R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MAXUS_T90-TAS009",
+      "canonical_model_id_candidate": "MAXUS_T90",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "T90 EV",
+      "engine": "TZ220XS612B1",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 195716,
+        "source_make": "MAXUS",
+        "source_commercial_name": "T90 EV",
+        "swiss_approval_number": "3XA803",
+        "approval_date": "2025-03-18",
+        "eu_approval_number": "e5*KS18/858-2021/1445*00005",
+        "vehicle_category": "N1",
+        "type_as_reported": "SK8C",
+        "variant_as_reported": "8A00",
+        "version_as_reported": "68957AJ",
+        "vin_pattern_as_reported": "LSFAM1.0..A......",
+        "engine_type_as_reported": "TZ220XS612B1",
+        "engine_marking_as_reported": "TZ220XS612B1",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 130.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "245/65R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MERCEDES_BENZ_ACTROS-TAS009",
+      "canonical_model_id_candidate": "MERCEDES_BENZ_ACTROS",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Actros 1842",
+      "engine": "OM471LA.6GE-?? M3A+M4X+M5D",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 164314,
+        "source_make": "MERCEDES-BENZ",
+        "source_commercial_name": "Actros 1842",
+        "swiss_approval_number": "3MS459",
+        "approval_date": "2022-11-17",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "963-4-A",
+        "variant_as_reported": "963.40  4x2                AKAE",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "W1T963...........",
+        "engine_type_as_reported": "OM471LA.6GE-?? M3A+M4X+M5D",
+        "engine_marking_as_reported": "OM471",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 12809.0,
+        "cylinders": 6.0,
+        "net_power_kw": 310.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "305/70R22.5",
+          "315/70R22.5",
+          "385/55R22.5",
+          "495/45R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MERCEDES_BENZ_ATEGO-TAS009",
+      "canonical_model_id_candidate": "MERCEDES_BENZ_ATEGO",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Atego 918A",
+      "engine": "OM934LA.6GE-06   M1I+M4X",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 164130,
+        "source_make": "MERCEDES-BENZ",
+        "source_commercial_name": "Atego 918A",
+        "swiss_approval_number": "3MS273",
+        "approval_date": "2022-06-14",
+        "eu_approval_number": null,
+        "vehicle_category": "N2",
+        "type_as_reported": "967FWU2",
+        "variant_as_reported": "967.??3                    AKAE",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "W1T967...........",
+        "engine_type_as_reported": "OM934LA.6GE-06   M1I+M4X",
+        "engine_marking_as_reported": "OM934",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 5132.0,
+        "cylinders": 4.0,
+        "net_power_kw": 130.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?",
+          "m6a"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "275/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MG_HS-TAS009",
+      "canonical_model_id_candidate": "MG_HS",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "HS Hybrid",
+      "engine": "15FKE",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 212021,
+        "source_make": "MG",
+        "source_commercial_name": "HS Hybrid",
+        "swiss_approval_number": "AXB788",
+        "approval_date": "2026-11-27",
+        "eu_approval_number": "e4*2018/858-2020/683*00201",
+        "vehicle_category": "M1",
+        "type_as_reported": "AS3A",
+        "variant_as_reported": "AB1NA",
+        "version_as_reported": "EABA5LFPEI  (V-3-2)",
+        "vin_pattern_as_reported": "LSJW9............, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "15FKE",
+        "engine_marking_as_reported": "15FKE",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1496.0,
+        "cylinders": 4.0,
+        "net_power_kw": 105.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a2"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "215/60R18",
+          "225/55R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MG_MG3-TAS009",
+      "canonical_model_id_candidate": "MG_MG3",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "MG3 Hybrid+",
+      "engine": "15FHC",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 211996,
+        "source_make": "MG",
+        "source_commercial_name": "MG3 Hybrid+",
+        "swiss_approval_number": "AXB763",
+        "approval_date": "2026-11-20",
+        "eu_approval_number": "e4*2018/858-2020/683*00192",
+        "vehicle_category": "M1",
+        "type_as_reported": "ZP2A",
+        "variant_as_reported": "AB1NA",
+        "version_as_reported": "CAAA5LFPBC",
+        "vin_pattern_as_reported": "LSJWP............, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "15FHC",
+        "engine_marking_as_reported": "15FHC",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1498.0,
+        "cylinders": 4.0,
+        "net_power_kw": 75.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a3"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "195/55R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MG_MG4-TAS009",
+      "canonical_model_id_candidate": "MG_MG4",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "MG4",
+      "engine": "TZ204XS1351",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 211834,
+        "source_make": "MG",
+        "source_commercial_name": "MG4",
+        "swiss_approval_number": "AXB599",
+        "approval_date": "2026-08-04",
+        "eu_approval_number": "e4*2018/858-2020/683*00093",
+        "vehicle_category": "M1",
+        "type_as_reported": "SEH3",
+        "variant_as_reported": "AB2EE",
+        "version_as_reported": "NADF5LGEDJ  (A5-2-L)",
+        "vin_pattern_as_reported": "LSJWH............, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "TZ204XS1351",
+        "engine_marking_as_reported": "TZ204XS1351",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 140.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "235/45R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MG_TF-TAS009",
+      "canonical_model_id_candidate": "MG_TF",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TF 120",
+      "engine": "18K4F",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 64043,
+        "source_make": "MG",
+        "source_commercial_name": "TF 120",
+        "swiss_approval_number": "1MN316",
+        "approval_date": "2002-03-21",
+        "eu_approval_number": "e11*70/156-98/14*0017",
+        "vehicle_category": "M1",
+        "type_as_reported": "RD",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "SARRD.BG..D......, NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "18K4F",
+        "engine_marking_as_reported": "18K4F",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1796.0,
+        "cylinders": 4.0,
+        "net_power_kw": 88.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "s"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "185/55R15",
+          "205/50R15",
+          "195/45R16",
+          "215/40R16",
+          "175/65R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MG_ZS_EV-TAS009",
+      "canonical_model_id_candidate": "MG_ZS_EV",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "ZS EV",
+      "engine": "TZ204XS1152",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 64108,
+        "source_make": "MG",
+        "source_commercial_name": "ZS EV",
+        "swiss_approval_number": "1MN381",
+        "approval_date": "2025-07-09",
+        "eu_approval_number": "e4*2007/46-2018/1832*1417",
+        "vehicle_category": "M1",
+        "type_as_reported": "ZS1",
+        "variant_as_reported": "EAB1EE",
+        "version_as_reported": "NAIF5LFEAA  (B-2)",
+        "vin_pattern_as_reported": "LSJW7..........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "TZ204XS1152",
+        "engine_marking_as_reported": "TZ204XS1152",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 130.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "205/60R16",
+          "215/55R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MITSUBISHI_ATTRAGE-TAS009",
+      "canonical_model_id_candidate": "MITSUBISHI_ATTRAGE",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Attrage",
+      "engine": "3A92",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 63897,
+        "source_make": "MITSUBISHI",
+        "source_commercial_name": "Attrage",
+        "swiss_approval_number": "1MK588",
+        "approval_date": "2015-05-04",
+        "eu_approval_number": "e1*2007/46-195/2013*1230",
+        "vehicle_category": "M1",
+        "type_as_reported": "A10",
+        "variant_as_reported": "A1311",
+        "version_as_reported": "ABABCCA5BAAA",
+        "vin_pattern_as_reported": "MMCSTA13A.H......",
+        "engine_type_as_reported": "3A92",
+        "engine_marking_as_reported": "3A92",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1193.0,
+        "cylinders": 3.0,
+        "net_power_kw": 59.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "s"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "185/55R15",
+          "175/65R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MITSUBISHI_CANTER-TAS009",
+      "canonical_model_id_candidate": "MITSUBISHI_CANTER",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Canter 3.9 TDI",
+      "engine": "4D34-2AT6",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 159344,
+        "source_make": "MITSUBISHI",
+        "source_commercial_name": "Canter 3.9 TDI",
+        "swiss_approval_number": "3MK135",
+        "approval_date": "2001-02-05",
+        "eu_approval_number": null,
+        "vehicle_category": "N2",
+        "type_as_reported": "FE659?6S? / FE659?6WS?",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "..BFE659.6.......",
+        "engine_type_as_reported": "4D34-2AT6",
+        "engine_marking_as_reported": "4D34",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 3908.0,
+        "cylinders": 4.0,
+        "net_power_kw": 105.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "205/75R17.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MITSUBISHI_COLT-TAS009",
+      "canonical_model_id_candidate": "MITSUBISHI_COLT",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "COLT 1.6 HEV",
+      "engine": "H4M (?)(?)",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 64013,
+        "source_make": "MITSUBISHI",
+        "source_commercial_name": "COLT 1.6 HEV",
+        "swiss_approval_number": "1MK706",
+        "approval_date": "2025-08-12",
+        "eu_approval_number": "e2*2007/46-2018/858*0676",
+        "vehicle_category": "M1",
+        "type_as_reported": "RJA",
+        "variant_as_reported": "BH2",
+        "version_as_reported": "N84WA3VA5?KB",
+        "vin_pattern_as_reported": "VF1RJA..........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "H4M (?)(?)",
+        "engine_marking_as_reported": "H4M (?)(?)",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1598.0,
+        "cylinders": 4.0,
+        "net_power_kw": 69.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a6"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "185/65R15",
+          "195/55R16",
+          "205/45R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MITSUBISHI_FUSO_CANTER-TAS009",
+      "canonical_model_id_candidate": "MITSUBISHI_FUSO_CANTER",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Canter3S13",
+      "engine": "4P10-6AT2",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 159554,
+        "source_make": "MITSUBISHI FUSO",
+        "source_commercial_name": "Canter3S13",
+        "swiss_approval_number": "3ML334",
+        "approval_date": "2010-03-16",
+        "eu_approval_number": null,
+        "vehicle_category": "N1",
+        "type_as_reported": "FB73S?4S?, FB73S?4W?           EEV  ACEK",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "TY.FB73S.4D......",
+        "engine_type_as_reported": "4P10-6AT2",
+        "engine_marking_as_reported": "4P10",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2998.0,
+        "cylinders": 4.0,
+        "net_power_kw": 96.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-MITSUBISHI_TRITON_L200-TAS009",
+      "canonical_model_id_candidate": "MITSUBISHI_TRITON_L200",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "L200 2.2 DID",
+      "engine": "4N14",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 159402,
+        "source_make": "MITSUBISHI",
+        "source_commercial_name": "L200 2.2 DID",
+        "swiss_approval_number": "3MK193",
+        "approval_date": "2020-08-10",
+        "eu_approval_number": "e1*2007/46-2018/1832*1397",
+        "vehicle_category": "N1",
+        "type_as_reported": "KJ0T",
+        "variant_as_reported": "KL622",
+        "version_as_reported": "AA9NBAM6AC4A?AA  CC",
+        "vin_pattern_as_reported": "MMCCJKL60........",
+        "engine_type_as_reported": "4N14",
+        "engine_marking_as_reported": "4N14",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2268.0,
+        "cylinders": 4.0,
+        "net_power_kw": 110.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "265/60 R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-NISSAN_NAVARA-TAS009",
+      "canonical_model_id_candidate": "NISSAN_NAVARA",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Navara KC",
+      "engine": "YS23",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 167207,
+        "source_make": "NISSAN",
+        "source_commercial_name": "Navara KC",
+        "swiss_approval_number": "3NC649",
+        "approval_date": "2019-10-21",
+        "eu_approval_number": "e9*2007/46-2019/543*6364",
+        "vehicle_category": "N1",
+        "type_as_reported": "D231",
+        "variant_as_reported": "IKA4",
+        "version_as_reported": "E61CI2J, -/E61CI4J",
+        "vin_pattern_as_reported": "VSKETND23........",
+        "engine_type_as_reported": "YS23",
+        "engine_marking_as_reported": "YS23",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2298.0,
+        "cylinders": 4.0,
+        "net_power_kw": 120.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "255/65R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-NISSAN_PATROL-TAS009",
+      "canonical_model_id_candidate": "NISSAN_PATROL",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Patrol GR 3.0 dCi",
+      "engine": "ZD30",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 67540,
+        "source_make": "NISSAN",
+        "source_commercial_name": "Patrol GR 3.0 dCi",
+        "swiss_approval_number": "1NA379",
+        "approval_date": "2007-03-22",
+        "eu_approval_number": "e6*70/156-2001/116*0051",
+        "vehicle_category": "M1",
+        "type_as_reported": "Y61",
+        "variant_as_reported": "KESY61    F08               Automat",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "JN1KESY61U.......",
+        "engine_type_as_reported": "ZD30",
+        "engine_marking_as_reported": "ZD30",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2953.0,
+        "cylinders": 4.0,
+        "net_power_kw": 118.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a4"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "275/65R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-NISSAN_SUNNY-TAS009",
+      "canonical_model_id_candidate": "NISSAN_SUNNY",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Sunny 1.6 Wagon",
+      "engine": "GA16DE",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 67267,
+        "source_make": "NISSAN",
+        "source_commercial_name": "Sunny 1.6 Wagon",
+        "swiss_approval_number": "1NA104",
+        "approval_date": "1996-05-02",
+        "eu_approval_number": "e1*70/156-93/81*0026",
+        "vehicle_category": "M1",
+        "type_as_reported": "Y10",
+        "variant_as_reported": "B",
+        "version_as_reported": "B1, B2, B3, B4 (1) B5, B6 (2)",
+        "vin_pattern_as_reported": "JN1TDAY10U0......",
+        "engine_type_as_reported": "GA16DE",
+        "engine_marking_as_reported": "GA16",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1597.0,
+        "cylinders": 4.0,
+        "net_power_kw": 66.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "175/65R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-NISSAN_TIIDA-TAS009",
+      "canonical_model_id_candidate": "NISSAN_TIIDA",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Tiida 1.6 16V",
+      "engine": "HR16",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 67861,
+        "source_make": "NISSAN",
+        "source_commercial_name": "Tiida 1.6 16V",
+        "swiss_approval_number": "1NA704",
+        "approval_date": "2012-09-28",
+        "eu_approval_number": "e11*70/156-2001/116*0296",
+        "vehicle_category": "M1",
+        "type_as_reported": "C11",
+        "variant_as_reported": "A",
+        "version_as_reported": "A03, A/A04",
+        "vin_pattern_as_reported": "3N1BCAC11........",
+        "engine_type_as_reported": "HR16",
+        "engine_marking_as_reported": "HR16",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1598.0,
+        "cylinders": 4.0,
+        "net_power_kw": 81.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5",
+          "a4"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "185/65R15",
+          "195/65R15",
+          "195/55R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-OPEL_CROSSLAND-TAS009",
+      "canonical_model_id_candidate": "OPEL_CROSSLAND",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Crossland 12xHT",
+      "engine": "EB2ADTS/HN05",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 124013,
+        "source_make": "OPEL",
+        "source_commercial_name": "Crossland 12xHT",
+        "swiss_approval_number": "1XZ638",
+        "approval_date": "2023-05-01",
+        "eu_approval_number": "e4*2007/46-2022/195*1194",
+        "vehicle_category": "M1",
+        "type_as_reported": "P7 Monocab C",
+        "variant_as_reported": "EA023DB12",
+        "version_as_reported": "B?1VABPAZA5",
+        "vin_pattern_as_reported": "W0V7.............",
+        "engine_type_as_reported": "EB2ADTS/HN05",
+        "engine_marking_as_reported": "HNS / HN05",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1199.0,
+        "cylinders": 3.0,
+        "net_power_kw": 96.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a6"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "195/60R16",
+          "205/60R16",
+          "215/50R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-OPEL_VECTRA-TAS009",
+      "canonical_model_id_candidate": "OPEL_VECTRA",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Vectra C28T",
+      "engine": "Z28NET",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 69339,
+        "source_make": "OPEL",
+        "source_commercial_name": "Vectra C28T",
+        "swiss_approval_number": "1OB232",
+        "approval_date": "2006-11-27",
+        "eu_approval_number": "e1*70/156-2001/116*0290",
+        "vehicle_category": "M1",
+        "type_as_reported": "Z-C",
+        "variant_as_reported": "?U11",
+        "version_as_reported": "1A3????????5",
+        "vin_pattern_as_reported": "W0L0ZCF6.........",
+        "engine_type_as_reported": "Z28NET",
+        "engine_marking_as_reported": "Z28NET",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 2792.0,
+        "cylinders": 6.0,
+        "net_power_kw": 184.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6",
+          "a6"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "215/55R16",
+          "205/50R17",
+          "215/50R17",
+          "225/45R17",
+          "225/45R18",
+          "235/35R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-OPEL_ZAFIRA-TAS009",
+      "canonical_model_id_candidate": "OPEL_ZAFIRA",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Zafira",
+      "engine": "46359236",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 72320,
+        "source_make": "OPEL",
+        "source_commercial_name": "Zafira",
+        "swiss_approval_number": "1OE839",
+        "approval_date": "2026-07-30",
+        "eu_approval_number": "e2*2007/46-2018/858*0532",
+        "vehicle_category": "M1",
+        "type_as_reported": "V",
+        "variant_as_reported": "N",
+        "version_as_reported": "FC17-32E??L  (L2)",
+        "vin_pattern_as_reported": "VXEV............., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "46359236",
+        "engine_marking_as_reported": "FC1/46359236",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2184.0,
+        "cylinders": 4.0,
+        "net_power_kw": 132.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a8"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "225/55R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PEUGEOT_106-TAS009",
+      "canonical_model_id_candidate": "PEUGEOT_106",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "106 1.6 16V",
+      "engine": "NFX(TU5J4)",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 72604,
+        "source_make": "PEUGEOT",
+        "source_commercial_name": "106 1.6 16V",
+        "swiss_approval_number": "1PA378",
+        "approval_date": "2000-10-17",
+        "eu_approval_number": "e2*70/156-98/14*0054",
+        "vehicle_category": "M1",
+        "type_as_reported": "1CNFXF",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF31CNFXF........",
+        "engine_type_as_reported": "NFX(TU5J4)",
+        "engine_marking_as_reported": "NFX",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1587.0,
+        "cylinders": 4.0,
+        "net_power_kw": 87.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "185/55R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PEUGEOT_206-TAS009",
+      "canonical_model_id_candidate": "PEUGEOT_206",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "206+ 1.4i",
+      "engine": "KFT / KF01 (TU3A)",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 104967,
+        "source_make": "PEUGEOT",
+        "source_commercial_name": "206+ 1.4i",
+        "swiss_approval_number": "1XC293",
+        "approval_date": "2011-10-26",
+        "eu_approval_number": "e3*70/156-2001/116*0374",
+        "vehicle_category": "M1",
+        "type_as_reported": "2",
+        "variant_as_reported": "2MKFT0",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF32MKFT0........",
+        "engine_type_as_reported": "KFT / KF01 (TU3A)",
+        "engine_marking_as_reported": "KFT / KF01",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1360.0,
+        "cylinders": 4.0,
+        "net_power_kw": 54.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "175/65R14",
+          "185/60R15"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PEUGEOT_306-TAS009",
+      "canonical_model_id_candidate": "PEUGEOT_306",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "306 2.0HDI",
+      "engine": "RHY(DW10TD)",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 72635,
+        "source_make": "PEUGEOT",
+        "source_commercial_name": "306 2.0HDI",
+        "swiss_approval_number": "1PA410",
+        "approval_date": "2000-11-27",
+        "eu_approval_number": "e2*70/156-98/14*0081",
+        "vehicle_category": "M1",
+        "type_as_reported": "7ARHYF / 7CRHYF",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF37.RHYF........",
+        "engine_type_as_reported": "RHY(DW10TD)",
+        "engine_marking_as_reported": "RHY",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1997.0,
+        "cylinders": 4.0,
+        "net_power_kw": 66.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "185/65R14",
+          "195/55R15"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PEUGEOT_307-TAS009",
+      "canonical_model_id_candidate": "PEUGEOT_307",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "307 2.0i Cabrio",
+      "engine": "RFJ (EW10A)",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 103586,
+        "source_make": "PEUGEOT",
+        "source_commercial_name": "307 2.0i Cabrio",
+        "swiss_approval_number": "1XA698",
+        "approval_date": "2008-12-18",
+        "eu_approval_number": "e2*70/156-2001/116*0313",
+        "vehicle_category": "M1",
+        "type_as_reported": "3",
+        "variant_as_reported": "3BRFJC",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF33BRFJ.........",
+        "engine_type_as_reported": "RFJ (EW10A)",
+        "engine_marking_as_reported": "RFJ",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1997.0,
+        "cylinders": 4.0,
+        "net_power_kw": 103.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "205/55R16",
+          "205/50R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PEUGEOT_4007-TAS009",
+      "canonical_model_id_candidate": "PEUGEOT_4007",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "4007 2.2HDi",
+      "engine": "4HK",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 105189,
+        "source_make": "PEUGEOT",
+        "source_commercial_name": "4007 2.2HDi",
+        "swiss_approval_number": "1XC518",
+        "approval_date": "2012-01-03",
+        "eu_approval_number": "e2*70/156-2001/116*0357",
+        "vehicle_category": "M1",
+        "type_as_reported": "V",
+        "variant_as_reported": "VV4HK8",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF3VV4HK8........",
+        "engine_type_as_reported": "4HK",
+        "engine_marking_as_reported": "4HK",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2179.0,
+        "cylinders": 4.0,
+        "net_power_kw": 115.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "215/70R16",
+          "225/55R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PEUGEOT_406-TAS009",
+      "canonical_model_id_candidate": "PEUGEOT_406",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "406 2.2 16V Coupé",
+      "engine": "3FZ(EW12J4)",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 72674,
+        "source_make": "PEUGEOT",
+        "source_commercial_name": "406 2.2 16V Coupé",
+        "swiss_approval_number": "1PA449",
+        "approval_date": "2002-03-21",
+        "eu_approval_number": "e2*70/156-98/14*0089",
+        "vehicle_category": "M1",
+        "type_as_reported": "8C3FZA/IF",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF38C3FZ.........",
+        "engine_type_as_reported": "3FZ(EW12J4)",
+        "engine_marking_as_reported": "3FZ",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 2230.0,
+        "cylinders": 4.0,
+        "net_power_kw": 116.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "215/55R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PEUGEOT_407-TAS009",
+      "canonical_model_id_candidate": "PEUGEOT_407",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "407 2.0HDi FAP",
+      "engine": "RHF (DW10BTED4)",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 104208,
+        "source_make": "PEUGEOT",
+        "source_commercial_name": "407 2.0HDi FAP",
+        "swiss_approval_number": "1XB427",
+        "approval_date": "2010-12-09",
+        "eu_approval_number": "e2*70/156-2001/116*0369",
+        "vehicle_category": "M1",
+        "type_as_reported": "6",
+        "variant_as_reported": "6DRHF8",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF36DRHF8........",
+        "engine_type_as_reported": "RHF (DW10BTED4)",
+        "engine_marking_as_reported": "RH01 / RHF",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1997.0,
+        "cylinders": 4.0,
+        "net_power_kw": 103.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "205/60R16",
+          "215/55R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PORSCHE_718_BOXSTER-TAS009",
+      "canonical_model_id_candidate": "PORSCHE_718_BOXSTER",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "718 Boxster GTS",
+      "engine": "DWA",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 121770,
+        "source_make": "PORSCHE",
+        "source_commercial_name": "718 Boxster GTS",
+        "swiss_approval_number": "1XX170",
+        "approval_date": "2021-10-04",
+        "eu_approval_number": "e13*2007/46-2019/543*1607",
+        "vehicle_category": "M1",
+        "type_as_reported": "982",
+        "variant_as_reported": "KD12",
+        "version_as_reported": "42",
+        "vin_pattern_as_reported": "WP0...98...2.....",
+        "engine_type_as_reported": "DWA",
+        "engine_marking_as_reported": "DWA",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 3995.0,
+        "cylinders": 6.0,
+        "net_power_kw": 294.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m7a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-PORSCHE_718_CAYMAN-TAS009",
+      "canonical_model_id_candidate": "PORSCHE_718_CAYMAN",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "718 Cayman GTS",
+      "engine": "DWA",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 121554,
+        "source_make": "PORSCHE",
+        "source_commercial_name": "718 Cayman GTS",
+        "swiss_approval_number": "1XW852",
+        "approval_date": "2021-07-21",
+        "eu_approval_number": "e13*2007/46-2019/543*1607",
+        "vehicle_category": "M1",
+        "type_as_reported": "982",
+        "variant_as_reported": "CD12",
+        "version_as_reported": "42",
+        "vin_pattern_as_reported": "WP0...98...2.....",
+        "engine_type_as_reported": "DWA",
+        "engine_marking_as_reported": "DWA",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 3995.0,
+        "cylinders": 6.0,
+        "net_power_kw": 294.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m7a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-RENAULT_ALASKAN-TAS009",
+      "canonical_model_id_candidate": "RENAULT_ALASKAN",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Alaskan",
+      "engine": "YS23",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 179281,
+        "source_make": "RENAULT",
+        "source_commercial_name": "Alaskan",
+        "swiss_approval_number": "3RE773",
+        "approval_date": "2019-08-29",
+        "eu_approval_number": "e9*2007/46-2018/1832*6515",
+        "vehicle_category": "N1",
+        "type_as_reported": "D231C",
+        "variant_as_reported": "DA4",
+        "version_as_reported": "F6M1CI5J00",
+        "vin_pattern_as_reported": "VF1CTND23........",
+        "engine_type_as_reported": "YS23",
+        "engine_marking_as_reported": "YS23",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2298.0,
+        "cylinders": 4.0,
+        "net_power_kw": 120.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "255/65R17",
+          "255/60R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-RENAULT_FLUENCE-TAS009",
+      "canonical_model_id_candidate": "RENAULT_FLUENCE",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Fluence Z.E",
+      "engine": "5AM A4",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 80313,
+        "source_make": "RENAULT",
+        "source_commercial_name": "Fluence Z.E",
+        "swiss_approval_number": "1RB945",
+        "approval_date": "2013-06-20",
+        "eu_approval_number": "e2*2007/46-195/2013*0090",
+        "vehicle_category": "M1",
+        "type_as_reported": "LZ",
+        "variant_as_reported": "LZBZ0L",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF1LZBZ0L........",
+        "engine_type_as_reported": "5AM A4",
+        "engine_marking_as_reported": "5AM A4",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 70.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m1a"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "205/55R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-RENAULT_KADJAR-TAS009",
+      "canonical_model_id_candidate": "RENAULT_KADJAR",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Kadjar TCe140",
+      "engine": "H5H E4",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 122938,
+        "source_make": "RENAULT",
+        "source_commercial_name": "Kadjar TCe140",
+        "swiss_approval_number": "1XY452",
+        "approval_date": "2022-07-29",
+        "eu_approval_number": "e2*2007/46-2020/1181*0475",
+        "vehicle_category": "M1",
+        "type_as_reported": "RFE",
+        "variant_as_reported": "RFEHF2N1BUB?225000",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "VF1RFE...........",
+        "engine_type_as_reported": "H5H E4",
+        "engine_marking_as_reported": "H5HE4",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1332.0,
+        "cylinders": 4.0,
+        "net_power_kw": 103.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m7a"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "215/65R16",
+          "215/60R17",
+          "215/55R18",
+          "225/45R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SCANIA_K_SERIES-TAS009",
+      "canonical_model_id_candidate": "SCANIA_K_SERIES",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "K 410C B4x2??",
+      "engine": "DC13163",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 126533,
+        "source_make": "SCANIA",
+        "source_commercial_name": "K 410C B4x2??",
+        "swiss_approval_number": "2SA205",
+        "approval_date": "2023-10-16",
+        "eu_approval_number": "e4*2018/858-2022/1177*00104",
+        "vehicle_category": "M3",
+        "type_as_reported": "M321",
+        "variant_as_reported": "?3A?2A???B?0000X?41?00?1?",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "YS2K4X2..........",
+        "engine_type_as_reported": "DC13163",
+        "engine_marking_as_reported": "DC13163",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 12742.0,
+        "cylinders": 6.0,
+        "net_power_kw": 302.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a",
+          "a6"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "275/70R22.5",
+          "275/80R22.5",
+          "295/80R22.5",
+          "305/70R22.5",
+          "315/60R22.5",
+          "315/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SCANIA_P_SERIES-TAS009",
+      "canonical_model_id_candidate": "SCANIA_P_SERIES",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "P340??",
+      "engine": "OC09 102",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 183285,
+        "source_make": "SCANIA",
+        "source_commercial_name": "P340??",
+        "swiss_approval_number": "3SB272",
+        "approval_date": "2013-12-16",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "P - Serie",
+        "variant_as_reported": "Motor: OC09 102  AKAC",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "....4X2..........",
+        "engine_type_as_reported": "OC09 102",
+        "engine_marking_as_reported": "OC09 102",
+        "fuel_code_as_reported": "N",
+        "displacement_cc": 9291.0,
+        "cylinders": 5.0,
+        "net_power_kw": 250.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a6"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "315/80R22.5",
+          "315/70R22.5",
+          "385/65R22.5",
+          "385/55R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SCANIA_R_SERIES-TAS009",
+      "canonical_model_id_candidate": "SCANIA_R_SERIES",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "R500??",
+      "engine": "DC1609",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 183646,
+        "source_make": "SCANIA",
+        "source_commercial_name": "R500??",
+        "swiss_approval_number": "3SB637",
+        "approval_date": "2018-12-20",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "R Serie            Motor: DC1609    ACED",
+        "variant_as_reported": null,
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "....6X4..........",
+        "engine_type_as_reported": "DC1609",
+        "engine_marking_as_reported": "DC1609",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 15607.0,
+        "cylinders": 8.0,
+        "net_power_kw": 368.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "315/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SSANGYONG_ACTYON-TAS009",
+      "canonical_model_id_candidate": "SSANGYONG_ACTYON",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Actyon A200 Xdi",
+      "engine": "D20DT",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 104307,
+        "source_make": "SSANGYONG",
+        "source_commercial_name": "Actyon A200 Xdi",
+        "swiss_approval_number": "1XB527",
+        "approval_date": "2011-02-11",
+        "eu_approval_number": "e4*70/156-2001/116*0115",
+        "vehicle_category": "M1",
+        "type_as_reported": "CJ",
+        "variant_as_reported": "AEPL",
+        "version_as_reported": "AEB41     4WD autom.",
+        "vin_pattern_as_reported": "KPTC...KS.P......",
+        "engine_type_as_reported": "D20DT",
+        "engine_marking_as_reported": "664951",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1998.0,
+        "cylinders": 4.0,
+        "net_power_kw": 104.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a4"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "225/75R16",
+          "235/75R16",
+          "255/60R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SSANGYONG_KYRON-TAS009",
+      "canonical_model_id_candidate": "SSANGYONG_KYRON",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Kyron M200XDi FL",
+      "engine": "D20DT",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 103709,
+        "source_make": "SSANGYONG",
+        "source_commercial_name": "Kyron M200XDi FL",
+        "swiss_approval_number": "1XA823",
+        "approval_date": "2009-07-30",
+        "eu_approval_number": "e4*70/156-2001/116*0107",
+        "vehicle_category": "M1",
+        "type_as_reported": "DJ",
+        "variant_as_reported": "AEPL",
+        "version_as_reported": "AEC21  mech.Getriebe 4WD",
+        "vin_pattern_as_reported": "KPTS...KS........",
+        "engine_type_as_reported": "D20DT",
+        "engine_marking_as_reported": "664950",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1998.0,
+        "cylinders": 4.0,
+        "net_power_kw": 104.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "225/75R16",
+          "235/75R16",
+          "255/60R18"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SSANGYONG_MUSSO-TAS009",
+      "canonical_model_id_candidate": "SSANGYONG_MUSSO",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Musso Grand",
+      "engine": "672 980",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 195682,
+        "source_make": "SSANGYONG",
+        "source_commercial_name": "Musso Grand",
+        "swiss_approval_number": "3XA768",
+        "approval_date": "2024-04-12",
+        "eu_approval_number": "e9*2007/46-2018/1832*6620",
+        "vehicle_category": "N1",
+        "type_as_reported": "QK",
+        "variant_as_reported": "BETL",
+        "version_as_reported": "DEA21",
+        "vin_pattern_as_reported": "KPAX..EES.P......",
+        "engine_type_as_reported": "672 980",
+        "engine_marking_as_reported": "672 980",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2157.0,
+        "cylinders": 4.0,
+        "net_power_kw": 148.6,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a6"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "235/70R17",
+          "255/60R18",
+          "255/50R20"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SSANGYONG_TIVOLI-TAS009",
+      "canonical_model_id_candidate": "SSANGYONG_TIVOLI",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Tivoli 1.2",
+      "engine": "176 910",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 84870,
+        "source_make": "SSANGYONG",
+        "source_commercial_name": "Tivoli 1.2",
+        "swiss_approval_number": "1SE887",
+        "approval_date": "2023-10-16",
+        "eu_approval_number": "e9*2007/46-2018/858*6294",
+        "vehicle_category": "M1",
+        "type_as_reported": "XK",
+        "variant_as_reported": "AA2L",
+        "version_as_reported": "IAC44",
+        "vin_pattern_as_reported": "KPT20.1AS.P......",
+        "engine_type_as_reported": "176 910",
+        "engine_marking_as_reported": "176 910",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1197.0,
+        "cylinders": 3.0,
+        "net_power_kw": 94.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "205/60R16"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SSANGYONG_TORRES-TAS009",
+      "canonical_model_id_candidate": "SSANGYONG_TORRES",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "TORRES 1.5",
+      "engine": "175 950",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 210703,
+        "source_make": "SSANGYONG",
+        "source_commercial_name": "TORRES 1.5",
+        "swiss_approval_number": "AXA356",
+        "approval_date": "2024-02-06",
+        "eu_approval_number": "e8*2007/46-2020/1181*0360",
+        "vehicle_category": "M1",
+        "type_as_reported": "CW",
+        "variant_as_reported": "CY2L",
+        "version_as_reported": "JYB43",
+        "vin_pattern_as_reported": "KPTE..1YS.P......",
+        "engine_type_as_reported": "175 950",
+        "engine_marking_as_reported": "175 950",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1497.0,
+        "cylinders": 4.0,
+        "net_power_kw": 120.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a6"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "225/60R17",
+          "235/55R18",
+          "245/45R20"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SUBARU_WRX_STI-TAS009",
+      "canonical_model_id_candidate": "SUBARU_WRX_STI",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "WRX STI 2.5 AWD",
+      "engine": "EJ25",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 84080,
+        "source_make": "SUBARU",
+        "source_commercial_name": "WRX STI 2.5 AWD",
+        "swiss_approval_number": "1SC805",
+        "approval_date": "2017-06-16",
+        "eu_approval_number": "e1*2007/46-2015/166*1203",
+        "vehicle_category": "M1",
+        "type_as_reported": "V1",
+        "variant_as_reported": "VA",
+        "version_as_reported": "M?L",
+        "vin_pattern_as_reported": "JF1VAF.H..G......",
+        "engine_type_as_reported": "EJ25",
+        "engine_marking_as_reported": "EJ25",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 2457.0,
+        "cylinders": 4.0,
+        "net_power_kw": 221.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "225/40R18",
+          "245/40R18",
+          "245/35R19"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SUZUKI_BALENO-TAS009",
+      "canonical_model_id_candidate": "SUZUKI_BALENO",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Baleno Wagon 1.6",
+      "engine": "G16B",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 84231,
+        "source_make": "SUZUKI",
+        "source_commercial_name": "Baleno Wagon 1.6",
+        "swiss_approval_number": "1SD582",
+        "approval_date": "2000-08-11",
+        "eu_approval_number": "e6*70/156-98/14*0024",
+        "vehicle_category": "M1",
+        "type_as_reported": "EG",
+        "variant_as_reported": "C2",
+        "version_as_reported": "1, C2/2     (C31W)",
+        "vin_pattern_as_reported": "JSAEGC31W........",
+        "engine_type_as_reported": "G16B",
+        "engine_marking_as_reported": "G16B",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1590.0,
+        "cylinders": 4.0,
+        "net_power_kw": 70.5,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5",
+          "a4"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "175/70R13",
+          "185/60R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-SUZUKI_S_CROSS-TAS009",
+      "canonical_model_id_candidate": "SUZUKI_S_CROSS",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "S-CROSS 1.4T",
+      "engine": "K14D",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 211783,
+        "source_make": "SUZUKI",
+        "source_commercial_name": "S-CROSS 1.4T",
+        "swiss_approval_number": "AXB548",
+        "approval_date": "2026-06-26",
+        "eu_approval_number": "e4*2007/46-1171/2014*0779",
+        "vehicle_category": "M1",
+        "type_as_reported": "JY",
+        "variant_as_reported": "BD2S",
+        "version_as_reported": "AT     4WD / Hybrid",
+        "vin_pattern_as_reported": "TSMYBD2S........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "K14D",
+        "engine_marking_as_reported": "K14D",
+        "fuel_code_as_reported": "C",
+        "displacement_cc": 1373.0,
+        "cylinders": 4.0,
+        "net_power_kw": 81.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a6"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "215/55R17"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-TATA_INDICA-TAS009",
+      "canonical_model_id_candidate": "TATA_INDICA",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Indica Vista",
+      "engine": "750E4000",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 90110,
+        "source_make": "TATA",
+        "source_commercial_name": "Indica Vista",
+        "swiss_approval_number": "1TD211",
+        "approval_date": "2012-09-19",
+        "eu_approval_number": "e11*2007/46-371/2010*0052",
+        "vehicle_category": "M1",
+        "type_as_reported": "61",
+        "variant_as_reported": "AF01",
+        "version_as_reported": "L04-E",
+        "vin_pattern_as_reported": "MAT61............",
+        "engine_type_as_reported": "750E4000",
+        "engine_marking_as_reported": "750E4000",
+        "fuel_code_as_reported": "B",
+        "displacement_cc": 1368.0,
+        "cylinders": 4.0,
+        "net_power_kw": 55.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "175/65R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-TATA_INDIGO-TAS009",
+      "canonical_model_id_candidate": "TATA_INDIGO",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Indigo",
+      "engine": "475SI48",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 90107,
+        "source_make": "TATA",
+        "source_commercial_name": "Indigo",
+        "swiss_approval_number": "1TD208",
+        "approval_date": "2010-04-06",
+        "eu_approval_number": "e11*2007/46-79/2009*0050",
+        "vehicle_category": "M1",
+        "type_as_reported": "MAT6 G",
+        "variant_as_reported": "AC0GPL",
+        "version_as_reported": "L01",
+        "vin_pattern_as_reported": "MAT6.............",
+        "engine_type_as_reported": "475SI48",
+        "engine_marking_as_reported": "475SI48",
+        "fuel_code_as_reported": "Z",
+        "displacement_cc": 1405.0,
+        "cylinders": 4.0,
+        "net_power_kw": 62.5,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "V",
+        "tyre_size_candidates_from_approval": [
+          "175/65R14"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-TATA_SAFARI-TAS009",
+      "canonical_model_id_candidate": "TATA_SAFARI",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Safari 2.0TD 4WD",
+      "engine": "483DLTC55",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 90101,
+        "source_make": "TATA",
+        "source_commercial_name": "Safari 2.0TD 4WD",
+        "swiss_approval_number": "1TD202",
+        "approval_date": "2001-10-03",
+        "eu_approval_number": "e11*70/156-98/14*0114",
+        "vehicle_category": "M1",
+        "type_as_reported": "SAF-DOC-I",
+        "variant_as_reported": "II",
+        "version_as_reported": "B",
+        "vin_pattern_as_reported": "MAT414...........",
+        "engine_type_as_reported": "483DLTC55",
+        "engine_marking_as_reported": "483DLTC55",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1948.0,
+        "cylinders": 4.0,
+        "net_power_kw": 64.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m5"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "235/75R15"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-VOLKSWAGEN_AMAROK-TAS009",
+      "canonical_model_id_candidate": "VOLKSWAGEN_AMAROK",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "Amarok 3.0 TDI 4M",
+      "engine": "DDXB",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 189995,
+        "source_make": "VW",
+        "source_commercial_name": "Amarok 3.0 TDI 4M",
+        "swiss_approval_number": "3VF498",
+        "approval_date": "2019-11-06",
+        "eu_approval_number": "e1*2007/46-2015/166*0356",
+        "vehicle_category": "N1",
+        "type_as_reported": "2H",
+        "variant_as_reported": "DCDDXBX1U",
+        "version_as_reported": "*",
+        "vin_pattern_as_reported": "WV....2H.........",
+        "engine_type_as_reported": "DDXB",
+        "engine_marking_as_reported": "DDX",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 2967.0,
+        "cylinders": 6.0,
+        "net_power_kw": 150.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "a8"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [
+          "245/65R17",
+          "255/60R18",
+          "255/55R19",
+          "255/50R20"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-VOLKSWAGEN_TRANSPORTER-TAS009",
+      "canonical_model_id_candidate": "VOLKSWAGEN_TRANSPORTER",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "T5 Transporter 4M",
+      "engine": "CAAC",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 195189,
+        "source_make": "VW",
+        "source_commercial_name": "T5 Transporter 4M",
+        "swiss_approval_number": "3XA270",
+        "approval_date": "2015-06-03",
+        "eu_approval_number": "e1*2007/46-385/2009*0130",
+        "vehicle_category": "N1",
+        "type_as_reported": "7J0",
+        "variant_as_reported": "Normaldach  Motor: CAAC",
+        "version_as_reported": "103kW",
+        "vin_pattern_as_reported": "WV....7H.........",
+        "engine_type_as_reported": "CAAC",
+        "engine_marking_as_reported": "CAA",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1968.0,
+        "cylinders": 4.0,
+        "net_power_kw": 103.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m6"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-VOLKSWAGEN_TRANSPORTER_T6-TAS009",
+      "canonical_model_id_candidate": "VOLKSWAGEN_TRANSPORTER_T6",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "T6 Transporter 4M",
+      "engine": "DNAA",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 195726,
+        "source_make": "VW",
+        "source_commercial_name": "T6 Transporter 4M",
+        "swiss_approval_number": "3XA813",
+        "approval_date": "2025-05-28",
+        "eu_approval_number": "e1*2007/46-2019/543*0130",
+        "vehicle_category": "N1",
+        "type_as_reported": "7J0",
+        "variant_as_reported": "GDNAA320X1",
+        "version_as_reported": "*    Normaldach",
+        "vin_pattern_as_reported": "WV....7H.........",
+        "engine_type_as_reported": "DNAA",
+        "engine_marking_as_reported": "DNA",
+        "fuel_code_as_reported": "D",
+        "displacement_cc": 1968.0,
+        "cylinders": 4.0,
+        "net_power_kw": 110.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m7a"
+        ],
+        "drive_code_as_reported": "A",
+        "tyre_size_candidates_from_approval": [],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVO_TRUCKS_FE-TAS009",
+      "canonical_model_id_candidate": "VOLVO_TRUCKS_FE",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "FE Electric 4x2R",
+      "engine": "MDS2043A-200",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 195019,
+        "source_make": "VOLVO",
+        "source_commercial_name": "FE Electric 4x2R",
+        "swiss_approval_number": "3VN449",
+        "approval_date": "2026-11-25",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "FEB3C",
+        "variant_as_reported": " UEx??F",
+        "version_as_reported": "NAxxEBx????xxU?xU??",
+        "vin_pattern_as_reported": "YV2VB40A........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "MDS2043A-200",
+        "engine_marking_as_reported": "MDS2043A",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 400.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m2a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "295/80R22.5",
+          "315/70R22.5",
+          "315/80R22.5",
+          "355/50R22.5",
+          "385/55R22.5",
+          "385/65R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVO_TRUCKS_FL-TAS009",
+      "canonical_model_id_candidate": "VOLVO_TRUCKS_FL",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "FL Electric 4x2R",
+      "engine": "MDS2043A-200",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 195020,
+        "source_make": "VOLVO",
+        "source_commercial_name": "FL Electric 4x2R",
+        "swiss_approval_number": "3VN450",
+        "approval_date": "2026-11-25",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "FLB3C",
+        "variant_as_reported": " UExA2F",
+        "version_as_reported": "NAxxEAx????xxU?xU??",
+        "vin_pattern_as_reported": "YV2TB40A........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "MDS2043A-200",
+        "engine_marking_as_reported": "MDS2043A",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 200.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m2a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "265/70R19.5",
+          "285/70R19.5",
+          "295/60R22.5",
+          "315/60R22.5",
+          "305/70R22.5",
+          "295/80R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVO_TRUCKS_FM-TAS009",
+      "canonical_model_id_candidate": "VOLVO_TRUCKS_FM",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "FM Electric 8x2R",
+      "engine": "MDS2043A-200",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 195017,
+        "source_make": "VOLVO",
+        "source_commercial_name": "FM Electric 8x2R",
+        "swiss_approval_number": "3VN447",
+        "approval_date": "2026-10-12",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "VTV3R",
+        "variant_as_reported": " UEFMA?",
+        "version_as_reported": "N5XXEE0??????3??????",
+        "vin_pattern_as_reported": "YV2XB40F........., NA, NA, NA, NA, NA, NA",
+        "engine_type_as_reported": "MDS2043A-200",
+        "engine_marking_as_reported": "MDS2043A-200",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 600.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "355/50R22.5",
+          "385/55R22.5",
+          "385/65R22.5",
+          "295/60R22.5",
+          "315/60R22.5",
+          "275/70R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    },
+    {
+      "profile_key": "CH-VOLVO_TRUCKS_FMX-TAS009",
+      "canonical_model_id_candidate": "VOLVO_TRUCKS_FMX",
+      "market": "CH",
+      "document_scope": "Specific Swiss type approval; not individual vehicle VIN or universal market fitment",
+      "model": "FMX Electric 8x4R",
+      "engine": "MDS2043A-200",
+      "source_ids": [
+        "fedro-tas-2026-12"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "source_sheet": "Daten",
+        "source_row_1_based": 194920,
+        "source_make": "VOLVO",
+        "source_commercial_name": "FMX Electric 8x4R",
+        "swiss_approval_number": "3VN349",
+        "approval_date": "2023-05-03",
+        "eu_approval_number": null,
+        "vehicle_category": "N3",
+        "type_as_reported": "FM84??",
+        "variant_as_reported": "Mot: 3x MDS2043A-200",
+        "version_as_reported": null,
+        "vin_pattern_as_reported": "YV2XB40G.........",
+        "engine_type_as_reported": "MDS2043A-200",
+        "engine_marking_as_reported": "MDS2043A-200",
+        "fuel_code_as_reported": "E",
+        "displacement_cc": null,
+        "cylinders": null,
+        "net_power_kw": 600.0,
+        "continuous_power_kw": null,
+        "transmission_codes_as_reported": [
+          "m?a"
+        ],
+        "drive_code_as_reported": "H",
+        "tyre_size_candidates_from_approval": [
+          "355/50R22.5",
+          "385/55R22.5",
+          "385/65R22.5",
+          "295/60R22.5",
+          "315/60R22.5",
+          "275/70R22.5"
+        ],
+        "notes": "Raw Swiss approval patterns, not universal VIN decode rules. Tyre sizes are candidates only; full load/speed, wheel, axle & option conditions not reconstructed. Approval date is not model year or build date."
+      }
+    }
+  ],
+  "fitments": [],
+  "images": []
+}
