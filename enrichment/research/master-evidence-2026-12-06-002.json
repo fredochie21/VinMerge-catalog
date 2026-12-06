@@ -1,0 +1,644 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-002",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Review-only public-source factual research; no VIN serials, production approvals or new master",
+  "production_eligible": false,
+  "notes": "Only specific documented configurations or model aliases. Source citations are not commercial catalog redistribution rights. Validate in existing contracts before production.",
+  "sources": {
+    "toyotaCorolla": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/en/newsroom/toyota/23043546.html",
+      "locator": "2012-05 launch, Japanese Axio and Fielder model and specification tables"
+    },
+    "toyotaAqua": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/en/detail/159747",
+      "locator": "2011-12 launch, key hybrid system specifications"
+    },
+    "toyotaPremioAllion": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/en/newsroom/toyota/22792726.html",
+      "locator": "2007-06 launch, Premio and Allion grade, engine, transmission and powertrain tables"
+    },
+    "toyotaSienta": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/jp/newsroom/toyota/21805713.html",
+      "locator": "2015-07 launch, hybrid system and gasoline grade specifications"
+    },
+    "toyotaVitz": {
+      "publisher": "Toyota",
+      "url": "https://global.toyota/en/newsroom/toyota/24129866.html",
+      "locator": "2017-01 Vitz hybrid launch, FWD hybrid powertrain"
+    },
+    "bmwX1": {
+      "publisher": "BMW",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0076950EN/driving-pleasure-and-efficiency-all-in-one-in-the-ideal-combination%3A-the-bmw-model-range-in-spring-2010?language=en",
+      "locator": "Spring 2010 model range, X1 sDrive18i petrol engine"
+    },
+    "bmwX1Asia": {
+      "publisher": "BMW",
+      "url": "https://www.press.bmwgroup.com/asia/article/attachment/T0118841EN/173126#page=7",
+      "locator": "Annex C, BMW X1 sDrive18i specifications"
+    },
+    "bmwX5": {
+      "publisher": "BMW",
+      "url": "https://www.press.bmwgroup.com/japan/article/attachment/T0013920JA/30633#page=1",
+      "locator": "June 2007 Japan E70 X5 4.8i column"
+    },
+    "mazdaAlias": {
+      "publisher": "Mazda",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2014/201407/140717a.html",
+      "locator": "2014-07 Mazda2 production launch, regional names of Mazda2, Mazda3 and Mazda6"
+    },
+    "mazdaDemio": {
+      "publisher": "Mazda",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2014/201406/140610a.html",
+      "locator": "2014-06 next Mazda2 SKYACTIV-D 1.5 announcement"
+    },
+    "landRover": {
+      "publisher": "Land Rover",
+      "url": "https://media.landrover.com/en-us/news/2015/04/land-rover-debuts-new-models-2015-new-york-international-auto-show",
+      "locator": "2016 US Range Rover and Range Rover Sport HSE Td6 powertrain"
+    },
+    "ngkCorolla": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/list.pdf#page=12",
+      "locator": "Axio NZE161/164 and Fielder NZE161G/164G ignition coil rows"
+    },
+    "ngkAllion": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/list.pdf",
+      "locator": "Allion NZT260 ignition coil row (document text line 959)"
+    },
+    "ngkPremio": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/list.pdf#page=14",
+      "locator": "Premio NZT260 1NZ-FE ignition coil row"
+    },
+    "ntkAqua": {
+      "publisher": "NTK",
+      "url": "https://ngk-sparkplugs.jp/ntk/knock_sensor/list.pdf#page=5",
+      "locator": "Aqua NHP10 1NZ-FXE application"
+    },
+    "ntkSienta": {
+      "publisher": "NTK",
+      "url": "https://ngk-sparkplugs.jp/ntk/knock_sensor/list.pdf#page=8",
+      "locator": "Sienta NHP170G 1NZ-FXE application"
+    },
+    "ngkVitz": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/search/vehicle_type/result?car=%E3%83%B4%E3%82%A3%E3%83%83%E3%83%84&cc=&maker=%E3%83%88%E3%83%A8%E3%82%BF&product=2&type=1",
+      "locator": "Vitz NHP130 hybrid ignition coil row"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "JP-TOYOTA_COROLLA_AXIO-001",
+      "canonical_model_id_candidate": "TOYOTA_COROLLA_AXIO",
+      "market": "JP",
+      "document_scope": "2012-05 launch; NZE161/164 application from supplier",
+      "model": "Toyota Corolla Axio",
+      "engine": "1NZ-FE",
+      "source_ids": [
+        "toyotaCorolla",
+        "ngkCorolla"
+      ],
+      "claims": {
+        "body": "sedan",
+        "frame_codes": [
+          "NZE161",
+          "NZE164"
+        ],
+        "notes": "Engine/frame mapping supported by NGK; do not collapse Fielder wagon or later engine types."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_COROLLA_FIELDER-001",
+      "canonical_model_id_candidate": "TOYOTA_COROLLA_FIELDER",
+      "market": "JP",
+      "document_scope": "2012-05 launch; NZE161G/164G application from supplier",
+      "model": "Toyota Corolla Fielder",
+      "engine": "1NZ-FE",
+      "source_ids": [
+        "toyotaCorolla",
+        "ngkCorolla"
+      ],
+      "claims": {
+        "body": "wagon",
+        "frame_codes": [
+          "NZE161G",
+          "NZE164G"
+        ]
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_AQUA-001",
+      "canonical_model_id_candidate": "TOYOTA_AQUA",
+      "market": "JP",
+      "document_scope": "2011-12 launch; NHP10 application from supplier",
+      "model": "Toyota Aqua",
+      "engine": "1NZ-FXE",
+      "source_ids": [
+        "toyotaAqua",
+        "ntkAqua"
+      ],
+      "claims": {
+        "displacement_cc": 1496,
+        "fuel": "petrol hybrid",
+        "battery_type": "NiMH",
+        "frame_codes": [
+          "NHP10"
+        ]
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_PREMIO-001",
+      "canonical_model_id_candidate": "TOYOTA_PREMIO",
+      "market": "JP",
+      "document_scope": "2007-06 launch; NZT260 application from supplier",
+      "model": "Toyota Premio",
+      "engine": "1NZ-FE",
+      "source_ids": [
+        "toyotaPremioAllion",
+        "ngkPremio"
+      ],
+      "claims": {
+        "grade": "1.5F",
+        "drivetrain": "FWD",
+        "transmission": "Super CVT-i",
+        "frame_codes": [
+          "NZT260"
+        ]
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_ALLION-001",
+      "canonical_model_id_candidate": "TOYOTA_ALLION",
+      "market": "JP",
+      "document_scope": "2007-06 launch; NZT260 application from supplier",
+      "model": "Toyota Allion",
+      "engine": "1NZ-FE",
+      "source_ids": [
+        "toyotaPremioAllion",
+        "ngkAllion"
+      ],
+      "claims": {
+        "grade": "A15",
+        "drivetrain": "FWD",
+        "transmission": "Super CVT-i",
+        "frame_codes": [
+          "NZT260"
+        ],
+        "notes": "Not a blanket interchange claim with Premio."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_SIENTA-001",
+      "canonical_model_id_candidate": "TOYOTA_SIENTA",
+      "market": "JP",
+      "document_scope": "2015-07 launch; NHP170G supplier application",
+      "model": "Toyota Sienta",
+      "engine": "1NZ-FXE",
+      "source_ids": [
+        "toyotaSienta",
+        "ntkSienta"
+      ],
+      "claims": {
+        "frame_codes": [
+          "NHP170G"
+        ],
+        "fuel": "petrol hybrid",
+        "displacement_cc": 1496,
+        "battery_type": "NiMH"
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-TOYOTA_VITZ_YARIS-001",
+      "canonical_model_id_candidate": "TOYOTA_VITZ_YARIS",
+      "market": "JP",
+      "document_scope": "2017-01 hybrid launch; NHP130 supplier application",
+      "model": "Toyota Vitz",
+      "engine": "1NZ-FXE",
+      "source_ids": [
+        "toyotaVitz",
+        "ngkVitz"
+      ],
+      "claims": {
+        "frame_codes": [
+          "NHP130"
+        ],
+        "fuel": "petrol hybrid",
+        "drivetrain": "FWD",
+        "notes": "Japanese Vitz hybrid only; do not generalize to Yaris variants."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "GLOBAL-BMW_X1-001",
+      "canonical_model_id_candidate": "BMW_X1",
+      "market": "GLOBAL",
+      "document_scope": "spring 2010 sDrive18i; Asian brochure corroborates displacement",
+      "model": "BMW X1 sDrive18i",
+      "engine": null,
+      "source_ids": [
+        "bmwX1",
+        "bmwX1Asia"
+      ],
+      "claims": {
+        "fuel": "petrol",
+        "displacement_cc": 1995,
+        "power_kw": 110,
+        "notes": "Exact engine code and gearbox require market-specific vehicle evidence."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-BMW_X5-001",
+      "canonical_model_id_candidate": "BMW_X5",
+      "market": "JP",
+      "document_scope": "2007-06 E70 Japan specification",
+      "model": "BMW X5 4.8i",
+      "engine": "N62B48B",
+      "source_ids": [
+        "bmwX5"
+      ],
+      "claims": {
+        "generation": "E70",
+        "type_code": "ABA-FE48",
+        "displacement_cc": 4798,
+        "fuel": "petrol",
+        "transmission": "6-speed automatic",
+        "notes": "Engine designation and type code apply to Japan document; no exact VIN assertion."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MAZDA_DEMIO_MAZDA2-001",
+      "canonical_model_id_candidate": "MAZDA_DEMIO_MAZDA2",
+      "market": "JP",
+      "document_scope": "2014 model launch family",
+      "model": "Mazda Demio",
+      "engine": null,
+      "source_ids": [
+        "mazdaAlias",
+        "mazdaDemio"
+      ],
+      "claims": {
+        "alias": "Mazda2",
+        "fuel": "diesel",
+        "engine_family": "SKYACTIV-D 1.5",
+        "notes": "Diesel configuration only; exact type code not yet verified."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MAZDA_AXELA_MAZDA3-001",
+      "canonical_model_id_candidate": "MAZDA_AXELA_MAZDA3",
+      "market": "JP",
+      "document_scope": "2014 manufacturer regional naming reference",
+      "model": "Mazda Axela",
+      "engine": null,
+      "source_ids": [
+        "mazdaAlias"
+      ],
+      "claims": {
+        "alias": "Mazda3",
+        "scope_level": "MODEL_ALIAS_ONLY"
+      },
+      "scope_level": "MODEL_ALIAS_ONLY",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "JP-MAZDA_ATENZA_MAZDA6-001",
+      "canonical_model_id_candidate": "MAZDA_ATENZA_MAZDA6",
+      "market": "JP",
+      "document_scope": "2014 manufacturer regional naming reference",
+      "model": "Mazda Atenza",
+      "engine": null,
+      "source_ids": [
+        "mazdaAlias"
+      ],
+      "claims": {
+        "alias": "Mazda6",
+        "scope_level": "MODEL_ALIAS_ONLY"
+      },
+      "scope_level": "MODEL_ALIAS_ONLY",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "US-LAND_ROVER_RANGE_ROVER-001",
+      "canonical_model_id_candidate": "LAND_ROVER_RANGE_ROVER",
+      "market": "US",
+      "document_scope": "2016 US HSE Td6",
+      "model": "Range Rover HSE Td6",
+      "engine": null,
+      "source_ids": [
+        "landRover"
+      ],
+      "claims": {
+        "engine_family": "3.0L turbocharged V6",
+        "fuel": "diesel",
+        "power_hp": 254,
+        "notes": "US market only; exact engine code not established."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "US-LAND_ROVER_RANGE_ROVER_SPORT-001",
+      "canonical_model_id_candidate": "LAND_ROVER_RANGE_ROVER_SPORT",
+      "market": "US",
+      "document_scope": "2016 US HSE Td6",
+      "model": "Range Rover Sport HSE Td6",
+      "engine": null,
+      "source_ids": [
+        "landRover"
+      ],
+      "claims": {
+        "engine_family": "3.0L turbocharged V6",
+        "fuel": "diesel",
+        "power_hp": 254,
+        "notes": "US market only; no shared-part inference."
+      },
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [
+    {
+      "model_id": "TOYOTA_COROLLA_AXIO",
+      "frame_codes": [
+        "NZE161",
+        "NZE164"
+      ],
+      "engine": "1NZ-FE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5166",
+      "oe_reference": "90919-02260",
+      "from_month": "2012-05",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "ngkCorolla",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Source lists a start date and no end date; check current application and production constraints before release."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA_FIELDER",
+      "frame_codes": [
+        "NZE161G",
+        "NZE164G"
+      ],
+      "engine": "1NZ-FE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5166",
+      "oe_reference": "90919-02260",
+      "from_month": "2012-05",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "ngkCorolla",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Source lists a start date and no end date; check current application and production constraints before release."
+    },
+    {
+      "model_id": "TOYOTA_PREMIO",
+      "frame_codes": [
+        "NZT260"
+      ],
+      "engine": "1NZ-FE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5166",
+      "oe_reference": "90919-02260",
+      "from_month": "2007-06",
+      "to_month": "2014-08",
+      "quantity": 4,
+      "source_id": "ngkPremio",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Application only within listed period; confirm VIN/configuration and current part supersession before release."
+    },
+    {
+      "model_id": "TOYOTA_ALLION",
+      "frame_codes": [
+        "NZT260"
+      ],
+      "engine": "1NZ-FE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5166",
+      "oe_reference": "90919-02260",
+      "from_month": "2007-06",
+      "to_month": null,
+      "quantity": 4,
+      "source_id": "ngkAllion",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Source lists a start date and no end date; check current application and production constraints before release."
+    },
+    {
+      "model_id": "TOYOTA_AQUA",
+      "frame_codes": [
+        "NHP10"
+      ],
+      "engine": "1NZ-FXE",
+      "category": "Knock sensor",
+      "brand": "NTK",
+      "manufacturer_part_number": "KNE58",
+      "oe_reference": "89615-20090",
+      "from_month": "2011-12",
+      "to_month": null,
+      "quantity": 1,
+      "source_id": "ntkAqua",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Source lists a start date and no end date; check current application and production constraints before release."
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "frame_codes": [
+        "NHP170G"
+      ],
+      "engine": "1NZ-FXE",
+      "category": "Knock sensor",
+      "brand": "NTK",
+      "manufacturer_part_number": "KNE58",
+      "oe_reference": "89615-20090",
+      "from_month": "2015-07",
+      "to_month": null,
+      "quantity": 1,
+      "source_id": "ntkSienta",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Source lists a start date and no end date; check current application and production constraints before release."
+    },
+    {
+      "model_id": "TOYOTA_VITZ_YARIS",
+      "frame_codes": [
+        "NHP130"
+      ],
+      "engine": "1NZ-FXE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5586",
+      "oe_reference": "90919-02265",
+      "from_month": "2017-01",
+      "to_month": "2020-03",
+      "quantity": 4,
+      "source_id": "ngkVitz",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Application only within listed period; confirm VIN/configuration and current part supersession before release."
+    }
+  ],
+  "images": [
+    {
+      "model_id": "TOYOTA_AQUA",
+      "scope": "Aqua G's NHP10 only",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_AQUA_G's_(NHP10)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_COROLLA_AXIO",
+      "scope": "Axio 1.5G DBA-NZE161 pre-facelift",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Axio_1.5_G_in_Mellow_Silver_Metallic,_front_right.jpg",
+      "creator": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_COROLLA_FIELDER",
+      "scope": "NZE161G 1.5G AeroTourer",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Fielder_(NZE161G)_1.5G_AeroTourer.JPG",
+      "creator": "DY5W-sport",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PREMIO",
+      "scope": "DBA-NZT260 1.5F EX Package (photo dated 2016; not the 2007-2014 fitment application period)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_PREMIO_1.5F_EX_Package_(DBA-NZT260-AEXEK)_front.jpg",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "scope": "NHP170G Hybrid G 2015",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_SIENTA_HYBRID_G_(DAA-NHP170GMRXQ)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": "PENDING_REVIEW",
+      "source_license_status": "DOCUMENTED",
+      "asset_ingested": false,
+      "image_hash": null,
+      "production_eligible": false
+    }
+  ]
+}
