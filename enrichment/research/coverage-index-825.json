@@ -196,6 +196,14 @@
     {
       "id": "MASTER-EVIDENCE-2026-12-06-046",
       "path": "enrichment/research/master-evidence-2026-12-06-046.json"
+    },
+    {
+      "id": "MASTER-EVIDENCE-2026-12-06-047",
+      "path": "enrichment/research/master-evidence-2026-12-06-047.json"
+    },
+    {
+      "id": "MASTER-EVIDENCE-2026-12-06-048",
+      "path": "enrichment/research/master-evidence-2026-12-06-048.json"
     }
   ],
   "method": "Exact one-to-one ID reconciliation between prior phase1 and phase2 records. Prior discovery matches are not verified. Evidence references actual review-only batches. Priority 1 is a rollout-oriented research assumption based on prior DDS focus; not measured fleet demand. Priority 2 includes all remaining makes; no exclusion.",
@@ -214,15 +222,15 @@
     "models_with_any_new_evidence": 825,
     "models_with_fitment_evidence": 825,
     "fitment_evidence_records": 987,
-    "models_with_image_candidates": 449,
-    "image_candidates": 449,
+    "models_with_image_candidates": 477,
+    "image_candidates": 477,
     "release_approved_models": 0,
     "priority_counts": {
       "1": 319,
       "2": 506
     },
-    "models_with_maintenance_evidence": 462,
-    "maintenance_evidence_records": 517
+    "models_with_maintenance_evidence": 475,
+    "maintenance_evidence_records": 530
   },
   "records": [
     {
@@ -3982,18 +3990,23 @@
           "key": "KE-ISUZU_MU_X-OEM006",
           "batch": "MASTER-EVIDENCE-2026-12-06-006",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-ISUZU_MU_X-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "ISUZU_N_SERIES",
@@ -4012,15 +4025,20 @@
           "key": "GAP-ISUZU_N_SERIES-044",
           "batch": "MASTER-EVIDENCE-2026-12-06-044",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-ISUZU_N_SERIES-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
       "documented_configuration_count": 2,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 0
@@ -4039,6 +4057,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-ISUZU_N_SERIES_ELF-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "JP-ISUZU_N_SERIES_ELF-OEM019",
           "batch": "MASTER-EVIDENCE-2026-12-06-019",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -4047,10 +4070,10 @@
       "documented_configuration_count": 2,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 0
@@ -4099,6 +4122,11 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "IMAGE-TITLE-ISUZU_NMR-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "KE-ISUZU_NMR-OEM006",
           "batch": "MASTER-EVIDENCE-2026-12-06-006",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -4112,10 +4140,10 @@
       "documented_configuration_count": 2,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 0
@@ -4129,6 +4157,11 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "IMAGE-TITLE-ISUZU_NPR-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MEA-ISUZU_NPR-FILTER007",
           "batch": "MASTER-EVIDENCE-2026-12-06-007",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -4137,10 +4170,10 @@
       "documented_configuration_count": 1,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 0
@@ -4804,6 +4837,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-KIA_SPORTAGE-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "US-KIA_SPORTAGE-REG005",
           "batch": "MASTER-EVIDENCE-2026-12-06-005",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -4812,10 +4850,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -4874,6 +4912,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-LAND_ROVER_DEFENDER-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-LAND_ROVER_DEFENDER-029",
           "batch": "MASTER-EVIDENCE-2026-12-06-029",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -4887,10 +4930,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -4979,6 +5022,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-LAND_ROVER_FREELANDER-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-LAND_ROVER_FREELANDER-029",
           "batch": "MASTER-EVIDENCE-2026-12-06-029",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -4992,10 +5040,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -5049,6 +5097,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-LAND_ROVER_RANGE_ROVER_EVOQUE-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "JP-LAND_ROVER_RANGE_ROVER_EVOQUE-REG005",
           "batch": "MASTER-EVIDENCE-2026-12-06-005",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -5062,10 +5115,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -5084,6 +5137,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-LAND_ROVER_RANGE_ROVER_SPORT-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-LAND_ROVER_RANGE_ROVER_SPORT-029",
           "batch": "MASTER-EVIDENCE-2026-12-06-029",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -5097,10 +5155,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -5124,6 +5182,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-LAND_ROVER_RANGE_ROVER_VELAR-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-LAND_ROVER_RANGE_ROVER_VELAR-029",
           "batch": "MASTER-EVIDENCE-2026-12-06-029",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -5132,10 +5195,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -5229,6 +5292,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-LEXUS_GS-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "JP-LEXUS_GS-REG005",
           "batch": "MASTER-EVIDENCE-2026-12-06-005",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -5242,10 +5310,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 2,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -13757,18 +13825,23 @@
           "key": "PE-CHERY_ARRIZO_3-OEM020",
           "batch": "MASTER-EVIDENCE-2026-12-06-020",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-CHERY_ARRIZO_3-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "CHERY_ARRIZO_5",
@@ -15004,6 +15077,11 @@
       "prior_discovery_source_count": 0,
       "evidence_profiles": [
         {
+          "key": "IMAGE-TITLE-CITROEN_C5_AIRCROSS-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "JP-CITROEN_C5_AIRCROSS-REG005",
           "batch": "MASTER-EVIDENCE-2026-12-06-005",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -15017,10 +15095,10 @@
       "documented_configuration_count": 2,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 0
@@ -15104,6 +15182,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-DACIA_DUSTER-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-CABIN-DACIA_DUSTER-035",
           "batch": "MASTER-EVIDENCE-2026-12-06-035",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -15112,10 +15195,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -15219,6 +15302,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-DACIA_SANDERO-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-CABIN-DACIA_SANDERO-035",
           "batch": "MASTER-EVIDENCE-2026-12-06-035",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -15227,10 +15315,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -15437,15 +15525,20 @@
           "key": "FEDRO-TYRE-DAEWOO_MATIZ-027",
           "batch": "MASTER-EVIDENCE-2026-12-06-027",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-DAEWOO_MATIZ-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -15867,18 +15960,23 @@
           "key": "GAP-DFSK_GLORY_580-045",
           "batch": "MASTER-EVIDENCE-2026-12-06-045",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-DFSK_GLORY_580-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 0,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "DODGE_CALIBER",
@@ -16939,6 +17037,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-FIAT_TIPO-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-FIAT_TIPO-029",
           "batch": "MASTER-EVIDENCE-2026-12-06-029",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -16947,10 +17050,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -17099,6 +17202,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-FORCE_MOTORS_TRAX-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "IN-FORCE_MOTORS_TRAX-OEM016",
           "batch": "MASTER-EVIDENCE-2026-12-06-016",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -17107,10 +17215,10 @@
       "documented_configuration_count": 2,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 0
@@ -17199,6 +17307,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-FORD_ECOSPORT-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "US-FORD_ECOSPORT-REG005",
           "batch": "MASTER-EVIDENCE-2026-12-06-005",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -17207,10 +17320,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -17374,6 +17487,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-FORD_F_150-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "US-FORD_F_150-REG005",
           "batch": "MASTER-EVIDENCE-2026-12-06-005",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -17382,10 +17500,10 @@
       "documented_configuration_count": 2,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 0
@@ -17484,6 +17602,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-FORD_FUSION-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-NA-FORD_FUSION-039",
           "batch": "MASTER-EVIDENCE-2026-12-06-039",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -17497,10 +17620,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -17527,15 +17650,20 @@
           "key": "GUD-FORD_KUGA-026",
           "batch": "MASTER-EVIDENCE-2026-12-06-026",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-FORD_KUGA-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -17802,18 +17930,23 @@
           "key": "MANN-CHINA-FOTON_AUMAN-038",
           "batch": "MASTER-EVIDENCE-2026-12-06-038",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-FOTON_AUMAN-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "FOTON_AUMARK",
@@ -18382,18 +18515,23 @@
           "key": "SUPPLIER-GEELY_EMGRAND-011",
           "batch": "MASTER-EVIDENCE-2026-12-06-011",
           "scope": "MODEL_ALIAS_ONLY"
+        },
+        {
+          "key": "TYRE-RECLASS-GEELY_EMGRAND-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 1,
+      "documented_configuration_count": 2,
       "alias_only_count": 1,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "GEELY_GEOMETRY_C",
@@ -19707,15 +19845,20 @@
           "key": "GUD-INFINITI_FX-026",
           "batch": "MASTER-EVIDENCE-2026-12-06-026",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-INFINITI_FX-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
         }
       ],
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -19779,6 +19922,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-INFINITI_M-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-INFINITI_M-029",
           "batch": "MASTER-EVIDENCE-2026-12-06-029",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -19787,10 +19935,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -19814,6 +19962,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-INFINITI_Q50-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "US-INFINITI_Q50-REG005",
           "batch": "MASTER-EVIDENCE-2026-12-06-005",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -19822,10 +19975,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -20004,6 +20157,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-INFINITI_QX70-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "US-INFINITI_QX70-REG005",
           "batch": "MASTER-EVIDENCE-2026-12-06-005",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -20012,10 +20170,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -20184,6 +20342,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-IVECO_STRALIS-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-TRUCK-IVECO_STRALIS-032",
           "batch": "MASTER-EVIDENCE-2026-12-06-032",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -20192,10 +20355,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -20219,6 +20382,11 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-IVECO_TRAKKER-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "MANN-TRUCK-IVECO_TRAKKER-032",
           "batch": "MASTER-EVIDENCE-2026-12-06-032",
           "scope": "DOCUMENTED_CONFIGURATION"
@@ -20227,10 +20395,10 @@
       "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
       "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
       "maintenance_evidence_count": 1
@@ -20319,21 +20487,31 @@
           "scope": "DOCUMENTED_CONFIGURATION"
         },
         {
+          "key": "IMAGE-TITLE-JAC_T6-047",
+          "batch": "MASTER-EVIDENCE-2026-12-06-047",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
           "key": "POWERHMD-JAC_T6-037",
           "batch": "MASTER-EVIDENCE-2026-12-06-037",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-JAC_T6-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
-      "image_candidate_count": 0,
+      "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
-      "imagery_status": "RESEARCH_REQUIRED",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "JAC_T8",
@@ -22337,18 +22515,23 @@
           "key": "IN-MARUTI_SUZUKI_ALTO-OEM006",
           "batch": "MASTER-EVIDENCE-2026-12-06-006",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-MARUTI_SUZUKI_ALTO-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "MARUTI_SUZUKI_BALENO",
@@ -22467,18 +22650,23 @@
           "key": "IN-MARUTI_SUZUKI_ERTIGA-OEM006",
           "batch": "MASTER-EVIDENCE-2026-12-06-006",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-MARUTI_SUZUKI_ERTIGA-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 0,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "MARUTI_SUZUKI_GRAND_VITARA",
@@ -22617,18 +22805,23 @@
           "key": "IN-MARUTI_SUZUKI_WAGON_R-OEM006",
           "batch": "MASTER-EVIDENCE-2026-12-06-006",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-MARUTI_SUZUKI_WAGON_R-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 0,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "MAXUS_D60",
@@ -22982,18 +23175,23 @@
           "key": "IMAGE-IDENTITY-MG_MARVEL_R-014",
           "batch": "MASTER-EVIDENCE-2026-12-06-014",
           "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "TYRE-RECLASS-MG_MARVEL_R-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "MG_MG3",
@@ -27207,18 +27405,23 @@
           "key": "IN-OEM-TATA_ALTROZ-010",
           "batch": "MASTER-EVIDENCE-2026-12-06-010",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-TATA_ALTROZ-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "TATA_HARRIER",
@@ -27417,18 +27620,23 @@
           "key": "IN-TATA_NEXON-OEM017",
           "batch": "MASTER-EVIDENCE-2026-12-06-017",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-TATA_NEXON-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 1,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "LICENSE_RECORDED_PENDING_REVIEW",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "TATA_PRIMA",
@@ -27717,18 +27925,23 @@
           "key": "IN-TATA_ULTRA-OEM017",
           "batch": "MASTER-EVIDENCE-2026-12-06-017",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-RECLASS-TATA_ULTRA-048",
+          "batch": "MASTER-EVIDENCE-2026-12-06-048",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 2,
+      "documented_configuration_count": 3,
       "alias_only_count": 0,
       "fitment_evidence_count": 1,
       "image_candidate_count": 0,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
       "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
-      "maintenance_status": "RESEARCH_REQUIRED",
+      "maintenance_status": "EVIDENCE_PENDING_REVIEW",
       "release_status": "NOT_APPROVED",
-      "maintenance_evidence_count": 0
+      "maintenance_evidence_count": 1
     },
     {
       "model_id": "TATA_WINGER",
