@@ -36,6 +36,10 @@
     {
       "id": "MASTER-EVIDENCE-2026-12-06-006",
       "path": "enrichment/research/master-evidence-2026-12-06-006.json"
+    },
+    {
+      "id": "MASTER-EVIDENCE-2026-12-06-007",
+      "path": "enrichment/research/master-evidence-2026-12-06-007.json"
     }
   ],
   "method": "Exact one-to-one ID reconciliation between prior phase1 and phase2 records. Prior discovery matches are not verified. Evidence references actual review-only batches. Priority 1 is a rollout-oriented research assumption based on prior DDS focus; not measured fleet demand. Priority 2 includes all remaining makes; no exclusion.",
@@ -49,11 +53,11 @@
       "not_found": 2
     },
     "phase2_preexisting_research_slices_planned": 5775,
-    "models_with_source_documented_configuration": 389,
+    "models_with_source_documented_configuration": 391,
     "models_with_alias_only_evidence": 0,
-    "models_with_any_new_evidence": 389,
-    "models_with_fitment_evidence": 39,
-    "fitment_evidence_records": 54,
+    "models_with_any_new_evidence": 391,
+    "models_with_fitment_evidence": 43,
+    "fitment_evidence_records": 59,
     "models_with_image_candidates": 30,
     "image_candidates": 30,
     "release_approved_models": 0,
@@ -2158,13 +2162,19 @@
       "identifier_baseline_status": "CHASSIS_FIRST",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "MEA-ISUZU_FORWARD-FILTER007",
+          "batch": "MASTER-EVIDENCE-2026-12-06-007",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
@@ -2379,14 +2389,19 @@
           "key": "KE-ISUZU_NLR-OEM006",
           "batch": "MASTER-EVIDENCE-2026-12-06-006",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "MEA-ISUZU_NLR-FILTER007",
+          "batch": "MASTER-EVIDENCE-2026-12-06-007",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 1,
+      "documented_configuration_count": 2,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 2,
       "image_candidate_count": 0,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
@@ -2403,14 +2418,19 @@
           "key": "KE-ISUZU_NMR-OEM006",
           "batch": "MASTER-EVIDENCE-2026-12-06-006",
           "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "MEA-ISUZU_NMR-FILTER007",
+          "batch": "MASTER-EVIDENCE-2026-12-06-007",
+          "scope": "DOCUMENTED_CONFIGURATION"
         }
       ],
-      "documented_configuration_count": 1,
+      "documented_configuration_count": 2,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 1,
       "image_candidate_count": 0,
       "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
@@ -2422,13 +2442,19 @@
       "identifier_baseline_status": "PARTIAL_IDENTIFIER",
       "prior_discovery_status": "research_error",
       "prior_discovery_source_count": 0,
-      "evidence_profiles": [],
-      "documented_configuration_count": 0,
+      "evidence_profiles": [
+        {
+          "key": "MEA-ISUZU_NPR-FILTER007",
+          "batch": "MASTER-EVIDENCE-2026-12-06-007",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "documented_configuration_count": 1,
       "alias_only_count": 0,
-      "fitment_evidence_count": 0,
+      "fitment_evidence_count": 1,
       "image_candidate_count": 0,
-      "technical_status": "RESEARCH_REQUIRED",
-      "fitment_status": "RESEARCH_REQUIRED",
+      "technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "fitment_status": "EVIDENCE_PENDING_REVIEW",
       "imagery_status": "RESEARCH_REQUIRED",
       "maintenance_status": "RESEARCH_REQUIRED",
       "release_status": "NOT_APPROVED"
