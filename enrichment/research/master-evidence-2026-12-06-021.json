@@ -1,0 +1,514 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-06-021",
+  "collected_on": "2026-12-06",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Regional OEM, supplier and independent automobile-club specific vehicle configurations",
+  "production_eligible": false,
+  "notes": [
+    "Supplier application and OEM configurations kept distinct. No production release or parts ordering approved."
+  ],
+  "sources": {
+    "oem-renault_kwid": {
+      "publisher": "Renault India",
+      "url": "https://www.renault.co.in/cars/renault-kwid/engine.html",
+      "locator": "Kwid engine page"
+    },
+    "oem-renault_logan": {
+      "publisher": "Renault Ghana",
+      "url": "https://renault.com.gh/CountriesData/Ghana/images/borchures/logan-BROCHURE-L46-PH2-ENG.pdf#page=8",
+      "locator": "Logan engine types specification table, D4F 732 column"
+    },
+    "oem-renault_symbol": {
+      "publisher": "Renault Iraq",
+      "url": "https://renault.iq/en/CountriesData/Iraq_EN/images/cars/SymbolPH2/Brochures/Renault_Symbol_Brochure_IRAQ_ENG.pdf#page=7",
+      "locator": "Symbol engine specification"
+    },
+    "oem-peugeot_301": {
+      "publisher": "Peugeot Mexico",
+      "url": "https://www.peugeot.com.mx/content/dam/peugeot/mexico/b2c/tools/brochure/jun-28-2023/FT_301_v11c.pdf#page=1",
+      "locator": "2023 Active diesel specification"
+    },
+    "oem-peugeot_landtrek": {
+      "publisher": "Peugeot South Africa",
+      "url": "https://www.peugeot.co.za/content/dam/peugeot/south_africa/brochures/apr2026/Landtrek.pdf#page=2",
+      "locator": "Landtrek single cab professional 4x2 column"
+    },
+    "oem-proton_saga": {
+      "publisher": "Proton",
+      "url": "https://www.proton.com/models/all-new-saga",
+      "locator": "All-new Saga model page, 1.5 Standard"
+    },
+    "oem-fiat_linea": {
+      "publisher": "Schaeffler INA",
+      "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/automotiveaftermarket/catalogs/download_5/schaeffler-aftermarket-catalog-ina-oap-2018-2019_LowRes.pdf#page=92",
+      "locator": "2018–2019 OAP catalogue Linea 1.3 D Multijet, first row"
+    },
+    "oem-fiat_siena": {
+      "publisher": "Magneti Marelli",
+      "url": "https://www.magnetimarelli-parts-and-services.nl/content/dam/mmamps/italy/products/cataloghi/Parts_Timing%20and%20auxiliary%20belts_ITA.pdf#page=127",
+      "locator": "Timing and auxiliary belts catalogue Siena 1.2, 09/98–12/09"
+    },
+    "oem-fiat_toro": {
+      "publisher": "Fiat Argentina",
+      "url": "https://servicios.fiat.com.ar/content/dam/fiat/argentina/manuales/toro/Toro_MCA_MY22_es_27_09_21.pdf#page=339",
+      "locator": "MY22 owner manual, versions and steering specification"
+    },
+    "oem-foton_auman": {
+      "publisher": "Foton Africa",
+      "url": "https://www.foton-africa.com/products/foton-auman-truck-specifications/",
+      "locator": "Auman truck specification table"
+    },
+    "oem-foton_aumark": {
+      "publisher": "Mobi Motors Kenya Foton brochure",
+      "url": "https://www.mobi-motors.co.ke/wp-content/uploads/2024/12/AF_Foton-Specs_Aumark.pdf#page=2",
+      "locator": "Aumark BJ1128 engine table"
+    },
+    "oem-foton_toano": {
+      "publisher": "Foton Africa",
+      "url": "https://www.foton-africa.com/products/foton-toano-black/",
+      "locator": "Toano Black engine options"
+    },
+    "oem-foton_view": {
+      "publisher": "Foton",
+      "url": "https://fotonintl.com/product/foton-view-cs2-white/",
+      "locator": "View CS2 White engine field"
+    },
+    "oem-maxus_d60": {
+      "publisher": "SAIC Maxus",
+      "url": "https://en.saicmaxus.com/uploads/month_202411/files/81ddb2cde4ef7bc9a59868a3b8e40296.pdf#page=2",
+      "locator": "Export D60 spec sheet, petrol 1.5T"
+    },
+    "oem-maxus_d90": {
+      "publisher": "Maxus Kenya",
+      "url": "https://www.maxuskenya.com/d90",
+      "locator": "D90 Kenya product page diesel engine"
+    },
+    "oem-mg_rx8": {
+      "publisher": "MG Motor Nigeria",
+      "url": "https://mgmotor.com.ng/brochure/MG_RX8.pdf#page=2",
+      "locator": "RX8 specification table"
+    },
+    "oem-mg_marvel_r": {
+      "publisher": "ADAC",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mg/marvel-r/1generation/320043/",
+      "locator": "ADAC German model catalogue 10/2021–03/2022 Comfort"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "IN-RENAULT_KWID-OEM021",
+      "canonical_model_id_candidate": "RENAULT_KWID",
+      "market": "IN",
+      "model": "Kwid AMT",
+      "engine": "1.0 Smart Efficiency",
+      "source_ids": [
+        "oem-renault_kwid"
+      ],
+      "document_scope": "Kwid engine page",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.0,
+        "power_ps": 69,
+        "torque_nm": 92.5,
+        "transmission": "AMT"
+      }
+    },
+    {
+      "profile_key": "GH-RENAULT_LOGAN-OEM021",
+      "canonical_model_id_candidate": "RENAULT_LOGAN",
+      "market": "GH",
+      "model": "Logan",
+      "engine": "D4F 732",
+      "source_ids": [
+        "oem-renault_logan"
+      ],
+      "document_scope": "Logan engine types specification table, D4F 732 column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {}
+    },
+    {
+      "profile_key": "IQ-RENAULT_SYMBOL-OEM021",
+      "canonical_model_id_candidate": "RENAULT_SYMBOL",
+      "market": "IQ",
+      "model": "Symbol 1.6L 16V 105",
+      "engine": "1.6L 16V",
+      "source_ids": [
+        "oem-renault_symbol"
+      ],
+      "document_scope": "Symbol engine specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.6,
+        "valves": 16
+      }
+    },
+    {
+      "profile_key": "MX-PEUGEOT_301-OEM021",
+      "canonical_model_id_candidate": "PEUGEOT_301",
+      "market": "MX",
+      "model": "301 Active 2023",
+      "engine": "1.6 HDI",
+      "source_ids": [
+        "oem-peugeot_301"
+      ],
+      "document_scope": "2023 Active diesel specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1560,
+        "power_hp": 92,
+        "transmission": "5MT",
+        "fuel": "diesel"
+      }
+    },
+    {
+      "profile_key": "ZA-PEUGEOT_LANDTREK-OEM021",
+      "canonical_model_id_candidate": "PEUGEOT_LANDTREK",
+      "market": "ZA",
+      "model": "Landtrek 1.9D Professional single cab 4x2 MT",
+      "engine": "D20TCID",
+      "source_ids": [
+        "oem-peugeot_landtrek"
+      ],
+      "document_scope": "Landtrek single cab professional 4x2 column",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1910,
+        "drive": "4x2",
+        "transmission": "MT"
+      }
+    },
+    {
+      "profile_key": "MY-PROTON_SAGA-OEM021",
+      "canonical_model_id_candidate": "PROTON_SAGA",
+      "market": "MY",
+      "model": "All-new Saga 1.5 Standard",
+      "engine": "1.5L",
+      "source_ids": [
+        "oem-proton_saga"
+      ],
+      "document_scope": "All-new Saga model page, 1.5 Standard",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5
+      }
+    },
+    {
+      "profile_key": "SUPPLIER_CATALOGUE-FIAT_LINEA-OEM021",
+      "canonical_model_id_candidate": "FIAT_LINEA",
+      "market": "SUPPLIER_CATALOGUE",
+      "model": "Linea (323_,110_) 1.3 D Multijet",
+      "engine": "199 A3.000",
+      "source_ids": [
+        "oem-fiat_linea"
+      ],
+      "document_scope": "2018–2019 OAP catalogue Linea 1.3 D Multijet, first row",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "power_kw_range": [
+          66,
+          70
+        ],
+        "source_application_start_month": "2007-06"
+      }
+    },
+    {
+      "profile_key": "SUPPLIER_CATALOGUE-FIAT_SIENA-OEM021",
+      "canonical_model_id_candidate": "FIAT_SIENA",
+      "market": "SUPPLIER_CATALOGUE",
+      "model": "Siena (178_) 1.2",
+      "engine": "178 B5.000",
+      "source_ids": [
+        "oem-fiat_siena"
+      ],
+      "document_scope": "Timing and auxiliary belts catalogue Siena 1.2, 09/98–12/09",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "displacement_cc": 1242,
+        "power_kw": 54,
+        "source_application_start_month": "1998-09",
+        "source_application_end_month": "2009-12"
+      }
+    },
+    {
+      "profile_key": "AR-FIAT_TORO-OEM021",
+      "canonical_model_id_candidate": "FIAT_TORO",
+      "market": "AR",
+      "model": "Toro Volcano 2.0 diesel",
+      "engine": "2.0 16V diesel",
+      "source_ids": [
+        "oem-fiat_toro"
+      ],
+      "document_scope": "MY22 owner manual, versions and steering specification",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0,
+        "fuel": "diesel",
+        "valves": 16
+      }
+    },
+    {
+      "profile_key": "AFRICA_EXPORT-FOTON_AUMAN-OEM021",
+      "canonical_model_id_candidate": "FOTON_AUMAN",
+      "market": "AFRICA_EXPORT",
+      "model": "Auman 8x4 Euro III",
+      "engine": "Cummins ISG 430",
+      "source_ids": [
+        "oem-foton_auman"
+      ],
+      "document_scope": "Auman truck specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "drive": "8x4",
+        "power_hp": 430,
+        "transmission": "HW23712",
+        "emissions": "Euro III",
+        "tyre_size_candidates": [
+          "13R22.5 18PR Mixed"
+        ]
+      }
+    },
+    {
+      "profile_key": "KE-FOTON_AUMARK-OEM021",
+      "canonical_model_id_candidate": "FOTON_AUMARK",
+      "market": "KE",
+      "model": "Aumark BJ1128",
+      "engine": "Cummins ISF3.8s 3168",
+      "source_ids": [
+        "oem-foton_aumark"
+      ],
+      "document_scope": "Aumark BJ1128 engine table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 3.76,
+        "cylinders": 4,
+        "power_hp": 170,
+        "torque_nm": 550
+      }
+    },
+    {
+      "profile_key": "AFRICA_EXPORT-FOTON_TOANO-OEM021",
+      "canonical_model_id_candidate": "FOTON_TOANO",
+      "market": "AFRICA_EXPORT",
+      "model": "Toano Black",
+      "engine": "ISF 2.8 / ISF 3.8",
+      "source_ids": [
+        "oem-foton_toano"
+      ],
+      "document_scope": "Toano Black engine options",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "engine_options_as_reported": [
+          "ISF 2.8",
+          "ISF 3.8"
+        ]
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-FOTON_VIEW-OEM021",
+      "canonical_model_id_candidate": "FOTON_VIEW",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "View CS2 White",
+      "engine": "2.4L",
+      "source_ids": [
+        "oem-foton_view"
+      ],
+      "document_scope": "View CS2 White engine field",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.4
+      }
+    },
+    {
+      "profile_key": "EXPORT_UNSPECIFIED-MAXUS_D60-OEM021",
+      "canonical_model_id_candidate": "MAXUS_D60",
+      "market": "EXPORT_UNSPECIFIED",
+      "model": "D60 petrol 1.5T",
+      "engine": "1.5T",
+      "source_ids": [
+        "oem-maxus_d60"
+      ],
+      "document_scope": "Export D60 spec sheet, petrol 1.5T",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 1.5,
+        "fuel": "petrol"
+      }
+    },
+    {
+      "profile_key": "KE-MAXUS_D90-OEM021",
+      "canonical_model_id_candidate": "MAXUS_D90",
+      "market": "KE",
+      "model": "D90 Max diesel",
+      "engine": "2.0TT",
+      "source_ids": [
+        "oem-maxus_d90"
+      ],
+      "document_scope": "D90 Kenya product page diesel engine",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0,
+        "power_kw": 160,
+        "torque_nm": 500,
+        "fuel": "diesel"
+      }
+    },
+    {
+      "profile_key": "NG-MG_RX8-OEM021",
+      "canonical_model_id_candidate": "MG_RX8",
+      "market": "NG",
+      "model": "RX8",
+      "engine": "2.0L turbo",
+      "source_ids": [
+        "oem-mg_rx8"
+      ],
+      "document_scope": "RX8 specification table",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "nominal_displacement_l": 2.0
+      }
+    },
+    {
+      "profile_key": "DE-MG_MARVEL_R-OEM021",
+      "canonical_model_id_candidate": "MG_MARVEL_R",
+      "market": "DE",
+      "model": "Marvel R Electric Comfort",
+      "engine": "Electric drive",
+      "source_ids": [
+        "oem-mg_marvel_r"
+      ],
+      "document_scope": "ADAC German model catalogue 10/2021–03/2022 Comfort",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "system_power_kw": 132,
+        "tyre_size_candidates": [
+          "215/55R18"
+        ],
+        "notes": "Independent automobile club configuration; not OEM part applicability."
+      }
+    }
+  ],
+  "fitments": [
+    {
+      "model_id": "FIAT_LINEA",
+      "profile_key": "SUPPLIER_CATALOGUE-FIAT_LINEA-OEM021",
+      "frame_codes": [],
+      "engine": "199 A3.000",
+      "category": "Overrunning alternator pulley",
+      "brand": "INA",
+      "manufacturer_part_number": "535 0151 10",
+      "oe_reference": null,
+      "from_month": "2007-06",
+      "to_month": null,
+      "quantity": null,
+      "source_id": "oem-fiat_linea",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier row also lists a different part number; exact alternator identity required."
+    },
+    {
+      "model_id": "FIAT_SIENA",
+      "profile_key": "SUPPLIER_CATALOGUE-FIAT_SIENA-OEM021",
+      "frame_codes": [],
+      "engine": "178 B5.000",
+      "category": "Power steering auxiliary belt",
+      "brand": "Magneti Marelli",
+      "manufacturer_part_number": "341200004036",
+      "oe_reference": null,
+      "from_month": "1998-09",
+      "to_month": "2009-12",
+      "quantity": null,
+      "source_id": "oem-fiat_siena",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier row PS, short code 3AV915; exact pulley layout and engine match required."
+    }
+  ],
+  "images": []
+}
