@@ -1,0 +1,962 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-07-061",
+  "collected_on": "2026-12-07",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Final model-level maintenance candidate discovery gaps",
+  "production_eligible": false,
+  "notes": [
+    "Only candidate records. Secondary, wheel-approval, and used listing data are explicitly scoped and not OEM installation recommendations. Suspicious Big Thumb listing held for corroboration."
+  ],
+  "sources": {
+    "maintenance-ashok_leyland_captain-061": {
+      "publisher": "TrucksBuses",
+      "url": "https://www.trucksbuses.com/trucks/tipper/ashok-leyland-captain-2523-hr-tipper-price/specifications",
+      "locator": "Captain 2523 HR 6x4 tipper, crossply versus optional radial; secondary source"
+    },
+    "maintenance-chery_arrizo_5-061": {
+      "publisher": "Chery Egypt",
+      "url": "https://chery-eg.com/media/files/ARRIZO_5brochure_2025-08-26_120912.728777.pdf#page=6",
+      "locator": "2025 Arrizo 5 1.5L MT, Basic and Comfort"
+    },
+    "maintenance-daewoo_cielo_racer-061": {
+      "publisher": "Wheel approval document (Raeder Gutachten archive)",
+      "url": "https://www.raeder-gutachten.de/gutachten/ats/01-ATS%20alte%20Gutachten/gutachten-WSL-Alustar-ATS/705m_r3_35.pdf#page=16",
+      "locator": "Named Nexia/Cielo/Racer wheel approval with option/restriction codes; not OEM factory recommendations"
+    },
+    "maintenance-daewoo_tacuma_rezzo-061": {
+      "publisher": "Wheel approval document (Raeder Gutachten archive)",
+      "url": "https://raeder-gutachten.de/gutachten/enzo/alte_Gutachten/Cup/Cup-EC4-6x14/Daewoo-114-4-56-38.pdf#page=2",
+      "locator": "KLAU 66–94kW wheel approval; apply listed restriction codes, not factory recommendation"
+    },
+    "maintenance-faw_j6-061": {
+      "publisher": "FAW Trucks Global",
+      "url": "https://www.fawtrucks-global.com/uploads/file/20211208/bc62ddf9b25be0c98bac6abd2112d5cb.pdf#page=70",
+      "locator": "Jiefang J6 China IV/V operation manual, variant-dependent tyre table"
+    },
+    "maintenance-foton_toano-061": {
+      "publisher": "Foton Uruguay",
+      "url": "https://www.fotonuruguay.com/usr/data/vehiculos_archivos/application/source/2025-09-03_10540389.pdf#page=2",
+      "locator": "2025 Toano cargo van steel wheels"
+    },
+    "maintenance-geely_azkarra-061": {
+      "publisher": "Geely brochure (ZigWheels Philippines mirror)",
+      "url": "https://imgcdn.zigwheels.ph/brochures/9/2611/geely-azkarra-902571.pdf#page=2",
+      "locator": "Azkarra Luxury brochure tyre row"
+    },
+    "maintenance-geely_gx3_pro-061": {
+      "publisher": "Geely Satelital Automotriz",
+      "url": "https://geely.satelitalautomotriz.com/assets/pdfs/ficha-gx3-pro.pdf#page=2",
+      "locator": "GX3 Pro 1.5 MT and AT Exclusive sheet"
+    },
+    "maintenance-gwm_wingle_6-061": {
+      "publisher": "Auto-tyres.info",
+      "url": "https://auto-tyres.info/tyres-great-wall-wingle-6",
+      "locator": "2014 Wingle 6 2.0TD/2.4i supplier reference; verify OEM"
+    },
+    "maintenance-hino_liesse-061": {
+      "publisher": "Truck-ichi Japan",
+      "url": "https://www.truck-ichi.co.jp/maker-hino/carname-liesse/130658",
+      "locator": "As-listed BDG-RX6JFBA Liesse front/rear tyre; not manufacturer recommendation"
+    },
+    "maintenance-jac_n_series-061": {
+      "publisher": "JAC brochure (Williams Simpson dealer)",
+      "url": "https://jacmotors.williamsimpson.co.za/wp-content/uploads/JAC-N56-3-Ton-Chassis-Cab-Brochure.pdf#page=2",
+      "locator": "N56 3-ton chassis cab, 14-ply shown"
+    },
+    "maintenance-jmc_conquer-061": {
+      "publisher": "JMC Peru",
+      "url": "https://jmc.pe/camiones/wp-content/uploads/2025/03/ft-jmc-conquer_2025.pdf#page=2",
+      "locator": "2025 Conquer front and rear rows"
+    },
+    "maintenance-mahindra_bolero_pickup-061": {
+      "publisher": "Mahindra",
+      "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/en_IN/-/media/project/mahindra/dotcom/mahindra/download-brochure/bolero-pick-up-brochure/pik-up/pikup-english-bro.pdf#page=4",
+      "locator": "BS6 Bolero Pik-Up 2WD/4WD brochure; size as printed"
+    },
+    "maintenance-nissan_diesel_ud_big_thumb-061": {
+      "publisher": "Machinio",
+      "url": "https://www.machinio.com/listings/33720930-2003-nissan-ud-big-thumb-in-asahikawa-japan",
+      "locator": "2003 Big Thumb used listing as-listed size; unusually small for heavy truck, possible listing error; must corroborate and withhold"
+    },
+    "maintenance-nissan_diesel_ud_condor-061": {
+      "publisher": "SBT Japan",
+      "url": "https://www.sbtjapan.com/used-cars/nissan-diesel/condor/AO0571",
+      "locator": "June 2005 Condor 3.35t flat body used listing; front/rear as listed, not OEM recommendation"
+    },
+    "maintenance-nissan_diesel_ud_quon-061": {
+      "publisher": "Kaneta Group",
+      "url": "https://www.kanetagroup.jp/English_page/scr_ucarb.php?kanrino=B04250&premier=1&rootkubun=2",
+      "locator": "July 2006 ADG-CD4ZA used truck listing; front then rear, not OEM recommendation"
+    },
+    "maintenance-omoda_c7-061": {
+      "publisher": "Omoda South Africa",
+      "url": "https://www.omoda.co.za/c7/c7-specsheet.pdf#page=2",
+      "locator": "C7 Luxury/Elegance versus SHS both axles; Nov 2025"
+    },
+    "maintenance-renault_sandero-061": {
+      "publisher": "TyreCompare South Africa",
+      "url": "https://tyrecompare.co.za/vehicle/renault/sandero",
+      "locator": "Renault Sandero 2012–2022 supplier reference; no universal fitment implied"
+    },
+    "maintenance-scania_g_series-061": {
+      "publisher": "Scania Australia",
+      "url": "https://www.scania.com/content/dam/scanianoe/market/au/experience-scania/spec-sheets/G450_6x2_Specifications.pdf#page=2",
+      "locator": "G450 6x2 prime mover 12.7L, both axles"
+    },
+    "maintenance-ud_trucks_kazet-061": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/sites/default/files/2025-03/Kazet_%E5%B9%B3%E3%83%9B%E3%82%99%E3%83%86%E3%82%99%E3%82%A3%E8%AB%B8%E5%85%83%E8%A1%A8.pdf#page=10",
+      "locator": "Kazet 2WD high cab double rear tyre long body table; size varies by configuration"
+    },
+    "maintenance-ud_trucks_kuzer-061": {
+      "publisher": "UD Trucks",
+      "url": "https://udtrucks.co.jp/sites/default/files/2025-01/New%20kuzer%20Owner%20Manual%202025/Buku_Panduan_Kuzer_SKE150_Final.pdf#page=363",
+      "locator": "2025 Kuzer SKE150 owner manual maintenance table"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "MAINT-ASHOK_LEYLAND_CAPTAIN-061",
+      "canonical_model_id_candidate": "ASHOK_LEYLAND_CAPTAIN",
+      "model": "ASHOK_LEYLAND_CAPTAIN",
+      "market": "India",
+      "document_scope": "Captain 2523 HR 6x4 tipper, crossply versus optional radial; secondary source",
+      "source_ids": [
+        "maintenance-ashok_leyland_captain-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "11x20",
+          "11R20"
+        ],
+        "source_locator": "Captain 2523 HR 6x4 tipper, crossply versus optional radial; secondary source"
+      }
+    },
+    {
+      "profile_key": "MAINT-CHERY_ARRIZO_5-061",
+      "canonical_model_id_candidate": "CHERY_ARRIZO_5",
+      "model": "CHERY_ARRIZO_5",
+      "market": "Egypt",
+      "document_scope": "2025 Arrizo 5 1.5L MT, Basic and Comfort",
+      "source_ids": [
+        "maintenance-chery_arrizo_5-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "205/55 R16"
+        ],
+        "source_locator": "2025 Arrizo 5 1.5L MT, Basic and Comfort"
+      }
+    },
+    {
+      "profile_key": "MAINT-DAEWOO_CIELO_RACER-061",
+      "canonical_model_id_candidate": "DAEWOO_CIELO_RACER",
+      "model": "DAEWOO_CIELO_RACER",
+      "market": "Germany",
+      "document_scope": "Named Nexia/Cielo/Racer wheel approval with option/restriction codes; not OEM factory recommendations",
+      "source_ids": [
+        "maintenance-daewoo_cielo_racer-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "185/55R15",
+          "195/50R15",
+          "215/45R15"
+        ],
+        "source_locator": "Named Nexia/Cielo/Racer wheel approval with option/restriction codes; not OEM factory recommendations"
+      }
+    },
+    {
+      "profile_key": "MAINT-DAEWOO_TACUMA_REZZO-061",
+      "canonical_model_id_candidate": "DAEWOO_TACUMA_REZZO",
+      "model": "DAEWOO_TACUMA_REZZO",
+      "market": "Germany",
+      "document_scope": "KLAU 66–94kW wheel approval; apply listed restriction codes, not factory recommendation",
+      "source_ids": [
+        "maintenance-daewoo_tacuma_rezzo-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "185/70R14 88",
+          "195/65R14 89"
+        ],
+        "source_locator": "KLAU 66–94kW wheel approval; apply listed restriction codes, not factory recommendation"
+      }
+    },
+    {
+      "profile_key": "MAINT-FAW_J6-061",
+      "canonical_model_id_candidate": "FAW_J6",
+      "model": "FAW_J6",
+      "market": "China",
+      "document_scope": "Jiefang J6 China IV/V operation manual, variant-dependent tyre table",
+      "source_ids": [
+        "maintenance-faw_j6-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "315/80R22.5",
+          "315/70R22.5",
+          "315/60R22.5",
+          "295/80R22.5"
+        ],
+        "source_locator": "Jiefang J6 China IV/V operation manual, variant-dependent tyre table"
+      }
+    },
+    {
+      "profile_key": "MAINT-FOTON_TOANO-061",
+      "canonical_model_id_candidate": "FOTON_TOANO",
+      "model": "FOTON_TOANO",
+      "market": "Uruguay",
+      "document_scope": "2025 Toano cargo van steel wheels",
+      "source_ids": [
+        "maintenance-foton_toano-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "215/75 R16"
+        ],
+        "source_locator": "2025 Toano cargo van steel wheels"
+      }
+    },
+    {
+      "profile_key": "MAINT-GEELY_AZKARRA-061",
+      "canonical_model_id_candidate": "GEELY_AZKARRA",
+      "model": "GEELY_AZKARRA",
+      "market": "Philippines",
+      "document_scope": "Azkarra Luxury brochure tyre row",
+      "source_ids": [
+        "maintenance-geely_azkarra-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "225/60R18"
+        ],
+        "source_locator": "Azkarra Luxury brochure tyre row"
+      }
+    },
+    {
+      "profile_key": "MAINT-GEELY_GX3_PRO-061",
+      "canonical_model_id_candidate": "GEELY_GX3_PRO",
+      "model": "GEELY_GX3_PRO",
+      "market": "Peru",
+      "document_scope": "GX3 Pro 1.5 MT and AT Exclusive sheet",
+      "source_ids": [
+        "maintenance-geely_gx3_pro-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "205/60 R16"
+        ],
+        "source_locator": "GX3 Pro 1.5 MT and AT Exclusive sheet"
+      }
+    },
+    {
+      "profile_key": "MAINT-GWM_WINGLE_6-061",
+      "canonical_model_id_candidate": "GWM_WINGLE_6",
+      "model": "GWM_WINGLE_6",
+      "market": "Unspecified",
+      "document_scope": "2014 Wingle 6 2.0TD/2.4i supplier reference; verify OEM",
+      "source_ids": [
+        "maintenance-gwm_wingle_6-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "235/70 R16"
+        ],
+        "source_locator": "2014 Wingle 6 2.0TD/2.4i supplier reference; verify OEM"
+      }
+    },
+    {
+      "profile_key": "MAINT-HINO_LIESSE-061",
+      "canonical_model_id_candidate": "HINO_LIESSE",
+      "model": "HINO_LIESSE",
+      "market": "Japan",
+      "document_scope": "As-listed BDG-RX6JFBA Liesse front/rear tyre; not manufacturer recommendation",
+      "source_ids": [
+        "maintenance-hino_liesse-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "205/80R17.5 120/118L LT"
+        ],
+        "source_locator": "As-listed BDG-RX6JFBA Liesse front/rear tyre; not manufacturer recommendation"
+      }
+    },
+    {
+      "profile_key": "MAINT-JAC_N_SERIES-061",
+      "canonical_model_id_candidate": "JAC_N_SERIES",
+      "model": "JAC_N_SERIES",
+      "market": "South Africa",
+      "document_scope": "N56 3-ton chassis cab, 14-ply shown",
+      "source_ids": [
+        "maintenance-jac_n_series-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "205/75R17.5 14PLY"
+        ],
+        "source_locator": "N56 3-ton chassis cab, 14-ply shown"
+      }
+    },
+    {
+      "profile_key": "MAINT-JMC_CONQUER-061",
+      "canonical_model_id_candidate": "JMC_CONQUER",
+      "model": "JMC_CONQUER",
+      "market": "Peru",
+      "document_scope": "2025 Conquer front and rear rows",
+      "source_ids": [
+        "maintenance-jmc_conquer-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "7.50 R16 16PR"
+        ],
+        "source_locator": "2025 Conquer front and rear rows"
+      }
+    },
+    {
+      "profile_key": "MAINT-MAHINDRA_BOLERO_PICKUP-061",
+      "canonical_model_id_candidate": "MAHINDRA_BOLERO_PICKUP",
+      "model": "MAHINDRA_BOLERO_PICKUP",
+      "market": "India",
+      "document_scope": "BS6 Bolero Pik-Up 2WD/4WD brochure; size as printed",
+      "source_ids": [
+        "maintenance-mahindra_bolero_pickup-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "7 R 15"
+        ],
+        "source_locator": "BS6 Bolero Pik-Up 2WD/4WD brochure; size as printed"
+      }
+    },
+    {
+      "profile_key": "MAINT-NISSAN_DIESEL_UD_BIG_THUMB-061",
+      "canonical_model_id_candidate": "NISSAN_DIESEL_UD_BIG_THUMB",
+      "model": "NISSAN_DIESEL_UD_BIG_THUMB",
+      "market": "Japan",
+      "document_scope": "2003 Big Thumb used listing as-listed size; unusually small for heavy truck, possible listing error; must corroborate and withhold",
+      "source_ids": [
+        "maintenance-nissan_diesel_ud_big_thumb-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "245/70R19.5"
+        ],
+        "source_locator": "2003 Big Thumb used listing as-listed size; unusually small for heavy truck, possible listing error; must corroborate and withhold"
+      }
+    },
+    {
+      "profile_key": "MAINT-NISSAN_DIESEL_UD_CONDOR-061",
+      "canonical_model_id_candidate": "NISSAN_DIESEL_UD_CONDOR",
+      "model": "NISSAN_DIESEL_UD_CONDOR",
+      "market": "Japan",
+      "document_scope": "June 2005 Condor 3.35t flat body used listing; front/rear as listed, not OEM recommendation",
+      "source_ids": [
+        "maintenance-nissan_diesel_ud_condor-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "225/80R17.5"
+        ],
+        "source_locator": "June 2005 Condor 3.35t flat body used listing; front/rear as listed, not OEM recommendation"
+      }
+    },
+    {
+      "profile_key": "MAINT-NISSAN_DIESEL_UD_QUON-061",
+      "canonical_model_id_candidate": "NISSAN_DIESEL_UD_QUON",
+      "model": "NISSAN_DIESEL_UD_QUON",
+      "market": "Japan",
+      "document_scope": "July 2006 ADG-CD4ZA used truck listing; front then rear, not OEM recommendation",
+      "source_ids": [
+        "maintenance-nissan_diesel_ud_quon-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "275/80R22.5",
+          "275/70R22.5"
+        ],
+        "source_locator": "July 2006 ADG-CD4ZA used truck listing; front then rear, not OEM recommendation"
+      }
+    },
+    {
+      "profile_key": "MAINT-OMODA_C7-061",
+      "canonical_model_id_candidate": "OMODA_C7",
+      "model": "OMODA_C7",
+      "market": "South Africa",
+      "document_scope": "C7 Luxury/Elegance versus SHS both axles; Nov 2025",
+      "source_ids": [
+        "maintenance-omoda_c7-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "235/50 R19",
+          "235/45 R20"
+        ],
+        "source_locator": "C7 Luxury/Elegance versus SHS both axles; Nov 2025"
+      }
+    },
+    {
+      "profile_key": "MAINT-RENAULT_SANDERO-061",
+      "canonical_model_id_candidate": "RENAULT_SANDERO",
+      "model": "RENAULT_SANDERO",
+      "market": "South Africa",
+      "document_scope": "Renault Sandero 2012–2022 supplier reference; no universal fitment implied",
+      "source_ids": [
+        "maintenance-renault_sandero-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "185/65 R15"
+        ],
+        "source_locator": "Renault Sandero 2012–2022 supplier reference; no universal fitment implied"
+      }
+    },
+    {
+      "profile_key": "MAINT-SCANIA_G_SERIES-061",
+      "canonical_model_id_candidate": "SCANIA_G_SERIES",
+      "model": "SCANIA_G_SERIES",
+      "market": "Australia",
+      "document_scope": "G450 6x2 prime mover 12.7L, both axles",
+      "source_ids": [
+        "maintenance-scania_g_series-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "295/80 R22.5"
+        ],
+        "source_locator": "G450 6x2 prime mover 12.7L, both axles"
+      }
+    },
+    {
+      "profile_key": "MAINT-UD_TRUCKS_KAZET-061",
+      "canonical_model_id_candidate": "UD_TRUCKS_KAZET",
+      "model": "UD_TRUCKS_KAZET",
+      "market": "Japan",
+      "document_scope": "Kazet 2WD high cab double rear tyre long body table; size varies by configuration",
+      "source_ids": [
+        "maintenance-ud_trucks_kazet-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "205/75R16",
+          "225/80R17.5"
+        ],
+        "source_locator": "Kazet 2WD high cab double rear tyre long body table; size varies by configuration"
+      }
+    },
+    {
+      "profile_key": "MAINT-UD_TRUCKS_KUZER-061",
+      "canonical_model_id_candidate": "UD_TRUCKS_KUZER",
+      "model": "UD_TRUCKS_KUZER",
+      "market": "Indonesia",
+      "document_scope": "2025 Kuzer SKE150 owner manual maintenance table",
+      "source_ids": [
+        "maintenance-ud_trucks_kuzer-061"
+      ],
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_build_date": null,
+      "exact_trim": null,
+      "claims": {
+        "tyre_size_candidates": [
+          "215/75R17.5"
+        ],
+        "source_locator": "2025 Kuzer SKE150 owner manual maintenance table"
+      }
+    }
+  ],
+  "fitments": [],
+  "images": [],
+  "maintenance": [
+    {
+      "model_id": "ASHOK_LEYLAND_CAPTAIN",
+      "profile_key": "MAINT-ASHOK_LEYLAND_CAPTAIN-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-ashok_leyland_captain-061",
+      "source_locator": "Captain 2523 HR 6x4 tipper, crossply versus optional radial; secondary source",
+      "market": "India",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "11x20",
+        "11R20"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "CHERY_ARRIZO_5",
+      "profile_key": "MAINT-CHERY_ARRIZO_5-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-chery_arrizo_5-061",
+      "source_locator": "2025 Arrizo 5 1.5L MT, Basic and Comfort",
+      "market": "Egypt",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "205/55 R16"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "DAEWOO_CIELO_RACER",
+      "profile_key": "MAINT-DAEWOO_CIELO_RACER-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-daewoo_cielo_racer-061",
+      "source_locator": "Named Nexia/Cielo/Racer wheel approval with option/restriction codes; not OEM factory recommendations",
+      "market": "Germany",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "185/55R15",
+        "195/50R15",
+        "215/45R15"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "DAEWOO_TACUMA_REZZO",
+      "profile_key": "MAINT-DAEWOO_TACUMA_REZZO-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-daewoo_tacuma_rezzo-061",
+      "source_locator": "KLAU 66–94kW wheel approval; apply listed restriction codes, not factory recommendation",
+      "market": "Germany",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "185/70R14 88",
+        "195/65R14 89"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "FAW_J6",
+      "profile_key": "MAINT-FAW_J6-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-faw_j6-061",
+      "source_locator": "Jiefang J6 China IV/V operation manual, variant-dependent tyre table",
+      "market": "China",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "315/80R22.5",
+        "315/70R22.5",
+        "315/60R22.5",
+        "295/80R22.5"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "FOTON_TOANO",
+      "profile_key": "MAINT-FOTON_TOANO-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-foton_toano-061",
+      "source_locator": "2025 Toano cargo van steel wheels",
+      "market": "Uruguay",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "215/75 R16"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "GEELY_AZKARRA",
+      "profile_key": "MAINT-GEELY_AZKARRA-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-geely_azkarra-061",
+      "source_locator": "Azkarra Luxury brochure tyre row",
+      "market": "Philippines",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "225/60R18"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "GEELY_GX3_PRO",
+      "profile_key": "MAINT-GEELY_GX3_PRO-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-geely_gx3_pro-061",
+      "source_locator": "GX3 Pro 1.5 MT and AT Exclusive sheet",
+      "market": "Peru",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "205/60 R16"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "GWM_WINGLE_6",
+      "profile_key": "MAINT-GWM_WINGLE_6-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-gwm_wingle_6-061",
+      "source_locator": "2014 Wingle 6 2.0TD/2.4i supplier reference; verify OEM",
+      "market": "Unspecified",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "235/70 R16"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "HINO_LIESSE",
+      "profile_key": "MAINT-HINO_LIESSE-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-hino_liesse-061",
+      "source_locator": "As-listed BDG-RX6JFBA Liesse front/rear tyre; not manufacturer recommendation",
+      "market": "Japan",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "205/80R17.5 120/118L LT"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "JAC_N_SERIES",
+      "profile_key": "MAINT-JAC_N_SERIES-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-jac_n_series-061",
+      "source_locator": "N56 3-ton chassis cab, 14-ply shown",
+      "market": "South Africa",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "205/75R17.5 14PLY"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "JMC_CONQUER",
+      "profile_key": "MAINT-JMC_CONQUER-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-jmc_conquer-061",
+      "source_locator": "2025 Conquer front and rear rows",
+      "market": "Peru",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "7.50 R16 16PR"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "MAHINDRA_BOLERO_PICKUP",
+      "profile_key": "MAINT-MAHINDRA_BOLERO_PICKUP-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-mahindra_bolero_pickup-061",
+      "source_locator": "BS6 Bolero Pik-Up 2WD/4WD brochure; size as printed",
+      "market": "India",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "7 R 15"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "NISSAN_DIESEL_UD_BIG_THUMB",
+      "profile_key": "MAINT-NISSAN_DIESEL_UD_BIG_THUMB-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-nissan_diesel_ud_big_thumb-061",
+      "source_locator": "2003 Big Thumb used listing as-listed size; unusually small for heavy truck, possible listing error; must corroborate and withhold",
+      "market": "Japan",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "245/70R19.5"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "NISSAN_DIESEL_UD_CONDOR",
+      "profile_key": "MAINT-NISSAN_DIESEL_UD_CONDOR-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-nissan_diesel_ud_condor-061",
+      "source_locator": "June 2005 Condor 3.35t flat body used listing; front/rear as listed, not OEM recommendation",
+      "market": "Japan",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "225/80R17.5"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "NISSAN_DIESEL_UD_QUON",
+      "profile_key": "MAINT-NISSAN_DIESEL_UD_QUON-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-nissan_diesel_ud_quon-061",
+      "source_locator": "July 2006 ADG-CD4ZA used truck listing; front then rear, not OEM recommendation",
+      "market": "Japan",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "275/80R22.5",
+        "275/70R22.5"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "OMODA_C7",
+      "profile_key": "MAINT-OMODA_C7-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-omoda_c7-061",
+      "source_locator": "C7 Luxury/Elegance versus SHS both axles; Nov 2025",
+      "market": "South Africa",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "235/50 R19",
+        "235/45 R20"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "RENAULT_SANDERO",
+      "profile_key": "MAINT-RENAULT_SANDERO-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-renault_sandero-061",
+      "source_locator": "Renault Sandero 2012–2022 supplier reference; no universal fitment implied",
+      "market": "South Africa",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "185/65 R15"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "SCANIA_G_SERIES",
+      "profile_key": "MAINT-SCANIA_G_SERIES-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-scania_g_series-061",
+      "source_locator": "G450 6x2 prime mover 12.7L, both axles",
+      "market": "Australia",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "295/80 R22.5"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "UD_TRUCKS_KAZET",
+      "profile_key": "MAINT-UD_TRUCKS_KAZET-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-ud_trucks_kazet-061",
+      "source_locator": "Kazet 2WD high cab double rear tyre long body table; size varies by configuration",
+      "market": "Japan",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "205/75R16",
+        "225/80R17.5"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    },
+    {
+      "model_id": "UD_TRUCKS_KUZER",
+      "profile_key": "MAINT-UD_TRUCKS_KUZER-061",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "maintenance-ud_trucks_kuzer-061",
+      "source_locator": "2025 Kuzer SKE150 owner manual maintenance table",
+      "market": "Indonesia",
+      "frame_codes": [],
+      "engine": null,
+      "tyre_size_candidates_as_reported": [
+        "215/75R17.5"
+      ],
+      "service_condition": "Only source-defined configuration",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Verify exact vehicle configuration, placard and OEM evidence before use. No fitment, substitute, pressure or commercial-use approval inferred."
+    }
+  ]
+}

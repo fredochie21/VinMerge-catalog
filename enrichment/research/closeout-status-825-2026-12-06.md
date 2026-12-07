@@ -1,40 +1,20 @@
 # VinMerge 825 model research: evidence checkpoint
 Date: 2026-12-07. **Research-only; not production release.**
 
-The frozen master LFS pointer and Phase 1 baseline ID set are unchanged. Reconciled all 60 evidence batches, including previously unindexed batches 57–59 and new batch 60. All counts are model-level discovery, not complete variants or approved applications.
+The frozen master LFS pointer and Phase 1 baseline ID set are unchanged. Reconciled all 61 evidence batches, including previously unindexed batches 57–59 and new batches 60–61. All counts are model-level discovery, not complete variants or approved applications.
 
 | Gate | Model coverage | Missing discovery | Approved |
 |---|---:|---:|---:|
 | Scoped technical configuration | 825/825 | 0 | 0 |
 | Scoped fitment application | 825/825 | 0 | 0 |
 | Licensed image candidate metadata | 486/825 | 339 | 0 |
-| Scoped maintenance reference | 804/825 | 21 | 0 |
+| Scoped maintenance reference | 825/825 | 0 | 0 |
 | Production release | 0/825 | — | 0 |
 
-Fitment records: 987; maintenance records: 859; image candidates: 486. The 780 continuation queue is reconciled against current counts. No master content, runtime import, or DDS deployment changed.
+Fitment records: 987; maintenance records: 880; image candidates: 486. The 780 continuation queue is reconciled against current counts. No master content, runtime import, or DDS deployment changed.
 
-## Outstanding maintenance discovery IDs
-- ASHOK_LEYLAND_CAPTAIN
-- CHERY_ARRIZO_5
-- DAEWOO_CIELO_RACER
-- DAEWOO_TACUMA_REZZO
-- FAW_J6
-- FOTON_TOANO
-- GEELY_AZKARRA
-- GEELY_GX3_PRO
-- GWM_WINGLE_6
-- HINO_LIESSE
-- JAC_N_SERIES
-- JMC_CONQUER
-- MAHINDRA_BOLERO_PICKUP
-- NISSAN_DIESEL_UD_BIG_THUMB
-- NISSAN_DIESEL_UD_CONDOR
-- NISSAN_DIESEL_UD_QUON
-- OMODA_C7
-- RENAULT_SANDERO
-- SCANIA_G_SERIES
-- UD_TRUCKS_KAZET
-- UD_TRUCKS_KUZER
+## Maintenance discovery completed at model-ID level
+All 825 now have at least one scoped candidate. A candidate (including used-listing, secondary or wheel-approval data) is not an approved maintenance specification. All 825 remain subject to configuration-specific corroboration and rights review. The Big Thumb listing reports an unusual size and is explicitly quarantined pending corroboration.
 
 ## Release gates
 - Confirm identity, variant, build date, frame/engine/market and exact VIN applicability before publication. Resolve overlapping IDs rather than automatically merging aliases.
