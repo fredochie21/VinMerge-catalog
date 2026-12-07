@@ -1,28 +1,46 @@
 # VinMerge 825 model research: evidence checkpoint
-Date: 2026-12-06. **Research-only; not production release.**
+Date: 2026-12-07. **Research-only; not production release.**
 
-The frozen model master is unchanged. The 51 research batches are reconciled to the original 825 unique model IDs, across 85 makes. All models have at least one source-documented configuration and at least one part-application evidence record. Neither metric establishes exhaustive variant or VIN compatibility.
+The frozen master LFS pointer and Phase 1 baseline ID set are unchanged. Reconciled all 60 evidence batches, including previously unindexed batches 57–59 and new batch 60. All counts are model-level discovery, not complete variants or approved applications.
 
 | Gate | Model coverage | Missing discovery | Approved |
 |---|---:|---:|---:|
 | Scoped technical configuration | 825/825 | 0 | 0 |
 | Scoped fitment application | 825/825 | 0 | 0 |
-| Licensed image candidate metadata | 477/825 | 348 | 0 |
-| Scoped maintenance reference | 542/825 | 283 | 0 |
+| Licensed image candidate metadata | 486/825 | 339 | 0 |
+| Scoped maintenance reference | 804/825 | 21 | 0 |
 | Production release | 0/825 | — | 0 |
 
-Fitment records: 987. Maintenance records: 597. Image candidates: 477. Priority 1: 319 models, 250 image candidates and 276 maintenance references by model. Priority 2: 506 models, 227 image candidates and 266 maintenance references by model.
+Fitment records: 987; maintenance records: 859; image candidates: 486. The 780 continuation queue is reconciled against current counts. No master content, runtime import, or DDS deployment changed.
 
-The 780-model continuation queue contains 780 source-documented configuration and fitment models, 441 image candidates by model, and 498 maintenance references by model. The original pilot and continuation queue are disjoint.
+## Outstanding maintenance discovery IDs
+- ASHOK_LEYLAND_CAPTAIN
+- CHERY_ARRIZO_5
+- DAEWOO_CIELO_RACER
+- DAEWOO_TACUMA_REZZO
+- FAW_J6
+- FOTON_TOANO
+- GEELY_AZKARRA
+- GEELY_GX3_PRO
+- GWM_WINGLE_6
+- HINO_LIESSE
+- JAC_N_SERIES
+- JMC_CONQUER
+- MAHINDRA_BOLERO_PICKUP
+- NISSAN_DIESEL_UD_BIG_THUMB
+- NISSAN_DIESEL_UD_CONDOR
+- NISSAN_DIESEL_UD_QUON
+- OMODA_C7
+- RENAULT_SANDERO
+- SCANIA_G_SERIES
+- UD_TRUCKS_KAZET
+- UD_TRUCKS_KUZER
 
-## Remaining release work
+## Release gates
+- Confirm identity, variant, build date, frame/engine/market and exact VIN applicability before publication. Resolve overlapping IDs rather than automatically merging aliases.
+- Fitment: manufacturer-level corroboration, applicability, exclusions, commercial data rights and review. A filter application does not establish broad fitment.
+- Images: candidate identity/generation, actual asset, quality, rights, attribution and commercial-use review. No hotlinks or unapproved substitution.
+- Maintenance: model-specific reference is not a complete service record; validate exact engine/transmission, axle, tyre placard and source rights. Do not infer quantities or approve substitutions.
+- All records remain review-only. DDS #34 first; #35 follows reviewed #34 merge. No research branch merge into DDS or production import without review and explicit release approval.
 
-- Technical: resolve build dates, frame / engine / market / trim and identifier conflicts; verify actual VIN-level coverage before publication. A source-documented partial profile is not a complete specification.
-- Fitment: corroborate distributor/secondary evidence, validate manufacturer part numbers and application constraints, assess data reuse terms, and approve only scoped matching. Do not treat a single filter application as complete per-model fitment.
-- Imagery: 348 models lack candidate metadata. For all 825, review exact image identity, generation and variant, actual asset availability and quality, copyright holder/attribution requirements and intended reuse. Commons rate limiting interrupted the latest candidate-collection batch; respect provider cooldown. No stock-photo or generated-image substitution is approved.
-- Maintenance: 283 models lack reference evidence. For each candidate, confirm the document is applicable to the exact vehicle, axle or engine as relevant, and distinguish supplier estimates from OEM instructions. Do not infer service quantities, tyre substitution, or intervals.
-- Release: preserve the existing NOT_APPROVED and PENDING_REVIEW gates until independent evidence review and commercial-use decisions are recorded.
-
-## Reproduction and reconciliation
-
-Run `python scripts/validate_research_coverage.py` from the repository root to check baseline ID set, batch identity and provenance links, review-only flags and all coverage totals. Use the accompanying coverage index for per-model discovery and the 780 completion queue for the remaining model-level work. This validation is structural, not an independent audit of every source claim or legal approval.
+Reproduce: `python scripts/validate_research_coverage.py` in a complete checkout; in this exercise the structural checks were independently reimplemented over all actual batch files, the Phase 1 ID set and unchanged LFS pointer. LFS payload not re-downloaded and source claims not independently reviewed for commercial release.
