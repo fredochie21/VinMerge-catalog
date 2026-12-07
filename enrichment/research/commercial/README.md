@@ -18,3 +18,5 @@ This sidecar does not replace the master or the research index. It separates sou
 8. Release: pinned full master LFS checksum, CI, independent approval and authorized import/deployment. DDS #34 precedes #35; no automatic research merge.
 
 No commercial-ready models claimed. For the 825-model universe, the preflight identifies missing candidate categories, not necessarily missing applicable systems. All 825 remain held until relevant gates are satisfied.
+
+- `source-rights-and-fitment-exceptions-2026-12-07.md`: high-volume publisher terms and five part-reference exceptions; conditional source-level review only.
