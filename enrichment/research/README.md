@@ -5,10 +5,9 @@ This is an additive, review-only research layer for the frozen master. It is not
 ## What is tracked
 
 - `coverage-index-825.json`: all 825 canonical IDs reconciled against the Phase 1 identifier audit and Phase 2 discovery snapshot in draft PR #9.
-- `jdm-evidence-2026-12-06-001.json`: first four JDM configurations.
-- `master-evidence-2026-12-06-002.json`: second batch, 14 model IDs (12 scoped configurations and two alias-only findings).
+- `*-evidence-*.json`: all evidence batches, reconciled to the coverage index. See the latest closeout checkpoint.
 
-The 295 historical discovery matches are not verified vehicle identifiers. All 5,775 historical detailed slices were planned, not completed. Current counts reflect evidence collected in the two new batches only.
+The historical 295 discovery matches are not verified vehicle identifiers. The 5,775 historical detailed slices were planned, not completed. Current research coverage reflects the reconciled evidence batches, not historical discovery or commercial release.
 
 ## Continue a batch
 
