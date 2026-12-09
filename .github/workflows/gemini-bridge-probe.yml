@@ -1,0 +1,39 @@
+name: Gemini bridge single free-tier probe
+on:
+  push:
+    branches: [integration/gemini-bridge-probe]
+    paths: ['.github/workflows/gemini-bridge-probe.yml']
+permissions:
+  contents: read
+concurrency:
+  group: gemini-bridge-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Single synthetic request
+        env:
+          GEMINI_API_KEY: ${{ secrets.MY_GEMINI_KEY }}
+        shell: python
+        run: |
+          import os, json, urllib.request, urllib.error
+          key = os.environ.get("GEMINI_API_KEY")
+          if not key:
+              raise SystemExit("Missing secret")
+          model = "gemini-3.1-flash-lite"
+          url = "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent"
+          payload = {"contents":[{"parts":[{"text":"Reply with exactly BRIDGE_OK"}]}],"generationConfig":{"maxOutputTokens":64}}
+          req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"x-goog-api-key":key,"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  data = json.load(response)
+          except urllib.error.HTTPError as exc:
+              raise SystemExit("Gemini HTTP status: " + str(exc.code)) from None
+          except Exception:
+              raise SystemExit("Gemini request failed") from None
+          parts = data.get("candidates",[{}])[0].get("content",{}).get("parts",[])
+          if not any(p.get("text","").strip()=="BRIDGE_OK" for p in parts):
+              raise SystemExit("Unexpected response")
+          print("Gemini authentication and synthetic round trip: PASS")
