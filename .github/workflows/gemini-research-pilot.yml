@@ -1,0 +1,47 @@
+name: Gemini research lead pilot
+on:
+  push:
+    branches: [integration/gemini-bridge-probe]
+    paths: ['.github/workflows/gemini-research-pilot.yml']
+permissions:
+  contents: read
+concurrency:
+  group: gemini-research-pilot
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Generate public research leads only
+        shell: python
+        env:
+          GEMINI_API_KEY: ${{ secrets.MY_GEMINI_KEY }}
+        run: |
+          import os,json,urllib.request,urllib.error
+          key=os.environ.get("GEMINI_API_KEY")
+          if not key: raise SystemExit("Missing secret")
+          models=["Honda Fit","Nissan X-Trail","Mazda CX-5"]
+          prompt="For these public vehicle model names: "+", ".join(models)+". Suggest official manufacturer manual portals and search terms for exact transmission fluid specifications. Do not assert capacities, fitment, or verified facts. Return JSON object with leads array; each lead has model, search_terms (array of strings), publisher (string)."
+          body={"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"responseMimeType":"application/json","maxOutputTokens":2048}}
+          req=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",data=json.dumps(body).encode(),headers={"x-goog-api-key":key,"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=60) as r: result=json.load(r)
+          except urllib.error.HTTPError as e: raise SystemExit("HTTP "+str(e.code)) from None
+          except Exception: raise SystemExit("Request failed") from None
+          parts=result["candidates"][0]["content"]["parts"]
+          data=json.loads("".join(p["text"] for p in parts if "text" in p and not p.get("thought")))
+          leads=data["leads"]
+          if not isinstance(leads,list) or not 1<=len(leads)<=12: raise SystemExit("Invalid lead count")
+          clean=[]
+          for lead in leads:
+              if lead["model"] not in models or not isinstance(lead["publisher"],str) or not isinstance(lead["search_terms"],list) or not all(isinstance(t,str) for t in lead["search_terms"]): raise SystemExit("Invalid lead")
+              clean.append({k:lead[k] for k in ("model","publisher","search_terms")})
+          if set(x["model"] for x in clean)!=set(models): raise SystemExit("Missing model")
+          with open("research-leads.json","w") as f: json.dump({"status":"UNVERIFIED_LEAD","production_eligible":False,"leads":clean},f,indent=2)
+          print("Validated research lead count:",len(clean))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gemini-research-leads
+          path: research-leads.json
+          retention-days: 7
