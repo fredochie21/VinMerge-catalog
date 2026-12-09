@@ -1,0 +1,738 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-09-064",
+  "collected_on": "2026-12-09",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "Initial Antigravity evidence batch: OEM Toyota fluid/tyre maintenance references for Priority-1 rollout models plus Wikimedia Commons image candidates for 3 previously unpictured models",
+  "production_eligible": false,
+  "notes": [
+    "Review-only research batch. Does not modify the frozen 825-model Git LFS master or approve production fitment/imagery.",
+    "Transmission and coolant capacities from Toyota Japan owner manuals are reference capacities, not routine drain/refill quantities; confirm exact chassis code, market, rear-AC/equipment options and commercial reuse rights before approval.",
+    "Image candidates record Commons metadata only; inspect actual pixels, confirm badge/market/generation applicability and ingest locally via the visual pipeline before approval."
+  ],
+  "sources": {
+    "toyota-rav4-2410-cv": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/rav4/2410/cv/ja_JP/contents/vhch08se010401.php",
+      "locator": "RAV4 October 2024 petrol manual, Maintenance Data & Vehicle Specifications (MXAA54, M20A-FKS)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-rav4-2410-hev": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/rav4/2410/hev/ja_JP/contents/vhch08se010401.php",
+      "locator": "RAV4 HEV October 2024 hybrid manual, Maintenance Data & Vehicle Specifications (AXAH54, A25A-FXS)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-harrier-2406-cv": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/harrier/2406/cv/ja_JP/contents/vhch08se010401.php",
+      "locator": "Harrier June 2024 petrol manual, Maintenance Data & Vehicle Specifications (MXUA80/MXUA85, M20A-FKS)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-prius-2301-hev": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/prius/2301/hev/ja_JP/contents/vhch08se010401.php",
+      "locator": "Prius January 2023 hybrid manual, Maintenance Data & Vehicle Specifications (ZVW60/ZVW65 2ZR-FXE, MXWH60/MXWH65 M20A-FXS)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-lc250-3009-cv": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/landcruiser250/3009/cv/ja_JP/contents/vhch08se010401.php",
+      "locator": "Land Cruiser 250 manual, Maintenance Data & Vehicle Specifications (TRJ250W 2TR-FE, GDJ250W 1GD-FTV)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "commons-faw_jh6-064": {
+      "publisher": "Wikimedia Commons contributors",
+      "url": "https://commons.wikimedia.org/wiki/File:Siba_Surya_FAW_JH6_(H_8491_OF).jpg",
+      "locator": "File description and licensing section",
+      "kind": "COMMONS_MEDIA_PAGE"
+    },
+    "commons-gwm_cannon-064": {
+      "publisher": "Wikimedia Commons contributors",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Great_Wall_Poer_2.0_Super_Luxury_4x4_in_Buenos_Aires,_Argentina.jpg",
+      "locator": "File description and licensing section",
+      "kind": "COMMONS_MEDIA_PAGE"
+    },
+    "commons-maruti_suzuki_jimny-064": {
+      "publisher": "Wikimedia Commons contributors",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_5_door_IIMS_2024.jpg",
+      "locator": "File description and licensing section",
+      "kind": "COMMONS_MEDIA_PAGE"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "OEM-JP-TOYOTA_RAV4-MXAA54-064",
+      "canonical_model_id_candidate": "TOYOTA_RAV4",
+      "frame_prefix": "MXAA54",
+      "model": "Toyota RAV4",
+      "market": "JP",
+      "document_scope": "2024-10 petrol owner manual maintenance data",
+      "engine": "M20A-FKS",
+      "fuel": "petrol",
+      "drive": "4WD",
+      "transmission": "CVT",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-rav4-2410-cv"
+      ],
+      "claims": {
+        "frame_codes": [
+          "MXAA54"
+        ],
+        "displacement_l": 2.0
+      },
+      "notes": "Scoped to Japanese-market MXAA54 M20A-FKS petrol 4WD manual; do not apply to hybrid or earlier XA30/XA40 generations.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_RAV4-AXAH54-064",
+      "canonical_model_id_candidate": "TOYOTA_RAV4",
+      "frame_prefix": "AXAH54",
+      "model": "Toyota RAV4 HEV",
+      "market": "JP",
+      "document_scope": "2024-10 hybrid owner manual maintenance data",
+      "engine": "A25A-FXS",
+      "motor": "3NM / 4NM",
+      "fuel": "petrol hybrid",
+      "drive": "4WD",
+      "transmission": "Hybrid e-CVT transaxle",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-rav4-2410-hev"
+      ],
+      "claims": {
+        "frame_codes": [
+          "AXAH54"
+        ],
+        "displacement_l": 2.5
+      },
+      "notes": "Scoped to Japanese-market AXAH54 A25A-FXS hybrid E-Four manual; keep engine and PCU coolant loops separate.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_HARRIER-MXUA80-064",
+      "canonical_model_id_candidate": "TOYOTA_HARRIER",
+      "frame_prefix": "MXUA80",
+      "model": "Toyota Harrier",
+      "market": "JP",
+      "document_scope": "2024-06 petrol owner manual maintenance data",
+      "engine": "M20A-FKS",
+      "fuel": "petrol",
+      "drive": "FF / 4WD",
+      "transmission": "CVT",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-harrier-2406-cv"
+      ],
+      "claims": {
+        "frame_codes": [
+          "MXUA80",
+          "MXUA85"
+        ],
+        "displacement_l": 2.0
+      },
+      "notes": "Scoped to Japanese-market MXUA80 (FF) and MXUA85 (4WD) M20A-FKS petrol manual; do not apply to XU10/XU30/XU60 or hybrid AXUH80/85.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_PRIUS-60-064",
+      "canonical_model_id_candidate": "TOYOTA_PRIUS",
+      "frame_prefix": "ZVW60",
+      "model": "Toyota Prius",
+      "market": "JP",
+      "document_scope": "2023-01 hybrid owner manual maintenance data",
+      "engine": "2ZR-FXE / M20A-FXS",
+      "motor": "1VM / 1WM",
+      "fuel": "petrol hybrid",
+      "drive": "FF / 4WD",
+      "transmission": "Hybrid e-Transaxle",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-prius-2301-hev"
+      ],
+      "claims": {
+        "frame_codes": [
+          "ZVW60",
+          "ZVW65",
+          "MXWH60",
+          "MXWH65"
+        ]
+      },
+      "notes": "Scoped to 60-series Prius HEV manual (ZVW60/65 1.8L 2ZR-FXE and MXWH60/65 2.0L M20A-FXS); do not apply to ZVW30/ZVW50 or PHEV.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER_PRADO-250-064",
+      "canonical_model_id_candidate": "TOYOTA_LAND_CRUISER_PRADO",
+      "other_catalog_id_requiring_reconciliation": "TOYOTA_LAND_CRUISER",
+      "frame_prefix": "GDJ250W",
+      "model": "Toyota Land Cruiser 250 / Prado",
+      "market": "JP",
+      "document_scope": "Land Cruiser 250 owner manual maintenance data (J250 Prado series)",
+      "engine": "2TR-FE / 1GD-FTV",
+      "fuel": "petrol / diesel",
+      "drive": "4WD",
+      "transmission": "Automatic",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-lc250-3009-cv"
+      ],
+      "claims": {
+        "frame_codes": [
+          "TRJ250W",
+          "GDJ250W"
+        ]
+      },
+      "notes": "Japanese domestic Land Cruiser 250 (exported as Land Cruiser Prado 250 Series in several markets); verify canonical mapping against J120/J150 Prado vs TOYOTA_LAND_CRUISER before approval.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IMAGE-TITLE-FAW_JH6-064",
+      "canonical_model_id_candidate": "FAW_JH6",
+      "model": "FAW JH6",
+      "market": "Unspecified",
+      "document_scope": "Wikimedia Commons image candidate metadata discovery",
+      "scope_level": "IMAGE_IDENTITY_ONLY",
+      "source_ids": [
+        "commons-faw_jh6-064"
+      ],
+      "notes": "File-page metadata only; inspect actual image and verify generation/rights before approval.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IMAGE-TITLE-GWM_CANNON-064",
+      "canonical_model_id_candidate": "GWM_CANNON",
+      "model": "GWM Cannon / Great Wall Poer",
+      "market": "Unspecified",
+      "document_scope": "Wikimedia Commons image candidate metadata discovery",
+      "scope_level": "IMAGE_IDENTITY_ONLY",
+      "source_ids": [
+        "commons-gwm_cannon-064"
+      ],
+      "notes": "Great Wall Poer is the export sibling/nameplate of GWM Cannon; verify exact badging, cab/grade and rights before approval.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "IMAGE-TITLE-MARUTI_SUZUKI_JIMNY-064",
+      "canonical_model_id_candidate": "MARUTI_SUZUKI_JIMNY",
+      "other_catalog_id_requiring_reconciliation": "SUZUKI_JIMNY",
+      "model": "Maruti Suzuki Jimny (5-door)",
+      "market": "Unspecified",
+      "document_scope": "Wikimedia Commons image candidate metadata discovery",
+      "scope_level": "IMAGE_IDENTITY_ONLY",
+      "source_ids": [
+        "commons-maruti_suzuki_jimny-064"
+      ],
+      "notes": "5-door Jimny is manufactured by Maruti Suzuki in India and exported globally; confirm Maruti Suzuki market/badge fit vs SUZUKI_JIMNY before approval.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [],
+  "maintenance": [
+    {
+      "model_id": "TOYOTA_RAV4",
+      "profile_key": "OEM-JP-TOYOTA_RAV4-MXAA54-064",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-rav4-2410-cv",
+      "source_locator": "Engine oil table, MXAA54 M20A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MXAA54"
+      ],
+      "engine": "M20A-FKS",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-16 (API SP/RC, ILSAC GF-6B); alternatives 0W-20, 5W-30 (API SP/RC, ILSAC GF-6A)",
+      "oil_only_l": 3.5,
+      "oil_and_filter_l": 3.9,
+      "service_condition": "Reference capacity; confirm level via dipstick 5+ min after engine warm-up shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to MXAA54 M20A-FKS; confirm commercial rights and exact vehicle configuration before release."
+    },
+    {
+      "model_id": "TOYOTA_RAV4",
+      "profile_key": "OEM-JP-TOYOTA_RAV4-MXAA54-064",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-rav4-2410-cv",
+      "source_locator": "Radiator table, MXAA54 M20A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MXAA54"
+      ],
+      "engine": "M20A-FKS",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacity_l": 6.9,
+      "service_condition": "Reference capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact vehicle equipment and OEM procedure before service use."
+    },
+    {
+      "model_id": "TOYOTA_RAV4",
+      "profile_key": "OEM-JP-TOYOTA_RAV4-MXAA54-064",
+      "category": "CVT_FLUID_REFERENCE",
+      "source_id": "toyota-rav4-2410-cv",
+      "source_locator": "Transmission table, MXAA54 M20A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MXAA54"
+      ],
+      "engine": "M20A-FKS",
+      "recommended_specification": "Toyota Genuine CVT Fluid FE",
+      "reference_capacity_l": 8.6,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not substitute non-specified fluid; confirm exact transaxle and OEM service procedure."
+    },
+    {
+      "model_id": "TOYOTA_RAV4",
+      "profile_key": "OEM-JP-TOYOTA_RAV4-MXAA54-064",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-rav4-2410-cv",
+      "source_locator": "Tyre and wheel table, MXAA54 M20A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MXAA54"
+      ],
+      "engine": "M20A-FKS",
+      "tyre_size_candidates_as_reported": [
+        "225/65R17 102H",
+        "225/60R18 100H",
+        "235/55R19 101V"
+      ],
+      "cold_pressure_kpa": 230,
+      "service_condition": "Grade/option dependent; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact grade and tyre placard before fitment."
+    },
+    {
+      "model_id": "TOYOTA_RAV4",
+      "profile_key": "OEM-JP-TOYOTA_RAV4-AXAH54-064",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-rav4-2410-hev",
+      "source_locator": "Engine oil table, AXAH54 A25A-FXS HEV",
+      "market": "JP",
+      "frame_codes": [
+        "AXAH54"
+      ],
+      "engine": "A25A-FXS",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-16 (API SP/RC, ILSAC GF-6B); alternatives 0W-20, 5W-30 (API SP/RC, ILSAC GF-6A)",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.3,
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to AXAH54 A25A-FXS HEV."
+    },
+    {
+      "model_id": "TOYOTA_RAV4",
+      "profile_key": "OEM-JP-TOYOTA_RAV4-AXAH54-064",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-rav4-2410-hev",
+      "source_locator": "Radiator table, AXAH54 A25A-FXS HEV",
+      "market": "JP",
+      "frame_codes": [
+        "AXAH54"
+      ],
+      "engine": "A25A-FXS",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "engine_circuit_l": 6.0,
+      "power_control_unit_circuit_l": 1.6,
+      "service_condition": "Engine and PCU cooling circuits are separate",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Keep engine and power control unit coolant circuits separate."
+    },
+    {
+      "model_id": "TOYOTA_RAV4",
+      "profile_key": "OEM-JP-TOYOTA_RAV4-AXAH54-064",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-rav4-2410-hev",
+      "source_locator": "Transmission and rear electric motor tables, AXAH54 A25A-FXS HEV",
+      "market": "JP",
+      "frame_codes": [
+        "AXAH54"
+      ],
+      "engine": "A25A-FXS",
+      "recommended_specification": "Toyota Genuine ATF WS",
+      "transaxle_reference_capacity_l": 3.9,
+      "rear_motor_reference_capacity_l": 1.7,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "E-Four rear electric motor uses separate 1.7 L ATF WS fill."
+    },
+    {
+      "model_id": "TOYOTA_HARRIER",
+      "profile_key": "OEM-JP-TOYOTA_HARRIER-MXUA80-064",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-harrier-2406-cv",
+      "source_locator": "Engine oil table, MXUA80/MXUA85 M20A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MXUA80",
+        "MXUA85"
+      ],
+      "engine": "M20A-FKS",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-16 (API SP/RC, ILSAC GF-6B); alternatives 0W-20, 5W-30 (API SP/RC, ILSAC GF-6A)",
+      "oil_only_l": 3.5,
+      "oil_and_filter_l": 3.9,
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to MXUA80/MXUA85 M20A-FKS petrol."
+    },
+    {
+      "model_id": "TOYOTA_HARRIER",
+      "profile_key": "OEM-JP-TOYOTA_HARRIER-MXUA80-064",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-harrier-2406-cv",
+      "source_locator": "Radiator table, MXUA80/MXUA85 M20A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MXUA80",
+        "MXUA85"
+      ],
+      "engine": "M20A-FKS",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacity_l": 6.9,
+      "service_condition": "Reference capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to MXUA80/MXUA85 M20A-FKS petrol."
+    },
+    {
+      "model_id": "TOYOTA_HARRIER",
+      "profile_key": "OEM-JP-TOYOTA_HARRIER-MXUA80-064",
+      "category": "CVT_FLUID_REFERENCE",
+      "source_id": "toyota-harrier-2406-cv",
+      "source_locator": "Transmission table, MXUA80/MXUA85 M20A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MXUA80",
+        "MXUA85"
+      ],
+      "engine": "M20A-FKS",
+      "recommended_specification": "Toyota Genuine CVT Fluid FE",
+      "reference_capacity_l": 8.6,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not substitute non-specified fluid."
+    },
+    {
+      "model_id": "TOYOTA_HARRIER",
+      "profile_key": "OEM-JP-TOYOTA_HARRIER-MXUA80-064",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-harrier-2406-cv",
+      "source_locator": "Tyre and wheel table, MXUA80/MXUA85 M20A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MXUA80",
+        "MXUA85"
+      ],
+      "engine": "M20A-FKS",
+      "tyre_size_candidates_as_reported": [
+        "225/65R17 102H",
+        "225/60R18 100H",
+        "225/55R19 99V"
+      ],
+      "cold_pressure_kpa": 230,
+      "service_condition": "Grade/option dependent; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact grade and tyre placard before fitment."
+    },
+    {
+      "model_id": "TOYOTA_PRIUS",
+      "profile_key": "OEM-JP-TOYOTA_PRIUS-60-064",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-prius-2301-hev",
+      "source_locator": "Engine oil table, ZVW60/ZVW65 2ZR-FXE & MXWH60/MXWH65 M20A-FXS",
+      "market": "JP",
+      "frame_codes": [
+        "ZVW60",
+        "ZVW65",
+        "MXWH60",
+        "MXWH65"
+      ],
+      "engine": "2ZR-FXE / M20A-FXS",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-16 (API SP/RC, ILSAC GF-6B); alternatives 0W-20, 5W-30 (API SP/RC, ILSAC GF-6A)",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Shared oil refill quantities reported for both 2ZR-FXE and M20A-FXS in 2023-01 Prius manual."
+    },
+    {
+      "model_id": "TOYOTA_PRIUS",
+      "profile_key": "OEM-JP-TOYOTA_PRIUS-60-064",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-prius-2301-hev",
+      "source_locator": "Radiator tables by engine, 2023-01 Prius HEV manual",
+      "market": "JP",
+      "frame_codes": [
+        "ZVW60",
+        "ZVW65",
+        "MXWH60",
+        "MXWH65"
+      ],
+      "engine": "2ZR-FXE / M20A-FXS",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacities_by_engine_l": {
+        "2ZR-FXE": {
+          "engine_circuit": 5.5,
+          "power_control_unit_circuit": 1.5
+        },
+        "M20A-FXS": {
+          "engine_circuit": 6.1,
+          "power_control_unit_circuit": 1.6
+        }
+      },
+      "service_condition": "Engine and PCU cooling circuits are separate",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Keep engine and power control unit coolant circuits separate."
+    },
+    {
+      "model_id": "TOYOTA_PRIUS",
+      "profile_key": "OEM-JP-TOYOTA_PRIUS-60-064",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-prius-2301-hev",
+      "source_locator": "Transmission and 4WD rear electric motor tables, 2023-01 Prius HEV manual",
+      "market": "JP",
+      "frame_codes": [
+        "ZVW60",
+        "ZVW65",
+        "MXWH60",
+        "MXWH65"
+      ],
+      "engine": "2ZR-FXE / M20A-FXS",
+      "recommended_specification": "Toyota Genuine e-Transaxle Fluid TE",
+      "capacities_by_engine_l": {
+        "2ZR-FXE_transaxle": 3.0,
+        "M20A-FXS_transaxle": 3.7,
+        "4WD_rear_electric_motor": 1.39
+      },
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Uses Toyota Genuine e-Transaxle Fluid TE; confirm 2WD vs 4WD (ZVW65/MXWH65)."
+    },
+    {
+      "model_id": "TOYOTA_PRIUS",
+      "profile_key": "OEM-JP-TOYOTA_PRIUS-60-064",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-prius-2301-hev",
+      "source_locator": "Tyre and wheel tables, 2023-01 Prius HEV manual",
+      "market": "JP",
+      "frame_codes": [
+        "ZVW60",
+        "ZVW65",
+        "MXWH60",
+        "MXWH65"
+      ],
+      "engine": "2ZR-FXE / M20A-FXS",
+      "tyre_size_candidates_as_reported": [
+        "195/60R17 90H",
+        "195/50R19 88H"
+      ],
+      "service_condition": "195/50R19 88H listed under M20A-FXS grades; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Cold pressures: 195/60R17 250 kPa front / 240 kPa rear; 195/50R19 240 kPa front / 230 kPa rear."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER_PRADO-250-064",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-lc250-3009-cv",
+      "source_locator": "Engine oil petrol and diesel tables, Land Cruiser 250 manual",
+      "market": "JP",
+      "frame_codes": [
+        "TRJ250W",
+        "GDJ250W"
+      ],
+      "engine": "2TR-FE / 1GD-FTV",
+      "capacities_by_engine": {
+        "2TR-FE_petrol": {
+          "spec": "Toyota SP 0W-20 (alt 5W-30) API SP/RC ILSAC GF-6A",
+          "oil_only_l": 5.5,
+          "oil_and_filter_l": 5.9
+        },
+        "1GD-FTV_diesel": {
+          "spec": "Toyota C5 0W-20 (ACEA C5); alt JASO DL-1 0W-30, 5W-30",
+          "oil_only_l": 6.8,
+          "oil_and_filter_l": 7.3
+        }
+      },
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to J250 series (TRJ250W/GDJ250W); do not apply to J120/J150 without separate manual confirmation."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER_PRADO-250-064",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-lc250-3009-cv",
+      "source_locator": "Radiator petrol and diesel tables, Land Cruiser 250 manual",
+      "market": "JP",
+      "frame_codes": [
+        "TRJ250W",
+        "GDJ250W"
+      ],
+      "engine": "2TR-FE / 1GD-FTV",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacities_by_engine_l": {
+        "2TR-FE_without_rear_ac": 10.0,
+        "2TR-FE_with_rear_ac": 12.4,
+        "1GD-FTV_engine_without_rear_ac": 12.2,
+        "1GD-FTV_engine_with_rear_ac": 14.3,
+        "1GD-FTV_intercooler_circuit": 3.8
+      },
+      "service_condition": "Keep 1GD-FTV engine and intercooler circuits separate; varies by rear AC fitment",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to J250 series (TRJ250W/GDJ250W)."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER_PRADO-250-064",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-lc250-3009-cv",
+      "source_locator": "Automatic transmission tables, Land Cruiser 250 manual",
+      "market": "JP",
+      "frame_codes": [
+        "TRJ250W",
+        "GDJ250W"
+      ],
+      "engine": "2TR-FE / 1GD-FTV",
+      "recommended_specification": "Toyota Genuine ATF WS",
+      "capacities_by_engine_l": {
+        "2TR-FE_petrol": 8.5,
+        "1GD-FTV_diesel": 11.5
+      },
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to J250 series (TRJ250W/GDJ250W)."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER_PRADO-250-064",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-lc250-3009-cv",
+      "source_locator": "Tyre and wheel table, Land Cruiser 250 manual",
+      "market": "JP",
+      "frame_codes": [
+        "TRJ250W",
+        "GDJ250W"
+      ],
+      "engine": "2TR-FE / 1GD-FTV",
+      "tyre_size_candidates_as_reported": [
+        "245/70R18 110H",
+        "265/65R18 114V",
+        "265/70R18 116S",
+        "265/60R20 112H"
+      ],
+      "cold_pressure_kpa": 230,
+      "service_condition": "Grade/option dependent; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to J250 series (TRJ250W/GDJ250W)."
+    }
+  ],
+  "images": [
+    {
+      "model_id": "FAW_JH6",
+      "profile_key": "IMAGE-TITLE-FAW_JH6-064",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Siba_Surya_FAW_JH6_(H_8491_OF).jpg",
+      "file_title": "File:Siba Surya FAW JH6 (H 8491 OF).jpg",
+      "creator": "Sulthan Naufal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_id": "commons-faw_jh6-064",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "visual_match_status": "NOT_CHECKED",
+      "generation_variant_status": "NOT_CHECKED",
+      "commercial_rights_status": "LICENSE_METADATA_RECORDED_NOT_APPROVED",
+      "notes": "Inspect actual pixels; validate model/cab/axle configuration and licence attribution obligations; acquire local bytes and hash before approval."
+    },
+    {
+      "model_id": "GWM_CANNON",
+      "profile_key": "IMAGE-TITLE-GWM_CANNON-064",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2023_Great_Wall_Poer_2.0_Super_Luxury_4x4_in_Buenos_Aires,_Argentina.jpg",
+      "file_title": "File:2023 Great Wall Poer 2.0 Super Luxury 4x4 in Buenos Aires, Argentina.jpg",
+      "creator": "Maxi-Napo-99",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_id": "commons-gwm_cannon-064",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "visual_match_status": "NOT_CHECKED",
+      "generation_variant_status": "NOT_CHECKED",
+      "commercial_rights_status": "LICENSE_METADATA_RECORDED_NOT_APPROVED",
+      "notes": "Great Wall Poer export sibling/alias for GWM Cannon; inspect actual pixels, badging and CC BY 4.0 attribution obligations before approval."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_JIMNY",
+      "profile_key": "IMAGE-TITLE-MARUTI_SUZUKI_JIMNY-064",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_5_door_IIMS_2024.jpg",
+      "file_title": "File:Suzuki Jimny 5 door IIMS 2024.jpg",
+      "creator": "Dzaky Apri V",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_id": "commons-maruti_suzuki_jimny-064",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "visual_match_status": "NOT_CHECKED",
+      "generation_variant_status": "NOT_CHECKED",
+      "commercial_rights_status": "LICENSE_METADATA_RECORDED_NOT_APPROVED",
+      "notes": "5-door Jimny built by Maruti Suzuki in India (shown at IIMS 2024); inspect pixels, confirm Maruti Suzuki market fit vs SUZUKI_JIMNY and CC BY 4.0 attribution before approval."
+    }
+  ]
+}
