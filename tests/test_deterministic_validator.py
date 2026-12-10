@@ -91,7 +91,16 @@ def test_registry_missing_file(redirect_paths):
 
 
 def test_no_task_files(redirect_paths):
-    # Empty queue dir + no schema = no errors (schema check skipped)
+    # Empty queue dir with schema present = no errors
+    _write_json(redirect_paths["queue_schema"], {
+        "type": "object",
+        "required": ["task_id", "status", "agent_id"],
+        "properties": {
+            "task_id": {"type": "string"},
+            "status": {"type": "string"},
+            "agent_id": {"type": "string"},
+        },
+    })
     errors = validate_task_files()
     assert errors == []
 

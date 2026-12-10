@@ -15,6 +15,7 @@ import os
 import sys
 import hashlib
 import argparse
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
@@ -57,7 +58,8 @@ def _archive_path(task_id: str) -> Path:
 
 def _make_task_id(agent_id: str) -> str:
     ts = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    return f"task-{agent_id}-{ts}"
+    uid = uuid.uuid4().hex[:6]
+    return f"task-{agent_id}-{ts}-{uid}"
 
 
 def _load_agent_registry() -> dict[str, dict]:

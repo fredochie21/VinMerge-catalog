@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "updated_at": "2026-12-10",
   "agents": [
     {
@@ -15,6 +15,19 @@
       "max_retries": 2,
       "status": "active",
       "notes": "Corrected pilot passed GA run 48472073211 on integration/gemini-bridge-probe"
+    },
+    {
+      "id": "triggercmd",
+      "display_name": "TRIGGERcmd (local agent execution)",
+      "capabilities": ["local_script_execution", "webhook_trigger", "artisan_commands"],
+      "execution_mode": "webhook",
+      "webhook_ref": "TRIGGERCMD_TOKEN",
+      "free_tier_verified": true,
+      "quota_model": "self_hosted",
+      "cooldown_seconds": 60,
+      "max_retries": 3,
+      "status": "pending_verification",
+      "notes": "TRIGGERcmd can invoke local DDS Artisan commands and enrichment scripts via HTTPS webhook. Register TRIGGERCMD_TOKEN secret to activate. Free for self-hosted use."
     },
     {
       "id": "hercules",
@@ -45,7 +58,7 @@
       "free_tier_verified": false,
       "quota_model": "unknown",
       "status": "connected",
-      "notes": "GitHub App installed with contents:write, issues:write. Quota not confirmed free."
+      "notes": "GitHub App installed with contents:write, issues:write. Free quota not confirmed."
     },
     {
       "id": "opencode",
@@ -89,7 +102,7 @@
       "free_tier_verified": true,
       "quota_model": "session_allowance",
       "status": "active",
-      "notes": "Persistent orchestrator. Writes files; requires shell for git push."
+      "notes": "Persistent orchestrator. Writes files; requires shell approval for git push."
     },
     {
       "id": "github_actions",
