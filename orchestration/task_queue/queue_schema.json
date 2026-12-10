@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VinMerge Task Queue Record",
+  "description": "One enrichment task assigned to one agent for one model+slice batch.",
+  "type": "object",
+  "required": ["task_id", "status", "agent_id", "model_ids", "slices", "created_at"],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "pattern": "^task-[a-z0-9]+-[0-9]{8}T[0-9]{6}Z$",
+      "description": "Stable unique ID: task-{agentid}-{ISO8601 compact UTC}"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["queued", "claimed", "in_progress", "checkpoint", "awaiting_review", "completed", "failed", "cancelled"]
+    },
+    "agent_id": {"type": "string"},
+    "model_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string"},
+      "description": "canonical_model_id values this task covers"
+    },
+    "slices": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string"},
+      "description": "Slice names this task must fill"
+    },
+    "created_at": {"type": "string", "format": "date-time"},
+    "claimed_at": {"type": ["string", "null"], "format": "date-time"},
+    "checkpoint_at": {"type": ["string", "null"], "format": "date-time"},
+    "completed_at": {"type": ["string", "null"], "format": "date-time"},
+    "retry_count": {"type": "integer", "minimum": 0, "default": 0},
+    "max_retries": {"type": "integer", "minimum": 1, "default": 3},
+    "cooldown_until": {"type": ["string", "null"], "format": "date-time"},
+    "checkpoint": {
+      "type": ["object", "null"],
+      "description": "Agent-written resume state: completed model_ids, next slice index, partial evidence",
+      "properties": {
+        "completed_model_ids": {"type": "array", "items": {"type": "string"}},
+        "next_model_index": {"type": "integer"},
+        "partial_evidence": {"type": "object"}
+      }
+    },
+    "evidence_branch": {
+      "type": ["string", "null"],
+      "description": "Git branch where evidence output lives"
+    },
+    "evidence_commit": {"type": ["string", "null"]},
+    "review_required": {"type": "boolean", "default": false},
+    "failure_reason": {"type": ["string", "null"]},
+    "output_artifact": {"type": ["string", "null"]}
+  }
+}

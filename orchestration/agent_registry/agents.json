@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-10",
+  "agents": [
+    {
+      "id": "gemini",
+      "display_name": "Gemini (Google AI Studio)",
+      "capabilities": ["ai_research", "structured_json_output", "lead_generation"],
+      "execution_mode": "github_actions",
+      "workflow": ".github/workflows/gemini-research-pilot.yml",
+      "secret_ref": "MY_GEMINI_KEY",
+      "free_tier_verified": true,
+      "quota_model": "per_day_request_limit",
+      "cooldown_seconds": 3600,
+      "max_retries": 2,
+      "status": "active",
+      "notes": "Corrected pilot passed GA run 48472073211 on integration/gemini-bridge-probe"
+    },
+    {
+      "id": "hercules",
+      "display_name": "Hercules",
+      "capabilities": ["public_source_research"],
+      "execution_mode": "manual_handoff",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "pending_verification",
+      "notes": "Public-source evidence research. Activation and free-tier quota not confirmed."
+    },
+    {
+      "id": "claude",
+      "display_name": "Claude (Anthropic)",
+      "capabilities": ["engineering_review", "code_analysis", "independent_verification"],
+      "execution_mode": "manual_handoff",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "pending_verification",
+      "notes": "Independent engineering review. Treat as manual gate until programmatic execution confirmed."
+    },
+    {
+      "id": "chatgpt",
+      "display_name": "ChatGPT / Codex Connector",
+      "capabilities": ["coordination", "validation", "github_app_writes"],
+      "execution_mode": "github_app",
+      "app_slug": "chatgpt-codex-connector",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "connected",
+      "notes": "GitHub App installed with contents:write, issues:write. Quota not confirmed free."
+    },
+    {
+      "id": "opencode",
+      "display_name": "OpenCode",
+      "capabilities": ["engineering", "enrichment"],
+      "execution_mode": "manual_handoff",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "pending_verification",
+      "notes": "Engineering and enrichment. Free-tier limits not confirmed."
+    },
+    {
+      "id": "antigravity",
+      "display_name": "Antigravity",
+      "capabilities": ["parallel_development", "enrichment"],
+      "execution_mode": "github_actions",
+      "branch_prefix": "antigravity/",
+      "free_tier_verified": false,
+      "quota_model": "credit_gated",
+      "status": "credit_gated",
+      "notes": "Issue #13 authorises workstream pending credits. Branch antigravity/evidence-enrichment-batch-064 exists."
+    },
+    {
+      "id": "github_copilot",
+      "display_name": "GitHub Copilot",
+      "capabilities": ["engineering"],
+      "execution_mode": "manual_handoff",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "pending_activation_verification",
+      "notes": "Subject to verified activation. Do not assume active."
+    },
+    {
+      "id": "kiro_crew",
+      "display_name": "Kiro Crew",
+      "capabilities": [
+        "orchestration", "engineering", "file_authoring",
+        "github_api_reads", "task_queue_management", "ledger_maintenance"
+      ],
+      "execution_mode": "in_session",
+      "free_tier_verified": true,
+      "quota_model": "session_allowance",
+      "status": "active",
+      "notes": "Persistent orchestrator. Writes files; requires shell for git push."
+    },
+    {
+      "id": "github_actions",
+      "display_name": "GitHub Actions",
+      "capabilities": ["deterministic_ci", "schema_validation", "artifact_upload", "scheduled_dispatch"],
+      "execution_mode": "github_actions",
+      "free_tier_verified": true,
+      "quota_model": "2000_minutes_free_per_month",
+      "status": "active",
+      "notes": "Deterministic automation only. No AI calls without an explicit secret-gated step."
+    }
+  ]
+}
