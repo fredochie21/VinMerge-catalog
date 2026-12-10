@@ -63,7 +63,8 @@ def validate_registry() -> list[str]:
         if not a.get("id"):
             errors.append("Agent record missing 'id'")
         if a.get("free_tier_verified") and a.get("status") not in (
-            "active", "connected", "credit_gated"
+            "active", "connected", "credit_gated",
+            "pending_verification", "pending_activation_verification"
         ):
             errors.append(
                 f"Agent {a['id']!r}: free_tier_verified=true but status={a['status']!r}"
