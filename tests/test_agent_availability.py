@@ -95,7 +95,7 @@ def test_check_all_available_count():
 
 def test_cooldown_makes_unavailable(tmp_path, monkeypatch):
     queue_dir = tmp_path / "tasks"
-    queue_dir.mkdir()
+    queue_dir.mkdir(exist_ok=True)
     monkeypatch.setattr(av, "QUEUE_DIR", queue_dir)
 
     # Write a task with a future cooldown for gemini
