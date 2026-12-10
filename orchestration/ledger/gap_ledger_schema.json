@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VinMerge Gap Ledger",
+  "description": "Per-model enrichment gap tracking across all 825 canonical vehicle models.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "lfs_sha256", "model_count", "records"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "generated_at": {"type": "string", "format": "date"},
+    "lfs_sha256": {"type": "string"},
+    "model_count": {"type": "integer", "minimum": 825, "maximum": 825},
+    "records": {
+      "type": "array",
+      "minItems": 825,
+      "maxItems": 825,
+      "items": {"$ref": "#/definitions/ModelGapRecord"}
+    }
+  },
+  "definitions": {
+    "ModelGapRecord": {
+      "type": "object",
+      "required": ["canonical_model_id", "make", "model", "slices"],
+      "properties": {
+        "canonical_model_id": {"type": "string"},
+        "make": {"type": "string"},
+        "model": {"type": "string"},
+        "year_range": {"type": ["string", "null"]},
+        "slices": {
+          "type": "object",
+          "properties": {
+            "vin_identity":           {"$ref": "#/definitions/SliceStatus"},
+            "model_variant_identity": {"$ref": "#/definitions/SliceStatus"},
+            "oem_parts_context":      {"$ref": "#/definitions/SliceStatus"},
+            "vin_history_context":    {"$ref": "#/definitions/SliceStatus"},
+            "aliases_cross_reference":{"$ref": "#/definitions/SliceStatus"},
+            "regional_relevance":     {"$ref": "#/definitions/SliceStatus"},
+            "provenance_confidence":  {"$ref": "#/definitions/SliceStatus"},
+            "specs_configuration":    {"$ref": "#/definitions/SliceStatus"},
+            "maintenance_regional":   {"$ref": "#/definitions/SliceStatus"},
+            "fluids_engine_trans":    {"$ref": "#/definitions/SliceStatus"},
+            "fluids_coolant":         {"$ref": "#/definitions/SliceStatus"},
+            "battery_spec":           {"$ref": "#/definitions/SliceStatus"},
+            "tyres_wheels":           {"$ref": "#/definitions/SliceStatus"},
+            "imagery_rights_cleared": {"$ref": "#/definitions/SliceStatus"}
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "SliceStatus": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["gap", "in_progress", "evidence_pending_review", "verified", "not_applicable"]
+        },
+        "agent_id": {"type": ["string", "null"]},
+        "task_id": {"type": ["string", "null"]},
+        "evidence_refs": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "last_updated": {"type": ["string", "null"], "format": "date"},
+        "conflict_flag": {"type": "boolean", "default": false},
+        "notes": {"type": ["string", "null"]}
+      }
+    }
+  }
+}
