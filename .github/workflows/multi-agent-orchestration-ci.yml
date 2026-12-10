@@ -87,6 +87,10 @@ jobs:
         run: |
           python orchestration/agent_monitor/availability.py
 
+      - name: Demonstrate complete enrichment cycle
+        run: |
+          python scripts/demo_enrichment_cycle.py
+
       - name: Verify no task files claim fabricated evidence
         shell: python
         run: |
