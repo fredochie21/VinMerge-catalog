@@ -1,0 +1,40 @@
+name: Gap Ledger Coverage Report
+
+on:
+  schedule:
+    # Daily at 06:00 UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate dashboard
+        run: |
+          python scripts/status_dashboard.py \
+            --ledger orchestration/ledger/gap_ledger.json \
+            --out    orchestration/dashboard.json \
+            --md     orchestration/DASHBOARD.md
+
+      - name: Upload dashboard artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: orchestration-dashboard-${{ github.run_id }}
+          path: |
+            orchestration/dashboard.json
+            orchestration/DASHBOARD.md
+          retention-days: 30
