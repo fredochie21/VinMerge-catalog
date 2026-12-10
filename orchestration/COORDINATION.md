@@ -10,8 +10,9 @@
 
 | Workstream | Branch | Agent | Status | Blocking |
 |---|---|---|---|---|
-| Orchestration infrastructure | `kiro/multi-agent-orchestration-v1` | Kiro Crew | PR #14 ready, CI green | Awaiting merge |
+| Orchestration infrastructure | `kiro/multi-agent-orchestration-v1` | Kiro Crew | PR #14 ready, CI green (40/40) | Awaiting merge |
 | Gemini research bridge | `integration/gemini-bridge-probe` | Gemini / GH Actions | Active (run 48472073211 ✓) | None |
+| Gemini batch-001 (fluids_engine_trans, 20 models) | `kiro/multi-agent-orchestration-v1` | Gemini | task-gemini-20261210T063739Z-ffe45f queued | PR #14 merge |
 | Evidence enrichment batch-064 | `antigravity/evidence-enrichment-batch-064` | Antigravity | Credit-gated | Credit authorisation |
 | Parts/fitment contracts | `feat/parts-product-master-contracts-2026-11-25` | ChatGPT/Codex | Draft PR #12 | DDS alignment |
 | Phase 2 enrichment | `enrich/phase2-825-final-2026-09-19` | ChatGPT/Codex | Draft PR #9 | Review |
@@ -27,12 +28,12 @@
 | **Gemini** | GitHub Actions | ✓ verified | ✓ | `MY_GEMINI_KEY` set; gemini-3.1-flash-lite; structured JSON output |
 | **GitHub Actions** | Deterministic CI | ✓ | ✓ | 2000 min/month free on public repos |
 | **Kiro Crew** | In-session | ✓ | ✓ | Orchestration, file authoring, API reads |
-| **ChatGPT/Codex** | GitHub App | unconfirmed | ⚠ | App installed with contents:write; quota unknown |
-| **TRIGGERcmd** | Webhook | ✓ (self-hosted) | ✗ pending | Needs TRIGGERCMD_TOKEN + TRIGGERCMD_COMMAND_ID secrets |
+| **ChatGPT/Codex** | GitHub App | ✓ confirmed | ✓ | App installed with contents:write; GitHub auth confirmed 2026-12-10. Complementary engineering + independent validation. |
+| **TRIGGERcmd → Kiro CLI** | Webhook | ✓ (self-hosted) | ✓ | Remote connectivity to Kiro CLI 3.10.1 independently verified 2026-12-10. GitHub auth confirmed. Needs TRIGGERCMD_TOKEN + TRIGGERCMD_COMMAND_ID secrets to activate webhook triggers. |
 | **Antigravity** | GitHub Actions | unconfirmed | ✗ credit-gated | Issue #13 authorises on credit confirm |
 | **Hercules** | manual_handoff | unconfirmed | ✗ | Execution mode not confirmed |
 | **Claude** | manual_handoff | unconfirmed | ✗ | Use as human review gate only |
-| **OpenCode** | manual_handoff | unconfirmed | ✗ | Free-tier limits unconfirmed |
+| **OpenCode** | manual_handoff | unconfirmed | ✗ | Free-tier limits unconfirmed. OpenCode desktop installed on host. |
 | **GitHub Copilot** | manual_handoff | unconfirmed | ✗ | Activation unconfirmed |
 
 ---
@@ -59,7 +60,15 @@ Models: 825 | Duplicates: 0 | Schema errors: 0
 | tyres_wheels | 825 | 0 | 0 |
 | imagery_rights_cleared | 825 | 0 | 0 |
 
-**Priority for next Gemini batch:** `fluids_engine_trans` (825 gaps, highest DDS demand)
+**Next Gemini batch after PR #14 merges:** `fluids_engine_trans` batch-002 (models 21-40), then `fluids_coolant` batch-001.
+
+---
+
+## Active task queue
+
+| Task ID | Agent | Slice | Models | Status | Created |
+|---|---|---|---|---|---|
+| task-gemini-20261210T063739Z-ffe45f | gemini | fluids_engine_trans | 20 (Alfa Romeo → Audi A1) | queued | 2026-12-10T06:37:39Z |
 
 ---
 
@@ -99,5 +108,6 @@ DDS `vinmerge:audit-coverage` reports 8 gap areas. These map to our slices:
 | Merge PR #14 | Human review | Reviewer |
 | Set `TRIGGERCMD_TOKEN` + `TRIGGERCMD_COMMAND_ID` secrets | Repo admin | fredochie21 |
 | Confirm Antigravity credits | Authorisation | fredochie21 |
-| First Gemini enrichment batch after merge | PR #14 merged | Kiro Crew / GH Actions |
+| Run Gemini batch-001 on branch after merge | PR #14 merged | GH Actions (gemini-research-pilot.yml) |
 | DDS contract alignment (PR #12 ↔ PR #33) | Joint review | ChatGPT/Codex + DDS team |
+| Confirm OpenCode/Hercules/Copilot execution modes | Verification | fredochie21 |
