@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.2",
+  "updated_at": "2026-12-10",
+  "agents": [
+    {
+      "id": "gemini",
+      "display_name": "Gemini (Google AI Studio)",
+      "capabilities": ["ai_research", "structured_json_output", "lead_generation"],
+      "execution_mode": "github_actions",
+      "workflow": ".github/workflows/gemini-research-pilot.yml",
+      "secret_ref": "MY_GEMINI_KEY",
+      "free_tier_verified": true,
+      "quota_model": "per_day_request_limit",
+      "cooldown_seconds": 3600,
+      "max_retries": 2,
+      "status": "active",
+      "notes": "Corrected pilot passed GA run 48472073211 on integration/gemini-bridge-probe. Batch-001 assigned 2026-12-10."
+    },
+    {
+      "id": "triggercmd",
+      "display_name": "TRIGGERcmd → Kiro CLI 3.10.1",
+      "capabilities": [
+        "local_script_execution",
+        "webhook_trigger",
+        "artisan_commands",
+        "kiro_cli_invocation"
+      ],
+      "execution_mode": "webhook",
+      "webhook_ref": "TRIGGERCMD_TOKEN",
+      "command_id_ref": "TRIGGERCMD_COMMAND_ID",
+      "free_tier_verified": true,
+      "quota_model": "self_hosted",
+      "cooldown_seconds": 60,
+      "max_retries": 3,
+      "status": "active",
+      "verified_at": "2026-12-10",
+      "kiro_cli_version": "3.10.1",
+      "notes": "TRIGGERcmd remote connectivity to Kiro CLI 3.10.1 independently verified 2026-12-10. GitHub authentication confirmed. TRIGGERCMD_TOKEN and TRIGGERCMD_COMMAND_ID GitHub Actions secrets must be set to activate webhook triggers. Non-interactive task execution finalization in progress."
+    },
+    {
+      "id": "chatgpt",
+      "display_name": "ChatGPT / Codex Connector",
+      "capabilities": [
+        "coordination",
+        "validation",
+        "github_app_writes",
+        "independent_verification",
+        "engineering_review"
+      ],
+      "execution_mode": "github_app",
+      "app_slug": "chatgpt-codex-connector",
+      "free_tier_verified": true,
+      "quota_model": "per_session",
+      "cooldown_seconds": 0,
+      "max_retries": 2,
+      "status": "active",
+      "verified_at": "2026-12-10",
+      "notes": "GitHub App installed with contents:write, issues:write. GitHub authentication independently confirmed 2026-12-10. Serves as complementary engineering and independent validation agent."
+    },
+    {
+      "id": "hercules",
+      "display_name": "Hercules",
+      "capabilities": ["public_source_research"],
+      "execution_mode": "manual_handoff",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "pending_verification",
+      "notes": "Public-source evidence research. Activation and free-tier quota not confirmed. Do not assign automated tasks."
+    },
+    {
+      "id": "claude",
+      "display_name": "Claude (Anthropic)",
+      "capabilities": ["engineering_review", "code_analysis", "independent_verification"],
+      "execution_mode": "manual_handoff",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "pending_verification",
+      "notes": "Independent engineering review. Treat as manual gate until programmatic execution confirmed. Do not assign automated tasks."
+    },
+    {
+      "id": "opencode",
+      "display_name": "OpenCode",
+      "capabilities": ["engineering", "enrichment"],
+      "execution_mode": "manual_handoff",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "pending_verification",
+      "notes": "Engineering and enrichment. Free-tier limits not confirmed. Do not assign automated tasks."
+    },
+    {
+      "id": "antigravity",
+      "display_name": "Antigravity",
+      "capabilities": ["parallel_development", "enrichment"],
+      "execution_mode": "github_actions",
+      "branch_prefix": "antigravity/",
+      "free_tier_verified": false,
+      "quota_model": "credit_gated",
+      "status": "credit_gated",
+      "notes": "Issue #13 authorises workstream pending credits. Branch antigravity/evidence-enrichment-batch-064 exists. Do not assign tasks until credits confirmed."
+    },
+    {
+      "id": "github_copilot",
+      "display_name": "GitHub Copilot",
+      "capabilities": ["engineering"],
+      "execution_mode": "manual_handoff",
+      "free_tier_verified": false,
+      "quota_model": "unknown",
+      "status": "pending_activation_verification",
+      "notes": "Subject to verified activation. Do not assume active. Do not assign automated tasks."
+    },
+    {
+      "id": "kiro_crew",
+      "display_name": "Kiro Crew",
+      "capabilities": [
+        "orchestration", "engineering", "file_authoring",
+        "github_api_reads", "task_queue_management", "ledger_maintenance",
+        "conflict_detection", "schema_validation"
+      ],
+      "execution_mode": "in_session",
+      "free_tier_verified": true,
+      "quota_model": "session_allowance",
+      "status": "active",
+      "notes": "Persistent orchestrator. Writes files; push requires shell approval. TRIGGERcmd bridge provides remote invocation via Kiro CLI 3.10.1."
+    },
+    {
+      "id": "github_actions",
+      "display_name": "GitHub Actions",
+      "capabilities": [
+        "deterministic_ci", "schema_validation", "artifact_upload",
+        "scheduled_dispatch", "gap_ledger_report"
+      ],
+      "execution_mode": "github_actions",
+      "free_tier_verified": true,
+      "quota_model": "2000_minutes_free_per_month",
+      "status": "active",
+      "notes": "Deterministic automation only. No AI calls without an explicit secret-gated step. CI: multi-agent-orchestration-ci.yml (40 tests, 11 steps). Daily ledger report: gap-ledger-report.yml."
+    }
+  ]
+}
