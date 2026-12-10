@@ -23,21 +23,36 @@ jobs:
           if not key: raise SystemExit("Missing secret")
           models=["Honda Fit","Nissan X-Trail","Mazda CX-5"]
           prompt="For these public vehicle model names: "+", ".join(models)+". Suggest official manufacturer manual portals and search terms for exact transmission fluid specifications. Do not assert capacities, fitment, or verified facts. Return JSON object with leads array; each lead has model, search_terms (array of strings), publisher (string)."
-          body={"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"responseMimeType":"application/json","maxOutputTokens":2048}}
+          def normalize(data):
+              leads=data.get("leads") if isinstance(data,dict) else data
+              if not isinstance(leads,list) or not 1<=len(leads)<=12: raise ValueError("Invalid lead count")
+              clean=[]
+              for lead in leads:
+                  if not isinstance(lead,dict) or lead.get("model") not in models or not isinstance(lead.get("publisher"),str) or not lead["publisher"].strip() or not isinstance(lead.get("search_terms"),list) or not lead["search_terms"] or not all(isinstance(t,str) and t.strip() for t in lead["search_terms"]): raise ValueError("Invalid lead")
+                  clean.append({k:lead[k] for k in ("model","publisher","search_terms")})
+              if set(x["model"] for x in clean)!=set(models): raise ValueError("Missing model")
+              return clean
+          fixture=[{"model":m,"publisher":"Test","search_terms":["manual"]} for m in models]
+          assert normalize(fixture)==normalize({"leads":fixture})
+          for invalid in (None,{},[],[None],fixture[:1]):
+              try: normalize(invalid)
+              except ValueError: pass
+              else: raise AssertionError("Invalid fixture accepted")
+          print("Offline parser fixtures: PASS")
+          schema={"type":"OBJECT","properties":{"leads":{"type":"ARRAY","items":{"type":"OBJECT","properties":{"model":{"type":"STRING","enum":models},"publisher":{"type":"STRING"},"search_terms":{"type":"ARRAY","items":{"type":"STRING"}}},"required":["model","publisher","search_terms"]}}},"required":["leads"]}
+          body={"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"responseMimeType":"application/json","responseSchema":schema,"maxOutputTokens":2048}}
           req=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",data=json.dumps(body).encode(),headers={"x-goog-api-key":key,"Content-Type":"application/json"})
           try:
               with urllib.request.urlopen(req,timeout=60) as r: result=json.load(r)
           except urllib.error.HTTPError as e: raise SystemExit("HTTP "+str(e.code)) from None
           except Exception: raise SystemExit("Request failed") from None
-          parts=result["candidates"][0]["content"]["parts"]
-          data=json.loads("".join(p["text"] for p in parts if "text" in p and not p.get("thought")))
-          leads=data["leads"]
-          if not isinstance(leads,list) or not 1<=len(leads)<=12: raise SystemExit("Invalid lead count")
-          clean=[]
-          for lead in leads:
-              if lead["model"] not in models or not isinstance(lead["publisher"],str) or not isinstance(lead["search_terms"],list) or not all(isinstance(t,str) for t in lead["search_terms"]): raise SystemExit("Invalid lead")
-              clean.append({k:lead[k] for k in ("model","publisher","search_terms")})
-          if set(x["model"] for x in clean)!=set(models): raise SystemExit("Missing model")
+          try:
+              parts=result["candidates"][0]["content"]["parts"]
+              data=json.loads("".join(p["text"] for p in parts if isinstance(p,dict) and isinstance(p.get("text"),str) and not p.get("thought")))
+              clean=normalize(data)
+          except (ValueError,TypeError,KeyError,IndexError):
+              with open("quarantine.json","w") as f: json.dump({"status":"INVALID_RESPONSE","production_eligible":False,"response":result},f)
+              raise SystemExit("Invalid research response; quarantined") from None
           with open("research-leads.json","w") as f: json.dump({"status":"UNVERIFIED_LEAD","production_eligible":False,"leads":clean},f,indent=2)
           print("Validated research lead count:",len(clean))
       - uses: actions/upload-artifact@v4
@@ -45,3 +60,10 @@ jobs:
           name: gemini-research-leads
           path: research-leads.json
           retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: gemini-quarantine
+          path: quarantine.json
+          if-no-files-found: ignore
+          retention-days: 3
