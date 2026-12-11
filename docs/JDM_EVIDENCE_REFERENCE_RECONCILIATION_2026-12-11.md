@@ -77,3 +77,18 @@ The next reconciliation layer preserves all 311 manufacturer profile records as 
 The queue uses SHA-256 hashes to identify manufacturer profile payloads without rewriting them. It includes source batch/key references and the source-linked configuration claims needed for review.
 
 **These are triage indicators only.** Exact token overlap does not establish duplicate configuration, fitment or compatibility. Each candidate still requires market, production period, grade, chassis/frame, engine, transmission, drivetrain and source-scope comparison. The 270 unkeyed manufacturer records remain a semantic-deduplication work queue, not missing evidence to be discarded.
+
+
+## Exact-token overlap triage
+
+A separate 117-pair review export was produced from the hash-addressed queue. It groups candidate pairs by exact string overlap without treating the overlap as duplicate proof.
+
+| Triage tier | Candidate pairs |
+|---|---:|
+| Exact model-code and engine-code overlap | 14 |
+| Exact engine-code overlap only | 97 |
+| Exact model-code overlap only | 2 |
+| Exact transmission-text overlap only | 4 |
+| **Total candidate pairs** | **117** |
+
+These pairs involve 79 distinct manufacturer records. None has an exact market-string match between the manufacturer profile and JDM profile. This does not prove market incompatibility: one or both sides may omit the market or use different market labels. It means no candidate can yet be promoted as an exact configuration duplicate. The CSV review export preserves batch/profile keys, derived manufacturer record hashes, source IDs, market claims, exact shared tokens and JDM claim scope.
