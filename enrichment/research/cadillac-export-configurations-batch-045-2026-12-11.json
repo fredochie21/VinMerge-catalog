@@ -1,0 +1,243 @@
+{
+  "batch_id": "CADILLAC-EXPORT-CONFIGURATIONS-BATCH-045-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "CADILLAC_ATS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CADILLAC_CT4",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CADILLAC_CT5",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CADILLAC_CTS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CADILLAC_ESCALADE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CADILLAC_SRX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CADILLAC_XT4",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CADILLAC_XT5",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CADILLAC_XT6",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CADILLAC_XTS",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "CADILLAC_ESCALADE",
+      "market": "North America 2024 / Europe 2019",
+      "engine_options": [
+        {
+          "family": "6.2L V8 petrol",
+          "displacement_cc": 6162,
+          "fuel": "petrol",
+          "transmission": "10AT"
+        },
+        {
+          "family": "3.0L turbo-diesel inline-six",
+          "displacement_cc": null,
+          "fuel": "diesel",
+          "transmission": "10AT"
+        }
+      ],
+      "drive_options": [
+        "2WD",
+        "4WD"
+      ],
+      "source_ids": [
+        "cadillac_escalade_2024_specs",
+        "cadillac_escalade_2019_eu"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Cadillac official 2024 brochure confirms 6.2L V8 and 3.0L turbo-diesel with 10AT and available 4WD; 2019 Europe sheet gives 6.2L V8 6,162 cc. Do not assume the same engine in every market/year."
+    },
+    {
+      "model_id": "CADILLAC_XT4",
+      "market": "China 2019–2023",
+      "engine_options": [
+        {
+          "family": "2.0T variable-cylinder turbo",
+          "displacement_cc": 1998,
+          "fuel": "petrol_turbo",
+          "transmission": "9AT"
+        },
+        {
+          "family": "1.5T turbo direct injection",
+          "displacement_cc": 1498,
+          "fuel": "petrol_turbo",
+          "transmission": "9AT"
+        }
+      ],
+      "drive_options": [
+        "FWD",
+        "AWD"
+      ],
+      "source_ids": [
+        "cadillac_xt4_2019_specs",
+        "cadillac_xt4_2023_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Cadillac official China spec sheets distinguish 1.5T 1,498 cc and 2.0T 1,998 cc, both 9AT; AWD is grade-specific. This is not the North American XT4 engine calibration."
+    },
+    {
+      "model_id": "CADILLAC_XT5",
+      "market": "China 2019 / Europe 2018",
+      "engine_options": [
+        {
+          "family": "2.0T variable-cylinder turbo",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "transmission": "9AT"
+        },
+        {
+          "family": "3.6L V6 petrol",
+          "displacement_cc": 3649,
+          "fuel": "petrol",
+          "transmission": "8AT"
+        }
+      ],
+      "drive_options": [
+        "FWD",
+        "AWD"
+      ],
+      "source_ids": [
+        "cadillac_xt5_china_2019",
+        "cadillac_xt5_europe_2018"
+      ],
+      "status": "DOCUMENTED_MARKET_CONFIGURATION",
+      "notes": "Official Cadillac sources show China 2.0T/9AT and Europe 3.6L V6 3,649 cc/8AT. These are separate destination-market configurations; no global engine mapping is inferred."
+    },
+    {
+      "model_id": "CADILLAC_CT5",
+      "market": "North America 2020",
+      "engine": {
+        "family": "2.0L turbocharged inline-four",
+        "displacement_cc": 1998,
+        "fuel": "petrol_turbo"
+      },
+      "transmission": "10-speed automatic",
+      "drive_options": [
+        "RWD",
+        "AWD"
+      ],
+      "source_ids": [
+        "cadillac_ct5_2020_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Cadillac official 2020 CT5 technical sheet confirms 2.0L turbo engine and 10-speed automatic; drivetrain varies by trim. The 3.0L twin-turbo V6 CT5-V is a separate grade."
+    },
+    {
+      "model_id": "CADILLAC_ATS",
+      "market": "North America 2016",
+      "engine_options": [
+        {
+          "family": "2.0L turbo I4",
+          "displacement_cc": 1998,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "3.6L V6",
+          "displacement_cc": 3564,
+          "fuel": "petrol"
+        }
+      ],
+      "transmissions": [
+        "6AT",
+        "8AT"
+      ],
+      "drive_options": [
+        "RWD",
+        "AWD"
+      ],
+      "source_ids": [
+        "cadillac_ats_2016_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Cadillac official ATS technical sheet documents 2.0T and 3.6L V6 engine families with automatic transmission and RWD/AWD variants. Exact transmission-to-grade mapping remains model-year-specific."
+    }
+  ],
+  "source_register": {
+    "cadillac_escalade_2024_specs": {
+      "publisher": "Cadillac / General Motors",
+      "url": "https://media.cadillac.com/content/dam/Media/images/US/Vehicles/Cadillac/Escalade/2024/2024-Cadillac-Escalade.pdf#page=1",
+      "locator": "2024 Escalade 6.2L V8 and 3.0L turbo-diesel, 10-speed automatic, available 4WD"
+    },
+    "cadillac_escalade_2019_eu": {
+      "publisher": "Cadillac / General Motors",
+      "url": "https://media.cadillac.com/content/dam/Media/documents/INTL/cadillac/2019/crossover-suv/escalade/Tech-Data-Cadillac-Escalade-EN.pdf#page=1",
+      "locator": "Escalade 6.2L V8 6,162 cc, 8-speed automatic, AWD Europe"
+    },
+    "cadillac_xt4_2019_specs": {
+      "publisher": "Cadillac China / General Motors",
+      "url": "https://media.cadillac.com/content/dam/Media/documents/CN/Vehicle_Spec/cadillac/XT4/%E6%96%B0%E8%B1%AA%E5%8D%8E%E8%BF%90%E5%8A%A8SUV%20%E5%87%AF%E8%BF%AA%E6%8B%89%E5%85%8BXT4%E6%8A%80%E6%9C%AF%E5%8F%82%E6%95%B0%E5%8F%8A%E9%85%8D%E7%BD%AE%E8%A1%A8.pdf#page=1",
+      "locator": "XT4 2.0T 1,998 cc, 9AT; FWD and AWD grades"
+    },
+    "cadillac_xt4_2023_specs": {
+      "publisher": "Cadillac China / General Motors",
+      "url": "https://media.cadillac.com/dld/content/Pages/news/cn/zh/2023/May/0528-cadillac-xt4/_jcr_content/rightpar/sectioncontainer_522837556/par/sectioncontainer/par/download/file.res/%E3%80%90%E6%8A%80%E6%9C%AF%E5%8F%82%E6%95%B0%E5%8F%8A%E9%85%8D%E7%BD%AE%E8%A1%A8%E3%80%91%E6%96%B0%E7%BE%8E%E5%BC%8F%E8%BF%90%E5%8A%A8SUV%E5%87%AF%E8%BF%AA%E6%8B%89%E5%85%8B%E5%85%A8%E6%96%B0XT4%20.pdf#page=1",
+      "locator": "XT4 1.5T 1,498 cc and 2.0T 1,998 cc, 9AT; FWD/AWD"
+    },
+    "cadillac_xt5_china_2019": {
+      "publisher": "Cadillac China / General Motors",
+      "url": "https://media.cadillac.com/content/dam/Media/documents/CN/Vehicle_Spec/cadillac/XT5/Cadillac%20XT5%20Product%20Specifications%20-2019.pdf#page=1",
+      "locator": "XT5 China 2.0T variable-cylinder turbo, 9-speed Hydra-Matic"
+    },
+    "cadillac_xt5_europe_2018": {
+      "publisher": "Cadillac Europe / General Motors",
+      "url": "https://media.cadillac.com/content/dam/Media/documents/INTL/cadillac/2019/crossover-suv/xt5/Technische-Daten-Cadillac-XT5-DE.pdf#page=1",
+      "locator": "XT5 Europe 3.6L V6 3,649 cc, 8-speed automatic, AWD"
+    },
+    "cadillac_ct5_2020_specs": {
+      "publisher": "Cadillac / General Motors",
+      "url": "https://media.cadillac.com/content/dam/Media/documents/us/en/2020/ct5/2020-Cadillac-CT5-Specifications.pdf#page=1",
+      "locator": "CT5 2.0L turbo engine and 10-speed automatic; RWD/AWD by grade"
+    },
+    "cadillac_ats_2016_specs": {
+      "publisher": "Cadillac / General Motors",
+      "url": "https://media.cadillac.com/content/dam/Media/documents/us/en/2016/ats/2016-Cadillac-ATS-Specifications.pdf#page=1",
+      "locator": "ATS 2.0L turbo and 3.6L V6; 6AT/8AT; RWD/AWD"
+    }
+  },
+  "not_yet_researched": [
+    "CADILLAC_CT4",
+    "CADILLAC_CTS",
+    "CADILLAC_SRX",
+    "CADILLAC_XT6",
+    "CADILLAC_XTS"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Cadillac Batch 045 includes five partially researched canonical models; five remain queued.",
+    "Cadillac China and North America specifications differ substantially; market and production year are mandatory configuration dimensions.",
+    "The 3.0L diesel Escalade and 6.2L V8 are distinct market/powertrain records; do not generalize the US gasoline engine to all export models.",
+    "Cadillac CT5-V/CT5-V Blackwing and other performance derivatives are separate powertrain/grade records.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
