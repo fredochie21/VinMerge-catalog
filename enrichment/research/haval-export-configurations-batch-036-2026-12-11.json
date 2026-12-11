@@ -1,0 +1,214 @@
+{
+  "batch_id": "HAVAL-EXPORT-CONFIGURATIONS-BATCH-036-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "HAVAL_DARGO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HAVAL_H2",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HAVAL_H6",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HAVAL_H9",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HAVAL_JOLION",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "HAVAL_H6",
+      "market": "Global/Thailand RHD export",
+      "engine_options": [
+        {
+          "code": "GW4B15",
+          "displacement_cc": 1499,
+          "fuel": "petrol_turbo",
+          "transmission": "7DCT"
+        },
+        {
+          "code": "GW4C20B",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "transmission": "9DCT",
+          "drive": "4WD on specified grade"
+        },
+        {
+          "family": "1.5T hybrid",
+          "displacement_cc": 1499,
+          "fuel": "hybrid_petrol",
+          "motor_power_kw": 130,
+          "system_power_kw": 179,
+          "drive": "2WD"
+        }
+      ],
+      "source_ids": [
+        "haval_h6_1_5gdit_7dct",
+        "haval_h6_hybrid_thailand",
+        "haval_h6_2024_range"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "GWM official data identifies GW4B15 1.5GDIT + wet 7DCT; Thailand RHD hybrid uses 1.5T + 130 kW motor, 179 kW system output and 2WD. Later 2.0T + 9DCT/4WD is a separate grade."
+    },
+    {
+      "model_id": "HAVAL_JOLION",
+      "market": "Global/Laos/Thailand export",
+      "engine_options": [
+        {
+          "family": "1.5T",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "transmission": "7DCT"
+        },
+        {
+          "family": "1.5T HEV",
+          "displacement_cc": null,
+          "fuel": "hybrid_petrol",
+          "transmission": "DHT"
+        }
+      ],
+      "source_ids": [
+        "haval_jolion_global_launch",
+        "haval_jolion_hybrid"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "GWM official Laos launch confirms 1.5T + 7DCT; hybrid Jolion uses 1.5T plus electric motor and DHT. Exact displacement, engine code and market-specific drive type remain pending."
+    },
+    {
+      "model_id": "HAVAL_H2",
+      "market": "China/Export",
+      "engine": {
+        "family": "1.5T turbo petrol",
+        "displacement_cc": null,
+        "fuel": "petrol_turbo"
+      },
+      "transmissions": [
+        "6MT",
+        "6AT"
+      ],
+      "drive": "2WD on cited launch grade",
+      "source_ids": [
+        "haval_h2_2014_launch"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "GWM official launch identifies 1.5T and 6MT; launch release confirms Elite 2WD. Other 6AT/4WD grades require separate market evidence."
+    },
+    {
+      "model_id": "HAVAL_H9",
+      "market": "Australia/Middle East export",
+      "engine_options": [
+        {
+          "family": "2.0T petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "transmission": "8AT"
+        },
+        {
+          "family": "2.4T diesel",
+          "displacement_cc": null,
+          "fuel": "diesel",
+          "transmission": "9AT"
+        }
+      ],
+      "drive": "TOD intelligent 4WD",
+      "source_ids": [
+        "haval_h9_2024_middle_east",
+        "haval_h9_2017_australia"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "GWM official release confirms new 2.0T petrol + 8AT and TOD 4WD for Middle East; a separate 2025 release documents 2.4T diesel + 9AT. Do not merge the two engine families."
+    },
+    {
+      "model_id": "HAVAL_DARGO",
+      "market": "Global/China 2026",
+      "engine": {
+        "family": "2.0T GDIT petrol",
+        "displacement_cc": null,
+        "fuel": "petrol_turbo"
+      },
+      "transmission": "7DCT",
+      "drive": "4WD on cited full version",
+      "source_ids": [
+        "haval_dargo_2021_global",
+        "haval_dargo_2026_update"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "GWM official material identifies Dargo 2.0T full version and later 2026 Dargo; exact engine code, displacement and transmission/drive pairing require the destination technical sheet."
+    }
+  ],
+  "source_register": {
+    "haval_h6_1_5gdit_7dct": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news_detail-2942.html",
+      "locator": "H6 1.5GDIT engine code GW4B15 and wet-type 7DCT; 124 kW/285 Nm"
+    },
+    "haval_h6_hybrid_thailand": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news/3401193.html",
+      "locator": "RHD H6 HEV 1.5T + 130 kW motor; 179 kW system output; 2WD"
+    },
+    "haval_h6_2024_range": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news/3403413.html",
+      "locator": "H6 1.5T+7DCT and 2.0T+9DCT power combinations"
+    },
+    "haval_jolion_global_launch": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news/3401800.html",
+      "locator": "Jolion 1.5T and 7DCT; H6 1.5GDIT + 7DCT"
+    },
+    "haval_jolion_hybrid": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news/3402411.html",
+      "locator": "Jolion/H6 hybrid family and regional powertrain launch"
+    },
+    "haval_h2_2014_launch": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news_detail-1591.html",
+      "locator": "Haval H2 1.5T + 6MT; Elite 2WD"
+    },
+    "haval_h9_2024_middle_east": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news/3403527.html",
+      "locator": "Haval H9 2.0T petrol + 8AT, TOD intelligent 4WD"
+    },
+    "haval_h9_2017_australia": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news_detail-2910.html",
+      "locator": "Haval H9 2.0T petrol 180 kW/355 Nm"
+    },
+    "haval_dargo_2021_global": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news/3401339.html",
+      "locator": "Haval Dargo 2.0T full version"
+    },
+    "haval_dargo_2026_update": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news/3403821.html",
+      "locator": "2026 HAVAL DARGO model update"
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "HAVAL Batch 036 covers all five HAVAL canonical models in the gap ledger; five evidence profiles are partial and pending review.",
+    "HAVAL is a distinct make namespace from GWM pickup models; the shared parent company does not justify merging model records.",
+    "Commercial grade labels (1.5GDIT, 2.0T, HEV, 4WD) must remain separate from exact engine codes and displacement.",
+    "Dargo and H9 engine/drive combinations are market-specific; the source does not provide all exact engine codes or displacements.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
