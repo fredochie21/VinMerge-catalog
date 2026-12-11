@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Read-only, reproducible VINMERGE 825-model identifier audit.
 
+Diagnostic checkpoint: 2026-12-11 authoritative LFS re-run.
+
 Usage:
   python scripts/validate_identifier_audit_snapshot.py /path/to/VINMERGE_master.json
 
