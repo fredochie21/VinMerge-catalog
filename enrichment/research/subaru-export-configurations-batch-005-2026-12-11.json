@@ -41,7 +41,7 @@
     },
     {
       "canonical_model_id": "SUBARU_SAMBAR",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "SUBARU_TRIBECA",
@@ -482,6 +482,41 @@
       ],
       "status": "DOCUMENTED_CONFIGURATION",
       "notes": "2007 B9 Tribeca service-manual identification decodes WXEBY2U as 3.0L AWD, USA/Canada destination, five-seat grade and 5AT; engine family EZ30. This is one market/year-specific example, not all Tribeca variants."
+    },
+    {
+      "profile_key": "SUBARU_SAMBAR_S500J_S510J_TRUCK_001",
+      "canonical_model_id": "SUBARU_SAMBAR",
+      "family": "Sambar Truck S500J/S510J (Daihatsu-supplied OEM generation)",
+      "market_scope": "Japan-market high-roof / Grand Cab truck grades in Subaru's 2018 specification",
+      "production_period": "2018-06 specification snapshot; exact build-date boundaries not stated in source",
+      "model_codes": [
+        "S500J",
+        "S510J"
+      ],
+      "engine_options": [
+        {
+          "code": "KF",
+          "displacement_cc": 658,
+          "fuel": "petrol",
+          "cylinders": 3,
+          "configuration": "DOHC"
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "AWD"
+      ],
+      "transmission_options": [
+        "5-speed manual",
+        "4-speed automatic"
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_2018_JAPAN_TRUCK_SPEC",
+      "source_ids": [
+        "subaru_sambar_2018_truck_environment_specs",
+        "subaru_sambar_2012_oem_change"
+      ],
+      "notes": "Subaru's June 2018 Sambar Truck environmental specification identifies EBD-S500J (2WD) and EBD-S510J (AWD), KF 658 cc inline-three DOHC petrol, and 5MT/4AT combinations. Subaru's 2012 launch release states the redesigned Sambar range was OEM-supplied by Daihatsu. This is a scoped later-generation truck profile only; it must not overwrite or be generalized to earlier Subaru-developed rear-engine Sambar truck/van/Dias configurations, or to the Sambar Van."
     }
   ],
   "source_register": {
@@ -599,11 +634,19 @@
       "publisher": "SUBARU service manual mirror",
       "url": "https://jdmfsm.info/Auto/Japan/Subaru/Tribeca/WX%20B9%20Tribeca%20Tribeca%20%282006-2014%29/2007%20B9%20Tribeca%20WX%20Service%20Manual%20USDM/GENERAL%20INFORMATION%20SECTION.pdf#page=12",
       "locator": "2007 B9 Tribeca model number WXEBY2U: 3.0L AWD, US/Canada destination, 5-seat grade, 5AT; EZ30 engine."
+    },
+    "subaru_sambar_2018_truck_environment_specs": {
+      "publisher": "Subaru Corporation",
+      "url": "https://www.subaru.co.jp/products/car-info/pdf/sam_track_180605.pdf#page=1",
+      "locator": "June 2018 Sambar Truck environmental specification: S500J/S510J; KF 0.658 L; 2WD/AWD; 5MT/4AT."
+    },
+    "subaru_sambar_2012_oem_change": {
+      "publisher": "Subaru Corporation",
+      "url": "https://www.subaru.co.jp/news/archives/12_04_06/12_04_02.html",
+      "locator": "2 April 2012 redesigned Sambar launch; Subaru confirms truck and van supplied by Daihatsu under OEM agreement."
     }
   },
-  "not_yet_researched": [
-    "SUBARU_SAMBAR"
-  ],
+  "not_yet_researched": [],
   "production_eligible": false,
   "fitment_records": 0,
   "notes": [
