@@ -81,7 +81,18 @@ def main() -> int:
             pilot_profiles[pair] = profile
             candidate_model = profile.get("canonical_model_id_candidate")
             if candidate_model:
-                pilot_by_model[candidate_model].append({"batch": batch_id, "key": key, "scope": profile.get("scope_level") or profile.get("document_scope")})
+                pilot_claim_fields = ("market", "model", "generation", "model_codes", "type_code",
+                                      "frame_prefix", "engine", "engine_code", "engine_codes",
+                                      "transmission", "transmission_codes", "drivetrain", "body",
+                                      "production_period", "model_year", "source_ids", "claims")
+                pilot_by_model[candidate_model].append({
+                    "batch": batch_id,
+                    "key": key,
+                    "scope": profile.get("scope_level") or profile.get("document_scope"),
+                    "source_fact_status": profile.get("source_fact_status"),
+                    "publication_status": profile.get("publication_status"),
+                    "profile_claims": {field: profile[field] for field in pilot_claim_fields if field in profile}
+                })
 
     missing_payload_refs = sorted(set(expected_refs) - set(pilot_profiles))
     orphan_payload_profiles = sorted(set(pilot_profiles) - set(expected_refs))
