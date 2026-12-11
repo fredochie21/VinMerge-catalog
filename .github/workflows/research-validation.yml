@@ -92,12 +92,21 @@ jobs:
           assert len(matrix_ids) == len(set(matrix_ids)) == 825
           assert len(field_names) == 19
           assert matrix["counts"]["field_slots"] == 825 * 19
+          evidence_slots = 0
+          evidence_values = 0
           for model in matrix["models"]:
               assert set(model["fields"]) == field_names
               for item in model["fields"].values():
-                  assert item["status"] in {"PENDING_REVIEW_SLICE_ONLY", "GAP", "UNMAPPED"}
-                  assert item["source_refs"] == [] and item["field_value_count"] == 0
-          print("PASS: 825 x 19 field-level tracking slots; unresearched fields remain explicit.")
+                  assert item["status"] in {"PENDING_REVIEW_SLICE_ONLY", "GAP", "UNMAPPED", "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW"}
+                  if item["status"] == "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW":
+                      assert item["source_refs"] and item["field_value_count"] > 0
+                      evidence_slots += 1
+                      evidence_values += item["field_value_count"]
+                  else:
+                      assert item["source_refs"] == [] and item["field_value_count"] == 0
+          assert evidence_slots == matrix["counts"]["fields_with_external_source_evidence"] == 15
+          assert evidence_values == matrix["counts"]["direct_field_values_recorded"] == 41
+          print("PASS: 825 x 19 field slots; 15 evidence-backed slots/41 field values remain pending market review.")
 
           tech = json.loads((root / "enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json").read_text())
           source_ids = {x["source_id"] for x in tech["source_register"]}
