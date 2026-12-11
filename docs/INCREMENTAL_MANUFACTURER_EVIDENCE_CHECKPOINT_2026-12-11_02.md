@@ -14,14 +14,14 @@ The manufacturer checkpoint index has been reconciled after this increment:
 | Manufacturers in authoritative gap ledger | 85 |
 | Manufacturer batches | 50 |
 | Canonical models represented by those batches | 617 |
-| Canonical models with at least one profile | 277 |
-| Profile records | 299 |
-| Canonical models still unprofiled inside those batches | 340 |
+| Canonical models with at least one profile | 279 |
+| Profile records | 301 |
+| Canonical models still unprofiled inside those batches | 338 |
 | Canonical models outside all existing batches | 208 |
 | Gemini reserved model IDs | 20 |
 | Outside-batch IDs not reserved by Gemini | 188 |
 
-Arithmetic: 277 + 340 = 617; 20 + 188 = 208. The 20 Gemini reservations remain queued under `task-gemini-20261210T063739Z-ffe45f` and were not reassigned.
+Arithmetic: 279 + 338 = 617; 20 + 188 = 208. The 20 Gemini reservations remain queued under `task-gemini-20261210T063739Z-ffe45f` and were not reassigned.
 
 ## New source-backed profiles added in this increment
 
