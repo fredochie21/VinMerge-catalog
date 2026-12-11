@@ -27,9 +27,9 @@ The manufacturer evidence batches below do not silently change these authoritati
 50 manufacturer batches are present under `enrichment/research/`, batches 003–052.
 
 - 617 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 50 manufacturers.
-- 278 canonical models have one or more configuration evidence profiles.
-- 300 profile records have been collected.
-- 339 canonical models within those 50 manufacturers remain explicitly unprofiled and queued.
+- 280 canonical models have one or more configuration evidence profiles.
+- 302 profile records have been collected.
+- 337 canonical models within those 50 manufacturers remain explicitly unprofiled and queued.
 - 35 manufacturers / 208 canonical models remain outside these batches.
 - 20 model IDs are reserved by the existing Gemini task; 188 of the remaining models are not reserved by that task.
 
@@ -119,7 +119,7 @@ These are incremental evidence checkpoints, not manufacturer-completion claims. 
 - The 50 batch files were checked in six groups against the authoritative 825-model gap ledger. All 50 manufacturer scopes are now exact and each batch has unique IDs. Two scope defects were corrected:
   - Infiniti: removed noncanonical Q30/Q70 assignments and restored canonical G/M records.
   - Scania: replaced noncanonical XT in the canonical batch with SCANIA_K_SERIES. The XT evidence is preserved separately as an unassigned observation; it is not treated as K Series evidence.
-- For all 50 batches, per-file canonical IDs, profile containment, research-pending lists and index counts were checked. The aggregate index now reconciles to 617 batched models, 278 profiled canonical models, 300 evidence records and 339 unprofiled models; 208 remain outside batches.
+- For all 50 batches, per-file canonical IDs, profile containment, research-pending lists and index counts were checked. The aggregate index now reconciles to 617 batched models, 280 profiled canonical models, 302 evidence records and 337 unprofiled models; 208 remain outside batches.
 - Gemini reservation reconciliation: task `task-gemini-20261210T063739Z-ffe45f` remains `queued`; all 20 IDs remain reserved. `claimed_at`, `completed_at`, `evidence_branch`, `evidence_commit` and `output_artifact` are null. No completed agent output exists to count. Do not release or reassign those 20 IDs.
 - The exact script `scripts/validate_manufacturer_batch_coverage.py` has been inspected and its checks were reproduced through the GitHub repository data, but the script itself has **not** been executed in a checked-out repository runtime. The 50-file manual reconciliation is not represented as a successful script run. The identifier audit validator remains separately gated on its exact corrected snapshot and case register.
 - No 825-model baseline, production catalogue, main branch, or fitment data was modified.
