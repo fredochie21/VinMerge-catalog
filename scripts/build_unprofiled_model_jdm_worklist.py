@@ -58,12 +58,19 @@ def main():
             model = by_id[model_id]
             batched.append(evidence_row(model, "BATCHED_UNPROFILED", batch_meta["path"], order))
 
-    outside = []
+    outside_namespaces = {}
     for make in index.get("remaining_manufacturers", []):
         for model_id in make.get("canonical_model_ids", []):
-            if model_id in reserved:
-                continue
-            outside.append(evidence_row(by_id[model_id], "OUTSIDE_BATCH_UNRESERVED"))
+            outside_namespaces.setdefault(model_id, set()).add(make["make"])
+    outside = []
+    for model_id, make_names in sorted(outside_namespaces.items()):
+        if model_id in reserved:
+            continue
+        row = evidence_row(by_id[model_id], "OUTSIDE_BATCH_UNRESERVED")
+        row["make_namespace_candidates"] = sorted(make_names)
+        row["make"] = next(iter(make_names)) if len(make_names) == 1 else None
+        row["duplicate_listing_count"] = len(make_names)
+        outside.append(row)
 
     if len(batched) != index["totals"]["canonical_models_in_batches_not_yet_profiled"]:
         raise SystemExit(f"Expected 337 batched unprofiled models, found {len(batched)}")
