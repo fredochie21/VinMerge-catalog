@@ -155,6 +155,16 @@ jobs:
           path: /tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json
           retention-days: 1
 
+      - name: Build source-linked technical field candidate overlay
+        run: python scripts/build_technical_field_candidate_overlay.py --output /tmp/vinmerge-technical-field-candidate-overlay-2026-12-11.json
+
+      - name: Upload technical field candidate overlay
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-technical-field-candidate-overlay-${{ github.run_id }}
+          path: /tmp/vinmerge-technical-field-candidate-overlay-2026-12-11.json
+          retention-days: 1
+
       - name: Diagnose baseline LFS identifier audit (accepted corrected snapshot not recovered)
         continue-on-error: true
         run: |
