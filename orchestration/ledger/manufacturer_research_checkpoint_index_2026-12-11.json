@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 39,
-    "manufacturers_with_partial_evidence": 39,
-    "manufacturers_remaining": 46,
-    "canonical_models_in_batches": 544,
-    "canonical_models_with_profiles": 192,
-    "profile_records": 207,
-    "canonical_models_in_batches_not_yet_profiled": 352,
-    "canonical_models_not_in_any_batch": 281,
+    "manufacturer_batches": 40,
+    "manufacturers_with_partial_evidence": 40,
+    "manufacturers_remaining": 45,
+    "canonical_models_in_batches": 552,
+    "canonical_models_with_profiles": 197,
+    "profile_records": 212,
+    "canonical_models_in_batches_not_yet_profiled": 355,
+    "canonical_models_not_in_any_batch": 273,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 261
+    "remaining_models_not_reserved": 253
   },
   "existing_agent_reservations": [
     {
@@ -404,6 +404,15 @@
       "canonical_models_with_profiles": 8,
       "canonical_models_not_yet_profiled": 2,
       "path": "enrichment/research/maruti-suzuki-export-configurations-batch-041-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "SSANGYONG",
+      "canonical_models_in_batch": 8,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/ssangyong-export-configurations-batch-042-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
@@ -897,20 +906,6 @@
       ]
     },
     {
-      "make": "SSANGYONG",
-      "model_count": 8,
-      "canonical_model_ids": [
-        "SSANGYONG_ACTYON",
-        "SSANGYONG_KORANDO",
-        "SSANGYONG_KYRON",
-        "SSANGYONG_MUSSO",
-        "SSANGYONG_REXTON",
-        "SSANGYONG_RODIUS_STAVIC",
-        "SSANGYONG_TIVOLI",
-        "SSANGYONG_TORRES"
-      ]
-    },
-    {
       "make": "TESLA",
       "model_count": 4,
       "canonical_model_ids": [
@@ -1007,6 +1002,7 @@
     "Changan Batch 037 is included; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
     "Jaguar Batch 038 is included; remaining manufacturer IDs are recalculated from the authoritative gap ledger.",
     "Citroën and Opel are included in batches 039–040; remaining manufacturer/model IDs are recalculated from the authoritative gap ledger.",
-    "Maruti Suzuki Batch 041 is included as a separate canonical make from Suzuki; no manufacturer alias is inferred."
+    "Maruti Suzuki Batch 041 is included as a separate canonical make from Suzuki; no manufacturer alias is inferred.",
+    "SsangYong Batch 042 is included; the SSANGYONG namespace remains distinct from the current KG Mobility brand label."
   ]
 }
