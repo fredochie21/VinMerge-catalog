@@ -7,6 +7,8 @@ Run after fetching origin/enrich/evidence-pilot-jdm-2026-12-06.
 from __future__ import annotations
 
 import json
+import hashlib
+import argparse
 import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -30,6 +32,9 @@ def git_json(ref: str, path: str):
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--review-output", type=Path, default=Path("/tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json"))
+    args = parser.parse_args()
     crosswalk = load_json(CROSSWALK_PATH)
     index = load_json(INDEX_PATH)
     xrows = crosswalk["models"]
@@ -45,6 +50,7 @@ def main() -> int:
             expected_refs[pair] = mid
 
     pilot_profiles = {}
+    pilot_by_model = defaultdict(list)
     pilot_missing_keys = []
     pilot_key_duplicates = []
     pilot_key_to_batch = {}
@@ -73,6 +79,9 @@ def main() -> int:
             else:
                 pilot_key_to_batch[key] = batch_id
             pilot_profiles[pair] = profile
+            candidate_model = profile.get("canonical_model_id_candidate")
+            if candidate_model:
+                pilot_by_model[candidate_model].append({"batch": batch_id, "key": key, "scope": profile.get("scope_level") or profile.get("document_scope")})
 
     missing_payload_refs = sorted(set(expected_refs) - set(pilot_profiles))
     orphan_payload_profiles = sorted(set(pilot_profiles) - set(expected_refs))
@@ -91,12 +100,33 @@ def main() -> int:
     manufacturer_key_duplicates = []
     manufacturer_missing_keys = []
     manufacturer_profile_records = 0
+    manufacturer_review_queue = []
     for batch_meta in index["batches"]:
         batch = load_json(ROOT / batch_meta["path"])
         profiles = batch.get("documented_profiles", batch.get("profiles", []))
         manufacturer_profile_records += len(profiles)
         for profile in profiles:
             key = profile.get("profile_key")
+            model_id = profile.get("canonical_model_id") or profile.get("model_id")
+            canonical_profile = json.dumps(profile, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+            digest = hashlib.sha256(canonical_profile).hexdigest()
+            candidate_refs = pilot_by_model.get(model_id, [])
+            claim_fields = ("family", "generation", "market", "market_scope", "production_period",
+                            "model_codes", "type_code", "engine", "engine_options", "powertrain",
+                            "transmission", "transmission_codes", "drivetrain", "body", "variants",
+                            "source_ids", "status")
+            manufacturer_review_queue.append({
+                "manufacturer_batch_path": batch_meta["path"],
+                "canonical_model_id": model_id,
+                "profile_key": key,
+                "derived_record_ref": "sha256:" + digest,
+                "derived_record_sha256": digest,
+                "stable_source_profile_key_present": bool(key),
+                "candidate_jdm_profile_refs_same_canonical_model": candidate_refs,
+                "candidate_jdm_profile_ref_count": len(candidate_refs),
+                "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW" if candidate_refs else "NO_JDM_CROSSWALK_CANDIDATE",
+                "configuration_claims_present": {field: profile[field] for field in claim_fields if field in profile}
+            })
             if not key:
                 manufacturer_missing_keys.append({
                     "path": batch_meta["path"],
@@ -130,6 +160,9 @@ def main() -> int:
         "manufacturer_profiles_missing_profile_key": len(manufacturer_missing_keys),
         "manufacturer_unkeyed_profile_examples": manufacturer_missing_keys[:10],
         "manufacturer_duplicate_profile_keys": len(manufacturer_key_duplicates),
+        "manufacturer_review_queue_records": len(manufacturer_review_queue),
+        "manufacturer_review_queue_unkeyed_records": sum(not x["stable_source_profile_key_present"] for x in manufacturer_review_queue),
+        "manufacturer_review_queue_records_with_same_model_jdm_candidates": sum(bool(x["candidate_jdm_profile_ref_count"]) for x in manufacturer_review_queue),
         "exact_profile_key_overlap_between_branches": len(exact_key_overlap),
         "fitment_records_read_from_source_batches": fitment_count,
         "maintenance_records_read_from_source_batches": maintenance_count,
@@ -141,6 +174,17 @@ def main() -> int:
         "authoritative_completion_credit": 0,
         "production_eligible": False
     }
+    args.review_output.parent.mkdir(parents=True, exist_ok=True)
+    review_payload = {
+        "schema_version": "1.0.0",
+        "status": "RESEARCH_REVIEW_QUEUE_NOT_DEDUPLICATED",
+        "source_branch": SOURCE_REF,
+        "authoritative_branch": "research/audit-continuation-2026-12-11",
+        "records": manufacturer_review_queue,
+        "policy": "Derived SHA-256 references identify immutable manufacturer profile payloads without rewriting them. Same canonical model creates a candidate review relation only; it is not evidence of duplicate configuration or fitment."
+    }
+    args.review_output.write_text(json.dumps(review_payload, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    summary["review_queue_output"] = str(args.review_output)
     print(json.dumps(summary, indent=2, sort_keys=True))
     if missing_payload_refs:
         print("Missing crosswalk references:", json.dumps(missing_payload_refs[:20]))
