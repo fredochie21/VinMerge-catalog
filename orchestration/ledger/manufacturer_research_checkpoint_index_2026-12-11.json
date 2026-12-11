@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 27,
-    "manufacturers_with_partial_evidence": 27,
-    "manufacturers_remaining": 58,
-    "canonical_models_in_batches": 443,
-    "canonical_models_with_profiles": 136,
-    "profile_records": 151,
-    "canonical_models_in_batches_not_yet_profiled": 307,
-    "canonical_models_not_in_any_batch": 382,
+    "manufacturer_batches": 29,
+    "manufacturers_with_partial_evidence": 29,
+    "manufacturers_remaining": 56,
+    "canonical_models_in_batches": 463,
+    "canonical_models_with_profiles": 146,
+    "profile_records": 161,
+    "canonical_models_in_batches_not_yet_profiled": 317,
+    "canonical_models_not_in_any_batch": 362,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 362
+    "remaining_models_not_reserved": 342
   },
   "existing_agent_reservations": [
     {
@@ -297,6 +297,24 @@
       "canonical_models_not_yet_profiled": 1,
       "path": "enrichment/research/ud-trucks-export-configurations-batch-029-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MG",
+      "canonical_models_in_batch": 12,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/mg-export-configurations-batch-030-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "BYD",
+      "canonical_models_in_batch": 8,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/byd-export-configurations-batch-031-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -363,20 +381,6 @@
         "BAIC_X35",
         "BAIC_X55",
         "BAIC_X7"
-      ]
-    },
-    {
-      "make": "BYD",
-      "model_count": 8,
-      "canonical_model_ids": [
-        "BYD_ATTO_3",
-        "BYD_DOLPHIN",
-        "BYD_E6",
-        "BYD_SEAL",
-        "BYD_SHARK",
-        "BYD_SONG_PLUS",
-        "BYD_TANG",
-        "BYD_YUAN_PLUS"
       ]
     },
     {
@@ -816,24 +820,6 @@
       ]
     },
     {
-      "make": "MG",
-      "model_count": 12,
-      "canonical_model_ids": [
-        "MG_4_EV",
-        "MG_HS",
-        "MG_MARVEL_R",
-        "MG_MG3",
-        "MG_MG4",
-        "MG_MG5",
-        "MG_MG6",
-        "MG_RX5",
-        "MG_RX8",
-        "MG_TF",
-        "MG_ZS",
-        "MG_ZS_EV"
-      ]
-    },
-    {
       "make": "MINI",
       "model_count": 7,
       "canonical_model_ids": [
@@ -1063,8 +1049,9 @@
     "All evidence remains research-only until independent review and exact market/model-code reconciliation."
   ],
   "notes": [
-    "Manufacturer batches cover all canonical model IDs for each of the 27 listed manufacturers, including explicit unprofiled queues. Toyota Batch 003 contains all 38 Toyota canonical models; Lexus Batch 014 contains all 13 Lexus canonical models.",
+    "Manufacturer batches cover all canonical model IDs for each of the 29 listed manufacturers, including explicit unprofiled queues. Toyota Batch 003 contains all 38 Toyota canonical models; Lexus Batch 014 contains all 13 Lexus canonical models.",
     "Manufacturer evidence profiles are partial research records and do not change the authoritative gap-ledger status until reviewed and integrated.",
-    "Volvo_Cars and VOLVO, and Mitsubishi_Fuso and FUSO, remain separate namespaces pending the accepted namespace audit."
+    "Volvo_Cars and VOLVO, and Mitsubishi_Fuso and FUSO, remain separate namespaces pending the accepted namespace audit.",
+    "MG and BYD are included in batches 030 and 031; remaining manufacturers and model IDs are recalculated from the authoritative gap ledger."
   ]
 }
