@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 44,
-    "manufacturers_with_partial_evidence": 44,
-    "manufacturers_remaining": 41,
-    "canonical_models_in_batches": 587,
-    "canonical_models_with_profiles": 218,
-    "profile_records": 233,
-    "canonical_models_in_batches_not_yet_profiled": 369,
-    "canonical_models_not_in_any_batch": 238,
+    "manufacturer_batches": 46,
+    "manufacturers_with_partial_evidence": 46,
+    "manufacturers_remaining": 39,
+    "canonical_models_in_batches": 598,
+    "canonical_models_with_profiles": 227,
+    "profile_records": 242,
+    "canonical_models_in_batches_not_yet_profiled": 371,
+    "canonical_models_not_in_any_batch": 227,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 218
+    "remaining_models_not_reserved": 207
   },
   "existing_agent_reservations": [
     {
@@ -450,6 +450,24 @@
       "canonical_models_not_yet_profiled": 0,
       "path": "enrichment/research/porsche-export-configurations-batch-046-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "JEEP",
+      "canonical_models_in_batch": 7,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 2,
+      "path": "enrichment/research/jeep-export-configurations-batch-047-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "TESLA",
+      "canonical_models_in_batch": 4,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/tesla-export-configurations-batch-048-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -718,19 +736,6 @@
       ]
     },
     {
-      "make": "JEEP",
-      "model_count": 7,
-      "canonical_model_ids": [
-        "JEEP_CHEROKEE",
-        "JEEP_COMMANDER",
-        "JEEP_COMPASS",
-        "JEEP_GLADIATOR",
-        "JEEP_GRAND_CHEROKEE",
-        "JEEP_RENEGADE",
-        "JEEP_WRANGLER"
-      ]
-    },
-    {
       "make": "JETOUR",
       "model_count": 6,
       "canonical_model_ids": [
@@ -883,16 +888,6 @@
       ]
     },
     {
-      "make": "TESLA",
-      "model_count": 4,
-      "canonical_model_ids": [
-        "TESLA_MODEL_3",
-        "TESLA_MODEL_S",
-        "TESLA_MODEL_X",
-        "TESLA_MODEL_Y"
-      ]
-    },
-    {
       "make": "VAUXHALL",
       "model_count": 10,
       "canonical_model_ids": [
@@ -984,6 +979,7 @@
     "MINI Batch 043 is included; MINI remains separate from BMW and all regional model identities remain unmerged.",
     "Infiniti Batch 044 is included; model identities remain generation-specific and unmerged.",
     "Cadillac Batch 045 is included; market-specific engine and transmission variants remain separate.",
-    "Porsche Batch 046 is included; BEV, PHEV, T-Hybrid and ICE powertrains remain distinct."
+    "Porsche Batch 046 is included; BEV, PHEV, T-Hybrid and ICE powertrains remain distinct.",
+    "Jeep and Tesla are included in batches 047–048; EV motor/transmission fields remain separate from combustion engine identifiers."
   ]
 }
