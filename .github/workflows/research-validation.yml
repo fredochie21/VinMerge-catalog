@@ -96,7 +96,22 @@ jobs:
               for item in model["fields"].values():
                   assert item["status"] in {"PENDING_REVIEW_SLICE_ONLY", "GAP", "UNMAPPED"}
                   assert item["source_refs"] == [] and item["field_value_count"] == 0
-          print("PASS: 825 x 19 field-level tracking slots; no unsupported field completion asserted.")
+          print("PASS: 825 x 19 field-level tracking slots; unresearched fields remain explicit.")
+
+          tech = json.loads((root / "enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json").read_text())
+          source_ids = {x["source_id"] for x in tech["source_register"]}
+          technical_models = {x["canonical_model_id"] for x in tech["technical_profiles"]}
+          assert technical_models == {"MAZDA_CX_8", "MAZDA_BIANTE"}
+          for model in matrix["models"]:
+              for item in model["fields"].values():
+                  if item["status"] == "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW":
+                      assert set(item["source_refs"]).issubset(source_ids)
+          assert tech["production_eligible"] is False and tech["fitment_records_created"] == 0
+          assert tech["catalogue_mutations"] == 0
+          assert len(tech["source_register"]) == 8
+          assert len(tech["technical_profiles"][1]["battery_specifications"]) == 5
+          print("PASS: Mazda CX-8 service/fluids/tyre data and five Biante battery variants are source-linked and review-only.")
+
 
           crosswalk = json.loads((root / "orchestration/ledger/jdm_evidence_pilot_825_crosswalk_2026-12-11.json").read_text())
           xrows = crosswalk["models"]
