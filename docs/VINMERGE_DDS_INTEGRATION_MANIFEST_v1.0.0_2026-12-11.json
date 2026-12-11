@@ -1,0 +1,116 @@
+{
+  "manifest_id": "VINMERGE-DDS-INTEGRATION-MANIFEST",
+  "version": "1.0.0",
+  "generated_at": "2026-12-11",
+  "status": "RESEARCH_ONLY_NO_PRODUCTION_PROMOTION",
+  "repository": "fredochie21/VinMerge-catalog",
+  "research_branch": "research/audit-continuation-2026-12-11",
+  "research_commit": "3d3591464509f417eb541ee533938980c013b982",
+  "authoritative_vehicle_universe": {
+    "canonical_models": 825,
+    "manufacturers": 85,
+    "baseline_path": "catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json",
+    "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+    "baseline_note": "The repository LFS object, not a historical Library copy, is the candidate integration baseline. No replacement or normalization is authorized."
+  },
+  "research_coverage_snapshot": {
+    "manufacturer_batches": 51,
+    "models_in_batches": 622,
+    "models_with_configuration_profiles": 285,
+    "configuration_profile_records": 311,
+    "unprofiled_batched_models": 337,
+    "models_outside_batches": 203,
+    "outside_batch_models_unreserved": 183,
+    "gemini_reserved_models": 20,
+    "gemini_task_id": "task-gemini-20261210T063739Z-ffe45f",
+    "gemini_task_status": "queued",
+    "gemini_output_artifact": null
+  },
+  "jdm_evidence_pilot": {
+    "branch": "enrich/evidence-pilot-jdm-2026-12-06",
+    "commit": "8f73f34459d52c6fc92fa698b2dd3cc33aaa4754",
+    "configuration_references_reported_by_request": 3258,
+    "configuration_reference_claim_level_deduplication": "NOT_YET_CERTIFIED",
+    "canonical_models_with_configuration_evidence": 825,
+    "fitment_evidence_records": 987,
+    "maintenance_evidence_records": 880,
+    "image_candidates": 812,
+    "release_approved_models": 0,
+    "payloads_copied_to_authoritative_research_branch": 0,
+    "authoritative_completion_credit": 0
+  },
+  "customer_facing_release_gates": {
+    "vehicle_decoding": {
+      "status": "BLOCKED",
+      "reason": "The exact accepted identifier exception register and corrected snapshot are not reconciled. The repository LFS audit observed 83 non-three-character WMI occurrences, 78 duplicate chassis/frame groups and 15 namespace exception values, but only 56 descriptive transmission assignments versus the accepted historical expectation of 246.",
+      "permitted_use": "Internal research and controlled test fixtures only."
+    },
+    "vehicle_specifications": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Configuration profiles remain pending review. Market, production period, chassis/model code, engine, transmission, drivetrain, body and grade applicability must be retained at exact configuration level.",
+      "permitted_use": "Internal research display only; no unqualified customer-facing exact-configuration claims."
+    },
+    "maintenance_and_fluids": {
+      "status": "REVIEW_REQUIRED",
+      "evidence_records": 880,
+      "reason": "Maintenance intervals, fluids and capacities require source, model-year, engine, transmission, market and vehicle-configuration review. Japan-market data must not be assumed applicable to Kenyan imports.",
+      "permitted_use": "Internal research only."
+    },
+    "parts_matching": {
+      "status": "BLOCKED",
+      "evidence_records": 987,
+      "reason": "Fitment evidence is not production fitment. Exact part applicability, supersession, market, chassis/frame, engine, transmission and source licensing must be independently verified. No automatic fitment promotion.",
+      "permitted_use": "Internal evidence review only."
+    },
+    "vehicle_and_part_imagery": {
+      "status": "BLOCKED",
+      "candidate_assets": 812,
+      "reason": "Candidate status does not establish image ownership, licence, permission, correct configuration match or verification. Preserve source URL, creator/publisher, licence, asset hash, role and review status.",
+      "permitted_use": "Internal review only; do not publish candidates."
+    }
+  },
+  "snapshot_reconciliation": {
+    "library_master_sha256": "2b88c1da93a8f54bfd18308511523cd3cac018ee22a3a106a8b7a32b13ed93c0",
+    "repository_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+    "library_master_bytes": 6114256,
+    "repository_lfs_bytes": 6266755,
+    "common_model_count": 825,
+    "field_level_reconciliation": "INCOMPLETE",
+    "observed_aggregate_exception_differences": {
+      "wmi_occurrences": 0,
+      "duplicate_identifier_groups": 0,
+      "namespace_exception_values": 0,
+      "descriptive_transmission_assignments": -190
+    },
+    "note": "The historical Library audit script reports 246 descriptive transmission assignments on the Library master. The repository LFS validator reports 56 on the actual checked-out LFS object. Exact per-model and per-field exception rows must be exported from both snapshots before any reconciliation or correction."
+  },
+  "integration_policy": {
+    "vehicle_identity_layer": "Map only reviewed identity evidence to canonical vehicle profiles and identifier namespaces; preserve source identifiers and namespace distinctions.",
+    "configuration_layer": "Create or update configuration records only with explicit market, production period, model/chassis code, engine, transmission, drivetrain and body applicability.",
+    "maintenance_layer": "Attach source-backed service requirements to exact supported configurations; retain market and model-year restrictions.",
+    "fitment_layer": "Keep fitment separate from vehicle identity. Require explicit part number, manufacturer/OE reference, exact vehicle applicability, source provenance and independent review.",
+    "imagery_layer": "Keep image metadata separate from vehicle identity and fitment; require licensing and configuration-match approval before publication.",
+    "evidence_provenance": "Retain source publisher, source URL/reference, locator, access date, licence/rights status, verification status, market scope, configuration scope, reviewer and evidence hash.",
+    "merge_policy": "No wholesale merge of research branches. Use file-level and claim-level cherry-picking after upstream rebase/compare, conflict review, exact evidence deduplication and validation.",
+    "production_policy": "No writes to main, no master LFS replacement, no production promotion and no DDS customer-facing release until all applicable gates pass."
+  },
+  "validation_evidence": {
+    "github_actions_run_id": 48783366106,
+    "job": "validate",
+    "job_conclusion": "success",
+    "manufacturer_batch_coverage_validator": "PASS",
+    "manufacturer_index_and_825x19_matrix_reconciliation": "PASS",
+    "jdm_825_model_pointer_crosswalk": "PASS",
+    "identifier_snapshot_audit": "FAIL_EXPECTED_GATE",
+    "audit_case_register": "BLOCKED_EXACT_CASE_ROWS_AND_CORRECTED_SNAPSHOT_NOT_RECOVERED",
+    "interpretation": "The workflow job concluded success because the identifier audit is handled as a diagnostic gate; its internal audit step failed on the 56-versus-246 transmission count. Job success is not production audit approval."
+  },
+  "next_actions": [
+    "Export exact identifier exception rows from the repository LFS snapshot and historical Library snapshot, including source evidence, then produce a per-model/per-field diff.",
+    "Reconcile all 3258 reported JDM configuration references against the 63 source batches and 51 manufacturer batches by exact profile key and configuration claim; do not deduplicate solely by canonical model ID.",
+    "Review fitment, maintenance and image records for exact configuration applicability, provenance, licensing and verification status.",
+    "Continue the 337 unprofiled batched models and 183 unreserved outside-batch models; do not reassign the 20 Gemini reservations.",
+    "Populate the 825-model technical matrix with source-linked field values and keep pending-market-review distinct from verified.",
+    "Prepare a file-level PR #19 integration plan against upstream changes; retain the PR as draft until audit and independent review gates pass."
+  ]
+}
