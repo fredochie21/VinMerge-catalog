@@ -33,7 +33,7 @@
     },
     {
       "canonical_model_id": "MAZDA_CX_3",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "MAZDA_CX_30",
@@ -325,6 +325,36 @@
       ],
       "status": "SECONDARY_CATALOGUE_EVIDENCE",
       "notes": "DENSO catalogue crosswalk only; primary Mazda build-sheet confirmation required before promoting to fully verified. Keep van/truck/body and 2WD/4WD variants separate."
+    },
+    {
+      "profile_key": "MAZDA_CX3_JP_SKYACTIV_D15_001",
+      "canonical_model_id": "MAZDA_CX_3",
+      "family": "First-generation CX-3 Japan-market launch",
+      "market_scope": "Japan launch diesel-only specification; later petrol and export-market variants excluded",
+      "production_period": "from 2015-02-27; subsequent powertrain additions are separate",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "SKYACTIV-D 1.5",
+          "fuel": "diesel",
+          "market": "Japan"
+        }
+      ],
+      "drivetrain_options": [
+        "FWD",
+        "i-ACTIV AWD"
+      ],
+      "transmission_options": [
+        "SKYACTIV-DRIVE 6-speed automatic",
+        "SKYACTIV-MT 6-speed manual"
+      ],
+      "configuration_status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "confidence": "HIGH_FOR_JAPAN_LAUNCH_LINEUP",
+      "source_ids": [
+        "mazda_cx3_japan_launch_2015",
+        "mazda_cx3_japan_global_powertrain_scope"
+      ],
+      "notes": "Mazda's 27 February 2015 Japan launch release states Japan CX-3 was exclusively SKYACTIV-D 1.5 diesel; every grade offered FWD or i-ACTIV AWD and SKYACTIV-DRIVE 6-speed automatic or SKYACTIV-MT 6-speed manual. Mazda's earlier global reveal states engine availability differs by market. Exact chassis code and precise displacement are not asserted in this profile; the later 2.0L petrol Japan variant introduced in 2017 is excluded."
     }
   ],
   "source_register": {
@@ -387,12 +417,21 @@
       "publisher": "DENSO Japan catalogue",
       "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/catalog/pdf/catalog_4_japan.pdf#page=10",
       "locator": "Bongo SK82 F8-E, SKE FE-E, SLP2 L8 and S403/S413 2NR-VE crosswalk; secondary catalogue evidence"
+    },
+    "mazda_cx3_japan_launch_2015": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2015/201502/150227b.html",
+      "locator": "27 February 2015 Japan launch; SKYACTIV-D 1.5 exclusively in Japan; FWD/AWD; 6-speed EC-AT and 6MT combinations."
+    },
+    "mazda_cx3_japan_global_powertrain_scope": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2014/201411/141119a.html",
+      "locator": "19 November 2014 global reveal; SKYACTIV-D 1.5 diesel and SKYACTIV-G 2.0 petrol depending on market."
     }
   },
   "not_yet_researched": [
     "MAZDA_BIANTE",
     "MAZDA_CAROL",
-    "MAZDA_CX_3",
     "MAZDA_CX_30",
     "MAZDA_CX_8",
     "MAZDA_CX_9",
