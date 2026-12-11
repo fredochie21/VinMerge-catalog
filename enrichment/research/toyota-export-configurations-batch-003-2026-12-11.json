@@ -5,7 +5,8 @@
     "repository": "fredochie21/VinMerge-catalog",
     "canonical_model_count": 825,
     "main_commit": "978db851999e289414340107c7391fdaff506925",
-    "branch": "research/audit-continuation-2026-12-11"
+    "branch": "research/audit-continuation-2026-12-11",
+    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged."
   },
   "scope": [
     "TOYOTA_HILUX",
@@ -1264,6 +1265,373 @@
         "toyota_allion_japan_catalogue"
       ],
       "notes": "Toyota's second-generation Japan lineage lists A15 NZT260 with 1NZ-FE 1,496 cc and A18 ZRT260 with 2ZR-FE 1,797 cc; the model-code set includes ZRT265 1.8L 4WD. Toyota describes Super CVT-i for the generation. Do not extend these launch engine assignments to the later 3ZR-FAE 2.0L (added 2008-01), the 2ZR-FAE 1.8L update (2010-04), or non-Japan markets without dated supporting evidence."
+    },
+    {
+      "profile_key": "TOYOTA_LAND_CRUISER_200_EXPORT_001",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "generation": "200 Series",
+      "production_period": "from 2007-08; destination/engine changes by production phase through 2021",
+      "market_scope": "General Countries, GCC, Europe (including specified South Africa package models), Australia and China; destination codes retained.",
+      "model_codes": [
+        "GRJ200",
+        "UZJ200",
+        "URJ200",
+        "URJ202",
+        "VDJ200"
+      ],
+      "engine_options": [
+        {
+          "code": "1GR-FE",
+          "fuel": "petrol",
+          "model_codes": [
+            "GRJ200"
+          ]
+        },
+        {
+          "code": "2UZ-FE",
+          "fuel": "petrol",
+          "model_codes": [
+            "UZJ200"
+          ],
+          "production_note": "early 200-series service-manual phase"
+        },
+        {
+          "code": "3UR-FE",
+          "fuel": "petrol",
+          "model_codes": [
+            "URJ200"
+          ]
+        },
+        {
+          "code": "1UR-FE",
+          "fuel": "petrol",
+          "model_codes": [
+            "URJ202"
+          ]
+        },
+        {
+          "code": "1VD-FTV",
+          "fuel": "diesel",
+          "model_codes": [
+            "VDJ200"
+          ]
+        }
+      ],
+      "destination_code_mapping": [
+        {
+          "suffix": "W",
+          "destination": "Europe",
+          "note": "Toyota manual includes South Africa and other package markets within this destination grouping."
+        },
+        {
+          "suffix": "V",
+          "destination": "GCC Countries"
+        },
+        {
+          "suffix": "Q",
+          "destination": "Australia"
+        },
+        {
+          "suffix": "",
+          "destination": "General Countries"
+        }
+      ],
+      "model_code_structure": {
+        "basic_model": "GRJ200/UZJ200/URJ200/URJ202/VDJ200",
+        "steering": {
+          "L": "left-hand drive",
+          "R": "right-hand drive"
+        },
+        "body": {
+          "G": "station wagon"
+        },
+        "gear_shift": {
+          "M": "5-speed manual floor",
+          "T": "6-speed automatic floor",
+          "Z": "8-speed automatic floor (2019-12 update)"
+        },
+        "grade": {
+          "E": "VX",
+          "V": "VX-R",
+          "N": "GX",
+          "A": "GX-R"
+        },
+        "engine_spec": {
+          "K": "DOHC and EFI",
+          "Z": "DOHC and twin turbo"
+        },
+        "destination": "Final destination suffix; do not collapse W/V/Q/blank."
+      },
+      "transmission_families": [
+        {
+          "code": "A750F",
+          "type": "5-speed automatic"
+        },
+        {
+          "code": "AB60F",
+          "type": "6-speed automatic"
+        },
+        {
+          "code": "AE80F",
+          "type": "6-speed automatic"
+        },
+        {
+          "code": "H150F",
+          "type": "5-speed manual"
+        }
+      ],
+      "export_model_code_examples": [
+        {
+          "model_code": "VDJ200R-GNTEZW",
+          "destination": "Europe",
+          "engine": "1VD-FTV",
+          "transmission": "6-speed automatic family per line-up"
+        },
+        {
+          "model_code": "GRJ200L-GNANKV",
+          "destination": "GCC",
+          "engine": "1GR-FE",
+          "grade": "GX"
+        },
+        {
+          "model_code": "URJ200L-GNTEKV",
+          "destination": "GCC",
+          "engine": "3UR-FE",
+          "grade": "VX"
+        },
+        {
+          "model_code": "URJ202R-GNTVKQ",
+          "destination": "Australia",
+          "engine": "1UR-FE",
+          "grade": "VX-R"
+        }
+      ],
+      "status": "DOCUMENTED_EXPORT_MODEL_CODE_FAMILY",
+      "confidence": "HIGH_WITH_TOYOTA_SERVICE_MANUAL_MIRROR",
+      "source_ids": [
+        "toyota_land_cruiser_200_manual_index",
+        "toyota_land_cruiser_200_export_model_code",
+        "toyota_land_cruiser_200_2019_model_code"
+      ],
+      "notes": "Adds the missing 200 Series export family to the existing 70/100/300-series profiles. The code examples are destination-specific and retain steering, grade, engine and transmission semantics. Do not assign every listed engine or transmission to every 200-series code; exact full-code combinations remain as enumerated in the source line-up tables. No Kenya-specific fitment or parts application inferred."
+    },
+    {
+      "profile_key": "TOYOTA_HIACE_H200_EXPORT_002",
+      "canonical_model_id": "TOYOTA_HIACE",
+      "generation": "H200",
+      "production_period": "2014-2019 service-manual line-up; market-specific model codes",
+      "market_scope": "South Africa, Russia/Ukraine, Australia, GCC, Malaysia, Thailand, Vietnam and General Countries.",
+      "basic_model_codes": [
+        "TRH20",
+        "TRH21",
+        "TRH22",
+        "KDH20",
+        "KDH21",
+        "KDH22",
+        "LH20",
+        "LH21",
+        "LH22"
+      ],
+      "engine_options": [
+        {
+          "code": "1TR-FE",
+          "fuel": "petrol",
+          "basic_model_codes": [
+            "TRH20"
+          ]
+        },
+        {
+          "code": "2TR-FE",
+          "fuel": "petrol",
+          "basic_model_codes": [
+            "TRH20",
+            "TRH21",
+            "TRH22"
+          ]
+        },
+        {
+          "code": "2KD-FTV",
+          "fuel": "diesel",
+          "basic_model_codes": [
+            "KDH20",
+            "KDH21",
+            "KDH22"
+          ]
+        },
+        {
+          "code": "1KD-FTV",
+          "fuel": "diesel",
+          "basic_model_codes": [
+            "KDH20",
+            "KDH21",
+            "KDH22"
+          ]
+        },
+        {
+          "code": "5L-E",
+          "fuel": "diesel",
+          "basic_model_codes": [
+            "LH20",
+            "LH21",
+            "LH22"
+          ]
+        }
+      ],
+      "destination_code_mapping": [
+        {
+          "suffix": "N",
+          "destination": "South Africa"
+        },
+        {
+          "suffix": "X",
+          "destination": "Russia and Ukraine"
+        },
+        {
+          "suffix": "Q",
+          "destination": "Australia"
+        },
+        {
+          "suffix": "V",
+          "destination": "GCC Countries"
+        },
+        {
+          "suffix": "E",
+          "destination": "Malaysia"
+        },
+        {
+          "suffix": "T",
+          "destination": "Thailand"
+        },
+        {
+          "suffix": "U",
+          "destination": "Vietnam"
+        },
+        {
+          "suffix": "",
+          "destination": "General Countries"
+        }
+      ],
+      "model_code_structure": {
+        "positions": [
+          "basic model",
+          "vehicle type",
+          "steering",
+          "body type",
+          "seating/rear-side-window",
+          "gear shift",
+          "grade",
+          "engine specification",
+          "destination"
+        ],
+        "steering": {
+          "R": "right-hand drive",
+          "L": "left-hand drive"
+        },
+        "gear_shift": {
+          "M": "5-speed manual floor",
+          "P": "4-speed automatic floor"
+        },
+        "grade": {
+          "D": "DX",
+          "N": "GL"
+        },
+        "engine_spec": {
+          "E": "EFI",
+          "K": "DOHC and EFI",
+          "Y": "common-rail diesel"
+        }
+      },
+      "transmission_codes": [
+        {
+          "code": "R351",
+          "type": "5-speed manual"
+        },
+        {
+          "code": "G55",
+          "type": "5-speed manual"
+        },
+        {
+          "code": "A340E",
+          "type": "4-speed automatic"
+        },
+        {
+          "code": "A343E",
+          "type": "4-speed automatic"
+        },
+        {
+          "code": "A45DE",
+          "type": "4-speed automatic"
+        }
+      ],
+      "export_configuration_examples": [
+        {
+          "destination": "South Africa",
+          "engine": "2KD-FTV",
+          "wheelbase": "standard",
+          "body": "4-door standard-roof standard van",
+          "seating": "3-seat panel",
+          "grade": "DX",
+          "model_code": "KDH200R-RBMDYN",
+          "transmission": "R351 5-speed manual"
+        },
+        {
+          "destination": "GCC",
+          "engine": "2KD-FTV",
+          "wheelbase": "standard",
+          "body": "5-door standard-roof standard van",
+          "seating": "3-seat panel",
+          "grade": "DX",
+          "model_code": "KDH200L-SBMDYV",
+          "transmission": "R351 5-speed manual"
+        },
+        {
+          "destination": "Australia",
+          "engine": "1KD-FTV",
+          "wheelbase": "standard",
+          "body": "4-door standard-roof standard van",
+          "seating": "2/3-seat panel",
+          "grade": "DX",
+          "model_code": "KDH201R-RBMDYQ",
+          "transmission": "R351 5-speed manual"
+        },
+        {
+          "destination": "Australia",
+          "engine": "1KD-FTV",
+          "wheelbase": "standard",
+          "body": "4-door standard-roof standard van",
+          "seating": "2/3-seat panel",
+          "grade": "DX",
+          "model_code": "KDH201R-RBPDYQ",
+          "transmission": "A340E 4-speed automatic"
+        },
+        {
+          "destination": "Thailand",
+          "engine": "1KD-FTV",
+          "wheelbase": "standard",
+          "body": "5-door middle-roof wide commuter",
+          "seating": "11-seat glass",
+          "grade": "GL",
+          "model_code": "KDH213R-KDPNYT",
+          "transmission": "A340E 4-speed automatic"
+        },
+        {
+          "destination": "General Countries",
+          "engine": "5L-E",
+          "wheelbase": "standard",
+          "body": "4-door standard-roof standard van",
+          "seating": "3-seat panel",
+          "grade": "DX",
+          "model_code": "LH200R/L-RBMDE",
+          "transmission": "G55/R351 5-speed manual"
+        }
+      ],
+      "status": "DOCUMENTED_DESTINATION_SPECIFIC_EXPORT_CONFIGURATIONS",
+      "confidence": "HIGH_WITH_TOYOTA_SERVICE_MANUAL_MIRROR",
+      "source_ids": [
+        "toyota_hiace_h200_export_lineup",
+        "toyota_hiace_h200_model_code"
+      ],
+      "notes": "This profile resolves H200 export-market 1KD/2KD/2TR/1TR/5L-E branches with destination-specific model-code suffixes and transmission families. It supplements rather than replaces the earlier H200 family profile. A basic model code alone is insufficient: use the full model code and VIN/chassis to resolve steering, body, seating, grade, engine and destination. No Kenya/East Africa vehicle-level assignment inferred."
     }
   ],
   "sources": {
@@ -1456,6 +1824,31 @@
       "publisher": "Toyota Japan",
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALLION/",
       "locator": "Second-generation Japan Allion model grades and catalogue entries: NZT260 1.5L FF and ZRT260/ZRT265 1.8L 2WD/4WD with CVT."
+    },
+    "toyota_land_cruiser_200_manual_index": {
+      "publisher": "Toyota service information manual index (secondary host)",
+      "url": "https://toyotamanuals.gitlab.io/toyotamanuals/",
+      "locator": "Land Cruiser 200 service-manual coverage from 2007/08 onward; GRJ200, UZJ200, URJ200/202 and VDJ200 engine/model-code families; destination coverage includes General, Europe, Australia, GCC and China."
+    },
+    "toyota_land_cruiser_200_export_model_code": {
+      "publisher": "Toyota service information manual mirror",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Land%20Cruiser/J200%20Land%20Cruiser%20200%20%282007-2021%29/2014-2016%20Land%20Cruiser%20URJ200%20URJ202%20GRJ200%20VDJ200%20Service%20Manual%20General%20%28N00244%29/N00244/manual/ncf/contents/NM100000000XJM3.html",
+      "locator": "2014-2016 General service information model line-up; exact GCC/Europe/Australia model-code examples and engine/grade/transmission distinctions."
+    },
+    "toyota_land_cruiser_200_2019_model_code": {
+      "publisher": "Toyota service information manual mirror",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Land%20Cruiser/J200%20Land%20Cruiser%20200%20%282007-2021%29/2014-2016%20Land%20Cruiser%20URJ200%20URJ202%20GRJ200%20VDJ200%20Service%20Manual%20General%20%28N00244%29/N00244/manual/ncf/contents/NM100000001MLGF.html",
+      "locator": "2019-12 update model-code structure; gear-shift, steering, grade, engine specification and destination code positions."
+    },
+    "toyota_hiace_h200_export_lineup": {
+      "publisher": "Toyota service information manual mirror",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Hiace/H200%20Hiace%20%282004-%29/2014-2019%20Hiace%20TRH20%20TRH21%20TRH22%20KDH20%20KDH21%20KDH22%20Service%20Manual%20General%20%28RM26T6E%29/rm26t6e/ncf/pdf/nm04z9e/m_01_0003.pdf#page=4",
+      "locator": "2014-2019 H200 model line-up pages 4-8; South Africa, Russia, Australia, GCC, Malaysia, Thailand and General Countries; engine, wheelbase, body, seating, grade and transmission columns."
+    },
+    "toyota_hiace_h200_model_code": {
+      "publisher": "Toyota service information manual mirror",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Hiace/H200%20Hiace%20%282004-%29/2014-2019%20Hiace%20TRH20%20TRH21%20TRH22%20KDH20%20KDH21%20KDH22%20Service%20Manual%20General%20%28RM26T6E%29/rm26t6e/ncf/pdf/nm04z2e/m_in_0004.pdf#page=1",
+      "locator": "H200 nine-position model-code structure: basic model, vehicle type, steering, body, seating/window, gear shift, grade, engine specification and destination."
     }
   },
   "limitations": [

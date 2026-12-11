@@ -81,7 +81,7 @@ jobs:
           assert canonical_count == totals["canonical_models_in_batches"] == 622
           assert pending_count == totals["canonical_models_in_batches_not_yet_profiled"] == 337
           assert len(profile_models) == totals["canonical_models_with_profiles"] == 285
-          assert profile_records == totals["profile_records"] == 307
+          assert profile_records == totals["profile_records"] == 309
           assert totals["canonical_models_not_in_any_batch"] == 203
           assert totals["remaining_models_not_reserved"] == 183
           print("PASS: 51 manufacturer batches and committed index totals reconcile.")
