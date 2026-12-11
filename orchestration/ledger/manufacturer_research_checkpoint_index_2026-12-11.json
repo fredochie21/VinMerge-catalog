@@ -1,0 +1,1065 @@
+{
+  "schema_version": "1.0",
+  "checkpoint_id": "VINMERGE-MANUFACTURER-RESEARCH-INDEX-2026-12-11",
+  "generated_at": "2026-12-11",
+  "branch": "research/audit-continuation-2026-12-11",
+  "source": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "gap_ledger_branch": "main",
+    "gap_ledger_path": "orchestration/ledger/gap_ledger.json",
+    "gap_ledger_commit": "978db851999e289414340107c7391fdaff506925"
+  },
+  "totals": {
+    "canonical_models": 825,
+    "manufacturers_in_gap_ledger": 85,
+    "manufacturer_batches": 27,
+    "manufacturers_with_partial_evidence": 27,
+    "manufacturers_remaining": 58,
+    "canonical_models_in_batches": 409,
+    "canonical_models_with_profiles": 136,
+    "profile_records": 151,
+    "canonical_models_in_batches_not_yet_profiled": 273,
+    "canonical_models_not_in_any_batch": 416,
+    "reserved_by_existing_agent_task": 20,
+    "remaining_models_not_reserved": 362
+  },
+  "existing_agent_reservations": [
+    {
+      "task_id": "task-gemini-20261210T063739Z-ffe45f",
+      "agent_id": "gemini",
+      "status": "queued",
+      "model_count": 20,
+      "model_ids": [
+        "ALFA_ROMEO_147",
+        "ALFA_ROMEO_156",
+        "ALFA_ROMEO_159",
+        "ALFA_ROMEO_166",
+        "ALFA_ROMEO_4C",
+        "ALFA_ROMEO_GIULIA",
+        "ALFA_ROMEO_GIULIETTA",
+        "ALFA_ROMEO_MITO",
+        "ALFA_ROMEO_STELVIO",
+        "ALFA_ROMEO_TONALE",
+        "ASHOK_LEYLAND_BOSS",
+        "ASHOK_LEYLAND_CAPTAIN",
+        "ASHOK_LEYLAND_DOST",
+        "ASHOK_LEYLAND_ECOMET",
+        "ASHOK_LEYLAND_LYNX",
+        "ASHOK_LEYLAND_MITR",
+        "ASHOK_LEYLAND_OYSTER",
+        "ASHOK_LEYLAND_PARTNER",
+        "ASHOK_LEYLAND_VIKING",
+        "AUDI_A1"
+      ],
+      "scope_note": "Do not reassign while queued/claimed/in progress. No completion evidence was found in the current task record."
+    }
+  ],
+  "batches": [
+    {
+      "make": "TOYOTA",
+      "canonical_models_in_batch": 5,
+      "profile_records": 15,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "NISSAN",
+      "canonical_models_in_batch": 29,
+      "profile_records": 12,
+      "canonical_models_with_profiles": 9,
+      "canonical_models_not_yet_profiled": 20,
+      "path": "enrichment/research/nissan-export-configurations-batch-004-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "SUBARU",
+      "canonical_models_in_batch": 13,
+      "profile_records": 7,
+      "canonical_models_with_profiles": 7,
+      "canonical_models_not_yet_profiled": 6,
+      "path": "enrichment/research/subaru-export-configurations-batch-005-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "HONDA",
+      "canonical_models_in_batch": 22,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 18,
+      "path": "enrichment/research/honda-export-configurations-batch-006-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MAZDA",
+      "canonical_models_in_batch": 17,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 11,
+      "path": "enrichment/research/mazda-export-configurations-batch-007-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MITSUBISHI",
+      "canonical_models_in_batch": 15,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 12,
+      "path": "enrichment/research/mitsubishi-export-configurations-batch-008-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "SUZUKI",
+      "canonical_models_in_batch": 26,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 20,
+      "path": "enrichment/research/suzuki-export-configurations-batch-009-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "ISUZU",
+      "canonical_models_in_batch": 22,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 17,
+      "path": "enrichment/research/isuzu-export-configurations-batch-010-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "DAIHATSU",
+      "canonical_models_in_batch": 13,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/daihatsu-export-configurations-batch-011-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "HYUNDAI",
+      "canonical_models_in_batch": 20,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 7,
+      "canonical_models_not_yet_profiled": 13,
+      "path": "enrichment/research/hyundai-export-configurations-batch-012-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "KIA",
+      "canonical_models_in_batch": 15,
+      "profile_records": 8,
+      "canonical_models_with_profiles": 8,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/kia-export-configurations-batch-013-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "LEXUS",
+      "canonical_models_in_batch": 12,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/lexus-export-configurations-batch-014-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "BMW",
+      "canonical_models_in_batch": 20,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 17,
+      "path": "enrichment/research/bmw-export-configurations-batch-015-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MERCEDES_BENZ",
+      "canonical_models_in_batch": 19,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 13,
+      "path": "enrichment/research/mercedes-benz-export-configurations-batch-016-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "canonical_models_in_batch": 15,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 11,
+      "path": "enrichment/research/volkswagen-export-configurations-batch-017-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "FORD",
+      "canonical_models_in_batch": 17,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 13,
+      "path": "enrichment/research/ford-export-configurations-batch-018-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "LAND_ROVER",
+      "canonical_models_in_batch": 8,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/land-rover-export-configurations-batch-019-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "PEUGEOT",
+      "canonical_models_in_batch": 20,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 15,
+      "path": "enrichment/research/peugeot-export-configurations-batch-020-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "RENAULT",
+      "canonical_models_in_batch": 16,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 11,
+      "path": "enrichment/research/renault-export-configurations-batch-021-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "TATA",
+      "canonical_models_in_batch": 19,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 14,
+      "path": "enrichment/research/tata-export-configurations-batch-022-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MAHINDRA",
+      "canonical_models_in_batch": 13,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/mahindra-export-configurations-batch-023-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "VOLVO_CARS",
+      "canonical_models_in_batch": 12,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 8,
+      "path": "enrichment/research/volvo-cars-export-configurations-batch-024-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CHEVROLET",
+      "canonical_models_in_batch": 11,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 8,
+      "path": "enrichment/research/chevrolet-export-configurations-batch-025-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "FIAT",
+      "canonical_models_in_batch": 14,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 10,
+      "path": "enrichment/research/fiat-export-configurations-batch-026-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "HINO",
+      "canonical_models_in_batch": 7,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 4,
+      "path": "enrichment/research/hino-export-configurations-batch-027-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MITSUBISHI_FUSO",
+      "canonical_models_in_batch": 4,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/mitsubishi-fuso-export-configurations-batch-028-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "UD_TRUCKS",
+      "canonical_models_in_batch": 5,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 1,
+      "path": "enrichment/research/ud-trucks-export-configurations-batch-029-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    }
+  ],
+  "remaining_manufacturers": [
+    {
+      "make": "ALFA_ROMEO",
+      "model_count": 10,
+      "canonical_model_ids": [
+        "ALFA_ROMEO_147",
+        "ALFA_ROMEO_156",
+        "ALFA_ROMEO_159",
+        "ALFA_ROMEO_166",
+        "ALFA_ROMEO_4C",
+        "ALFA_ROMEO_GIULIA",
+        "ALFA_ROMEO_GIULIETTA",
+        "ALFA_ROMEO_MITO",
+        "ALFA_ROMEO_STELVIO",
+        "ALFA_ROMEO_TONALE"
+      ]
+    },
+    {
+      "make": "ASHOK_LEYLAND",
+      "model_count": 9,
+      "canonical_model_ids": [
+        "ASHOK_LEYLAND_BOSS",
+        "ASHOK_LEYLAND_CAPTAIN",
+        "ASHOK_LEYLAND_DOST",
+        "ASHOK_LEYLAND_ECOMET",
+        "ASHOK_LEYLAND_LYNX",
+        "ASHOK_LEYLAND_MITR",
+        "ASHOK_LEYLAND_OYSTER",
+        "ASHOK_LEYLAND_PARTNER",
+        "ASHOK_LEYLAND_VIKING"
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model_count": 14,
+      "canonical_model_ids": [
+        "AUDI_A1",
+        "AUDI_A3",
+        "AUDI_A4",
+        "AUDI_A5",
+        "AUDI_A6",
+        "AUDI_A7",
+        "AUDI_A8",
+        "AUDI_Q2",
+        "AUDI_Q3",
+        "AUDI_Q5",
+        "AUDI_Q7",
+        "AUDI_Q8",
+        "AUDI_R8",
+        "AUDI_TT"
+      ]
+    },
+    {
+      "make": "BAIC",
+      "model_count": 8,
+      "canonical_model_ids": [
+        "BAIC_BJ40",
+        "BAIC_BJ60",
+        "BAIC_BJ80",
+        "BAIC_D20",
+        "BAIC_X25",
+        "BAIC_X35",
+        "BAIC_X55",
+        "BAIC_X7"
+      ]
+    },
+    {
+      "make": "BYD",
+      "model_count": 8,
+      "canonical_model_ids": [
+        "BYD_ATTO_3",
+        "BYD_DOLPHIN",
+        "BYD_E6",
+        "BYD_SEAL",
+        "BYD_SHARK",
+        "BYD_SONG_PLUS",
+        "BYD_TANG",
+        "BYD_YUAN_PLUS"
+      ]
+    },
+    {
+      "make": "CADILLAC",
+      "model_count": 10,
+      "canonical_model_ids": [
+        "CADILLAC_ATS",
+        "CADILLAC_CT4",
+        "CADILLAC_CT5",
+        "CADILLAC_CTS",
+        "CADILLAC_ESCALADE",
+        "CADILLAC_SRX",
+        "CADILLAC_XT4",
+        "CADILLAC_XT5",
+        "CADILLAC_XT6",
+        "CADILLAC_XTS"
+      ]
+    },
+    {
+      "make": "CHANGAN",
+      "model_count": 8,
+      "canonical_model_ids": [
+        "CHANGAN_ALSVIN",
+        "CHANGAN_CS35_PLUS",
+        "CHANGAN_CS55_PLUS",
+        "CHANGAN_CS75_PLUS",
+        "CHANGAN_CS95",
+        "CHANGAN_EADO",
+        "CHANGAN_HUNTER",
+        "CHANGAN_STAR"
+      ]
+    },
+    {
+      "make": "CHERY",
+      "model_count": 10,
+      "canonical_model_ids": [
+        "CHERY_ARRIZO_3",
+        "CHERY_ARRIZO_5",
+        "CHERY_ARRIZO_7",
+        "CHERY_ARRIZO_8",
+        "CHERY_TIGGO_2",
+        "CHERY_TIGGO_3",
+        "CHERY_TIGGO_4",
+        "CHERY_TIGGO_5",
+        "CHERY_TIGGO_7",
+        "CHERY_TIGGO_8"
+      ]
+    },
+    {
+      "make": "CHRYSLER",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "CHRYSLER_300",
+        "CHRYSLER_GRAND_VOYAGER",
+        "CHRYSLER_PACIFICA",
+        "CHRYSLER_PT_CRUISER",
+        "CHRYSLER_SEBRING",
+        "CHRYSLER_TOWN_COUNTRY",
+        "CHRYSLER_VOYAGER"
+      ]
+    },
+    {
+      "make": "CITROEN",
+      "model_count": 10,
+      "canonical_model_ids": [
+        "CITROEN_BERLINGO",
+        "CITROEN_C1",
+        "CITROEN_C2",
+        "CITROEN_C3",
+        "CITROEN_C3_AIRCROSS",
+        "CITROEN_C4",
+        "CITROEN_C5",
+        "CITROEN_C5_AIRCROSS",
+        "CITROEN_JUMPER_RELAY",
+        "CITROEN_JUMPY_DISPATCH"
+      ]
+    },
+    {
+      "make": "DACIA",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "DACIA_DUSTER",
+        "DACIA_JOGGER",
+        "DACIA_LOGAN",
+        "DACIA_SANDERO",
+        "DACIA_SPRING"
+      ]
+    },
+    {
+      "make": "DAEWOO",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "DAEWOO_CIELO_RACER",
+        "DAEWOO_LANOS",
+        "DAEWOO_LEGANZA",
+        "DAEWOO_MAGNUS",
+        "DAEWOO_MATIZ",
+        "DAEWOO_NUBIRA",
+        "DAEWOO_TACUMA_REZZO"
+      ]
+    },
+    {
+      "make": "DAF",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "DAF_CF",
+        "DAF_LF",
+        "DAF_XF",
+        "DAF_XG"
+      ]
+    },
+    {
+      "make": "DFSK",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "DFSK_C31",
+        "DFSK_C32",
+        "DFSK_C35",
+        "DFSK_EC35",
+        "DFSK_GLORY_500",
+        "DFSK_GLORY_560",
+        "DFSK_GLORY_580"
+      ]
+    },
+    {
+      "make": "DODGE",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "DODGE_CALIBER",
+        "DODGE_CHALLENGER",
+        "DODGE_CHARGER",
+        "DODGE_DURANGO",
+        "DODGE_GRAND_CARAVAN",
+        "DODGE_JOURNEY",
+        "DODGE_NITRO"
+      ]
+    },
+    {
+      "make": "DONGFENG",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "DONGFENG_CAPTAIN",
+        "DONGFENG_DFAC",
+        "DONGFENG_KL",
+        "DONGFENG_KR",
+        "DONGFENG_KX",
+        "DONGFENG_RICH"
+      ]
+    },
+    {
+      "make": "EXEED",
+      "model_count": 3,
+      "canonical_model_ids": [
+        "EXEED_LX",
+        "EXEED_TXL",
+        "EXEED_VX"
+      ]
+    },
+    {
+      "make": "FAW",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "FAW_BESTURN",
+        "FAW_J6",
+        "FAW_JH6",
+        "FAW_TIGER"
+      ]
+    },
+    {
+      "make": "FORCE_MOTORS",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "FORCE_MOTORS_GURKHA",
+        "FORCE_MOTORS_TRAVELLER",
+        "FORCE_MOTORS_TRAX",
+        "FORCE_MOTORS_URBANIA"
+      ]
+    },
+    {
+      "make": "FOTON",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "FOTON_AUMAN",
+        "FOTON_AUMARK",
+        "FOTON_TOANO",
+        "FOTON_TUNLAND",
+        "FOTON_VIEW"
+      ]
+    },
+    {
+      "make": "FUSO",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "FUSO_CANTER",
+        "FUSO_FIGHTER",
+        "FUSO_ROSA",
+        "FUSO_SUPER_GREAT"
+      ]
+    },
+    {
+      "make": "GAC",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "GAC_EMPOW",
+        "GAC_GN6",
+        "GAC_GS3",
+        "GAC_GS4",
+        "GAC_GS5",
+        "GAC_GS8"
+      ]
+    },
+    {
+      "make": "GEELY",
+      "model_count": 9,
+      "canonical_model_ids": [
+        "GEELY_ATLAS",
+        "GEELY_AZKARRA",
+        "GEELY_COOLRAY",
+        "GEELY_EMGRAND",
+        "GEELY_GEOMETRY_C",
+        "GEELY_GX3_PRO",
+        "GEELY_MONJARO",
+        "GEELY_OKAVANGO",
+        "GEELY_STARRAY"
+      ]
+    },
+    {
+      "make": "GENESIS",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "GENESIS_G70",
+        "GENESIS_G80",
+        "GENESIS_G90",
+        "GENESIS_GV70",
+        "GENESIS_GV80"
+      ]
+    },
+    {
+      "make": "GMC",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "GMC_ACADIA",
+        "GMC_CANYON",
+        "GMC_SIERRA",
+        "GMC_TERRAIN",
+        "GMC_YUKON"
+      ]
+    },
+    {
+      "make": "GWM",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "GWM_CANNON",
+        "GWM_POER",
+        "GWM_WINGLE_5",
+        "GWM_WINGLE_6",
+        "GWM_WINGLE_7"
+      ]
+    },
+    {
+      "make": "HAVAL",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "HAVAL_DARGO",
+        "HAVAL_H2",
+        "HAVAL_H6",
+        "HAVAL_H9",
+        "HAVAL_JOLION"
+      ]
+    },
+    {
+      "make": "HONGQI",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "HONGQI_E_HS9",
+        "HONGQI_H5",
+        "HONGQI_H9",
+        "HONGQI_HS5",
+        "HONGQI_HS7"
+      ]
+    },
+    {
+      "make": "INFINITI",
+      "model_count": 11,
+      "canonical_model_ids": [
+        "INFINITI_EX",
+        "INFINITI_FX",
+        "INFINITI_G",
+        "INFINITI_M",
+        "INFINITI_Q50",
+        "INFINITI_Q60",
+        "INFINITI_QX30",
+        "INFINITI_QX50",
+        "INFINITI_QX60",
+        "INFINITI_QX70",
+        "INFINITI_QX80"
+      ]
+    },
+    {
+      "make": "IVECO",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "IVECO_DAILY",
+        "IVECO_EUROCARGO",
+        "IVECO_STRALIS",
+        "IVECO_S_WAY",
+        "IVECO_TRAKKER"
+      ]
+    },
+    {
+      "make": "JAC",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "JAC_N_SERIES",
+        "JAC_SUNRAY",
+        "JAC_T6",
+        "JAC_T8",
+        "JAC_X200"
+      ]
+    },
+    {
+      "make": "JAECOO",
+      "model_count": 2,
+      "canonical_model_ids": [
+        "JAECOO_J7",
+        "JAECOO_J8"
+      ]
+    },
+    {
+      "make": "JAGUAR",
+      "model_count": 8,
+      "canonical_model_ids": [
+        "JAGUAR_E_PACE",
+        "JAGUAR_F_PACE",
+        "JAGUAR_F_TYPE",
+        "JAGUAR_I_PACE",
+        "JAGUAR_XE",
+        "JAGUAR_XF",
+        "JAGUAR_XJ",
+        "JAGUAR_X_TYPE"
+      ]
+    },
+    {
+      "make": "JEEP",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "JEEP_CHEROKEE",
+        "JEEP_COMMANDER",
+        "JEEP_COMPASS",
+        "JEEP_GLADIATOR",
+        "JEEP_GRAND_CHEROKEE",
+        "JEEP_RENEGADE",
+        "JEEP_WRANGLER"
+      ]
+    },
+    {
+      "make": "JETOUR",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "JETOUR_DASHING",
+        "JETOUR_TRAVELLER",
+        "JETOUR_X70",
+        "JETOUR_X70_PLUS",
+        "JETOUR_X90",
+        "JETOUR_X90_PLUS"
+      ]
+    },
+    {
+      "make": "JMC",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "JMC_BAODIAN",
+        "JMC_CARRYING",
+        "JMC_CONQUER",
+        "JMC_VIGUS"
+      ]
+    },
+    {
+      "make": "LEAPMOTOR",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "LEAPMOTOR_C01",
+        "LEAPMOTOR_C10",
+        "LEAPMOTOR_C11",
+        "LEAPMOTOR_T03"
+      ]
+    },
+    {
+      "make": "LINCOLN",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "LINCOLN_AVIATOR",
+        "LINCOLN_MKX",
+        "LINCOLN_MKZ",
+        "LINCOLN_NAUTILUS",
+        "LINCOLN_NAVIGATOR"
+      ]
+    },
+    {
+      "make": "MAN",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "MAN_LION'S_COACH",
+        "MAN_TGL",
+        "MAN_TGM",
+        "MAN_TGS",
+        "MAN_TGX"
+      ]
+    },
+    {
+      "make": "MARUTI_SUZUKI",
+      "model_count": 10,
+      "canonical_model_ids": [
+        "MARUTI_SUZUKI_ALTO",
+        "MARUTI_SUZUKI_BALENO",
+        "MARUTI_SUZUKI_CIAZ",
+        "MARUTI_SUZUKI_DZIRE",
+        "MARUTI_SUZUKI_ERTIGA",
+        "MARUTI_SUZUKI_GRAND_VITARA",
+        "MARUTI_SUZUKI_JIMNY",
+        "MARUTI_SUZUKI_SWIFT",
+        "MARUTI_SUZUKI_VITARA_BREZZA",
+        "MARUTI_SUZUKI_WAGON_R"
+      ]
+    },
+    {
+      "make": "MAXUS",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "MAXUS_D60",
+        "MAXUS_D90",
+        "MAXUS_DELIVER_9",
+        "MAXUS_MIFA_9",
+        "MAXUS_T60",
+        "MAXUS_T90",
+        "MAXUS_V80"
+      ]
+    },
+    {
+      "make": "MG",
+      "model_count": 12,
+      "canonical_model_ids": [
+        "MG_4_EV",
+        "MG_HS",
+        "MG_MARVEL_R",
+        "MG_MG3",
+        "MG_MG4",
+        "MG_MG5",
+        "MG_MG6",
+        "MG_RX5",
+        "MG_RX8",
+        "MG_TF",
+        "MG_ZS",
+        "MG_ZS_EV"
+      ]
+    },
+    {
+      "make": "MINI",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "MINI_CLUBMAN",
+        "MINI_CONVERTIBLE",
+        "MINI_COUNTRYMAN",
+        "MINI_COUPE",
+        "MINI_HATCH",
+        "MINI_PACEMAN",
+        "MINI_ROADSTER"
+      ]
+    },
+    {
+      "make": "NETA",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "NETA_AYA",
+        "NETA_S",
+        "NETA_V",
+        "NETA_X"
+      ]
+    },
+    {
+      "make": "NISSAN_DIESEL_UD",
+      "model_count": 3,
+      "canonical_model_ids": [
+        "NISSAN_DIESEL_UD_BIG_THUMB",
+        "NISSAN_DIESEL_UD_CONDOR",
+        "NISSAN_DIESEL_UD_QUON"
+      ]
+    },
+    {
+      "make": "OMODA",
+      "model_count": 3,
+      "canonical_model_ids": [
+        "OMODA_C5",
+        "OMODA_C7",
+        "OMODA_E5"
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model_count": 11,
+      "canonical_model_ids": [
+        "OPEL_ASTRA",
+        "OPEL_COMBO",
+        "OPEL_CORSA",
+        "OPEL_CROSSLAND",
+        "OPEL_GRANDLAND",
+        "OPEL_INSIGNIA",
+        "OPEL_MOKKA",
+        "OPEL_MOVANO",
+        "OPEL_VECTRA",
+        "OPEL_VIVARO",
+        "OPEL_ZAFIRA"
+      ]
+    },
+    {
+      "make": "PORSCHE",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "PORSCHE_718_BOXSTER",
+        "PORSCHE_718_CAYMAN",
+        "PORSCHE_911",
+        "PORSCHE_CAYENNE",
+        "PORSCHE_MACAN",
+        "PORSCHE_PANAMERA",
+        "PORSCHE_TAYCAN"
+      ]
+    },
+    {
+      "make": "PROTON",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "PROTON_IRIZ",
+        "PROTON_PERSONA",
+        "PROTON_SAGA",
+        "PROTON_X50",
+        "PROTON_X70"
+      ]
+    },
+    {
+      "make": "RENAULT_TRUCKS",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "RENAULT_TRUCKS_C",
+        "RENAULT_TRUCKS_D",
+        "RENAULT_TRUCKS_K",
+        "RENAULT_TRUCKS_MASTER",
+        "RENAULT_TRUCKS_T"
+      ]
+    },
+    {
+      "make": "ROLLS_ROYCE",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "ROLLS_ROYCE_CULLINAN",
+        "ROLLS_ROYCE_DAWN",
+        "ROLLS_ROYCE_GHOST",
+        "ROLLS_ROYCE_PHANTOM",
+        "ROLLS_ROYCE_SPECTRE",
+        "ROLLS_ROYCE_WRAITH"
+      ]
+    },
+    {
+      "make": "SCANIA",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "SCANIA_G_SERIES",
+        "SCANIA_K_SERIES",
+        "SCANIA_P_SERIES",
+        "SCANIA_R_SERIES",
+        "SCANIA_S_SERIES"
+      ]
+    },
+    {
+      "make": "SINOTRUK_HOWO",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "SINOTRUK_HOWO_HOWO_6X4",
+        "SINOTRUK_HOWO_HOWO_8X4",
+        "SINOTRUK_HOWO_HOWO_A7",
+        "SINOTRUK_HOWO_HOWO_T5G",
+        "SINOTRUK_HOWO_HOWO_T7H",
+        "SINOTRUK_HOWO_HOWO_TX"
+      ]
+    },
+    {
+      "make": "SSANGYONG",
+      "model_count": 8,
+      "canonical_model_ids": [
+        "SSANGYONG_ACTYON",
+        "SSANGYONG_KORANDO",
+        "SSANGYONG_KYRON",
+        "SSANGYONG_MUSSO",
+        "SSANGYONG_REXTON",
+        "SSANGYONG_RODIUS_STAVIC",
+        "SSANGYONG_TIVOLI",
+        "SSANGYONG_TORRES"
+      ]
+    },
+    {
+      "make": "TESLA",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "TESLA_MODEL_3",
+        "TESLA_MODEL_S",
+        "TESLA_MODEL_X",
+        "TESLA_MODEL_Y"
+      ]
+    },
+    {
+      "make": "VAUXHALL",
+      "model_count": 10,
+      "canonical_model_ids": [
+        "VAUXHALL_ASTRA",
+        "VAUXHALL_COMBO",
+        "VAUXHALL_CORSA",
+        "VAUXHALL_CROSSLAND",
+        "VAUXHALL_GRANDLAND",
+        "VAUXHALL_INSIGNIA",
+        "VAUXHALL_MOKKA",
+        "VAUXHALL_MOVANO",
+        "VAUXHALL_VIVARO",
+        "VAUXHALL_ZAFIRA"
+      ]
+    },
+    {
+      "make": "VOLVO",
+      "model_count": 12,
+      "canonical_model_ids": [
+        "VOLVO_S40",
+        "VOLVO_S60",
+        "VOLVO_S80",
+        "VOLVO_S90",
+        "VOLVO_V40",
+        "VOLVO_V60",
+        "VOLVO_V70",
+        "VOLVO_V90",
+        "VOLVO_XC40",
+        "VOLVO_XC60",
+        "VOLVO_XC70",
+        "VOLVO_XC90"
+      ]
+    },
+    {
+      "make": "VOLVO_TRUCKS",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "VOLVO_TRUCKS_FE",
+        "VOLVO_TRUCKS_FH",
+        "VOLVO_TRUCKS_FL",
+        "VOLVO_TRUCKS_FM",
+        "VOLVO_TRUCKS_FMX"
+      ]
+    }
+  ],
+  "duplicate_or_ambiguous_make_namespaces": [
+    {
+      "make_names": [
+        "VOLVO_CARS",
+        "VOLVO"
+      ],
+      "reason": "Parallel canonical model namespaces contain overlapping model labels. Keep separate pending the accepted namespace audit; do not infer Volvo Trucks from the VOLVO label."
+    },
+    {
+      "make_names": [
+        "MITSUBISHI_FUSO",
+        "FUSO"
+      ],
+      "reason": "Parallel Fuso namespaces exist. Batch 028 covers MITSUBISHI_FUSO only; keep FUSO reserved for namespace reconciliation."
+    }
+  ],
+  "progress_ledger_snapshot": {
+    "researched": 661,
+    "partially_verified": 0,
+    "fully_verified": 0,
+    "integration_ready": 0,
+    "unresearched": 164,
+    "note": "Research means evidence_pending_review or in_progress exists in at least one slice; it is not verification. Manufacturer evidence batches do not change the authoritative gap ledger until reviewed and integrated."
+  },
+  "safeguards": [
+    "No production catalogue file modified.",
+    "No part fitment assignments created.",
+    "No destructive identifier normalization or namespace flattening.",
+    "No paid resource consumption initiated.",
+    "All evidence remains research-only until independent review and exact market/model-code reconciliation."
+  ]
+}
