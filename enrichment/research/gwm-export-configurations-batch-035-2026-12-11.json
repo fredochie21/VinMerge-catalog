@@ -1,0 +1,153 @@
+{
+  "batch_id": "GWM-EXPORT-CONFIGURATIONS-BATCH-035-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "GWM_CANNON",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "GWM_POER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "GWM_WINGLE_5",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "GWM_WINGLE_6",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "GWM_WINGLE_7",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "GWM_CANNON",
+      "market": "Global/Thailand export",
+      "engine_options": [
+        {
+          "family": "2.0L turbo diesel",
+          "displacement_cc": null,
+          "fuel": "diesel"
+        },
+        {
+          "family": "2.0T petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmissions": [
+        "8AT",
+        "9AT"
+      ],
+      "drive_options": [
+        "2WD",
+        "4WD"
+      ],
+      "source_ids": [
+        "gwm_cannon_global",
+        "gwm_cannon_thailand"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "GWM official global and Thailand pages identify 2.0L turbo diesel and 2.0T petrol grades, 8/9-speed automatic and 2WD/4WD. Exact engine codes and displacement remain null pending destination technical sheets."
+    },
+    {
+      "model_id": "GWM_POER",
+      "market": "Global export",
+      "engine_options": [
+        {
+          "family": "2.0L turbo diesel",
+          "displacement_cc": null,
+          "fuel": "diesel"
+        },
+        {
+          "family": "2.0T petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmissions": [
+        "8AT",
+        "9AT"
+      ],
+      "drive_options": [
+        "2WD",
+        "4WD"
+      ],
+      "source_ids": [
+        "gwm_poer_global"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "GWM global Poer range identifies 2.0 diesel/petrol powertrain families and 4WD options. Poer and Cannon are related market names but remain separate canonical models pending explicit alias resolution."
+    },
+    {
+      "model_id": "GWM_WINGLE_5",
+      "market": "Global/Europe/Australia homologation",
+      "engine_options": [
+        {
+          "code": "GW4D20",
+          "displacement_cc": null,
+          "fuel": "diesel"
+        },
+        {
+          "code": "4G69",
+          "displacement_cc": null,
+          "fuel": "petrol"
+        }
+      ],
+      "source_ids": [
+        "gwm_wingle5_gw4d20_approval",
+        "gwm_wingle5_global"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY",
+      "notes": "GWM official release confirms Wingle pickup GW4D20 diesel and 4G69 petrol versions; engine displacement is not provided in the retrieved release and remains null."
+    }
+  ],
+  "source_register": {
+    "gwm_cannon_global": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/models/cannon/",
+      "locator": "Cannon 2.0L diesel/2.0T petrol powertrain range; 8/9AT and 2WD/4WD"
+    },
+    "gwm_cannon_thailand": {
+      "publisher": "GWM Thailand",
+      "url": "https://www.gwm.co.th/en/models/poer/",
+      "locator": "Cannon/Poer market grades, engine family, 2WD/4WD, transmission"
+    },
+    "gwm_poer_global": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/models/poer/",
+      "locator": "Poer 2.0 turbo powertrain and drivetrain range"
+    },
+    "gwm_wingle5_gw4d20_approval": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news_detail-286.html",
+      "locator": "Wingle pickup GW4D20 diesel engine market certification; 4G69 petrol extension"
+    },
+    "gwm_wingle5_global": {
+      "publisher": "Great Wall Motor",
+      "url": "https://www.gwm-global.com/news_detail-280.html",
+      "locator": "GW4D20 2.0L diesel engine used in GWM passenger/SUV/pickup range"
+    }
+  },
+  "not_yet_researched": [
+    "GWM_WINGLE_6",
+    "GWM_WINGLE_7"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "GWM Batch 035 includes three partially researched canonical models; two remain queued.",
+    "Cannon and Poer are related market names but are kept as separate canonical models until a documented regional alias relation is established.",
+    "Wingle 5 engine family is documented but capacity and chassis/drive mapping remain incomplete; Wingle 6/7 remain queued.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
