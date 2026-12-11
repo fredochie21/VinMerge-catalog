@@ -1,0 +1,77 @@
+name: VINMERGE Research Branch Validation
+
+on:
+  push:
+    branches:
+      - research/audit-continuation-2026-12-11
+    paths:
+      - 'enrichment/research/**'
+      - 'orchestration/ledger/**'
+      - 'scripts/**'
+      - '.github/workflows/research-validation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vinmerge-research-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout authoritative research branch and Git LFS objects
+        uses: actions/checkout@v4
+        with:
+          ref: research/audit-continuation-2026-12-11
+          lfs: true
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON parsing for research ledger and all batch files
+        shell: python
+        run: |
+          import json
+          from pathlib import Path
+          paths = [
+              Path("orchestration/ledger/gap_ledger.json"),
+              Path("orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json"),
+              Path("orchestration/ledger/progress_ledger_825_2026-12-11.json"),
+          ]
+          paths += sorted(Path("enrichment/research").glob("*batch-*.json"))
+          for path in paths:
+              json.loads(path.read_text(encoding="utf-8"))
+          print(f"PASS: parsed {len(paths)} authoritative ledger/batch JSON files")
+
+      - name: Run repository-wide manufacturer batch coverage validator
+        run: python scripts/validate_manufacturer_batch_coverage.py
+
+      - name: Run 825-model identifier audit against the checked-out LFS master
+        run: |
+          test -s catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
+          sha256sum catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
+          python scripts/validate_identifier_audit_snapshot.py catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
+
+      - name: Report revised audit case-register gate
+        shell: python
+        run: |
+          import json
+          from pathlib import Path
+          path = Path("enrichment/research/audit-case-register-2026-12-11.template.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          required = ("wmi_exceptions", "duplicate_identifier_groups",
+                      "namespace_misclassifications", "descriptive_transmission_assignments")
+          missing = [key for key in required if not data.get(key)]
+          if missing or data.get("source_snapshot_path") is None:
+              print("BLOCKED: exact accepted case rows/corrected snapshot pointer are not yet recovered.")
+              print("Missing case arrays: " + ", ".join(missing))
+              print("This gate is reported separately; no superseded Phase 1 data is substituted.")
+          else:
+              print("Exact audit case-register arrays and snapshot pointer are present.")
