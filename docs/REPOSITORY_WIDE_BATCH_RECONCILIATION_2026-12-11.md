@@ -30,14 +30,18 @@ The exact-scope comparison found two defects, both corrected:
 | Canonical models in 825-model ledger | 825 |
 | Manufacturer batches | 50 |
 | Canonical models covered by batches | 617 |
-| Canonical models with one or more profiles | 278 |
-| Profile evidence records | 300 |
-| Batched canonical models still unprofiled | 339 |
+| Canonical models with one or more profiles | 280 |
+| Profile evidence records | 302 |
+| Batched canonical models still unprofiled | 337 |
 | Canonical models outside batches | 208 |
 | Gemini-reserved IDs | 20 |
 | Unreserved IDs outside batches | 188 |
 
-The index arithmetic reconciles: 278 + 339 = 617. Profile records are evidence records, not a count of unique models and not a completeness score.
+The index arithmetic reconciles: 280 + 337 = 617. Profile records are evidence records, not a count of unique models and not a completeness score.
+
+## Subsequent Mazda Batch 007 progress
+
+Four manufacturer-sourced Japan-market profiles were added for CX-30, Carol, CX-8 and Biante. Mazda now has 11 of 17 canonical models profiled; six remain unprofiled. CX-30 records DM-series chassis codes and engine variants; Carol records HB37S/HB97S and R06A/R06D; CX-8 records KG2P/KG5P with 2.5L petrol, 2.5L turbo petrol and 2.2L diesel variants; Biante records CC-series chassis and supported engine families without inferring unsupported chassis-to-engine pairings. All are pending review.
 
 ## Gemini reservation reconciliation
 
