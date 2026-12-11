@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 36,
-    "manufacturers_with_partial_evidence": 36,
-    "manufacturers_remaining": 49,
-    "canonical_models_in_batches": 513,
-    "canonical_models_with_profiles": 176,
-    "profile_records": 191,
-    "canonical_models_in_batches_not_yet_profiled": 337,
-    "canonical_models_not_in_any_batch": 312,
+    "manufacturer_batches": 38,
+    "manufacturers_with_partial_evidence": 38,
+    "manufacturers_remaining": 47,
+    "canonical_models_in_batches": 534,
+    "canonical_models_with_profiles": 184,
+    "profile_records": 199,
+    "canonical_models_in_batches_not_yet_profiled": 350,
+    "canonical_models_not_in_any_batch": 291,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 292
+    "remaining_models_not_reserved": 271
   },
   "existing_agent_reservations": [
     {
@@ -378,6 +378,24 @@
       "canonical_models_not_yet_profiled": 2,
       "path": "enrichment/research/jaguar-export-configurations-batch-038-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CITROEN",
+      "canonical_models_in_batch": 10,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 6,
+      "path": "enrichment/research/citroen-export-configurations-batch-039-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "OPEL",
+      "canonical_models_in_batch": 11,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/opel-export-configurations-batch-040-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -473,22 +491,6 @@
         "CHRYSLER_SEBRING",
         "CHRYSLER_TOWN_COUNTRY",
         "CHRYSLER_VOYAGER"
-      ]
-    },
-    {
-      "make": "CITROEN",
-      "model_count": 10,
-      "canonical_model_ids": [
-        "CITROEN_BERLINGO",
-        "CITROEN_C1",
-        "CITROEN_C2",
-        "CITROEN_C3",
-        "CITROEN_C3_AIRCROSS",
-        "CITROEN_C4",
-        "CITROEN_C5",
-        "CITROEN_C5_AIRCROSS",
-        "CITROEN_JUMPER_RELAY",
-        "CITROEN_JUMPY_DISPATCH"
       ]
     },
     {
@@ -832,23 +834,6 @@
       ]
     },
     {
-      "make": "OPEL",
-      "model_count": 11,
-      "canonical_model_ids": [
-        "OPEL_ASTRA",
-        "OPEL_COMBO",
-        "OPEL_CORSA",
-        "OPEL_CROSSLAND",
-        "OPEL_GRANDLAND",
-        "OPEL_INSIGNIA",
-        "OPEL_MOKKA",
-        "OPEL_MOVANO",
-        "OPEL_VECTRA",
-        "OPEL_VIVARO",
-        "OPEL_ZAFIRA"
-      ]
-    },
-    {
       "make": "PORSCHE",
       "model_count": 7,
       "canonical_model_ids": [
@@ -1027,6 +1012,7 @@
     "GWM and HAVAL are separate manufacturer namespaces and are included in batches 035–036; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
     "JAC Batch 034 is included; the batch list and remaining manufacturer set are reconciled with the authoritative gap ledger.",
     "Changan Batch 037 is included; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
-    "Jaguar Batch 038 is included; remaining manufacturer IDs are recalculated from the authoritative gap ledger."
+    "Jaguar Batch 038 is included; remaining manufacturer IDs are recalculated from the authoritative gap ledger.",
+    "Citroën and Opel are included in batches 039–040; remaining manufacturer/model IDs are recalculated from the authoritative gap ledger."
   ]
 }
