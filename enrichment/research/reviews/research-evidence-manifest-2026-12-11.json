@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "checkpoint": "VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11",
+  "status": "RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN",
+  "source_workflow_run_id": 48793400767,
+  "source_commit": "b99e8af22a7e0a3c32856d5ca2ad358f58cc7e76",
+  "source_branch": "research/audit-continuation-2026-12-11",
+  "artifacts": {
+    "identifier_exception_register": {
+      "path": "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json",
+      "sha256": "129b504d1deb2fd24d9a570a3a4cf96b5078bbfe0f2aa05d1b4db5b3ecdb9e4f",
+      "counts": {
+        "canonical_models": 825,
+        "wmi_exceptions": 83,
+        "duplicate_identifier_groups": 78,
+        "namespace_misclassifications": 15,
+        "descriptive_transmission_assignments": 246
+      },
+      "status": "RESEARCH_CASE_ROWS_COMPLETE_PROVENANCE_INCOMPLETE"
+    },
+    "jdm_manufacturer_claim_review_queue": {
+      "path": "enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json",
+      "sha256": "a75844441619dd489d4cf2856b89016a70a2cc8010491fd80881767f7664b066",
+      "manufacturer_profile_records": 311,
+      "stable_profile_keys": 41,
+      "missing_stable_profile_keys": 270,
+      "same_model_candidate_references": 1213
+    }
+  },
+  "safeguards": {
+    "original_825_model_master_modified": false,
+    "production_identifier_gate_weakened": false,
+    "identifier_values_normalized": false,
+    "fitment_created": false,
+    "configuration_records_merged": false,
+    "source_provenance_rewritten": false,
+    "customer_facing_promotion": false
+  },
+  "limitations": [
+    "The identifier register is exhaustive for the accepted snapshot but case-level source citations remain absent; source_ref fields are null or empty.",
+    "The JDM queue records candidate relationships and source-linked claims; it does not approve duplicates, compatibility, fitment or automatic configuration merges.",
+    "All 20 Gemini-reserved model IDs remain reserved."
+  ]
+}

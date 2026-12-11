@@ -1,0 +1,3517 @@
+{
+  "schema_version": "1.0.0",
+  "checkpoint": "VINMERGE_IDENTIFIER_AUDIT_2026-12-11",
+  "status": "RESEARCH_CASE_ROWS_COMPLETE_PROVENANCE_INCOMPLETE",
+  "production_eligible": false,
+  "snapshot": {
+    "path": "catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json",
+    "sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969"
+  },
+  "expected_counts": {
+    "canonical_models": 825,
+    "wmi_exceptions": 83,
+    "duplicate_identifier_groups": 78,
+    "namespace_misclassifications": 15,
+    "descriptive_transmission_assignments": 246
+  },
+  "observed_counts": {
+    "canonical_models": 825,
+    "wmi_exceptions": 83,
+    "duplicate_identifier_groups": 78,
+    "namespace_misclassifications": 15,
+    "descriptive_transmission_assignments": 246
+  },
+  "wmi_exceptions": [
+    {
+      "canonical_model_id": "JEEP_CHEROKEE",
+      "value": "ZACC",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "JEEP_COMMANDER",
+      "value": "ZACC",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "JEEP_COMPASS",
+      "value": "ZACC",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "JEEP_GLADIATOR",
+      "value": "ZACC",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "JEEP_GRAND_CHEROKEE",
+      "value": "ZACC",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "JEEP_RENEGADE",
+      "value": "ZACC",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "JEEP_WRANGLER",
+      "value": "ZACC",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_4RUNNER_SURF",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_4RUNNER_SURF",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_ALLION",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_ALLION",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_ALPHARD",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_ALPHARD",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AQUA",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AQUA",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AURIS",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AURIS",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_BELTA",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_BELTA",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COASTER",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COASTER",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA_AXIO",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA_AXIO",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA_FIELDER",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA_FIELDER",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_C_HR",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_C_HR",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_DYNA",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_DYNA",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_FJ_CRUISER",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_FJ_CRUISER",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_HARRIER",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_HARRIER",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_HIACE",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_HIACE",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_HILUX",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_HILUX",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_INNOVA",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_INNOVA",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_MARK_X",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_MARK_X",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_NOAH",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_NOAH",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PREMIO",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PREMIO",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PROBOX",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PROBOX",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RACTIS",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RACTIS",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RAIZE",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RAIZE",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RAV4",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RAV4",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RUSH",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RUSH",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SUCCEED",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SUCCEED",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_VELLFIRE",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_VELLFIRE",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_VITZ_YARIS",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_VITZ_YARIS",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_VOXY",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_VOXY",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_WISH",
+      "value": "4T",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_WISH",
+      "value": "JT",
+      "field_path": "identifier_fields.manufacturer_wmi_routing",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    }
+  ],
+  "duplicate_identifier_groups": [
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "AH20",
+      "canonical_model_ids": [
+        "TOYOTA_ALPHARD",
+        "TOYOTA_VELLFIRE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "AH30",
+      "canonical_model_ids": [
+        "TOYOTA_ALPHARD",
+        "TOYOTA_VELLFIRE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "AH40",
+      "canonical_model_ids": [
+        "TOYOTA_ALPHARD",
+        "TOYOTA_VELLFIRE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "B17",
+      "canonical_model_ids": [
+        "NISSAN_SUNNY",
+        "NISSAN_SYLPHY"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "BE4",
+      "canonical_model_ids": [
+        "FUSO_ROSA",
+        "MITSUBISHI_FUSO_ROSA"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "BE741SRMDA",
+      "canonical_model_ids": [
+        "FUSO_ROSA",
+        "MITSUBISHI_FUSO_ROSA"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "BH",
+      "canonical_model_ids": [
+        "PROTON_PERSONA",
+        "SUBARU_OUTBACK"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "BL",
+      "canonical_model_ids": [
+        "KIA_SORENTO",
+        "SUBARU_LEGACY"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "C11",
+      "canonical_model_ids": [
+        "NISSAN_TIIDA",
+        "VOLKSWAGEN_T_CROSS"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "CGB",
+      "canonical_model_ids": [
+        "NISSAN_DIESEL_UD_QUON",
+        "UD_TRUCKS_QUON"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "CM",
+      "canonical_model_ids": [
+        "HYUNDAI_SANTA_FE",
+        "PROTON_PERSONA"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "CR",
+      "canonical_model_ids": [
+        "HONDA_ACCORD",
+        "MAZDA_PREMACY",
+        "VOLKSWAGEN_TOUAREG"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "CU",
+      "canonical_model_ids": [
+        "HONDA_ACCORD",
+        "MITSUBISHI_OUTLANDER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "CWB",
+      "canonical_model_ids": [
+        "NISSAN_DIESEL_UD_QUON",
+        "UD_TRUCKS_QUON"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "E140",
+      "canonical_model_ids": [
+        "TOYOTA_COROLLA",
+        "TOYOTA_COROLLA_AXIO"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "E26",
+      "canonical_model_ids": [
+        "NISSAN_CARAVAN",
+        "NISSAN_NV350_CARAVAN"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "E53",
+      "canonical_model_ids": [
+        "BMW_X5",
+        "NISSAN_ELGRAND"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "E90",
+      "canonical_model_ids": [
+        "BMW_3_SERIES",
+        "TOYOTA_COROLLA"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "EP",
+      "canonical_model_ids": [
+        "HONDA_CIVIC",
+        "MAZDA_TRIBUTE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "F15",
+      "canonical_model_ids": [
+        "BMW_X5",
+        "NISSAN_JUKE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FB",
+      "canonical_model_ids": [
+        "HONDA_CIVIC",
+        "KIA_RIO",
+        "MITSUBISHI_CANTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FBA20",
+      "canonical_model_ids": [
+        "FUSO_CANTER",
+        "MITSUBISHI_FUSO_CANTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FC",
+      "canonical_model_ids": [
+        "HONDA_CIVIC",
+        "MITSUBISHI_CANTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FD",
+      "canonical_model_ids": [
+        "HONDA_CIVIC",
+        "HYUNDAI_I30",
+        "MITSUBISHI_CANTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FE",
+      "canonical_model_ids": [
+        "HONDA_CIVIC",
+        "MITSUBISHI_CANTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FE50EB",
+      "canonical_model_ids": [
+        "FUSO_CANTER",
+        "MITSUBISHI_FUSO_CANTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FEAV0",
+      "canonical_model_ids": [
+        "FUSO_CANTER",
+        "MITSUBISHI_FUSO_CANTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FK",
+      "canonical_model_ids": [
+        "FUSO_FIGHTER",
+        "MITSUBISHI_FUSO_FIGHTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FK200H6",
+      "canonical_model_ids": [
+        "FUSO_FIGHTER",
+        "MITSUBISHI_FUSO_FIGHTER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "FS84VVZ1TC",
+      "canonical_model_ids": [
+        "FUSO_SUPER_GREAT",
+        "MITSUBISHI_FUSO_SUPER_GREAT"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "G26",
+      "canonical_model_ids": [
+        "BMW_4_SERIES",
+        "BMW_I4"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GB3",
+      "canonical_model_ids": [
+        "HONDA_FREED",
+        "HONDA_MOBILIO"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GB4",
+      "canonical_model_ids": [
+        "HONDA_FREED",
+        "HONDA_MOBILIO"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GC54W",
+      "canonical_model_ids": [
+        "SUZUKI_ERTIGA",
+        "SUZUKI_XL6"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GD",
+      "canonical_model_ids": [
+        "HONDA_CITY",
+        "HYUNDAI_I30",
+        "SUBARU_IMPREZA"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GK3",
+      "canonical_model_ids": [
+        "HONDA_FIT_JAZZ",
+        "HONDA_PILOT"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GK4",
+      "canonical_model_ids": [
+        "HONDA_FIT_JAZZ",
+        "HONDA_PILOT"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GKB",
+      "canonical_model_ids": [
+        "NISSAN_DIESEL_UD_QUON",
+        "UD_TRUCKS_QUON"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GM6",
+      "canonical_model_ids": [
+        "HONDA_CITY",
+        "HONDA_GRACE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "GP",
+      "canonical_model_ids": [
+        "SUBARU_IMPREZA",
+        "SUBARU_XV_CROSSTREK"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "J200",
+      "canonical_model_ids": [
+        "TOYOTA_LAND_CRUISER",
+        "TOYOTA_RUSH"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "J50",
+      "canonical_model_ids": [
+        "INFINITI_EX",
+        "INFINITI_QX50",
+        "NISSAN_SKYLINE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "J70",
+      "canonical_model_ids": [
+        "TOYOTA_LAND_CRUISER",
+        "TOYOTA_LAND_CRUISER_PRADO"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "L538",
+      "canonical_model_ids": [
+        "LAND_ROVER_FREELANDER",
+        "LAND_ROVER_RANGE_ROVER_EVOQUE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "L550",
+      "canonical_model_ids": [
+        "LAND_ROVER_DISCOVERY",
+        "LAND_ROVER_DISCOVERY_SPORT"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "LUZ",
+      "canonical_model_ids": [
+        "NETA_AYA",
+        "NETA_S",
+        "NETA_V",
+        "NETA_X"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "MB1AA22E",
+      "canonical_model_ids": [
+        "ASHOK_LEYLAND_DOST",
+        "ASHOK_LEYLAND_PARTNER"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Mk4",
+      "canonical_model_ids": [
+        "FORD_FIESTA",
+        "VOLKSWAGEN_GOLF"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Mk5",
+      "canonical_model_ids": [
+        "FORD_FIESTA",
+        "VOLKSWAGEN_GOLF"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Mk6",
+      "canonical_model_ids": [
+        "FORD_FIESTA",
+        "VOLKSWAGEN_GOLF"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Mk7",
+      "canonical_model_ids": [
+        "FORD_FIESTA",
+        "VOLKSWAGEN_GOLF"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "NHR",
+      "canonical_model_ids": [
+        "ISUZU_ELF",
+        "ISUZU_NPR",
+        "ISUZU_N_SERIES"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "NKR",
+      "canonical_model_ids": [
+        "ISUZU_ELF",
+        "ISUZU_NPR",
+        "ISUZU_N_SERIES"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "NL2EV",
+      "canonical_model_ids": [
+        "PROTON_X50",
+        "PROTON_X70"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "NPR",
+      "canonical_model_ids": [
+        "ISUZU_ELF",
+        "ISUZU_NPR",
+        "ISUZU_N_SERIES"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "NQR",
+      "canonical_model_ids": [
+        "ISUZU_ELF",
+        "ISUZU_NQR",
+        "ISUZU_N_SERIES"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "RF",
+      "canonical_model_ids": [
+        "HONDA_STEPWGN",
+        "ISUZU_MU_X"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "RG",
+      "canonical_model_ids": [
+        "HONDA_STEPWGN",
+        "ISUZU_D_MAX"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "RP",
+      "canonical_model_ids": [
+        "HONDA_STEPWGN",
+        "KIA_CARENS"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "S51",
+      "canonical_model_ids": [
+        "INFINITI_FX",
+        "INFINITI_QX70"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "SA",
+      "canonical_model_ids": [
+        "KIA_PICANTO",
+        "VOLKSWAGEN_CADDY"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "T4",
+      "canonical_model_ids": [
+        "VOLKSWAGEN_TRANSPORTER",
+        "VOLKSWAGEN_TRANSPORTER_T6"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "T5",
+      "canonical_model_ids": [
+        "VOLKSWAGEN_TRANSPORTER",
+        "VOLKSWAGEN_TRANSPORTER_T6"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "T6",
+      "canonical_model_ids": [
+        "VOLKSWAGEN_TRANSPORTER",
+        "VOLKSWAGEN_TRANSPORTER_T6"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "T6.1",
+      "canonical_model_ids": [
+        "VOLKSWAGEN_TRANSPORTER",
+        "VOLKSWAGEN_TRANSPORTER_T6"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "T7",
+      "canonical_model_ids": [
+        "VOLKSWAGEN_TRANSPORTER",
+        "VOLKSWAGEN_TRANSPORTER_T6"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "TA",
+      "canonical_model_ids": [
+        "KIA_PICANTO",
+        "SUZUKI_VITARA"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "UN",
+      "canonical_model_ids": [
+        "KIA_CARENS",
+        "MAZDA_BT_50"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "V35",
+      "canonical_model_ids": [
+        "INFINITI_G",
+        "NISSAN_SKYLINE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "V36",
+      "canonical_model_ids": [
+        "INFINITI_G",
+        "NISSAN_SKYLINE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "V37",
+      "canonical_model_ids": [
+        "INFINITI_Q50",
+        "INFINITI_Q60",
+        "NISSAN_SKYLINE"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "W447",
+      "canonical_model_ids": [
+        "MERCEDES_BENZ_VITO",
+        "MERCEDES_BENZ_V_CLASS"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Y11",
+      "canonical_model_ids": [
+        "MAZDA_FAMILIA",
+        "NISSAN_AD",
+        "NISSAN_WINGROAD"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Y12",
+      "canonical_model_ids": [
+        "MAZDA_FAMILIA",
+        "NISSAN_AD",
+        "NISSAN_WINGROAD"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Y13",
+      "canonical_model_ids": [
+        "NISSAN_AD",
+        "NISSAN_WINGROAD"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Y50",
+      "canonical_model_ids": [
+        "INFINITI_M",
+        "NISSAN_FUGA"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "Y51",
+      "canonical_model_ids": [
+        "INFINITI_M",
+        "NISSAN_FUGA"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "namespace": "chassis_frame_codes",
+      "identifier": "ZE1",
+      "canonical_model_ids": [
+        "HONDA_INSIGHT",
+        "NISSAN_LEAF"
+      ],
+      "source_refs": [],
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    }
+  ],
+  "namespace_misclassifications": [
+    {
+      "canonical_model_id": "TOYOTA_BELTA",
+      "current_field_path": "identifier_fields.manufacturer_model_codes",
+      "value": "XP90",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E100",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E110",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E120",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E140",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E150",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E170",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E180",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E210",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E90",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA_AXIO",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E140",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_COROLLA_AXIO",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "E160",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "XP170",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "XP210",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "current_field_path": "identifier_fields.chassis_frame_codes",
+      "value": "XP80",
+      "expected_field_path": null,
+      "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    }
+  ],
+  "descriptive_transmission_assignments": [
+    {
+      "canonical_model_id": "ALFA_ROMEO_147",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_156",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_156",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_159",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_159",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_166",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_166",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_4C",
+      "value": "6DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_GIULIA",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_GIULIA",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_GIULIETTA",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_GIULIETTA",
+      "value": "TCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_MITO",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_MITO",
+      "value": "TCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_STELVIO",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_TONALE",
+      "value": "6DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_TONALE",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ALFA_ROMEO_TONALE",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_1_SERIES",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_1_SERIES",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_1_SERIES",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_2_SERIES",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_2_SERIES",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_2_SERIES",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_4_SERIES",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_4_SERIES",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_6_SERIES",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_6_SERIES",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_8_SERIES",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_I3",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_I4",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_IX",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_IX3",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_X2",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_X2",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "BMW_X4",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_HIJET",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_HIJET",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_HIJET",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_MIRA",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_MIRA",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_MOVE",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_MOVE",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_ROCKY",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_TANTO",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_TERIOS",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_TERIOS",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "FUSO_CANTER",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "FUSO_CANTER",
+      "value": "6AMT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "FUSO_FIGHTER",
+      "value": "6AMT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "FUSO_FIGHTER",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "FUSO_ROSA",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "FUSO_ROSA",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "FUSO_SUPER_GREAT",
+      "value": "12AMT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_EX",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_EX",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_FX",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_FX",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_G",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_G",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_G",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_M",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_M",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_Q50",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_Q60",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX30",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX50",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX60",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX70",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX80",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_GIGA",
+      "value": "12MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_GIGA",
+      "value": "7MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_GIGA",
+      "value": "AMT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_NPR",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_NPR",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_NQR",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_NQR",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_N_SERIES",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_N_SERIES",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_N_SERIES",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_TROOPER",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "ISUZU_TROOPER",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEAPMOTOR_C10",
+      "value": "reduction",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEAPMOTOR_C10",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEAPMOTOR_T03",
+      "value": "reduction",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEAPMOTOR_T03",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_CT",
+      "value": "e-CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_ES",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_ES",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_ES",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_ES",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_ES",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_GS",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_GS",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_GS",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_GX",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_GX",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_IS",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_IS",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_IS",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LC",
+      "value": "10AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LC",
+      "value": "e-CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LS",
+      "value": "10AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LS",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LS",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LS",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LS",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LX",
+      "value": "10AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LX",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LX",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_NX",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_NX",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_RC",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_RC",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_RX",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_RX",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_RX",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_RX",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "LEXUS_UX",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MAZDA_FAMILIA",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MAZDA_FAMILIA",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MAZDA_FAMILIA",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MAZDA_TITAN",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MAZDA_TITAN",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_CLA",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_CLA",
+      "value": "8DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_CLS",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_CLS",
+      "value": "9AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLB",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLB",
+      "value": "8DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLK",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLS",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLS",
+      "value": "9AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_G_CLASS",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_G_CLASS",
+      "value": "9AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_V_CLASS",
+      "value": "7AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_V_CLASS",
+      "value": "9AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_ATTRAGE",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_ATTRAGE",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_ECLIPSE_CROSS",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_ECLIPSE_CROSS",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_GALANT",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_GALANT",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_GALANT",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_MIRAGE",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_MIRAGE",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NETA_AYA",
+      "value": "reduction",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NETA_AYA",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NETA_S",
+      "value": "reduction",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NETA_S",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NETA_V",
+      "value": "reduction",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NETA_V",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NETA_X",
+      "value": "reduction",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NETA_X",
+      "value": "single-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NISSAN_DIESEL_UD_QUON",
+      "value": "12-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NISSAN_DIESEL_UD_QUON",
+      "value": "7-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "NISSAN_DIESEL_UD_QUON",
+      "value": "ESCOT-VI",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_IRIZ",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_IRIZ",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_PERSONA",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_PERSONA",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_PERSONA",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_SAGA",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_SAGA",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_X50",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_X70",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "PROTON_X70",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUBARU_EXIGA",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUBARU_EXIGA",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUBARU_EXIGA",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUBARU_LEVORG",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUBARU_TRIBECA",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_BALENO",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_BALENO",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_BALENO",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_CELERIO",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_CELERIO",
+      "value": "AGS",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_CIAZ",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_CIAZ",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_CIAZ",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_ERTIGA",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_ERTIGA",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_ERTIGA",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_IGNIS",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_IGNIS",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SPACIA",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SX4",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SX4",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SX4",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SX4",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_XL6",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_XL6",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_XL6",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AQUA",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AURIS",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AURIS",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AURIS",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_AURIS",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_BELTA",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_C_HR",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_DYNA",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_DYNA",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_DYNA",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_FJ_CRUISER",
+      "value": "5AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_FJ_CRUISER",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RACTIS",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RACTIS",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RAIZE",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RAIZE",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SUCCEED",
+      "value": "4AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SUCCEED",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SUCCEED",
+      "value": "CVT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_CRONER",
+      "value": "6-speed AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_CRONER",
+      "value": "6-speed MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_CRONER",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_CRONER",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_KAZET",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_KAZET",
+      "value": "9-speed DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_KAZET",
+      "value": "9DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_KAZET",
+      "value": "MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_KUZER",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_QUON",
+      "value": "12-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_QUON",
+      "value": "7-speed",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_QUON",
+      "value": "ESCOT-VI",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_CADDY",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_CADDY",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_CADDY",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_CADDY",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_CRAFTER",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_CRAFTER",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_SHARAN",
+      "value": "5MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_SHARAN",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_SHARAN",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_TOUAREG",
+      "value": "6AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_TOUAREG",
+      "value": "8AT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_T_CROSS",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_T_CROSS",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_T_ROC",
+      "value": "6MT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_T_ROC",
+      "value": "7DCT",
+      "field_path": "identifier_fields.transmission_codes",
+      "classification": "descriptive",
+      "source_ref": null,
+      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+    }
+  ],
+  "provenance_policy": "No case-level source references are fabricated. source_ref remains null pending recovery of supporting evidence. This research register is not production approval.",
+  "safeguards": {
+    "catalogue_mutations": 0,
+    "identifier_normalization_performed": false,
+    "fitment_created": false,
+    "production_promotion": false
+  }
+}
