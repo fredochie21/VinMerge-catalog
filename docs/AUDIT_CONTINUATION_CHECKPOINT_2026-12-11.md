@@ -24,14 +24,14 @@ The manufacturer evidence batches below do not silently change these authoritati
 
 ## Manufacturer evidence batches
 
-46 manufacturer batches are present under `enrichment/research/`, batches 003–048.
+48 manufacturer batches are present under `enrichment/research/`, batches 003–050.
 
-- 598 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 46 manufacturers.
-- 227 canonical models have one or more configuration evidence profiles.
-- 242 profile records have been collected.
-- 371 canonical models within those 46 manufacturers remain explicitly unprofiled and queued.
-- 39 manufacturers / 227 canonical models remain outside these batches.
-- 20 model IDs are reserved by the existing Gemini task; 207 of the remaining models are not reserved by that task.
+- 608 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 48 manufacturers.
+- 237 canonical models have one or more configuration evidence profiles.
+- 252 profile records have been collected.
+- 371 canonical models within those 48 manufacturers remain explicitly unprofiled and queued.
+- 37 manufacturers / 217 canonical models remain outside these batches.
+- 20 model IDs are reserved by the existing Gemini task; 197 of the remaining models are not reserved by that task.
 
 The exact per-manufacturer model IDs, counts, profile counts, outstanding models and agent reservations are recorded in `orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json`.
 
@@ -94,6 +94,8 @@ The Toyota heritage table's contradictory/misaligned representative engine cell 
 - 046 Porsche
 - 047 Jeep
 - 048 Tesla
+- 049 Scania
+- 050 Volvo Trucks
 
 These are incremental evidence checkpoints, not manufacturer-completion claims. Market, production period, engine, drivetrain, transmission, body and destination are kept separate wherever the source supports those distinctions. Unsupported fields remain null or queued.
 
