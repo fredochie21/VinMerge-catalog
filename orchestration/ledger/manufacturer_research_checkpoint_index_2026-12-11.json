@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 34,
-    "manufacturers_with_partial_evidence": 34,
-    "manufacturers_remaining": 51,
-    "canonical_models_in_batches": 497,
-    "canonical_models_with_profiles": 166,
-    "profile_records": 181,
-    "canonical_models_in_batches_not_yet_profiled": 331,
-    "canonical_models_not_in_any_batch": 328,
+    "manufacturer_batches": 35,
+    "manufacturers_with_partial_evidence": 35,
+    "manufacturers_remaining": 50,
+    "canonical_models_in_batches": 505,
+    "canonical_models_with_profiles": 170,
+    "profile_records": 185,
+    "canonical_models_in_batches_not_yet_profiled": 335,
+    "canonical_models_not_in_any_batch": 320,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 308
+    "remaining_models_not_reserved": 300
   },
   "existing_agent_reservations": [
     {
@@ -360,6 +360,15 @@
       "canonical_models_not_yet_profiled": 2,
       "path": "enrichment/research/jac-export-configurations-batch-034-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CHANGAN",
+      "canonical_models_in_batch": 8,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 4,
+      "path": "enrichment/research/changan-export-configurations-batch-037-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -442,20 +451,6 @@
         "CADILLAC_XT5",
         "CADILLAC_XT6",
         "CADILLAC_XTS"
-      ]
-    },
-    {
-      "make": "CHANGAN",
-      "model_count": 8,
-      "canonical_model_ids": [
-        "CHANGAN_ALSVIN",
-        "CHANGAN_CS35_PLUS",
-        "CHANGAN_CS55_PLUS",
-        "CHANGAN_CS75_PLUS",
-        "CHANGAN_CS95",
-        "CHANGAN_EADO",
-        "CHANGAN_HUNTER",
-        "CHANGAN_STAR"
       ]
     },
     {
@@ -1035,6 +1030,7 @@
     "Volvo_Cars and VOLVO, and Mitsubishi_Fuso and FUSO, remain separate namespaces pending the accepted namespace audit.",
     "MG, BYD, Chery and Geely are included in batches 030–033; remaining manufacturers and model IDs are recalculated from the authoritative gap ledger.",
     "GWM and HAVAL are separate manufacturer namespaces and are included in batches 035–036; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
-    "JAC Batch 034 is included; the batch list and remaining manufacturer set are reconciled with the authoritative gap ledger."
+    "JAC Batch 034 is included; the batch list and remaining manufacturer set are reconciled with the authoritative gap ledger.",
+    "Changan Batch 037 is included; the remaining manufacturer list is recalculated from the authoritative gap ledger."
   ]
 }
