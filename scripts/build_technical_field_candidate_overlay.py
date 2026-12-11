@@ -52,8 +52,8 @@ def map_maintenance(rows, model_id, ref, rec, market, scope):
         "coolant_spec": ("coolant", "coolant_spec", "coolant_capacity"),
         "brake_fluid_spec": ("brake_fluid", "brake_fluid_spec"),
         "battery_spec": ("battery", "battery_spec"),
-        "tyre_spec": ("tyre", "tyres", "tyre_spec", "tyre_size"),
-        "wheel_spec": ("wheel", "wheels", "wheel_spec", "wheel_size")
+        "tyre_spec": ("tyre", "tyres", "tyre_spec", "tyre_size", "raw_tyre_rim_spec_as_reported"),
+        "wheel_spec": ("wheel", "wheels", "wheel_spec", "wheel_size", "raw_tyre_rim_spec_as_reported")
     }
     for field, keys in groups.items():
         val = pick(rec, keys)
@@ -73,6 +73,7 @@ def main():
     unmapped = {"maintenance": [], "fitments": [], "images": []}
     source_record_counts = Counter()
     mapped_record_counts = Counter()
+    maintenance_category_counts = Counter()
     for meta in batches:
         batch = read_source(meta["path"])
         bid = meta["id"]
@@ -108,6 +109,7 @@ def main():
         maintenance_records = (batch.get("maintenance", []) or []) + (batch.get("maintenance_records", []) or []) + (batch.get("service_records", []) or [])
         for rec in maintenance_records:
             source_record_counts["maintenance"] += 1
+            maintenance_category_counts[str(rec.get("category") or "UNSPECIFIED")] += 1
             key = rec.get("profile_key") or rec.get("key")
             mid = rec.get("canonical_model_id") or rec.get("canonical_model_id_candidate") or profile_to_model.get((bid, key))
             if not mid or mid not in rows:
@@ -179,6 +181,7 @@ def main():
         "image_candidates_pending_review": {"count": len(image_candidates), "rights_cleared_count": sum(x["source_license_status"] == "LICENSE_CLEARED" and x["review_status"] == "VERIFIED" for x in image_candidates), "records": image_candidates},
         "source_record_counts": dict(source_record_counts),
         "mapped_record_counts": dict(mapped_record_counts),
+        "maintenance_category_counts": dict(maintenance_category_counts),
         "unmapped_record_examples": unmapped,
         "models": [{"canonical_model_id": mid, "fields": fs} for mid, fs in sorted(rows.items())],
         "policy": "This overlay records explicitly named source claims and their exact batch/profile references only. It does not change the authoritative field matrix, certify market applicability, create fitment, clear image rights or approve customer-facing release. Descriptive transmission labels are deliberately excluded from transmission_codes."
@@ -187,7 +190,8 @@ def main():
     args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps({"output": str(args.output), "canonical_models": len(rows), "field_summary": field_summary,
                       "image_candidates": len(image_candidates), "source_record_counts": dict(source_record_counts),
-                      "mapped_record_counts": dict(mapped_record_counts), "unmapped_record_examples": unmapped}, indent=2))
+                      "mapped_record_counts": dict(mapped_record_counts), "maintenance_category_counts": dict(maintenance_category_counts),
+                      "unmapped_record_examples": unmapped}, indent=2))
 
 if __name__ == "__main__":
     main()
