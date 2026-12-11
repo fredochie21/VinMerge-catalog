@@ -29,7 +29,7 @@
     },
     {
       "canonical_model_id": "VOLVO_CARS_V60",
-      "status": "RESEARCHED_PARTIAL"
+      "status": "NOT_YET_RESEARCHED"
     },
     {
       "canonical_model_id": "VOLVO_CARS_V70",
@@ -198,39 +198,6 @@
       ],
       "status": "DOCUMENTED_ENGINE_CODE_FAMILY",
       "notes": "Volvo Support explicitly lists B3/B4/B5 engine codes and warns that not all engines are available in all markets. Displacement is not asserted in this source table."
-    },
-    {
-      "model_id": "VOLVO_CARS_V60",
-      "generation": "MY2024",
-      "market": "European specification",
-      "engine_options": [
-        {
-          "grade": "B3 petrol",
-          "displacement_cc": 1969,
-          "fuel": "petrol_mild_hybrid"
-        },
-        {
-          "grade": "B4 petrol",
-          "displacement_cc": 1969,
-          "fuel": "petrol_mild_hybrid"
-        },
-        {
-          "grade": "B5 AWD",
-          "displacement_cc": 1969,
-          "fuel": "petrol_mild_hybrid"
-        },
-        {
-          "grade": "T6 AWD Recharge",
-          "displacement_cc": 1969,
-          "fuel": "plug_in_hybrid"
-        }
-      ],
-      "transmission": "automatic",
-      "source_ids": [
-        "volvo_v60_my24_specs"
-      ],
-      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
-      "notes": "Volvo official MY24 technical data confirms 1,969 cc and grade-specific engine types. Full engine codes are to be pulled from Volvo Support for the exact model year."
     }
   ],
   "source_register": {
@@ -253,11 +220,6 @@
       "publisher": "Volvo Cars Support",
       "url": "https://www.volvocars.com/in/support/car/s60/article/b0804d54c7fc096bc0a81f6f065ad63e/8899be1dc7fc78b1c0a81f6f5a01b4ab/9421c969d4d00565c0a801517cea224d/",
       "locator": "S60 B3 B420T3, B4 B420T6, B5 B420T2/B420T10; market availability note"
-    },
-    "volvo_v60_my24_specs": {
-      "publisher": "Volvo Cars",
-      "url": "https://www.volvocars.com/files/cs/v3/assets/blt0feaa88e629251fc/blt5fe9a87f7d599154/66eb09795794510dc09967be/xc60-my24-27_10_2023.pdf?branch=prod_alias#page=6",
-      "locator": "MY24 Volvo 2.0L mild-hybrid and Recharge family technical specifications; separate V60 grade-level sheet required before exact V60 mapping"
     }
   },
   "not_yet_researched": [
@@ -267,7 +229,8 @@
     "VOLVO_CARS_V40",
     "VOLVO_CARS_V70",
     "VOLVO_CARS_V90",
-    "VOLVO_CARS_XC70"
+    "VOLVO_CARS_XC70",
+    "VOLVO_CARS_V60"
   ],
   "production_eligible": false,
   "fitment_records": 0,
@@ -276,6 +239,7 @@
     "The gap ledger separately contains VOLVO_* canonical IDs with the same model names. They are not merged or re-assigned here; this parallel namespace requires explicit reconciliation against the accepted namespace audit before further research to avoid duplicate work.",
     "Volvo B3/B4/B5/T6/T8 are commercial grade labels; engine codes such as B4204T52 and D420T8 are separate identifiers.",
     "Volvo engine availability varies by market; the manufacturer's support pages explicitly warn that not all engines are available in all markets.",
-    "All records remain research-only; no parts fitment or production eligibility is created."
+    "All records remain research-only; no parts fitment or production eligibility is created.",
+    "V60 profile withheld because the located MY24 specification was not a Volvo Cars primary source; no V60 configuration is asserted from XC60 data."
   ]
 }
