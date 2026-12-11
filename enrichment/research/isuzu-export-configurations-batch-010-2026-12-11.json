@@ -296,6 +296,31 @@
       ],
       "status": "DOCUMENTED_ENGINE_CODE_CROSSWALK",
       "notes": "Isuzu official FAQ maps vehicle type code suffixes to 6UZ1-TC, 6NX1-TC and 6WG1-TC. Wildcard patterns are family indicators, not complete chassis identifiers."
+    },
+    {
+      "profile_key": "ISUZU_DMAX_TFS40JDR_JP_2020_001",
+      "canonical_model_id": "ISUZU_D_MAX",
+      "family": "D-MAX 2020 TFS40JDR documented 4x4 automatic configuration",
+      "market_scope": "Isuzu Japan official exhibition vehicle specification; not a universal export-market mapping",
+      "production_period": "2020 specification snapshot; exact build interval not stated",
+      "model_codes": [
+        "TFS40JDR"
+      ],
+      "engine_options": [
+        {
+          "code": "4JJ3",
+          "displacement_cc": 2999,
+          "fuel": "diesel"
+        }
+      ],
+      "drivetrain": "4x4",
+      "transmission": "6-speed automatic",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_TFS40JDR_SPEC",
+      "source_ids": [
+        "isuzu_dmax_tfs40jdr_2020_specs"
+      ],
+      "notes": "Isuzu's official D-MAX exhibition specification identifies model TFS40JDR, 4x4, 6-speed automatic, 4JJ3 2,999 cc diesel. This is one exact documented specification, not a blanket assignment to all D-MAX export markets, body styles or engines."
     }
   ],
   "source_register": {
@@ -343,6 +368,11 @@
       "publisher": "Isuzu Motors Limited",
       "url": "https://www.isuzu.co.jp/faq/car/pdf/acar_engine_giga01.pdf#page=1",
       "locator": "Giga vehicle type suffix mapping: C/E**77=6UZ1-TC; C**60=6NX1-TC; C/E**52=6WG1-TC"
+    },
+    "isuzu_dmax_tfs40jdr_2020_specs": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://www.isuzu.co.jp/world/plaza/info/20200901/index_01_en.html",
+      "locator": "Isuzu Plaza official 2020 D-MAX exhibit specification: TFS40JDR, 4x4, 6-speed AT, 4JJ3 2,999 cc."
     }
   },
   "not_yet_researched": [
