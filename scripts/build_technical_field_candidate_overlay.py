@@ -47,13 +47,23 @@ def map_maintenance(rows, model_id, ref, rec, market, scope):
     if any(k in rec for k in ("interval", "intervals", "service_interval", "maintenance_schedule", "service_schedule")):
         add(rows, model_id, "maintenance_intervals", ref, pick(rec, ("interval", "intervals", "service_interval", "maintenance_schedule", "service_schedule")), market, scope)
     if category in ("ENGINE_OIL_REFILL_REFERENCE", "ENGINE_OIL_CAPACITY_REFERENCE"):
-        add(rows, model_id, "engine_oil_spec", ref, pick(rec, ("oil_and_filter_l", "oil_only_l", "viscosity_tokens_as_reported", "engine")), market, scope)
+        add(rows, model_id, "engine_oil_spec", ref, pick(rec, ("oil_and_filter_l", "oil_only_l", "viscosity_tokens_as_reported", "engine", "capacity_l")), market, scope)
     if category in ("COOLANT_CAPACITY_REFERENCE", "COOLING_SYSTEM_TOTAL_CAPACITY_REFERENCE"):
-        add(rows, model_id, "coolant_spec", ref, pick(rec, ("coolant_capacity_l", "coolant_spec", "coolant_type", "capacity_l")), market, scope)
+        add(rows, model_id, "coolant_spec", ref, pick(rec, ("coolant_capacity_l", "cooling_system_including_heater_l", "service_refill_l", "coolant_spec", "coolant_type", "capacity_l")), market, scope)
     if category == "MANUAL_TRANSMISSION_CAPACITY_REFERENCE":
-        add(rows, model_id, "transmission_fluid_spec", ref, pick(rec, ("manual_transmission_capacity_l", "transmission_fluid", "gear_oil", "capacity_l", "oil_capacity_l")), market, scope)
+        add(rows, model_id, "transmission_fluid_spec", ref, pick(rec, ("manual_transmission_capacity_l", "transmission_fluid", "gear_oil", "capacity_l", "oil_capacity_l", "service_condition")), market, scope)
     if category == "BATTERY_CAPACITY_REFERENCE":
-        add(rows, model_id, "battery_spec", ref, pick(rec, ("battery_capacity_ah", "battery_capacity", "battery_spec", "battery_type", "voltage_v")), market, scope)
+        add(rows, model_id, "battery_spec", ref, pick(rec, ("battery_capacity_ah", "battery_capacity_ah_by_configuration", "battery_capacity", "battery_spec", "battery_type", "system_voltage_v", "voltage_v")), market, scope)
+    if "COOLING" in category or "COOLANT" in category:
+        add(rows, model_id, "coolant_spec", ref, pick(rec, ("coolant_capacity_l", "cooling_system_including_heater_l", "service_refill_l", "capacity_l")), market, scope)
+    if "ENGINE_OIL" in category:
+        add(rows, model_id, "engine_oil_spec", ref, pick(rec, ("oil_and_filter_l", "oil_only_l", "viscosity_tokens_as_reported", "capacity_l", "engine")), market, scope)
+    if "TRANSMISSION" in category:
+        add(rows, model_id, "transmission_fluid_spec", ref, pick(rec, ("manual_transmission_capacity_l", "transmission_fluid", "gear_oil", "capacity_l", "service_condition")), market, scope)
+    if "DIFFERENTIAL" in category or "TRANSFER" in category:
+        add(rows, model_id, "differential_transfer_fluids", ref, pick(rec, ("differential_fluid", "transfer_case_fluid", "capacity_l", "service_condition")), market, scope)
+    if "BATTERY" in category:
+        add(rows, model_id, "battery_spec", ref, pick(rec, ("battery_capacity_ah", "battery_capacity_ah_by_configuration", "battery_capacity", "battery_spec", "system_voltage_v")), market, scope)
     if category == "TYRE_SIZE_REFERENCE":
         add(rows, model_id, "tyre_spec", ref, {k: v for k, v in rec.items() if k not in ("notes", "source_locator")}, market, scope)
     if category == "TYRE_WHEEL_APPROVAL":
@@ -126,7 +136,7 @@ def main():
             source_record_counts["maintenance"] += 1
             maintenance_category_counts[str(rec.get("category") or "UNSPECIFIED")] += 1
             key = rec.get("profile_key") or rec.get("key")
-            mid = rec.get("canonical_model_id") or rec.get("canonical_model_id_candidate") or profile_to_model.get((bid, key))
+            mid = rec.get("canonical_model_id") or rec.get("canonical_model_id_candidate") or (rec.get("model_id") if rec.get("model_id") in rows else None) or profile_to_model.get((bid, key))
             if not mid or mid not in rows:
                 if len(unmapped["maintenance"]) < 25:
                     unmapped["maintenance"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys()), "model": mid})
@@ -141,11 +151,11 @@ def main():
             if after > before:
                 mapped_record_counts["maintenance_with_field_claims"] += 1
             elif len(unmapped["maintenance"]) < 25:
-                unmapped["maintenance"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys()), "model": mid, "reason": "no recognized explicit technical field"})
+                unmapped["maintenance"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys()), "category": rec.get("category"), "model": mid, "reason": "no recognized explicit technical field"})
         for rec in batch.get("fitments", []) or []:
             source_record_counts["fitments"] += 1
             key = rec.get("profile_key")
-            mid = profile_to_model.get((bid, key))
+            mid = (rec.get("model_id") if rec.get("model_id") in rows else None) or profile_to_model.get((bid, key))
             if not mid or mid not in rows:
                 if len(unmapped["fitments"]) < 25:
                     unmapped["fitments"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys())})
@@ -160,7 +170,7 @@ def main():
         for rec in batch.get("images", []) or []:
             source_record_counts["images"] += 1
             key = rec.get("profile_key")
-            mid = profile_to_model.get((bid, key))
+            mid = (rec.get("model_id") if rec.get("model_id") in rows else None) or profile_to_model.get((bid, key))
             if not mid:
                 if len(unmapped["images"]) < 25:
                     unmapped["images"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys())})
