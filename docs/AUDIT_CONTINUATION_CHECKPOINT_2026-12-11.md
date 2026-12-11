@@ -27,9 +27,9 @@ The manufacturer evidence batches below do not silently change these authoritati
 50 manufacturer batches are present under `enrichment/research/`, batches 003–052.
 
 - 617 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 50 manufacturers.
-- 245 canonical models have one or more configuration evidence profiles.
-- 260 profile records have been collected.
-- 372 canonical models within those 50 manufacturers remain explicitly unprofiled and queued.
+- 255 canonical models have one or more configuration evidence profiles.
+- 270 profile records have been collected.
+- 362 canonical models within those 50 manufacturers remain explicitly unprofiled and queued.
 - 35 manufacturers / 208 canonical models remain outside these batches.
 - 20 model IDs are reserved by the existing Gemini task; 188 of the remaining models are not reserved by that task.
 
@@ -37,7 +37,7 @@ The exact per-manufacturer model IDs, counts, profile counts, outstanding models
 
 ### Toyota Batch 003
 
-All 38 Toyota canonical models are represented in the batch scope. The requested five families have evidence profiles: Hilux, Land Cruiser, Land Cruiser Prado, Hiace and RAV4. The other 33 Toyota models remain explicitly queued.
+All 38 Toyota canonical models are represented in the batch scope. The requested five families have evidence profiles: Hilux, Land Cruiser, Land Cruiser Prado, Hiace and RAV4. Ten additional Toyota models now have representative Japan-market evidence profiles: Alphard, Vellfire, Noah, Voxy, Sienta, Probox, Harrier, Corolla, Corolla Axio and Corolla Fielder. Toyota now has 15 profiled canonical models / 25 profile records; 23 models remain explicitly queued. Alphard/Vellfire and Noah/Voxy remain separate canonical identities.
 
 The corrected LN147 profile is retained as:
 - 5L diesel, 2,985 cc
@@ -105,6 +105,7 @@ These are incremental evidence checkpoints, not manufacturer-completion claims. 
 
 Files added:
 
+- `docs/TOYOTA_BATCH003_INDEPENDENT_VALIDATION_2026-12-11.md` — independent review of the five original Toyota families and ten additional representative profiles; explicit LN147 source conflict.
 - `scripts/validate_audit_checkpoint.py`
 - `enrichment/research/audit-case-register-2026-12-11.template.json`
 - `scripts/validate_manufacturer_batch_coverage.py`
@@ -128,9 +129,9 @@ The audit validator is designed to check:
 
 ## Next execution order
 
-1. Complete the 33 unprofiled Toyota models, preserving the Batch 003 source evidence and corrected LN147 profile.
-2. Complete the remaining Nissan/Subaru/Honda/Mazda/Mitsubishi/Suzuki/Isuzu/Daihatsu/Hyundai/Kia models within their existing batches.
-3. Continue through the 58 remaining manufacturers listed in the checkpoint index, respecting existing reservations and the Volvo/Fuso namespace holds.
+1. Continue the remaining 23 unprofiled Toyota models, preserving the Batch 003 source evidence and corrected LN147 profile.
+2. Continue the 362 unprofiled models across existing batches, prioritizing the remaining Nissan/Subaru/Honda/Mazda/Mitsubishi/Suzuki/Isuzu/Daihatsu/Hyundai/Kia records, then the remaining manufacturers in index order.
+3. Separately work the 188 unreserved models outside batches; keep the 20 Gemini-reserved IDs untouched and respect Volvo/Fuso namespace holds.
 4. Populate the revised audit case register only from the accepted checkpoint's exact case rows and corrected snapshot.
 5. Run the manufacturer coverage validator and audit validator; only then prepare independent review/integration handover.
 
