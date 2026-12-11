@@ -9,7 +9,7 @@
   "canonical_models": [
     {
       "canonical_model_id": "HONDA_ACCORD",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "HONDA_ACTY",
@@ -45,7 +45,7 @@
     },
     {
       "canonical_model_id": "HONDA_FREED",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "HONDA_GRACE",
@@ -73,7 +73,7 @@
     },
     {
       "canonical_model_id": "HONDA_ODYSSEY",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "HONDA_PILOT",
@@ -262,6 +262,156 @@
       ],
       "status": "IDENTITY_ONLY",
       "notes": "Honda official archive confirms model production chronology only; engine/chassis/drive combinations remain open."
+    },
+    {
+      "model_id": "HONDA_ACCORD",
+      "family": "CU2 / 8th generation Japan",
+      "model_codes": [
+        "CU2"
+      ],
+      "engine_options": [
+        {
+          "code": "K24A",
+          "displacement_cc": 2354,
+          "drive": "FF",
+          "model_codes": [
+            "CU2"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "5AT"
+      ],
+      "source_ids": [
+        "honda_accord_cu2_2008_factbook"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2008.12 Accord/Accord Tourer factbook identifies CU2, K24A 2,354 cc, FF and 5-speed automatic. This is the Japan 2.4L grade; other markets and earlier/later generations are not inferred."
+    },
+    {
+      "model_id": "HONDA_ODYSSEY",
+      "family": "RB3/RB4 / 4th generation Japan",
+      "model_codes": [
+        "RB3",
+        "RB4"
+      ],
+      "engine_options": [
+        {
+          "code": "K24A",
+          "displacement_cc": 2354,
+          "drive": "FF",
+          "model_codes": [
+            "RB3"
+          ]
+        },
+        {
+          "code": "K24A",
+          "displacement_cc": 2354,
+          "drive": "4WD",
+          "model_codes": [
+            "RB4"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT",
+        "5AT"
+      ],
+      "source_ids": [
+        "honda_odyssey_rb3_rb4_2008_factbook"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2008.10 Odyssey factbook identifies RB3/RB4 with K24A 2,354 cc; RB3 is FF and RB4 is 4WD, with grade-dependent CVT/5AT combinations."
+    },
+    {
+      "model_id": "HONDA_ODYSSEY",
+      "family": "RC1/RC2/RC4 / 5th generation Japan",
+      "model_codes": [
+        "RC1",
+        "RC2",
+        "RC4"
+      ],
+      "engine_options": [
+        {
+          "code": "K24W",
+          "displacement_cc": 2356,
+          "drive": "FF",
+          "model_codes": [
+            "RC1"
+          ]
+        },
+        {
+          "code": "K24W",
+          "displacement_cc": 2356,
+          "drive": "4WD",
+          "model_codes": [
+            "RC2"
+          ]
+        },
+        {
+          "code": "LFA-H4",
+          "displacement_cc": 1993,
+          "fuel": "hybrid petrol",
+          "drive": "FF",
+          "model_codes": [
+            "RC4"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT",
+        "electric continuously variable transmission (hybrid)"
+      ],
+      "source_ids": [
+        "honda_odyssey_rc1_rc2_rc4_2013_2020_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2013/2020 environment sheets distinguish RC1/RC2 K24W 2,356 cc petrol (FF/4WD) from RC4 LFA-H4 1,993 cc hybrid (FF). Hybrid transmission architecture is not treated as a conventional engine gearbox."
+    },
+    {
+      "model_id": "HONDA_FREED",
+      "family": "GB3/GB4/GP3 / 1st generation Japan",
+      "model_codes": [
+        "GB3",
+        "GB4",
+        "GP3"
+      ],
+      "engine_options": [
+        {
+          "code": "L15A",
+          "displacement_cc": 1496,
+          "drive": "FF",
+          "model_codes": [
+            "GB3"
+          ]
+        },
+        {
+          "code": "L15A",
+          "displacement_cc": 1496,
+          "drive": "4WD",
+          "model_codes": [
+            "GB4"
+          ]
+        },
+        {
+          "code": "LEA-MF6",
+          "displacement_cc": 1496,
+          "fuel": "hybrid petrol",
+          "drive": "FF",
+          "model_codes": [
+            "GP3"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT",
+        "5AT"
+      ],
+      "source_ids": [
+        "honda_freed_gb3_gb4_gp3_2008_2016_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2008/2016 Freed factbooks map GB3 to L15A 1,496 cc FF/CVT, GB4 to L15A 1,496 cc 4WD/5AT and GP3 to LEA-MF6 hybrid FF/CVT. These are Japan market configurations."
     }
   ],
   "source_register": {
@@ -304,24 +454,41 @@
       "publisher": "Honda Motor Co.",
       "url": "https://www.honda.co.jp/auto-archive/stepwgn/",
       "locator": "Official Step WGN production chronology from 1996 to 2025"
+    },
+    "honda_accord_cu2_2008_factbook": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/ACCORD/200812/17.html",
+      "locator": "2008.12 Accord CU2, K24A 2,354 cc, FF, 5-speed automatic."
+    },
+    "honda_odyssey_rb3_rb4_2008_factbook": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/ODYSSEY/200810/19.html",
+      "locator": "2008.10 Odyssey RB3/RB4; K24A 2,354 cc; FF/4WD; CVT and 5AT grade combinations."
+    },
+    "honda_odyssey_rc1_rc2_rc4_2013_2020_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/auto-archive/odyssey/2020/common/pdf/odyssey_environment_list.pdf#page=1",
+      "locator": "RC1 K24W 2,356 cc FF; RC2 K24W 2,356 cc 4WD; RC4 LFA-H4 1,993 cc hybrid FF."
+    },
+    "honda_freed_gb3_gb4_gp3_2008_2016_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/FREED/200805/18.html",
+      "locator": "2008.05 Freed GB3/GB4, L15A 1,496 cc, FF/4WD, CVT/5AT; GP3 hybrid LEA-MF6 confirmed in Honda's 2016 archive."
     }
   },
   "not_yet_researched": [
-    "HONDA_ACCORD",
     "HONDA_ACTY",
     "HONDA_AIRWAVE",
     "HONDA_CITY",
     "HONDA_CIVIC",
     "HONDA_CR_Z",
     "HONDA_FIT_SHUTTLE",
-    "HONDA_FREED",
     "HONDA_GRACE",
     "HONDA_INSIGHT",
     "HONDA_MOBILIO",
     "HONDA_N_BOX",
     "HONDA_N_ONE",
     "HONDA_N_WGN",
-    "HONDA_ODYSSEY",
     "HONDA_PILOT",
     "HONDA_SHUTTLE",
     "HONDA_STREAM"
@@ -332,7 +499,8 @@
     "Honda evidence is currently limited to source-backed representative configurations for Fit, Vezel and CR-V, plus Step WGN identity chronology.",
     "No engine, drive or transmission mapping is extrapolated from a model name alone.",
     "For Vezel, RU1/RU2 petrol and RU3/RU4 hybrid must remain separate; for Fit, engine and drivetrain are grade-specific.",
-    "All records remain research-only pending destination-specific cross-check and independent review."
+    "All records remain research-only pending destination-specific cross-check and independent review.",
+    "Four additional Honda evidence records added on 2026-12-11 across three canonical models: Accord CU2, Odyssey RB3/RB4 and RC1/RC2/RC4, and Freed GB3/GB4/GP3. These remain Japan-market representative configurations pending review."
   ],
   "next_manufacturer_sequence": [
     "MAZDA",
