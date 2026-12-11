@@ -40,6 +40,10 @@ The read-only test script was executed locally against the recovered Library cop
 
 The branch's `audit-case-register-2026-12-11.template.json` is still template-only and has empty exact case arrays. The existing `scripts/validate_audit_checkpoint.py` fails closed until the exact 83 WMI rows, 78 duplicate groups, 15 namespace case rows and 246 descriptive-transmission rows (with reasons and source references) are recovered from the accepted corrected snapshot. Do not synthesize source references or use the superseded Phase 1 snapshot to fill this gap.
 
+
+## Progress-ledger metric distinction
+A separate saved Library checkpoint, `vinmerge_825_progress_ledger_checkpoint.json`, reports 673 models as `researched` and 152 as `not_researched`, but defines `researched` only as the presence of one or more baseline `identifier_evidence` entries; it explicitly leaves all 825 pending review, with zero fully verified or integration-ready. The current branch progress ledger reports 661 researched and 164 unresearched under its slice-based status rules. These are different measures and must not be added, substituted or presented as verification. The 19-field matrix is tied to the current branch progress ledger; the JDM crosswalk separately records committed external evidence availability.
+
 ## Field-level completion tracking
 Added `orchestration/ledger/field_completion_matrix_825_2026-12-11.json`:
 - all 825 canonical model IDs;
