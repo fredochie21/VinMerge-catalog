@@ -147,6 +147,7 @@
     "jdm_manufacturer_claim_review_status": "311 manufacturer profile records mapped across 285 models to 1,213 same-model JDM candidate references; 270 records lack stable profile_key; 0 exact profile-key overlap. Exact token overlaps: 111 engine, 16 model-code, 14 both, 7 transmission pairs. Candidate signals only."
   },
   "next_actions": [
+    "Build a source-linked technical field candidate overlay from the 3,258 JDM profiles and 987 fitment / 880 maintenance records. Map only explicit field claims to the 19 matrix fields, preserve exact market/configuration scopes, keep imagery rights blocked, and do not change the authoritative matrix until the overlay is independently checked.",
     "Export exact identifier exception rows from the repository LFS snapshot and historical Library snapshot, including source evidence, then produce a per-model/per-field diff.",
     "Reconcile all 3258 reported JDM configuration references against the 63 source batches and 51 manufacturer batches by exact profile key and configuration claim; do not deduplicate solely by canonical model ID.",
     "Review fitment, maintenance and image records for exact configuration applicability, provenance, licensing and verification status.",
@@ -161,5 +162,20 @@
     "duplicate_profile_keys": 0,
     "exact_key_overlap_with_jdm_pilot": 0,
     "semantic_overlap_review": "REQUIRED_FOR_270_UNKEYED_RECORDS"
+  },
+  "technical_field_matrix": {
+    "canonical_models": 825,
+    "tracked_fields": 19,
+    "total_field_slots": 15675,
+    "models_with_field_evidence": 2,
+    "fields_with_external_source_evidence": 15,
+    "direct_field_values_recorded": 42,
+    "evidence_models": [
+      "MAZDA_BIANTE",
+      "MAZDA_CX_8"
+    ],
+    "status": "RESEARCH_MATRIX_PARTIALLY_POPULATED",
+    "jdm_crosswalk_refs_mapped_into_matrix": 0,
+    "note": "The 3,258 JDM profile references have been reconciled at source-reference level but have not yet been mapped into the technical field matrix. The existing Mazda evidence remains pending market review. Do not infer technical-field coverage from model profile counts or same-model JDM candidates."
   }
 }
