@@ -1,0 +1,266 @@
+{
+  "batch_id": "IVECO-EXPORT-CONFIGURATIONS-BATCH-053-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "IVECO_DAILY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "IVECO_EUROCARGO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "IVECO_STRALIS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "IVECO_S_WAY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "IVECO_TRAKKER",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "IVECO_DAILY",
+      "market": "Europe/South Africa 2024",
+      "engine_options": [
+        {
+          "code": "F1A",
+          "displacement_cc": 2287,
+          "fuel": "diesel"
+        },
+        {
+          "code": "F1C",
+          "displacement_cc": 2998,
+          "fuel": "diesel"
+        },
+        {
+          "code": "F1C",
+          "displacement_cc": 2998,
+          "fuel": "CNG"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "8-speed Hi-Matic"
+      ],
+      "drive_options": [
+        "4x2",
+        "4x4 by grade"
+      ],
+      "source_ids": [
+        "iveco_daily_2024_specs",
+        "iveco_daily_south_africa_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "IVECO official Daily 2024 brochure confirms F1A 2.3L and F1C 3.0L diesel/CNG powertrain families; Hi-Matic and manual options vary by output and market."
+    },
+    {
+      "model_id": "IVECO_EUROCARGO",
+      "market": "Europe MY2024",
+      "engine_options": [
+        {
+          "code": "Tector 5",
+          "displacement_cc": 4500,
+          "fuel": "diesel"
+        },
+        {
+          "code": "Tector 7",
+          "displacement_cc": 6700,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "9MT",
+        "8-speed ZF automatic",
+        "6-speed Allison automatic"
+      ],
+      "drive_options": [
+        "4x2",
+        "4x4",
+        "6x2"
+      ],
+      "source_ids": [
+        "iveco_eurocargo_my24",
+        "iveco_eurocargo_2013_launch"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "IVECO official MY24 brochure confirms Tector 5 4.5L and Tector 7 6.7L, 6/9-speed manual, 8-speed ZF automatic and optional 6-speed Allison. Axle layouts vary by GVW and application."
+    },
+    {
+      "model_id": "IVECO_STRALIS",
+      "market": "Europe 2016 Euro VI",
+      "engine_options": [
+        {
+          "code": "Cursor 9",
+          "displacement_cc": 8700,
+          "fuel": "diesel"
+        },
+        {
+          "code": "Cursor 11",
+          "displacement_cc": 11100,
+          "fuel": "diesel"
+        },
+        {
+          "code": "Cursor 13",
+          "displacement_cc": 12900,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "9MT",
+        "16MT",
+        "12-speed automated EuroTronic"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4"
+      ],
+      "source_ids": [
+        "iveco_stralis_2016_specs",
+        "iveco_stralis_bodybuilder"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "IVECO official Stralis technical data lists Cursor 9 8.7L, Cursor 11 11.1L and Cursor 13 12.9L; 9/16-speed manual and automated 12-speed gearbox options. Engine code suffix and emission standard remain build-specific."
+    },
+    {
+      "model_id": "IVECO_S_WAY",
+      "market": "Australia/Europe MY2024",
+      "engine_options": [
+        {
+          "code": "Cursor 9",
+          "displacement_cc": 8700,
+          "fuel": "diesel"
+        },
+        {
+          "code": "Cursor 11",
+          "displacement_cc": 11100,
+          "fuel": "diesel"
+        },
+        {
+          "code": "Cursor 13",
+          "displacement_cc": 12900,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "12-speed Hi-Tronix automated",
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4",
+        "8x4"
+      ],
+      "source_ids": [
+        "iveco_sway_australia_specs",
+        "iveco_sway_2020_press"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "IVECO official S-Way data confirms Cursor 9/11/13 displacements 8.7/11.1/12.9L; Hi-Tronix 12-speed and axle/body variants. Power ratings are destination-specific."
+    },
+    {
+      "model_id": "IVECO_TRAKKER",
+      "market": "South Africa/Global legacy export",
+      "engine_options": [
+        {
+          "code": "Cursor 8",
+          "displacement_cc": 7800,
+          "fuel": "diesel"
+        },
+        {
+          "code": "Cursor 13",
+          "displacement_cc": 12880,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "12-speed automated EuroTronic",
+        "manual by grade"
+      ],
+      "drive_options": [
+        "4x4",
+        "6x4",
+        "6x6",
+        "8x4"
+      ],
+      "source_ids": [
+        "iveco_trakker_legacy_specs",
+        "iveco_trakker_cursor13_4x4"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "IVECO official legacy Trakker documentation lists Cursor 8 7.8L and Cursor 13 12.88L; 4x4/6x4/6x6/8x4 and automated 12-speed EuroTronic options. This is not the newer T-Way model."
+    }
+  ],
+  "source_register": {
+    "iveco_daily_2024_specs": {
+      "publisher": "IVECO",
+      "url": "https://www.iveco.com/hungary/-/media/IVECOdotcom/docs/brochure/my2024/daily2.pdf?rev=-1#page=8",
+      "locator": "Daily 2.3L F1A 2,287 cc and 3.0L F1C 2,998 cc diesel/CNG; manual/Hi-Matic"
+    },
+    "iveco_daily_south_africa_specs": {
+      "publisher": "IVECO South Africa",
+      "url": "https://www.iveco.com/SouthAfrica/collections/technical_sheets/Documents/NEW%20DAILY%20CHASSIS%20CAB_spec%20sheet.pdf#page=2",
+      "locator": "Daily F1A 2,287 cc and F1C 2,998 cc engine technical data"
+    },
+    "iveco_eurocargo_my24": {
+      "publisher": "IVECO",
+      "url": "https://www.iveco.com/czechrepublic/-/media/IVECOdotcom/docs/brochure/my2024/IVECO-Eurocargo-MY24.pdf?rev=-1#page=12",
+      "locator": "Eurocargo Tector 5 4.5L and Tector 7 6.7L; 6/9MT, 8-speed ZF automatic, optional 6-speed Allison"
+    },
+    "iveco_eurocargo_2013_launch": {
+      "publisher": "IVECO",
+      "url": "https://www.iveco.com/global/Press/PressReleases/2013/New-Eurocargo-Euro-VI-Perfect-for-every-situation",
+      "locator": "Tector 5 4.5L, Tector 7 6.7L and Eurotronic 12-speed transmission for selected Tector 7"
+    },
+    "iveco_stralis_2016_specs": {
+      "publisher": "IVECO",
+      "url": "https://www.iveco.com/uk/discover-iveco/press-room/Press-Releases/2016/New-Stralis-the-TCO2-Champion",
+      "locator": "Stralis Cursor 9 8.7L, Cursor 11 11.1L, Cursor 13 12.9L"
+    },
+    "iveco_stralis_bodybuilder": {
+      "publisher": "IVECO",
+      "url": "https://www.iveco.com/SouthAfrica/services/Documents/Stralis%20%20Bodybuilder%20instructions.pdf#page=64",
+      "locator": "Stralis Cursor 9/11/13 engine codes and 9/16-speed gearbox options"
+    },
+    "iveco_sway_australia_specs": {
+      "publisher": "IVECO Australia",
+      "url": "https://www.iveco.com/au/S-Way/S-Way-Prime-Mover",
+      "locator": "S-Way Cursor 9 8.7L, Cursor 11 11.1L, Cursor 13 12.9L; Hi-Tronix and axle options"
+    },
+    "iveco_sway_2020_press": {
+      "publisher": "IVECO UK",
+      "url": "https://www.iveco.com/uk/discover-iveco/press-room/Press-Releases/2020/Mtec-takes-delivery-of-the-first-UK-registered-IVECO-S-WAY",
+      "locator": "S-Way Cursor 13 12.9L, 570 hp, 12-speed Hi-Tronix"
+    },
+    "iveco_trakker_legacy_specs": {
+      "publisher": "IVECO",
+      "url": "https://www.iveco.com/germany/iveco-entdecken/Pressebereich/Presseinformation/2006/IVECO52SATTELZUGMASCHINENTRAKKERFuRDIELUFTWAFFE",
+      "locator": "Trakker Cursor 8 7.8L and Cursor 13 12.9L; 4x2/4x4/6x4/6x6"
+    },
+    "iveco_trakker_cursor13_4x4": {
+      "publisher": "IVECO South Africa",
+      "url": "https://www.iveco.com/SouthAfrica/collections/technical_sheets/Documents/newtrakker/Tractor/Trakker_SpecSheet_AD190T38WH_HiRoad.pdf#page=1",
+      "locator": "Trakker 4x4 Cursor 13 12.88L, 380 hp; exact chassis and grade"
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "IVECO Batch 053 covers all five canonical IVECO model families; five profiles are partial and pending review.",
+    "Daily F1A/F1C, Eurocargo Tector 5/7 and heavy Cursor families are separate engine namespaces.",
+    "Trakker is a legacy heavy off-road truck; the newer T-Way is a distinct model and is not substituted.",
+    "Engine output, emissions and transmission pairing vary by year, market and chassis application.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
