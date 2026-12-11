@@ -97,13 +97,22 @@ def audit(inventory):
     wmi_model_ids = set().union(*wmi_models.values()) if wmi_models else set()
     transmission_model_ids = set().union(*transmission_models.values()) if transmission_models else set()
 
-    assert dict(wmi_counts) == EXPECTED_WMI, ("WMI exception distribution changed", dict(wmi_counts))
-    assert sum(wmi_counts.values()) == EXPECTED_WMI_OCCURRENCES
-    assert len(wmi_model_ids) == EXPECTED_WMI_MODELS
-    assert len(duplicate_groups) == EXPECTED_DUPLICATE_GROUPS
-    assert namespace_seen == NAMESPACE_EXCEPTIONS, ("Namespace exception drift", NAMESPACE_EXCEPTIONS - namespace_seen)
-    assert transmission_assignments == EXPECTED_TRANSMISSION_ASSIGNMENTS
-    assert len(transmission_model_ids) == EXPECTED_TRANSMISSION_MODELS
+    print(json.dumps({
+        "observed_wmi_distribution": dict(wmi_counts),
+        "observed_wmi_occurrences": sum(wmi_counts.values()),
+        "observed_wmi_models": len(wmi_model_ids),
+        "observed_duplicate_groups": len(duplicate_groups),
+        "observed_namespace_values": len(namespace_seen),
+        "observed_descriptive_transmission_assignments": transmission_assignments,
+        "observed_transmission_models": len(transmission_model_ids),
+    }, indent=2))
+    assert dict(wmi_counts) == EXPECTED_WMI, f"expected WMI distribution {EXPECTED_WMI}, observed {dict(wmi_counts)}"
+    assert sum(wmi_counts.values()) == EXPECTED_WMI_OCCURRENCES, f"expected {EXPECTED_WMI_OCCURRENCES} WMI occurrences, observed {sum(wmi_counts.values())}"
+    assert len(wmi_model_ids) == EXPECTED_WMI_MODELS, f"expected {EXPECTED_WMI_MODELS} affected WMI models, observed {len(wmi_model_ids)}"
+    assert len(duplicate_groups) == EXPECTED_DUPLICATE_GROUPS, f"expected {EXPECTED_DUPLICATE_GROUPS} duplicate groups, observed {len(duplicate_groups)}"
+    assert namespace_seen == NAMESPACE_EXCEPTIONS, f"namespace exception drift; missing={NAMESPACE_EXCEPTIONS - namespace_seen}, extra={namespace_seen - NAMESPACE_EXCEPTIONS}"
+    assert transmission_assignments == EXPECTED_TRANSMISSION_ASSIGNMENTS, f"expected {EXPECTED_TRANSMISSION_ASSIGNMENTS} descriptive transmission assignments, observed {transmission_assignments}"
+    assert len(transmission_model_ids) == EXPECTED_TRANSMISSION_MODELS, f"expected {EXPECTED_TRANSMISSION_MODELS} affected transmission models, observed {len(transmission_model_ids)}"
     assert len("ZFA") == 3 and len("ZLA") == 3
     assert "7MT" in {x for x in transmission_models}
 
