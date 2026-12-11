@@ -1,0 +1,311 @@
+{
+  "batch_id": "DAIHATSU-EXPORT-CONFIGURATIONS-BATCH-011-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "DAIHATSU_ATRAI",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_BOON",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_COPEN",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_DELTA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_GRAN_MAX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_HIJET",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_MIRA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_MOVE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_ROCKY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_SIRION",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_TANTO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_TERIOS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAIHATSU_WAKE",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "DAIHATSU_TERIOS",
+      "family": "Terios / Be-Go J200 family",
+      "model_codes": [
+        "J200",
+        "J210"
+      ],
+      "engine_options": [
+        {
+          "code": "3SZ-VE",
+          "displacement_cc": 1495,
+          "fuel": "petrol"
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmissions": [
+        "4AT",
+        "5MT"
+      ],
+      "source_ids": [
+        "daihatsu_terios_2006_release"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Daihatsu's 2006 launch release documents 3SZ-VE 1,495 cc with 2WD/4WD, 4AT and 5MT variants. The exact J200/J210 code-to-drive/gearbox mapping must be checked against the individual grade before assignment."
+    },
+    {
+      "model_id": "DAIHATSU_SIRION",
+      "family": "M300 export generation",
+      "model_codes": [
+        "M300"
+      ],
+      "engine_options": [
+        {
+          "code": "1KR-FE",
+          "displacement_cc": 998,
+          "fuel": "petrol",
+          "drive": "2WD"
+        },
+        {
+          "code": "K3-VE",
+          "displacement_cc": 1298,
+          "fuel": "petrol",
+          "drive": "2WD or 4WD"
+        },
+        {
+          "code": "3SZ-VE",
+          "displacement_cc": 1495,
+          "fuel": "petrol",
+          "drive": "2WD"
+        }
+      ],
+      "transmissions": [
+        "5MT",
+        "4AT"
+      ],
+      "market_scope": "European/export launch",
+      "source_ids": [
+        "daihatsu_sirion_2007_release",
+        "daihatsu_sirion_2004_release"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Daihatsu 2007 release explicitly maps 1KR-FE 998 cc, K3-VE 1,298 cc and 3SZ-VE 1,495 cc to 2WD/4WD and LHD/RHD combinations. The 1.5L 3SZ-VE sport variant is 2WD in the cited table."
+    },
+    {
+      "model_id": "DAIHATSU_BOON",
+      "family": "M700/M710",
+      "model_codes": [
+        "M700S",
+        "M710S"
+      ],
+      "engine_options": [
+        {
+          "code": "1KR-FE",
+          "displacement_cc": 996,
+          "fuel": "petrol"
+        }
+      ],
+      "market_scope": "Japan domestic model",
+      "source_ids": [
+        "daihatsu_boon_m700_approval"
+      ],
+      "status": "DOCUMENTED_MODEL_CODE_AND_ENGINE",
+      "notes": "Daihatsu official MLIT verification publication confirms Boon M700S/M710S. The 1KR-FE 998 cc engine is separately confirmed in Daihatsu's official engine list; exact drive/gearbox suffix pairing remains to be extracted."
+    },
+    {
+      "model_id": "DAIHATSU_HIJET",
+      "family": "S320/S330 and S321/S331 Cargo",
+      "model_codes": [
+        "S320V",
+        "S330V",
+        "S321V",
+        "S331V"
+      ],
+      "engine_options": [
+        {
+          "code": "EF-VN",
+          "displacement_cc": 659,
+          "fuel": "petrol",
+          "model_codes": [
+            "S320V",
+            "S330V"
+          ]
+        },
+        {
+          "code": "KF-VE",
+          "displacement_cc": 658,
+          "fuel": "petrol",
+          "model_codes": [
+            "S321V",
+            "S331V"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmissions": [
+        "5MT",
+        "3AT"
+      ],
+      "source_ids": [
+        "daihatsu_hijet_s320_s330_manual"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Daihatsu recycling manual explicitly decodes S320V/S330V as 2WD/4WD with EF-VN and S321V/S331V as 2WD/4WD with KF-VE. The cited table is for Cargo body; do not generalize to Hijet Truck or Atrai Wagon."
+    },
+    {
+      "model_id": "DAIHATSU_MIRA",
+      "family": "L275/L285 and 2006 redesigned generation",
+      "model_codes": [
+        "L275S",
+        "L285S"
+      ],
+      "engine_options": [
+        {
+          "code": "KF-VE",
+          "displacement_cc": 658,
+          "fuel": "petrol"
+        },
+        {
+          "code": "KF-DET",
+          "displacement_cc": 658,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmissions": [
+        "5MT",
+        "3AT",
+        "4AT",
+        "CVT"
+      ],
+      "source_ids": [
+        "daihatsu_mira_2006_release"
+      ],
+      "status": "PARTIAL_DOCUMENTED_CONFIGURATION",
+      "notes": "Daihatsu official release confirms KF-VE and KF-DET 658 cc, 2WD/4WD and multiple transmissions for the redesigned Mira; L275/L285 code-to-grade pairing needs the model-specific manual."
+    },
+    {
+      "model_id": "DAIHATSU_ROCKY",
+      "family": "DNGA Rocky A200 / Indonesian export",
+      "model_codes": [
+        "A200",
+        "A202"
+      ],
+      "engine_options": [
+        {
+          "code": "1KR-VET",
+          "displacement_cc": 996,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "drivetrain": "FF",
+      "transmissions": [
+        "D-CVT",
+        "5MT"
+      ],
+      "market_scope": "Indonesia 2021 launch",
+      "source_ids": [
+        "daihatsu_rocky_2021_indonesia"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Daihatsu 2021 Indonesia launch document confirms 1KR-VET 1.0L turbo, front-wheel drive and D-CVT/5MT. Do not apply this to Japan 4WD Rocky variants without separate evidence."
+    }
+  ],
+  "source_register": {
+    "daihatsu_terios_2006_release": {
+      "publisher": "Daihatsu Motor Co.",
+      "url": "https://www.daihatsu.com/news/2006/06011701.html",
+      "locator": "Terios/Be-Go 3SZ-VE 1,495 cc; 2WD/4WD; 4AT/5MT"
+    },
+    "daihatsu_sirion_2007_release": {
+      "publisher": "Daihatsu Motor Co.",
+      "url": "https://www.daihatsu.com/news/2007/07091201.html",
+      "locator": "Sirion export 1KR-FE 998 cc 2WD, K3-VE 1,298 cc 2WD/4WD, 3SZ-VE 1,495 cc 2WD; 5MT/4AT"
+    },
+    "daihatsu_sirion_2004_release": {
+      "publisher": "Daihatsu Motor Co.",
+      "url": "https://www.daihatsu.com/news/2004/04112901.html",
+      "locator": "Sirion export 1KR-FE and K3-VE engine family introduction"
+    },
+    "daihatsu_boon_m700_approval": {
+      "publisher": "Daihatsu Motor Co.",
+      "url": "https://www.daihatsu.com/news/2024/20240625-2.html",
+      "locator": "Official MLIT conformity results: Boon M700S/M710S; 1KR-FE engine family"
+    },
+    "daihatsu_hijet_s320_s330_manual": {
+      "publisher": "Daihatsu Motor Co.",
+      "url": "https://www.daihatsu.com/jp/csr/environment/recycling/pdf/hijetcargo_s320.pdf#page=2",
+      "locator": "Hijet Cargo S320V/S330V EF-VN 2WD/4WD; S321V/S331V KF-VE 2WD/4WD; transmission and body decoding"
+    },
+    "daihatsu_mira_2006_release": {
+      "publisher": "Daihatsu Motor Co.",
+      "url": "https://www.daihatsu.com/news/2006/06121801.html",
+      "locator": "Mira KF-VE and KF-DET 658 cc; 2WD/4WD and 5MT/3AT/4AT/CVT grades"
+    },
+    "daihatsu_rocky_2021_indonesia": {
+      "publisher": "Daihatsu Motor Co.",
+      "url": "https://www.daihatsu.com/news/2021/20210430-2.pdf#page=2",
+      "locator": "Indonesia Rocky 1KR-VET 1.0L turbo, FF, D-CVT/5MT"
+    }
+  },
+  "not_yet_researched": [
+    "DAIHATSU_ATRAI",
+    "DAIHATSU_COPEN",
+    "DAIHATSU_DELTA",
+    "DAIHATSU_GRAN_MAX",
+    "DAIHATSU_MOVE",
+    "DAIHATSU_TANTO",
+    "DAIHATSU_WAKE"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Daihatsu Batch 011 includes six partially researched canonical models; seven remain queued.",
+    "Daihatsu/Toyota shared platforms (e.g. Terios/Rush, Boon/Passo) must remain separate manufacturer and model identities with explicit cross-reference relationships only.",
+    "Hijet Cargo, Hijet Truck, Atrai Wagon and Hijet Caddie are separate body/model families; the S321/S331 Cargo evidence must not be generalized to them.",
+    "Rocky Indonesia FF specification is not a proxy for Japan-market 4WD Rocky.",
+    "All records remain research-only; no part fitment or production eligibility is created."
+  ]
+}
