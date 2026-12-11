@@ -137,14 +137,15 @@
     "identifier_snapshot_audit": "PASS after correcting escaped transmission regex: 83 WMI occurrences (45 models), 78 duplicate chassis/frame groups, 15 namespace exception values, 246 descriptive transmission assignments (116 models).",
     "audit_case_register": "RESEARCH CASE ROWS GENERATED; provenance incomplete: 83 WMI, 78 duplicate groups, 15 namespace and 246 transmission rows have no case-level source_ref in the master snapshot. Production gate remains blocked.",
     "interpretation": "The workflow job concluded success because the identifier audit is handled as a diagnostic gate; its internal audit step failed on the 56-versus-246 transmission count. Job success is not production audit approval.",
-    "latest_research_validation_run_id": 48789055831,
+    "latest_research_validation_run_id": 48791659997,
     "jdm_reference_reconciliation": "PASS: 3,258/3,258 references; 63/63 source batches; 987 fitment, 880 maintenance, 812 imagery counts reconcile; zero copied payloads.",
     "identifier_audit": "BLOCKED: LFS snapshot descriptive transmission assignments 56 versus historical Library 246; exact accepted case register not recovered.",
     "identifier_exception_register_artifact_id": 16523748680,
     "identifier_exception_register_artifact_status": "RESEARCH_ONLY_PROVENANCE_INCOMPLETE",
     "main_branch_note": "A documentation-only research note was briefly created on main by a misrouted file-create operation and immediately deleted by a compensating commit. The main tree is restored; no production catalogue or application file was changed. The add/delete commits remain in main history.",
     "jdm_manufacturer_claim_review_artifact_id": 16522799249,
-    "jdm_manufacturer_claim_review_status": "311 manufacturer profile records mapped across 285 models to 1,213 same-model JDM candidate references; 270 records lack stable profile_key; 0 exact profile-key overlap. Exact token overlaps: 111 engine, 16 model-code, 14 both, 7 transmission pairs. Candidate signals only."
+    "jdm_manufacturer_claim_review_status": "311 manufacturer profile records mapped across 285 models to 1,213 same-model JDM candidate references; 270 records lack stable profile_key; 0 exact profile-key overlap. Exact token overlaps: 111 engine, 16 model-code, 14 both, 7 transmission pairs. Candidate signals only.",
+    "latest_research_validation_conclusion": "success"
   },
   "next_actions": [
     "Build a source-linked technical field candidate overlay from the 3,258 JDM profiles and 987 fitment / 880 maintenance records. Map only explicit field claims to the 19 matrix fields, preserve exact market/configuration scopes, keep imagery rights blocked, and do not change the authoritative matrix until the overlay is independently checked.",
@@ -176,7 +177,100 @@
     ],
     "status": "RESEARCH_MATRIX_PARTIALLY_POPULATED",
     "jdm_crosswalk_refs_mapped_into_matrix": 0,
-    "note": "The 3,258 JDM profile references have been reconciled at source-reference level but have not yet been mapped into the technical field matrix. The existing Mazda evidence remains pending market review. Do not infer technical-field coverage from model profile counts or same-model JDM candidates."
+    "note": "The 3,258 JDM profile references have been reconciled at source-reference level but have not yet been mapped into the technical field matrix. The existing Mazda evidence remains pending market review. Do not infer technical-field coverage from model profile counts or same-model JDM candidates.",
+    "candidate_matrix_artifact_id": 16526595414,
+    "candidate_overlay_artifact_id": 16526400708,
+    "validation_run_id": 48791659997,
+    "candidate_field_summary": {
+      "vin_wmi": {
+        "models": 0,
+        "refs": 0
+      },
+      "vin_vds": {
+        "models": 0,
+        "refs": 0
+      },
+      "vin_position_rules": {
+        "models": 0,
+        "refs": 0
+      },
+      "chassis_frame_identifiers": {
+        "models": 40,
+        "refs": 43
+      },
+      "manufacturer_model_codes": {
+        "models": 5,
+        "refs": 5
+      },
+      "engine_codes": {
+        "models": 803,
+        "refs": 1643
+      },
+      "transmission_codes": {
+        "models": 0,
+        "refs": 0
+      },
+      "production_phase_identifiers": {
+        "models": 209,
+        "refs": 264
+      },
+      "maintenance_intervals": {
+        "models": 0,
+        "refs": 0
+      },
+      "engine_oil_spec": {
+        "models": 135,
+        "refs": 146
+      },
+      "transmission_fluid_spec": {
+        "models": 5,
+        "refs": 5
+      },
+      "differential_transfer_fluids": {
+        "models": 0,
+        "refs": 0
+      },
+      "coolant_spec": {
+        "models": 7,
+        "refs": 7
+      },
+      "brake_fluid_spec": {
+        "models": 0,
+        "refs": 0
+      },
+      "battery_spec": {
+        "models": 1,
+        "refs": 1
+      },
+      "tyre_spec": {
+        "models": 723,
+        "refs": 723
+      },
+      "wheel_spec": {
+        "models": 403,
+        "refs": 403
+      },
+      "vehicle_imagery_rights": {
+        "models": 0,
+        "refs": 0
+      },
+      "oem_parts_evidence": {
+        "models": 820,
+        "refs": 982
+      }
+    },
+    "source_record_mapping": {
+      "fitment_records": 987,
+      "fitment_records_mapped_to_model": 987,
+      "fitment_part_number_candidate_refs": 982,
+      "maintenance_records": 880,
+      "maintenance_records_mapped_to_model": 880,
+      "maintenance_records_with_field_claims": 880,
+      "image_candidates": 812,
+      "image_candidates_mapped_to_model": 812,
+      "rights_cleared_images": 0
+    },
+    "interpretation": "Candidate matrix artifact preserves all authoritative statuses/source_refs/value counts and adds candidate_source_refs/value counts/market scopes only. No direct merge into the authoritative matrix has occurred. 880 records are typed technical evidence (tyre/wheel/oil/fluid/coolant/battery capacities), not 880 scheduled maintenance intervals."
   },
   "pr_integration_plan": {
     "pr_number": 19,
