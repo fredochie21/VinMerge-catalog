@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 46,
-    "manufacturers_with_partial_evidence": 46,
-    "manufacturers_remaining": 39,
-    "canonical_models_in_batches": 598,
-    "canonical_models_with_profiles": 227,
-    "profile_records": 242,
+    "manufacturer_batches": 48,
+    "manufacturers_with_partial_evidence": 48,
+    "manufacturers_remaining": 37,
+    "canonical_models_in_batches": 608,
+    "canonical_models_with_profiles": 237,
+    "profile_records": 252,
     "canonical_models_in_batches_not_yet_profiled": 371,
-    "canonical_models_not_in_any_batch": 227,
+    "canonical_models_not_in_any_batch": 217,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 207
+    "remaining_models_not_reserved": 197
   },
   "existing_agent_reservations": [
     {
@@ -468,6 +468,24 @@
       "canonical_models_not_yet_profiled": 0,
       "path": "enrichment/research/tesla-export-configurations-batch-048-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "SCANIA",
+      "canonical_models_in_batch": 5,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/scania-export-configurations-batch-049-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "VOLVO_TRUCKS",
+      "canonical_models_in_batch": 5,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/volvo-trucks-export-configurations-batch-050-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -865,17 +883,6 @@
       ]
     },
     {
-      "make": "SCANIA",
-      "model_count": 5,
-      "canonical_model_ids": [
-        "SCANIA_G_SERIES",
-        "SCANIA_K_SERIES",
-        "SCANIA_P_SERIES",
-        "SCANIA_R_SERIES",
-        "SCANIA_S_SERIES"
-      ]
-    },
-    {
       "make": "SINOTRUK_HOWO",
       "model_count": 6,
       "canonical_model_ids": [
@@ -919,17 +926,6 @@
         "VOLVO_XC60",
         "VOLVO_XC70",
         "VOLVO_XC90"
-      ]
-    },
-    {
-      "make": "VOLVO_TRUCKS",
-      "model_count": 5,
-      "canonical_model_ids": [
-        "VOLVO_TRUCKS_FE",
-        "VOLVO_TRUCKS_FH",
-        "VOLVO_TRUCKS_FL",
-        "VOLVO_TRUCKS_FM",
-        "VOLVO_TRUCKS_FMX"
       ]
     }
   ],
@@ -980,6 +976,7 @@
     "Infiniti Batch 044 is included; model identities remain generation-specific and unmerged.",
     "Cadillac Batch 045 is included; market-specific engine and transmission variants remain separate.",
     "Porsche Batch 046 is included; BEV, PHEV, T-Hybrid and ICE powertrains remain distinct.",
-    "Jeep and Tesla are included in batches 047–048; EV motor/transmission fields remain separate from combustion engine identifiers."
+    "Jeep and Tesla are included in batches 047–048; EV motor/transmission fields remain separate from combustion engine identifiers.",
+    "Scania and Volvo Trucks are included in batches 049–050; VOLVO_TRUCKS remains separate from VOLVO_CARS and the unresolved VOLVO namespace."
   ]
 }
