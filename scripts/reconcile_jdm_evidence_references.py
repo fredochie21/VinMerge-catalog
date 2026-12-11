@@ -61,7 +61,7 @@ def main() -> int:
             for k in ("maintenance", "maintenance_records", "service_records")
         )
         for profile in batch.get("profiles", []):
-            key = profile.get("profile_key")
+            key = profile.get("profile_key") or profile.get("key")
             if not key:
                 pilot_missing_keys.append({"batch": batch_id, "fields": sorted(profile.keys()), "model": profile.get("canonical_model_id_candidate") or profile.get("model")})
                 continue
