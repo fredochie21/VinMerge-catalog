@@ -46,3 +46,8 @@ These additions are upstream-owned and must not be overwritten by PR #19. The Ph
 ## Release boundary
 
 The research branch is not production-ready. The LFS snapshot audit aggregates now reproduce, but the exact case register still lacks per-case source references and reviewer sign-off. The 825-model technical matrix still has only two models with field evidence (42 direct field values across 15 fields); JDM references have not yet been mapped into that authoritative matrix. Customer-facing decoding, specifications, maintenance, fitment and imagery remain gated.
+
+
+## Subsequent research-only updates
+
+After the initial file-level comparison snapshot at `d6cca4e31de4b7b509aa194c360b9bc2d7107880`, additional research-only commits added the technical candidate overlay, candidate matrix generator and release manifest updates. Current PR head is `d9acd2774723d4d65915f86778c32375448966f4`; current divergence is 234 ahead / 38 behind main. The merge-base comparison still reports one overlapping path, whose current blob remains identical on both branches. Re-run the comparison after fetching the latest main before any integration action.
