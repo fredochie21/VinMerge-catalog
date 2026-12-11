@@ -29,7 +29,10 @@ jobs:
         with:
           ref: research/audit-continuation-2026-12-11
           lfs: true
-          fetch-depth: 1
+          fetch-depth: 0
+
+      - name: Fetch JDM evidence-pilot source branch
+        run: git fetch --no-tags origin refs/heads/enrich/evidence-pilot-jdm-2026-12-06:refs/remotes/origin/enrich/evidence-pilot-jdm-2026-12-06
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -106,7 +109,7 @@ jobs:
                       assert item["source_refs"] == [] and item["field_value_count"] == 0
           assert evidence_slots == matrix["counts"]["fields_with_external_source_evidence"] == 15
           assert evidence_values == matrix["counts"]["direct_field_values_recorded"] == 42
-          print("PASS: 825 x 19 field slots; 15 evidence-backed slots/41 field values remain pending market review.")
+          print("PASS: 825 x 19 field slots; 15 evidence-backed slots/42 field values remain pending market review.")
 
           tech = json.loads((root / "enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json").read_text())
           source_ids = {x["source_id"] for x in tech["source_register"]}
@@ -141,6 +144,9 @@ jobs:
 
       - name: Run repository-wide manufacturer batch coverage validator
         run: python scripts/validate_manufacturer_batch_coverage.py
+
+      - name: Reconcile JDM profile references against source payloads
+        run: python scripts/reconcile_jdm_evidence_references.py
 
       - name: Diagnose baseline LFS identifier audit (accepted corrected snapshot not recovered)
         continue-on-error: true
