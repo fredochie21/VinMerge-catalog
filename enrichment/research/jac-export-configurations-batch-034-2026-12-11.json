@@ -1,0 +1,195 @@
+{
+  "batch_id": "JAC-EXPORT-CONFIGURATIONS-BATCH-034-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "JAC_N_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "JAC_SUNRAY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAC_T6",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAC_T8",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAC_X200",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "JAC_T6",
+      "market": "Global export; market/grade-specific",
+      "model_codes": [
+        "HFC1037DK",
+        "HFC1037DKS"
+      ],
+      "engine_options": [
+        {
+          "code": "HFC4DA1-1",
+          "displacement_cc": 2771,
+          "fuel": "diesel",
+          "drive": "2WD",
+          "transmission": "5MT"
+        },
+        {
+          "code": "D19TCIB1",
+          "displacement_cc": 1910,
+          "fuel": "diesel",
+          "drive": "4WD",
+          "transmission": "5MT"
+        },
+        {
+          "family": "2.0T+",
+          "displacement_cc": 1997,
+          "fuel": "petrol_turbo",
+          "drive": "2WD or 4WD",
+          "transmission": "6MT"
+        }
+      ],
+      "source_ids": [
+        "jac_t6_global_specs",
+        "jac_t6_export_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "JAC global T6 spec lists 2.0T+ 1,997 cc, 2.0CTI 1,999 cc and 4DA1 2,771 cc; 2WD/4WD and manual gearbox choices differ by engine. Export brochure maps RHD model codes HFC1037DK/DKS to distinct 2WD/4WD engines."
+    },
+    {
+      "model_id": "JAC_T8",
+      "market": "Global export / T8 Pro",
+      "model_codes": [
+        "T8 PRO"
+      ],
+      "engine_options": [
+        {
+          "code": "HFC4DB2-2D1",
+          "displacement_cc": 1999,
+          "fuel": "diesel",
+          "transmissions": [
+            "6MT",
+            "8AT"
+          ],
+          "drive": "4x4 on cited model page"
+        },
+        {
+          "code": "JE4D25Q6BM",
+          "displacement_cc": 2499,
+          "fuel": "diesel",
+          "transmission": "6MT",
+          "drive": "4x4"
+        },
+        {
+          "code": "N20TG-DF",
+          "displacement_cc": 1998,
+          "fuel": "petrol_turbo",
+          "transmission": "8AT",
+          "drive": "4x4"
+        },
+        {
+          "code": "4K22D4T",
+          "displacement_cc": 2378,
+          "fuel": "petrol_turbo",
+          "transmission": "6MT",
+          "drive": "4x4"
+        }
+      ],
+      "source_ids": [
+        "jac_t8pro_global_specs",
+        "jac_t8pro_export_matrix"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "JAC official T8 Pro spec sheet gives exact engine model, displacement, transmission and 4x4 for the listed LHD range. Separate Peru export brochure documents 4x2/4x4 and 6MT/8AT 2.0 CTI diesel grades; retain RHD/LHD and destination differences."
+    },
+    {
+      "model_id": "JAC_SUNRAY",
+      "market": "Global/UAE/Philippines export",
+      "engine_options": [
+        {
+          "family": "2.8L turbo diesel",
+          "displacement_cc": 2771,
+          "fuel": "diesel"
+        },
+        {
+          "family": "1.9 CTI",
+          "displacement_cc": 1947,
+          "fuel": "diesel"
+        },
+        {
+          "family": "2.0T",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "2.7 CTI",
+          "displacement_cc": null,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "6MT/5MT by variant",
+      "drive": "4x2",
+      "source_ids": [
+        "jac_sunray_uae_specs",
+        "jac_sunray_global_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "JAC official global page lists 1.9CTI, 2.0T, 2.8T, 2.7CTI variants; UAE brochure confirms 2.8L/2,771 cc and 5-speed manual for representative cargo/passenger variants. Do not collapse passenger and cargo bodies."
+    }
+  ],
+  "source_register": {
+    "jac_t6_global_specs": {
+      "publisher": "JAC Motors",
+      "url": "https://jacen.jac.com.cn/models/t6/",
+      "locator": "T6 2.0T+ 1,997 cc, 2.0CTI 1,999 cc, 4DA1 2,771 cc; 2WD/4WD; 5/6MT"
+    },
+    "jac_t6_export_brochure": {
+      "publisher": "JAC Motors authorized export distributor",
+      "url": "https://www.energypac.com/epgl/wp-content/uploads/2021/07/JAC-T6-T8-Double-Cabin-pickup.pdf#page=3",
+      "locator": "T6 RHD HFC1037DK 2WD/HFC1037DKS 4WD; HFC4DA1-1 2,771 cc and D19TCIB1 1,910 cc"
+    },
+    "jac_t8pro_global_specs": {
+      "publisher": "JAC Motors",
+      "url": "https://jacen.jac.com.cn/spec-t8pro/",
+      "locator": "T8 Pro engine codes JE4D25Q6BM 2,499 cc, HFC4DB2-2D1 1,999 cc, N20TG-DF 1,998 cc, 4K22D4T 2,378 cc; 6MT/8AT"
+    },
+    "jac_t8pro_export_matrix": {
+      "publisher": "JAC Motors Peru",
+      "url": "https://www.jac.pe/media/gwmdhevu/t8pro_web_2024.pdf#page=2",
+      "locator": "T8 Pro 2.0 CTI diesel 4x2/4x4, 6MT/8AT market/grade matrix"
+    },
+    "jac_sunray_uae_specs": {
+      "publisher": "JAC UAE authorized distributor",
+      "url": "https://jacuae.com/images/brochures/sunray-brochure.pdf#page=2",
+      "locator": "Sunray 2.8L diesel 2,771 cc, 6-cylinder? inline 4, 6MT; passenger and cargo"
+    },
+    "jac_sunray_global_specs": {
+      "publisher": "JAC Motors",
+      "url": "https://jacen.jac.com.cn/models/sunray/",
+      "locator": "Sunray V4/V5/V6 engine family range: 1.9CTI, 2.0T, 2.8T, 2.7CTI"
+    }
+  },
+  "not_yet_researched": [
+    "JAC_N_SERIES",
+    "JAC_X200"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "JAC Batch 034 includes three partially researched canonical models; two remain queued.",
+    "T6 and T8 Pro model-code/engine/transmission combinations vary by destination and steering side; retain LHD/RHD and model code separately.",
+    "Sunray passenger and cargo bodies are distinct variants; no chassis or body code is inferred from the commercial name.",
+    "N-Series and X200 remain queued pending full manufacturer engine/chassis specifications.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
