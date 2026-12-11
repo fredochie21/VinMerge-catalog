@@ -70,7 +70,9 @@ def main():
     profile_lookup = {}
     batches = crosswalk["source_evidence_batches"]
     image_candidates = []
-    counts = Counter()
+    unmapped = {"maintenance": [], "fitments": [], "images": []}
+    source_record_counts = Counter()
+    mapped_record_counts = Counter()
     for meta in batches:
         batch = read_source(meta["path"])
         bid = meta["id"]
@@ -99,32 +101,54 @@ def main():
                 engine = {"engine_options": [x.get("code") for x in p["engine_options"] if isinstance(x, dict) and x.get("code")]}
             add(rows, mid, "engine_codes", ref, engine, market, scope)
             add(rows, mid, "transmission_codes", ref, pick(p, ("transmission_code", "transmission_codes")) or pick(claims, ("transmission_code", "transmission_codes")), market, scope)
-            add(rows, mid, "production_phase_identifiers", ref, pick(p, ("generation", "production_period", "model_year")) or pick(claims, ("generation", "production_period", "model_year")) or pick(p, ("document_scope",)), market, scope)
+            add(rows, mid, "production_phase_identifiers", ref, pick(p, ("generation", "production_period", "model_year")) or pick(claims, ("generation", "production_period", "model_year")), market, scope)
             maintenance_evidence = claims.get("maintenance_evidence")
             if isinstance(maintenance_evidence, dict):
                 map_maintenance(rows, mid, ref + ":maintenance", maintenance_evidence, market, scope)
-        for rec in batch.get("maintenance", []) + batch.get("maintenance_records", []) + batch.get("service_records", []):
+        maintenance_records = (batch.get("maintenance", []) or []) + (batch.get("maintenance_records", []) or []) + (batch.get("service_records", []) or [])
+        for rec in maintenance_records:
+            source_record_counts["maintenance"] += 1
             key = rec.get("profile_key") or rec.get("key")
             mid = rec.get("canonical_model_id") or rec.get("canonical_model_id_candidate") or profile_to_model.get((bid, key))
             if not mid or mid not in rows:
+                if len(unmapped["maintenance"]) < 25:
+                    unmapped["maintenance"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys()), "model": mid})
                 continue
+            mapped_record_counts["maintenance"] += 1
             digest = hashlib.sha256(canon(rec).encode("utf-8")).hexdigest()
             ref = f"{bid}:maintenance:{digest}"
+            tracked = ("maintenance_intervals", "engine_oil_spec", "transmission_fluid_spec", "differential_transfer_fluids", "coolant_spec", "brake_fluid_spec", "battery_spec", "tyre_spec", "wheel_spec")
+            before = sum(len(rows[mid][field]["evidence"]) for field in tracked)
             map_maintenance(rows, mid, ref, rec, rec.get("market"), rec.get("scope") or rec.get("document_scope"))
-        for rec in batch.get("fitments", []):
+            after = sum(len(rows[mid][field]["evidence"]) for field in tracked)
+            if after > before:
+                mapped_record_counts["maintenance_with_field_claims"] += 1
+            elif len(unmapped["maintenance"]) < 25:
+                unmapped["maintenance"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys()), "model": mid, "reason": "no recognized explicit technical field"})
+        for rec in batch.get("fitments", []) or []:
+            source_record_counts["fitments"] += 1
             key = rec.get("profile_key")
             mid = profile_to_model.get((bid, key))
             if not mid or mid not in rows:
+                if len(unmapped["fitments"]) < 25:
+                    unmapped["fitments"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys())})
                 continue
+            mapped_record_counts["fitments"] += 1
             parts = pick(rec, ("manufacturer_part_number", "oe_reference", "stock_number", "part_number", "quantity", "position"))
             if parts:
                 digest = hashlib.sha256(canon(rec).encode("utf-8")).hexdigest()
                 add(rows, mid, "oem_parts_evidence", f"{bid}:fitment:{digest}", parts, rec.get("market"), rec.get("notes"))
-        for rec in batch.get("images", []):
+            elif len(unmapped["fitments"]) < 25:
+                unmapped["fitments"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys()), "reason": "no recognized part number"})
+        for rec in batch.get("images", []) or []:
+            source_record_counts["images"] += 1
             key = rec.get("profile_key")
             mid = profile_to_model.get((bid, key))
             if not mid:
+                if len(unmapped["images"]) < 25:
+                    unmapped["images"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys())})
                 continue
+            mapped_record_counts["images"] += 1
             image_candidates.append({
                 "canonical_model_id": mid, "source_ref": f"{bid}:image:{hashlib.sha256(canon(rec).encode('utf-8')).hexdigest()}",
                 "profile_key": key, "license": rec.get("license"),
@@ -153,12 +177,17 @@ def main():
         "tracked_fields": len(FIELDS),
         "field_summary": field_summary,
         "image_candidates_pending_review": {"count": len(image_candidates), "rights_cleared_count": sum(x["source_license_status"] == "LICENSE_CLEARED" and x["review_status"] == "VERIFIED" for x in image_candidates), "records": image_candidates},
+        "source_record_counts": dict(source_record_counts),
+        "mapped_record_counts": dict(mapped_record_counts),
+        "unmapped_record_examples": unmapped,
         "models": [{"canonical_model_id": mid, "fields": fs} for mid, fs in sorted(rows.items())],
         "policy": "This overlay records explicitly named source claims and their exact batch/profile references only. It does not change the authoritative field matrix, certify market applicability, create fitment, clear image rights or approve customer-facing release. Descriptive transmission labels are deliberately excluded from transmission_codes."
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(json.dumps({"output": str(args.output), "canonical_models": len(rows), "field_summary": field_summary, "image_candidates": len(image_candidates)}, indent=2))
+    print(json.dumps({"output": str(args.output), "canonical_models": len(rows), "field_summary": field_summary,
+                      "image_candidates": len(image_candidates), "source_record_counts": dict(source_record_counts),
+                      "mapped_record_counts": dict(mapped_record_counts), "unmapped_record_examples": unmapped}, indent=2))
 
 if __name__ == "__main__":
     main()
