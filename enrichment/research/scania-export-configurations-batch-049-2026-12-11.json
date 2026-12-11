@@ -24,8 +24,8 @@
       "status": "RESEARCHED_PARTIAL"
     },
     {
-      "canonical_model_id": "SCANIA_XT",
-      "status": "RESEARCHED_PARTIAL"
+      "canonical_model_id": "SCANIA_K_SERIES",
+      "status": "NOT_YET_RESEARCHED"
     }
   ],
   "documented_profiles": [
@@ -168,44 +168,6 @@
       ],
       "status": "DOCUMENTED_CONFIGURATION",
       "notes": "Scania official S-series data confirms 13-litre inline-six and 16-litre V8 engine families, with 12/12+2-speed gearbox options. S-series cab identity does not uniquely determine axle configuration."
-    },
-    {
-      "model_id": "SCANIA_XT",
-      "market": "Global 2018–2025",
-      "engine_options": [
-        {
-          "code": "DC09",
-          "displacement_cc": 9291,
-          "fuel": "diesel"
-        },
-        {
-          "code": "DC13",
-          "displacement_cc": 12742,
-          "fuel": "diesel"
-        },
-        {
-          "code": "DC16",
-          "displacement_cc": 16353,
-          "fuel": "diesel",
-          "grade": "V8"
-        }
-      ],
-      "transmission_options": [
-        "8-speed",
-        "12-speed",
-        "12+2-speed Opticruise"
-      ],
-      "drive_options": [
-        "4x2",
-        "6x4",
-        "8x4"
-      ],
-      "source_ids": [
-        "scania_xt_specs",
-        "scania_xt_gearbox_specs"
-      ],
-      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
-      "notes": "Scania official XT technical page lists 9/13/16-litre engine families and 8/12/12+2-speed gearbox options. XT is a construction-oriented specification across cab series, not a unique engine or chassis family."
     }
   ],
   "source_register": {
@@ -250,7 +212,9 @@
       "locator": "Opticruise G25/G33/G38 gearbox family; 12+2-speed, torque capacity and gear ratios"
     }
   },
-  "not_yet_researched": [],
+  "not_yet_researched": [
+    "SCANIA_K_SERIES"
+  ],
   "production_eligible": false,
   "fitment_records": 0,
   "notes": [
@@ -259,5 +223,46 @@
     "Scania G/P/R/S are cab/model series; XT is a construction equipment specification and can overlap cab series. Do not infer a unique chassis from XT.",
     "Gearbox choices include 8/12/12+2-speed manual/Opticruise and Allison automatic; exact box code is not yet assigned to each model/grade.",
     "All records remain research-only; no parts fitment or production eligibility is created."
+  ],
+  "unassigned_observations": [
+    {
+      "model_id": "SCANIA_XT",
+      "market": "Global 2018–2025",
+      "engine_options": [
+        {
+          "code": "DC09",
+          "displacement_cc": 9291,
+          "fuel": "diesel"
+        },
+        {
+          "code": "DC13",
+          "displacement_cc": 12742,
+          "fuel": "diesel"
+        },
+        {
+          "code": "DC16",
+          "displacement_cc": 16353,
+          "fuel": "diesel",
+          "grade": "V8"
+        }
+      ],
+      "transmission_options": [
+        "8-speed",
+        "12-speed",
+        "12+2-speed Opticruise"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x4",
+        "8x4"
+      ],
+      "source_ids": [
+        "scania_xt_specs",
+        "scania_xt_gearbox_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Scania official XT technical page lists 9/13/16-litre engine families and 8/12/12+2-speed gearbox options. XT is a construction-oriented specification across cab series, not a unique engine or chassis family. Preserved as unassigned Scania XT evidence; canonical 825-model ledger contains SCANIA_K_SERIES instead. Do not substitute one identity for the other.",
+      "assignment_status": "NON_CANONICAL_IN_GAP_LEDGER"
+    }
   ]
 }
