@@ -3,9 +3,10 @@
 
 Usage:
   python scripts/validate_audit_checkpoint.py \
-    --catalog enrichment/phase1/VINMERGE_825_IDENTIFIER_SLICES_2026-09-19.json \
+    --catalog <corrected-825-model-identifier-snapshot.json> \
     --checkpoint enrichment/research/audit-case-register-2026-12-11.json
 
+Use the corrected audit snapshot, not a superseded Phase 1 identifier snapshot.
 The checkpoint register must contain the exact revised case rows. This script fails
 closed while the register is only a template. It never rewrites catalogue records.
 """
@@ -101,10 +102,14 @@ def main() -> int:
             if len(value) != 3 and (rec["model_id"], value) not in wmi_keys:
                 errors.append(f"WMI: unregistered non-three-character value {rec['model_id']}/{value}")
 
+    duplicate_namespaces = checkpoint.get("duplicate_identifier_namespaces", ["chassis_frame_codes"])
+    if not duplicate_namespaces or any(ns not in FIELD_MAP for ns in duplicate_namespaces):
+        raise SystemExit("FAIL: duplicate_identifier_namespaces must list valid identifier namespaces")
     computed_groups = defaultdict(set)
     for rec in records:
         fields = rec.get("identifier_fields", {})
-        for namespace, field_name in FIELD_MAP.items():
+        for namespace in duplicate_namespaces:
+            field_name = FIELD_MAP[namespace]
             for value in fields.get(field_name, []):
                 computed_groups[(namespace, value)].add(rec["model_id"])
     computed_groups = {k: v for k, v in computed_groups.items() if len(v) > 1}
