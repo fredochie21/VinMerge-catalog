@@ -73,3 +73,8 @@ These are not 880 scheduled service intervals. No maintenance interval field was
 ## Promotion policy
 
 Do not replace the authoritative field matrix with either artifact. Review each source claim against exact market, production period, model/chassis code, engine, transmission and grade. Only after independent verification should selected claims be promoted into the authoritative matrix. The production identifier gate remains blocking until the case-level source references and namespace corrections are independently approved.
+
+
+## Candidate matrix artifact
+
+The non-destructive candidate matrix is retained as Actions artifact `16526595414` from run `48791659997`. It contains all 825 models and 19 fields. It preserves the authoritative matrix's original `status`, `source_refs` and `field_value_count` unchanged, adding only candidate references, counts and market scopes. It is a staging artifact and must not replace the authoritative matrix.
