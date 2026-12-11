@@ -27,9 +27,9 @@ The manufacturer evidence batches below do not silently change these authoritati
 50 manufacturer batches are present under `enrichment/research/`, batches 003–052.
 
 - 617 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 50 manufacturers.
-- 269 canonical models have one or more configuration evidence profiles.
-- 287 profile records have been collected.
-- 348 canonical models within those 50 manufacturers remain explicitly unprofiled and queued.
+- 278 canonical models have one or more configuration evidence profiles.
+- 300 profile records have been collected.
+- 339 canonical models within those 50 manufacturers remain explicitly unprofiled and queued.
 - 35 manufacturers / 208 canonical models remain outside these batches.
 - 20 model IDs are reserved by the existing Gemini task; 188 of the remaining models are not reserved by that task.
 
@@ -37,7 +37,7 @@ The exact per-manufacturer model IDs, counts, profile counts, outstanding models
 
 ### Toyota Batch 003
 
-All 38 Toyota canonical models are represented in the batch scope. The requested five families have evidence profiles: Hilux, Land Cruiser, Land Cruiser Prado, Hiace and RAV4. Ten additional Toyota models now have representative Japan-market evidence profiles: Alphard, Vellfire, Noah, Voxy, Sienta, Probox, Harrier, Corolla, Corolla Axio and Corolla Fielder. Toyota now has 15 profiled canonical models / 25 profile records; 23 models remain explicitly queued. Alphard/Vellfire and Noah/Voxy remain separate canonical identities.
+All 38 Toyota canonical models are represented in the batch scope. The requested five families have evidence profiles: Hilux, Land Cruiser, Land Cruiser Prado, Hiace and RAV4. Ten additional Toyota models now have representative Japan-market evidence profiles: Alphard, Vellfire, Noah, Voxy, Sienta, Probox, Harrier, Corolla, Corolla Axio and Corolla Fielder. Toyota now has 17 profiled canonical models / 27 profile records; 21 models remain explicitly queued. Alphard/Vellfire and Noah/Voxy remain separate canonical identities.
 
 The corrected LN147 profile is retained as:
 - 5L diesel, 2,985 cc
@@ -49,15 +49,15 @@ The Toyota heritage table's contradictory/misaligned representative engine cell 
 
 ### Nissan Batch 004 continuation
 
-Eight additional evidence records have been added for six canonical models: AD (Y11 and Y12), Caravan (E25 and E26), Kicks e-POWER, March/Micra K12, Navara D23 and Vanette S20. Nissan now has 15 profiled canonical models / 20 profile records; 14 models remain explicitly queued. The records retain market-specific scope, separate e-POWER's series-hybrid generator/traction architecture, and identify the Mazda OEM provenance of the S20 Vanette. No fitment is created.
+Eight additional evidence records have been added for six canonical models: AD (Y11 and Y12), Caravan (E25 and E26), Kicks e-POWER, March/Micra K12, Navara D23 and Vanette S20. Nissan now has 16 profiled canonical models / 21 profile records; 13 models remain explicitly queued. The records retain market-specific scope, separate e-POWER's series-hybrid generator/traction architecture, and identify the Mazda OEM provenance of the S20 Vanette. No fitment is created.
 
 ### Subaru Batch 005 continuation
 
-Five additional evidence profiles have been added for Exiga, Justy, Legacy, Outback and Tribeca. Subaru now has 12 profiled canonical models / 12 profile records; only Sambar remains unprofiled. Profiles remain market/model-year scoped and pending review. No parts fitment is created.
+Five additional evidence profiles have been added for Exiga, Justy, Legacy, Outback and Tribeca. Subaru now has 13 profiled canonical models / 13 profile records; all 13 canonical Subaru batch models have at least one evidence profile. Profiles remain market/model-year scoped and pending review. No parts fitment is created.
 
 ### Honda Batch 006 continuation
 
-Four additional evidence profiles have been added across Accord CU2, Odyssey RB3/RB4 and RC1/RC2/RC4, and Freed GB3/GB4/GP3. Honda now has seven profiled canonical models / nine profile records; 15 models remain explicitly queued. Profiles are Japan-market representative configurations, pending review and not production eligible.
+Four additional evidence profiles have been added across Accord CU2, Odyssey RB3/RB4 and RC1/RC2/RC4, and Freed GB3/GB4/GP3. Honda now has eight profiled canonical models / ten profile records; 14 models remain explicitly queued. Profiles are Japan-market representative configurations, pending review and not production eligible.
 
 ### Subsequent evidence batches
 
@@ -112,6 +112,17 @@ Four additional evidence profiles have been added across Accord CU2, Odyssey RB3
 - 052 DAF
 
 These are incremental evidence checkpoints, not manufacturer-completion claims. Market, production period, engine, drivetrain, transmission, body and destination are kept separate wherever the source supports those distinctions. Unsupported fields remain null or queued.
+
+## Latest continuation and batch-scope reconciliation — 11 December 2026
+
+- Mazda Batch 007 now includes two new Japan-market evidence profiles: CX-30 (DM series) and Carol (HB37S/HB97S). The current Mazda batch has nine profiled canonical models and eight queued.
+- The 50 batch files were checked in six groups against the authoritative 825-model gap ledger. All 50 manufacturer scopes are now exact and each batch has unique IDs. Two scope defects were corrected:
+  - Infiniti: removed noncanonical Q30/Q70 assignments and restored canonical G/M records.
+  - Scania: replaced noncanonical XT in the canonical batch with SCANIA_K_SERIES. The XT evidence is preserved separately as an unassigned observation; it is not treated as K Series evidence.
+- For all 50 batches, per-file canonical IDs, profile containment, research-pending lists and index counts were checked. The aggregate index now reconciles to 617 batched models, 278 profiled canonical models, 300 evidence records and 339 unprofiled models; 208 remain outside batches.
+- Gemini reservation reconciliation: task `task-gemini-20261210T063739Z-ffe45f` remains `queued`; all 20 IDs remain reserved. `claimed_at`, `completed_at`, `evidence_branch`, `evidence_commit` and `output_artifact` are null. No completed agent output exists to count. Do not release or reassign those 20 IDs.
+- The exact script `scripts/validate_manufacturer_batch_coverage.py` has been inspected and its checks were reproduced through the GitHub repository data, but the script itself has **not** been executed in a checked-out repository runtime. The 50-file manual reconciliation is not represented as a successful script run. The identifier audit validator remains separately gated on its exact corrected snapshot and case register.
+- No 825-model baseline, production catalogue, main branch, or fitment data was modified.
 
 ## Audit validation harness
 
