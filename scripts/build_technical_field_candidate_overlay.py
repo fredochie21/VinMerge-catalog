@@ -88,6 +88,7 @@ def map_maintenance(rows, model_id, ref, rec, market, scope):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--output", type=Path, default=Path("/tmp/vinmerge-technical-field-candidate-overlay-2026-12-11.json"))
+    ap.add_argument("--matrix-output", type=Path, default=Path("/tmp/vinmerge-technical-field-matrix-candidate-2026-12-11.json"))
     args = ap.parse_args()
     crosswalk = json.loads((ROOT / "orchestration/ledger/jdm_evidence_pilot_825_crosswalk_2026-12-11.json").read_text(encoding="utf-8"))
     rows = {m["canonical_model_id"]: {f: {"evidence": []} for f in FIELDS} for m in crosswalk["models"]}
