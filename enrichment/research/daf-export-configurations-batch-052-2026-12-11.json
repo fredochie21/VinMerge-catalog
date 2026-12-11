@@ -1,0 +1,215 @@
+{
+  "batch_id": "DAF-EXPORT-CONFIGURATIONS-BATCH-052-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "DAF_CF",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAF_LF",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAF_XF",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "DAF_XG",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "DAF_CF",
+      "market": "Europe/Global 2015–2025",
+      "engine_options": [
+        {
+          "code": "MX-11",
+          "displacement_cc": 10800,
+          "fuel": "diesel"
+        },
+        {
+          "code": "MX-13",
+          "displacement_cc": 12900,
+          "fuel": "diesel"
+        },
+        {
+          "code": "PX-7",
+          "displacement_cc": 6700,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "12-speed TraXon",
+        "16-speed TraXon",
+        "16MT",
+        "9MT"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4",
+        "8x4"
+      ],
+      "source_ids": [
+        "daf_cf_2019_construction",
+        "daf_cf_px7",
+        "daf_mx11_engine",
+        "daf_mx13_engine"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "DAF official press data confirms MX-11 10.8L, MX-13 12.9L and PX-7 6.7L for CF; 12/16-speed TraXon and 16MT options. Engine/gearbox pairings depend on application and emission generation."
+    },
+    {
+      "model_id": "DAF_LF",
+      "market": "Europe/Global 2018–2025",
+      "engine_options": [
+        {
+          "code": "PX-4",
+          "displacement_cc": 3900,
+          "fuel": "diesel"
+        },
+        {
+          "code": "PX-5",
+          "displacement_cc": 4500,
+          "fuel": "diesel"
+        },
+        {
+          "code": "PX-7",
+          "displacement_cc": 6700,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "9MT",
+        "6-speed automated"
+      ],
+      "drive": "4x2",
+      "source_ids": [
+        "daf_lf_engine_specs",
+        "daf_lf_px7"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "DAF official range data identifies LF 3.9L PX-4, 4.5L PX-5 and 6.7L PX-7 engine families. LF is 4x2 in the cited range; gearbox availability varies by output and model year."
+    },
+    {
+      "model_id": "DAF_XF",
+      "market": "Europe 2022–2025 New Generation",
+      "engine_options": [
+        {
+          "code": "MX-11",
+          "displacement_cc": 10800,
+          "fuel": "diesel"
+        },
+        {
+          "code": "MX-13",
+          "displacement_cc": 12900,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "12-speed TraXon automated",
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4"
+      ],
+      "source_ids": [
+        "daf_xf_2025_specs",
+        "daf_new_generation_2024"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official DAF XF technical sheets list MX-11 and MX-13 engine families, TraXon 12-speed automated gearbox and 4x2/6x2/6x4 configurations. Exact engine rating is a model/grade field."
+    },
+    {
+      "model_id": "DAF_XG",
+      "market": "Europe 2022–2025 New Generation",
+      "engine_options": [
+        {
+          "code": "MX-11",
+          "displacement_cc": 10800,
+          "fuel": "diesel"
+        },
+        {
+          "code": "MX-13",
+          "displacement_cc": 12900,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "12-speed TraXon automated",
+      "drive_options": [
+        "4x2",
+        "6x2"
+      ],
+      "source_ids": [
+        "daf_xg_2022_specs",
+        "daf_new_generation_2024"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official DAF XG specification sheets identify MX-11/MX-13 and TraXon 12-speed. XG cab/series identity does not determine axle configuration or engine rating."
+    }
+  ],
+  "source_register": {
+    "daf_cf_2019_construction": {
+      "publisher": "DAF Trucks",
+      "url": "https://www.daf.com/-/media/files/press/daf/2019/malaga/daf-expands-its-product-range-for-the-construction-segment_en.pdf?rev=720b744ce30e4725b2ed4f4243a488ac#page=7",
+      "locator": "CF MX-11 10.8L, MX-13 12.9L and PX-7 6.7L; TraXon 12/16-speed and 16MT"
+    },
+    "daf_cf_px7": {
+      "publisher": "DAF Trucks",
+      "url": "https://www.daf.com/en/news-and-media/news-articles/global/2015/q3/16-07-2015-cf-with-px7-engine-now-available-with-three-axles",
+      "locator": "CF PX-7 6.7L, 208/231 kW; 9MT or 12-speed AS Tronic"
+    },
+    "daf_mx11_engine": {
+      "publisher": "DAF Components",
+      "url": "https://prd-stg-www-dafcomponents-com.sitecore.daf.com/en/products/paccar-daf-engines/paccar-mx-11-truck-engine",
+      "locator": "MX-11 10.8L engine technical data"
+    },
+    "daf_mx13_engine": {
+      "publisher": "DAF Components",
+      "url": "https://prd-stg-www-dafcomponents-com.sitecore.daf.com/en/products/paccar-daf-engines/paccar-mx-13-truck-engine",
+      "locator": "MX-13 12.9L engine technical data"
+    },
+    "daf_lf_engine_specs": {
+      "publisher": "DAF Trucks",
+      "url": "https://www.daf.com/en/news-and-media/news-articles/global/2015/q4/15-10-2015-daf-transport-efficiency-for-buses-and-coaches-too",
+      "locator": "LF chassis 4.5L PX-5 and 6.7L PX-7; 3.9L PX-4 in the LF range"
+    },
+    "daf_lf_px7": {
+      "publisher": "DAF Trucks",
+      "url": "https://www.daf.com/en/news-and-media/news-articles/global/2015/q3/16-07-2015-cf-with-px7-engine-now-available-with-three-axles",
+      "locator": "PX-7 6.7L engine used in DAF medium-duty truck range"
+    },
+    "daf_xf_2025_specs": {
+      "publisher": "DAF Trucks",
+      "url": "https://dealers.daf.com/api/feature/specsheet/download?container=76fc1d3a-432b-4ada-8d33-b6b40f45a5a5&filename=TSDEDE004F0229RAAA202217.pdf#page=1",
+      "locator": "XF MX-11 10.8L and MX-13 12.9L engine variants, 2025 specification"
+    },
+    "daf_new_generation_2024": {
+      "publisher": "DAF Trucks",
+      "url": "https://www.daf.com/en/news-and-media/news-articles/global/2024/new-generation-daf-trucks-powering-customer-success",
+      "locator": "New Generation XD/XF/XG MX-11 and MX-13; TraXon automated gearbox"
+    },
+    "daf_xg_2022_specs": {
+      "publisher": "DAF Trucks",
+      "url": "https://press.daf.com/api/feature/specsheet/download?container=76fc1d3a-432b-4ada-8d33-b6b40f45a5a5&filename=TSNLNL003F0329RAAA202217.pdf#page=1",
+      "locator": "XG MX-11 and MX-13 engine variants, 6x2 low-deck chassis"
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "DAF Batch 052 covers all four canonical DAF truck families; all four profiles remain partial and pending review.",
+    "PACCAR MX-11/MX-13 and PX-4/PX-5/PX-7 are engine series; exact engine output, emission class and suffix are required for VIN/build resolution.",
+    "CF and LF model generations span several engine families; the same badge does not determine a single powertrain.",
+    "XF and XG are separate cab/model identities; do not infer the same chassis or axle configuration from cab style.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
