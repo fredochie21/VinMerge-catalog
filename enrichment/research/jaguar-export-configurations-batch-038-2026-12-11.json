@@ -1,0 +1,288 @@
+{
+  "batch_id": "JAGUAR-EXPORT-CONFIGURATIONS-BATCH-038-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "JAGUAR_E_PACE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAGUAR_F_PACE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAGUAR_F_TYPE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAGUAR_I_PACE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAGUAR_XE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAGUAR_XF",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JAGUAR_XJ",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "JAGUAR_X_TYPE",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "JAGUAR_I_PACE",
+      "generation": "EV400 / 2018 production",
+      "market": "Europe/Global",
+      "powertrain": {
+        "type": "BEV",
+        "battery_kwh": 90,
+        "motor_power_kw": 294,
+        "motor_configuration": "dual motor front/rear"
+      },
+      "drive": "AWD",
+      "transmission": "single-speed reduction gear",
+      "source_ids": [
+        "jaguar_ipace_production"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Jaguar production I-PACE EV400 uses 90 kWh lithium-ion battery and twin electric motors with 294 kW combined output, AWD. Concept data is not used as production fitment evidence."
+    },
+    {
+      "model_id": "JAGUAR_F_PACE",
+      "generation": "X761 / 1st generation",
+      "market": "Europe/Global launch",
+      "model_codes": [
+        "X761"
+      ],
+      "engine_options": [
+        {
+          "family": "2.0 Ingenium diesel",
+          "displacement_cc": null,
+          "fuel": "diesel",
+          "grade": "D180"
+        },
+        {
+          "family": "3.0 supercharged V6 petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_supercharged",
+          "grade": "S 380"
+        }
+      ],
+      "transmission": "8-speed automatic",
+      "drive_options": [
+        "RWD",
+        "AWD"
+      ],
+      "source_ids": [
+        "jaguar_fpace_2016_launch",
+        "jaguar_fpace_svr_2022"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Jaguar launch release confirms 2.0 Ingenium diesel 180 hp and 3.0 supercharged V6 petrol 380 hp; later F-Pace SVR uses 5.0 supercharged V8. Model-year and drivetrain variants remain separate."
+    },
+    {
+      "model_id": "JAGUAR_E_PACE",
+      "generation": "X540 / 1st generation",
+      "market": "China/Europe launch",
+      "model_codes": [
+        "X540"
+      ],
+      "engine_options": [
+        {
+          "family": "Ingenium 2.0 petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "Ingenium 2.0 diesel",
+          "displacement_cc": null,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "9-speed automatic",
+      "drive": "AWD on cited launch configuration",
+      "source_ids": [
+        "jaguar_epace_2018_launch",
+        "jaguar_epace_2019_grades"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Jaguar launch release confirms 2.0L four-cylinder Ingenium and standard AWD; 2019 Chequered Flag release lists 150/180PS diesel and 200/249PS petrol AWD automatic derivatives."
+    },
+    {
+      "model_id": "JAGUAR_XE",
+      "generation": "X760 / 1st generation",
+      "market": "China/Europe launch",
+      "model_codes": [
+        "X760"
+      ],
+      "engine_options": [
+        {
+          "family": "2.0L turbo petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "output_ps": [
+            200,
+            240
+          ]
+        },
+        {
+          "family": "3.0L supercharged V6 petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_supercharged",
+          "output_ps": [
+            340
+          ]
+        }
+      ],
+      "drive": "RWD in cited launch configuration",
+      "source_ids": [
+        "jaguar_xe_2015_launch"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Jaguar official launch release confirms 2.0L turbo petrol in 200/240 hp and 3.0L supercharged V6 340 hp; RWD. Exact engine codes and gearbox combinations remain unassigned."
+    },
+    {
+      "model_id": "JAGUAR_F_TYPE",
+      "generation": "X152 / 1st generation",
+      "market": "UK/Global launch",
+      "model_codes": [
+        "X152"
+      ],
+      "engine_options": [
+        {
+          "family": "3.0L supercharged V6 petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_supercharged",
+          "output_ps": [
+            340,
+            380
+          ]
+        },
+        {
+          "family": "5.0L supercharged V8 petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_supercharged",
+          "output_ps": [
+            495
+          ]
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "8-speed automatic"
+      ],
+      "drive_options": [
+        "RWD",
+        "AWD on selected SVR grades"
+      ],
+      "source_ids": [
+        "jaguar_ftype_2013_range",
+        "jaguar_ftype_2018_svr"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Jaguar official launch material lists 3.0L supercharged V6 at 340/380 PS and 5.0L supercharged V8 at 495 PS. RWD/AWD and manual/automatic availability are grade-specific."
+    },
+    {
+      "model_id": "JAGUAR_XF",
+      "generation": "X260 / 2nd generation",
+      "market": "Europe/Global",
+      "model_codes": [
+        "X260"
+      ],
+      "engine_options": [
+        {
+          "family": "Ingenium 2.0 diesel",
+          "displacement_cc": null,
+          "fuel": "diesel"
+        },
+        {
+          "family": "Ingenium 2.0 petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "3.0 V6 petrol/diesel",
+          "displacement_cc": null,
+          "fuel": "petrol_or_diesel"
+        }
+      ],
+      "source_ids": [
+        "jaguar_xf_range"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Jaguar global range materials identify Ingenium 2.0 and V6 engine families across XF grades. Exact engine codes, capacities and gearbox pairing require the destination/model-year technical sheet."
+    }
+  ],
+  "source_register": {
+    "jaguar_ipace_production": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/news/2018/03/jaguar-i-pace-production-ready-electric-performance-suv",
+      "locator": "Production I-PACE EV400 90 kWh battery, 294 kW twin motors, AWD"
+    },
+    "jaguar_fpace_2016_launch": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/en-us/news/2016/11/jaguar-f-pace-named-2016-womens-world-car-year",
+      "locator": "F-Pace 2.0 Ingenium diesel 180 hp and 3.0 supercharged petrol V6 380 hp"
+    },
+    "jaguar_fpace_svr_2022": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/en-gb/news/2022/06/sv-bespoke-edition-1988-jaguars-racing-success-inspires-limited-edition-f-pace-svr",
+      "locator": "F-Pace SVR 5.0L supercharged V8 550 PS"
+    },
+    "jaguar_epace_2018_launch": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/zh-cn/news/2018/06/haohuajiaopaosuvxinshili-jiebaoe-pacepinzhixiaxian",
+      "locator": "E-Pace 2.0L four-cylinder Ingenium, standard AWD"
+    },
+    "jaguar_epace_2019_grades": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/news/2019/05/jaguar-e-pace-chequered-flag-special-edition-joins-compact-suv-line",
+      "locator": "E-Pace 150/180PS diesel and 200/249PS petrol, AWD automatic"
+    },
+    "jaguar_xe_2015_launch": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/zh-cn/news/2015/03/game-changerjiebaoquanxinsimenjiaopaoxezhongbangshangshi",
+      "locator": "XE 2.0L turbo petrol 200/240 hp and 3.0L supercharged V6 340 hp; RWD"
+    },
+    "jaguar_ftype_2013_range": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/en-gb/news/2013/05/jaguar-xf-named-most-popular-large-executive-car-honestjohncouk-readers",
+      "locator": "F-Type 3.0L supercharged V6 340/380 PS and 5.0L supercharged V8 495 PS"
+    },
+    "jaguar_ftype_2018_svr": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/2018/invictus-games-racing-launches-gt4-spec-jaguar-f-type-svr",
+      "locator": "F-Type SVR 5.0L supercharged V8 and AWD production configuration"
+    },
+    "jaguar_xf_range": {
+      "publisher": "Jaguar Media",
+      "url": "https://media.jaguar.com/de-de/news/2022/07/jaguar-erhoeht-sein-garantieversprechen-von-3-auf-5-jahre",
+      "locator": "Jaguar XF model range and engine-family context; exact grade sheet required"
+    }
+  },
+  "not_yet_researched": [
+    "JAGUAR_XJ",
+    "JAGUAR_X_TYPE"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Jaguar Batch 038 includes six partially researched canonical models; two remain queued.",
+    "Jaguar Ingenium and AJ/V6/V8 engine families are kept separate by generation and production date; no engine codes are inferred from marketing labels.",
+    "I-PACE BEV configuration is represented with battery/motor/driven axle fields, not combustion-engine codes.",
+    "The X-Type and XJ remain queued for dedicated legacy engine/chassis evidence.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
