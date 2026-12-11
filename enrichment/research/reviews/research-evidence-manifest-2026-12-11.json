@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "checkpoint": "VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11",
   "status": "RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN",
-  "source_workflow_run_id": 48794180689,
-  "source_commit": "ad4c528f194a6bd652bc4d60b51f88107c9a9a94",
+  "source_workflow_run_id": 48794243883,
+  "source_commit": "440a3604c7cb6f5e56c484af7985c0582031f73f",
   "source_branch": "research/audit-continuation-2026-12-11",
   "artifacts": {
     "identifier_exception_register": {
@@ -25,6 +25,31 @@
       "stable_profile_keys": 41,
       "missing_stable_profile_keys": 270,
       "same_model_candidate_references": 1213
+    },
+    "jdm_semantic_triage_register": {
+      "path": "enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json",
+      "sha256": "68834f3bf7656696017209612edadfcb4737569049a03773fb47fac80c76929a",
+      "summary": {
+        "manufacturer_profile_records": 311,
+        "profiles_with_original_stable_profile_key": 41,
+        "profiles_without_original_stable_profile_key": 270,
+        "unkeyed_profiles_assigned_derived_sha256_references": 270,
+        "same_model_candidate_relationships_triaged": 1213,
+        "classification_counts": {
+          "ENGINE_AND_TRANSMISSION_OVERLAP": 3,
+          "ENGINE_OVERLAP_ONLY": 94,
+          "IMAGE_IDENTITY_REFERENCE_ONLY": 269,
+          "MODEL_ALIAS_REFERENCE_ONLY": 9,
+          "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 14,
+          "MODEL_CODE_OVERLAP_ONLY": 2,
+          "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 818,
+          "TRANSMISSION_TEXT_OVERLAP_ONLY": 4
+        },
+        "duplicate_approvals": 0,
+        "configuration_merges": 0,
+        "fitments_created": 0,
+        "production_eligible": false
+      }
     }
   },
   "safeguards": {
