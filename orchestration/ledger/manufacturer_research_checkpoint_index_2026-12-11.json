@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 35,
-    "manufacturers_with_partial_evidence": 35,
-    "manufacturers_remaining": 50,
-    "canonical_models_in_batches": 505,
-    "canonical_models_with_profiles": 170,
-    "profile_records": 185,
-    "canonical_models_in_batches_not_yet_profiled": 335,
-    "canonical_models_not_in_any_batch": 320,
+    "manufacturer_batches": 36,
+    "manufacturers_with_partial_evidence": 36,
+    "manufacturers_remaining": 49,
+    "canonical_models_in_batches": 513,
+    "canonical_models_with_profiles": 176,
+    "profile_records": 191,
+    "canonical_models_in_batches_not_yet_profiled": 337,
+    "canonical_models_not_in_any_batch": 312,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 300
+    "remaining_models_not_reserved": 292
   },
   "existing_agent_reservations": [
     {
@@ -369,6 +369,15 @@
       "canonical_models_not_yet_profiled": 4,
       "path": "enrichment/research/changan-export-configurations-batch-037-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "JAGUAR",
+      "canonical_models_in_batch": 8,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 2,
+      "path": "enrichment/research/jaguar-export-configurations-batch-038-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -683,20 +692,6 @@
       "canonical_model_ids": [
         "JAECOO_J7",
         "JAECOO_J8"
-      ]
-    },
-    {
-      "make": "JAGUAR",
-      "model_count": 8,
-      "canonical_model_ids": [
-        "JAGUAR_E_PACE",
-        "JAGUAR_F_PACE",
-        "JAGUAR_F_TYPE",
-        "JAGUAR_I_PACE",
-        "JAGUAR_XE",
-        "JAGUAR_XF",
-        "JAGUAR_XJ",
-        "JAGUAR_X_TYPE"
       ]
     },
     {
@@ -1031,6 +1026,7 @@
     "MG, BYD, Chery and Geely are included in batches 030–033; remaining manufacturers and model IDs are recalculated from the authoritative gap ledger.",
     "GWM and HAVAL are separate manufacturer namespaces and are included in batches 035–036; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
     "JAC Batch 034 is included; the batch list and remaining manufacturer set are reconciled with the authoritative gap ledger.",
-    "Changan Batch 037 is included; the remaining manufacturer list is recalculated from the authoritative gap ledger."
+    "Changan Batch 037 is included; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
+    "Jaguar Batch 038 is included; remaining manufacturer IDs are recalculated from the authoritative gap ledger."
   ]
 }
