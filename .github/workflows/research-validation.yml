@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: vinmerge-research-validation-${{ github.ref }}
@@ -38,6 +38,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Regression-test escaped transmission audit regexes
+        run: python -m unittest discover -s tests -p 'test_identifier_audit_regex_regression.py' -v
 
       - name: Validate JSON parsing for research ledger and all batch files
         shell: python
@@ -215,3 +218,31 @@ jobs:
           name: vinmerge-lfs-master-baseline-${{ github.run_id }}
           path: catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
           retention-days: 1
+
+      - name: Persist exact research registers in version control
+        if: success()
+        run: |
+          mkdir -p enrichment/research/audits enrichment/research/reviews
+          cp /tmp/identifier-audit-exception-register-2026-12-11.json enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json
+          cp /tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          audit_path = Path('enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json')
+          queue_path = Path('enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json')
+          audit = json.loads(audit_path.read_text(encoding='utf-8'))
+          queue = json.loads(queue_path.read_text(encoding='utf-8'))
+          digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          records = queue['records']
+          manifest = {'schema_version':'1.0.0','checkpoint':'VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11','status':'RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN','source_workflow_run_id':int(os.environ['GITHUB_RUN_ID']),'source_commit':os.environ['GITHUB_SHA'],'source_branch':'research/audit-continuation-2026-12-11','artifacts':{'identifier_exception_register':{'path':str(audit_path),'sha256':digest(audit_path),'counts':audit['observed_counts'],'status':audit['status']},'jdm_manufacturer_claim_review_queue':{'path':str(queue_path),'sha256':digest(queue_path),'manufacturer_profile_records':len(records),'stable_profile_keys':sum(bool(x.get('stable_source_profile_key_present')) for x in records),'missing_stable_profile_keys':sum(not x.get('stable_source_profile_key_present') for x in records),'same_model_candidate_references':sum(x.get('candidate_jdm_profile_ref_count',0) for x in records)}},'safeguards':{'original_825_model_master_modified':False,'production_identifier_gate_weakened':False,'identifier_values_normalized':False,'fitment_created':False,'configuration_records_merged':False,'source_provenance_rewritten':False,'customer_facing_promotion':False},'limitations':['The identifier register is exhaustive for the accepted snapshot but case-level source citations remain absent; source_ref fields are null or empty.','The JDM queue records candidate relationships and source-linked claims; it does not approve duplicates, compatibility, fitment or automatic configuration merges.','All 20 Gemini-reserved model IDs remain reserved.']}
+          Path('enrichment/research/reviews/research-evidence-manifest-2026-12-11.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json enrichment/research/reviews/research-evidence-manifest-2026-12-11.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'research: persist identifier and JDM review registers'
+            git push origin HEAD:refs/heads/research/audit-continuation-2026-12-11
+          else
+            echo 'Research registers already match committed artifacts.'
+          fi
