@@ -109,6 +109,89 @@
         "L3-VE battery type/capacity"
       ],
       "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_biante_engine_oil_service_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/70201.html",
+      "scope": "Biante Japan owner manual",
+      "claims": [
+        "15,000 km/1 year standard engine oil interval",
+        "7,500 km/6 months severe interval",
+        "published oil grades and 3.9/4.3 L reference capacities"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_biante_atf_service_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/70212.html",
+      "scope": "Biante Japan owner manual",
+      "claims": [
+        "2WD ATF M-V, 8.14 L",
+        "4WD ATF M-III, 8.0 L"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_biante_coolant_service_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/70210.html",
+      "scope": "Biante Japan owner manual",
+      "claims": [
+        "coolant replacement interval",
+        "engine and rear-heater-specific coolant capacities"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_biante_fuel_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/70214.html",
+      "scope": "Biante Japan owner manual",
+      "claims": [
+        "engine-specific fuel type",
+        "2WD/4WD fuel tank capacities"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_biante_tyre_wheel_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/70401.html",
+      "scope": "Biante Japan owner manual",
+      "claims": [
+        "205/60R16 92H with 16x6.5J, offset 50 mm, PCD 114.3 mm",
+        "215/50R17 91V with 17x7J"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_biante_tyre_pressure_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/70402.html",
+      "scope": "Biante Japan owner manual",
+      "claims": [
+        "220 kPa front and rear for both listed tyre sizes"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_biante_tyre_rotation_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/60203.html",
+      "scope": "Biante Japan owner manual",
+      "claims": [
+        "tyre rotation approximately every 5,000 km"
+      ],
+      "confidence": "HIGH"
     }
   ],
   "technical_profiles": [
@@ -350,8 +433,126 @@
         "Exact chassis-to-engine pairing is not inferred.",
         "LF-VDS requires both main and auxiliary battery roles to be preserved.",
         "Confirm exact chassis/engine and original battery configuration before replacement; no universal battery substitution inferred.",
-        "No Kenya/East Africa battery cross-reference or parts fitment approved."
-      ]
+        "No Kenya/East Africa battery cross-reference or parts fitment approved.",
+        "Biante oil grades and reference capacities are model-manual data; exact engine/grade applicability requires the vehicle-specific manual and label.",
+        "No offset/PCD inferred for the 17-inch wheel package.",
+        "No Kenya/East Africa fitment or aftermarket battery interchange approved."
+      ],
+      "maintenance": {
+        "engine_oil_interval": {
+          "standard": "15,000 km or 12 months, whichever first",
+          "severe": "7,500 km or 6 months, whichever first"
+        },
+        "coolant_interval": [
+          {
+            "coolant": "Mazda Long Life Coolant",
+            "interval": "2 years; first replacement at 3 years"
+          },
+          {
+            "coolant": "Mazda Long Life Coolant Golden",
+            "interval": "100,000 km or 4 years; first replacement at 180,000 km or 9 years"
+          }
+        ],
+        "tyre_rotation_interval_km": 5000
+      },
+      "fluids": {
+        "engine_oil": {
+          "grades": [
+            "API SM/ILSAC GF-4 SAE 0W-20",
+            "API SM/ILSAC GF-4 SAE 5W-20",
+            "API SM/ILSAC GF-4 SAE 5W-30",
+            "API SM/ILSAC GF-4 SAE 10W-30",
+            "API SL/ILSAC GF-3 SAE 5W-30",
+            "API SL/ILSAC GF-3 SAE 10W-30"
+          ],
+          "capacity_oil_only_l": 3.9,
+          "capacity_with_filter_l": 4.3,
+          "applicability_note": "Owner manual provides model-level data; exact engine/grade applicability must be confirmed against the vehicle's manual and label."
+        },
+        "automatic_transmission_fluid": [
+          {
+            "drive": "2WD",
+            "specification": "Mazda Genuine ATF M-V",
+            "capacity_l": 8.14
+          },
+          {
+            "drive": "4WD",
+            "specification": "Mazda Genuine ATF M-III",
+            "capacity_l": 8
+          }
+        ],
+        "coolant": [
+          {
+            "engine_codes": [
+              "LF-VD",
+              "LF-VDS"
+            ],
+            "rear_heater": false,
+            "capacity_l": 7.5
+          },
+          {
+            "engine_codes": [
+              "LF-VD",
+              "LF-VDS"
+            ],
+            "rear_heater": true,
+            "capacity_l": 8.3
+          },
+          {
+            "engine_codes": [
+              "L3-VE"
+            ],
+            "rear_heater": false,
+            "capacity_l": 7.7
+          },
+          {
+            "engine_codes": [
+              "L3-VE"
+            ],
+            "rear_heater": true,
+            "capacity_l": 8.4
+          }
+        ],
+        "fuel": {
+          "engine_codes": [
+            "LF-VD",
+            "LF-VDS"
+          ],
+          "type": "unleaded regular gasoline",
+          "other_engine_code": "L3-VE",
+          "other_type": "unleaded premium gasoline",
+          "tank_capacity_l": [
+            {
+              "drive": "2WD",
+              "capacity_l": 60
+            },
+            {
+              "drive": "4WD",
+              "capacity_l": 55
+            }
+          ]
+        }
+      },
+      "tyres_wheels": {
+        "packages": [
+          {
+            "tyre": "205/60R16 92H",
+            "wheel": "16 x 6.5J",
+            "offset_mm": 50,
+            "pcd_mm": 114.3,
+            "pressure_front_kpa": 220,
+            "pressure_rear_kpa": 220
+          },
+          {
+            "tyre": "215/50R17 91V",
+            "wheel": "17 x 7J",
+            "pressure_front_kpa": 220,
+            "pressure_rear_kpa": 220
+          }
+        ],
+        "tyre_rotation_interval_km": 5000,
+        "fitment_note": "JP Biante owner-manual data only. Confirm the vehicle's door-jamb placard, grade and exact chassis before use. Offset/PCD for the 17-inch wheel is not supplied in the cited table and is intentionally left unset."
+      }
     }
   ],
   "review_status": "SOURCE_DOCUMENTED_PENDING_MARKET_REVIEW",
