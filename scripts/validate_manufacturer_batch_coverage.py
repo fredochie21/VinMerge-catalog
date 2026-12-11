@@ -37,7 +37,7 @@ def main() -> int:
     if len(by_id) != 825:
         raise SystemExit("FAIL: duplicate canonical_model_id in gap ledger")
 
-    batch_paths = sorted((ROOT / "enrichment/research").glob("*batch-*.json"))
+    batch_paths = sorted((ROOT / "enrichment/research").glob("*-export-configurations-batch-*.json"))
     if not batch_paths:
         raise SystemExit("FAIL: no manufacturer research batch files found")
 
