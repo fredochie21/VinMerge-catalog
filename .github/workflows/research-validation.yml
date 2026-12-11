@@ -148,6 +148,13 @@ jobs:
       - name: Reconcile JDM profile references against source payloads
         run: python scripts/reconcile_jdm_evidence_references.py
 
+      - name: Upload hash-addressed manufacturer-to-JDM claim review queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-jdm-manufacturer-claim-review-${{ github.run_id }}
+          path: /tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json
+          retention-days: 1
+
       - name: Diagnose baseline LFS identifier audit (accepted corrected snapshot not recovered)
         continue-on-error: true
         run: |
