@@ -26,7 +26,13 @@
     "Populate only from the accepted revised checkpoint, with exact canonical IDs, field paths, values, reasons and source references.",
     "Do not copy the superseded 95 WMI-length occurrence report or earlier transmission classification into this register.",
     "The validator is read-only and fails closed when exact case rows are missing.",
-    "The descriptive_transmission_values array must contain the exact exhaustive set of descriptive transmission labels used to reproduce the 246 assignments."
+    "The descriptive_transmission_values array must contain the exact exhaustive set of descriptive transmission labels used to reproduce the 246 assignments.",
+    "Run the validator only against the corrected 825-model identifier snapshot accepted at the revised audit checkpoint; do not use the superseded Phase 1 snapshot as the authoritative WMI source.",
+    "The 78 duplicate-group baseline is scoped to chassis_frame_codes; cross-namespace repeated strings are not counted as duplicate groups unless the accepted checkpoint explicitly expands duplicate_identifier_namespaces."
   ],
-  "descriptive_transmission_values": []
+  "descriptive_transmission_values": [],
+  "duplicate_identifier_namespaces": [
+    "chassis_frame_codes"
+  ],
+  "source_snapshot_path": null
 }
