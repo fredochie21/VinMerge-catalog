@@ -1,0 +1,349 @@
+{
+  "batch_id": "MERCEDES-BENZ-EXPORT-CONFIGURATIONS-BATCH-016-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "MERCEDES_BENZ_ACTROS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_ATEGO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_A_CLASS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_B_CLASS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_CLA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_CLS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_E_CLASS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLB",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLC",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLK",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_G_CLASS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_SPRINTER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_S_CLASS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_VITO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_V_CLASS",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "MERCEDES_BENZ_C_CLASS",
+      "series": "W205",
+      "market": "European diesel recall/technical data scope",
+      "model_codes": [
+        "W205",
+        "S205",
+        "C205",
+        "A205"
+      ],
+      "engine_options": [
+        {
+          "code": "OM 626",
+          "displacement_cc": 1598,
+          "fuel": "diesel",
+          "production_period": "08/2014–05/2018"
+        },
+        {
+          "code": "OM 651",
+          "displacement_cc": 2143,
+          "fuel": "diesel",
+          "production_period": "2014–2018"
+        },
+        {
+          "code": "OM 654",
+          "displacement_cc": 1950,
+          "fuel": "diesel",
+          "production_period": "later W205 update; destination-specific"
+        }
+      ],
+      "source_ids": [
+        "mb_diesel_recall_list",
+        "mb_cclass_om654"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY_BY_SERIES",
+      "notes": "Mercedes-Benz recall list explicitly maps OM626 1,598 cc and OM651 2,143 cc to C-Class diesel variants with production windows; OM654 is the later-generation diesel family. Do not infer all W205 vehicles use one engine."
+    },
+    {
+      "model_id": "MERCEDES_BENZ_GLC",
+      "series": "X253",
+      "market": "European launch and later facelift",
+      "model_codes": [
+        "X253",
+        "C253"
+      ],
+      "engine_options": [
+        {
+          "code": "M 274",
+          "displacement_cc": 1991,
+          "fuel": "petrol",
+          "production_period": "pre-facelift"
+        },
+        {
+          "code": "M 264",
+          "displacement_cc": 1991,
+          "fuel": "petrol",
+          "production_period": "facelift"
+        },
+        {
+          "code": "OM 651",
+          "displacement_cc": 2143,
+          "fuel": "diesel",
+          "production_period": "pre-facelift"
+        },
+        {
+          "code": "OM 654",
+          "displacement_cc": 1950,
+          "fuel": "diesel",
+          "production_period": "facelift"
+        }
+      ],
+      "source_ids": [
+        "mb_glc_x253_launch",
+        "mb_diesel_recall_list"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION_FAMILY",
+      "notes": "Mercedes-Benz launch material states M264 replaced M274 and OM654 replaced OM651. Recall list documents OM651 2,143 cc in GLC 220d/250d variants. Market and build-date split is essential."
+    },
+    {
+      "model_id": "MERCEDES_BENZ_E_CLASS",
+      "series": "W213/S213",
+      "market": "European launch",
+      "model_codes": [
+        "W213",
+        "S213",
+        "C238",
+        "A238"
+      ],
+      "engine_options": [
+        {
+          "code": "OM 654",
+          "displacement_cc": 1950,
+          "fuel": "diesel"
+        },
+        {
+          "code": "OM 656",
+          "displacement_cc": 2925,
+          "fuel": "diesel"
+        },
+        {
+          "code": "M 256",
+          "displacement_cc": 2999,
+          "fuel": "petrol"
+        }
+      ],
+      "transmission": "9G-TRONIC on cited 4-cylinder/6-cylinder launch configurations",
+      "source_ids": [
+        "mb_eclass_w213_launch"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY",
+      "notes": "Mercedes-Benz launch release identifies OM654 four-cylinder diesel, OM656 six-cylinder diesel and M256 inline-six petrol. Exact grade-to-series mapping, output and drivetrain must be drawn from individual technical data."
+    },
+    {
+      "model_id": "MERCEDES_BENZ_GLE",
+      "series": "W166 and W167",
+      "market": "European diesel recall and 2024 official operating-fluid matrix",
+      "model_codes": [
+        "W166",
+        "C292",
+        "W167",
+        "C167"
+      ],
+      "engine_options": [
+        {
+          "code": "OM 642",
+          "displacement_cc": 2987,
+          "fuel": "diesel",
+          "series": "W166/W167 selected grades"
+        },
+        {
+          "code": "OM 651",
+          "displacement_cc": 2143,
+          "fuel": "diesel",
+          "series": "W166 selected grades"
+        },
+        {
+          "code": "OM 654",
+          "displacement_cc": 1950,
+          "fuel": "diesel",
+          "series": "W167 selected grades"
+        },
+        {
+          "code": "OM 656",
+          "displacement_cc": 2925,
+          "fuel": "diesel",
+          "series": "W167 selected grades"
+        }
+      ],
+      "source_ids": [
+        "mb_diesel_recall_list",
+        "mb_operating_fluids_2024"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY_BY_SERIES",
+      "notes": "The recall list and Mercedes operating-fluids matrix provide engine code/capacity/series/production-start distinctions. Exact grade and model variant must be selected by Baumuster, not commercial name alone."
+    },
+    {
+      "model_id": "MERCEDES_BENZ_SPRINTER",
+      "series": "W906/W907",
+      "market": "European commercial vehicle",
+      "model_codes": [
+        "W906",
+        "W907"
+      ],
+      "engine_options": [
+        {
+          "code": "OM 651",
+          "displacement_cc": 2143,
+          "fuel": "diesel",
+          "production_period": "2015–2018 in cited recall scope"
+        },
+        {
+          "code": "OM 642",
+          "displacement_cc": 2987,
+          "fuel": "diesel",
+          "production_period": "selected variants; not generalized"
+        }
+      ],
+      "source_ids": [
+        "mb_diesel_recall_list"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY_ONLY",
+      "notes": "Official recall data lists Sprinter 2,143 cc OM651 diesel from July 2015 through August 2018. It does not fully resolve W906/W907 chassis and output combinations; retain only the cited production window."
+    },
+    {
+      "model_id": "MERCEDES_BENZ_VITO",
+      "series": "W447",
+      "market": "European export",
+      "model_codes": [
+        "W447"
+      ],
+      "engine_options": [
+        {
+          "code": "OM 651",
+          "displacement_cc": 2143,
+          "fuel": "diesel",
+          "production_period": "2014–2018 cited recall scope"
+        },
+        {
+          "code": "OM 622",
+          "displacement_cc": 1598,
+          "fuel": "diesel",
+          "production_period": "2015–2018 cited recall scope"
+        }
+      ],
+      "source_ids": [
+        "mb_diesel_recall_list"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY_BY_SERIES",
+      "notes": "Mercedes-Benz official recall list separates OM651 2,143 cc and OM622 1,598 cc Vito variants and gives production windows. Exact commercial designation and power output remain grade-specific."
+    }
+  ],
+  "source_register": {
+    "mb_diesel_recall_list": {
+      "publisher": "Mercedes-Benz Group",
+      "url": "https://group.mercedes-benz.com/dokumente/innovation/sonstiges/kopie-von-copy-of-uebersicht-modelle-diesel-rueckruf-published-by-daimler-final-mw-edit-ah-002.pdf#page=1",
+      "locator": "Official diesel recall model table: engine code, capacity, commercial model, production period; OM626/OM651/OM642/OM622"
+    },
+    "mb_glc_x253_launch": {
+      "publisher": "Mercedes-Benz Media",
+      "url": "https://media.mercedes-benz.com/article/87ef5e26-73c0-4461-a9ed-ba1b04bbf7dd",
+      "locator": "GLC 2019 engine range; M264 replaces M274, OM654 replaces OM651; GLC 200/300/200d/220d/300d 4MATIC"
+    },
+    "mb_cclass_om654": {
+      "publisher": "Mercedes-Benz Media",
+      "url": "https://media.mercedes-benz.com/en/article/a76ba5b6-7cbf-4cf5-8fc6-f610aceaecd1",
+      "locator": "C-Class 220d OM654 engine family and output"
+    },
+    "mb_eclass_w213_launch": {
+      "publisher": "Mercedes-Benz Media",
+      "url": "https://media.mercedes-benz.com/en/article/cbd23719-1e0e-4814-b763-3222fa5d7168",
+      "locator": "W213 engine lineup: M256 inline-six petrol, OM656 six-cylinder diesel, OM654 four-cylinder diesel; 9G-TRONIC"
+    },
+    "mb_operating_fluids_2024": {
+      "publisher": "Mercedes-Benz Operating Fluids portal",
+      "url": "https://operatingfluids.mercedes-benz.com/api/v1/categories/Kraftstoff/sheets/138.53?lang=de#page=2",
+      "locator": "GLE/GLS 167 Baumuster, commercial designation, engine series and market introduction date"
+    }
+  },
+  "not_yet_researched": [
+    "MERCEDES_BENZ_ACTROS",
+    "MERCEDES_BENZ_ATEGO",
+    "MERCEDES_BENZ_A_CLASS",
+    "MERCEDES_BENZ_B_CLASS",
+    "MERCEDES_BENZ_CLA",
+    "MERCEDES_BENZ_CLS",
+    "MERCEDES_BENZ_GLA",
+    "MERCEDES_BENZ_GLB",
+    "MERCEDES_BENZ_GLK",
+    "MERCEDES_BENZ_GLS",
+    "MERCEDES_BENZ_G_CLASS",
+    "MERCEDES_BENZ_S_CLASS",
+    "MERCEDES_BENZ_V_CLASS"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Mercedes-Benz Batch 016 contains six partially researched canonical model families; thirteen remain queued.",
+    "Mercedes-Benz Baumuster (e.g. 205, 213, 253, 167) and chassis series labels are not substitutes for full VIN, engine serial or transmission code.",
+    "The official recall and operating-fluid documents are market- and production-window-specific; do not treat a commercial badge as an exact engine assignment.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
