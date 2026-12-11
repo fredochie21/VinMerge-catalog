@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 33,
-    "manufacturers_with_partial_evidence": 33,
-    "manufacturers_remaining": 52,
-    "canonical_models_in_batches": 492,
-    "canonical_models_with_profiles": 163,
-    "profile_records": 178,
-    "canonical_models_in_batches_not_yet_profiled": 329,
-    "canonical_models_not_in_any_batch": 333,
+    "manufacturer_batches": 34,
+    "manufacturers_with_partial_evidence": 34,
+    "manufacturers_remaining": 51,
+    "canonical_models_in_batches": 497,
+    "canonical_models_with_profiles": 166,
+    "profile_records": 181,
+    "canonical_models_in_batches_not_yet_profiled": 331,
+    "canonical_models_not_in_any_batch": 328,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 313
+    "remaining_models_not_reserved": 308
   },
   "existing_agent_reservations": [
     {
@@ -351,6 +351,15 @@
       "canonical_models_not_yet_profiled": 0,
       "path": "enrichment/research/haval-export-configurations-batch-036-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "JAC",
+      "canonical_models_in_batch": 5,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 2,
+      "path": "enrichment/research/jac-export-configurations-batch-034-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -671,17 +680,6 @@
         "IVECO_STRALIS",
         "IVECO_S_WAY",
         "IVECO_TRAKKER"
-      ]
-    },
-    {
-      "make": "JAC",
-      "model_count": 5,
-      "canonical_model_ids": [
-        "JAC_N_SERIES",
-        "JAC_SUNRAY",
-        "JAC_T6",
-        "JAC_T8",
-        "JAC_X200"
       ]
     },
     {
@@ -1036,6 +1034,7 @@
     "Manufacturer evidence profiles are partial research records and do not change the authoritative gap-ledger status until reviewed and integrated.",
     "Volvo_Cars and VOLVO, and Mitsubishi_Fuso and FUSO, remain separate namespaces pending the accepted namespace audit.",
     "MG, BYD, Chery and Geely are included in batches 030–033; remaining manufacturers and model IDs are recalculated from the authoritative gap ledger.",
-    "GWM and HAVAL are separate manufacturer namespaces and are included in batches 035–036; the remaining manufacturer list is recalculated from the authoritative gap ledger."
+    "GWM and HAVAL are separate manufacturer namespaces and are included in batches 035–036; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
+    "JAC Batch 034 is included; the batch list and remaining manufacturer set are reconciled with the authoritative gap ledger."
   ]
 }
