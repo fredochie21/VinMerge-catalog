@@ -1,0 +1,276 @@
+{
+  "batch_id": "BMW-EXPORT-CONFIGURATIONS-BATCH-015-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "BMW_1_SERIES",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "BMW_2_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_3_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_4_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_5_SERIES",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "BMW_6_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_7_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_8_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_I3",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_I4",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_IX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_IX3",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_X1",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_X2",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_X3",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_X4",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_X5",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "BMW_X6",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_X7",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BMW_Z4",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "BMW_1_SERIES",
+      "generation": "F20/F21 LCI",
+      "market": "United Kingdom / European type-approval specification",
+      "model_codes": [
+        "F20",
+        "F21"
+      ],
+      "variants": [
+        {
+          "grade": "118i",
+          "engine": "B38B15M0",
+          "displacement_cc": 1499,
+          "transmissions": [
+            "6MT",
+            "8AT"
+          ],
+          "drive": "RWD"
+        },
+        {
+          "grade": "120i",
+          "engine": "B48B20M0",
+          "displacement_cc": 1998,
+          "transmissions": [
+            "6MT",
+            "8AT"
+          ],
+          "drive": "RWD"
+        },
+        {
+          "grade": "125i",
+          "engine": "B48B20M0",
+          "displacement_cc": 1998,
+          "transmission": "8AT",
+          "drive": "RWD"
+        },
+        {
+          "grade": "116d",
+          "engine": "B37D15U0",
+          "displacement_cc": 1496,
+          "transmissions": [
+            "6MT",
+            "8AT"
+          ],
+          "drive": "RWD"
+        },
+        {
+          "grade": "118d/120d",
+          "engine": "B47D20U0",
+          "displacement_cc": 1995,
+          "transmissions": [
+            "6MT",
+            "8AT"
+          ],
+          "drive": "RWD"
+        },
+        {
+          "grade": "M140i",
+          "engine": "B58B30M0",
+          "displacement_cc": 2998,
+          "transmissions": [
+            "6MT",
+            "8AT"
+          ],
+          "drive": "RWD"
+        }
+      ],
+      "source_ids": [
+        "bmw_1series_f20_2017_technical_data"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "BMW official technical data effective production week 44/2017 distinguishes F20/F21 engine variants and 6MT/8AT. Model code alone does not identify grade/engine; retain grade and production date."
+    },
+    {
+      "model_id": "BMW_1_SERIES",
+      "generation": "F40 / 3rd generation",
+      "market": "European launch specification",
+      "model_codes": [
+        "F40"
+      ],
+      "variants": [
+        {
+          "grade": "118i",
+          "engine": "B38",
+          "displacement_cc": null
+        },
+        {
+          "grade": "120d",
+          "engine": "B47",
+          "displacement_cc": null
+        },
+        {
+          "grade": "M135i xDrive",
+          "engine": "B48",
+          "displacement_cc": null
+        }
+      ],
+      "drive_options": [
+        "FWD",
+        "xDrive AWD"
+      ],
+      "source_ids": [
+        "bmw_1series_f40_2019_release"
+      ],
+      "status": "PARTIAL_DOCUMENTED_CONFIGURATION",
+      "notes": "BMW official release confirms F40 front-wheel-drive architecture and xDrive performance variant; exact engine suffixes/displacements must be extracted from the official technical-data attachment before assigning."
+    },
+    {
+      "model_id": "BMW_5_SERIES",
+      "generation": "G30 / 7th generation",
+      "market": "European 2018 technical specification",
+      "model_codes": [
+        "G30",
+        "G31"
+      ],
+      "source_ids": [
+        "bmw_5series_g30_2018_specs"
+      ],
+      "status": "IDENTITY_AND_TECHNICAL_SOURCE_LOCATED",
+      "notes": "BMW official technical-data release confirms G30/G31 and 2018 specification attachment; engine/grade rows remain to be extracted in a separate evidence pass."
+    },
+    {
+      "model_id": "BMW_X5",
+      "generation": "G05 / 4th generation",
+      "market": "European 2018 technical specification",
+      "model_codes": [
+        "G05"
+      ],
+      "source_ids": [
+        "bmw_x5_g05_2018_specs"
+      ],
+      "status": "IDENTITY_AND_TECHNICAL_SOURCE_LOCATED",
+      "notes": "BMW official release confirms G05 and technical data attachment. Do not infer B57/B58/N63 grade mapping from model family alone; extract from the attached production-date specification."
+    }
+  ],
+  "source_register": {
+    "bmw_1series_f20_2017_technical_data": {
+      "publisher": "BMW Group PressClub UK",
+      "url": "https://www.press.bmwgroup.com/united-kingdom/article/attachment/T0274992EN_GB/395392#page=10",
+      "locator": "F20/F21 LCI effective production week 44/2017; engine type codes B38B15M0, B48B20M0, B58B30M0, B37D15U0, B47D20U0; 6MT/8AT"
+    },
+    "bmw_1series_f40_2019_release": {
+      "publisher": "BMW Group PressClub Global",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0297558EN/specifications-of-the-all-new-bmw-1-series-valid-from-05/2019?language=en",
+      "locator": "F40 launch technical data and front-wheel-drive architecture; 2019 European market"
+    },
+    "bmw_5series_g30_2018_specs": {
+      "publisher": "BMW Group PressClub Global",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0286565EN/specifications-of-the-bmw-5-series-sedan-valid-from-09/2018?language=en",
+      "locator": "G30 technical-data attachment effective September 2018"
+    },
+    "bmw_x5_g05_2018_specs": {
+      "publisher": "BMW Group PressClub Belux",
+      "url": "https://www.press.bmwgroup.com/belux/article/detail/T0286577EN/specifications-of-the-bmw-x5-valid-from-09-2018?forceSitePreference=DESKTOP",
+      "locator": "G05 technical-data attachment effective September 2018"
+    }
+  },
+  "not_yet_researched": [
+    "BMW_2_SERIES",
+    "BMW_3_SERIES",
+    "BMW_4_SERIES",
+    "BMW_6_SERIES",
+    "BMW_7_SERIES",
+    "BMW_8_SERIES",
+    "BMW_I3",
+    "BMW_I4",
+    "BMW_IX",
+    "BMW_IX3",
+    "BMW_X1",
+    "BMW_X2",
+    "BMW_X3",
+    "BMW_X4",
+    "BMW_X6",
+    "BMW_X7",
+    "BMW_Z4"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "BMW Batch 015 is deliberately conservative: only the F20/F21 1 Series is populated with detailed engine-code variants in this checkpoint.",
+    "BMW technical specifications are production-date and market-specific; engine type codes, transmission and drive must be resolved from the exact production-week document.",
+    "G30 and G05 sources are located but detailed engine rows are not yet extracted; these remain identity/source-located, not verified configurations.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
