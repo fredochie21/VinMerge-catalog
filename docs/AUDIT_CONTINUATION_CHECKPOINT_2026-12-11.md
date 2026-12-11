@@ -27,9 +27,9 @@ The manufacturer evidence batches below do not silently change these authoritati
 50 manufacturer batches are present under `enrichment/research/`, batches 003–052.
 
 - 617 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 50 manufacturers.
-- 261 canonical models have one or more configuration evidence profiles.
-- 278 profile records have been collected.
-- 356 canonical models within those 50 manufacturers remain explicitly unprofiled and queued.
+- 266 canonical models have one or more configuration evidence profiles.
+- 283 profile records have been collected.
+- 351 canonical models within those 50 manufacturers remain explicitly unprofiled and queued.
 - 35 manufacturers / 208 canonical models remain outside these batches.
 - 20 model IDs are reserved by the existing Gemini task; 188 of the remaining models are not reserved by that task.
 
@@ -50,6 +50,10 @@ The Toyota heritage table's contradictory/misaligned representative engine cell 
 ### Nissan Batch 004 continuation
 
 Eight additional evidence records have been added for six canonical models: AD (Y11 and Y12), Caravan (E25 and E26), Kicks e-POWER, March/Micra K12, Navara D23 and Vanette S20. Nissan now has 15 profiled canonical models / 20 profile records; 14 models remain explicitly queued. The records retain market-specific scope, separate e-POWER's series-hybrid generator/traction architecture, and identify the Mazda OEM provenance of the S20 Vanette. No fitment is created.
+
+### Subaru Batch 005 continuation
+
+Five additional evidence profiles have been added for Exiga, Justy, Legacy, Outback and Tribeca. Subaru now has 12 profiled canonical models / 12 profile records; only Sambar remains unprofiled. Profiles remain market/model-year scoped and pending review. No parts fitment is created.
 
 ### Subsequent evidence batches
 
@@ -134,7 +138,7 @@ The audit validator is designed to check:
 ## Next execution order
 
 1. Continue the remaining 23 unprofiled Toyota models, preserving the Batch 003 source evidence and corrected LN147 profile.
-2. Continue the 356 unprofiled models across existing batches, prioritizing the remaining Toyota/Nissan/Subaru/Honda/Mazda/Mitsubishi/Suzuki/Isuzu/Daihatsu/Hyundai/Kia records, then the remaining manufacturers in index order.
+2. Continue the 351 unprofiled models across existing batches, prioritizing the remaining Toyota/Nissan/Subaru/Honda/Mazda/Mitsubishi/Suzuki/Isuzu/Daihatsu/Hyundai/Kia records, then the remaining manufacturers in index order.
 3. Separately work the 188 unreserved models outside batches; keep the 20 Gemini-reserved IDs untouched and respect Volvo/Fuso namespace holds.
 4. Populate the revised audit case register only from the accepted checkpoint's exact case rows and corrected snapshot.
 5. Run the manufacturer coverage validator and audit validator; only then prepare independent review/integration handover.
