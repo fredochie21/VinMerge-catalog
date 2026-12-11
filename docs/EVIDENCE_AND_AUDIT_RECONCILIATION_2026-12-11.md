@@ -6,7 +6,7 @@ Status: research-only; no production promotion or integration merge.
 ## Authoritative manufacturer checkpoint
 The index at `orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json` remains the accepted baseline:
 - 825 canonical models; 51 indexed manufacturer batches, after reconciling IVECO batch 053.
-- 285 canonical models with profiles; 307 profile records.
+- 285 canonical models with profiles; 311 profile records.
 - 337 unprofiled models inside indexed batches.
 - 203 models outside indexed batches; 20 reserved for Gemini; 183 outside-batch models unreserved.
 - Gemini task `task-gemini-20261210T063739Z-ffe45f` remains queued, with no claim, completion, evidence branch/commit or output artifact. Reservation must not be reassigned.
@@ -60,12 +60,12 @@ All values remain `EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW`; JP service data is
 
 ## Branch divergence
 At the latest compare:
-- research branch vs main: 177 commits ahead, 36 behind; merge base `63c7f49c26a0af00dc78821bae289293c2e4078c`.
-- research branch vs JDM evidence-pilot: 178 ahead, 172 behind; merge base `d001ed91b2f6eb7acc5916c53486adf6a35f2340`.
+- research branch vs main: 195 commits ahead, 36 behind; merge base `63c7f49c26a0af00dc78821bae289293c2e4078c`.
+- research branch vs JDM evidence-pilot: 201 ahead, 172 behind; merge base `d001ed91b2f6eb7acc5916c53486adf6a35f2340`.
 No merge, rebase, force-push, main-branch change or production change was performed. Divergence requires a file-level, provenance-aware integration review; do not merge either branch wholesale.
 
 ## Validation execution status
-A dedicated GitHub Actions workflow `.github/workflows/research-validation.yml` now checks out the branch with Git LFS enabled and runs both repository-wide validators. Run `48781445668` completed the expanded branch checks: JSON parsing passed; manufacturer-index/crosswalk/field-matrix reconciliation passed; the repository-wide manufacturer validator **PASS** with 51 batches, 622 models in batches, 285 profiled models, 307 profile records, 337 unprofiled batched models, 203 unbatched models and 34 unbatched manufacturers; 825 x 19 field tracking slots passed structural checks; and the 825-model JDM crosswalk validated against 63 committed evidence batches with no payload copies or completion credits. The identifier aggregate validator ran against the actual LFS object (SHA-256 `21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969`). It confirmed the WMI distribution (83 across 45 models), 78 duplicate groups and 15 namespace values, but found only **56** descriptive transmission assignments across **50** models—not the accepted 246 across 116 models. The run therefore failed closed at the transmission assertion. The Library recovery fixture's 246-count pass does not transfer to the authoritative LFS object. This confirms the exact accepted corrected snapshot is a separate, still-unrecovered artifact; the old 2026-09-15 master must not be substituted. The fail-closed revised audit register validator remains blocked until the exact accepted case rows and corrected snapshot pointer are recovered.
+A dedicated GitHub Actions workflow `.github/workflows/research-validation.yml` now checks out the branch with Git LFS enabled and runs both repository-wide validators. Run `48783191988` completed the expanded branch checks successfully: JSON parsing passed; manufacturer-index/crosswalk/field-matrix reconciliation passed; the repository-wide manufacturer validator **PASS** with 51 batches, 622 models in batches, 285 profiled models, 311 profile records, 337 unprofiled batched models, 203 unbatched models and 34 unbatched manufacturers; 825 x 19 field tracking slots passed; 15 model-field slots/42 field values are source-backed and remain pending market review; the Mazda CX-8/Biante technical overlay passed its source and scope checks; and the 825-model JDM crosswalk validated against 63 committed evidence batches with no payload copies or completion credits. The identifier aggregate validator ran against the actual LFS object (SHA-256 `21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969`). It confirmed the WMI distribution (83 across 45 models), 78 duplicate groups and 15 namespace values, but found only **56** descriptive transmission assignments across **50** models—not the accepted 246 across 116 models. The run therefore failed closed at the transmission assertion. The Library recovery fixture's 246-count pass does not transfer to the authoritative LFS object. This confirms the exact accepted corrected snapshot is a separate, still-unrecovered artifact; the old 2026-09-15 master must not be substituted. The fail-closed revised audit register validator remains blocked until the exact accepted case rows and corrected snapshot pointer are recovered.
 
 
 ## Additional Toyota export-market coverage
