@@ -46,8 +46,8 @@ NAMESPACE_EXCEPTIONS = {
     ("TOYOTA_BELTA", "manufacturer_model_codes", "XP90"),
 }
 
-GENERIC_TRANSMISSION = re.compile(r"^(?:\\d+)?(?:AT|MT|DCT|AMT)$", re.I)
-SPEED_DESCRIPTION = re.compile(r"^\\d+-speed(?:\\s+(?:MT|AT|DCT))?$", re.I)
+GENERIC_TRANSMISSION = re.compile(r"^(?:\d+)?(?:AT|MT|DCT|AMT)$", re.I)
+SPEED_DESCRIPTION = re.compile(r"^\d+-speed(?:\s+(?:MT|AT|DCT))?$", re.I)
 TRANSMISSION_LABELS = {"CVT", "E-CVT", "SINGLE-SPEED", "REDUCTION", "TCT", "AGS", "ESCOT-VI"}
 
 
