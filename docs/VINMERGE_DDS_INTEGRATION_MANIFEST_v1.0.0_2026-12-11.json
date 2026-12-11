@@ -177,5 +177,42 @@
     "status": "RESEARCH_MATRIX_PARTIALLY_POPULATED",
     "jdm_crosswalk_refs_mapped_into_matrix": 0,
     "note": "The 3,258 JDM profile references have been reconciled at source-reference level but have not yet been mapped into the technical field matrix. The existing Mazda evidence remains pending market review. Do not infer technical-field coverage from model profile counts or same-model JDM candidates."
+  },
+  "pr_integration_plan": {
+    "pr_number": 19,
+    "state": "OPEN_DRAFT_NOT_MERGED",
+    "base_branch": "main",
+    "base_sha": "978db851999e289414340107c7391fdaff506925",
+    "head_branch": "research/audit-continuation-2026-12-11",
+    "head_sha": "d6cca4e31de4b7b509aa194c360b9bc2d7107880",
+    "merge_base_sha": "63c7f49c26a0af00dc78821bae289293c2e4078c",
+    "commits_ahead": 222,
+    "commits_behind": 38,
+    "main_changed_paths_since_merge_base": 20,
+    "research_changed_paths_since_merge_base": 77,
+    "overlapping_paths": [
+      ".github/workflows/gap-ledger-report.yml"
+    ],
+    "overlapping_path_blob_sha": "a349d08794891d4159a4311e9a27a4a95cc170a4",
+    "overlap_content_identical": true,
+    "strategy": "NO_WHOLESALE_MERGE; fetch latest main, compare again, then integrate only reviewed research scripts/docs by file-level cherry-pick; keep research payloads and evidence on research branch.",
+    "upstream_changes_to_preserve": [
+      "multi-agent-orchestration-ci.yml",
+      "parts-reference-contract-ci.yml",
+      "phase2-model-enrichment.yml",
+      "visual-ingestion-ci.yml",
+      "PARTS_PRODUCT_MASTER_AND_IMAGE_LINKING.md",
+      "vinmerge-part-fitment.schema.json",
+      "vinmerge-part-number-reference.schema.json",
+      "vinmerge-parts-product.schema.json",
+      "VINMERGE_CONTINUOUS_LEARNING_ARCHITECTURE.md",
+      "research-case.schema.json",
+      "learning-event.schema.json",
+      "VINMERGE_825_MODEL_RESEARCH_ENRICHMENT_2026-09-19.json",
+      "enrich_phase2_models.py",
+      "reconcile_lfs_master.py",
+      "validate_parts_contracts.py"
+    ],
+    "main_tree_note": "A documentation-only research note was briefly created on main and immediately deleted; the current tree is restored, but the two add/delete commits remain in history."
   }
 }
