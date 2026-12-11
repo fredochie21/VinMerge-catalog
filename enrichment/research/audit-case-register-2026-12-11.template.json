@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "checkpoint_id": "VINMERGE-IDENTIFIER-AUDIT-2026-12-11-REVISED",
+  "status": "TEMPLATE_ONLY_REQUIRES_EXACT_CASE_ROWS",
+  "supersedes": "Earlier audit findings; do not reinstate them.",
+  "baseline": {
+    "canonical_models": 825,
+    "phase1_identifier_slices": "enrichment/phase1/VINMERGE_825_IDENTIFIER_SLICES_2026-09-19.json",
+    "lfs_master_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969"
+  },
+  "expected_counts": {
+    "wmi_exceptions": 83,
+    "duplicate_identifier_groups": 78,
+    "namespace_misclassifications": null,
+    "descriptive_transmission_assignments": 246
+  },
+  "accepted_valid_wmi": [
+    "ZFA",
+    "ZLA"
+  ],
+  "wmi_exceptions": [],
+  "duplicate_identifier_groups": [],
+  "namespace_misclassifications": [],
+  "descriptive_transmission_assignments": [],
+  "notes": [
+    "Populate only from the accepted revised checkpoint, with exact canonical IDs, field paths, values, reasons and source references.",
+    "Do not copy the superseded 95 WMI-length occurrence report or earlier transmission classification into this register.",
+    "The validator is read-only and fails closed when exact case rows are missing."
+  ]
+}
