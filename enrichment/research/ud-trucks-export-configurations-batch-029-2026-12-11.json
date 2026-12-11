@@ -1,0 +1,196 @@
+{
+  "batch_id": "UD-TRUCKS-EXPORT-CONFIGURATIONS-BATCH-029-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "UD_TRUCKS_CONDOR",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_CRONER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_KAZET",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_KUZER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "UD_TRUCKS_QUON",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "UD_TRUCKS_CRONER",
+      "market": "South Africa/Philippines export",
+      "model_codes": [
+        "MKE",
+        "LKE",
+        "PKE",
+        "PDE"
+      ],
+      "engine_options": [
+        {
+          "code": "GH5E",
+          "displacement_cc": 5100,
+          "fuel": "diesel",
+          "model_codes": [
+            "MKE",
+            "LKE"
+          ]
+        },
+        {
+          "code": "GH8E",
+          "displacement_cc": 7698,
+          "fuel": "diesel",
+          "model_codes": [
+            "PKE",
+            "PDE"
+          ]
+        }
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2 on PDE"
+      ],
+      "transmissions": [
+        "6MT",
+        "9MT",
+        "6AT"
+      ],
+      "source_ids": [
+        "ud_croner_specs",
+        "ud_croner_engine_manual"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "UD official specifications map Croner MKE/LKE to GH5E and PKE/PDE to GH8E, with axle configuration and transmission options by model. Owner manual confirms GH5E 5.1L; the engine displacement for GH8E is 7.7L from official product data."
+    },
+    {
+      "model_id": "UD_TRUCKS_KUZER",
+      "market": "Global export",
+      "model_codes": [
+        "RKE"
+      ],
+      "engine": {
+        "code": "GH4E",
+        "displacement_cc": null,
+        "fuel": "diesel"
+      },
+      "drive": "4x2",
+      "transmission": "6MT",
+      "source_ids": [
+        "ud_kuzer_specs"
+      ],
+      "status": "DOCUMENTED_MODEL_ENGINE_AND_DRIVE",
+      "notes": "UD official product page identifies Kuzer RKE, GH4E, 4x2, 6-speed manual, 150PS. Displacement remains null because the page does not state it."
+    },
+    {
+      "model_id": "UD_TRUCKS_QUON",
+      "market": "Japan/Singapore export",
+      "engine_options": [
+        {
+          "code": "GH11",
+          "displacement_cc": 10837,
+          "fuel": "diesel",
+          "grade": "11L"
+        },
+        {
+          "code": "GH8F",
+          "displacement_cc": 7697,
+          "fuel": "diesel",
+          "grade": "8L"
+        }
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4",
+        "8x4"
+      ],
+      "transmissions": [
+        "ESCOT-VI AMT",
+        "7MT",
+        "12MT"
+      ],
+      "source_ids": [
+        "ud_quon_specs",
+        "ud_quon_gh11_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "UD official specifications list Quon GH11 and GH8F, 4x2/6x2/6x4/8x4, ESCOT-VI and manual transmissions. The 11L GH11 technical sheet states 10,837 cc; other markets/years may use different GH11 versions."
+    },
+    {
+      "model_id": "UD_TRUCKS_CONDOR",
+      "market": "Japan/Asia export",
+      "engine": {
+        "code": "DB6A",
+        "displacement_cc": null,
+        "fuel": "diesel"
+      },
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4"
+      ],
+      "transmission": "6AT",
+      "source_ids": [
+        "ud_condor_specs"
+      ],
+      "status": "DOCUMENTED_MODEL_ENGINE_AND_DRIVE",
+      "notes": "UD official Condor page identifies DB6A and 4x2/6x2/6x4 variants with 6AT. Displacement and output calibration are not supplied in the cited product table."
+    }
+  ],
+  "source_register": {
+    "ud_croner_specs": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/southafrica/trucks/croner/specs",
+      "locator": "Croner MKE/LKE GH5E 4x2; PKE/PDE GH8E; 6MT/9MT/6AT and axle configurations"
+    },
+    "ud_croner_engine_manual": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf#page=318",
+      "locator": "GH5E engine specification 5.1L, 4-cylinder; 180/210/240 hp variants"
+    },
+    "ud_kuzer_specs": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/trucks/kuzer/specs",
+      "locator": "Kuzer RKE GH4E, 4x2, 6-speed MT, 150PS"
+    },
+    "ud_quon_specs": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/trucks/quon/specs",
+      "locator": "Quon 8L GH8F and 11L GH11; axle, GVW, transmission and power grade matrix"
+    },
+    "ud_quon_gh11_specs": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/sites/default/files/2024-10/Quon%20CW%2026%20400%20%26%20460%20Spec%20Sheet%20Final.pdf#page=2",
+      "locator": "Quon GH11TB/GH11TD 10,837 cc, 6-cylinder diesel"
+    },
+    "ud_condor_specs": {
+      "publisher": "UD Trucks",
+      "url": "https://www.udtrucks.com/trucks/condor/specs",
+      "locator": "Condor DB6A engine; 4x2/6x2/6x4; 6AT"
+    }
+  },
+  "not_yet_researched": [
+    "UD_TRUCKS_KAZET"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "UD Trucks Batch 029 contains four partially researched canonical model families; one remains queued.",
+    "Croner and Quon engine series and model codes are distinct; do not collapse GH5E/GH8E/GH11/GH8F.",
+    "The parallel Volvo and Fuso make namespaces are not inferred from the fact that some commercial vehicle architectures are shared or related.",
+    "Kuzer and Condor engine displacements are not supplied in the cited manufacturer page; null is retained rather than guessed.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
