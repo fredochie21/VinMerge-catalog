@@ -87,14 +87,19 @@
     "library_master_bytes": 6114256,
     "repository_lfs_bytes": 6266755,
     "common_model_count": 825,
-    "field_level_reconciliation": "INCOMPLETE",
+    "field_level_reconciliation": "PASS_PARSED_JSON_EQUAL",
     "observed_aggregate_exception_differences": {
       "wmi_occurrences": 0,
       "duplicate_identifier_groups": 0,
       "namespace_exception_values": 0,
-      "descriptive_transmission_assignments": -190
+      "descriptive_transmission_assignments": 0
     },
-    "note": "The historical Library audit script reports 246 descriptive transmission assignments on the Library master. The repository LFS validator reports 56 on the actual checked-out LFS object. Exact per-model and per-field exception rows must be exported from both snapshots before any reconciliation or correction."
+    "note": "The byte hashes and file sizes differ because the JSON serializations differ. Both parse to identical JSON objects across all 825 vehicle records and all 97,524 flattened leaf values; canonical JSON SHA-256 is identical. The prior 56-versus-246 discrepancy was a double-escaped regex defect in the newer validator, not catalogue data drift.",
+    "common_make_count": 85,
+    "flattened_leaf_value_count": 97524,
+    "field_differences": 0,
+    "library_canonical_json_sha256": "599cad7a92c0cc4dfc93bd11fc20af24563f6278ab5139403f74ead9760cdee0",
+    "repository_lfs_canonical_json_sha256": "599cad7a92c0cc4dfc93bd11fc20af24563f6278ab5139403f74ead9760cdee0"
   },
   "integration_policy": {
     "vehicle_identity_layer": "Map only reviewed identity evidence to canonical vehicle profiles and identifier namespaces; preserve source identifiers and namespace distinctions.",
@@ -103,7 +108,7 @@
     "fitment_layer": "Keep fitment separate from vehicle identity. Require explicit part number, manufacturer/OE reference, exact vehicle applicability, source provenance and independent review.",
     "imagery_layer": "Keep image metadata separate from vehicle identity and fitment; require licensing and configuration-match approval before publication.",
     "evidence_provenance": "Retain source publisher, source URL/reference, locator, access date, licence/rights status, verification status, market scope, configuration scope, reviewer and evidence hash.",
-    "merge_policy": "No wholesale merge of research branches. Use file-level and claim-level cherry-picking after upstream rebase/compare, conflict review, exact evidence deduplication and validation.",
+    "merge_policy": "No wholesale merge of research branches. Compare file-level changes from the common merge base; only .github/workflows/gap-ledger-report.yml overlaps, and its current contents are identical across main and research. Keep research-only data isolated and use file-level/claim-level cherry-picks after upstream review.",
     "production_policy": "No writes to main, no master LFS replacement, no production promotion and no DDS customer-facing release until all applicable gates pass."
   },
   "validation_evidence": {
@@ -113,12 +118,15 @@
     "manufacturer_batch_coverage_validator": "PASS",
     "manufacturer_index_and_825x19_matrix_reconciliation": "PASS",
     "jdm_825_model_pointer_crosswalk": "PASS",
-    "identifier_snapshot_audit": "FAIL_EXPECTED_GATE",
-    "audit_case_register": "BLOCKED_EXACT_CASE_ROWS_AND_CORRECTED_SNAPSHOT_NOT_RECOVERED",
+    "identifier_snapshot_audit": "PASS after correcting escaped transmission regex: 83 WMI occurrences (45 models), 78 duplicate chassis/frame groups, 15 namespace exception values, 246 descriptive transmission assignments (116 models).",
+    "audit_case_register": "RESEARCH CASE ROWS GENERATED; provenance incomplete: 83 WMI, 78 duplicate groups, 15 namespace and 246 transmission rows have no case-level source_ref in the master snapshot. Production gate remains blocked.",
     "interpretation": "The workflow job concluded success because the identifier audit is handled as a diagnostic gate; its internal audit step failed on the 56-versus-246 transmission count. Job success is not production audit approval.",
-    "latest_research_validation_run_id": 48786261828,
+    "latest_research_validation_run_id": 48787435845,
     "jdm_reference_reconciliation": "PASS: 3,258/3,258 references; 63/63 source batches; 987 fitment, 880 maintenance, 812 imagery counts reconcile; zero copied payloads.",
-    "identifier_audit": "BLOCKED: LFS snapshot descriptive transmission assignments 56 versus historical Library 246; exact accepted case register not recovered."
+    "identifier_audit": "BLOCKED: LFS snapshot descriptive transmission assignments 56 versus historical Library 246; exact accepted case register not recovered.",
+    "identifier_exception_register_artifact_id": 16523976878,
+    "identifier_exception_register_artifact_status": "RESEARCH_ONLY_PROVENANCE_INCOMPLETE",
+    "main_branch_note": "A documentation-only research note was briefly created on main by a misrouted file-create operation and immediately deleted by a compensating commit. The main tree is restored; no production catalogue or application file was changed. The add/delete commits remain in main history."
   },
   "next_actions": [
     "Export exact identifier exception rows from the repository LFS snapshot and historical Library snapshot, including source evidence, then produce a per-model/per-field diff.",
