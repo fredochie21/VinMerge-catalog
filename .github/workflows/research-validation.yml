@@ -60,6 +60,7 @@ jobs:
           python scripts/validate_identifier_audit_snapshot.py catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
 
       - name: Report revised audit case-register gate
+        if: always()
         shell: python
         run: |
           import json
