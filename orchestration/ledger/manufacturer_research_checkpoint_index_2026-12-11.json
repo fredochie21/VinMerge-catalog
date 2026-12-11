@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 48,
-    "manufacturers_with_partial_evidence": 48,
-    "manufacturers_remaining": 37,
-    "canonical_models_in_batches": 608,
-    "canonical_models_with_profiles": 237,
-    "profile_records": 252,
-    "canonical_models_in_batches_not_yet_profiled": 371,
-    "canonical_models_not_in_any_batch": 217,
+    "manufacturer_batches": 50,
+    "manufacturers_with_partial_evidence": 50,
+    "manufacturers_remaining": 35,
+    "canonical_models_in_batches": 617,
+    "canonical_models_with_profiles": 245,
+    "profile_records": 260,
+    "canonical_models_in_batches_not_yet_profiled": 372,
+    "canonical_models_not_in_any_batch": 208,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 197
+    "remaining_models_not_reserved": 188
   },
   "existing_agent_reservations": [
     {
@@ -486,6 +486,24 @@
       "canonical_models_not_yet_profiled": 0,
       "path": "enrichment/research/volvo-trucks-export-configurations-batch-050-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MAN",
+      "canonical_models_in_batch": 5,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 1,
+      "path": "enrichment/research/man-export-configurations-batch-051-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "DAF",
+      "canonical_models_in_batch": 4,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/daf-export-configurations-batch-052-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -589,16 +607,6 @@
         "DAEWOO_MATIZ",
         "DAEWOO_NUBIRA",
         "DAEWOO_TACUMA_REZZO"
-      ]
-    },
-    {
-      "make": "DAF",
-      "model_count": 4,
-      "canonical_model_ids": [
-        "DAF_CF",
-        "DAF_LF",
-        "DAF_XF",
-        "DAF_XG"
       ]
     },
     {
@@ -797,17 +805,6 @@
       ]
     },
     {
-      "make": "MAN",
-      "model_count": 5,
-      "canonical_model_ids": [
-        "MAN_LION'S_COACH",
-        "MAN_TGL",
-        "MAN_TGM",
-        "MAN_TGS",
-        "MAN_TGX"
-      ]
-    },
-    {
       "make": "MAXUS",
       "model_count": 7,
       "canonical_model_ids": [
@@ -977,6 +974,7 @@
     "Cadillac Batch 045 is included; market-specific engine and transmission variants remain separate.",
     "Porsche Batch 046 is included; BEV, PHEV, T-Hybrid and ICE powertrains remain distinct.",
     "Jeep and Tesla are included in batches 047–048; EV motor/transmission fields remain separate from combustion engine identifiers.",
-    "Scania and Volvo Trucks are included in batches 049–050; VOLVO_TRUCKS remains separate from VOLVO_CARS and the unresolved VOLVO namespace."
+    "Scania and Volvo Trucks are included in batches 049–050; VOLVO_TRUCKS remains separate from VOLVO_CARS and the unresolved VOLVO namespace.",
+    "MAN and DAF are included in batches 051–052; medium/heavy-duty engine families and chassis configurations remain separate."
   ]
 }
