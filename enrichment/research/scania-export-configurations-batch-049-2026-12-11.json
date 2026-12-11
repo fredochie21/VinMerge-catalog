@@ -1,0 +1,263 @@
+{
+  "batch_id": "SCANIA-EXPORT-CONFIGURATIONS-BATCH-049-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "SCANIA_G_SERIES",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SCANIA_P_SERIES",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SCANIA_R_SERIES",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SCANIA_S_SERIES",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SCANIA_XT",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "SCANIA_G_SERIES",
+      "market": "Global 2017–2025",
+      "engine_options": [
+        {
+          "code": "DC09",
+          "displacement_cc": 9291,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            280,
+            320,
+            360
+          ]
+        },
+        {
+          "code": "DC13",
+          "displacement_cc": 12742,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            370,
+            410,
+            450,
+            500
+          ]
+        }
+      ],
+      "transmission_options": [
+        "8-speed",
+        "12-speed",
+        "12+2-speed Opticruise"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4"
+      ],
+      "source_ids": [
+        "scania_g_series_specs",
+        "scania_g_series_engine_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Scania official G-series data lists 9-litre and 13-litre engine families, 8/12/12+2-speed gearbox options and multiple axle configurations. Exact engine code suffix and output must be resolved by VIN/build plate."
+    },
+    {
+      "model_id": "SCANIA_P_SERIES",
+      "market": "Global 2017–2025",
+      "engine_options": [
+        {
+          "code": "DC09",
+          "displacement_cc": 9291,
+          "fuel": "diesel"
+        },
+        {
+          "code": "DC13",
+          "displacement_cc": 12742,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission_options": [
+        "8-speed",
+        "12-speed",
+        "12+2-speed Opticruise",
+        "6-speed Allison automatic"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4"
+      ],
+      "source_ids": [
+        "scania_p_series_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Official Scania P-series specification confirms 9L/13L engine families, 8/12/12+2-speed and optional Allison automatic gearbox; axle configuration varies by duty/body."
+    },
+    {
+      "model_id": "SCANIA_R_SERIES",
+      "market": "Global 2017–2025",
+      "engine_options": [
+        {
+          "code": "DC13",
+          "displacement_cc": 12742,
+          "fuel": "diesel"
+        },
+        {
+          "code": "DC16",
+          "displacement_cc": 16353,
+          "fuel": "diesel",
+          "grade": "V8"
+        }
+      ],
+      "transmission_options": [
+        "12-speed",
+        "12+2-speed Opticruise"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4",
+        "8x4"
+      ],
+      "source_ids": [
+        "scania_r_series_specs",
+        "scania_v8_engine_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Scania official R-series data lists 13-litre inline-six and 16-litre V8 engines with 12/12+2-speed gearboxes; G25/G33 Opticruise torque capacity is grade-specific."
+    },
+    {
+      "model_id": "SCANIA_S_SERIES",
+      "market": "Global 2017–2025",
+      "engine_options": [
+        {
+          "code": "DC13",
+          "displacement_cc": 12742,
+          "fuel": "diesel"
+        },
+        {
+          "code": "DC16",
+          "displacement_cc": 16353,
+          "fuel": "diesel",
+          "grade": "V8"
+        }
+      ],
+      "transmission_options": [
+        "12-speed",
+        "12+2-speed Opticruise"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4"
+      ],
+      "source_ids": [
+        "scania_s_series_specs",
+        "scania_v8_engine_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Scania official S-series data confirms 13-litre inline-six and 16-litre V8 engine families, with 12/12+2-speed gearbox options. S-series cab identity does not uniquely determine axle configuration."
+    },
+    {
+      "model_id": "SCANIA_XT",
+      "market": "Global 2018–2025",
+      "engine_options": [
+        {
+          "code": "DC09",
+          "displacement_cc": 9291,
+          "fuel": "diesel"
+        },
+        {
+          "code": "DC13",
+          "displacement_cc": 12742,
+          "fuel": "diesel"
+        },
+        {
+          "code": "DC16",
+          "displacement_cc": 16353,
+          "fuel": "diesel",
+          "grade": "V8"
+        }
+      ],
+      "transmission_options": [
+        "8-speed",
+        "12-speed",
+        "12+2-speed Opticruise"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x4",
+        "8x4"
+      ],
+      "source_ids": [
+        "scania_xt_specs",
+        "scania_xt_gearbox_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Scania official XT technical page lists 9/13/16-litre engine families and 8/12/12+2-speed gearbox options. XT is a construction-oriented specification across cab series, not a unique engine or chassis family."
+    }
+  ],
+  "source_register": {
+    "scania_g_series_specs": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/hk/en/home/products/trucks/g-series/g-series-specifications.html",
+      "locator": "G-series 9-litre 280/320/360 hp and 13-litre 370/410/450/500 hp; 8/12/12+2-speed gearboxes"
+    },
+    "scania_g_series_engine_specs": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/group/en/home/products-and-services/engines.html",
+      "locator": "Scania DC09 9.3L and DC13 12.7L engine family data"
+    },
+    "scania_p_series_specs": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/uk/en/home/products/trucks/p-series/p-series-specifications.html",
+      "locator": "P-series engine/gearbox options: 9L/13L, 8/12/12+2-speed and Allison 6-speed automatic"
+    },
+    "scania_r_series_specs": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/na/en/home/products/trucks/r-series/r-series-specifications.html",
+      "locator": "R-series 13L/16L engine families, 12/12+2-speed gearbox and Opticruise"
+    },
+    "scania_v8_engine_specs": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/group/en/home/products-and-services/engines/v8-engine.html",
+      "locator": "DC16 16.4L V8 engine family"
+    },
+    "scania_s_series_specs": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/uk/en/home/products/trucks/s-series/s-series-specifications.html",
+      "locator": "S-series 13L and V8 engine options; 12/12+2-speed gearbox"
+    },
+    "scania_xt_specs": {
+      "publisher": "Scania Kenya",
+      "url": "https://www.scania.com/ke/en/home/products/trucks/xt/xt-specifications.html",
+      "locator": "XT 9/13/16-litre engine options; 8/12/12+2-speed gearbox and axle choices"
+    },
+    "scania_xt_gearbox_specs": {
+      "publisher": "Scania",
+      "url": "https://www.scania.com/content/dam/www/market/master/pdf/trucks/features/opticruise-gearbox-g25-g33-g38.pdf#page=2",
+      "locator": "Opticruise G25/G33/G38 gearbox family; 12+2-speed, torque capacity and gear ratios"
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Scania Batch 049 covers all five canonical Scania model families; five evidence profiles are partial and pending review.",
+    "DC09, DC13 and DC16 are engine series; exact engine variant suffix and output must be read from the engine plate/VIN specification.",
+    "Scania G/P/R/S are cab/model series; XT is a construction equipment specification and can overlap cab series. Do not infer a unique chassis from XT.",
+    "Gearbox choices include 8/12/12+2-speed manual/Opticruise and Allison automatic; exact box code is not yet assigned to each model/grade.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
