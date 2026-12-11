@@ -1,19 +1,19 @@
-# Research batch 003–005 incremental validation
+# Research batches 003–006 incremental validation
 
 **Date:** 2026-12-11  
 **Branch:** `research/audit-continuation-2026-12-11`  
-**Scope:** Toyota Batch 003, Nissan Batch 004, Subaru Batch 005 and the manufacturer checkpoint index.
+**Scope:** Toyota 003, Nissan 004, Subaru 005, Honda 006 and the manufacturer checkpoint index.
 
 ## Result
 
-**PASS — scoped structural reconciliation.** This validates the three batches changed in this checkpoint, not all 50 manufacturer batches or the full 825-model catalogue.
+**PASS — scoped structural reconciliation.** This validates the four batches changed in this checkpoint, not all 50 manufacturer batches or the full 825-model catalogue.
 
 Checks performed:
 - Canonical model IDs are unique within each batch.
 - Every profile references a canonical model ID in its own batch.
 - The `not_yet_researched` list exactly matches rows marked `NOT_YET_RESEARCHED`.
 - Profile-record, profiled-model and unprofiled-model counts match the manufacturer checkpoint index.
-- Batch arithmetic reconciles: 266 profiled canonical models + 351 unprofiled canonical models = 617 models in existing batches.
+- Batch arithmetic reconciles: 269 profiled canonical models + 348 unprofiled canonical models = 617 models in existing batches.
 - Gemini's existing reservation remains unchanged: task `task-gemini-20261210T063739Z-ffe45f`, 20 reserved IDs.
 
 ## Checkpoint counts
@@ -23,7 +23,8 @@ Checks performed:
 | Toyota 003 | 25 | 15 | 23 |
 | Nissan 004 | 20 | 15 | 14 |
 | Subaru 005 | 12 | 12 | 1 |
-| All 50 batches | 283 | 266 | 351 |
+| Honda 006 | 9 | 7 | 15 |
+| All 50 batches | 287 | 269 | 348 |
 
 Outside the existing batches: 208 models, including 20 reserved to Gemini and 188 unreserved.
 
