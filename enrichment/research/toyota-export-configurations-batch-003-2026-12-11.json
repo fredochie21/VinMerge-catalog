@@ -1334,6 +1334,10 @@
         {
           "suffix": "",
           "destination": "General Countries"
+        },
+        {
+          "suffix": "C",
+          "destination": "China"
         }
       ],
       "model_code_structure": {
@@ -1632,6 +1636,271 @@
         "toyota_hiace_h200_model_code"
       ],
       "notes": "This profile resolves H200 export-market 1KD/2KD/2TR/1TR/5L-E branches with destination-specific model-code suffixes and transmission families. It supplements rather than replaces the earlier H200 family profile. A basic model code alone is insufficient: use the full model code and VIN/chassis to resolve steering, body, seating, grade, engine and destination. No Kenya/East Africa vehicle-level assignment inferred."
+    },
+    {
+      "profile_key": "TOYOTA_PRADO_250_JAPAN_001",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "generation": "250 Series",
+      "production_period": "from 2024 Japan launch",
+      "market_scope": "Japan launch specification only",
+      "engine_options": [
+        {
+          "code": "1GD-FTV",
+          "displacement_l": 2.8,
+          "fuel": "diesel turbo",
+          "transmission": "Direct Shift-8AT",
+          "drivetrain": "full-time 4WD",
+          "grades": [
+            {
+              "grade": "ZX",
+              "seating": 7
+            },
+            {
+              "grade": "VX",
+              "seating": 7
+            },
+            {
+              "grade": "GX",
+              "seating": 5
+            }
+          ]
+        },
+        {
+          "code": "2TR-FE",
+          "displacement_l": 2.7,
+          "fuel": "petrol",
+          "transmission": "6 Super ECT",
+          "drivetrain": "full-time 4WD",
+          "grades": [
+            {
+              "grade": "VX",
+              "seating": 7
+            }
+          ]
+        }
+      ],
+      "model_codes": [],
+      "status": "DOCUMENTED_JAPAN_LAUNCH_CONFIGURATION",
+      "confidence": "HIGH_OFFICIAL_TOYOTA_LAUNCH",
+      "source_ids": [
+        "toyota_prado_250_japan_launch"
+      ],
+      "notes": "Toyota's official Japan launch release distinguishes the 2.8 diesel/8AT grades and 2.7 petrol/6AT grade, including seating and full-time 4WD. Exact chassis/model codes are not supplied in this source and remain blank. Do not infer export-market packages or Kenya fitment from the Japan launch table."
+    },
+    {
+      "profile_key": "TOYOTA_HIACE_H300_EXPORT_001",
+      "canonical_model_id": "TOYOTA_HIACE",
+      "generation": "H300",
+      "production_period": "from 2019; 2019-2022 service-manual coverage",
+      "market_scope": "Australia, GCC, Thailand, New Zealand, Philippines and General Countries; destination codes remain explicit.",
+      "model_codes": [
+        "GDH300",
+        "GDH301",
+        "GDH320",
+        "GDH322",
+        "GRH300",
+        "GRH301",
+        "GRH320",
+        "GRH321",
+        "GRH322"
+      ],
+      "engine_options": [
+        {
+          "code": "1GD-FTV",
+          "displacement_cc": 2755,
+          "fuel": "diesel",
+          "model_codes": [
+            "GDH300",
+            "GDH301",
+            "GDH320",
+            "GDH322"
+          ]
+        },
+        {
+          "code": "7GR-FKS",
+          "displacement_cc": 3456,
+          "fuel": "petrol",
+          "model_codes": [
+            "GRH300",
+            "GRH301",
+            "GRH320",
+            "GRH321",
+            "GRH322"
+          ]
+        }
+      ],
+      "transmissions": [
+        {
+          "code": "RC60J",
+          "type": "6-speed manual"
+        },
+        {
+          "code": "AC60E",
+          "type": "6-speed automatic"
+        }
+      ],
+      "destination_code_mapping": [
+        {
+          "suffix": "T",
+          "destination": "Thailand"
+        },
+        {
+          "suffix": "Q",
+          "destination": "Australia"
+        },
+        {
+          "suffix": "Z",
+          "destination": "New Zealand"
+        },
+        {
+          "suffix": "V",
+          "destination": "GCC Countries",
+          "note": "Standard GCC models exclude Saudi Arabia and UAE in some tables; destination-package options for those markets are separately enumerated."
+        },
+        {
+          "suffix": "",
+          "destination": "General Countries"
+        },
+        {
+          "suffix": "M",
+          "destination": "Philippines"
+        }
+      ],
+      "model_code_structure": {
+        "engine_series": {
+          "GDH30": "1GD-FTV standard roof",
+          "GDH32": "1GD-FTV high roof",
+          "GRH30": "7GR-FKS standard roof",
+          "GRH32": "7GR-FKS high roof"
+        },
+        "vehicle_type": {
+          "0": "van, GVM <=3.5 t",
+          "1": "commuter, GVM <=3.5 t",
+          "2": "commuter, GVM >3.5 t",
+          "8": "van <3.5 t or commuter >3.5 t"
+        },
+        "steering": {
+          "L": "left-hand drive",
+          "R": "right-hand drive"
+        },
+        "body_type_1": {
+          "E": "high roof 4-door",
+          "G": "standard roof 4-door",
+          "H": "high roof 5-door",
+          "R": "standard roof 5-door"
+        },
+        "body_type_2": {
+          "B": "panel van",
+          "C": "half panel van",
+          "D": "glass van"
+        },
+        "gear_shift": {
+          "F": "instrument-panel 6-speed manual",
+          "T": "instrument-panel 6-speed automatic"
+        },
+        "grade": {
+          "D": "DX van/commuter",
+          "N": "GL tourism",
+          "P": "DX high-roof commuter 12/13-seater",
+          "Q": "GL high-roof tourism 12/13-seater"
+        },
+        "engine_spec": {
+          "H": "DOHC and D-4S petrol",
+          "Y": "common-rail diesel"
+        }
+      },
+      "export_configuration_examples": [
+        {
+          "destination": "Australia",
+          "engine": "1GD-FTV",
+          "transmission": "RC60J 6MT",
+          "model_code": "GDH300R-GBFDYQ",
+          "body": "standard-roof 4-door panel van",
+          "grade": "DX",
+          "seating": 2
+        },
+        {
+          "destination": "Australia",
+          "engine": "1GD-FTV",
+          "transmission": "AC60E 6AT",
+          "model_code": "GDH300R-GBTDYQ",
+          "body": "standard-roof 4-door panel van",
+          "grade": "DX",
+          "seating": 2
+        },
+        {
+          "destination": "Australia",
+          "engine": "7GR-FKS",
+          "transmission": "AC60E 6AT",
+          "model_code": "GRH300R-GBTDHQ",
+          "body": "standard-roof 4-door panel van",
+          "grade": "DX",
+          "seating": 2
+        },
+        {
+          "destination": "GCC",
+          "engine": "1GD-FTV",
+          "transmission": "RC60J 6MT",
+          "model_code": "GDH300L-RBFDYV",
+          "body": "standard-roof 5-door panel van",
+          "grade": "DX",
+          "seating": 3
+        },
+        {
+          "destination": "GCC",
+          "engine": "7GR-FKS",
+          "transmission": "RC60J 6MT",
+          "model_code": "GRH300L-RBFDHV",
+          "body": "standard-roof 5-door panel van",
+          "grade": "DX",
+          "seating": 3
+        },
+        {
+          "destination": "Thailand",
+          "engine": "1GD-FTV",
+          "transmission": "RC60J 6MT",
+          "model_code": "GDH300R-GBFDYT",
+          "body": "standard-roof 4-door panel van",
+          "grade": "DX",
+          "seating": 3
+        },
+        {
+          "destination": "General Countries",
+          "engine": "1GD-FTV",
+          "transmission": "RC60J 6MT",
+          "model_code": "GDH300R-GBFDY",
+          "body": "standard-roof 4-door panel van",
+          "grade": "DX",
+          "seating": 3
+        },
+        {
+          "destination": "General Countries",
+          "engine": "1GD-FTV",
+          "transmission": "AC60E 6AT",
+          "model_code": "GDH300R-GBTDY",
+          "body": "standard-roof 4-door panel van",
+          "grade": "DX",
+          "seating": 3
+        },
+        {
+          "destination": "General Countries",
+          "engine": "7GR-FKS",
+          "transmission": "AC60E 6AT",
+          "model_code": "GRH300R-GBTDH",
+          "body": "standard-roof 4-door panel van",
+          "grade": "DX",
+          "seating": 3
+        }
+      ],
+      "status": "DOCUMENTED_DESTINATION_SPECIFIC_EXPORT_CONFIGURATIONS",
+      "confidence": "HIGH_WITH_TOYOTA_SERVICE_MANUAL_MIRROR",
+      "source_ids": [
+        "toyota_hiace_h300_2019_2022_model_code",
+        "toyota_hiace_h300_2019_2022_general_export_lineup",
+        "toyota_hiace_h300_2019_2022_engine_specs",
+        "toyota_hiace_h300_2019_2022_vin_engine_serials"
+      ],
+      "notes": "H300 profile preserves 1GD diesel and 7GR petrol, 6MT/6AT, RHD/LHD, body/roof/seating, grade and destination. Full nine-position model code is required. GCC standard rows exclude Saudi Arabia/UAE in some tables; package options are separate. No vehicle-level assignment or part fitment inferred."
     }
   ],
   "sources": {
@@ -1849,6 +2118,31 @@
       "publisher": "Toyota service information manual mirror",
       "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Hiace/H200%20Hiace%20%282004-%29/2014-2019%20Hiace%20TRH20%20TRH21%20TRH22%20KDH20%20KDH21%20KDH22%20Service%20Manual%20General%20%28RM26T6E%29/rm26t6e/ncf/pdf/nm04z2e/m_in_0004.pdf#page=1",
       "locator": "H200 nine-position model-code structure: basic model, vehicle type, steering, body, seating/window, gear shift, grade, engine specification and destination."
+    },
+    "toyota_prado_250_japan_launch": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/40658942.html",
+      "locator": "Japan launch specification for Land Cruiser 250 Series; diesel 1GD-FTV/Direct Shift-8AT and petrol 2TR-FE/6 Super ECT, full-time 4WD, grade and seating distinctions."
+    },
+    "toyota_hiace_h300_2019_2022_model_code": {
+      "publisher": "Toyota service information manual mirror",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Hiace/H200%20Hiace%20%282004-%29/2019-2022%20Hiace%20GDH30%20GDH32%20GRH30%20GRH32%20Service%20Manual%20General%20%28N00349%29/N00349/manual/ncf/contents/NM100000001HCCT.html",
+      "locator": "2019.02–2019.06 model code structure; GDH/GRH engine-series, roof, steering, body, shift, grade, engine-spec and destination positions; Thailand/Australia/New Zealand/GCC/General lineup."
+    },
+    "toyota_hiace_h300_2019_2022_general_export_lineup": {
+      "publisher": "Toyota service information manual mirror",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Hiace/H200%20Hiace%20%282004-%29/2019-2022%20Hiace%20GDH30%20GDH32%20GRH30%20GRH32%20Service%20Manual%20General%20%28N00349%29/N00349/manual/ncf/contents/NM100000001XKGX.html",
+      "locator": "General Countries RHD H300 line-up with 1GD-FTV/7GR-FKS, 6MT/6AT, van/commuter body and grade examples."
+    },
+    "toyota_hiace_h300_2019_2022_engine_specs": {
+      "publisher": "Toyota service information manual mirror",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Hiace/H200%20Hiace%20%282004-%29/2019-2022%20Hiace%20GDH30%20GDH32%20GRH30%20GRH32%20Service%20Manual%20General%20%28N00349%29/N00349/manual/ncf/contents/NM100000001X90Y.html",
+      "locator": "H300 model code/engine technical data: 1GD-FTV 2,755 cc diesel and 7GR-FKS 3,456 cc petrol."
+    },
+    "toyota_hiace_h300_2019_2022_vin_engine_serials": {
+      "publisher": "Toyota service information manual mirror",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Hiace/H200%20Hiace%20%282004-%29/2019-2022%20Hiace%20GDH30%20GDH32%20GRH30%20GRH32%20Service%20Manual%20General%20%28N00349%29/N00349/manual/repair/contents/RM100000001G4J1.html",
+      "locator": "VIN stamping and engine/transmission serial number identification for 1GD-FTV, 7GR-FKS, AC60E and RC60J."
     }
   },
   "limitations": [

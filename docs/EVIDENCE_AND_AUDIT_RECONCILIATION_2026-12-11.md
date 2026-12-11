@@ -70,3 +70,7 @@ A dedicated GitHub Actions workflow `.github/workflows/research-validation.yml` 
 
 ## Additional Toyota export-market coverage
 Toyota Batch 003 now includes two additional destination-specific configuration profiles: Land Cruiser 200 Series (GRJ200/UZJ200/URJ200/URJ202/VDJ200 with GCC, Europe/South Africa, Australia and General Countries destination semantics) and Hiace H200 (South Africa, GCC, Australia, Thailand and General Countries model-code/transmission examples). These supplement, and do not overwrite, the existing Hilux, Land Cruiser 70/100/300, Prado 90/120/150, Hiace H200/H300 and RAV4 XA30/XA40/XA50 profiles. Toyota Batch 003 now has 29 profiles; repository-wide profile records increase to 309 while profiled canonical models remain 285.
+
+
+## Additional Toyota 250/H300 configurations
+Toyota Batch 003 now adds the Japan-launch Land Cruiser Prado 250 configuration (1GD-FTV 2.8 diesel/Direct Shift-8AT and 2TR-FE 2.7 petrol/6 Super ECT) and a destination-specific Hiace H300 model-code matrix (1GD-FTV/7GR-FKS, RC60J 6MT/AC60E 6AT, Australia/GCC/Thailand/New Zealand/General examples). The Land Cruiser 200 destination code `C` for China is also recorded. Toyota Batch 003 now contains 31 configuration profiles and the repository-wide profile-record total is 311; canonical profiled models remain 285 because these are additional configurations for already-profiled model families.
