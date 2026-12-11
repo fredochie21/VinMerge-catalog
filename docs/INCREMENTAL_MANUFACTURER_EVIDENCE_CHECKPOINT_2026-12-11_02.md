@@ -14,14 +14,14 @@ The manufacturer checkpoint index has been reconciled after this increment:
 | Manufacturers in authoritative gap ledger | 85 |
 | Manufacturer batches | 50 |
 | Canonical models represented by those batches | 617 |
-| Canonical models with at least one profile | 281 |
+| Canonical models with at least one profile | 277 |
 | Profile records | 299 |
-| Canonical models still unprofiled inside those batches | 336 |
+| Canonical models still unprofiled inside those batches | 340 |
 | Canonical models outside all existing batches | 208 |
 | Gemini reserved model IDs | 20 |
 | Outside-batch IDs not reserved by Gemini | 188 |
 
-Arithmetic: 281 + 336 = 617; 20 + 188 = 208. The 20 Gemini reservations remain queued under `task-gemini-20261210T063739Z-ffe45f` and were not reassigned.
+Arithmetic: 277 + 340 = 617; 20 + 188 = 208. The 20 Gemini reservations remain queued under `task-gemini-20261210T063739Z-ffe45f` and were not reassigned.
 
 ## New source-backed profiles added in this increment
 
@@ -40,7 +40,7 @@ Arithmetic: 281 + 336 = 617; 20 + 188 = 208. The 20 Gemini reservations remain q
 | 012 Hyundai | `HYUNDAI_TUCSON` | Australia 2021 NX4 G2.0 / G1.6 T-GDi / D2.0 powertrains | Engine, transmission and drive combinations remain Australia-specific |
 | 013 Kia | `KIA_SPORTAGE` | Mauritius 2022 NQ5 1.6T GDI/CRDI; 7DCT | AWD availability recorded only for the petrol variant in that brochure |
 
-All 11 additions are evidence-only and pending review. They do not change canonical IDs, approved status, production eligibility or part fitment.
+All 11 additions are evidence-only and pending review. Eight add the first profile for a previously unprofiled canonical model; three add a new market/period profile to an already-profiled model. They do not change canonical IDs, approved status, production eligibility or part fitment.
 
 ## Toyota Batch 003 — preserved correction
 
