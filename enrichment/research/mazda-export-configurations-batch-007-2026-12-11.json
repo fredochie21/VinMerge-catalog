@@ -29,7 +29,7 @@
     },
     {
       "canonical_model_id": "MAZDA_CAROL",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "MAZDA_CX_3",
@@ -37,7 +37,7 @@
     },
     {
       "canonical_model_id": "MAZDA_CX_30",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "MAZDA_CX_5",
@@ -355,6 +355,92 @@
         "mazda_cx3_japan_global_powertrain_scope"
       ],
       "notes": "Mazda's 27 February 2015 Japan launch release states Japan CX-3 was exclusively SKYACTIV-D 1.5 diesel; every grade offered FWD or i-ACTIV AWD and SKYACTIV-DRIVE 6-speed automatic or SKYACTIV-MT 6-speed manual. Mazda's earlier global reveal states engine availability differs by market. Exact chassis code and precise displacement are not asserted in this profile; the later 2.0L petrol Japan variant introduced in 2017 is excluded."
+    },
+    {
+      "model_id": "MAZDA_CX_30",
+      "family": "DM / first generation Japan",
+      "model_codes": [
+        "DMEP",
+        "DM8P",
+        "DMFP",
+        "DMEJ3P",
+        "DM8R",
+        "DMEJ3R",
+        "DM5K3R"
+      ],
+      "engine_options": [
+        {
+          "code": "PE-VPS",
+          "displacement_cc": 1997,
+          "fuel": "petrol",
+          "model_codes": [
+            "DMEP"
+          ]
+        },
+        {
+          "code": "S8-DPTS",
+          "displacement_cc": 1756,
+          "fuel": "diesel",
+          "model_codes": [
+            "DM8P"
+          ]
+        },
+        {
+          "code": "HF-VPH",
+          "displacement_cc": 1997,
+          "fuel": "petrol Skyactiv-X",
+          "model_codes": [
+            "DMFP"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "6EC-AT",
+        "6MT"
+      ],
+      "source_ids": [
+        "mazda_cx30_2019_official_specs",
+        "mazda_cx30_official_chassis_series",
+        "mazda_cx30_2024_official_specs"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "Mazda Japan 2019/2024 specifications identify DMEP/PE-VPS 1,997 cc petrol, DM8P/S8-DPTS 1,756 cc diesel, and DMFP/HF-VPH 1,997 cc Skyactiv-X; 2WD/4WD and 6EC-AT/6MT combinations vary by grade. Mazda connected-service documentation confirms subsequent chassis-series codes including DMEJ3P, DM8R, DMEJ3R and DM5K3R. Do not extrapolate Japanese grade availability to export markets."
+    },
+    {
+      "model_id": "MAZDA_CAROL",
+      "family": "HB37S / HB97S Japan kei hatchback",
+      "model_codes": [
+        "HB37S",
+        "HB97S"
+      ],
+      "engine_options": [
+        {
+          "code": "R06A",
+          "displacement_cc": 657,
+          "fuel": "petrol",
+          "model_codes": [
+            "HB37S"
+          ]
+        },
+        {
+          "code": "R06D",
+          "displacement_cc": 657,
+          "fuel": "petrol mild-hybrid",
+          "model_codes": [
+            "HB97S"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT"
+      ],
+      "source_ids": [
+        "mazda_carol_2025_official_specs",
+        "mazda_carol_2023_official_specs",
+        "mazda_carol_chassis_ranges"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "Mazda official 2025 specification identifies HB37S 660 DOHC and HB97S 660 DOHC VVT, both CVT, with 2WD/4WD variants. 2023 owner technical information identifies R06A and R06D 657 cc engines. HB97S is a mild-hybrid version; no high-voltage traction architecture is implied."
     }
   ],
   "source_register": {
@@ -427,12 +513,40 @@
       "publisher": "Mazda Motor Corporation",
       "url": "https://newsroom.mazda.com/en/publicity/release/2014/201411/141119a.html",
       "locator": "19 November 2014 global reveal; SKYACTIV-D 1.5 diesel and SKYACTIV-G 2.0 petrol depending on market."
+    },
+    "mazda_cx30_2019_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/cars/cx-30/common/pdf/cx-30_specification_201912.pdf#page=8",
+      "locator": "Japan CX-30 2019 specifications: DMEP/PE-VPS 1.997L, DM8P/S8-DPTS 1.756L, DMFP/HF-VPH 1.997L; 2WD/4WD and 6EC-AT/6MT grade matrix."
+    },
+    "mazda_cx30_official_chassis_series": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www2.mazda.co.jp/carlife/owner/manual/connectedservice/7g/connectedservice_v1/beginning/overview.html",
+      "locator": "Official connected-service manual lists CX-30 chassis prefixes DM8P, DMEP, DMFP, DMEJ3P, DM8R, DMEJ3R and DM5K3R with serial-range applicability."
+    },
+    "mazda_cx30_2024_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/cars/cx-30/common/pdf/cx-30_specification_202406.pdf#page=2",
+      "locator": "2024 Japan CX-30 PE-VPH 1.997L petrol and S8-DPTS 1.756L diesel; output, torque and grade-specific 2WD/4WD specs."
+    },
+    "mazda_carol_2025_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/carol/common/pdf/carol_catalog.pdf#page=48",
+      "locator": "2025-07 official Carol specs: HB37S and HB97S; 660 DOHC / 660 DOHC VVT; CVT; 2WD/4WD."
+    },
+    "mazda_carol_2023_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/cars/carol/common/pdf/carol_specification_202312.pdf#page=1",
+      "locator": "2023 official Carol specification: 3BA-HB37S / 5AA-HB97S, CVT, FF/4WD; engine families corroborated by Mazda owner technical info."
+    },
+    "mazda_carol_chassis_ranges": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/owner_support/accessories/info_lib-history/pdf/web_cat/carol/carol_2302.pdf#page=1",
+      "locator": "Official accessory application table identifies HB37S and HB97S chassis prefixes and serial ranges from 100001."
     }
   },
   "not_yet_researched": [
     "MAZDA_BIANTE",
-    "MAZDA_CAROL",
-    "MAZDA_CX_30",
     "MAZDA_CX_8",
     "MAZDA_CX_9",
     "MAZDA_FAMILIA",
@@ -448,6 +562,7 @@
     "Mazda3, CX-5 and Mazda2 engine and chassis mappings are from official Mazda specification documents.",
     "BT-50 2020+ is Isuzu-derived; do not merge its 4JJ3/RZ4E engine families with earlier Ford-based BT-50 records.",
     "Bongo data is secondary-catalogue evidence only and must not be promoted to fully verified without primary Mazda corroboration.",
-    "No parts fitment or production eligibility is created."
+    "No parts fitment or production eligibility is created.",
+    "Two evidence profiles added 2026-12-11: CX-30 Japan DM-series and Carol HB37S/HB97S. Manufacturer specifications and chassis-series documentation are recorded; profiles remain pending review and not production eligible."
   ]
 }
