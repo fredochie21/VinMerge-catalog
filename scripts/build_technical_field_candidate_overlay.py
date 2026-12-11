@@ -67,8 +67,8 @@ def map_maintenance(rows, model_id, ref, rec, market, scope):
         "coolant_spec": ("coolant", "coolant_spec", "coolant_capacity"),
         "brake_fluid_spec": ("brake_fluid", "brake_fluid_spec"),
         "battery_spec": ("battery", "battery_spec"),
-        "tyre_spec": ("tyre", "tyres", "tyre_spec", "tyre_size", "raw_tyre_rim_spec_as_reported"),
-        "wheel_spec": ("wheel", "wheels", "wheel_spec", "wheel_size", "raw_tyre_rim_spec_as_reported")
+        "tyre_spec": ("tyre", "tyres", "tyre_spec", "tyre_size"),
+        "wheel_spec": ("wheel", "wheels", "wheel_spec", "wheel_size")
     }
     for field, keys in groups.items():
         val = pick(rec, keys)
@@ -172,6 +172,16 @@ def main():
                 "source_license_status": rec.get("source_license_status"),
                 "review_status": rec.get("status"), "asset_ingested": rec.get("asset_ingested", False)
             })
+    for model_fields in rows.values():
+        for field in FIELDS:
+            seen = set()
+            unique_evidence = []
+            for item in model_fields[field]["evidence"]:
+                marker = (item["source_ref"], canon(item["value"]))
+                if marker not in seen:
+                    seen.add(marker)
+                    unique_evidence.append(item)
+            model_fields[field]["evidence"] = unique_evidence
     field_summary = {}
     for field in FIELDS:
         models_with = [mid for mid, fs in rows.items() if fs[field]["evidence"]]
