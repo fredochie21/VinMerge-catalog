@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 50,
-    "manufacturers_with_partial_evidence": 50,
-    "manufacturers_remaining": 35,
-    "canonical_models_in_batches": 617,
-    "canonical_models_with_profiles": 280,
-    "profile_records": 302,
+    "manufacturer_batches": 51,
+    "manufacturers_with_partial_evidence": 51,
+    "manufacturers_remaining": 34,
+    "canonical_models_in_batches": 622,
+    "canonical_models_with_profiles": 285,
+    "profile_records": 307,
     "canonical_models_in_batches_not_yet_profiled": 337,
-    "canonical_models_not_in_any_batch": 208,
+    "canonical_models_not_in_any_batch": 203,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 188
+    "remaining_models_not_reserved": 183
   },
   "existing_agent_reservations": [
     {
@@ -516,6 +516,16 @@
       "canonical_models_not_yet_profiled": 0,
       "path": "enrichment/research/daf-export-configurations-batch-052-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "IVECO",
+      "canonical_models_in_batch": 5,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/iveco-export-configurations-batch-053-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "Previously unindexed IVECO batch 053 reconciled after the repository-wide Python validator discovered it. Five canonical Iveco models and five profile records are covered; evidence remains review-only and not production eligible."
     }
   ],
   "remaining_manufacturers": [
