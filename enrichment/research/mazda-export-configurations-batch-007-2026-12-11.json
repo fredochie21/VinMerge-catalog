@@ -17,7 +17,7 @@
     },
     {
       "canonical_model_id": "MAZDA_BIANTE",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "MAZDA_BONGO",
@@ -45,7 +45,7 @@
     },
     {
       "canonical_model_id": "MAZDA_CX_8",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "MAZDA_CX_9",
@@ -441,6 +441,83 @@
       ],
       "status": "DOCUMENTED_JDM_CONFIGURATION",
       "notes": "Mazda official 2025 specification identifies HB37S 660 DOHC and HB97S 660 DOHC VVT, both CVT, with 2WD/4WD variants. 2023 owner technical information identifies R06A and R06D 657 cc engines. HB97S is a mild-hybrid version; no high-voltage traction architecture is implied."
+    },
+    {
+      "model_id": "MAZDA_CX_8",
+      "family": "KG / first generation Japan",
+      "model_codes": [
+        "KG2P",
+        "KG5P"
+      ],
+      "engine_options": [
+        {
+          "code": "PY-VPS",
+          "displacement_cc": 2488,
+          "fuel": "petrol naturally aspirated",
+          "model_codes": [
+            "KG5P"
+          ]
+        },
+        {
+          "code": "PY-VPTS",
+          "displacement_cc": 2488,
+          "fuel": "petrol turbo",
+          "model_codes": [
+            "KG5P"
+          ]
+        },
+        {
+          "code": "SH-VPTS",
+          "displacement_cc": 2188,
+          "fuel": "diesel turbo",
+          "model_codes": [
+            "KG2P"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "SKYACTIV-DRIVE 6EC-AT"
+      ],
+      "source_ids": [
+        "mazda_cx8_2022_official_specs",
+        "mazda_cx8_chassis_serial_reference"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "Mazda Japan 2022 specifications identify KG5P with PY-VPS 2.488L petrol and PY-VPTS 2.488L turbo petrol, and KG2P with SH-VPTS 2.188L diesel; all listed with 6EC-AT and 2WD/4WD grade variations. Model-year and grade distinctions retained."
+    },
+    {
+      "model_id": "MAZDA_BIANTE",
+      "family": "CC / Japan",
+      "model_codes": [
+        "CC3FW",
+        "CCEAW",
+        "CCEFW",
+        "CCFFW"
+      ],
+      "engine_options": [
+        {
+          "code": "LF-VD",
+          "displacement_cc": 1998,
+          "fuel": "petrol"
+        },
+        {
+          "code": "LF-VDS",
+          "displacement_cc": 1998,
+          "fuel": "petrol; i-stop application"
+        },
+        {
+          "code": "L3-VE",
+          "displacement_cc": 2260,
+          "fuel": "petrol"
+        }
+      ],
+      "source_ids": [
+        "mazda_biante_official_manual_chassis",
+        "mazda_biante_official_engine_fuel",
+        "mazda_biante_official_recall"
+      ],
+      "status": "DOCUMENTED_JDM_FAMILY",
+      "notes": "Mazda owner manual identifies chassis series CC3FW/CCEAW/CCEFW/CCFFW and engine families LF-VD, LF-VDS and L3-VE, with regular fuel for LF engines and premium fuel for L3-VE. Mazda recall records identify specific CCEFW/CCEA W model-year chassis ranges. Exact chassis-to-engine pairing and transmission grade are not inferred from these pages."
     }
   ],
   "source_register": {
@@ -543,11 +620,34 @@
       "publisher": "Mazda Motor Corporation",
       "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/owner_support/accessories/info_lib-history/pdf/web_cat/carol/carol_2302.pdf#page=1",
       "locator": "Official accessory application table identifies HB37S and HB97S chassis prefixes and serial ranges from 100001."
+    },
+    "mazda_cx8_2022_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/cx-8/common/pdf/cx-8_specification_202211.pdf#page=20",
+      "locator": "Official 2022 Japan CX-8: KG5P PY-VPS 2.488L petrol and PY-VPTS 2.488L turbo; KG2P SH-VPTS 2.188L diesel; SKYACTIV-DRIVE 6EC-AT; 2WD/4WD grades."
+    },
+    "mazda_cx8_chassis_serial_reference": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/carlife/accessories/support/info_lib/now/common/pdf/ac-catalog/cx-8_2203.pdf#page=15",
+      "locator": "Official CX-8 accessory application lists KG2P and KG5P chassis prefixes and serial applicability."
+    },
+    "mazda_biante_official_manual_chassis": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/owner_support/manual/biante/",
+      "locator": "Official Biante manual index lists chassis CC3FW, CCEAW, CCEFW and CCFFW and corresponding manual serial applicability."
+    },
+    "mazda_biante_official_engine_fuel": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/30111.html",
+      "locator": "Official owner manual lists LF-VD/LF-VDS and L3-VE engine families and their required fuel grades."
+    },
+    "mazda_biante_official_recall": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www2.mazda.co.jp/service/recall/sca/20121122117/",
+      "locator": "Official service campaign identifies DBA-CCEFW and DBA-CCEAW Biante chassis serial ranges and 2.0L application."
     }
   },
   "not_yet_researched": [
-    "MAZDA_BIANTE",
-    "MAZDA_CX_8",
     "MAZDA_CX_9",
     "MAZDA_FAMILIA",
     "MAZDA_MPV",
@@ -563,6 +663,7 @@
     "BT-50 2020+ is Isuzu-derived; do not merge its 4JJ3/RZ4E engine families with earlier Ford-based BT-50 records.",
     "Bongo data is secondary-catalogue evidence only and must not be promoted to fully verified without primary Mazda corroboration.",
     "No parts fitment or production eligibility is created.",
-    "Two evidence profiles added 2026-12-11: CX-30 Japan DM-series and Carol HB37S/HB97S. Manufacturer specifications and chassis-series documentation are recorded; profiles remain pending review and not production eligible."
+    "Two evidence profiles added 2026-12-11: CX-30 Japan DM-series and Carol HB37S/HB97S. Manufacturer specifications and chassis-series documentation are recorded; profiles remain pending review and not production eligible.",
+    "Two additional Japan-market Mazda evidence profiles added 2026-12-11: CX-8 KG series and Biante CC series. Engine families are only paired to chassis codes where the manufacturer source expressly supports it; otherwise options remain unpaired. Pending review."
   ]
 }
