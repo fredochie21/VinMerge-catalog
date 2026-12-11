@@ -1,0 +1,240 @@
+{
+  "batch_id": "INFINITI-EXPORT-CONFIGURATIONS-BATCH-044-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "INFINITI_EX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "INFINITI_FX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "INFINITI_Q30",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "INFINITI_Q50",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "INFINITI_Q60",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "INFINITI_Q70",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX30",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX50",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX60",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX70",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "INFINITI_QX80",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "INFINITI_Q50",
+      "market": "North America 2016–2018",
+      "engine_options": [
+        {
+          "code": "VR30DDTT",
+          "displacement_cc": 2997,
+          "fuel": "petrol_turbo",
+          "transmission": "7AT"
+        },
+        {
+          "family": "2.0L turbo petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "transmission": "7AT"
+        }
+      ],
+      "drive_options": [
+        "RWD",
+        "AWD"
+      ],
+      "source_ids": [
+        "infiniti_q50_2016_manual",
+        "infiniti_q50_2018_manual"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY",
+      "notes": "Infiniti owner manuals identify VR30DDTT and 2.0L turbo gasoline engine variants; 7AT and RWD/AWD depend on grade. Exact 2.0L engine code is not asserted."
+    },
+    {
+      "model_id": "INFINITI_QX50",
+      "market": "North America 2014–2025",
+      "engine_options": [
+        {
+          "family": "3.7L V6",
+          "displacement_cc": 3696,
+          "fuel": "petrol",
+          "transmission": "7AT",
+          "production_period": "2014–2017"
+        },
+        {
+          "code": "KR20DDET",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo_VC",
+          "transmission": "CVT",
+          "production_period": "2018–2025"
+        }
+      ],
+      "drive_options": [
+        "RWD/AWD (first generation)",
+        "FWD/AWD (second generation)"
+      ],
+      "source_ids": [
+        "infiniti_qx50_official_specs",
+        "infiniti_qx50_2025_manual"
+      ],
+      "status": "DOCUMENTED_GENERATION_CONFIGURATION",
+      "notes": "Infiniti official page distinguishes first-generation 3.7L V6/7AT and second-generation 2.0L VC-Turbo/CVT; official owner manual identifies KR20DDET. Displacement remains null where the manufacturer source only states 2.0L."
+    },
+    {
+      "model_id": "INFINITI_QX60",
+      "market": "North America 2015",
+      "engine_options": [
+        {
+          "code": "VQ35DE",
+          "displacement_cc": 3498,
+          "fuel": "petrol",
+          "transmission": "CVT"
+        },
+        {
+          "family": "2.5L supercharged hybrid",
+          "displacement_cc": 2488,
+          "fuel": "hybrid_petrol",
+          "transmission": "CVT"
+        }
+      ],
+      "drive_options": [
+        "FWD",
+        "AWD"
+      ],
+      "source_ids": [
+        "infiniti_qx60_2015_manual"
+      ],
+      "status": "DOCUMENTED_ENGINE_CONFIGURATION",
+      "notes": "Infiniti official owner manual identifies VQ35DE 3,498 cc and 2.5L hybrid powertrain family; CVT, FWD/AWD vary by grade."
+    },
+    {
+      "model_id": "INFINITI_QX80",
+      "market": "North America 2018–2021",
+      "engine": {
+        "code": "VK56VD",
+        "displacement_cc": 5552,
+        "fuel": "petrol"
+      },
+      "transmission": "7-speed automatic",
+      "drive_options": [
+        "RWD",
+        "All-Mode 4WD"
+      ],
+      "source_ids": [
+        "infiniti_qx80_2021_brochure",
+        "infiniti_qx80_2018_manual"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Infiniti official brochure/manual identifies 5.6L VK56VD V8, 7-speed automatic and RWD/available 4WD. The 2025+ 3.5L twin-turbo QX80 is a new generation and not mapped here."
+    },
+    {
+      "model_id": "INFINITI_Q60",
+      "market": "North America 2017–2022",
+      "engine": {
+        "code": "VR30DDTT",
+        "displacement_cc": 2997,
+        "fuel": "petrol_turbo"
+      },
+      "transmission": "7-speed automatic",
+      "drive_options": [
+        "RWD",
+        "AWD"
+      ],
+      "source_ids": [
+        "infiniti_q60_2018_specs"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY",
+      "notes": "Infiniti official Q60 technical documentation identifies 3.0L twin-turbo V6 VR30DDTT and 7AT; RWD/AWD and output are grade-specific."
+    }
+  ],
+  "source_register": {
+    "infiniti_q50_2016_manual": {
+      "publisher": "Infiniti USA",
+      "url": "https://admin.owners.infinitiusa.com/content/manualsandguides/Q50/2016/2016-Q50-owner-manual-and-maintenance-info.pdf#page=440",
+      "locator": "Q50 engine serial/identification section distinguishes VR30DDTT and 2.0L turbo gasoline engines"
+    },
+    "infiniti_q50_2018_manual": {
+      "publisher": "Infiniti USA",
+      "url": "https://admin.owners.infinitiusa.com/content/manualsandguides/Q50/2018/2018-Q50-owner-manual-and-maintenance-info.pdf#page=434",
+      "locator": "Q50 RWD/AWD model distinctions by VR30DDTT and 2.0L turbo"
+    },
+    "infiniti_qx50_official_specs": {
+      "publisher": "Infiniti USA",
+      "url": "https://www.infinitiusa.com/vehicles/discontinued-vehicles/qx50.html",
+      "locator": "QX50 3.7L V6 2014–2017, 2.0L VC-Turbo 2018–2025; 7AT/CVT; RWD/AWD/FWD by generation"
+    },
+    "infiniti_qx50_2025_manual": {
+      "publisher": "Infiniti USA",
+      "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx50/2025/2025-infiniti-qx50-owner-manual.pdf#page=473",
+      "locator": "2.0L four-cylinder KR20DDET engine model"
+    },
+    "infiniti_qx60_2015_manual": {
+      "publisher": "Infiniti USA",
+      "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2015/2015-infiniti-qx60-owner-manual.pdf#page=519",
+      "locator": "QX60 VQ35DE 3,498 cc V6; CVT; hybrid variant separate"
+    },
+    "infiniti_qx80_2021_brochure": {
+      "publisher": "Infiniti USA",
+      "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/vehicle-brochures/2021/2021-infiniti-qx80-brochure-en.pdf#page=4",
+      "locator": "QX80 5.6L V8, 7-speed automatic, RWD or All-Mode 4WD"
+    },
+    "infiniti_qx80_2018_manual": {
+      "publisher": "Infiniti USA",
+      "url": "https://admin.owners.infinitiusa.com/content/manualsandguides/QX80/2018/2018-qx80-owner-manual.pdf#page=19",
+      "locator": "VK56VD engine identification and engine compartment"
+    },
+    "infiniti_q60_2018_specs": {
+      "publisher": "Infiniti USA",
+      "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/q60/2018/2018-q60-owner-manual.pdf#page=434",
+      "locator": "Q60 VR30DDTT 3.0L twin-turbo V6 and 7-speed automatic"
+    }
+  },
+  "not_yet_researched": [
+    "INFINITI_EX",
+    "INFINITI_FX",
+    "INFINITI_Q30",
+    "INFINITI_Q70",
+    "INFINITI_QX30",
+    "INFINITI_QX70"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Infiniti Batch 044 includes five partially researched canonical models; six remain queued.",
+    "Infiniti engine families VR30DDTT, VQ35DE, VK56VD and KR20DDET are retained only where official manuals/specifications identify them.",
+    "QX50 generation 1 and generation 2 are distinct architectures; the same commercial name does not imply same engine/transmission/drivetrain.",
+    "The 2025+ QX80 3.5L twin-turbo is a new generation and not mixed with the 5.6L VK56VD configuration.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
