@@ -25,7 +25,7 @@
     },
     {
       "canonical_model_id": "MITSUBISHI_ECLIPSE_CROSS",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "MITSUBISHI_FIGHTER",
@@ -192,6 +192,38 @@
       ],
       "status": "IDENTITY_AND_ENGINE_ONLY",
       "notes": "The source lists KB9T with 6G74 but does not provide displacement, drivetrain, destination or full production window. Do not promote this to a complete export configuration."
+    },
+    {
+      "profile_key": "MITSUBISHI_ECLIPSE_CROSS_4B40_EXPORT_001",
+      "canonical_model_id": "MITSUBISHI_ECLIPSE_CROSS",
+      "family": "Eclipse Cross first-generation export-market 1.5T",
+      "market_scope": "Europe, Australia and North America official 2017–2018 launch specifications; destination-specific outputs are not combined",
+      "production_period": "from 2017-10 export shipments; exact market end dates not asserted",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "4B40",
+          "displacement_cc": 1498,
+          "fuel": "petrol_turbo",
+          "configuration": "direct-injection MIVEC turbo"
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmission_options": [
+        "6-speed manual (Europe 2WD)",
+        "8-speed CVT with Sport Mode (2WD/4WD)"
+      ],
+      "configuration_status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "confidence": "HIGH_FOR_1.5T_LAUNCH_VARIANTS",
+      "source_ids": [
+        "mitsubishi_eclipse_cross_europe_launch_specs",
+        "mitsubishi_eclipse_cross_4b40_specs",
+        "mitsubishi_eclipse_cross_australia_specs"
+      ],
+      "notes": "Mitsubishi's Europe shipment release specifies the 1.5L direct-injection turbo with 6MT/2WD or 8-speed Sport Mode CVT/2WD or 4WD. The Australian launch spec documents the 1.5L turbo with 8-speed CVT and 2WD/4WD. Mitsubishi's technical specification identifies engine code 4B40 and 1.498 L displacement. Do not infer the separate 2.2L diesel/8AT variant from this 1.5T profile; no chassis code or universal market power output is assigned."
     }
   ],
   "source_register": {
@@ -209,13 +241,27 @@
       "publisher": "Astemo Japan aftermarket catalogue (secondary)",
       "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/10000_MITSUBISHI_car_list_250404.pdf#page=3",
       "locator": "Pajero V83W/V93W 6G72; V87W/V97W 6G75; V88W/V98W 4M41; KB9T Triton 6G74"
+    },
+    "mitsubishi_eclipse_cross_europe_launch_specs": {
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2017/20171003_2.html",
+      "locator": "3 October 2017 Europe launch specifications: 1.5L direct-injection turbo; 6MT/2WD or 8-speed CVT/2WD and 4WD."
+    },
+    "mitsubishi_eclipse_cross_4b40_specs": {
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://mmc-origin.renewal.mitsubishi-motors.com/lineup/eclipse-cross/spec/spe_02.html",
+      "locator": "Official technical specification identifies 4B40 direct-injection MIVEC turbo, 1.498 L."
+    },
+    "mitsubishi_eclipse_cross_australia_specs": {
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2017/20171128_1.html",
+      "locator": "28 November 2017 Australia shipment release; 1.5L turbo, 8-speed Sport Mode CVT, 2WD/4WD."
     }
   },
   "not_yet_researched": [
     "MITSUBISHI_ATTRAGE",
     "MITSUBISHI_CANTER",
     "MITSUBISHI_COLT",
-    "MITSUBISHI_ECLIPSE_CROSS",
     "MITSUBISHI_FIGHTER",
     "MITSUBISHI_GALANT",
     "MITSUBISHI_LANCER",
