@@ -340,6 +340,41 @@
       ],
       "status": "DOCUMENTED_EXPORT_POWERTRAIN_FAMILY",
       "notes": "Kia Lebanon spec sheet confirms engine capacities and transmission families; Kia service bundle distinguishes SP2 from SP2i. Drive/market combinations require separate model-code/grade evidence."
+    },
+    {
+      "profile_key": "KIA_SPORTAGE_NQ5_MAURITIUS_2022_001",
+      "canonical_model_id": "KIA_SPORTAGE",
+      "family": "NQ5 fifth-generation Sportage Mauritius 2022 export specification",
+      "market_scope": "Mauritius-market 2022 brochure; other destination powertrain availability excluded",
+      "production_period": "2022 brochure specification; exact VIN/build boundaries not stated",
+      "model_codes": [
+        "NQ5"
+      ],
+      "engine_options": [
+        {
+          "family": "1.6L Turbo GDI gasoline",
+          "displacement_cc": 1598,
+          "fuel": "petrol_turbo",
+          "transmission": "7-speed DCT",
+          "drivetrain_options": [
+            "2WD",
+            "AWD"
+          ]
+        },
+        {
+          "family": "1.6L Turbo CRDI diesel",
+          "displacement_cc": 1598,
+          "fuel": "diesel_turbo",
+          "transmission": "7-speed DCT",
+          "drivetrain": "2WD"
+        }
+      ],
+      "configuration_status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "confidence": "HIGH_FOR_MAURITIUS_BROCHURE",
+      "source_ids": [
+        "kia_sportage_2022_mauritius_brochure"
+      ],
+      "notes": "Kia Mauritius 2023 brochure for the 2022 Sportage lists 1.6L Turbo GDI gasoline and 1.6L Turbo CRDI diesel, both with 7-speed DCT; AWD is listed for the gasoline variant only. Grade-level fitment and other markets are not inferred."
     }
   ],
   "source_register": {
@@ -402,6 +437,11 @@
       "publisher": "Kia Lebanon",
       "url": "https://www.kia.com/lb/showroom/seltos/specification.html",
       "locator": "Seltos SP2 1.6 MPI 1,591 cc, 2.0 Atkinson 1,999 cc and 1.6 T-GDI 1,591 cc; 6MT/6AT/CVT/7DCT"
+    },
+    "kia_sportage_2022_mauritius_brochure": {
+      "publisher": "Kia Motors",
+      "url": "https://www.kia.com/content/dam/kwcms/mu/en/pdf/brochure/2023/KIA-SPORTAGE-2022-PIO.pdf#page=2",
+      "locator": "2022 Sportage Mauritius brochure: 1.6T GDI petrol / 1.6T CRDI diesel, 7DCT; AWD option only on petrol."
     }
   },
   "not_yet_researched": [
