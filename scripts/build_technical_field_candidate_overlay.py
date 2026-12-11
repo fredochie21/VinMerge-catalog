@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Build a research-only, source-linked technical-field candidate overlay.
+
+This does not edit the authoritative 825-model matrix and does not award verification.
+Only explicitly named source fields are mapped; descriptive transmission labels and
+unlicensed/unverified imagery are not promoted into technical identity fields.
+"""
+import argparse, hashlib, json, subprocess
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE_REF = "origin/enrich/evidence-pilot-jdm-2026-12-06"
+FIELDS = [
+    "vin_wmi", "vin_vds", "vin_position_rules", "chassis_frame_identifiers",
+    "manufacturer_model_codes", "engine_codes", "transmission_codes",
+    "production_phase_identifiers", "maintenance_intervals", "engine_oil_spec",
+    "transmission_fluid_spec", "differential_transfer_fluids", "coolant_spec",
+    "brake_fluid_spec", "battery_spec", "tyre_spec", "wheel_spec",
+    "vehicle_imagery_rights", "oem_parts_evidence"
+]
+
+def read_source(path):
+    raw = subprocess.run(["git", "show", f"{SOURCE_REF}:{path}"], check=True,
+                         capture_output=True, text=True, encoding="utf-8").stdout
+    return json.loads(raw)
+
+def canon(value):
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+def has(value):
+    return value is not None and value != "" and value != [] and value != {}
+
+def add(rows, model_id, field, ref, value, market=None, scope=None):
+    if model_id not in rows or field not in FIELDS or not has(value):
+        return
+    rows[model_id][field]["evidence"].append({
+        "source_ref": ref, "value": value, "market": market, "scope": scope,
+        "status": "PENDING_REVIEW_NOT_VERIFIED"
+    })
+
+def pick(obj, keys):
+    return {k: obj[k] for k in keys if k in obj and has(obj[k])}
+
+def map_maintenance(rows, model_id, ref, rec, market, scope):
+    if any(k in rec for k in ("interval", "intervals", "service_interval", "maintenance_schedule", "service_schedule")):
+        add(rows, model_id, "maintenance_intervals", ref, pick(rec, ("interval", "intervals", "service_interval", "maintenance_schedule", "service_schedule")), market, scope)
+    groups = {
+        "engine_oil_spec": ("engine_oil", "engine_oil_spec", "oil_specification"),
+        "transmission_fluid_spec": ("automatic_transmission", "transmission_fluid", "transmission_oil"),
+        "differential_transfer_fluids": ("differential", "transfer_case", "differential_fluid", "transfer_fluid"),
+        "coolant_spec": ("coolant", "coolant_spec", "coolant_capacity"),
+        "brake_fluid_spec": ("brake_fluid", "brake_fluid_spec"),
+        "battery_spec": ("battery", "battery_spec"),
+        "tyre_spec": ("tyre", "tyres", "tyre_spec", "tyre_size"),
+        "wheel_spec": ("wheel", "wheels", "wheel_spec", "wheel_size")
+    }
+    for field, keys in groups.items():
+        val = pick(rec, keys)
+        if val:
+            add(rows, model_id, field, ref, val, market, scope)
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--output", type=Path, default=Path("/tmp/vinmerge-technical-field-candidate-overlay-2026-12-11.json"))
+    args = ap.parse_args()
+    crosswalk = json.loads((ROOT / "orchestration/ledger/jdm_evidence_pilot_825_crosswalk_2026-12-11.json").read_text(encoding="utf-8"))
+    rows = {m["canonical_model_id"]: {f: {"evidence": []} for f in FIELDS} for m in crosswalk["models"]}
+    profile_to_model = {}
+    profile_lookup = {}
+    batches = crosswalk["source_evidence_batches"]
+    image_candidates = []
+    counts = Counter()
+    for meta in batches:
+        batch = read_source(meta["path"])
+        bid = meta["id"]
+        for p in batch.get("profiles", []):
+            key = p.get("profile_key") or p.get("key")
+            mid = p.get("canonical_model_id_candidate")
+            if not mid or mid not in rows or not key:
+                continue
+            profile_to_model[(bid, key)] = mid
+            profile_lookup[(bid, key)] = p
+            ref = f"{bid}:{key}"
+            market = p.get("market") or p.get("market_scope")
+            scope = p.get("document_scope") or p.get("scope_level")
+            claims = p.get("claims") if isinstance(p.get("claims"), dict) else {}
+            add(rows, mid, "vin_wmi", ref, pick(p, ("wmi", "manufacturer_wmi_routing")), market, scope)
+            add(rows, mid, "vin_vds", ref, pick(p, ("vds", "vds_codes", "vds_pattern")), market, scope)
+            add(rows, mid, "vin_position_rules", ref, pick(p, ("vin_position_rules", "vin_structure", "vin_positions")), market, scope)
+            add(rows, mid, "chassis_frame_identifiers", ref, pick(p, ("frame_prefix", "frame_codes", "chassis_codes", "chassis_frame_codes")) or pick(claims, ("frame_codes", "chassis_codes", "chassis_frame_codes")), market, scope)
+            add(rows, mid, "manufacturer_model_codes", ref, pick(p, ("model_codes", "type_code", "manufacturer_model_codes")) or pick(claims, ("model_codes", "type_code")), market, scope)
+            engine = pick(p, ("engine_code", "engine_codes")) or pick(claims, ("engine_code", "engine_codes"))
+            if not engine and isinstance(p.get("engine"), str):
+                engine = {"engine": p["engine"]}
+            if not engine and isinstance(p.get("engine"), dict):
+                engine = {"engine": p["engine"]}
+            if not engine and isinstance(p.get("engine_options"), list):
+                engine = {"engine_options": [x.get("code") for x in p["engine_options"] if isinstance(x, dict) and x.get("code")]}
+            add(rows, mid, "engine_codes", ref, engine, market, scope)
+            add(rows, mid, "transmission_codes", ref, pick(p, ("transmission_code", "transmission_codes")) or pick(claims, ("transmission_code", "transmission_codes")), market, scope)
+            add(rows, mid, "production_phase_identifiers", ref, pick(p, ("generation", "production_period", "model_year")) or pick(claims, ("generation", "production_period", "model_year")) or pick(p, ("document_scope",)), market, scope)
+            maintenance_evidence = claims.get("maintenance_evidence")
+            if isinstance(maintenance_evidence, dict):
+                map_maintenance(rows, mid, ref + ":maintenance", maintenance_evidence, market, scope)
+        for rec in batch.get("maintenance", []) + batch.get("maintenance_records", []) + batch.get("service_records", []):
+            key = rec.get("profile_key") or rec.get("key")
+            mid = rec.get("canonical_model_id") or rec.get("canonical_model_id_candidate") or profile_to_model.get((bid, key))
+            if not mid or mid not in rows:
+                continue
+            digest = hashlib.sha256(canon(rec).encode("utf-8")).hexdigest()
+            ref = f"{bid}:maintenance:{digest}"
+            map_maintenance(rows, mid, ref, rec, rec.get("market"), rec.get("scope") or rec.get("document_scope"))
+        for rec in batch.get("fitments", []):
+            key = rec.get("profile_key")
+            mid = profile_to_model.get((bid, key))
+            if not mid or mid not in rows:
+                continue
+            parts = pick(rec, ("manufacturer_part_number", "oe_reference", "stock_number", "part_number", "quantity", "position"))
+            if parts:
+                digest = hashlib.sha256(canon(rec).encode("utf-8")).hexdigest()
+                add(rows, mid, "oem_parts_evidence", f"{bid}:fitment:{digest}", parts, rec.get("market"), rec.get("notes"))
+        for rec in batch.get("images", []):
+            key = rec.get("profile_key")
+            mid = profile_to_model.get((bid, key))
+            if not mid:
+                continue
+            image_candidates.append({
+                "canonical_model_id": mid, "source_ref": f"{bid}:image:{hashlib.sha256(canon(rec).encode('utf-8')).hexdigest()}",
+                "profile_key": key, "license": rec.get("license"),
+                "source_license_status": rec.get("source_license_status"),
+                "review_status": rec.get("status"), "asset_ingested": rec.get("asset_ingested", False)
+            })
+    field_summary = {}
+    for field in FIELDS:
+        models_with = [mid for mid, fs in rows.items() if fs[field]["evidence"]]
+        refs = sum(len(fs[field]["evidence"]) for fs in rows.values())
+        field_summary[field] = {"models_with_candidate_evidence": len(models_with), "candidate_source_refs": refs}
+        for mid, fs in rows.items():
+            evidence = fs[field]["evidence"]
+            fs[field] = {
+                "status": "CANDIDATE_EVIDENCE_PENDING_REVIEW" if evidence else "NO_EXPLICIT_CANDIDATE_FIELD",
+                "source_refs": sorted({x["source_ref"] for x in evidence}),
+                "candidate_value_count": len({canon(x["value"]) for x in evidence}),
+                "market_scopes": sorted({str(x["market"]) for x in evidence if x["market"]}),
+                "evidence": evidence
+            }
+    result = {
+        "schema_version": "1.0.0",
+        "status": "RESEARCH_OVERLAY_NOT_AUTHORITATIVE_MATRIX",
+        "source_branch": SOURCE_REF,
+        "canonical_models": len(rows),
+        "tracked_fields": len(FIELDS),
+        "field_summary": field_summary,
+        "image_candidates_pending_review": {"count": len(image_candidates), "rights_cleared_count": sum(x["source_license_status"] == "LICENSE_CLEARED" and x["review_status"] == "VERIFIED" for x in image_candidates), "records": image_candidates},
+        "models": [{"canonical_model_id": mid, "fields": fs} for mid, fs in sorted(rows.items())],
+        "policy": "This overlay records explicitly named source claims and their exact batch/profile references only. It does not change the authoritative field matrix, certify market applicability, create fitment, clear image rights or approve customer-facing release. Descriptive transmission labels are deliberately excluded from transmission_codes."
+    }
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(json.dumps({"output": str(args.output), "canonical_models": len(rows), "field_summary": field_summary, "image_candidates": len(image_candidates)}, indent=2))
+
+if __name__ == "__main__":
+    main()
