@@ -60,7 +60,7 @@ jobs:
 
           root = Path(".")
           index = json.loads((root / "orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json").read_text())
-          batches = sorted((root / "enrichment/research").glob("*batch-*.json"))
+          batches = sorted((root / "enrichment/research").glob("*-export-configurations-batch-*.json"))
           assert len(batches) == index["totals"]["manufacturer_batches"] == 51
 
           profile_models, profile_records = set(), 0
