@@ -96,7 +96,10 @@
   "counts": {
     "canonical_models": 825,
     "tracked_fields": 19,
-    "field_slots": 15675
+    "field_slots": 15675,
+    "fields_with_external_source_evidence": 9,
+    "models_with_field_evidence": 2,
+    "direct_field_values_recorded": 24
   },
   "models": [
     {
@@ -47707,9 +47710,11 @@
           "field_value_count": 0
         },
         "battery_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_biante_battery_data"
+          ],
+          "field_value_count": 5
         },
         "tyre_spec": {
           "status": "GAP",
@@ -48391,34 +48396,51 @@
           "field_value_count": 0
         },
         "maintenance_intervals": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_cx8_oil_service_data",
+            "mazda_cx8_filter_service_data",
+            "mazda_cx8_atf_diff_transfer_data",
+            "mazda_cx8_coolant_service_data",
+            "mazda_cx8_brake_fluid_data",
+            "mazda_cx8_tyre_wheel_data"
+          ],
+          "field_value_count": 6
         },
         "engine_oil_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_cx8_oil_service_data"
+          ],
+          "field_value_count": 3
         },
         "transmission_fluid_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_cx8_atf_diff_transfer_data"
+          ],
+          "field_value_count": 3
         },
         "differential_transfer_fluids": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_cx8_atf_diff_transfer_data"
+          ],
+          "field_value_count": 2
         },
         "coolant_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_cx8_coolant_service_data"
+          ],
+          "field_value_count": 3
         },
         "brake_fluid_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_cx8_brake_fluid_data"
+          ],
+          "field_value_count": 1
         },
         "battery_spec": {
           "status": "GAP",
@@ -48426,14 +48448,20 @@
           "field_value_count": 0
         },
         "tyre_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_cx8_tyre_wheel_data",
+            "mazda_cx8_2022_grade_tyre_equipment"
+          ],
+          "field_value_count": 2
         },
         "wheel_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_cx8_tyre_wheel_data",
+            "mazda_cx8_2022_grade_tyre_equipment"
+          ],
+          "field_value_count": 2
         },
         "vehicle_imagery_rights": {
           "status": "GAP",
@@ -84249,5 +84277,6 @@
         }
       }
     }
-  ]
+  ],
+  "notes": "Field evidence status means source-backed values are recorded in the technical evidence overlay but remain pending cross-market review. The source refs are exact IDs in enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json. All other field slots retain their prior inherited-slice statuses."
 }
