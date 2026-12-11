@@ -51,6 +51,13 @@ Added `orchestration/ledger/field_completion_matrix_825_2026-12-11.json`:
 - 15,675 model-field slots.
 Statuses are inherited from the existing 14-slice progress ledger and are explicitly labelled as slice-level only. Empty source-reference arrays and zero field-value counts prevent false field-level completion claims.
 
+
+## Technical enrichment advanced concurrently with model coverage
+Added `enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json` and updated the 825-model field matrix with 27 source-backed field values across nine field slots for two existing Mazda profiles:
+- **CX-8 KG / Japan:** engine-specific oil intervals and grades/capacities for PY-VPS (2.5 petrol), PY-VPTS (2.5T petrol) and SH-VPTS (2.2 diesel); ATF FZ capacities; AWD SG1 differential/transfer data; brake-fluid and coolant intervals/capacities; air/fuel filter service intervals; JP tyre/wheel sizes, pressures, rotation interval and wheel-nut torque.
+- **Biante CC / Japan:** five battery configurations covering LF-VD 2WD/4WD, LF-VDS main and auxiliary batteries, and L3-VE.
+All values remain `EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW`; JP service data is not assumed to apply to Kenyan or East African imports without exact vehicle/market validation. No battery interchange, OEM part fitment or production eligibility is inferred. The workflow now validates these field-level source references and review-only controls.
+
 ## Branch divergence
 At the latest compare:
 - research branch vs main: 177 commits ahead, 36 behind; merge base `63c7f49c26a0af00dc78821bae289293c2e4078c`.
