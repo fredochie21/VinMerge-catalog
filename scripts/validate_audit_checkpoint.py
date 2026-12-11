@@ -82,10 +82,13 @@ def main() -> int:
         actual = by_id[mid].get("identifier_fields", {}).get("wmi", [])
         if value not in actual:
             errors.append(f"WMI: {mid} does not contain {value!r} at identifier_fields.wmi")
+        exception_type = item.get("exception_type")
         if value in ALLOWED_VALID_WMI:
-            errors.append(f"WMI: valid three-character WMI {value} incorrectly listed as exception")
-        if len(value) == 3 and re.fullmatch(r"[A-Z0-9]{3}", value):
-            errors.append(f"WMI: {mid}/{value} is a valid three-character string; explain a non-length exception or remove it")
+            errors.append(f"WMI: accepted valid WMI {value} incorrectly listed as exception")
+        if exception_type not in {"length", "manufacturer_assignment", "namespace", "market_scope", "other"}:
+            errors.append(f"WMI: {mid}/{value} has invalid or missing exception_type")
+        if exception_type == "length" and len(value) == 3 and re.fullmatch(r"[A-Z0-9]{3}", value):
+            errors.append(f"WMI: {mid}/{value} is three characters and cannot be a length exception")
         if not item.get("reason") or not item.get("source_ref"):
             errors.append(f"WMI: {mid}/{value} lacks reason/source_ref")
 
@@ -101,6 +104,12 @@ def main() -> int:
         if key in seen_groups:
             errors.append(f"Duplicate group repeated: {key}")
         seen_groups.add(key)
+        actual_members = {
+            rec["model_id"] for rec in records
+            if value in rec.get("identifier_fields", {}).get(FIELD_MAP[ns], [])
+        }
+        if set(mids) != actual_members:
+            errors.append(f"Duplicate group {key}: listed membership differs from catalogue membership")
         for mid in mids:
             if mid not in by_id or value not in by_id[mid].get("identifier_fields", {}).get(FIELD_MAP[ns], []):
                 errors.append(f"Duplicate group {key}: {mid} does not contain value in namespace")
