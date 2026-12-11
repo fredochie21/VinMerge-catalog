@@ -12,16 +12,16 @@
   "totals": {
     "canonical_models": 825,
     "manufacturers_in_gap_ledger": 85,
-    "manufacturer_batches": 29,
-    "manufacturers_with_partial_evidence": 29,
-    "manufacturers_remaining": 56,
-    "canonical_models_in_batches": 463,
-    "canonical_models_with_profiles": 146,
-    "profile_records": 161,
-    "canonical_models_in_batches_not_yet_profiled": 317,
-    "canonical_models_not_in_any_batch": 362,
+    "manufacturer_batches": 31,
+    "manufacturers_with_partial_evidence": 31,
+    "manufacturers_remaining": 54,
+    "canonical_models_in_batches": 482,
+    "canonical_models_with_profiles": 155,
+    "profile_records": 170,
+    "canonical_models_in_batches_not_yet_profiled": 327,
+    "canonical_models_not_in_any_batch": 343,
     "reserved_by_existing_agent_task": 20,
-    "remaining_models_not_reserved": 342
+    "remaining_models_not_reserved": 323
   },
   "existing_agent_reservations": [
     {
@@ -315,6 +315,24 @@
       "canonical_models_not_yet_profiled": 3,
       "path": "enrichment/research/byd-export-configurations-batch-031-2026-12-11.json",
       "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CHERY",
+      "canonical_models_in_batch": 10,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/chery-export-configurations-batch-032-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "GEELY",
+      "canonical_models_in_batch": 9,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/geely-export-configurations-batch-033-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
     }
   ],
   "remaining_manufacturers": [
@@ -411,22 +429,6 @@
         "CHANGAN_EADO",
         "CHANGAN_HUNTER",
         "CHANGAN_STAR"
-      ]
-    },
-    {
-      "make": "CHERY",
-      "model_count": 10,
-      "canonical_model_ids": [
-        "CHERY_ARRIZO_3",
-        "CHERY_ARRIZO_5",
-        "CHERY_ARRIZO_7",
-        "CHERY_ARRIZO_8",
-        "CHERY_TIGGO_2",
-        "CHERY_TIGGO_3",
-        "CHERY_TIGGO_4",
-        "CHERY_TIGGO_5",
-        "CHERY_TIGGO_7",
-        "CHERY_TIGGO_8"
       ]
     },
     {
@@ -590,21 +592,6 @@
         "GAC_GS4",
         "GAC_GS5",
         "GAC_GS8"
-      ]
-    },
-    {
-      "make": "GEELY",
-      "model_count": 9,
-      "canonical_model_ids": [
-        "GEELY_ATLAS",
-        "GEELY_AZKARRA",
-        "GEELY_COOLRAY",
-        "GEELY_EMGRAND",
-        "GEELY_GEOMETRY_C",
-        "GEELY_GX3_PRO",
-        "GEELY_MONJARO",
-        "GEELY_OKAVANGO",
-        "GEELY_STARRAY"
       ]
     },
     {
@@ -1049,9 +1036,9 @@
     "All evidence remains research-only until independent review and exact market/model-code reconciliation."
   ],
   "notes": [
-    "Manufacturer batches cover all canonical model IDs for each of the 29 listed manufacturers, including explicit unprofiled queues. Toyota Batch 003 contains all 38 Toyota canonical models; Lexus Batch 014 contains all 13 Lexus canonical models.",
+    "Manufacturer batches cover all canonical model IDs for each of the 31 listed manufacturers, including explicit unprofiled queues.",
     "Manufacturer evidence profiles are partial research records and do not change the authoritative gap-ledger status until reviewed and integrated.",
     "Volvo_Cars and VOLVO, and Mitsubishi_Fuso and FUSO, remain separate namespaces pending the accepted namespace audit.",
-    "MG and BYD are included in batches 030 and 031; remaining manufacturers and model IDs are recalculated from the authoritative gap ledger."
+    "MG, BYD, Chery and Geely are included in batches 030–033; remaining manufacturers and model IDs are recalculated from the authoritative gap ledger."
   ]
 }
