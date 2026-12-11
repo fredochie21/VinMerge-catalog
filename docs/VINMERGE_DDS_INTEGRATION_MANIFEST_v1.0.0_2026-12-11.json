@@ -41,7 +41,15 @@
     "crosswalk_profile_references": 3258,
     "crosswalk_profile_references_with_keys": 3258,
     "source_evidence_batches": 63,
-    "crosswalk_note": "The committed 825-model crosswalk contains 3,258 profile-reference entries with non-empty profile keys across 63 source batches. This verifies pointer inventory, not claim-level uniqueness or exact configuration equivalence."
+    "crosswalk_note": "The committed 825-model crosswalk contains 3,258 profile-reference entries with non-empty profile keys across 63 source batches. This verifies pointer inventory, not claim-level uniqueness or exact configuration equivalence.",
+    "payload_profile_records": 3258,
+    "crosswalk_payload_reconciliation": "PASS",
+    "crosswalk_missing_references": 0,
+    "orphan_payload_profiles": 0,
+    "payload_model_candidate_mismatches": 0,
+    "duplicate_profile_keys": 0,
+    "exact_profile_key_overlap_with_manufacturer_batches": 0,
+    "note": "All 3,258 crosswalk profile references resolve to exact source batch/key entries across 63 batches. No payloads copied. Exact profile-key overlap with the current manufacturer batches is zero; this does not prove semantic non-overlap because 270 of the 311 manufacturer profile records have no stable profile_key and require claim/configuration-level reconciliation."
   },
   "customer_facing_release_gates": {
     "vehicle_decoding": {
@@ -107,7 +115,10 @@
     "jdm_825_model_pointer_crosswalk": "PASS",
     "identifier_snapshot_audit": "FAIL_EXPECTED_GATE",
     "audit_case_register": "BLOCKED_EXACT_CASE_ROWS_AND_CORRECTED_SNAPSHOT_NOT_RECOVERED",
-    "interpretation": "The workflow job concluded success because the identifier audit is handled as a diagnostic gate; its internal audit step failed on the 56-versus-246 transmission count. Job success is not production audit approval."
+    "interpretation": "The workflow job concluded success because the identifier audit is handled as a diagnostic gate; its internal audit step failed on the 56-versus-246 transmission count. Job success is not production audit approval.",
+    "latest_research_validation_run_id": 48786261828,
+    "jdm_reference_reconciliation": "PASS: 3,258/3,258 references; 63/63 source batches; 987 fitment, 880 maintenance, 812 imagery counts reconcile; zero copied payloads.",
+    "identifier_audit": "BLOCKED: LFS snapshot descriptive transmission assignments 56 versus historical Library 246; exact accepted case register not recovered."
   },
   "next_actions": [
     "Export exact identifier exception rows from the repository LFS snapshot and historical Library snapshot, including source evidence, then produce a per-model/per-field diff.",
@@ -116,5 +127,13 @@
     "Continue the 337 unprofiled batched models and 183 unreserved outside-batch models; do not reassign the 20 Gemini reservations.",
     "Populate the 825-model technical matrix with source-linked field values and keep pending-market-review distinct from verified.",
     "Prepare a file-level PR #19 integration plan against upstream changes; retain the PR as draft until audit and independent review gates pass."
-  ]
+  ],
+  "manufacturer_profile_key_audit": {
+    "profile_records": 311,
+    "records_with_profile_key": 41,
+    "records_without_profile_key": 270,
+    "duplicate_profile_keys": 0,
+    "exact_key_overlap_with_jdm_pilot": 0,
+    "semantic_overlap_review": "REQUIRED_FOR_270_UNKEYED_RECORDS"
+  }
 }
