@@ -1,0 +1,261 @@
+{
+  "batch_id": "LEXUS-EXPORT-CONFIGURATIONS-BATCH-014-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "LEXUS_CT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LEXUS_ES",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LEXUS_GS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LEXUS_GX",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LEXUS_HS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LEXUS_IS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LC",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LEXUS_LX",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LEXUS_NX",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LEXUS_RC",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LEXUS_RX",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LEXUS_UX",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "LEXUS_RX",
+      "generation": "4th generation / AL20 representative export",
+      "market": "North America",
+      "powertrains": [
+        {
+          "model": "RX 350",
+          "engine": "2GR-FKS",
+          "displacement_cc": 3456,
+          "fuel": "petrol",
+          "transmission": "8AT",
+          "drive": [
+            "FWD",
+            "AWD"
+          ]
+        },
+        {
+          "model": "RX 450h",
+          "engine": "2GR-FXS",
+          "displacement_cc": 3456,
+          "fuel": "hybrid_petrol",
+          "transmission": "hybrid eCVT",
+          "drive": "AWD"
+        }
+      ],
+      "source_ids": [
+        "lexus_rx_2016_press"
+      ],
+      "status": "DOCUMENTED_EXPORT_POWERTRAIN",
+      "notes": "Lexus official 2016 release identifies 2GR-FKS RX 350 and 2GR-FXS RX 450h; drive differs by grade. Do not apply this engine family to current RX 350h/500h."
+    },
+    {
+      "model_id": "LEXUS_NX",
+      "generation": "AZ20 current export",
+      "market": "North America",
+      "powertrains": [
+        {
+          "model": "NX 350",
+          "engine": "T24A-FTS",
+          "displacement_cc": 2393,
+          "fuel": "petrol_turbo",
+          "transmission": "8AT",
+          "drive": "AWD"
+        },
+        {
+          "model": "NX 350h",
+          "engine": "A25A-FXS",
+          "displacement_cc": 2487,
+          "fuel": "hybrid_petrol",
+          "transmission": "eCVT",
+          "drive": [
+            "FWD",
+            "AWD"
+          ]
+        },
+        {
+          "model": "NX 450h+",
+          "engine": "A25A-FXS",
+          "displacement_cc": 2487,
+          "fuel": "plug_in_hybrid",
+          "transmission": "eCVT",
+          "drive": "AWD"
+        }
+      ],
+      "source_ids": [
+        "lexus_nx_2026_specs"
+      ],
+      "status": "DOCUMENTED_CURRENT_POWERTRAIN",
+      "notes": "Lexus current US product documentation distinguishes 2.4 turbo, 2.5 hybrid and 2.5 plug-in hybrid. Exact full model codes, build month and destination suffixes remain open."
+    },
+    {
+      "model_id": "LEXUS_ES",
+      "generation": "7th generation / 2025 export",
+      "market": "North America",
+      "powertrains": [
+        {
+          "model": "ES 250 AWD",
+          "displacement_cc": 2487,
+          "fuel": "petrol",
+          "transmission": "8-speed Direct-Shift AT",
+          "drive": "AWD"
+        },
+        {
+          "model": "ES 350",
+          "displacement_cc": 3456,
+          "fuel": "petrol",
+          "transmission": "8-speed Direct-Shift AT",
+          "drive": "FWD"
+        },
+        {
+          "model": "ES 300h",
+          "displacement_cc": 2487,
+          "fuel": "hybrid_petrol",
+          "transmission": "eCVT",
+          "drive": "FWD"
+        }
+      ],
+      "source_ids": [
+        "lexus_es_2025_brochure"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Lexus official brochure documents three powertrain families and drivetrain. Engine codes not shown in the brochure are deliberately left null."
+    },
+    {
+      "model_id": "LEXUS_LX",
+      "generation": "J300 / current export",
+      "market": "North America",
+      "powertrains": [
+        {
+          "model": "LX 600",
+          "engine": "V35A-FTS",
+          "displacement_cc": 3445,
+          "fuel": "petrol_turbo",
+          "transmission": "10AT",
+          "drive": "full-time 4WD"
+        },
+        {
+          "model": "LX 700h",
+          "engine": "V35A-FTS",
+          "displacement_cc": 3445,
+          "fuel": "hybrid_petrol",
+          "transmission": "10AT",
+          "drive": "full-time 4WD"
+        }
+      ],
+      "source_ids": [
+        "lexus_lx_2027_press"
+      ],
+      "status": "DOCUMENTED_CURRENT_POWERTRAIN",
+      "notes": "Lexus pressroom identifies 3.4L twin-turbo V6 V35A-FTS in LX 600 and hybridized V35A-FTS in LX 700h; both 10AT and full-time 4WD. LX 700h hybrid engine/electric machine variant needs separate detailed spec sheet."
+    },
+    {
+      "model_id": "LEXUS_GX",
+      "generation": "J250 / 2024+ export",
+      "market": "North America",
+      "powertrains": [
+        {
+          "model": "GX 550",
+          "engine": "V35A-FTS",
+          "displacement_cc": 3445,
+          "fuel": "petrol_turbo",
+          "transmission": "10AT",
+          "drive": "full-time 4WD"
+        }
+      ],
+      "source_ids": [
+        "lexus_gx_550_specs"
+      ],
+      "status": "DOCUMENTED_CURRENT_POWERTRAIN",
+      "notes": "The GX 550 uses a 3.4L twin-turbo V6 and full-time 4WD; exact model code and market subgrades remain open."
+    }
+  ],
+  "source_register": {
+    "lexus_rx_2016_press": {
+      "publisher": "Lexus USA Pressroom",
+      "url": "https://pressroom.lexus.com/all-new-fourth-generation-2016-lexus-rx-redefines-segment-with-style-ride-comfort-and-luxury-utility/",
+      "locator": "RX 350 2GR-FKS 3.5L V6 and RX 450h 2GR-FXS 3.5L hybrid; 8AT and drive options"
+    },
+    "lexus_nx_2026_specs": {
+      "publisher": "Lexus USA",
+      "url": "https://www.lexus.com/models/NX/packages",
+      "locator": "Current NX 350 2.4 turbo, NX 350h 2.5 hybrid and NX 450h+ 2.5 PHEV powertrain families"
+    },
+    "lexus_es_2025_brochure": {
+      "publisher": "Lexus USA",
+      "url": "https://www.lexus.com/content/dam/lexus/documents/brochures/models/2025/MY25-Lexus-ES-ESh-Brochure.pdf#page=23",
+      "locator": "ES 250 AWD 2.5L, ES 350 3.5L V6, ES 300h 2.5L hybrid; 8AT/eCVT and drive"
+    },
+    "lexus_lx_2027_press": {
+      "publisher": "Lexus USA Pressroom",
+      "url": "https://pressroom.lexus.com/prestige-and-performance-the-2027-lexus-lx-returns-with-new-interior-and-exterior-options/",
+      "locator": "LX 600 V35A-FTS 3.4L twin-turbo V6; LX 700h hybridized V35A-FTS; 10AT; 4WD"
+    },
+    "lexus_gx_550_specs": {
+      "publisher": "Lexus USA",
+      "url": "https://www.lexus.com/models/GX",
+      "locator": "Current GX 550 3.4L twin-turbo V6, 10AT, full-time 4WD"
+    }
+  },
+  "not_yet_researched": [
+    "LEXUS_CT",
+    "LEXUS_GS",
+    "LEXUS_HS",
+    "LEXUS_IS",
+    "LEXUS_LC",
+    "LEXUS_LS",
+    "LEXUS_RC",
+    "LEXUS_UX"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Lexus Batch 014 is partial and focuses on current/high-volume SUV and sedan powertrain families.",
+    "These US-market configurations are not universal Lexus export specifications; destination-specific engine, steering, drivetrain and transmission variants remain to be verified.",
+    "No model codes are inferred from the engine family or platform name.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
