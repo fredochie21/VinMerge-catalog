@@ -770,6 +770,422 @@
         "toyota_rav4_xa50_specs"
       ],
       "notes": "Toyota service information decodes the model code by engine series, generation, drive type, steering position, production place, transmission, grade and destination. Do not treat the short model code alone as the full destination/grade/gearbox identifier."
+    },
+    {
+      "profile_key": "TOYOTA_ALPHARD_ANH20_GGH20_001",
+      "canonical_model_id": "TOYOTA_ALPHARD",
+      "generation": "2nd generation / ANH20-GGH20",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2008-05-12",
+      "model_codes": [
+        "ANH20W",
+        "ANH25W",
+        "GGH20W",
+        "GGH25W"
+      ],
+      "engine_options": [
+        {
+          "code": "2AZ-FE",
+          "displacement_cc": 2362,
+          "fuel": "petrol",
+          "model_codes": [
+            "ANH20W",
+            "ANH25W"
+          ]
+        },
+        {
+          "code": "2GR-FE",
+          "displacement_cc": 3456,
+          "fuel": "petrol",
+          "model_codes": [
+            "GGH20W",
+            "GGH25W"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "FF",
+        "4WD"
+      ],
+      "transmission": "2.4L paired with CVT; 3.5L paired with 6-speed automatic",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_alphard_2008_lineage"
+      ],
+      "notes": "Toyota's official second-generation lineage page lists GGH20W 2GR-FE 3,456 cc and ANH20W 2AZ-FE 2,362 cc. This is a Japan representative-grade profile; hybrid and later generations are not implied."
+    },
+    {
+      "profile_key": "TOYOTA_VELLFIRE_ANH20_GGH20_001",
+      "canonical_model_id": "TOYOTA_VELLFIRE",
+      "generation": "1st generation / ANH20-GGH20",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2008-05-12",
+      "model_codes": [
+        "ANH20W",
+        "ANH25W",
+        "GGH20W",
+        "GGH25W"
+      ],
+      "engine_options": [
+        {
+          "code": "2AZ-FE",
+          "displacement_cc": 2362,
+          "fuel": "petrol",
+          "model_codes": [
+            "ANH20W",
+            "ANH25W"
+          ]
+        },
+        {
+          "code": "2GR-FE",
+          "displacement_cc": 3456,
+          "fuel": "petrol",
+          "model_codes": [
+            "GGH20W",
+            "GGH25W"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "FF",
+        "4WD"
+      ],
+      "transmission": "2.4L paired with CVT; 3.5L paired with 6-speed automatic",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_vellfire_2008_lineage"
+      ],
+      "notes": "Toyota identifies Vellfire as its own model line and lists the 2AZ-FE and 2GR-FE representative grades. Shared platform/chassis with Alphard does not merge model identity; hybrid and later generations remain separate."
+    },
+    {
+      "profile_key": "TOYOTA_NOAH_ZRR70_001",
+      "canonical_model_id": "TOYOTA_NOAH",
+      "generation": "2nd generation / ZRR70-ZRR75",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2007-06-27",
+      "model_codes": [
+        "ZRR70W",
+        "ZRR70G",
+        "ZRR75W",
+        "ZRR75G"
+      ],
+      "engine_options": [
+        {
+          "code": "3ZR-FAE",
+          "displacement_cc": 1986,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZRR70W"
+          ]
+        },
+        {
+          "code": "3ZR-FE",
+          "displacement_cc": 1986,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZRR70G",
+            "ZRR75W",
+            "ZRR75G"
+          ]
+        }
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_noah_2007_lineage"
+      ],
+      "notes": "Toyota's official lineage lists ZRR70W/G and ZRR75W/G model families with 3ZR-FAE and 3ZR-FE 1,986 cc representative grades. Noah remains a distinct canonical model from Voxy despite shared platform."
+    },
+    {
+      "profile_key": "TOYOTA_VOXY_ZRR70_001",
+      "canonical_model_id": "TOYOTA_VOXY",
+      "generation": "2nd generation / ZRR70-ZRR75",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2007-06-27",
+      "model_codes": [
+        "ZRR70W",
+        "ZRR70G",
+        "ZRR75W",
+        "ZRR75G"
+      ],
+      "engine_options": [
+        {
+          "code": "3ZR-FAE",
+          "displacement_cc": 1986,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZRR70W"
+          ]
+        },
+        {
+          "code": "3ZR-FE",
+          "displacement_cc": 1986,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZRR70G",
+            "ZRR75W",
+            "ZRR75G"
+          ]
+        }
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_voxy_2007_lineage"
+      ],
+      "notes": "Toyota's official lineage lists Voxy as a separately named model launched with Noah in June 2007; representative ZRR70/ZRR75 grades use 3ZR-FAE/3ZR-FE 1,986 cc. Do not collapse Voxy into Noah."
+    },
+    {
+      "profile_key": "TOYOTA_SIENTA_NCP80_001",
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "generation": "1st generation / NCP81-NCP85",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2003-09-29",
+      "model_codes": [
+        "NCP81G",
+        "NCP85G"
+      ],
+      "engine_options": [
+        {
+          "code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "fuel": "petrol",
+          "model_codes": [
+            "NCP81G",
+            "NCP85G"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_sienta_2003_lineage"
+      ],
+      "notes": "Toyota's official lineage identifies NCP81G 2WD and NCP85G 4WD grades, both with 1NZ-FE 1,496 cc. Later NSP/NHP/MXPC/MXPL generations are not covered by this profile."
+    },
+    {
+      "profile_key": "TOYOTA_PROBOX_NCP50_001",
+      "canonical_model_id": "TOYOTA_PROBOX",
+      "generation": "1st generation / NCP50-NCP55",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2002-07-02",
+      "model_codes": [
+        "NCP50V",
+        "NCP51V",
+        "NCP55V"
+      ],
+      "engine_options": [
+        {
+          "code": "2NZ-FE",
+          "displacement_cc": 1298,
+          "fuel": "petrol",
+          "model_codes": [
+            "NCP50V"
+          ]
+        },
+        {
+          "code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "fuel": "petrol",
+          "model_codes": [
+            "NCP51V",
+            "NCP55V"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_probox_2002_lineage"
+      ],
+      "notes": "Toyota's official lineage lists NCP51V 1.5L 1NZ-FE and NCP50V 1.3L 2NZ-FE representative grades; NCP55V is retained as a family code but its exact grade/engine combination is not expanded here. NLP51 diesel is excluded pending a separate source-specific profile."
+    },
+    {
+      "profile_key": "TOYOTA_HARRIER_ACU30_MCU30_001",
+      "canonical_model_id": "TOYOTA_HARRIER",
+      "generation": "2nd generation / XU30",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2003-02-17",
+      "model_codes": [
+        "ACU30W",
+        "ACU35W",
+        "MCU30W",
+        "MCU31W",
+        "MCU35W",
+        "MCU36W"
+      ],
+      "engine_options": [
+        {
+          "code": "2AZ-FE",
+          "displacement_cc": 2362,
+          "fuel": "petrol",
+          "model_codes": [
+            "ACU30W",
+            "ACU35W"
+          ]
+        },
+        {
+          "code": "1MZ-FE",
+          "displacement_cc": 2994,
+          "fuel": "petrol",
+          "model_codes": [
+            "MCU30W",
+            "MCU31W",
+            "MCU35W",
+            "MCU36W"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmission": "2.4L paired with 4-speed automatic; 3.0L paired with 5-speed automatic",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_harrier_2003_lineage"
+      ],
+      "notes": "Toyota's official lineage identifies 2AZ-FE 2,362 cc and 1MZ-FE 2,994 cc representative grades; the page describes both front-wheel-drive and four-wheel-drive configurations. Later XU60/XU80 generations are not implied."
+    },
+    {
+      "profile_key": "TOYOTA_COROLLA_FIELDER_ZRE142_NZE141_001",
+      "canonical_model_id": "TOYOTA_COROLLA_FIELDER",
+      "generation": "2nd generation / E140-E150 family",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2006-10-10",
+      "model_codes": [
+        "ZRE142G",
+        "NZE141G",
+        "ZRE144G",
+        "NZE144G"
+      ],
+      "engine_options": [
+        {
+          "code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "fuel": "petrol",
+          "model_codes": [
+            "NZE141G",
+            "NZE144G"
+          ]
+        },
+        {
+          "code": "2ZR-FE",
+          "displacement_cc": 1797,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZRE142G",
+            "ZRE144G"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmission": "Super CVT-i",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_corolla_fielder_2006_lineage"
+      ],
+      "notes": "Toyota's official lineage lists 1NZ-FE 1,496 cc and 2ZR-FE 1,797 cc across NZE141G/ZRE142G/ZRE144G representative grades. 4WD and engine combinations remain model-code specific; 2010 2ZR-FAE update is not merged into this launch profile."
+    },
+    {
+      "profile_key": "TOYOTA_COROLLA_AXIO_NZE141_ZRE142_001",
+      "canonical_model_id": "TOYOTA_COROLLA_AXIO",
+      "generation": "1st generation / E140-E150 family",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2006-10-10",
+      "model_codes": [
+        "NZE141",
+        "NZE144",
+        "ZRE142",
+        "ZRE144"
+      ],
+      "engine_options": [
+        {
+          "code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "fuel": "petrol",
+          "model_codes": [
+            "NZE141",
+            "NZE144"
+          ]
+        },
+        {
+          "code": "2ZR-FE",
+          "displacement_cc": 1797,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZRE142",
+            "ZRE144"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmission": "Super CVT-i; 1.8L grade includes 7-speed sequential mode",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_corolla_axio_2006_lineage"
+      ],
+      "notes": "Toyota's official lineage identifies 1NZ-FE 1,496 cc and 2ZR-FE 1,797 cc, with the 1.5L and 1.8L model-code families. 2010 2ZR-FAE update and 2012 generation are separate."
+    },
+    {
+      "profile_key": "TOYOTA_COROLLA_ZZE122_NZE121_001",
+      "canonical_model_id": "TOYOTA_COROLLA",
+      "generation": "9th generation / E120-E130 family",
+      "market_scope": "Japan representative grades",
+      "production_period": "from 2000-08-28",
+      "model_codes": [
+        "ZZE122",
+        "ZZE124",
+        "NZE120",
+        "NZE121",
+        "NZE124",
+        "CE121"
+      ],
+      "engine_options": [
+        {
+          "code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "fuel": "petrol",
+          "model_codes": [
+            "NZE121",
+            "NZE124"
+          ]
+        },
+        {
+          "code": "1ZZ-FE",
+          "displacement_cc": 1794,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZZE122",
+            "ZZE124"
+          ]
+        }
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_corolla_2000_lineage"
+      ],
+      "notes": "Toyota's official lineage lists 1NZ-FE 1,496 cc and 1ZZ-FE 1,794 cc representative Japan grades. CE121 diesel is retained only as a model code here; its engine mapping is not asserted from this source."
     }
   ],
   "sources": {
@@ -887,6 +1303,56 @@
       "publisher": "Toyota service information manual",
       "url": "https://jdmfsm.info/Auto/Japan/Toyota/RAV4/XA40%20RAV4%20%282012-2018%29/2017%20RAV4%20and%20Hybrid%20AXAA52%20AXAA54%20AXAH52%20AXAH54%20AXAL52%20AXAL54%20Service%20Manual%20USA%20%28N00343%29/N00343/manual/ncf/contents/NM100000001H7OE.html",
       "locator": "RAV4 XA50 engine family and destination code table; A25A-FKS/FXS and M20A-FKS"
+    },
+    "toyota_alphard_2008_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60000926/",
+      "locator": "Second-generation Alphard, released 2008-05-12; GGH20W 2GR-FE 3,456 cc and ANH20W 2AZ-FE 2,362 cc representative grades."
+    },
+    "toyota_vellfire_2008_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60000914/index.html",
+      "locator": "First-generation Vellfire, released 2008-05-12; GGH20W 2GR-FE 3,456 cc and ANH20W 2AZ-FE 2,362 cc; Vellfire separately named and marketed."
+    },
+    "toyota_noah_2007_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60009041/index.html",
+      "locator": "Second-generation Noah, released 2007-06-27; ZRR70W/G and ZRR75W/G; 3ZR-FAE/3ZR-FE 1,986 cc representative grades."
+    },
+    "toyota_voxy_2007_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60009785/index.html",
+      "locator": "Second-generation Voxy, released 2007-06-27; ZRR70W/G and ZRR75W/G; 3ZR-FAE/3ZR-FE 1,986 cc representative grades."
+    },
+    "toyota_sienta_2003_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60006788/index.html",
+      "locator": "First-generation Sienta, released 2003-09-29; NCP81G 2WD and NCP85G 4WD; 1NZ-FE 1,496 cc."
+    },
+    "toyota_probox_2002_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012554B/",
+      "locator": "First-generation Probox, released 2002-07-02; NCP51V 1NZ-FE 1,496 cc and NCP50V 2NZ-FE 1,298 cc; NCP55V family code listed."
+    },
+    "toyota_harrier_2003_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012014/index.html",
+      "locator": "Second-generation Harrier, released 2003-02-17; ACU30/35 with 2AZ-FE 2,362 cc; MCU30/31/35/36 with 1MZ-FE 2,994 cc; 2WD/4WD and transmission distinctions."
+    },
+    "toyota_corolla_fielder_2006_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004263/index.html",
+      "locator": "Corolla Fielder released 2006-10-10; ZRE142G 2ZR-FE 1,797 cc, NZE141G 1NZ-FE 1,496 cc, ZRE144G 2ZR-FE 1,797 cc; 2WD/4WD and CVT details."
+    },
+    "toyota_corolla_axio_2006_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004229/index.html",
+      "locator": "Corolla Axio released 2006-10-10; ZRE142 2ZR-FE 1,797 cc and NZE141 1NZ-FE 1,496 cc representative grades; CVT and 4WD details."
+    },
+    "toyota_corolla_2000_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004185A/index.html",
+      "locator": "Ninth-generation Corolla released 2000-08-28; ZZE122 1ZZ-FE 1,794 cc and NZE121 1NZ-FE 1,496 cc representative grades."
     }
   },
   "limitations": [
@@ -895,7 +1361,8 @@
     "No part fitment has been created from these vehicle configuration records.",
     "Toyota's 1997 Hilux heritage page contains a conflicting/misaligned LN147 engine table cell; the corrected LN147 value is retained with the conflicting source noted.",
     "Production eligibility remains false for every profile.",
-    "Batch 003 canonical scope includes all 38 Toyota models in the authoritative gap ledger. The five requested families have configuration profiles; the other 33 remain explicitly queued, preventing an incomplete manufacturer count from being mistaken for full Toyota coverage."
+    "Batch 003 canonical scope includes all 38 Toyota models in the authoritative gap ledger. The five requested families have configuration profiles; the other 33 remain explicitly queued, preventing an incomplete manufacturer count from being mistaken for full Toyota coverage.",
+    "Ten additional Toyota canonical models now have evidence-only representative Japan profiles. These are partial generation/grade snapshots, not exhaustive export-market coverage or vehicle-level decoding. Alphard and Vellfire, and Noah and Voxy, remain separate canonical model identities."
   ],
   "canonical_models": [
     {
@@ -908,7 +1375,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_ALPHARD",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_AQUA",
@@ -932,15 +1399,15 @@
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA_AXIO",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA_FIELDER",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_CROWN",
@@ -964,7 +1431,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_HARRIER",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_HIACE",
@@ -992,7 +1459,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_NOAH",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_PASSO",
@@ -1008,7 +1475,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_PROBOX",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_RACTIS",
@@ -1028,7 +1495,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_SIENTA",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_SUCCEED",
@@ -1036,7 +1503,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_VELLFIRE",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_VITZ_YARIS",
@@ -1044,7 +1511,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_VOXY",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_WISH",
@@ -1054,36 +1521,26 @@
   "not_yet_researched": [
     "TOYOTA_4RUNNER_SURF",
     "TOYOTA_ALLION",
-    "TOYOTA_ALPHARD",
     "TOYOTA_AQUA",
     "TOYOTA_AURIS",
     "TOYOTA_BELTA",
     "TOYOTA_CAMRY",
     "TOYOTA_COASTER",
-    "TOYOTA_COROLLA",
-    "TOYOTA_COROLLA_AXIO",
-    "TOYOTA_COROLLA_FIELDER",
     "TOYOTA_CROWN",
     "TOYOTA_C_HR",
     "TOYOTA_DYNA",
     "TOYOTA_FJ_CRUISER",
     "TOYOTA_FORTUNER",
-    "TOYOTA_HARRIER",
     "TOYOTA_INNOVA",
     "TOYOTA_MARK_X",
-    "TOYOTA_NOAH",
     "TOYOTA_PASSO",
     "TOYOTA_PREMIO",
     "TOYOTA_PRIUS",
-    "TOYOTA_PROBOX",
     "TOYOTA_RACTIS",
     "TOYOTA_RAIZE",
     "TOYOTA_RUSH",
-    "TOYOTA_SIENTA",
     "TOYOTA_SUCCEED",
-    "TOYOTA_VELLFIRE",
     "TOYOTA_VITZ_YARIS",
-    "TOYOTA_VOXY",
     "TOYOTA_WISH"
   ]
 }
