@@ -1,0 +1,75 @@
+# 825-model technical field candidate overlay — 11 December 2026
+
+**Validation run:** `48791659997`  
+**Candidate overlay artifact:** `16526400708`  
+**Candidate matrix artifact:** `16526595414`  
+**Status:** research candidate only; authoritative matrix unchanged.
+
+## Non-destructive matrix staging
+
+The generator reads all 63 JDM source batches and the authoritative 825×19 matrix. It creates two artifacts:
+
+1. A source-linked technical field candidate overlay containing the explicit claims and exact batch/profile or record hashes.
+2. A candidate copy of the 825-model matrix that preserves every original `status`, `source_refs` and `field_value_count`, adding only `candidate_status`, `candidate_source_refs`, `candidate_value_count` and `candidate_market_scopes`.
+
+Neither artifact changes the authoritative matrix. No candidate is verified or customer-facing.
+
+## Candidate coverage by technical field
+
+| Field | Models | Candidate refs |
+|---|---:|---:|
+| WMI | 0 | 0 |
+| VDS | 0 | 0 |
+| VIN position rules | 0 | 0 |
+| Chassis/frame identifiers | 40 | 43 |
+| Manufacturer model codes | 5 | 5 |
+| Engine codes/families | 803 | 1,643 |
+| Transmission codes | 0 | 0 |
+| Production phase | 209 | 264 |
+| Maintenance intervals | 0 | 0 |
+| Engine oil | 135 | 146 |
+| Transmission fluid | 5 | 5 |
+| Differential/transfer fluids | 0 | 0 |
+| Coolant | 7 | 7 |
+| Brake fluid | 0 | 0 |
+| Battery | 1 | 1 |
+| Tyres | 723 | 723 |
+| Wheels | 403 | 403 |
+| Rights-cleared imagery | 0 | 0 |
+| OEM parts evidence | 820 | 982 |
+
+## Source-record reconciliation
+
+| Source set | Records read | Mapped to canonical model |
+|---|---:|---:|
+| Fitment evidence | 987 | 987 |
+| Technical/maintenance evidence | 880 | 880 |
+| Image candidates | 812 | 812 |
+
+The 982 OEM-part candidate references are records with recognized part-number evidence. The remaining fitment records are still preserved in the source corpus; they are not silently discarded or treated as absent fitment.
+
+The 880 technical/maintenance records resolve to these source categories:
+
+- 403 tyre/wheel approvals;
+- 320 tyre-size references;
+- 136 engine-oil refill references;
+- 9 engine-oil capacity references;
+- 6 coolant capacity references;
+- 1 total cooling-system capacity reference;
+- 4 manual-transmission capacity references;
+- 1 battery capacity reference.
+
+These are not 880 scheduled service intervals. No maintenance interval field was populated. The source set contains technical capacity and fitment-related facts that are now mapped to the appropriate candidate fields.
+
+## Important limitations
+
+- No explicit WMI, VDS or VIN-position-rule evidence was present in the JDM profiles reviewed.
+- No independently identified transmission-code claims were present; descriptive gearbox labels were deliberately excluded.
+- No differential/transfer-fluid or brake-fluid claims were mapped.
+- Only one battery-capacity record was mapped.
+- All 812 image candidates are mapped to canonical models, but none meets the combined rights-cleared and verified condition. They remain unpublished candidates.
+- Market and configuration applicability remain attached to each evidence reference and must be reviewed before promotion.
+
+## Promotion policy
+
+Do not replace the authoritative field matrix with either artifact. Review each source claim against exact market, production period, model/chassis code, engine, transmission and grade. Only after independent verification should selected claims be promoted into the authoritative matrix. The production identifier gate remains blocking until the case-level source references and namespace corrections are independently approved.
