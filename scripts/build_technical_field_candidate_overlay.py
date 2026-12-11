@@ -224,7 +224,31 @@ def main():
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(json.dumps({"output": str(args.output), "canonical_models": len(rows), "field_summary": field_summary,
+
+    matrix_path = ROOT / "orchestration/ledger/field_completion_matrix_825_2026-12-11.json"
+    matrix = json.loads(matrix_path.read_text(encoding="utf-8"))
+    candidate_matrix = json.loads(json.dumps(matrix))
+    candidate_matrix["schema_version"] = "1.0.0"
+    candidate_matrix["status"] = "CANDIDATE_OVERLAY_NOT_AUTHORITATIVE"
+    candidate_matrix["authoritative_matrix_path"] = "orchestration/ledger/field_completion_matrix_825_2026-12-11.json"
+    candidate_matrix["authoritative_matrix_sha256"] = hashlib.sha256(matrix_path.read_bytes()).hexdigest()
+    candidate_matrix["candidate_field_summary"] = field_summary
+    candidate_matrix["candidate_overlay_path"] = str(args.output)
+    candidate_matrix["production_eligible"] = False
+    candidate_matrix["policy"] = "Original status, source_refs and field_value_count are preserved unchanged. New evidence candidates are stored only in candidate_source_refs, candidate_value_count and candidate_market_scopes. This is not the authoritative matrix and cannot be promoted without independent claim-level and market/configuration review."
+    for model in candidate_matrix["models"]:
+        mid = model["canonical_model_id"]
+        for field in FIELDS:
+            candidate = rows[mid][field]
+            target = model["fields"][field]
+            target["candidate_status"] = candidate["status"]
+            target["candidate_source_refs"] = candidate["source_refs"]
+            target["candidate_value_count"] = candidate["candidate_value_count"]
+            target["candidate_market_scopes"] = candidate["market_scopes"]
+    args.matrix_output.parent.mkdir(parents=True, exist_ok=True)
+    args.matrix_output.write_text(json.dumps(candidate_matrix, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    print(json.dumps({"output": str(args.output), "candidate_matrix_output": str(args.matrix_output), "canonical_models": len(rows), "field_summary": field_summary,
                       "image_candidates": len(image_candidates), "source_record_counts": dict(source_record_counts),
                       "mapped_record_counts": dict(mapped_record_counts), "maintenance_category_counts": dict(maintenance_category_counts),
                       "unmapped_record_examples": unmapped}, indent=2))
