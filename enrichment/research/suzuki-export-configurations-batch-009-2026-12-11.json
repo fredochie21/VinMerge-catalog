@@ -69,7 +69,7 @@
     },
     {
       "canonical_model_id": "SUZUKI_JIMNY_SIERRA",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "SUZUKI_SOLIO",
@@ -248,6 +248,33 @@
       ],
       "status": "DOCUMENTED_JDM_CONFIGURATION",
       "notes": "2007 Suzuki environmental report maps Wagon R MH21S to K6A 658 cc and 2WD; this is a representative Japan-market variant only."
+    },
+    {
+      "profile_key": "SUZUKI_JIMNY_SIERRA_JB74_EXPORT_001",
+      "canonical_model_id": "SUZUKI_JIMNY_SIERRA",
+      "family": "4th-generation compact Jimny / Jimny Sierra",
+      "market_scope": "Japan compact-car Jimny Sierra and export-market Jimny; excludes Japanese kei Jimny minicar and five-door India-market Jimny",
+      "production_period": "from 2018-07 Japan launch; export-market production from 2018 onward",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "K15B",
+          "displacement_cc": 1462,
+          "fuel": "petrol"
+        }
+      ],
+      "drivetrain": "part-time 4WD with low-range transfer gear",
+      "transmission_options": [
+        "5-speed manual",
+        "4-speed automatic"
+      ],
+      "configuration_status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "confidence": "HIGH_FOR_COMPACT_JIMNY_EXPORT_FAMILY",
+      "source_ids": [
+        "suzuki_jimny_2018_launch",
+        "suzuki_jimny_india_export_2021"
+      ],
+      "notes": "Suzuki's 5 July 2018 release distinguishes the Japanese-market kei Jimny (0.66L R06A turbo) from compact Jimny, sold in Japan as Jimny Sierra and overseas as Jimny, with 1.5L K15B and part-time 4WD/low-range transfer. Suzuki's 2021 India production/export release confirms export units share Japan-production specification and lists 1.5L with 5MT/4AT. Do not merge the kei Jimny, Sierra, five-door Jimny or destination-specific grade/steering configurations."
     }
   ],
   "source_register": {
@@ -264,7 +291,7 @@
     "suzuki_jimny_2018_launch": {
       "publisher": "Suzuki Motor Corporation",
       "url": "https://www.globalsuzuki.com/globalnews/2018/0705.html",
-      "locator": "All-new Jimny: kei R06A 0.66L; compact/export Jimny K15B 1.5L; ladder frame, part-time 4WD, low range"
+      "locator": "5 July 2018 Japan launch; distinguishes kei Jimny R06A 0.66L from compact Jimny/Jimny Sierra with K15B 1.5L, part-time 4WD and low-range transfer."
     },
     "suzuki_jimny_5door_specs": {
       "publisher": "Suzuki Motor Corporation",
@@ -295,6 +322,11 @@
       "publisher": "Suzuki Motor Corporation",
       "url": "https://www.globalsuzuki.com/corporate/environmental/report/pdf/2007_enve_all.pdf#page=128",
       "locator": "Wagon R MH21S K6A 658 cc, 2WD; Alto HA24S K6A"
+    },
+    "suzuki_jimny_india_export_2021": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/globalnews/2021/0120.html",
+      "locator": "20 January 2021 India production/export release; India-built export Jimny shares Japan production specification; 1.5L engine, 5MT/4AT."
     }
   },
   "not_yet_researched": [
@@ -309,7 +341,6 @@
     "SUZUKI_GRAND_VITARA_HYBRID",
     "SUZUKI_HUSTLER",
     "SUZUKI_IGNIS",
-    "SUZUKI_JIMNY_SIERRA",
     "SUZUKI_SOLIO",
     "SUZUKI_SPACIA",
     "SUZUKI_SWIFT",
