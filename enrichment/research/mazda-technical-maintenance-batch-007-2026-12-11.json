@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "MAZDA-TECHNICAL-MAINTENANCE-BATCH-007-2026-12-11",
+  "collected_on": "2026-12-11",
+  "source_market": "JP",
+  "authoritative_branch": "research/audit-continuation-2026-12-11",
+  "related_configuration_batch": "enrichment/research/mazda-export-configurations-batch-007-2026-12-11.json",
+  "production_eligible": false,
+  "catalogue_mutations": 0,
+  "fitment_records_created": 0,
+  "principle": "Technical data is attached to a source-documented model/engine family and Japanese-market manual scope. Do not generalize to Kenyan/East African imports without VIN/chassis, model-year and market verification. These records do not establish parts fitment.",
+  "source_register": [
+    {
+      "source_id": "mazda_cx8_oil_service_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/carlife/owner/manual/cx-8/kg/ekna/contents/07050300.html",
+      "scope": "CX-8 KG, Japan",
+      "claims": [
+        "engine oil specifications and capacities",
+        "oil change intervals by engine",
+        "ATF FZ capacities",
+        "differential oil and brake fluid data"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_cx8_filter_service_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/carlife/owner/manual/cx-8/kg/ekho/contents/07040100.html",
+      "scope": "CX-8 KG, Japan",
+      "claims": [
+        "air cleaner element interval: 50,000 km standard / 25,000 km severe"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_cx8_atf_diff_transfer_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/carlife/owner/manual/cx-8/kg/ekno/contents/07050800.html",
+      "scope": "CX-8 KG, Japan",
+      "claims": [
+        "ATF FZ capacities",
+        "AWD differential SG1 0.35 L",
+        "AWD transfer SG1 0.45 L"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_cx8_coolant_service_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/carlife/owner/manual/cx-8/kg/eknu/contents/07050200.html",
+      "scope": "CX-8 KG, Japan",
+      "claims": [
+        "coolant chemistry and replacement intervals",
+        "engine-specific coolant capacities"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_cx8_brake_fluid_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/carlife/owner/manual/cx-8/kg/ekna/contents/07050300.html",
+      "scope": "CX-8 KG, Japan",
+      "claims": [
+        "Mazda BF-3 DOT-3 brake fluid",
+        "first replacement at 3 years then every 2 years"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_cx8_tyre_wheel_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/carlife/owner/manual/cx-8/kg/ekna/contents/07020200.html",
+      "scope": "CX-8 KG, Japan",
+      "claims": [
+        "factory tyre sizes and pressure",
+        "17-inch wheel dimensions and offset/PCD",
+        "19-inch wheel size",
+        "wheel nut torque"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_cx8_2022_grade_tyre_equipment",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "Official model specification PDF",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/cx-8/common/pdf/cx-8_specification_202211.pdf#page=4",
+      "scope": "2022 CX-8 Japan grades",
+      "claims": [
+        "grade-specific tyre and wheel package assignment"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "source_id": "mazda_biante_battery_data",
+      "publisher": "Mazda Motor Corporation",
+      "source_type": "OEM owner manual service data",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/70303.html",
+      "scope": "Biante Japan; engine-specific battery data",
+      "claims": [
+        "LF-VD 2WD/4WD battery type and capacity",
+        "LF-VDS main and auxiliary battery type/capacity",
+        "L3-VE battery type/capacity"
+      ],
+      "confidence": "HIGH"
+    }
+  ],
+  "technical_profiles": [
+    {
+      "canonical_model_id": "MAZDA_CX_8",
+      "series": "KG",
+      "source_market": "JP",
+      "engine_applicability": [
+        {
+          "engine_code": "PY-VPS",
+          "engine_family": "SKYACTIV-G 2.5",
+          "displacement_cc": 2488,
+          "fuel": "petrol"
+        },
+        {
+          "engine_code": "PY-VPTS",
+          "engine_family": "SKYACTIV-G 2.5T",
+          "displacement_cc": 2488,
+          "fuel": "petrol turbo"
+        },
+        {
+          "engine_code": "SH-VPTS",
+          "engine_family": "SKYACTIV-D 2.2",
+          "displacement_cc": 2188,
+          "fuel": "diesel turbo"
+        }
+      ],
+      "maintenance": {
+        "engine_oil_interval": [
+          {
+            "engine_family": "SKYACTIV-G 2.5 / 2.5T",
+            "standard": "15,000 km or 12 months, whichever first",
+            "severe": "7,500 km or 6 months, whichever first"
+          },
+          {
+            "engine_family": "SKYACTIV-D 2.2",
+            "standard": "10,000 km or 12 months, whichever first",
+            "severe": "5,000 km or 6 months, whichever first"
+          }
+        ],
+        "engine_oil_filter_interval": "Same interval as the engine oil for the respective engine family.",
+        "air_filter_interval": {
+          "standard": "50,000 km",
+          "severe": "25,000 km"
+        },
+        "diesel_fuel_filter_interval": {
+          "engine_family": "SKYACTIV-D 2.2",
+          "interval": "60,000 km"
+        },
+        "brake_fluid_interval": "First replacement at 3 years, then every 2 years.",
+        "coolant_interval": [
+          {
+            "coolant": "Mazda Long Life Coolant",
+            "interval": "2 years; first replacement at 3 years"
+          },
+          {
+            "coolant": "Mazda Long Life Coolant Golden",
+            "interval": "100,000 km or 4 years; first replacement at 180,000 km or 9 years"
+          }
+        ],
+        "awd_differential_interval": {
+          "standard": "No scheduled replacement",
+          "severe": "60,000 km"
+        }
+      },
+      "fluids": {
+        "engine_oil": [
+          {
+            "engine_family": "SKYACTIV-G 2.5",
+            "grades": [
+              "SAE 0W-20 API SN/ILSAC GF-5",
+              "SAE 5W-30 API SN/ILSAC GF-5"
+            ],
+            "capacity_oil_only_l": 4.3,
+            "capacity_with_filter_l": 4.5
+          },
+          {
+            "engine_family": "SKYACTIV-G 2.5T",
+            "grades": [
+              "SAE 5W-30"
+            ],
+            "capacity_oil_only_l": 4.6,
+            "capacity_with_filter_l": 4.8
+          },
+          {
+            "engine_family": "SKYACTIV-D 2.2",
+            "grades": [
+              "SAE 0W-30 Mazda Extra SKYACTIV-D",
+              "SAE 5W-30 JASO DL-1"
+            ],
+            "capacity_oil_only_l": 4.8,
+            "capacity_with_filter_l": 5.1,
+            "dp_filter_caution": "Use only listed grades; Mazda warns unlisted oil can accelerate DPF deterioration."
+          }
+        ],
+        "automatic_transmission_fluid": {
+          "specification": "Mazda Genuine ATF FZ",
+          "capacities_l": [
+            {
+              "engine_family": "SKYACTIV-G 2.5",
+              "capacity_l": 7.8
+            },
+            {
+              "engine_family": "SKYACTIV-G 2.5T",
+              "capacity_l": 8
+            },
+            {
+              "engine_family": "SKYACTIV-D 2.2",
+              "capacity_l": 8
+            }
+          ]
+        },
+        "awd_differential": {
+          "fluid": "Mazda Long Life Hypoid Gear Oil SG1",
+          "capacity_l": 0.35
+        },
+        "awd_transfer_case": {
+          "fluid": "Mazda Long Life Hypoid Gear Oil SG1",
+          "capacity_l": 0.45
+        },
+        "brake_fluid": {
+          "specification": "Mazda Genuine BF-3 / DOT-3"
+        },
+        "coolant": {
+          "fluid": "Mazda Long Life Coolant / Mazda Long Life Coolant Golden",
+          "capacities_l": [
+            {
+              "engine_family": "SKYACTIV-G 2.5",
+              "capacity_l": 8.4
+            },
+            {
+              "engine_family": "SKYACTIV-G 2.5T",
+              "capacity_l": 9.7
+            },
+            {
+              "engine_family": "SKYACTIV-D 2.2",
+              "capacity_l": 9.8
+            }
+          ]
+        },
+        "fuel": {
+          "petrol": "Unleaded regular gasoline for SKYACTIV-G 2.5 / 2.5T",
+          "diesel": "Low-sulfur diesel for SKYACTIV-D 2.2",
+          "tank_capacity_l": [
+            {
+              "drive": "2WD",
+              "capacity_l": 72
+            },
+            {
+              "drive": "4WD",
+              "capacity_l": 74
+            }
+          ]
+        }
+      },
+      "tyres_wheels": {
+        "packages": [
+          {
+            "tyre": "225/65R17 102H",
+            "wheel": "17 x 7J",
+            "offset_mm": 45,
+            "pcd_mm": 114.3,
+            "pressure_front_kpa": 230,
+            "pressure_rear_kpa": 230
+          },
+          {
+            "tyre": "225/55R19 99V",
+            "wheel": "19 x 7J",
+            "pressure_front_kpa": 250,
+            "pressure_rear_kpa": 250
+          }
+        ],
+        "wheel_nut_torque_nm": {
+          "min": 108,
+          "max": 147
+        },
+        "tyre_rotation_interval_km": 5000,
+        "fitment_note": "JP KG owner manual values only. Confirm the vehicle's door-jamb placard and grade before use; no export-market or Kenya fitment inference."
+      },
+      "limitations": [
+        "Battery specification not established from the sources in this batch.",
+        "No OEM parts numbers or vehicle-to-part fitment records created.",
+        "JP manual data must be checked against exact imported vehicle model year, engine, drivetrain and market."
+      ]
+    },
+    {
+      "canonical_model_id": "MAZDA_BIANTE",
+      "series": "CC",
+      "source_market": "JP",
+      "engine_applicability": [
+        {
+          "engine_code": "LF-VD",
+          "displacement_cc": 1998,
+          "fuel": "petrol"
+        },
+        {
+          "engine_code": "LF-VDS",
+          "displacement_cc": 1998,
+          "fuel": "petrol; i-stop application"
+        },
+        {
+          "engine_code": "L3-VE",
+          "displacement_cc": 2260,
+          "fuel": "petrol"
+        }
+      ],
+      "battery_specifications": [
+        {
+          "engine_code": "LF-VD",
+          "drive": "2WD",
+          "battery_type": "46B24L",
+          "capacity_ah_5hr": 36
+        },
+        {
+          "engine_code": "LF-VD",
+          "drive": "4WD",
+          "battery_type": "55D23L",
+          "capacity_ah_5hr": 48
+        },
+        {
+          "engine_code": "LF-VDS",
+          "role": "main",
+          "battery_type": "N-55",
+          "capacity_ah_5hr": 36
+        },
+        {
+          "engine_code": "LF-VDS",
+          "role": "auxiliary",
+          "battery_type": "26B17L",
+          "capacity_ah_5hr": 21
+        },
+        {
+          "engine_code": "L3-VE",
+          "battery_type": "55D23L",
+          "capacity_ah_5hr": 48
+        }
+      ],
+      "limitations": [
+        "Exact chassis-to-engine pairing is not inferred.",
+        "LF-VDS requires both main and auxiliary battery roles to be preserved.",
+        "Confirm exact chassis/engine and original battery configuration before replacement; no universal battery substitution inferred.",
+        "No Kenya/East Africa battery cross-reference or parts fitment approved."
+      ]
+    }
+  ],
+  "review_status": "SOURCE_DOCUMENTED_PENDING_MARKET_REVIEW",
+  "release_status": "NOT_APPROVED"
+}
