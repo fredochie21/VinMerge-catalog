@@ -1,0 +1,114 @@
+# VINMERGE audit continuation checkpoint — 11 December 2026
+
+## Accepted baseline and safeguards
+
+- The revised identifier-audit checkpoint is the active baseline. Superseded findings are withdrawn and must not be reintroduced.
+- Canonical source of scope: `orchestration/ledger/gap_ledger.json` on `main`, 825 canonical model IDs, 14 research slices.
+- Research branch: `research/audit-continuation-2026-12-11`.
+- No production catalogue JSON was rewritten. No part fitment was created. No destructive normalization, namespace flattening, or paid-resource action was performed.
+- Every new manufacturer configuration file is evidence-only and marked pending review / not production eligible.
+
+## Cumulative 825-model progress ledger
+
+`orchestration/ledger/progress_ledger_825_2026-12-11.json` contains one status row for every canonical model and can be rebuilt with `scripts/build_progress_ledger.py`.
+
+| Status | Models | Meaning |
+|---|---:|---|
+| Researched | 661 | At least one slice has evidence pending review or work in progress; not verified |
+| Partially verified | 0 | No model currently has a reviewed verified slice in the authoritative gap ledger |
+| Fully verified | 0 | No model has all required slices verified |
+| Integration-ready | 0 | Requires full verification plus independent integration/release review |
+| Unresearched | 164 | All 14 slices remain gaps |
+
+The manufacturer evidence batches below do not silently change these authoritative statuses. They become verified only after source review and integration into the gap ledger.
+
+## Manufacturer evidence batches
+
+27 manufacturer batches are present under `enrichment/research/`, batches 003–029.
+
+- 443 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 27 manufacturers.
+- 136 canonical models have one or more configuration evidence profiles.
+- 151 profile records have been collected.
+- 307 canonical models within those 27 manufacturers remain explicitly unprofiled and queued.
+- 58 manufacturers / 382 canonical models remain outside these batches.
+- 20 model IDs are reserved by the existing Gemini task; 362 of the remaining models are not reserved by that task.
+
+The exact per-manufacturer model IDs, counts, profile counts, outstanding models and agent reservations are recorded in `orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json`.
+
+### Toyota Batch 003
+
+All 38 Toyota canonical models are represented in the batch scope. The requested five families have evidence profiles: Hilux, Land Cruiser, Land Cruiser Prado, Hiace and RAV4. The other 33 Toyota models remain explicitly queued.
+
+The corrected LN147 profile is retained as:
+- 5L diesel, 2,985 cc
+- 2WD Double Cab
+- Manual transmission
+- August 1997–July 2004
+
+The Toyota heritage table's contradictory/misaligned representative engine cell is recorded as a source conflict; the chassis-specific EPC catalogue and Eiken application catalogue support the corrected 5L assignment. Do not restore the superseded 1RZ-E / 1,998 cc mapping.
+
+### Subsequent evidence batches
+
+- 004 Nissan
+- 005 Subaru
+- 006 Honda
+- 007 Mazda
+- 008 Mitsubishi
+- 009 Suzuki
+- 010 Isuzu
+- 011 Daihatsu
+- 012 Hyundai
+- 013 Kia
+- 014 Lexus
+- 015 BMW
+- 016 Mercedes-Benz
+- 017 Volkswagen
+- 018 Ford
+- 019 Land Rover
+- 020 Peugeot
+- 021 Renault
+- 022 Tata
+- 023 Mahindra
+- 024 Volvo Cars
+- 025 Chevrolet
+- 026 Fiat
+- 027 Hino
+- 028 Mitsubishi Fuso
+- 029 UD Trucks
+
+These are incremental evidence checkpoints, not manufacturer-completion claims. Market, production period, engine, drivetrain, transmission, body and destination are kept separate wherever the source supports those distinctions. Unsupported fields remain null or queued.
+
+## Audit validation harness
+
+Files added:
+
+- `scripts/validate_audit_checkpoint.py`
+- `enrichment/research/audit-case-register-2026-12-11.template.json`
+- `scripts/validate_manufacturer_batch_coverage.py`
+
+The audit validator is designed to check:
+- 83 exact WMI exception rows, including the accepted three-character WMI values ZFA and ZLA;
+- 78 exhaustive duplicate groups scoped to `chassis_frame_codes`;
+- every confirmed namespace misclassification, with exact current and expected field paths;
+- 246 exhaustive descriptive transmission assignments, driven by the exact descriptive-value set in the accepted checkpoint;
+- presence of all case values in the corrected 825-model snapshot, with source references and reasons.
+
+**Execution status: prepared, not yet run.** The repository does not yet contain the exact revised case rows or the corrected 825-model identifier snapshot required by the accepted checkpoint. The template deliberately fails closed; do not populate it from superseded findings or run it against the superseded 2026-09-19 WMI snapshot. Once the corrected snapshot and exact case register are committed, run both validation scripts and retain their outputs as the next evidence checkpoint.
+
+## Agent coordination
+
+- PR #14 was merged on 10 December 2026 (merge commit `3c70858f2b8d7cc48f1b9c970e4a214a5a65e16e`).
+- The existing Gemini task remains queued for its reserved model IDs; no completion evidence was present in its task record at this checkpoint. Do not reassign those IDs while queued/claimed/in progress.
+- Kiro remains the orchestration agent; no overlapping manufacturer-specific task was found in the active task queue.
+- Antigravity remains credit-gated; do not initiate paid resource use.
+- The new ChatGPT research work is isolated on this branch and does not modify `main`.
+
+## Next execution order
+
+1. Complete the 33 unprofiled Toyota models, preserving the Batch 003 source evidence and corrected LN147 profile.
+2. Complete the remaining Nissan/Subaru/Honda/Mazda/Mitsubishi/Suzuki/Isuzu/Daihatsu/Hyundai/Kia models within their existing batches.
+3. Continue through the 58 remaining manufacturers listed in the checkpoint index, respecting existing reservations and the Volvo/Fuso namespace holds.
+4. Populate the revised audit case register only from the accepted checkpoint's exact case rows and corrected snapshot.
+5. Run the manufacturer coverage validator and audit validator; only then prepare independent review/integration handover.
+
+No fitment or production status is inferred from this research work.
