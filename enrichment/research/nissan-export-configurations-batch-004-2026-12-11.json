@@ -53,7 +53,7 @@
     },
     {
       "canonical_model_id": "NISSAN_MAGNITE",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "NISSAN_MARCH_MICRA",
@@ -634,6 +634,42 @@
       ],
       "status": "DOCUMENTED_OEM_FAMILY",
       "notes": "Nissan's July 2002 Fact File lists Vanette S20 with F8 and R2 engines and explicitly marks the vehicle as supplied by Mazda under an OEM agreement. Retain Nissan Vanette model identity while preserving the Mazda-supplied powertrain provenance."
+    },
+    {
+      "profile_key": "NISSAN_MAGNITE_INDIA_001",
+      "canonical_model_id": "NISSAN_MAGNITE",
+      "family": "India-market Magnite",
+      "market_scope": "India-market official brochure/specification; South Africa source used only as independent confirmation of 1.0T transmission variants",
+      "production_period": "from 2020; exact model-year and facelift boundaries require separate evidence",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "B4D",
+          "displacement_cc": 999,
+          "fuel": "petrol_naturally_aspirated",
+          "market": "India"
+        },
+        {
+          "code": "HRA0",
+          "displacement_cc": 999,
+          "fuel": "petrol_turbo",
+          "market": "India"
+        }
+      ],
+      "drivetrain": "2WD",
+      "transmission_options": [
+        "5-speed manual",
+        "5-speed automated manual (EZ-Shift)",
+        "X-Tronic CVT"
+      ],
+      "configuration_status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "confidence": "HIGH_FOR_PUBLISHED_INDIA_VARIANTS",
+      "source_ids": [
+        "nissan_magnite_india_2024_brochure",
+        "nissan_magnite_india_2020_brochure",
+        "nissan_magnite_south_africa_specs"
+      ],
+      "notes": "Nissan India's October 2024 brochure identifies B4D 1.0 naturally aspirated and HRA0 1.0 turbo petrol, each 999 cc; the published range includes 5MT, 5AMT EZ-Shift and X-Tronic CVT combinations, all 2WD. The South Africa official specification independently documents 1.0 NA 5MT/AMT and 1.0T 5MT/CVT. No chassis/VIN code or universal export-market mapping is inferred; transmission-to-grade pairing must follow destination/grade-specific brochure."
     }
   ],
   "source_register": {
@@ -756,6 +792,21 @@
       "publisher": "Nissan Technical Review",
       "url": "https://www.nissan-global.com/JP/TECHNICALREVIEW/pdf/NISSAN_TECHINICAL_REVIEW_79.pdf#page=28",
       "locator": "Development of new Nissan NP300 Navara D23: improved YD25DDTi and QR25DE plus new YS23DDTT 2.3L direct-injection diesel."
+    },
+    "nissan_magnite_india_2024_brochure": {
+      "publisher": "Nissan India",
+      "url": "https://www.nissan.in/content/dam/Nissan/in/brochures/New-Nissan-%20Magnite-Brochure-Oct-2024.pdf#page=46",
+      "locator": "October 2024 Magnite brochure technical specification table; B4D and HRA0 999 cc; 5MT, EZ-Shift 5AMT and X-Tronic CVT; 2WD."
+    },
+    "nissan_magnite_india_2020_brochure": {
+      "publisher": "Nissan India",
+      "url": "https://www.nissan.in/content/dam/Nissan/in/brochures/Nissan_Magnite_Mobile_Brochure-v1.pdf#page=32",
+      "locator": "Original Magnite brochure technical specifications; B4D/HRA0 999 cc; naturally aspirated and turbo; 5MT/CVT."
+    },
+    "nissan_magnite_south_africa_specs": {
+      "publisher": "Nissan South Africa",
+      "url": "https://www.nissan.co.za/vehicles/new/magnite/specifications.html",
+      "locator": "Official Magnite specifications for 1.0 NA 5MT/AMT and 1.0T 5MT/CVT 2WD variants."
     }
   },
   "not_yet_researched": [
@@ -763,7 +814,6 @@
     "NISSAN_CUBE",
     "NISSAN_HARDBODY",
     "NISSAN_LATIO",
-    "NISSAN_MAGNITE",
     "NISSAN_MURANO",
     "NISSAN_QASHQAI_DUALIS",
     "NISSAN_SKYLINE",
