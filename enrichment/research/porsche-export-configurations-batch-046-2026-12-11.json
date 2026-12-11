@@ -1,0 +1,307 @@
+{
+  "batch_id": "PORSCHE-EXPORT-CONFIGURATIONS-BATCH-046-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "PORSCHE_718_BOXSTER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PORSCHE_718_CAYMAN",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PORSCHE_911",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PORSCHE_CAYENNE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PORSCHE_MACAN",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PORSCHE_PANAMERA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PORSCHE_TAYCAN",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "PORSCHE_CAYENNE",
+      "market": "North America/Europe MY2020",
+      "engine_options": [
+        {
+          "family": "3.0L mono-turbo V6",
+          "displacement_cc": 2995,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "2.9L twin-turbo V6",
+          "displacement_cc": 2894,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "4.0L twin-turbo V8",
+          "displacement_cc": 3996,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmission": "8-speed Tiptronic S",
+      "drive": "AWD (PTM)",
+      "source_ids": [
+        "porsche_cayenne_2020_technical_data",
+        "porsche_cayenne_2017_launch"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Porsche official technical data lists 3.0L V6, 2.9L V6 and 4.0L V8 engine layouts/displacements with 8-speed Tiptronic S; PTM AWD is standard. E-Hybrid grades are separate engine/electric configurations."
+    },
+    {
+      "model_id": "PORSCHE_MACAN",
+      "market": "Australia/Europe MY2021",
+      "engine_options": [
+        {
+          "family": "2.0L turbo inline-four",
+          "displacement_cc": 1984,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "2.9L biturbo V6",
+          "displacement_cc": 2894,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmission": "7-speed PDK",
+      "drive": "PTM AWD",
+      "source_ids": [
+        "porsche_macan_2021_highlights"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Porsche official 2021 product highlights identify 1,984 cc turbo inline-four and 2,894 cc biturbo V6 with 7-speed PDK and PTM AWD."
+    },
+    {
+      "model_id": "PORSCHE_PANAMERA",
+      "market": "Europe/Australia MY2021",
+      "engine_options": [
+        {
+          "family": "2.9L biturbo V6",
+          "displacement_cc": 2894,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "4.0L biturbo V8",
+          "displacement_cc": 3996,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "2.9L V6 E-Hybrid",
+          "displacement_cc": 2894,
+          "fuel": "plug_in_hybrid"
+        }
+      ],
+      "transmission": "8-speed PDK",
+      "drive_options": [
+        "RWD",
+        "AWD by grade"
+      ],
+      "source_ids": [
+        "porsche_panamera_2021_highlights"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Porsche official technical highlights confirm 2,894 cc V6 and 8-speed PDK; E-Hybrid pairs the V6 with an electric motor and AWD. V8 grades remain separate."
+    },
+    {
+      "model_id": "PORSCHE_911",
+      "market": "Europe MY2021–2025",
+      "engine_options": [
+        {
+          "family": "3.0L biturbo flat-six",
+          "displacement_cc": 2981,
+          "fuel": "petrol_turbo",
+          "transmissions": [
+            "7MT",
+            "8PDK"
+          ]
+        },
+        {
+          "family": "3.6L eTurbo T-Hybrid flat-six",
+          "displacement_cc": 3591,
+          "fuel": "hybrid_petrol",
+          "battery_kwh": 1.9,
+          "transmission": "8PDK"
+        }
+      ],
+      "drive_options": [
+        "RWD",
+        "AWD by Carrera 4/Targa 4 grade"
+      ],
+      "source_ids": [
+        "porsche_911_gts_2021_technical_data",
+        "porsche_911_t_hybrid_2025"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Porsche official MY2021 GTS technical sheet confirms 2,981 cc biturbo flat-six and 7MT/8PDK. 2025 T-Hybrid uses 3,591 cc eTurbo flat-six, integrated 40 kW motor and 1.9 kWh battery; separate powertrain generation."
+    },
+    {
+      "model_id": "PORSCHE_TAYCAN",
+      "market": "Europe/North America MY2023",
+      "variants": [
+        {
+          "battery_kwh": 79.2,
+          "motor_power_kw": 300,
+          "drive": "RWD",
+          "transmission": "2-speed rear transaxle"
+        },
+        {
+          "battery_kwh": 93.4,
+          "motor_power_kw": 350,
+          "drive": "RWD",
+          "transmission": "2-speed rear transaxle"
+        },
+        {
+          "battery_kwh": 79.2,
+          "motor_power_kw": 320,
+          "drive": "AWD",
+          "transmission": "single-speed front / 2-speed rear"
+        },
+        {
+          "battery_kwh": 93.4,
+          "motor_power_kw": 360,
+          "drive": "AWD",
+          "transmission": "single-speed front / 2-speed rear"
+        }
+      ],
+      "powertrain_type": "BEV",
+      "source_ids": [
+        "porsche_taycan_2023_specs",
+        "porsche_taycan_rwd_2021"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Porsche official data lists 79.2/93.4 kWh battery packs and separate RWD/AWD power outputs. Taycan uses a two-speed rear transaxle; AWD adds a single-speed front drive. Do not apply ICE engine codes."
+    },
+    {
+      "model_id": "PORSCHE_718_BOXSTER",
+      "market": "Europe/North America MY2017",
+      "engine_options": [
+        {
+          "family": "2.0L turbo flat-four",
+          "displacement_cc": 1988,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "2.5L turbo flat-four",
+          "displacement_cc": 2497,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "7PDK"
+      ],
+      "drive": "mid-engine RWD",
+      "source_ids": [
+        "porsche_718_boxster_2017_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Porsche official technical sheet confirms 1,988/2,497 cc turbo flat-four and 6MT/7PDK; mid-engine rear-wheel drive. Later GTS 4.0 flat-six is a separate grade."
+    },
+    {
+      "model_id": "PORSCHE_718_CAYMAN",
+      "market": "North America MY2018",
+      "engine_options": [
+        {
+          "family": "2.0L turbo flat-four",
+          "displacement_cc": 1988,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "2.5L turbo flat-four",
+          "displacement_cc": 2497,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "7PDK"
+      ],
+      "drive": "mid-engine RWD",
+      "source_ids": [
+        "porsche_718_cayman_2018_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Porsche official 718 Cayman technical specification confirms 1,988/2,497 cc turbo flat-four and rear-wheel drive; transmission and output are grade-specific. 4.0L GT4/GTS flat-six variants are separate."
+    }
+  ],
+  "source_register": {
+    "porsche_cayenne_2020_technical_data": {
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr%3Ac312c2e5-d0dd-4384-891c-973568d426ea/2020%20Cayenne%20Technical%20Information%20.pdf#page=1",
+      "locator": "Cayenne 3.0L mono-turbo V6, 2.9L biturbo V6, 4.0L biturbo V8; 8-speed Tiptronic S"
+    },
+    "porsche_cayenne_2017_launch": {
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_US/products/third-generation-cayenne-models-debut-19869.html",
+      "locator": "2019 Cayenne 3.0L V6, 2.9L V6, 8-speed Tiptronic S, PTM AWD"
+    },
+    "porsche_macan_2021_highlights": {
+      "publisher": "Porsche Newsroom Australia",
+      "url": "https://newsroom.porsche.com/en_AU/2021/products/porsche-macan-product-highlights-26306.html",
+      "locator": "Macan 1,984 cc inline-four and 2,894 cc biturbo V6; 7-speed PDK; PTM AWD"
+    },
+    "porsche_panamera_2021_highlights": {
+      "publisher": "Porsche Newsroom Australia",
+      "url": "https://newsroom.porsche.com/en_AU/2021/products/product-highlights-porsche-panamera-a-sportscar-with-the-comfort-of-an-exclusive-sedan-23999.html",
+      "locator": "Panamera 2,894 cc biturbo V6, 8-speed PDK; RWD/AWD; E-Hybrid V6 + electric motor"
+    },
+    "porsche_911_gts_2021_technical_data": {
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr%3A4d2ef307-026f-4090-9b8d-7f6e67c674a3/PAG_911-Carrera-GTS_PDK_TD_EN.pdf#page=1",
+      "locator": "911 Carrera GTS 2,981 cc biturbo flat-six, 8PDK; RWD; separate 7MT variant"
+    },
+    "porsche_911_t_hybrid_2025": {
+      "publisher": "Porsche Newsroom Australia",
+      "url": "https://newsroom.porsche.com/en_AU/2025/products/product-highlights-new-porsche-911-t-hybrid-for-significantly-enhanced-performance-38968.html",
+      "locator": "2025 911 3,591 cc eTurbo flat-six T-Hybrid, 40 kW motor, 1.9 kWh battery, 8PDK"
+    },
+    "porsche_taycan_2023_specs": {
+      "publisher": "Porsche Newsroom",
+      "url": "https://pnr-prd2-pub2.newsroom.porsche.com/dam/jcr%3A0bf91231-daa1-4cf0-b4bd-51c665034a1f/MY23%20Porsche%20Taycan%20Technical%20Specifications.pdf#page=1",
+      "locator": "Taycan 79.2/93.4 kWh battery configurations; front/rear motor and transaxle specification"
+    },
+    "porsche_taycan_rwd_2021": {
+      "publisher": "Porsche Newsroom USA",
+      "url": "https://newsroom.porsche.com/en_US/2021/products/porsche-taycan-new-entry-level-model-rear-wheel-drive-two-sizes-of-battery-23429.html",
+      "locator": "Taycan RWD 79.2/93.4 kWh, 300/350 kW, two-speed rear transaxle"
+    },
+    "porsche_718_boxster_2017_specs": {
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr%3Aa9b01897-8ef8-4a1d-8fc7-f799e68b9701/2017_718_Boxster_Technical_Specifications.pdf#page=1",
+      "locator": "718 Boxster 1,988/2,497 cc turbo flat-four; 6MT/7PDK"
+    },
+    "porsche_718_cayman_2018_specs": {
+      "publisher": "Porsche Newsroom USA",
+      "url": "https://newsroom.porsche.com/dam/jcr%3A86a2a46d-fa29-42ef-8480-5d50a8d9974d/PCNA18_0111_us.pdf.PDF#page=15",
+      "locator": "718 Cayman 1,988/2,497 cc turbo flat-four"
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Porsche Batch 046 covers all seven canonical model families; each profile remains partial and pending review.",
+    "Cayenne, Macan, Panamera and 911 engine/gearbox/drivetrain pairings are model-year and grade-specific.",
+    "Taycan BEV and 911 T-Hybrid are represented with battery/motor fields; they are not assigned combustion-only fitment.",
+    "718 Boxster and Cayman 4.0 flat-six GTS/GT4 variants are not yet included in the 2.0/2.5 turbo flat-four profile.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
