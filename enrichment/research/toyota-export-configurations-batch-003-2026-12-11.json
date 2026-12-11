@@ -1,0 +1,899 @@
+{
+  "batch_id": "TOYOTA-EXPORT-CONFIGURATIONS-BATCH-003-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "main_commit": "978db851999e289414340107c7391fdaff506925",
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "scope": [
+    "TOYOTA_HILUX",
+    "TOYOTA_LAND_CRUISER",
+    "TOYOTA_LAND_CRUISER_PRADO",
+    "TOYOTA_HIACE",
+    "TOYOTA_RAV4"
+  ],
+  "production_eligible": false,
+  "publication_status": "PENDING_REVIEW",
+  "fitment_records": 0,
+  "profiles": [
+    {
+      "profile_key": "TOYOTA_HILUX_LN147_001",
+      "canonical_model_id": "TOYOTA_HILUX",
+      "generation": "6th generation / N140-N170 family",
+      "market_scope": "Japan EPC record with general-export cross-check",
+      "production_period": "1997-08 to 2004-07",
+      "model_codes": [
+        "LN147",
+        "LN147-PRMDS"
+      ],
+      "engine": {
+        "code": "5L",
+        "displacement_cc": 2985,
+        "fuel": "diesel"
+      },
+      "drivetrain": "2WD",
+      "body": "Double Cab",
+      "transmission": "manual; exact gear count not asserted",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_CROSS_CORROBORATION",
+      "source_ids": [
+        "toyota_hilux_1997_lineage",
+        "partsouq_ln147_1998",
+        "eiken_hilux_filter_catalogue"
+      ],
+      "notes": "Corrected LN147 assignment: 5L diesel, 2,985 cc, 2WD Double Cab, manual. Do not map LN147 to 1RZ-E/1,998 cc. Toyota heritage page's representative table has a contradictory engine-row alignment for its LN147 column; the chassis-specific Toyota EPC mirror record and Eiken application catalogue both identify LN147 with 5L, while Toyota's heritage table places LN147 in the 3,000 cc 2WD Double Cab column. Preserve this source conflict rather than silently copying the misaligned cell."
+    },
+    {
+      "profile_key": "TOYOTA_HILUX_LN167_001",
+      "canonical_model_id": "TOYOTA_HILUX",
+      "generation": "6th generation / N140-N170 family",
+      "market_scope": "Japan lineage representative grade",
+      "production_period": "from 1997-09; exact end varies by market",
+      "model_codes": [
+        "LN167"
+      ],
+      "engine": {
+        "code": "5L",
+        "displacement_cc": 2985,
+        "fuel": "diesel"
+      },
+      "drivetrain": "4WD",
+      "body": "Single Cab",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_hilux_1997_lineage"
+      ],
+      "notes": "Toyota lineage lists LN167 in the 3,000 cc 4WD Single Cab representative column."
+    },
+    {
+      "profile_key": "TOYOTA_HILUX_KUN_EXPORT_001",
+      "canonical_model_id": "TOYOTA_HILUX",
+      "generation": "7th generation / AN10-AN20",
+      "market_scope": "Europe/general export service information",
+      "production_period": "2004-08 to 2015-06 (market and code dependent)",
+      "model_codes": [
+        "KUN25",
+        "KUN26",
+        "KUN35",
+        "KUN36",
+        "TGN26",
+        "TGN36",
+        "GGN25"
+      ],
+      "engine_options": [
+        {
+          "code": "2KD-FTV",
+          "displacement_cc": 2494,
+          "fuel": "diesel",
+          "model_codes": [
+            "KUN25",
+            "KUN35"
+          ]
+        },
+        {
+          "code": "1KD-FTV",
+          "displacement_cc": 2982,
+          "fuel": "diesel",
+          "model_codes": [
+            "KUN26",
+            "KUN36"
+          ]
+        },
+        {
+          "code": "2TR-FE",
+          "displacement_cc": 2693,
+          "fuel": "petrol",
+          "model_codes": [
+            "TGN26",
+            "TGN36"
+          ]
+        },
+        {
+          "code": "1GR-FE",
+          "displacement_cc": 3956,
+          "fuel": "petrol",
+          "model_codes": [
+            "GGN25"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "4WD",
+        "2WD PreRunner"
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "hilux_2014_europe_service_manual",
+        "toyota_hilux_export_catalogue"
+      ],
+      "notes": "Service manual explicitly maps KUN25/KUN26 to 4WD and KUN35/KUN36 to 2WD PreRunner; TGN26 is 4WD and TGN36 is 2WD PreRunner. Exact engine-to-code pairs are listed in the same manual."
+    },
+    {
+      "profile_key": "TOYOTA_HILUX_GUN_EXPORT_001",
+      "canonical_model_id": "TOYOTA_HILUX",
+      "generation": "8th generation / AN120-AN130",
+      "market_scope": "Thailand-built general export; Europe/Latin America destination codes",
+      "production_period": "from 2015-06; exact end varies by market",
+      "model_codes": [
+        "GUN125",
+        "GUN126",
+        "GUN135",
+        "GUN136",
+        "KUN122",
+        "KUN125",
+        "KUN126",
+        "KUN135",
+        "KUN136",
+        "TGN121",
+        "TGN126",
+        "TGN136"
+      ],
+      "engine_options": [
+        {
+          "code": "2GD-FTV",
+          "displacement_cc": 2393,
+          "fuel": "diesel",
+          "model_codes": [
+            "GUN125",
+            "GUN135"
+          ]
+        },
+        {
+          "code": "1GD-FTV",
+          "displacement_cc": 2754,
+          "fuel": "diesel",
+          "model_codes": [
+            "GUN126",
+            "GUN136"
+          ]
+        },
+        {
+          "code": "2TR-FE",
+          "displacement_cc": 2693,
+          "fuel": "petrol",
+          "model_codes": [
+            "TGN121",
+            "TGN126",
+            "TGN136"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "4WD",
+        "2WD",
+        "2WD PreRunner"
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "hilux_2016_europe_service_manual",
+        "toyota_gd_engine_specs_2015"
+      ],
+      "notes": "Manual distinguishes engine, drive, wheelbase, cab type, transmission and destination. GUN125/126 are 4WD; GUN135/136 are 2WD PreRunner. Do not collapse these into a single Hilux engine assignment."
+    },
+    {
+      "profile_key": "TOYOTA_LAND_CRUISER_70_EXPORT_001",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "generation": "70 Series heavy-duty",
+      "market_scope": "General export lineage; exact country and year code-specific",
+      "model_codes": [
+        "HZJ71",
+        "HZJ76",
+        "HZJ78",
+        "HZJ79",
+        "GRJ71",
+        "GRJ76",
+        "GRJ78",
+        "GRJ79",
+        "FZJ71",
+        "FZJ76",
+        "FZJ78",
+        "FZJ79"
+      ],
+      "engine_options": [
+        {
+          "code": "1HZ",
+          "displacement_cc": 4164,
+          "fuel": "diesel",
+          "model_codes": [
+            "HZJ71",
+            "HZJ76",
+            "HZJ78",
+            "HZJ79"
+          ]
+        },
+        {
+          "code": "1GR-FE",
+          "displacement_cc": 3956,
+          "fuel": "petrol",
+          "model_codes": [
+            "GRJ71",
+            "GRJ76",
+            "GRJ78",
+            "GRJ79"
+          ]
+        },
+        {
+          "code": "1FZ-FE",
+          "displacement_cc": 4477,
+          "fuel": "petrol",
+          "model_codes": [
+            "FZJ71",
+            "FZJ76",
+            "FZJ78",
+            "FZJ79"
+          ]
+        }
+      ],
+      "drivetrain": "4WD",
+      "configuration_status": "DOCUMENTED_FAMILY_CONFIGURATION",
+      "confidence": "MEDIUM_HIGH",
+      "source_ids": [
+        "toyota_land_cruiser_70_history",
+        "toyota_land_cruiser_export_catalogue"
+      ],
+      "notes": "These are distinct 70-series engine families and body/wheelbase codes. The 2023 Japan reintroduction is a separate market-specific 1GD-FTV 2.8 diesel, part-time 4WD, 6AT profile; do not merge it into all export 70-series records."
+    },
+    {
+      "profile_key": "TOYOTA_LAND_CRUISER_100_EXPORT_001",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "generation": "100 Series",
+      "market_scope": "General export; Toyota service-manual destination coding",
+      "production_period": "1998-01 to 2007-09",
+      "model_codes": [
+        "FZJ100",
+        "FZJ105",
+        "HDJ100",
+        "HDJ101",
+        "HZJ105",
+        "UZJ100"
+      ],
+      "engine_options": [
+        {
+          "code": "1FZ-FE",
+          "displacement_cc": 4477,
+          "fuel": "petrol",
+          "model_codes": [
+            "FZJ100",
+            "FZJ105"
+          ]
+        },
+        {
+          "code": "2UZ-FE",
+          "displacement_cc": 4663,
+          "fuel": "petrol",
+          "model_codes": [
+            "UZJ100"
+          ]
+        },
+        {
+          "code": "1HD-FTE",
+          "displacement_cc": 4164,
+          "fuel": "diesel",
+          "model_codes": [
+            "HDJ100",
+            "HDJ101"
+          ]
+        },
+        {
+          "code": "1HZ",
+          "displacement_cc": 4164,
+          "fuel": "diesel",
+          "model_codes": [
+            "HZJ105"
+          ]
+        }
+      ],
+      "drivetrain": "4WD",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_land_cruiser_100_lineage",
+        "toyota_land_cruiser_100_model_code_manual",
+        "toyota_land_cruiser_export_catalogue"
+      ],
+      "notes": "Toyota service manual explicitly maps base model codes to engines and distinguishes IFS UZJ100/FZJ100/HDJ100 from rigid-front-axle FZJ105/HZJ105. Market destination code is a separate model-code field."
+    },
+    {
+      "profile_key": "TOYOTA_LAND_CRUISER_300_001",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "generation": "300 Series",
+      "market_scope": "Japan launch specification; global destination variants require separate corroboration",
+      "production_period": "from 2021",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "V35A-FTS",
+          "displacement_cc": 3445,
+          "fuel": "petrol",
+          "description": "3.5-litre twin-turbo V6"
+        },
+        {
+          "code": "F33A-FTV",
+          "displacement_cc": 3346,
+          "fuel": "diesel",
+          "description": "3.3-litre twin-turbo V6"
+        }
+      ],
+      "drivetrain": "4WD",
+      "transmission": "10-speed automatic",
+      "configuration_status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "confidence": "HIGH_FOR_JAPAN_LAUNCH",
+      "source_ids": [
+        "toyota_land_cruiser_300_launch"
+      ],
+      "notes": "Toyota's launch source confirms both engine families and 10AT; exact market-specific frame/model codes and destination packages are intentionally not populated here."
+    },
+    {
+      "profile_key": "TOYOTA_PRADO_90_001",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "generation": "90 Series",
+      "market_scope": "Japan launch and subsequent lineup",
+      "production_period": "1996-05 onward; engine phases differ",
+      "model_codes": [
+        "KZJ90",
+        "KZJ95",
+        "VZJ90",
+        "VZJ95",
+        "RZJ90",
+        "RZJ95",
+        "KDJ90",
+        "KDJ95"
+      ],
+      "engine_options": [
+        {
+          "code": "1KZ-TE",
+          "displacement_cc": 2982,
+          "fuel": "diesel",
+          "model_codes": [
+            "KZJ90",
+            "KZJ95"
+          ]
+        },
+        {
+          "code": "5VZ-FE",
+          "displacement_cc": 3378,
+          "fuel": "petrol",
+          "model_codes": [
+            "VZJ90",
+            "VZJ95"
+          ]
+        },
+        {
+          "code": "3RZ-FE",
+          "displacement_cc": 2693,
+          "fuel": "petrol",
+          "model_codes": [
+            "RZJ90",
+            "RZJ95"
+          ]
+        },
+        {
+          "code": "1KD-FTV",
+          "displacement_cc": 2982,
+          "fuel": "diesel",
+          "model_codes": [
+            "KDJ90",
+            "KDJ95"
+          ]
+        }
+      ],
+      "drivetrain": "full-time 4WD",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prado_90_lineage"
+      ],
+      "notes": "Toyota lineage records the 1KZ-TE, 5VZ-FE, addition of 3RZ-FE and later 1KD-FTV replacement. Exact chassis and build interval must still be resolved per vehicle."
+    },
+    {
+      "profile_key": "TOYOTA_PRADO_120_001",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "generation": "120 Series",
+      "market_scope": "Japan lineage; export variants require destination-specific confirmation",
+      "production_period": "from 2002-10",
+      "model_codes": [
+        "VZJ120",
+        "VZJ121",
+        "VZJ125",
+        "RZJ120",
+        "RZJ125",
+        "KDJ120",
+        "KDJ121",
+        "KDJ125"
+      ],
+      "engine_options": [
+        {
+          "code": "5VZ-FE",
+          "displacement_cc": 3378,
+          "fuel": "petrol",
+          "model_codes": [
+            "VZJ120",
+            "VZJ121",
+            "VZJ125"
+          ]
+        },
+        {
+          "code": "3RZ-FE",
+          "displacement_cc": 2693,
+          "fuel": "petrol",
+          "model_codes": [
+            "RZJ120",
+            "RZJ125"
+          ]
+        },
+        {
+          "code": "1KD-FTV",
+          "displacement_cc": 2982,
+          "fuel": "diesel",
+          "model_codes": [
+            "KDJ120",
+            "KDJ121",
+            "KDJ125"
+          ]
+        }
+      ],
+      "drivetrain": "full-time 4WD",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prado_120_lineage"
+      ],
+      "notes": "Toyota lineage explicitly lists the engine family and model-code families; short/long wheelbase and market/trim must remain distinct."
+    },
+    {
+      "profile_key": "TOYOTA_PRADO_150_001",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "generation": "150 Series",
+      "market_scope": "Japan and general export; destination-specific variants",
+      "production_period": "from 2009-09",
+      "model_codes": [
+        "TRJ150",
+        "GRJ150",
+        "GRJ151",
+        "KDJ150",
+        "KDJ151",
+        "GDJ150",
+        "GDJ151"
+      ],
+      "engine_options": [
+        {
+          "code": "2TR-FE",
+          "displacement_cc": 2693,
+          "fuel": "petrol",
+          "model_codes": [
+            "TRJ150"
+          ]
+        },
+        {
+          "code": "1GR-FE",
+          "displacement_cc": 3956,
+          "fuel": "petrol",
+          "model_codes": [
+            "GRJ150",
+            "GRJ151"
+          ]
+        },
+        {
+          "code": "1KD-FTV",
+          "displacement_cc": 2982,
+          "fuel": "diesel",
+          "model_codes": [
+            "KDJ150",
+            "KDJ151"
+          ],
+          "production_note": "pre-2015 applications"
+        },
+        {
+          "code": "1GD-FTV",
+          "displacement_cc": 2754,
+          "fuel": "diesel",
+          "model_codes": [
+            "GDJ150",
+            "GDJ151"
+          ],
+          "production_note": "introduced 2015; later output revisions"
+        }
+      ],
+      "drivetrain": "full-time 4WD",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prado_150_lineage",
+        "toyota_prado_2015_update",
+        "toyota_gd_engine_specs_2015"
+      ],
+      "notes": "Toyota 2015 release confirms 1GD-FTV 2,754 cc and 2TR-FE 2,693 cc, full-time 4WD and 6AT for Japan. Do not assign 1GD to pre-June-2015 production or generalize Japanese trim/output figures to all export destinations."
+    },
+    {
+      "profile_key": "TOYOTA_HIACE_H200_001",
+      "canonical_model_id": "TOYOTA_HIACE",
+      "generation": "H200 / 5th generation",
+      "market_scope": "Japan launch and general export model-family crosswalk",
+      "production_period": "from 2004-08; market-specific continuation",
+      "model_codes": [
+        "TRH214W",
+        "TRH224W",
+        "TRH229W",
+        "TRH219W",
+        "KDH200V",
+        "KDH220K",
+        "KDH205V",
+        "KDH225K",
+        "KDH222B",
+        "TRH223B",
+        "KDH227B",
+        "KDH228B"
+      ],
+      "engine_options": [
+        {
+          "code": "1TR-FE",
+          "displacement_cc": 1998,
+          "fuel": "petrol",
+          "drivetrain": "2WD FR"
+        },
+        {
+          "code": "2TR-FE",
+          "displacement_cc": 2693,
+          "fuel": "petrol",
+          "drivetrain": "2WD FR or 4WD depending body/grade"
+        },
+        {
+          "code": "2KD-FTV",
+          "displacement_cc": 2494,
+          "fuel": "diesel",
+          "drivetrain": "2WD FR or 4WD depending body/grade"
+        },
+        {
+          "code": "1KD-FTV",
+          "displacement_cc": 2982,
+          "fuel": "diesel",
+          "drivetrain": "export-market variant; exact chassis/date not resolved in this profile"
+        }
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION_WITH_OPEN_VARIANTS",
+      "confidence": "HIGH_FOR_1TR_2TR_2KD_JAPAN_LAUNCH",
+      "source_ids": [
+        "toyota_hiace_2004_release",
+        "toyota_hiace_2004_lineage"
+      ],
+      "notes": "Toyota's launch table documents 1TR-FE 2.0 petrol 2WD, 2TR-FE 2.7 petrol 2WD/4WD and 2KD-FTV 2.5 diesel 2WD/4WD. The H200 export 1KD-FTV application is retained as a separate unresolved market/date branch; do not bind it to every KDH code."
+    },
+    {
+      "profile_key": "TOYOTA_HIACE_H300_001",
+      "canonical_model_id": "TOYOTA_HIACE",
+      "generation": "H300 / 6th generation",
+      "market_scope": "General export model-code manual; destination packages differ",
+      "production_period": "from 2019",
+      "model_codes": [
+        "GDH300",
+        "GRH300"
+      ],
+      "engine_options": [
+        {
+          "code": "1GD-FTV",
+          "displacement_cc": 2754,
+          "fuel": "diesel",
+          "model_codes": [
+            "GDH300"
+          ]
+        },
+        {
+          "code": "7GR-FKS",
+          "displacement_cc": 3456,
+          "fuel": "petrol",
+          "model_codes": [
+            "GRH300"
+          ]
+        }
+      ],
+      "configuration_status": "DOCUMENTED_MODEL_CODE_FAMILY",
+      "confidence": "MEDIUM_HIGH",
+      "source_ids": [
+        "toyota_hiace_h300_model_code_manual"
+      ],
+      "notes": "Model-code manual decodes GD as 1GD-FTV and GR as 7GR-FKS; full body, transmission, steering, drive and destination suffixes must be decoded before individual vehicle assignment."
+    },
+    {
+      "profile_key": "TOYOTA_RAV4_XA30_001",
+      "canonical_model_id": "TOYOTA_RAV4",
+      "generation": "XA30 / 3rd generation",
+      "market_scope": "Japan and export; long-body export variant differs",
+      "production_period": "from 2005-11",
+      "model_codes": [
+        "ACA31W",
+        "ACA36W"
+      ],
+      "engine_options": [
+        {
+          "code": "2AZ-FE",
+          "displacement_cc": 2362,
+          "fuel": "petrol",
+          "model_codes": [
+            "ACA31W",
+            "ACA36W"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "electronically controlled 4WD"
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN",
+      "source_ids": [
+        "toyota_rav4_xa30_lineage"
+      ],
+      "notes": "Toyota lineage lists ACA31W 4WD and ACA36W 2WD with 2AZ-FE 2,362 cc in Japan; export long-body engines included 2.0 petrol, 3.5 V6 and 2.2 diesel, which require their own market-specific code records."
+    },
+    {
+      "profile_key": "TOYOTA_RAV4_XA40_001",
+      "canonical_model_id": "TOYOTA_RAV4",
+      "generation": "XA40 / 4th generation",
+      "market_scope": "Europe/export catalogue evidence; destination-specific powertrain mix",
+      "production_period": "2012-2018",
+      "model_codes": [
+        "ZSA42",
+        "ZSA44",
+        "ASA42",
+        "ASA44",
+        "AVA44",
+        "ALA49"
+      ],
+      "engine_options": [
+        {
+          "code": "3ZR-FE",
+          "displacement_cc": 1987,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZSA42",
+            "ZSA44"
+          ]
+        },
+        {
+          "code": "3ZR-FAE",
+          "displacement_cc": 1987,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZSA42",
+            "ZSA44"
+          ]
+        },
+        {
+          "code": "2AR-FE",
+          "displacement_cc": 2494,
+          "fuel": "petrol",
+          "model_codes": [
+            "ASA42",
+            "ASA44"
+          ]
+        },
+        {
+          "code": "2AR-FXE",
+          "displacement_cc": 2494,
+          "fuel": "hybrid_petrol",
+          "model_codes": [
+            "AVA44"
+          ]
+        },
+        {
+          "code": "2AD-FTV",
+          "displacement_cc": 2231,
+          "fuel": "diesel",
+          "model_codes": [
+            "ALA49"
+          ]
+        }
+      ],
+      "configuration_status": "DOCUMENTED_CATALOGUE_FAMILY",
+      "confidence": "MEDIUM_HIGH",
+      "source_ids": [
+        "toyota_rav4_xa40_europe_catalogue"
+      ],
+      "notes": "Catalogue identifies separate engine diagrams and chassis applications; confirm exact drive, build month and destination against the vehicle's full model code/VIN before record-level assignment."
+    },
+    {
+      "profile_key": "TOYOTA_RAV4_XA50_001",
+      "canonical_model_id": "TOYOTA_RAV4",
+      "generation": "XA50 / 5th generation",
+      "market_scope": "General countries, GCC, Europe, Australia, South Africa and USA destination-code variants",
+      "production_period": "from 2018",
+      "model_codes": [
+        "MXAA52",
+        "MXAA54",
+        "AXAA52",
+        "AXAA54",
+        "AXAH52",
+        "AXAH54"
+      ],
+      "engine_options": [
+        {
+          "code": "M20A-FKS",
+          "displacement_cc": 1987,
+          "fuel": "petrol",
+          "model_codes": [
+            "MXAA52",
+            "MXAA54"
+          ]
+        },
+        {
+          "code": "A25A-FKS",
+          "displacement_cc": 2487,
+          "fuel": "petrol",
+          "model_codes": [
+            "AXAA52",
+            "AXAA54"
+          ]
+        },
+        {
+          "code": "A25A-FXS",
+          "displacement_cc": 2487,
+          "fuel": "hybrid_petrol",
+          "model_codes": [
+            "AXAH52",
+            "AXAH54"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD/AWD"
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_rav4_xa50_model_code_manual",
+        "toyota_rav4_xa50_specs"
+      ],
+      "notes": "Toyota service information decodes the model code by engine series, generation, drive type, steering position, production place, transmission, grade and destination. Do not treat the short model code alone as the full destination/grade/gearbox identifier."
+    }
+  ],
+  "sources": {
+    "toyota_hilux_1997_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60015606/index.html",
+      "locator": "6th generation Hilux; representative 2WD Single Cab, 2WD Double Cab and 4WD Single Cab model-type table; 5L 2,985 cc shown for LN167 column; drivetrain and model-code columns"
+    },
+    "partsouq_ln147_1998": {
+      "publisher": "PartSouq Toyota EPC catalogue mirror",
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/JP/1998/HILUX/LN147-PRMDS/category/1/vin/LN1470002528",
+      "locator": "1998 Japan catalogue entry LN147-PRMDS; engine 5L; production 1997-08 to 2004-07; double cab; manual transmission"
+    },
+    "eiken_hilux_filter_catalogue": {
+      "publisher": "Eiken Industries",
+      "url": "https://keyparts.jp/wp-content/uploads/2019/05/VIC_2019_CATALOG.pdf#page=68",
+      "locator": "Hilux LN147 row: 2WD pickup, diesel 5L, 3.0L nominal, 1997.8–2004.7"
+    },
+    "hilux_2014_europe_service_manual": {
+      "publisher": "Toyota service information manual (Europe)",
+      "url": "https://jdmfsm.info/Auto/Japan/Toyota/Hilux/AN10%20Hilux%20%282004-2015%29/2014%20Hilux%20TGN26%20TGN36%20KUN15%20KUN25%20KUN26%20KUN35%20Service%20Manual%20Europe%20%28N00049%29/N00049/manual/ncf/contents/NM100000000511P.html",
+      "locator": "2012.04–2012.10 model code/line-up: KUN25/KUN26 4WD, KUN35/KUN36 2WD PreRunner, TGN26 4WD, TGN36 2WD PreRunner"
+    },
+    "toyota_hilux_export_catalogue": {
+      "publisher": "Toyota service-manual catalogue index",
+      "url": "https://toyotamanuals.gitlab.io/toyotamanuals/",
+      "locator": "Hilux general/export service-manual coverage and engine-code groupings"
+    },
+    "hilux_2016_europe_service_manual": {
+      "publisher": "Toyota service information manual (Europe)",
+      "url": "https://jdmfsm.info/Auto/Japan/Toyota/Hilux/AN120%20Hilux%20%282015-%29/2016%20Hilux%20GUN125%20GUN126%20GUN135%20KUN122%20KUN125%20KUN126%20Service%20Manual%20Europe%20%28N00149%29/N00149/manual/ncf/contents/NM100000000NJDS.html",
+      "locator": "2015.06–2015.11 model code/line-up with engine, drivetrain, wheelbase, cab and destination fields"
+    },
+    "toyota_gd_engine_specs_2015": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/detail/8348091/",
+      "locator": "19 June 2015 GD diesel engine specifications: 1GD-FTV 2,754 cc; 2GD-FTV 2,393 cc"
+    },
+    "toyota_land_cruiser_70_history": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/mobility/toyota-brand/features/landcruiser/history/evolution/heavy-duty.html",
+      "locator": "70 Series export continuation and model evolution"
+    },
+    "toyota_land_cruiser_export_catalogue": {
+      "publisher": "ARIMAS Toyota catalogue index",
+      "url": "https://arimas-jp.com/en/build-sheet/models/toyota-land-cruiser",
+      "locator": "General-export 70-series and 100-series model-code/engine family crosswalk; corroborate with Toyota service documentation"
+    },
+    "toyota_land_cruiser_100_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012613/index.html",
+      "locator": "100 Series representative UZJ100W 2UZ-FE 4,663 cc and HDJ101K 1HD-FTE 4,163 cc"
+    },
+    "toyota_land_cruiser_100_model_code_manual": {
+      "publisher": "Toyota service manual",
+      "url": "https://toyotamanuals.gitlab.io/pz471-z0020-ca/htmlweb/ncf/ncf229e/m_06_0142.pdf#page=1",
+      "locator": "100-series model code: FZJ100/105, UZJ100, HDJ100, HZJ105 engine mapping, suspension and destination codes"
+    },
+    "toyota_land_cruiser_300_launch": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/35758437.html",
+      "locator": "2021 Land Cruiser 300 launch: V35A-FTS 3.5 petrol, F33A-FTV 3.3 diesel, Direct Shift-10AT"
+    },
+    "toyota_prado_90_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012615/",
+      "locator": "Prado 90 representative engine and chassis code line-up, 4WD evolution and engine introduction timeline"
+    },
+    "toyota_prado_120_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60014203/",
+      "locator": "Prado 120 model-code and engine lineup: VZJ, RZJ, KDJ families"
+    },
+    "toyota_prado_150_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60001931/",
+      "locator": "Prado 150 generation launch and 1GR-FE representative grade"
+    },
+    "toyota_prado_2015_update": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/jp/newsroom/toyota/21805205.html",
+      "locator": "17 June 2015 Prado update; 1GD-FTV 2,754 cc diesel and 2TR-FE 2,693 cc petrol; full-time 4WD and 6AT"
+    },
+    "toyota_hiace_2004_release": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/jp/detail/1592447",
+      "locator": "23 August 2004 H200 launch; 1TR-FE 1,998 cc, 2TR-FE 2,693 cc, 2KD-FTV 2,494 cc; 2WD/4WD body/grade combinations"
+    },
+    "toyota_hiace_2004_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60015464/",
+      "locator": "Hiace H200 generation, TRH/KDH model codes and representative 2TR-FE 2,693 cc 2WD/4WD configurations"
+    },
+    "toyota_hiace_h300_model_code_manual": {
+      "publisher": "Toyota owner's manual / model-code guide",
+      "url": "https://vandimensions.com/media/pages/database/toyota/hiace/6/e6a9d2efe5-1788466503/20_hiace_en_om_om26a39w_-we-_02-1908-00_bookmark.pdf#page=11",
+      "locator": "H300 model-code structure; GD means 1GD-FTV and GR means 7GR-FKS"
+    },
+    "toyota_rav4_xa30_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012608/index.html",
+      "locator": "RAV4 XA30 representative ACA31W 4WD and ACA36W 2WD with 2AZ-FE 2,362 cc; export long-body engine note"
+    },
+    "toyota_rav4_xa40_europe_catalogue": {
+      "publisher": "Toyota EPC Europe catalogue mirror",
+      "url": "https://toyotaepc.com/toyota/rav4/EU/camshaft-valve?model_dir=662540",
+      "locator": "XA40 Europe catalogues; engine diagrams for 1AD-FTV, 2AR-FE, 2AR-FXE, 2WW, 3ZR-FAE and 3ZR-FE; chassis families"
+    },
+    "toyota_rav4_xa50_model_code_manual": {
+      "publisher": "Toyota service information manual",
+      "url": "https://jdmfsm.info/Auto/Japan/Toyota/RAV4/XA40%20RAV4%20%282012-2018%29/2017%20RAV4%20and%20Hybrid%20AXAA52%20AXAA54%20AXAH52%20AXAH54%20AXAL52%20AXAL54%20Service%20Manual%20USA%20%28N00343%29/N00343/manual/ncf/contents/NM100000001RBXT.html",
+      "locator": "General countries RAV4 XA50 model line-up: M20A-FKS, A25A-FKS, A25A-FXS; 2WD/4WD; transaxles and model codes"
+    },
+    "toyota_rav4_xa50_specs": {
+      "publisher": "Toyota service information manual",
+      "url": "https://jdmfsm.info/Auto/Japan/Toyota/RAV4/XA40%20RAV4%20%282012-2018%29/2017%20RAV4%20and%20Hybrid%20AXAA52%20AXAA54%20AXAH52%20AXAH54%20AXAL52%20AXAL54%20Service%20Manual%20USA%20%28N00343%29/N00343/manual/ncf/contents/NM100000001H7OE.html",
+      "locator": "RAV4 XA50 engine family and destination code table; A25A-FKS/FXS and M20A-FKS"
+    }
+  },
+  "limitations": [
+    "A profile documents a manufacturer or catalogue configuration family, not every trim, build month, destination, steering position, gearbox or VIN-level application.",
+    "Where a market-specific model code is not fully supported, it is deliberately omitted or marked as a family-level profile.",
+    "No part fitment has been created from these vehicle configuration records.",
+    "Toyota's 1997 Hilux heritage page contains a conflicting/misaligned LN147 engine table cell; the corrected LN147 value is retained with the conflicting source noted.",
+    "Production eligibility remains false for every profile."
+  ]
+}
