@@ -37,13 +37,13 @@
       "body": "Double Cab",
       "transmission": "manual; exact gear count not asserted",
       "configuration_status": "DOCUMENTED_CONFIGURATION",
-      "confidence": "HIGH_CROSS_CORROBORATION",
+      "confidence": "MEDIUM_HIGH_WITH_SOURCE_CONFLICT",
       "source_ids": [
         "toyota_hilux_1997_lineage",
         "partsouq_ln147_1998",
         "eiken_hilux_filter_catalogue"
       ],
-      "notes": "Corrected LN147 assignment: 5L diesel, 2,985 cc, 2WD Double Cab, manual. Do not map LN147 to 1RZ-E/1,998 cc. Toyota heritage page's representative table has a contradictory engine-row alignment for its LN147 column; the chassis-specific Toyota EPC mirror record and Eiken application catalogue both identify LN147 with 5L, while Toyota's heritage table places LN147 in the 3,000 cc 2WD Double Cab column. Preserve this source conflict rather than silently copying the misaligned cell."
+      "notes": "Corrected LN147 assignment retained: 5L diesel, 2,985 cc, 2WD Double Cab pickup, manual; production 1997-08 to 2004-07. Independent cross-check: the 1998 Japan PartSouq Toyota EPC entry identifies LN147-PRMDS as 3000CC DIESEL, Double Cab, manual, production 199708-200407; Eiken VIC catalogue separately lists LN147 2WD pickup, diesel 5L, 3000 cc, 1997.8-2004.7. However, Toyota's official 75-year lineage table explicitly places 1RZ-E/1,998 cc in its LN147 representative-grade column (alongside the LN147 model code). This is a direct source conflict; do not describe it as a proven table-row misalignment. Preserve the corrected 5L value with this conflict disclosed and human review required; do not silently revert to 1RZ-E. This is a vehicle-configuration identity record only, not part fitment."
     },
     {
       "profile_key": "TOYOTA_HILUX_LN167_001",
