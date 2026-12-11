@@ -172,3 +172,12 @@ jobs:
               print("This gate is reported separately; no superseded Phase 1 data is substituted.")
           else:
               print("Exact audit case-register arrays and snapshot pointer are present.")
+
+
+      - name: Upload exact LFS baseline for field-level snapshot comparison
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-lfs-master-baseline-${{ github.run_id }}
+          path: catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
+          retention-days: 1
