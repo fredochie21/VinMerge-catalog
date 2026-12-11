@@ -155,6 +155,16 @@ jobs:
           sha256sum catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
           python scripts/validate_identifier_audit_snapshot.py catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
 
+      - name: Generate exact research-only identifier exception register
+        run: python scripts/generate_identifier_audit_register.py catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json /tmp/identifier-audit-exception-register-2026-12-11.json
+
+      - name: Upload identifier exception register
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-identifier-exception-register-${{ github.run_id }}
+          path: /tmp/identifier-audit-exception-register-2026-12-11.json
+          retention-days: 1
+
       - name: Report revised audit case-register gate
         if: always()
         shell: python
