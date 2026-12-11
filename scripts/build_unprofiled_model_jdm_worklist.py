@@ -51,9 +51,11 @@ def main():
         })
 
     batched = []
+    batch_model_ids = set()
     for order, batch_meta in enumerate(index["batches"]):
         path = root / batch_meta["path"]
         batch = json.loads(path.read_text(encoding="utf-8"))
+        batch_model_ids.update(row["canonical_model_id"] for row in batch.get("canonical_models", []))
         for model_id in batch.get("not_yet_researched", []):
             model = by_id[model_id]
             batched.append(evidence_row(model, "BATCHED_UNPROFILED", batch_meta["path"], order))
@@ -64,7 +66,7 @@ def main():
             outside_namespaces.setdefault(model_id, set()).add(make["make"])
     outside = []
     for model_id, make_names in sorted(outside_namespaces.items()):
-        if model_id in reserved:
+        if model_id in batch_model_ids or model_id in reserved:
             continue
         row = evidence_row(by_id[model_id], "OUTSIDE_BATCH_UNRESERVED")
         row["make_namespace_candidates"] = sorted(make_names)
