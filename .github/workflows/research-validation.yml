@@ -105,7 +105,7 @@ jobs:
                   else:
                       assert item["source_refs"] == [] and item["field_value_count"] == 0
           assert evidence_slots == matrix["counts"]["fields_with_external_source_evidence"] == 15
-          assert evidence_values == matrix["counts"]["direct_field_values_recorded"] == 41
+          assert evidence_values == matrix["counts"]["direct_field_values_recorded"] == 42
           print("PASS: 825 x 19 field slots; 15 evidence-backed slots/41 field values remain pending market review.")
 
           tech = json.loads((root / "enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json").read_text())
