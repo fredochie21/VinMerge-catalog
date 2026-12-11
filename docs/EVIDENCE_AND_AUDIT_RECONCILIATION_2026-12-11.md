@@ -53,9 +53,9 @@ Statuses are inherited from the existing 14-slice progress ledger and are explic
 
 
 ## Technical enrichment advanced concurrently with model coverage
-Added `enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json` and updated the 825-model field matrix with 27 source-backed field values across nine field slots for two existing Mazda profiles:
+Added `enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json` and updated the 825-model field matrix with 41 source-backed field values across 15 model-field slots for two existing Mazda profiles:
 - **CX-8 KG / Japan:** engine-specific oil intervals and grades/capacities for PY-VPS (2.5 petrol), PY-VPTS (2.5T petrol) and SH-VPTS (2.2 diesel); ATF FZ capacities; AWD SG1 differential/transfer data; brake-fluid and coolant intervals/capacities; air/fuel filter service intervals; JP tyre/wheel sizes, pressures, rotation interval and wheel-nut torque.
-- **Biante CC / Japan:** five battery configurations covering LF-VD 2WD/4WD, LF-VDS main and auxiliary batteries, and L3-VE.
+- **Biante CC / Japan:** five battery configurations covering LF-VD 2WD/4WD, LF-VDS main and auxiliary batteries, and L3-VE; model-manual oil grades/interval/capacity, 2WD/4WD-specific ATF, engine/rear-heater-specific coolant capacities, engine-specific fuel and tank capacity, and two tyre/wheel packages with pressures and 5,000 km rotation.
 All values remain `EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW`; JP service data is not assumed to apply to Kenyan or East African imports without exact vehicle/market validation. No battery interchange, OEM part fitment or production eligibility is inferred. The workflow now validates these field-level source references and review-only controls.
 
 ## Branch divergence
