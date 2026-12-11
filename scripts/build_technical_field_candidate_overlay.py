@@ -43,8 +43,23 @@ def pick(obj, keys):
     return {k: obj[k] for k in keys if k in obj and has(obj[k])}
 
 def map_maintenance(rows, model_id, ref, rec, market, scope):
+    category = str(rec.get("category") or "")
     if any(k in rec for k in ("interval", "intervals", "service_interval", "maintenance_schedule", "service_schedule")):
         add(rows, model_id, "maintenance_intervals", ref, pick(rec, ("interval", "intervals", "service_interval", "maintenance_schedule", "service_schedule")), market, scope)
+    if category in ("ENGINE_OIL_REFILL_REFERENCE", "ENGINE_OIL_CAPACITY_REFERENCE"):
+        add(rows, model_id, "engine_oil_spec", ref, pick(rec, ("oil_and_filter_l", "oil_only_l", "viscosity_tokens_as_reported", "engine")), market, scope)
+    if category in ("COOLANT_CAPACITY_REFERENCE", "COOLING_SYSTEM_TOTAL_CAPACITY_REFERENCE"):
+        add(rows, model_id, "coolant_spec", ref, pick(rec, ("coolant_capacity_l", "coolant_spec", "coolant_type", "capacity_l")), market, scope)
+    if category == "MANUAL_TRANSMISSION_CAPACITY_REFERENCE":
+        add(rows, model_id, "transmission_fluid_spec", ref, pick(rec, ("manual_transmission_capacity_l", "transmission_fluid", "gear_oil", "capacity_l", "oil_capacity_l")), market, scope)
+    if category == "BATTERY_CAPACITY_REFERENCE":
+        add(rows, model_id, "battery_spec", ref, pick(rec, ("battery_capacity_ah", "battery_capacity", "battery_spec", "battery_type", "voltage_v")), market, scope)
+    if category == "TYRE_SIZE_REFERENCE":
+        add(rows, model_id, "tyre_spec", ref, {k: v for k, v in rec.items() if k not in ("notes", "source_locator")}, market, scope)
+    if category == "TYRE_WHEEL_APPROVAL":
+        combined = pick(rec, ("raw_tyre_rim_spec_as_reported", "approval_number"))
+        add(rows, model_id, "tyre_spec", ref, combined, market, scope)
+        add(rows, model_id, "wheel_spec", ref, combined, market, scope)
     groups = {
         "engine_oil_spec": ("engine_oil", "engine_oil_spec", "oil_specification"),
         "transmission_fluid_spec": ("automatic_transmission", "transmission_fluid", "transmission_oil"),
