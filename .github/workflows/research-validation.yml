@@ -108,8 +108,10 @@ jobs:
                       assert set(item["source_refs"]).issubset(source_ids)
           assert tech["production_eligible"] is False and tech["fitment_records_created"] == 0
           assert tech["catalogue_mutations"] == 0
-          assert len(tech["source_register"]) == 8
+          assert len(tech["source_register"]) == 15
           assert len(tech["technical_profiles"][1]["battery_specifications"]) == 5
+          assert len(tech["technical_profiles"][1]["tyres_wheels"]["packages"]) == 2
+          assert len(tech["technical_profiles"][1]["fluids"]["coolant"]) == 4
           print("PASS: Mazda CX-8 service/fluids/tyre data and five Biante battery variants are source-linked and review-only.")
 
 
