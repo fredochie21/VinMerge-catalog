@@ -183,7 +183,7 @@ def main() -> int:
         "records": manufacturer_review_queue,
         "policy": "Derived SHA-256 references identify immutable manufacturer profile payloads without rewriting them. Same canonical model creates a candidate review relation only; it is not evidence of duplicate configuration or fitment."
     }
-    args.review_output.write_text(json.dumps(review_payload, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    args.review_output.write_text(json.dumps(review_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     summary["review_queue_output"] = str(args.review_output)
     print(json.dumps(summary, indent=2, sort_keys=True))
     if missing_payload_refs:
