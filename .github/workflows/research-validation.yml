@@ -165,6 +165,13 @@ jobs:
           path: /tmp/vinmerge-technical-field-candidate-overlay-2026-12-11.json
           retention-days: 1
 
+      - name: Upload non-destructive 825-model candidate matrix
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-technical-field-matrix-candidate-${{ github.run_id }}
+          path: /tmp/vinmerge-technical-field-matrix-candidate-2026-12-11.json
+          retention-days: 1
+
       - name: Diagnose baseline LFS identifier audit (accepted corrected snapshot not recovered)
         continue-on-error: true
         run: |
