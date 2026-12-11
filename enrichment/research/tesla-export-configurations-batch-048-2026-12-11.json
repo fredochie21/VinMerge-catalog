@@ -1,0 +1,167 @@
+{
+  "batch_id": "TESLA-EXPORT-CONFIGURATIONS-BATCH-048-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "TESLA_MODEL_3",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "TESLA_MODEL_S",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "TESLA_MODEL_X",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "TESLA_MODEL_Y",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "TESLA_MODEL_3",
+      "market": "North America/Europe current range",
+      "powertrain": {
+        "type": "BEV",
+        "motor_options": [
+          "rear PMSM single motor",
+          "front induction + rear PMSM dual motor AWD"
+        ],
+        "battery_kwh": null
+      },
+      "transmission": "single-speed fixed gear",
+      "drive_options": [
+        "RWD",
+        "dual-motor AWD"
+      ],
+      "source_ids": [
+        "tesla_model3_subsystems",
+        "tesla_model3_current_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Tesla owner manual identifies rear permanent-magnet synchronous motor and front induction motor on AWD grades; single-speed fixed gear, 9.03:1. Battery capacity is not disclosed in the cited official documentation and remains null."
+    },
+    {
+      "model_id": "TESLA_MODEL_S",
+      "market": "North America/Europe current range",
+      "powertrain": {
+        "type": "BEV",
+        "motor_options": [
+          "dual motor AWD",
+          "tri-motor Plaid AWD"
+        ],
+        "battery_kwh": null
+      },
+      "transmission": "single-speed fixed gear front and rear",
+      "drive": "AWD",
+      "source_ids": [
+        "tesla_models_subsystems",
+        "tesla_models_current_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Tesla owner manual distinguishes dual-motor and Plaid tri-motor architecture; front/rear fixed single-speed gear units. Official current specs list 670 hp dual motor and 1,020 hp tri-motor. Battery capacity is not stated."
+    },
+    {
+      "model_id": "TESLA_MODEL_X",
+      "market": "North America/Europe current range",
+      "powertrain": {
+        "type": "BEV",
+        "motor_options": [
+          "dual motor AWD",
+          "tri-motor Plaid AWD"
+        ],
+        "battery_kwh": null
+      },
+      "transmission": "single-speed fixed gear front and rear",
+      "drive": "AWD",
+      "source_ids": [
+        "tesla_modelx_subsystems",
+        "tesla_modelx_current_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Tesla owner manual identifies dual-motor and Plaid tri-motor systems, both with single-speed fixed gear; current product data lists 670 hp dual motor and 1,020 hp tri-motor. Battery capacity remains null."
+    },
+    {
+      "model_id": "TESLA_MODEL_Y",
+      "market": "North America/Europe current range",
+      "powertrain": {
+        "type": "BEV",
+        "motor_options": [
+          "rear PMSM single motor",
+          "front induction + rear PMSM dual motor AWD"
+        ],
+        "battery_kwh": null
+      },
+      "transmission": "single-speed fixed gear",
+      "drive_options": [
+        "RWD",
+        "dual-motor AWD"
+      ],
+      "source_ids": [
+        "tesla_modely_subsystems",
+        "tesla_modely_current_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Tesla owner manual identifies rear PMSM and front induction motor on AWD vehicles; single-speed fixed gear, 9:1. Battery capacity remains null because the official manual does not state it."
+    }
+  ],
+  "source_register": {
+    "tesla_model3_subsystems": {
+      "publisher": "Tesla",
+      "url": "https://www.tesla.com/ownersmanual/model3/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+      "locator": "Model 3 rear PMSM, front induction motor on AWD; single-speed fixed gear 9.03:1"
+    },
+    "tesla_model3_current_specs": {
+      "publisher": "Tesla",
+      "url": "https://www.tesla.com/model3",
+      "locator": "Current Model 3 RWD and dual-motor AWD range/grade distinctions"
+    },
+    "tesla_models_subsystems": {
+      "publisher": "Tesla",
+      "url": "https://www.tesla.com/ownersmanual/models/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+      "locator": "Model S dual-motor and Plaid tri-motor architecture; front/rear single-speed fixed gears"
+    },
+    "tesla_models_current_specs": {
+      "publisher": "Tesla",
+      "url": "https://www.tesla.com/models",
+      "locator": "Model S dual motor 670 hp and Plaid tri motor 1,020 hp"
+    },
+    "tesla_modelx_subsystems": {
+      "publisher": "Tesla",
+      "url": "https://www.tesla.com/ownersmanual/modelx/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+      "locator": "Model X dual motor and Plaid tri-motor; single-speed fixed gear"
+    },
+    "tesla_modelx_current_specs": {
+      "publisher": "Tesla",
+      "url": "https://www.tesla.com/modelx",
+      "locator": "Model X dual motor 670 hp and Plaid tri motor 1,020 hp"
+    },
+    "tesla_modely_subsystems": {
+      "publisher": "Tesla",
+      "url": "https://www.tesla.com/ownersmanual/modely/en_eu/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+      "locator": "Model Y rear PMSM, front induction on AWD; single-speed fixed gear 9:1"
+    },
+    "tesla_modely_current_specs": {
+      "publisher": "Tesla",
+      "url": "https://www.tesla.com/modely",
+      "locator": "Model Y RWD and dual-motor AWD powertrain/grade distinctions"
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Tesla Batch 048 covers all four canonical models; all four have partial EV powertrain profiles.",
+    "Battery pack capacities and chemistry remain null where the official Tesla manuals/specification pages do not publish exact values; do not infer them from third-party databases.",
+    "Motor type, motor count, driven axle and fixed gear ratio are stored separately from ICE engine-code namespaces.",
+    "Model-year and regional hardware changes (including battery and motor revisions) require VIN/build-date resolution.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
