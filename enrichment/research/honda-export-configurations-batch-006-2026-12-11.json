@@ -25,7 +25,7 @@
     },
     {
       "canonical_model_id": "HONDA_CIVIC",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "HONDA_CR_V",
@@ -412,6 +412,51 @@
       ],
       "status": "DOCUMENTED_CONFIGURATION",
       "notes": "Honda's official 2008/2016 Freed factbooks map GB3 to L15A 1,496 cc FF/CVT, GB4 to L15A 1,496 cc 4WD/5AT and GP3 to LEA-MF6 hybrid FF/CVT. These are Japan market configurations."
+    },
+    {
+      "profile_key": "HONDA_CIVIC_FC1_FK7_JP_2017_001",
+      "canonical_model_id": "HONDA_CIVIC",
+      "family": "10th generation Civic Sedan FC1 / Hatchback FK7",
+      "market_scope": "Japan-market 2017 launch Sedan and Hatchback; Type R and other destination variants excluded",
+      "production_period": "from 2017-09-29; later model-year updates not included",
+      "model_codes": [
+        "FC1",
+        "FK7"
+      ],
+      "engine_options": [
+        {
+          "code": "L15B",
+          "displacement_cc": 1496,
+          "fuel": "petrol_turbo",
+          "model_codes": [
+            "FC1"
+          ],
+          "body": "Sedan",
+          "transmission": "CVT",
+          "drivetrain": "FF"
+        },
+        {
+          "code": "L15C",
+          "displacement_cc": 1496,
+          "fuel": "petrol_turbo",
+          "model_codes": [
+            "FK7"
+          ],
+          "body": "Hatchback",
+          "transmission_options": [
+            "6-speed manual",
+            "CVT"
+          ],
+          "drivetrain": "FF"
+        }
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_2017_JAPAN_LAUNCH",
+      "source_ids": [
+        "honda_civic_2017_japan_specs",
+        "honda_civic_2017_japan_launch"
+      ],
+      "notes": "Honda's 2017 Japan specification table distinguishes FC1 Sedan with L15B 1,496 cc and CVT from FK7 Hatchback with L15C 1,496 cc and 6MT or CVT; both are FF. The 2017 Japan launch date was 2017-09-29. This profile excludes FK8 Type R and non-Japan destination/engine variants."
     }
   ],
   "source_register": {
@@ -474,13 +519,22 @@
       "publisher": "Honda Motor Co.",
       "url": "https://www.honda.co.jp/factbook/auto/FREED/200805/18.html",
       "locator": "2008.05 Freed GB3/GB4, L15A 1,496 cc, FF/4WD, CVT/5AT; GP3 hybrid LEA-MF6 confirmed in Honda's 2016 archive."
+    },
+    "honda_civic_2017_japan_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/CIVIC/201707/20170727_civic-sedan_hatchback_p28.pdf#page=1",
+      "locator": "2017 Civic Japan specifications: FK7 Hatchback L15C 1,496 cc FF 6MT/CVT; FC1 Sedan L15B 1,496 cc FF CVT."
+    },
+    "honda_civic_2017_japan_launch": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://global.honda/en/newsroom/news/2017/4170727eng-civic.html",
+      "locator": "27 July 2017 release; Japan sales of Sedan, Hatchback and Type R begin 29 September 2017."
     }
   },
   "not_yet_researched": [
     "HONDA_ACTY",
     "HONDA_AIRWAVE",
     "HONDA_CITY",
-    "HONDA_CIVIC",
     "HONDA_CR_Z",
     "HONDA_FIT_SHUTTLE",
     "HONDA_GRACE",
