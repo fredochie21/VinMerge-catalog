@@ -50,6 +50,68 @@ jobs:
               json.loads(path.read_text(encoding="utf-8"))
           print(f"PASS: parsed {len(paths)} authoritative ledger/batch JSON files")
 
+
+      - name: Validate manufacturer index, 825-model crosswalk and field matrix
+        shell: python
+        run: |
+          import json
+          from pathlib import Path
+
+          root = Path(".")
+          index = json.loads((root / "orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json").read_text())
+          batches = sorted((root / "enrichment/research").glob("*batch-*.json"))
+          assert len(batches) == index["totals"]["manufacturer_batches"] == 51
+
+          profile_models, profile_records = set(), 0
+          canonical_count = pending_count = 0
+          indexed_paths = {x["path"] for x in index["batches"]}
+          assert indexed_paths == {str(p) for p in batches}, "index paths do not exactly match manufacturer batch files"
+          for path in batches:
+              batch = json.loads(path.read_text())
+              rows = batch["canonical_models"]
+              canonical_count += len(rows)
+              pending_count += len(batch.get("not_yet_researched", []))
+              profiles = batch.get("documented_profiles", batch.get("profiles", []))
+              profile_records += len(profiles)
+              for profile in profiles:
+                  ids = profile.get("canonical_model_ids") or [profile.get("canonical_model_id") or profile.get("model_id")]
+                  profile_models.update(x for x in ids if x)
+          totals = index["totals"]
+          assert canonical_count == totals["canonical_models_in_batches"] == 622
+          assert pending_count == totals["canonical_models_in_batches_not_yet_profiled"] == 337
+          assert len(profile_models) == totals["canonical_models_with_profiles"] == 285
+          assert profile_records == totals["profile_records"] == 307
+          assert totals["canonical_models_not_in_any_batch"] == 203
+          assert totals["remaining_models_not_reserved"] == 183
+          print("PASS: 51 manufacturer batches and committed index totals reconcile.")
+
+          matrix = json.loads((root / "orchestration/ledger/field_completion_matrix_825_2026-12-11.json").read_text())
+          field_names = set(matrix["fields"])
+          matrix_ids = [x["canonical_model_id"] for x in matrix["models"]]
+          assert len(matrix_ids) == len(set(matrix_ids)) == 825
+          assert len(field_names) == 19
+          assert matrix["counts"]["field_slots"] == 825 * 19
+          for model in matrix["models"]:
+              assert set(model["fields"]) == field_names
+              for item in model["fields"].values():
+                  assert item["status"] in {"PENDING_REVIEW_SLICE_ONLY", "GAP", "UNMAPPED"}
+                  assert item["source_refs"] == [] and item["field_value_count"] == 0
+          print("PASS: 825 x 19 field-level tracking slots; no unsupported field completion asserted.")
+
+          crosswalk = json.loads((root / "orchestration/ledger/jdm_evidence_pilot_825_crosswalk_2026-12-11.json").read_text())
+          xrows = crosswalk["models"]
+          assert len(xrows) == len({x["canonical_model_id"] for x in xrows}) == 825
+          assert len(crosswalk["source_evidence_batches"]) == 63
+          batch_ids = {x["id"] for x in crosswalk["source_evidence_batches"]}
+          for model in xrows:
+              assert model["imported_payload"] is False
+              assert model["authoritative_completion_credit"] is False
+              for ref in model["jdm_evidence_profiles"]:
+                  assert ref["batch"] in batch_ids and ref["key"]
+          assert crosswalk["summary"]["evidence_payloads_copied"] == 0
+          assert crosswalk["summary"]["authoritative_completion_credit"] == 0
+          print("PASS: 825-model JDM evidence pointers reconcile to 63 committed source batches without copying or crediting evidence.")
+
       - name: Run repository-wide manufacturer batch coverage validator
         run: python scripts/validate_manufacturer_batch_coverage.py
 
