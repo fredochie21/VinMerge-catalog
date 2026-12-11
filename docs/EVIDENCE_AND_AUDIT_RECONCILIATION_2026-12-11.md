@@ -5,10 +5,10 @@ Status: research-only; no production promotion or integration merge.
 
 ## Authoritative manufacturer checkpoint
 The index at `orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json` remains the accepted baseline:
-- 825 canonical models; 50 indexed manufacturer batches.
-- 280 canonical models with profiles; 302 profile records.
+- 825 canonical models; 51 indexed manufacturer batches, after reconciling IVECO batch 053.
+- 285 canonical models with profiles; 307 profile records.
 - 337 unprofiled models inside indexed batches.
-- 208 models outside indexed batches; 20 reserved for Gemini; 188 outside-batch models unreserved.
+- 203 models outside indexed batches; 20 reserved for Gemini; 183 outside-batch models unreserved.
 - Gemini task `task-gemini-20261210T063739Z-ffe45f` remains queued, with no claim, completion, evidence branch/commit or output artifact. Reservation must not be reassigned.
 
 ## JDM evidence-pilot branch discovered
@@ -24,7 +24,7 @@ The evidence-pilot branch uses the same stated baseline LFS SHA-256 `21a46da56c1
 No JDM evidence files have been copied into this research branch. This avoids overwriting or double-counting; the 63-batch evidence manifest remains an independent committed source. Exact profile-key/claim-level deduplication against the 50 indexed manufacturer batches is not yet certified and must precede any import. Canonical-model coverage overlap is not itself proof of duplicate evidence.
 
 ## Unindexed branch artifact
-The current research branch tree also contains `enrichment/research/iveco-export-configurations-batch-053-2026-12-11.json` for five canonical Iveco models. It is not listed in the 50-batch manufacturer index. Do not silently count it in the index or progress totals; reconcile its profile count, canonical scope and provenance, then update the index and run the validator as one controlled checkpoint.
+The repository-wide validator identified IVECO batch 053 as a valid additional manufacturer batch covering all five canonical Iveco models with five profile records. The manufacturer index is now updated to 51 batches, 622 canonical models in batches, 285 profiled models, 307 profile records, 337 unprofiled batched models, 203 unbatched models and 183 unreserved outside-batch models.
 
 ## Identifier-audit recovery
 Recovered from the Library:
@@ -32,7 +32,7 @@ Recovered from the Library:
 - Toyota Batch 003 evidence checkpoint, including the corrected exact configuration `LN147-PRMDS = 5L diesel, 2,985 cc, 2WD, 5MT, Double Cab`; the prior LN147=1RZ-E assignment is withdrawn for that exact configuration. The historical Toyota lineage table anomaly and three exact catalogue corroborations are retained in the evidence file.
 - The recovered test script's namespace exception set contains 15 value assignments across four model/field contexts. It checks the accepted aggregates: 83 WMI-routing occurrences (JT=38, 4T=38, ZACC=7), 78 duplicate chassis/frame groups, 15 namespace values, and 246 descriptive transmission assignments across 116 models.
 
-The read-only test script was executed locally against the recovered Library copy of the 2026-09-15 master JSON and passed those aggregate checks. However, the recovered file's computed SHA-256 is `2b88c1da93a8f54bfd18308511523cd3cac018ee22a3a106a8b7a32b13ed93c0`, which does **not** match the repository's authoritative LFS object SHA `21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969`. It is therefore a passing recovery fixture, not proof that the exact accepted corrected snapshot was recovered or validated.
+The read-only test script was executed locally against the recovered Library copy of the 2026-09-15 master JSON and passed the accepted aggregate checks. However, that Library copy's computed SHA-256 is `2b88c1da93a8f54bfd18308511523cd3cac018ee22a3a106a8b7a32b13ed93c0`, which does **not** match the repository's authoritative LFS object SHA `21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969`. The exact accepted corrected snapshot is therefore not recovered by that Library copy.
 
 The branch's `audit-case-register-2026-12-11.template.json` is still template-only and has empty exact case arrays. The existing `scripts/validate_audit_checkpoint.py` fails closed until the exact 83 WMI rows, 78 duplicate groups, 15 namespace case rows and 246 descriptive-transmission rows (with reasons and source references) are recovered from the accepted corrected snapshot. Do not synthesize source references or use the superseded Phase 1 snapshot to fill this gap.
 
@@ -50,4 +50,4 @@ At the latest compare:
 No merge, rebase, force-push, main-branch change or production change was performed. Divergence requires a file-level, provenance-aware integration review; do not merge either branch wholesale.
 
 ## Validation execution status
-The recovered audit aggregate test passed locally against the non-authoritative Library copy. The existing GitHub Actions workflow `VINMERGE Visual Ingestion CI` was triggered by branch commits; it is not the manufacturer-coverage or corrected-audit validator. The `multi-agent-orchestration-ci.yml` workflow is restricted to `kiro/**` pushes and was not run for this research branch. The actual manufacturer-wide Python validator and the fail-closed revised audit validator have not yet been executed against a complete checkout of the authoritative branch plus its exact LFS snapshot and exact case register.
+A dedicated GitHub Actions workflow `.github/workflows/research-validation.yml` now checks out the branch with Git LFS enabled and runs both repository-wide validators. Run `48780387630` confirmed the full repository-wide manufacturer validator **PASS**: 51 batches, 622 models in batches, 285 profiled models, 307 profile records, 337 unprofiled batched models, 203 unbatched models and 34 unbatched manufacturers. It parsed 54 ledger/batch JSON files. The identifier aggregate validator ran against the actual LFS object (SHA-256 `21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969`) and failed at the expected 246 descriptive-transmission assertion. The Library recovery fixture's pass does not transfer to the authoritative LFS object. A diagnostic rerun is configured to print the observed count. The fail-closed revised audit register validator remains blocked until the exact accepted case rows and corrected snapshot pointer are recovered.
