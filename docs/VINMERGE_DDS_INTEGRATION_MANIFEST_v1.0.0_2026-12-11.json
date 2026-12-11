@@ -49,7 +49,23 @@
     "payload_model_candidate_mismatches": 0,
     "duplicate_profile_keys": 0,
     "exact_profile_key_overlap_with_manufacturer_batches": 0,
-    "note": "All 3,258 crosswalk profile references resolve to exact source batch/key entries across 63 batches. No payloads copied. Exact profile-key overlap with the current manufacturer batches is zero; this does not prove semantic non-overlap because 270 of the 311 manufacturer profile records have no stable profile_key and require claim/configuration-level reconciliation."
+    "note": "All 3,258 crosswalk profile references resolve to exact source batch/key entries across 63 batches. No payloads copied. Exact profile-key overlap with the current manufacturer batches is zero; this does not prove semantic non-overlap because 270 of the 311 manufacturer profile records have no stable profile_key and require claim/configuration-level reconciliation.",
+    "claim_review_queue": {
+      "validation_run_id": 48789055831,
+      "artifact_id": 16522799249,
+      "manufacturer_profile_records": 311,
+      "canonical_models": 285,
+      "records_without_stable_profile_key": 270,
+      "same_model_candidate_pairs": 1213,
+      "exact_profile_key_overlap": 0,
+      "candidate_pairs_with_exact_engine_code_overlap": 111,
+      "candidate_pairs_with_exact_model_code_overlap": 16,
+      "candidate_pairs_with_both_engine_and_model_code_overlap": 14,
+      "candidate_pairs_with_exact_transmission_text_overlap": 7,
+      "manufacturer_records_with_any_exact_model_or_engine_overlap": 77,
+      "review_status": "TRIAGE_ONLY_NOT_DUPLICATE_OR_FITMENT_APPROVAL",
+      "note": "Exact string intersections are candidate signals only. Market, production period, grade, chassis/frame, engine, transmission and source scope must be compared before any merge."
+    }
   },
   "customer_facing_release_gates": {
     "vehicle_decoding": {
@@ -121,12 +137,14 @@
     "identifier_snapshot_audit": "PASS after correcting escaped transmission regex: 83 WMI occurrences (45 models), 78 duplicate chassis/frame groups, 15 namespace exception values, 246 descriptive transmission assignments (116 models).",
     "audit_case_register": "RESEARCH CASE ROWS GENERATED; provenance incomplete: 83 WMI, 78 duplicate groups, 15 namespace and 246 transmission rows have no case-level source_ref in the master snapshot. Production gate remains blocked.",
     "interpretation": "The workflow job concluded success because the identifier audit is handled as a diagnostic gate; its internal audit step failed on the 56-versus-246 transmission count. Job success is not production audit approval.",
-    "latest_research_validation_run_id": 48787435845,
+    "latest_research_validation_run_id": 48789055831,
     "jdm_reference_reconciliation": "PASS: 3,258/3,258 references; 63/63 source batches; 987 fitment, 880 maintenance, 812 imagery counts reconcile; zero copied payloads.",
     "identifier_audit": "BLOCKED: LFS snapshot descriptive transmission assignments 56 versus historical Library 246; exact accepted case register not recovered.",
-    "identifier_exception_register_artifact_id": 16523976878,
+    "identifier_exception_register_artifact_id": 16523748680,
     "identifier_exception_register_artifact_status": "RESEARCH_ONLY_PROVENANCE_INCOMPLETE",
-    "main_branch_note": "A documentation-only research note was briefly created on main by a misrouted file-create operation and immediately deleted by a compensating commit. The main tree is restored; no production catalogue or application file was changed. The add/delete commits remain in main history."
+    "main_branch_note": "A documentation-only research note was briefly created on main by a misrouted file-create operation and immediately deleted by a compensating commit. The main tree is restored; no production catalogue or application file was changed. The add/delete commits remain in main history.",
+    "jdm_manufacturer_claim_review_artifact_id": 16522799249,
+    "jdm_manufacturer_claim_review_status": "311 manufacturer profile records mapped across 285 models to 1,213 same-model JDM candidate references; 270 records lack stable profile_key; 0 exact profile-key overlap. Exact token overlaps: 111 engine, 16 model-code, 14 both, 7 transmission pairs. Candidate signals only."
   },
   "next_actions": [
     "Export exact identifier exception rows from the repository LFS snapshot and historical Library snapshot, including source evidence, then produce a per-model/per-field diff.",
