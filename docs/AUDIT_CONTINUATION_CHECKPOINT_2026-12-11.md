@@ -24,14 +24,14 @@ The manufacturer evidence batches below do not silently change these authoritati
 
 ## Manufacturer evidence batches
 
-27 manufacturer batches are present under `enrichment/research/`, batches 003–029.
+29 manufacturer batches are present under `enrichment/research/`, batches 003–031.
 
-- 443 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 27 manufacturers.
-- 136 canonical models have one or more configuration evidence profiles.
-- 151 profile records have been collected.
-- 307 canonical models within those 27 manufacturers remain explicitly unprofiled and queued.
-- 58 manufacturers / 382 canonical models remain outside these batches.
-- 20 model IDs are reserved by the existing Gemini task; 362 of the remaining models are not reserved by that task.
+- 463 canonical model IDs are covered by the batches, exactly matching all canonical models belonging to those 29 manufacturers.
+- 146 canonical models have one or more configuration evidence profiles.
+- 161 profile records have been collected.
+- 317 canonical models within those 29 manufacturers remain explicitly unprofiled and queued.
+- 56 manufacturers / 362 canonical models remain outside these batches.
+- 20 model IDs are reserved by the existing Gemini task; 342 of the remaining models are not reserved by that task.
 
 The exact per-manufacturer model IDs, counts, profile counts, outstanding models and agent reservations are recorded in `orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json`.
 
@@ -75,6 +75,8 @@ The Toyota heritage table's contradictory/misaligned representative engine cell 
 - 027 Hino
 - 028 Mitsubishi Fuso
 - 029 UD Trucks
+- 030 MG
+- 031 BYD
 
 These are incremental evidence checkpoints, not manufacturer-completion claims. Market, production period, engine, drivetrain, transmission, body and destination are kept separate wherever the source supports those distinctions. Unsupported fields remain null or queued.
 
