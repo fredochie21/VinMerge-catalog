@@ -23,6 +23,10 @@ The evidence-pilot branch uses the same stated baseline LFS SHA-256 `21a46da56c1
 
 No JDM evidence files have been copied into this research branch. This avoids overwriting or double-counting; the 63-batch evidence manifest remains an independent committed source. Exact profile-key/claim-level deduplication against the 50 indexed manufacturer batches is not yet certified and must precede any import. Canonical-model coverage overlap is not itself proof of duplicate evidence.
 
+
+## Toyota Batch 003 cross-branch evidence crosswalk
+Added `enrichment/research/jdm-toyota-batch003-evidence-crosswalk-2026-12-11.json`. All 21 Toyota models still marked unprofiled in the authoritative Batch 003 have existing JDM evidence-pilot references: each has at least one documented configuration, fitment evidence, maintenance evidence and image candidate in the committed 63-batch source corpus. The crosswalk stores only canonical model IDs, profile keys, batch IDs, scope labels and coverage counts. It copies **zero** profile payloads and does not increment authoritative Toyota profile counts. This is a safe reference-only reconciliation; later import still requires claim-level review, market/configuration comparison and rights checks.
+
 ## Unindexed branch artifact
 The repository-wide validator identified IVECO batch 053 as a valid additional manufacturer batch covering all five canonical Iveco models with five profile records. The manufacturer index is now updated to 51 batches, 622 canonical models in batches, 285 profiled models, 307 profile records, 337 unprofiled batched models, 203 unbatched models and 183 unreserved outside-batch models.
 
