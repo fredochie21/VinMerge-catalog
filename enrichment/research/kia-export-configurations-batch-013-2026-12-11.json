@@ -1,0 +1,425 @@
+{
+  "batch_id": "KIA-EXPORT-CONFIGURATIONS-BATCH-013-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "KIA_BONGO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "KIA_CARENS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "KIA_CARNIVAL",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "KIA_CERATO_FORTE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "KIA_K2500_K2700",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "KIA_K2700_BONGO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "KIA_OPTIMA_K5",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "KIA_PICANTO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "KIA_RIO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "KIA_SELTOS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "KIA_SONET",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "KIA_SORENTO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "KIA_SOUL",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "KIA_SPORTAGE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "KIA_STONIC",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "KIA_SPORTAGE",
+      "family": "SL / QL / NQ5",
+      "model_codes": [
+        "SL",
+        "QL",
+        "NQ5"
+      ],
+      "variants": [
+        {
+          "model_code": "SL",
+          "engine_family": "2.4 MPI",
+          "displacement_cc": 2359,
+          "fuel": "petrol"
+        },
+        {
+          "model_code": "QL",
+          "engine_families": [
+            "Gamma 1.6 MPI",
+            "Gamma 1.6 T-GDi",
+            "New U-III 1.6 diesel",
+            "R 2.0 MHEV diesel"
+          ],
+          "production_period": "2019-2021"
+        },
+        {
+          "model_code": "NQ5",
+          "engine_families": [
+            "Gamma II 1.6 T-GDi",
+            "New U-III 1.6 diesel",
+            "2.0 MPI"
+          ],
+          "production_period": "2022 onward"
+        }
+      ],
+      "source_ids": [
+        "kia_sportage_oil_chart",
+        "kia_service_bundle_2026",
+        "kia_sportage_spec_nq5"
+      ],
+      "status": "DOCUMENTED_GENERATION_POWERTRAIN_FAMILY",
+      "notes": "Kia UK service chart distinguishes QL (2019-2021) from NQ5 (2022 onward), with separate engine families. Saudi Kia service bundle identifies older SL 2.4 MPI and NQ5 2.0 MPI. Do not infer exact engine codes from family names."
+    },
+    {
+      "model_id": "KIA_SORENTO",
+      "family": "UM / MQ4",
+      "model_codes": [
+        "UM",
+        "MQ4"
+      ],
+      "variants": [
+        {
+          "model_code": "UM",
+          "engine_families": [
+            "2.4 MPI",
+            "3.5 MPI",
+            "2.2 CRDi"
+          ],
+          "market": "Saudi/other export"
+        },
+        {
+          "model_code": "MQ4",
+          "engine_families": [
+            "2.2 CRDi 2,151 cc",
+            "2.5 MPI",
+            "3.5 MPI"
+          ],
+          "market": "European/Korean export; destination-specific"
+        }
+      ],
+      "source_ids": [
+        "kia_sorento_2026_price_list",
+        "kia_service_bundle_2026",
+        "kia_sorento_uk_specs"
+      ],
+      "status": "DOCUMENTED_GENERATION_POWERTRAIN_FAMILY",
+      "notes": "Official Kia sources identify MQ4 2.2 CRDi and 2.5/3.5 MPI options and UM 2.4/3.5 MPI. Transmission differs by destination: 8DCT for some 2.2 CRDi and automatic for MPI; do not generalize."
+    },
+    {
+      "model_id": "KIA_RIO",
+      "family": "UB / YB",
+      "model_codes": [
+        "UB",
+        "YB"
+      ],
+      "variants": [
+        {
+          "model_code": "UB",
+          "engine_families": [
+            "Gamma 1.4 petrol",
+            "U-II 1.1 diesel",
+            "U-II 1.4 diesel"
+          ],
+          "production_period": "2012-2016"
+        },
+        {
+          "model_code": "YB",
+          "engine_families": [
+            "Kappa 1.25 petrol",
+            "Kappa 1.4 petrol",
+            "Kappa 1.0 T-GDi",
+            "U-II 1.4 diesel"
+          ],
+          "production_period": "2017-2020"
+        }
+      ],
+      "source_ids": [
+        "kia_rio_oil_chart_2024",
+        "kia_rio_oil_chart_2023"
+      ],
+      "status": "DOCUMENTED_EXPORT_POWERTRAIN_FAMILY",
+      "notes": "Kia UK official oil charts map model code and years to engine family/displacement. Market-specific transmissions and emissions variants remain separate."
+    },
+    {
+      "model_id": "KIA_PICANTO",
+      "family": "TA / JA",
+      "model_codes": [
+        "TA",
+        "JA"
+      ],
+      "variants": [
+        {
+          "model_code": "TA",
+          "engine_families": [
+            "1.0 GSL",
+            "1.2 GSL"
+          ],
+          "production_period": "2012 onward"
+        },
+        {
+          "model_code": "JA",
+          "engine_families": [
+            "1.0 MPI",
+            "1.2 MPI",
+            "1.0 T-GDI"
+          ],
+          "production_period": "2017 onward"
+        }
+      ],
+      "transmissions": [
+        "5MT",
+        "AMT/automated manual"
+      ],
+      "source_ids": [
+        "kia_picanto_service_schedule",
+        "kia_picanto_lebanon_specs"
+      ],
+      "status": "DOCUMENTED_EXPORT_POWERTRAIN_FAMILY",
+      "notes": "Kia service schedule explicitly maps TA and JA to generation/engine capacities; current JA market brochure lists 1.0/1.2 MPI and 5MT/AMT. Exact engine codes vary by region."
+    },
+    {
+      "model_id": "KIA_CERATO_FORTE",
+      "family": "YD / BD",
+      "model_codes": [
+        "YD",
+        "BD"
+      ],
+      "variants": [
+        {
+          "model_code": "YD",
+          "engine_families": [
+            "1.6 MPI",
+            "2.0 MPI"
+          ],
+          "production_period": "2013-2019"
+        },
+        {
+          "model_code": "BD",
+          "engine_families": [
+            "1.6 MPI",
+            "2.0 MPI",
+            "1.6 GDI turbo on GT grades"
+          ],
+          "production_period": "2019-2022"
+        }
+      ],
+      "source_ids": [
+        "kia_cerato_service_mpi_gdi",
+        "kia_cerato_bd_catalogue"
+      ],
+      "status": "DOCUMENTED_EXPORT_POWERTRAIN_FAMILY",
+      "notes": "Kia official MPI/GDI service document gives model codes and year ranges. The GT turbo is a separate grade/powertrain and must not be merged with MPI."
+    },
+    {
+      "model_id": "KIA_CARNIVAL",
+      "family": "YP / KA4",
+      "model_codes": [
+        "YP",
+        "KA4"
+      ],
+      "variants": [
+        {
+          "model_code": "YP",
+          "engine_family": "3.3 MPI",
+          "displacement_cc": null,
+          "fuel": "petrol"
+        },
+        {
+          "model_code": "KA4",
+          "engine_family": "3.5 MPI",
+          "displacement_cc": null,
+          "fuel": "petrol"
+        }
+      ],
+      "source_ids": [
+        "kia_service_bundle_2026"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY_ONLY",
+      "notes": "Kia service-bundle document identifies YP 3.3 MPI and KA4 3.5 MPI. Engine displacement, diesel options, gearbox and destination pairing remain open."
+    },
+    {
+      "model_id": "KIA_CARENS",
+      "family": "RP / KY",
+      "model_codes": [
+        "RP",
+        "KY"
+      ],
+      "variants": [
+        {
+          "model_code": "RP",
+          "engine_family": "2.0 MPI",
+          "market": "Saudi/export"
+        },
+        {
+          "model_code": "KY",
+          "engine_family": "1.5 MPI",
+          "market": "Saudi/export"
+        }
+      ],
+      "source_ids": [
+        "kia_service_bundle_2026"
+      ],
+      "status": "DOCUMENTED_ENGINE_FAMILY_ONLY",
+      "notes": "Kia service-bundle table identifies RP 2.0 MPI and KY 1.5 MPI. Exact generation, engine code, displacement and transmission remain open."
+    },
+    {
+      "model_id": "KIA_SELTOS",
+      "family": "SP2 / SP2i",
+      "model_codes": [
+        "SP2",
+        "SP2i"
+      ],
+      "engine_options": [
+        {
+          "family": "1.6 MPI",
+          "displacement_cc": 1591,
+          "fuel": "petrol"
+        },
+        {
+          "family": "2.0 Atkinson",
+          "displacement_cc": 1999,
+          "fuel": "petrol"
+        },
+        {
+          "family": "1.6 T-GDI",
+          "displacement_cc": 1591,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "6AT",
+        "CVT",
+        "7DCT"
+      ],
+      "source_ids": [
+        "kia_seltos_lebanon_specs",
+        "kia_service_bundle_2026"
+      ],
+      "status": "DOCUMENTED_EXPORT_POWERTRAIN_FAMILY",
+      "notes": "Kia Lebanon spec sheet confirms engine capacities and transmission families; Kia service bundle distinguishes SP2 from SP2i. Drive/market combinations require separate model-code/grade evidence."
+    }
+  ],
+  "source_register": {
+    "kia_sportage_oil_chart": {
+      "publisher": "Kia UK",
+      "url": "https://eu-www.kia.com/content/dam/kwcms/kme/uk/en/assets/static/owners/service-maintenance/Oil-Grades-and-Capacities.pdf#page=4",
+      "locator": "Sportage QL 2019-2021 and NQ5 2022 onward; engine families and capacities"
+    },
+    "kia_service_bundle_2026": {
+      "publisher": "Kia National Marketing Company (Saudi Arabia)",
+      "url": "https://www.kia.com/content/dam/kwcms/nmc/en/images/service/02.pdf#page=2",
+      "locator": "Service bundle table maps Sportage SL/QL/NQ5, Sorento UM/MQ4, Carnival YP/KA4, Carens RP/KY, Soul SK3 and Seltos SP2/SP2i to engine families"
+    },
+    "kia_sportage_spec_nq5": {
+      "publisher": "Kia UK",
+      "url": "https://www.kia.com/uk/new-cars/sportage/specification/",
+      "locator": "Current Sportage NQ5 powertrain variants and capacities"
+    },
+    "kia_sorento_2026_price_list": {
+      "publisher": "Kia Austria",
+      "url": "https://www.kia.com/content/dam/kwcms/kme/at/de/assets/contents/utility/Pricelist/aktuell/Kia-Pricelist-Sorento.pdf#page=12",
+      "locator": "Sorento MQ4 2026 2.2 CRDi SCR 4WD with dual-clutch transmission"
+    },
+    "kia_sorento_uk_specs": {
+      "publisher": "Kia UK",
+      "url": "https://www.kia.com/uk/new-cars/sorento/specification/",
+      "locator": "MQ4 diesel 2.2 CRDi 2,151 cc and 1.6 T-GDi hybrid/PHEV powertrains"
+    },
+    "kia_rio_oil_chart_2024": {
+      "publisher": "Kia UK",
+      "url": "https://www.kia.com/content/dam/kwcms/kme/uk/en/assets/static/owners/service-maintenance/Oil-Grades-and-Capacities-Sheet24.pdf#page=1",
+      "locator": "Rio UB/YB model codes, years, engine families and capacities"
+    },
+    "kia_rio_oil_chart_2023": {
+      "publisher": "Kia UK",
+      "url": "https://www.kia.com/content/dam/kwcms/kme/uk/en/assets/static/owners/service-maintenance/Oil-Grades-and-Capacities-Sheet23.pdf#page=1",
+      "locator": "Rio YB 2017-2020 Kappa petrol and U-II diesel engine variants"
+    },
+    "kia_picanto_service_schedule": {
+      "publisher": "Kia Italy",
+      "url": "https://www.kia.com/content/dam/kwcms/kme/it/it/assets/contents/service/kia-care/tempistiche_manutenzione2019.pdf#page=1",
+      "locator": "Picanto TA/TA PE and JA model codes and engine capacities"
+    },
+    "kia_picanto_lebanon_specs": {
+      "publisher": "Kia Lebanon",
+      "url": "https://www.kia.com/lb/showroom/picanto/specification.html",
+      "locator": "JA Picanto 1.0 MPI and 1.2 MPI engine options"
+    },
+    "kia_cerato_service_mpi_gdi": {
+      "publisher": "Kia Motors",
+      "url": "https://www.kia.com/content/dam/kwcms/nmc/en/images/service/SERVICE_MPI_And_GDI.pdf#page=1",
+      "locator": "Cerato YD 2013-2019 and BD 2019-2022 1.6/2.0 MPI; BD GT 1.6 GDI turbo"
+    },
+    "kia_cerato_bd_catalogue": {
+      "publisher": "Kia Motors",
+      "url": "https://www.kia.com/content/dam/kwcms/bn/en/pdf/Kia-e-catalogue-Cerato-BD-PE-22MY-2022.pdf#page=10",
+      "locator": "Cerato BD powertrain and transmission options"
+    },
+    "kia_seltos_lebanon_specs": {
+      "publisher": "Kia Lebanon",
+      "url": "https://www.kia.com/lb/showroom/seltos/specification.html",
+      "locator": "Seltos SP2 1.6 MPI 1,591 cc, 2.0 Atkinson 1,999 cc and 1.6 T-GDI 1,591 cc; 6MT/6AT/CVT/7DCT"
+    }
+  },
+  "not_yet_researched": [
+    "KIA_BONGO",
+    "KIA_K2500_K2700",
+    "KIA_K2700_BONGO",
+    "KIA_OPTIMA_K5",
+    "KIA_SONET",
+    "KIA_SOUL",
+    "KIA_STONIC"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Kia Batch 013 contains seven partially researched canonical model families; eight remain queued.",
+    "Model codes YD/BD, UB/YB, TA/JA, SL/QL/NQ5, UM/MQ4 and YP/KA4 are generation/market identifiers, not engine codes.",
+    "Kia engine families and transmission options vary by market; do not convert regional service charts into universal fitment mappings.",
+    "Bongo/K2500/K2700 require a separate commercial-vehicle engine and chassis crosswalk.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}
