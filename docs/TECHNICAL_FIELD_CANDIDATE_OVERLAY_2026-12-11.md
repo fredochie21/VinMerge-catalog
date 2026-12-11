@@ -78,3 +78,26 @@ Do not replace the authoritative field matrix with either artifact. Review each 
 ## Candidate matrix artifact
 
 The non-destructive candidate matrix is retained as Actions artifact `16526595414` from run `48791659997`. It contains all 825 models and 19 fields. It preserves the authoritative matrix's original `status`, `source_refs` and `field_value_count` unchanged, adding only candidate references, counts and market scopes. It is a staging artifact and must not replace the authoritative matrix.
+
+
+## Provenance, reuse and rights status
+
+The latest overlay retains the source locator and review state for each evidence item, rather than treating the existence of a part number, maintenance fact or image URL as approval.
+
+| Evidence class | Source records | Current status |
+|---|---:|---|
+| Fitment | 987 | All `PENDING_REVIEW`; commercial reuse `NOT_ASSESSED`; zero production-eligible |
+| Technical/maintenance | 880 | All `PENDING_REVIEW`; all 880 mapped to a canonical model and an explicit technical field |
+| Image candidates | 812 | All `PENDING_REVIEW`; zero ingested; zero production-eligible; zero rights-cleared and verified |
+
+Image metadata is retained:
+- Creator present: 812/812.
+- License string present: 812/812.
+- License URL present: 758/812.
+- Source page present: 812/812.
+- Source-license status explicitly `DOCUMENTED`: 27/812; unspecified: 785/812.
+- Image hash present: 0/812.
+
+A license string such as CC BY-SA or CC0 is not treated as a verified permission decision. Each asset still requires licence-version validation, source-page confirmation, commercial-use review, attribution requirements, image hash/asset verification and exact configuration-match review. No image is published or ingested by this process.
+
+Fitment evidence also preserves `source_id`, `source_locator`, commercial reuse status, status, production eligibility, brand, category and model/engine/frame scope. Maintenance records preserve their source IDs/locators, category, condition, market and review status. These fields remain linked to the source record hash.
