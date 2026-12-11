@@ -9,11 +9,11 @@
   "canonical_models": [
     {
       "canonical_model_id": "NISSAN_AD",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "NISSAN_CARAVAN",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "NISSAN_CIVILIAN",
@@ -41,7 +41,7 @@
     },
     {
       "canonical_model_id": "NISSAN_KICKS",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "NISSAN_LATIO",
@@ -57,7 +57,7 @@
     },
     {
       "canonical_model_id": "NISSAN_MARCH_MICRA",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "NISSAN_MURANO",
@@ -65,7 +65,7 @@
     },
     {
       "canonical_model_id": "NISSAN_NAVARA",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "NISSAN_NOTE",
@@ -113,7 +113,7 @@
     },
     {
       "canonical_model_id": "NISSAN_VANETTE",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "NISSAN_WINGROAD",
@@ -375,6 +375,265 @@
       ],
       "status": "IDENTITY_ONLY",
       "notes": "Nissan rescue index identifies HY51 series; engine/grade/market split remains open."
+    },
+    {
+      "model_id": "NISSAN_AD",
+      "family": "Y11 / AD Van",
+      "model_codes": [
+        "VY11",
+        "VFY11",
+        "VHNY11",
+        "VENY11"
+      ],
+      "engine_options": [
+        {
+          "code": "QG13DE",
+          "market": "Japan",
+          "model_codes": [
+            "VY11"
+          ]
+        },
+        {
+          "code": "QG15DE",
+          "market": "Japan",
+          "model_codes": [
+            "VFY11"
+          ]
+        },
+        {
+          "code": "QG18DE",
+          "market": "Japan",
+          "model_codes": [
+            "VHNY11"
+          ]
+        },
+        {
+          "code": "YD22DD",
+          "market": "Japan",
+          "model_codes": [
+            "VENY11"
+          ]
+        }
+      ],
+      "source_ids": [
+        "nissan_fact_file_2001_2002",
+        "nissan_ad_y11_engine_codes"
+      ],
+      "status": "DOCUMENTED_JAPAN_FAMILY",
+      "notes": "Nissan's 2002 Fact File lists AD Van type VY11 with QG18DE, QG15DE, QG13DE and YD22DD across the Japan lineup. Engine-to-subcode pairings are corroborated by Hitachi Astemo's 2024 vehicle list; do not generalize this Y11 mapping to Y12."
+    },
+    {
+      "model_id": "NISSAN_AD",
+      "family": "Y12 / AD",
+      "model_codes": [
+        "VAY12",
+        "VY12",
+        "VZNY12",
+        "VJY12"
+      ],
+      "engine_options": [
+        {
+          "code": "CR12DE",
+          "model_codes": [
+            "VAY12"
+          ]
+        },
+        {
+          "code": "HR15DE",
+          "model_codes": [
+            "VY12"
+          ]
+        },
+        {
+          "code": "HR16DE",
+          "model_codes": [
+            "VZNY12"
+          ]
+        },
+        {
+          "code": "MR18DE",
+          "model_codes": [
+            "VJY12"
+          ]
+        }
+      ],
+      "source_ids": [
+        "nissan_ad_y12_engine_codes"
+      ],
+      "status": "DOCUMENTED_JAPAN_FAMILY",
+      "notes": "Hitachi Astemo's 2024 Nissan vehicle list maps VAY12 to CR12DE, VY12 to HR15DE, VZNY12 to HR16DE and VJY12 to MR18DE. Supplier diagnostic coverage list, not a complete Nissan grade/market catalogue."
+    },
+    {
+      "model_id": "NISSAN_CARAVAN",
+      "family": "E25",
+      "model_codes": [
+        "E25"
+      ],
+      "engine_options": [
+        {
+          "code": "KA20DE",
+          "market": "Japan"
+        },
+        {
+          "code": "KA24DE",
+          "market": "Japan"
+        },
+        {
+          "code": "ZD30DD",
+          "market": "Japan"
+        }
+      ],
+      "source_ids": [
+        "nissan_fact_file_2001_2002"
+      ],
+      "status": "DOCUMENTED_JAPAN_FAMILY",
+      "notes": "Nissan's July 2002 Fact File lists Caravan E25 with KA20DE, KA24DE and ZD30DD powertrains. The source does not provide exact displacement, chassis suffix, grade, drive or gearbox pairings in this row; those are not inferred."
+    },
+    {
+      "model_id": "NISSAN_CARAVAN",
+      "family": "E26 / NV350 Caravan",
+      "model_codes": [
+        "E26"
+      ],
+      "engine_options": [
+        {
+          "code": "QR20DE",
+          "displacement_cc": 1998,
+          "production_period": "2012-06 onward; Japan gasoline variants"
+        },
+        {
+          "code": "QR25DE",
+          "displacement_cc": 2488,
+          "production_period": "2012-06 onward; Japan gasoline variants"
+        },
+        {
+          "code": "YD25DDTi",
+          "displacement_cc": 2488,
+          "production_period": "2012-06 to 2022-05; Japan diesel variants"
+        },
+        {
+          "code": "4N16",
+          "displacement_cc": 2439,
+          "production_period": "from 2022-05; Japan diesel variants"
+        }
+      ],
+      "source_ids": [
+        "nissan_caravan_e26_official_faq"
+      ],
+      "status": "DOCUMENTED_JAPAN_FAMILY",
+      "notes": "Nissan's official FAQ identifies E26 production from 2012-06, distinguishes 2012-06–2022-05 from the 2022-05 diesel update, and lists QR20DE, QR25DE, YD25DDTi and 4N16. Exact body/grade/transmission/drive pairings are not asserted."
+    },
+    {
+      "model_id": "NISSAN_KICKS",
+      "family": "Kicks e-POWER (Malaysia specification)",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "HR12DE",
+          "displacement_cc": 1198,
+          "fuel": "petrol; generator engine"
+        }
+      ],
+      "source_ids": [
+        "nissan_kicks_epower_malaysia_specs",
+        "nissan_hr12de_engine",
+        "nissan_epower_technical_review"
+      ],
+      "status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "notes": "Nissan Malaysia lists HR12DE 1,198 cc as the generator engine, EM47 traction motor at 95 kW/129 PS and 280 Nm, 2.06 kWh lithium-ion battery and single-speed reduction drive. e-POWER is a series-hybrid architecture: the engine is not mechanically coupled as a conventional engine-to-wheel transmission. Chassis/model code and build dates are not stated by this source."
+    },
+    {
+      "model_id": "NISSAN_MARCH_MICRA",
+      "family": "K12 / March",
+      "model_codes": [
+        "AK12",
+        "YK12",
+        "BNK12"
+      ],
+      "engine_options": [
+        {
+          "code": "CR12DE",
+          "displacement_cc": 1240,
+          "model_codes": [
+            "AK12"
+          ]
+        },
+        {
+          "code": "CR14DE",
+          "displacement_cc": 1386,
+          "model_codes": [
+            "AK12",
+            "BNK12"
+          ]
+        },
+        {
+          "code": "HR15DE",
+          "displacement_cc": 1498,
+          "model_codes": [
+            "YK12"
+          ]
+        }
+      ],
+      "source_ids": [
+        "nissan_march_k12_official_specs"
+      ],
+      "status": "DOCUMENTED_JAPAN_FAMILY",
+      "notes": "Nissan's official K12 grade/specification page identifies AK12/YK12/BNK12 and CR12DE, CR14DE and HR15DE, with 2WD/4WD and MT/AT/CVT variations by grade. Engine-to-code pairing remains limited to the combinations shown in the source table."
+    },
+    {
+      "model_id": "NISSAN_NAVARA",
+      "family": "D23 / NP300 Navara",
+      "model_codes": [
+        "D23"
+      ],
+      "engine_options": [
+        {
+          "code": "YS23DDTT",
+          "displacement_cc": 2298,
+          "fuel": "diesel",
+          "market": "global NP300 Navara"
+        },
+        {
+          "code": "YD25DDTi",
+          "displacement_cc": 2488,
+          "fuel": "diesel",
+          "market": "market-specific D23 variants"
+        },
+        {
+          "code": "QR25DE",
+          "displacement_cc": 2488,
+          "fuel": "petrol",
+          "market": "market-specific D23 variants"
+        }
+      ],
+      "source_ids": [
+        "nissan_navara_d23_technical_review",
+        "nissan_yd25ddti_engine"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Nissan Technical Review documents the D23 NP300 Navara's new 2.3L YS23DDTT diesel and continued YD25DDTi/QR25DE engine options in market-specific variants. Do not assume every engine was offered in every country or D23 grade."
+    },
+    {
+      "model_id": "NISSAN_VANETTE",
+      "family": "S20 / Vanette",
+      "model_codes": [
+        "S20"
+      ],
+      "engine_options": [
+        {
+          "code": "F8",
+          "market": "Japan; OEM-supplied Mazda powertrain"
+        },
+        {
+          "code": "R2",
+          "market": "Japan; OEM-supplied Mazda powertrain"
+        }
+      ],
+      "source_ids": [
+        "nissan_fact_file_2001_2002"
+      ],
+      "status": "DOCUMENTED_OEM_FAMILY",
+      "notes": "Nissan's July 2002 Fact File lists Vanette S20 with F8 and R2 engines and explicitly marks the vehicle as supplied by Mazda under an OEM agreement. Retain Nissan Vanette model identity while preserving the Mazda-supplied powertrain provenance."
     }
   ],
   "source_register": {
@@ -457,20 +716,55 @@
       "publisher": "Nissan Motor Corporation",
       "url": "https://www.nissan-global.com/JP/SUSTAINABILITY/SOCIAL/SAFETY/RESCUE/",
       "locator": "Nissan rescue index identifies model/chassis series and production-period ranges including HY51 and Leaf ZE0/AZE0/ZE1"
+    },
+    "nissan_fact_file_2001_2002": {
+      "publisher": "Nissan Motor Corporation",
+      "url": "https://www.nissan-global.com/PDF/ff_fy01e.pdf#page=12",
+      "locator": "Nissan model lineups as of 2002-07-31: AD Van VY11 with QG18DE/QG15DE/QG13DE/YD22DD; Caravan E25 with KA24DE/KA20DE/ZD30DD; Vanette S20 with F8/R2 and OEM-supply note."
+    },
+    "nissan_ad_y11_engine_codes": {
+      "publisher": "Hitachi Astemo",
+      "url": "https://aftermarket.hitachiastemo.com/japan/ja/automotive/assets/docs/10000_NISSAN_car_list_240524.pdf#page=1",
+      "locator": "AD Van Y11 vehicle codes and engine mappings: VENY11 YD22DD, VFY11 QG15DE, VHNY11 QG18DE, VY11 QG13DE."
+    },
+    "nissan_ad_y12_engine_codes": {
+      "publisher": "Hitachi Astemo",
+      "url": "https://aftermarket.hitachiastemo.com/japan/ja/automotive/assets/docs/10000_NISSAN_car_list_240524.pdf#page=1",
+      "locator": "AD Y12 vehicle codes and engine mappings: VAY12 CR12DE, VY12 HR15DE, VZNY12 HR16DE, VJY12 MR18DE."
+    },
+    "nissan_caravan_e26_official_faq": {
+      "publisher": "Nissan Motor Corporation Japan",
+      "url": "https://faq2.nissan.co.jp/faq/show/24855?category_id=210&site_domain=default",
+      "locator": "Official E26 FAQ: model 2012-06 onward; 2012-06 to 2022-05 QR20DE, QR25DE and YD25DDTi; 2022-05 diesel update adds 4N16."
+    },
+    "nissan_kicks_epower_malaysia_specs": {
+      "publisher": "Edaran Tan Chong Motor / Nissan Malaysia",
+      "url": "https://nissan.com.my/v2/nissan-kicks/specifications/",
+      "locator": "Kicks e-POWER Malaysia: HR12DE 1,198 cc generator engine, EM47 95 kW/129 PS and 280 Nm traction motor, 2.06 kWh battery, single-speed reduction automatic."
+    },
+    "nissan_epower_technical_review": {
+      "publisher": "Nissan Technical Review",
+      "url": "https://www.nissan-global.com/EN/TECHNICALREVIEW/pdf/topic/NISSAN_TECHINICAL_REVIEW_87_En_SP2.pdf#page=3",
+      "locator": "e-POWER architecture and engine/motor specifications across Note, Serena and Kicks; engine acts as generator and traction is electric motor."
+    },
+    "nissan_march_k12_official_specs": {
+      "publisher": "Nissan Motor Corporation Japan",
+      "url": "https://history.nissan.co.jp/MARCH/K12/0508/GRADE/main3.html",
+      "locator": "Official K12 March grade specification table: AK12/YK12/BNK12; HR15DE, CR12DE, CR14DE; MT/AT/CVT and 2WD/4WD grade variations."
+    },
+    "nissan_navara_d23_technical_review": {
+      "publisher": "Nissan Technical Review",
+      "url": "https://www.nissan-global.com/JP/TECHNICALREVIEW/pdf/NISSAN_TECHINICAL_REVIEW_79.pdf#page=28",
+      "locator": "Development of new Nissan NP300 Navara D23: improved YD25DDTi and QR25DE plus new YS23DDTT 2.3L direct-injection diesel."
     }
   },
   "not_yet_researched": [
-    "NISSAN_AD",
-    "NISSAN_CARAVAN",
     "NISSAN_CIVILIAN",
     "NISSAN_CUBE",
     "NISSAN_HARDBODY",
-    "NISSAN_KICKS",
     "NISSAN_LATIO",
     "NISSAN_MAGNITE",
-    "NISSAN_MARCH_MICRA",
     "NISSAN_MURANO",
-    "NISSAN_NAVARA",
     "NISSAN_QASHQAI_DUALIS",
     "NISSAN_SKYLINE",
     "NISSAN_SUNNY",
@@ -478,7 +772,6 @@
     "NISSAN_TEANA",
     "NISSAN_TERRA",
     "NISSAN_TIIDA",
-    "NISSAN_VANETTE",
     "NISSAN_WINGROAD"
   ],
   "production_eligible": false,
@@ -487,7 +780,8 @@
     "Nissan batch is incremental, not a claim that all 29 models are complete.",
     "Only source-backed generation/engine facts are populated; unsupported destination, gearbox, drive and year combinations remain open.",
     "Do not treat the same chassis/model code in multiple Nissan canonical models as proof of shared fitment.",
-    "e-POWER must be represented as a series-hybrid powertrain architecture, not as a conventional engine-to-wheel transmission."
+    "e-POWER must be represented as a series-hybrid powertrain architecture, not as a conventional engine-to-wheel transmission.",
+    "Eight additional Nissan evidence records were added on 2026-12-11 for AD (Y11/Y12), Caravan (E25/E26), Kicks e-POWER, March K12, Navara D23 and Vanette S20. They remain partial, market-scoped and pending review; no fitment is created."
   ],
   "next_manufacturer_sequence": [
     "SUBARU",
