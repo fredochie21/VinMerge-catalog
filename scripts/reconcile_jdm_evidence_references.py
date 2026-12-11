@@ -31,6 +31,58 @@ def git_json(ref: str, path: str):
     return json.loads(raw)
 
 
+def _strings(value):
+    if value is None:
+        return set()
+    if isinstance(value, str):
+        return {value.strip().upper()} if value.strip() else set()
+    if isinstance(value, list):
+        out = set()
+        for item in value:
+            out.update(_strings(item))
+        return out
+    return set()
+
+
+def _codes_from_engine(value):
+    if isinstance(value, str):
+        return {value.strip().upper()} if value.strip() else set()
+    if isinstance(value, dict):
+        return _strings(value.get("code") or value.get("engine_code") or value.get("engine"))
+    if isinstance(value, list):
+        out = set()
+        for item in value:
+            out.update(_codes_from_engine(item))
+        return out
+    return set()
+
+
+def _manufacturer_claim_tokens(profile):
+    codes = _strings(profile.get("model_codes")) | _strings(profile.get("type_code"))
+    engines = _codes_from_engine(profile.get("engine")) | _codes_from_engine(profile.get("engine_options"))
+    transmissions = _strings(profile.get("transmission")) | _strings(profile.get("transmissions")) | _strings(profile.get("transmission_codes"))
+    for item in profile.get("engine_options", []) if isinstance(profile.get("engine_options"), list) else []:
+        if isinstance(item, dict):
+            transmissions |= _strings(item.get("transmission")) | _strings(item.get("transmissions"))
+    for item in profile.get("variants", []) if isinstance(profile.get("variants"), list) else []:
+        if isinstance(item, dict):
+            engines |= _codes_from_engine(item.get("engine"))
+            transmissions |= _strings(item.get("transmission")) | _strings(item.get("transmissions"))
+    return codes, engines, transmissions
+
+
+def _jdm_claim_tokens(profile):
+    claims = profile.get("claims") if isinstance(profile.get("claims"), dict) else {}
+    codes = (_strings(profile.get("model_codes")) | _strings(profile.get("type_code")) |
+             _strings(profile.get("frame_prefix")) | _strings(claims.get("frame_codes")) |
+             _strings(claims.get("chassis_codes")) | _strings(claims.get("model_codes")))
+    engines = (_codes_from_engine(profile.get("engine")) | _codes_from_engine(profile.get("engine_code")) |
+               _codes_from_engine(profile.get("engine_codes")) | _codes_from_engine(claims.get("engine")) |
+               _codes_from_engine(claims.get("engine_code")))
+    transmissions = (_strings(profile.get("transmission")) | _strings(profile.get("transmission_codes")) |
+                     _strings(claims.get("transmission_as_reported")))
+    return codes, engines, transmissions
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--review-output", type=Path, default=Path("/tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json"))
@@ -122,8 +174,22 @@ def main() -> int:
             model_ids = [mid for mid in model_ids if mid]
             canonical_profile = json.dumps(profile, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
             digest = hashlib.sha256(canonical_profile).hexdigest()
-            candidate_refs_by_model = {mid: pilot_by_model.get(mid, []) for mid in model_ids}
-            candidate_refs = [ref for refs in candidate_refs_by_model.values() for ref in refs]
+            manufacturer_codes, manufacturer_engines, manufacturer_transmissions = _manufacturer_claim_tokens(profile)
+            candidate_refs_by_model = {}
+            candidate_refs = []
+            for mid in model_ids:
+                enriched_refs = []
+                for ref in pilot_by_model.get(mid, []):
+                    jdm_codes, jdm_engines, jdm_transmissions = _jdm_claim_tokens(ref["profile_claims"])
+                    candidate = {
+                        **ref,
+                        "exact_shared_model_codes": sorted(manufacturer_codes & jdm_codes),
+                        "exact_shared_engine_codes": sorted(manufacturer_engines & jdm_engines),
+                        "exact_shared_transmission_text": sorted(manufacturer_transmissions & jdm_transmissions)
+                    }
+                    enriched_refs.append(candidate)
+                    candidate_refs.append(candidate)
+                candidate_refs_by_model[mid] = enriched_refs
             claim_fields = ("family", "generation", "market", "market_scope", "production_period",
                             "model_codes", "type_code", "engine", "engine_options", "powertrain",
                             "transmission", "transmission_codes", "drivetrain", "body", "variants",
@@ -156,6 +222,7 @@ def main() -> int:
             manufacturer_keys[key] = batch_meta["path"]
 
     exact_key_overlap = sorted(set(key for _, key in pilot_profiles) & set(manufacturer_keys))
+    review_candidate_pairs = [ref for record in manufacturer_review_queue for refs in record["candidate_jdm_profile_refs_by_model"].values() for ref in refs]
     summary = {
         "source_branch": SOURCE_REF,
         "source_batches_expected": len(crosswalk["source_evidence_batches"]),
@@ -178,6 +245,12 @@ def main() -> int:
         "manufacturer_review_queue_unkeyed_records": sum(not x["stable_source_profile_key_present"] for x in manufacturer_review_queue),
         "manufacturer_review_queue_records_with_same_model_jdm_candidates": sum(bool(x["candidate_jdm_profile_ref_count"]) for x in manufacturer_review_queue),
         "manufacturer_review_queue_unique_canonical_model_ids": len({mid for x in manufacturer_review_queue for mid in x["canonical_model_ids"]}),
+        "same_model_candidate_pairs": len(review_candidate_pairs),
+        "candidate_pairs_with_exact_model_code_overlap": sum(bool(x["exact_shared_model_codes"]) for x in review_candidate_pairs),
+        "candidate_pairs_with_exact_engine_code_overlap": sum(bool(x["exact_shared_engine_codes"]) for x in review_candidate_pairs),
+        "candidate_pairs_with_both_model_and_engine_code_overlap": sum(bool(x["exact_shared_model_codes"]) and bool(x["exact_shared_engine_codes"]) for x in review_candidate_pairs),
+        "candidate_pairs_with_exact_transmission_text_overlap": sum(bool(x["exact_shared_transmission_text"]) for x in review_candidate_pairs),
+        "manufacturer_records_with_any_exact_model_or_engine_overlap": sum(any(ref["exact_shared_model_codes"] or ref["exact_shared_engine_codes"] for refs in x["candidate_jdm_profile_refs_by_model"].values() for ref in refs) for x in manufacturer_review_queue),
         "exact_profile_key_overlap_between_branches": len(exact_key_overlap),
         "fitment_records_read_from_source_batches": fitment_count,
         "maintenance_records_read_from_source_batches": maintenance_count,
