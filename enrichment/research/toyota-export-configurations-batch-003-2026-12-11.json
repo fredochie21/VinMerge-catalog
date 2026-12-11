@@ -1183,6 +1183,87 @@
         "toyota_corolla_2000_lineage"
       ],
       "notes": "Toyota's official lineage lists 1NZ-FE 1,496 cc and 1ZZ-FE 1,794 cc representative Japan grades. CE121 diesel is retained only as a model code here; its engine mapping is not asserted from this source."
+    },
+    {
+      "profile_key": "TOYOTA_AQUA_NHP10_JP_001",
+      "canonical_model_id": "TOYOTA_AQUA",
+      "generation": "1st generation / NHP10",
+      "market_scope": "Japan launch and representative Japan grades; export Prius c applications not inferred",
+      "production_period": "from 2011-12-26; exact grade/production updates require separate evidence",
+      "model_codes": [
+        "NHP10",
+        "DAA-NHP10-AHXEB",
+        "DAA-NHP10-AHXNB",
+        "DAA-NHP10-AHXCB"
+      ],
+      "engine": {
+        "code": "1NZ-FXE",
+        "displacement_cc": 1496,
+        "fuel": "hybrid_petrol"
+      },
+      "drivetrain": "FF",
+      "transmission": "electronic continuously variable transmission (hybrid transaxle)",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_JAPAN_LAUNCH_GRADES",
+      "source_ids": [
+        "toyota_aqua_lineage_2011",
+        "toyota_aqua_japan_launch",
+        "toyota_aqua_japan_specs"
+      ],
+      "notes": "Toyota lineage identifies the December 2011 Aqua as a compact hybrid with NHP10 model codes, representative grade types DAA-NHP10-AHXEB/AHXNB/AHXCB and 1NZ-FXE 1,496 cc. Toyota's Japan specification listing identifies FF and an electronically controlled continuously variable hybrid transmission. Do not treat the Japan-market Aqua record as a universal Prius c/export mapping."
+    },
+    {
+      "profile_key": "TOYOTA_ALLION_ZRT260_NZT260_JP_001",
+      "canonical_model_id": "TOYOTA_ALLION",
+      "generation": "2nd generation / T260",
+      "market_scope": "Japan launch representative grades; subsequent engine updates and export markets excluded",
+      "production_period": "from 2007-06-04; 3ZR-FAE 2.0 added 2008-01 and 2ZR-FAE 1.8 update 2010-04 require separate dated profiles",
+      "model_codes": [
+        "NZT260",
+        "ZRT260",
+        "ZRT265"
+      ],
+      "engine_options": [
+        {
+          "code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "fuel": "petrol",
+          "model_codes": [
+            "NZT260"
+          ],
+          "drivetrain": "2WD"
+        },
+        {
+          "code": "2ZR-FE",
+          "displacement_cc": 1797,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZRT260"
+          ],
+          "drivetrain": "2WD"
+        },
+        {
+          "code": "2ZR-FE",
+          "displacement_cc": 1797,
+          "fuel": "petrol",
+          "model_codes": [
+            "ZRT265"
+          ],
+          "drivetrain": "4WD"
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmission": "Super CVT-i (Japan-market lineup; grade-specific application)",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_2007_JAPAN_LAUNCH_GRADES",
+      "source_ids": [
+        "toyota_allion_lineage_2007",
+        "toyota_allion_japan_catalogue"
+      ],
+      "notes": "Toyota's second-generation Japan lineage lists A15 NZT260 with 1NZ-FE 1,496 cc and A18 ZRT260 with 2ZR-FE 1,797 cc; the model-code set includes ZRT265 1.8L 4WD. Toyota describes Super CVT-i for the generation. Do not extend these launch engine assignments to the later 3ZR-FAE 2.0L (added 2008-01), the 2ZR-FAE 1.8L update (2010-04), or non-Japan markets without dated supporting evidence."
     }
   ],
   "sources": {
@@ -1350,6 +1431,31 @@
       "publisher": "Toyota Motor Corporation",
       "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004185A/index.html",
       "locator": "Ninth-generation Corolla released 2000-08-28; ZZE122 1ZZ-FE 1,794 cc and NZE121 1NZ-FE 1,496 cc representative grades."
+    },
+    "toyota_aqua_lineage_2011": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60017505/",
+      "locator": "First-generation Aqua released 2011-12-26; representative G/S/L model types DAA-NHP10-AHXEB/AHXNB/AHXCB; 1NZ-FXE 1,496 cc; model number NHP10."
+    },
+    "toyota_aqua_japan_launch": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/detail/159747",
+      "locator": "26 December 2011 Japan launch release; Aqua described as compact gasoline-electric hybrid."
+    },
+    "toyota_aqua_japan_specs": {
+      "publisher": "Toyota Japan",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-AQUA/201112/10073781/",
+      "locator": "December 2011 Aqua S specifications: DAA-NHP10, 1NZ-FXE 1,496 cc, FF, electronically controlled continuously variable transmission."
+    },
+    "toyota_allion_lineage_2007": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60008987/index.html",
+      "locator": "Second-generation Allion released 2007-06-04; A18 ZRT260 2ZR-FE 1,797 cc; A15 NZT260 1NZ-FE 1,496 cc; ZRT265 1.8L model code; 3ZR-FAE added 2008-01; 2ZR-FAE 1.8L update 2010-04; Super CVT-i."
+    },
+    "toyota_allion_japan_catalogue": {
+      "publisher": "Toyota Japan",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALLION/",
+      "locator": "Second-generation Japan Allion model grades and catalogue entries: NZT260 1.5L FF and ZRT260/ZRT265 1.8L 2WD/4WD with CVT."
     }
   },
   "limitations": [
@@ -1368,7 +1474,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_ALLION",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_ALPHARD",
@@ -1376,7 +1482,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_AQUA",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "RESEARCHED_PARTIAL"
     },
     {
       "canonical_model_id": "TOYOTA_AURIS",
@@ -1517,8 +1623,6 @@
   ],
   "not_yet_researched": [
     "TOYOTA_4RUNNER_SURF",
-    "TOYOTA_ALLION",
-    "TOYOTA_AQUA",
     "TOYOTA_AURIS",
     "TOYOTA_BELTA",
     "TOYOTA_CAMRY",
