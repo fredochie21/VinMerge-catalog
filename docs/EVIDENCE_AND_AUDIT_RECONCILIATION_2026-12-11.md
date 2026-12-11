@@ -60,8 +60,8 @@ All values remain `EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW`; JP service data is
 
 ## Branch divergence
 At the latest compare:
-- research branch vs main: 195 commits ahead, 36 behind; merge base `63c7f49c26a0af00dc78821bae289293c2e4078c`.
-- research branch vs JDM evidence-pilot: 201 ahead, 172 behind; merge base `d001ed91b2f6eb7acc5916c53486adf6a35f2340`.
+- research branch vs main: 196 commits ahead, 36 behind; merge base `63c7f49c26a0af00dc78821bae289293c2e4078c`.
+- research branch vs JDM evidence-pilot: 202 ahead, 172 behind; merge base `d001ed91b2f6eb7acc5916c53486adf6a35f2340`.
 No merge, rebase, force-push, main-branch change or production change was performed. Divergence requires a file-level, provenance-aware integration review; do not merge either branch wholesale.
 
 ## Validation execution status
