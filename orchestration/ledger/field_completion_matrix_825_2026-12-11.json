@@ -97,9 +97,9 @@
     "canonical_models": 825,
     "tracked_fields": 19,
     "field_slots": 15675,
-    "fields_with_external_source_evidence": 9,
+    "fields_with_external_source_evidence": 15,
     "models_with_field_evidence": 2,
-    "direct_field_values_recorded": 27
+    "direct_field_values_recorded": 41
   },
   "models": [
     {
@@ -47680,19 +47680,27 @@
           "field_value_count": 0
         },
         "maintenance_intervals": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_biante_engine_oil_service_data",
+            "mazda_biante_coolant_service_data",
+            "mazda_biante_tyre_rotation_data"
+          ],
+          "field_value_count": 3
         },
         "engine_oil_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_biante_engine_oil_service_data"
+          ],
+          "field_value_count": 1
         },
         "transmission_fluid_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_biante_atf_service_data"
+          ],
+          "field_value_count": 2
         },
         "differential_transfer_fluids": {
           "status": "GAP",
@@ -47700,9 +47708,11 @@
           "field_value_count": 0
         },
         "coolant_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_biante_coolant_service_data"
+          ],
+          "field_value_count": 4
         },
         "brake_fluid_spec": {
           "status": "GAP",
@@ -47717,14 +47727,19 @@
           "field_value_count": 5
         },
         "tyre_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_biante_tyre_wheel_data",
+            "mazda_biante_tyre_pressure_data"
+          ],
+          "field_value_count": 2
         },
         "wheel_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "mazda_biante_tyre_wheel_data"
+          ],
+          "field_value_count": 2
         },
         "vehicle_imagery_rights": {
           "status": "GAP",
