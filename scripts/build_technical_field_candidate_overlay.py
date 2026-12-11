@@ -94,6 +94,13 @@ def main():
     rows = {m["canonical_model_id"]: {f: {"evidence": []} for f in FIELDS} for m in crosswalk["models"]}
     profile_to_model = {}
     profile_lookup = {}
+    provenance_by_ref = {}
+    fitment_status_counts = Counter()
+    fitment_reuse_status_counts = Counter()
+    maintenance_status_counts = Counter()
+    image_status_counts = Counter()
+    image_license_status_counts = Counter()
+    fitment_production_eligible_count = 0
     batches = crosswalk["source_evidence_batches"]
     image_candidates = []
     unmapped = {"maintenance": [], "fitments": [], "images": []}
@@ -111,6 +118,7 @@ def main():
             profile_to_model[(bid, key)] = mid
             profile_lookup[(bid, key)] = p
             ref = f"{bid}:{key}"
+            provenance_by_ref[ref] = pick(p, ("source_ids", "source_id", "source_locator", "source_page", "source_url", "publisher", "source_fact_status", "publication_status", "verification_status", "status", "production_eligible", "license", "licence", "commercial_data_reuse_status"))
             market = p.get("market") or p.get("market_scope")
             scope = p.get("document_scope") or p.get("scope_level")
             claims = p.get("claims") if isinstance(p.get("claims"), dict) else {}
@@ -136,6 +144,7 @@ def main():
         for rec in maintenance_records:
             source_record_counts["maintenance"] += 1
             maintenance_category_counts[str(rec.get("category") or "UNSPECIFIED")] += 1
+            maintenance_status_counts[str(rec.get("status") or "UNSPECIFIED")] += 1
             key = rec.get("profile_key") or rec.get("key")
             mid = rec.get("canonical_model_id") or rec.get("canonical_model_id_candidate") or (rec.get("model_id") if rec.get("model_id") in rows else None) or profile_to_model.get((bid, key))
             if not mid or mid not in rows:
@@ -145,6 +154,7 @@ def main():
             mapped_record_counts["maintenance"] += 1
             digest = hashlib.sha256(canon(rec).encode("utf-8")).hexdigest()
             ref = f"{bid}:maintenance:{digest}"
+            provenance_by_ref[ref] = pick(rec, ("source_id", "source_locator", "source_page", "source_url", "publisher", "status", "production_eligible", "commercial_data_reuse_status", "condition", "service_condition", "category", "profile_key", "engine", "frame_codes", "from_month", "to_month"))
             tracked = ("maintenance_intervals", "engine_oil_spec", "transmission_fluid_spec", "differential_transfer_fluids", "coolant_spec", "brake_fluid_spec", "battery_spec", "tyre_spec", "wheel_spec")
             before = sum(len(rows[mid][field]["evidence"]) for field in tracked)
             map_maintenance(rows, mid, ref, rec, rec.get("market"), rec.get("scope") or rec.get("document_scope"))
@@ -155,6 +165,9 @@ def main():
                 unmapped["maintenance"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys()), "category": rec.get("category"), "model": mid, "reason": "no recognized explicit technical field"})
         for rec in batch.get("fitments", []) or []:
             source_record_counts["fitments"] += 1
+            fitment_status_counts[str(rec.get("status") or "UNSPECIFIED")] += 1
+            fitment_reuse_status_counts[str(rec.get("commercial_data_reuse_status") or "UNSPECIFIED")] += 1
+            fitment_production_eligible_count += int(bool(rec.get("production_eligible")))
             key = rec.get("profile_key")
             mid = (rec.get("model_id") if rec.get("model_id") in rows else None) or profile_to_model.get((bid, key))
             if not mid or mid not in rows:
@@ -165,11 +178,15 @@ def main():
             parts = pick(rec, ("manufacturer_part_number", "oe_reference", "stock_number", "part_number", "quantity", "position"))
             if parts:
                 digest = hashlib.sha256(canon(rec).encode("utf-8")).hexdigest()
-                add(rows, mid, "oem_parts_evidence", f"{bid}:fitment:{digest}", parts, rec.get("market"), rec.get("notes"))
+                ref = f"{bid}:fitment:{digest}"
+                provenance_by_ref[ref] = pick(rec, ("source_id", "source_locator", "source_page", "source_url", "publisher", "status", "production_eligible", "commercial_data_reuse_status", "brand", "category", "from_month", "to_month", "engine", "frame_codes", "profile_key", "catalogue_item_id", "catalogue_reference"))
+                add(rows, mid, "oem_parts_evidence", ref, parts, rec.get("market"), rec.get("notes"))
             elif len(unmapped["fitments"]) < 25:
                 unmapped["fitments"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys()), "reason": "no recognized part number"})
         for rec in batch.get("images", []) or []:
             source_record_counts["images"] += 1
+            image_status_counts[str(rec.get("status") or "UNSPECIFIED")] += 1
+            image_license_status_counts[str(rec.get("source_license_status") or "UNSPECIFIED")] += 1
             key = rec.get("profile_key")
             mid = (rec.get("model_id") if rec.get("model_id") in rows else None) or profile_to_model.get((bid, key))
             if not mid:
@@ -177,14 +194,20 @@ def main():
                     unmapped["images"].append({"batch": bid, "profile_key": key, "record_keys": sorted(rec.keys())})
                 continue
             mapped_record_counts["images"] += 1
+            image_ref = f"{bid}:image:{hashlib.sha256(canon(rec).encode('utf-8')).hexdigest()}"
+            provenance_by_ref[image_ref] = pick(rec, ("creator", "license", "license_url", "source_license_status", "source_page", "image_hash", "scope", "status", "asset_ingested", "production_eligible", "source_id", "source_locator", "model_id"))
             image_candidates.append({
-                "canonical_model_id": mid, "source_ref": f"{bid}:image:{hashlib.sha256(canon(rec).encode('utf-8')).hexdigest()}",
-                "profile_key": key, "license": rec.get("license"),
-                "source_license_status": rec.get("source_license_status"),
-                "review_status": rec.get("status"), "asset_ingested": rec.get("asset_ingested", False)
+                "canonical_model_id": mid, "source_ref": image_ref,
+                "profile_key": key, "creator": rec.get("creator"), "license": rec.get("license"),
+                "license_url": rec.get("license_url"), "source_license_status": rec.get("source_license_status"),
+                "source_page": rec.get("source_page"), "image_hash": rec.get("image_hash"),
+                "scope": rec.get("scope"), "review_status": rec.get("status"),
+                "asset_ingested": rec.get("asset_ingested", False), "production_eligible": rec.get("production_eligible", False)
             })
     for model_fields in rows.values():
         for field in FIELDS:
+            for item in model_fields[field]["evidence"]:
+                item["provenance"] = provenance_by_ref.get(item["source_ref"], {})
             seen = set()
             unique_evidence = []
             for item in model_fields[field]["evidence"]:
@@ -218,6 +241,12 @@ def main():
         "source_record_counts": dict(source_record_counts),
         "mapped_record_counts": dict(mapped_record_counts),
         "maintenance_category_counts": dict(maintenance_category_counts),
+        "maintenance_status_counts": dict(maintenance_status_counts),
+        "fitment_status_counts": dict(fitment_status_counts),
+        "fitment_reuse_status_counts": dict(fitment_reuse_status_counts),
+        "fitment_production_eligible_records": fitment_production_eligible_count,
+        "image_status_counts": dict(image_status_counts),
+        "image_license_status_counts": dict(image_license_status_counts),
         "unmapped_record_examples": unmapped,
         "models": [{"canonical_model_id": mid, "fields": fs} for mid, fs in sorted(rows.items())],
         "policy": "This overlay records explicitly named source claims and their exact batch/profile references only. It does not change the authoritative field matrix, certify market applicability, create fitment, clear image rights or approve customer-facing release. Descriptive transmission labels are deliberately excluded from transmission_codes."
@@ -251,6 +280,9 @@ def main():
     print(json.dumps({"output": str(args.output), "candidate_matrix_output": str(args.matrix_output), "canonical_models": len(rows), "field_summary": field_summary,
                       "image_candidates": len(image_candidates), "source_record_counts": dict(source_record_counts),
                       "mapped_record_counts": dict(mapped_record_counts), "maintenance_category_counts": dict(maintenance_category_counts),
+                      "maintenance_status_counts": dict(maintenance_status_counts), "fitment_status_counts": dict(fitment_status_counts),
+                      "fitment_reuse_status_counts": dict(fitment_reuse_status_counts), "fitment_production_eligible_records": fitment_production_eligible_count,
+                      "image_status_counts": dict(image_status_counts), "image_license_status_counts": dict(image_license_status_counts),
                       "unmapped_record_examples": unmapped}, indent=2))
 
 if __name__ == "__main__":
