@@ -8,7 +8,8 @@
     "production_period": "2006-01-17 to 2016-03",
     "steering_position": "RHD",
     "generation": "First generation Rush (J200 series)",
-    "caveat": "This package does not establish all export-market variants or Kenya-specific fitment."
+    "caveat": "This package does not establish all export-market variants or Kenya-specific fitment.",
+    "oem_arrangement": "Daihatsu-developed and produced; OEM-supplied to Toyota under the Rush name. Do not infer Toyota WMI or automatic fitment with Daihatsu Be-go/Terios."
   },
   "summary": {
     "configuration_profiles": 3,
@@ -46,8 +47,7 @@
       "production_period": "2006-01 to 2016-03",
       "model_codes": [
         "CBA-J200E",
-        "ABA-J200E",
-        "CBA-J200E-GQPF"
+        "ABA-J200E"
       ],
       "engine": {
         "code": "3SZ-VE",
@@ -88,7 +88,10 @@
         "transmission_as_reported": "4AT (E-LTC)",
         "type_classification": "0005-0008",
         "note": "MLIT publication year is not manufacture date; 3SZ is retained as reported and corroborated by Toyota owner manual 3SZ-VE."
-      }
+      },
+      "full_model_type_codes": [
+        "CBA-J200E-GQPF"
+      ]
     },
     {
       "profile_key": "TOYOTA_RUSH_J210E_3SZVE_4WD_4AT_JP_001",
@@ -98,8 +101,7 @@
       "production_period": "2006-01 to 2016-03",
       "model_codes": [
         "CBA-J210E",
-        "ABA-J210E",
-        "CBA-J210E-GMGF"
+        "ABA-J210E"
       ],
       "engine": {
         "code": "3SZ-VE",
@@ -123,7 +125,11 @@
         "toyota_rush_ucar_catalog",
         "toyota_rush_owner_manual_2010"
       ],
-      "notes": "Japan-market J210E full-time 4WD is offered with 4AT. Exact gearbox assembly code not stated in the retrieved Toyota sources."
+      "notes": "Japan-market J210E full-time 4WD is offered with 4AT. Exact gearbox assembly code not stated in the retrieved Toyota sources.",
+      "full_model_type_codes_unmapped_to_transmission": [
+        "CBA-J210E-GMPF",
+        "CBA-J210E-GMGF"
+      ]
     },
     {
       "profile_key": "TOYOTA_RUSH_J210E_3SZVE_4WD_5MT_JP_001",
@@ -133,8 +139,7 @@
       "production_period": "2006-01 to 2016-03",
       "model_codes": [
         "CBA-J210E",
-        "ABA-J210E",
-        "CBA-J210E-GMPF"
+        "ABA-J210E"
       ],
       "engine": {
         "code": "3SZ-VE",
@@ -158,12 +163,19 @@
         "toyota_rush_ucar_catalog",
         "toyota_rush_owner_manual_2010"
       ],
-      "notes": "Toyota Global lineage explicitly limits 5MT to the 4WD Rush; Toyota U-Car catalogue lists J210E 5MT grades. Exact gearbox assembly code remains unverified."
+      "notes": "Toyota Global lineage explicitly limits 5MT to the 4WD Rush; Toyota U-Car catalogue lists J210E 5MT grades. Exact gearbox assembly code remains unverified.",
+      "full_model_type_codes_unmapped_to_transmission": [
+        "CBA-J210E-GMPF",
+        "CBA-J210E-GMGF"
+      ]
     }
   ],
   "model_code_variants": [
     {
-      "model_type": "CBA-J200E-GQPF",
+      "model_type": "CBA-J200E",
+      "full_model_type_codes": [
+        "CBA-J200E-GQPF"
+      ],
       "chassis_code": "J200E",
       "drivetrain": "FR",
       "transmission_type": "4AT",
@@ -174,7 +186,11 @@
       ]
     },
     {
-      "model_type": "CBA-J210E-GMGF",
+      "model_type": "CBA-J210E",
+      "full_model_type_codes": [
+        "CBA-J210E-GMPF",
+        "CBA-J210E-GMGF"
+      ],
       "chassis_code": "J210E",
       "drivetrain": "Full-time 4WD",
       "transmission_type": "4AT",
@@ -182,10 +198,15 @@
       "source_ids": [
         "toyota_rush_model_lineage_2006",
         "toyota_rush_ucar_catalog"
-      ]
+      ],
+      "notes": "Toyota U-Car catalogue confirms J210E 4AT; full suffix code-to-transmission mapping is not established."
     },
     {
-      "model_type": "CBA-J210E-GMPF",
+      "model_type": "CBA-J210E",
+      "full_model_type_codes": [
+        "CBA-J210E-GMPF",
+        "CBA-J210E-GMGF"
+      ],
       "chassis_code": "J210E",
       "drivetrain": "Full-time 4WD",
       "transmission_type": "5MT",
@@ -193,7 +214,8 @@
       "source_ids": [
         "toyota_rush_model_lineage_2006",
         "toyota_rush_ucar_catalog"
-      ]
+      ],
+      "notes": "Toyota U-Car catalogue confirms J210E 5MT; full suffix code-to-transmission mapping is not established."
     },
     {
       "model_type": "ABA-J200E",
@@ -542,8 +564,8 @@
   "source_register": {
     "toyota_rush_model_lineage_2006": {
       "publisher": "Toyota Motor Corporation Global",
-      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012600/index.html",
-      "locator": "Rush 1st generation, released 17 January 2006; CBA-J200E/J210E; 3SZ-VE 1,495 cc, 80 kW/109 PS; 5MT only on 4WD and 4AT also available.",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012600/",
+      "locator": "Toyota 75 Years vehicle lineage: Rush 1st generation released 2006-01-17; full model types CBA-J210E-GMPF (4WD_G), CBA-J210E-GMGF (4WD_X), CBA-J200E-GQPF (2WD_G); engine 3SZ-VE 1,495 cc, 80 kW/109 PS; 5MT available only on 4WD and 4AT also available; developed/produced by Daihatsu and OEM-supplied to Toyota.",
       "authority": "OEM_PRIMARY"
     },
     "toyota_rush_ucar_catalog": {
@@ -672,6 +694,13 @@
         "commons-toyota_rush-062"
       ],
       "status": "LICENSE_METADATA_REVIEWED_VISUAL_REVIEW_PENDING"
+    },
+    {
+      "claim": "Daihatsu developed and produced the Rush under OEM supply to Toyota; Toyota lineage identifies launch plant and full model types. WMI must be determined from VIN/plant evidence, not Toyota brand.",
+      "source_ids": [
+        "toyota_rush_model_lineage_2006"
+      ],
+      "status": "OEM_LINEAGE_AND_MANUFACTURING_ORIGIN_CORROBORATED"
     }
   ],
   "unresolved": [
@@ -681,7 +710,8 @@
     "Japan-market evidence only; export-market, Kenya-market and local fleet applicability require separate source-backed review.",
     "The two VIC fitment candidates are supplier-source-backed and their Toyota OE numbers are corroborated by Toyota EPC catalogue mirrors; final VIN-specific fitment, OEM supersession and commercial data reuse approval remain pending.",
     "The CAP Style oil-refill record (J200･210E / 3SZVE / 2006-01 to 2016-03) matches Toyota owner-manual capacities 2.9 L / 3.2 L; it remains a supplier estimate and not a service interval.",
-    "The existing Commons image candidate's public-domain author dedication is recorded, but no pixel inspection, exact grade/generation match or local asset acquisition has occurred."
+    "The existing Commons image candidate's public-domain author dedication is recorded, but no pixel inspection, exact grade/generation match or local asset acquisition has occurred.",
+    "Toyota Global identifies Daihatsu as the Rush's design/production company under OEM supply to Toyota. Actual VIN WMI/manufacturer assignment must be established from full VIN and plant; do not infer Toyota WMI from the brand."
   ],
   "safeguards": {
     "original_825_model_master_modified": false,
@@ -690,5 +720,11 @@
     "production_eligible": false,
     "source_payloads_copied": 0,
     "paid_resources_used": false
+  },
+  "manufacturing_origin": {
+    "design_and_production_company": "Daihatsu Motor Co., Ltd.",
+    "plant_at_launch": "Daihatsu Auto Body Co., Ltd.",
+    "later_plant_name": "Oita (Nakatsu) Plant, Daihatsu Motor Kyushu Co., Ltd. (from April 2006 per Toyota lineage)",
+    "vin_wmi_policy": "Do not infer manufacturer WMI from Toyota badge; require actual VIN and plant-level evidence."
   }
 }
