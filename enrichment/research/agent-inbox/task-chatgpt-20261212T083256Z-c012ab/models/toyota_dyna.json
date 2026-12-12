@@ -1344,7 +1344,8 @@
     "toyotaepc_dyna_wheel",
     "toyota_dyna_2024_specs",
     "mho_dyna_gdy281_2024_manual_extraction",
-    "partsouq_dyna_1trfe_legacy_supersession"
+    "partsouq_dyna_1trfe_legacy_supersession",
+    "battery-product-spec-crosswalk.json"
   ],
   "source_registry": {
     "dyna": {
@@ -1491,12 +1492,16 @@
       "url": "https://partsouq.com/en/catalog/toyota/diagram/JP/2007/DYNA-TOYOACE/KDY281-PBMBY/catalog/731170/category/1/diagram/1901/illustration/195233",
       "title": "PartSouq Toyota Dyna/Toyoace 2007 EPC-derived ignition coil diagram",
       "scope": "Dyna/Toyoace 1TR-FE TRY220/TRY230 historical engine variant; Toyota EPC-derived diagram lists 90919-02260 with parent part 90919-02248 for 2003-08 to 2010-11. Used only to establish legacy replacement relationship, not current 2021+ frame fitment."
+    },
+    "battery-product-spec-crosswalk.json": {
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/battery-product-spec-crosswalk.json",
+      "title": "Task-local battery product specification crosswalk",
+      "source_type": "TASK_LOCAL_EVIDENCE_ARTIFACT",
+      "scope": "Derived battery product specifications; each row links to manufacturer sources; not an independent manufacturer source."
     }
   },
   "unresolved_exceptions": [
-    [
-      "Do not merge Dyna 1-ton and 2-ton; exact model codes, engine-code-to-chassis mapping, cab/wheelbase/axle/gearbox and export variants remain quarantined."
-    ]
+    "Do not merge Dyna 1-ton and 2-ton; exact model codes, engine-code-to-chassis mapping, cab/wheelbase/axle/gearbox and export variants remain quarantined."
   ],
   "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
   "jdm_evidence_review": {

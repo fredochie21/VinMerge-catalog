@@ -945,7 +945,8 @@
     "partsouq_markx_ignition",
     "toyota_markx_factory_wheels_2012",
     "toyota_markx_factory_wheels_2016",
-    "toyota_markx_om_2014"
+    "toyota_markx_om_2014",
+    "battery-product-spec-crosswalk.json"
   ],
   "source_registry": {
     "markx1": {
@@ -1075,12 +1076,16 @@
         "p.429 coolant and ATF WS reference capacities",
         "p.431 tyre/wheel/pressure and model-code map"
       ]
+    },
+    "battery-product-spec-crosswalk.json": {
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/battery-product-spec-crosswalk.json",
+      "title": "Task-local battery product specification crosswalk",
+      "source_type": "TASK_LOCAL_EVIDENCE_ARTIFACT",
+      "scope": "Derived battery product specifications; each row links to manufacturer sources; not an independent manufacturer source."
     }
   },
   "unresolved_exceptions": [
-    [
-      "The retrieved Toyota releases support generation/engine/grade families but do not expose exact GRX120/GRX130 type codes; do not promote these provisional chassis labels without EPC confirmation. 4WD and FR must remain distinct."
-    ]
+    "The retrieved Toyota releases support generation/engine/grade families but do not expose exact GRX120/GRX130 type codes; do not promote these provisional chassis labels without EPC confirmation. 4WD and FR must remain distinct."
   ],
   "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
   "jdm_evidence_review": {

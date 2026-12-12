@@ -762,7 +762,8 @@
     "toyota_fj_factory_wheels_2010",
     "toyota_fj_factory_wheels_2011",
     "toyota_fj_factory_wheels_2012",
-    "toyota_fj_om_2017"
+    "toyota_fj_om_2017",
+    "battery-product-spec-crosswalk.json"
   ],
   "source_registry": {
     "fj": {
@@ -902,12 +903,16 @@
         "p.296 tyres/wheels",
         "p.297 model code"
       ]
+    },
+    "battery-product-spec-crosswalk.json": {
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/battery-product-spec-crosswalk.json",
+      "title": "Task-local battery product specification crosswalk",
+      "source_type": "TASK_LOCAL_EVIDENCE_ARTIFACT",
+      "scope": "Derived battery product specifications; each row links to manufacturer sources; not an independent manufacturer source."
     }
   },
   "unresolved_exceptions": [
-    [
-      "US FJ Cruiser FR and 6MT configurations are not applicable to the Japan GSJ15W profile. Overseas destination model codes and production end require separate sources."
-    ]
+    "US FJ Cruiser FR and 6MT configurations are not applicable to the Japan GSJ15W profile. Overseas destination model codes and production end require separate sources."
   ],
   "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
   "jdm_evidence_review": {
