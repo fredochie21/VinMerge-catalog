@@ -111,8 +111,8 @@ def main():
         row["jdm_source_batch"], row["jdm_source_profile_key"]
     ))
     expected = sum(row.get("candidate_jdm_profile_ref_count", 0) for row in source["records"])
-    if len(relationships) != expected or len(relationships) != 1213:
-        raise SystemExit(f"Candidate relationship count mismatch: {len(relationships)}; expected {expected} and 1213")
+    if len(relationships) != expected:
+        raise SystemExit(f"Candidate relationship count mismatch: {len(relationships)}; expected {expected} from the current reconciled queue")
 
     unkeyed = sum(not row["stable_source_profile_key_present"] for row in profile_map)
     summary = {
