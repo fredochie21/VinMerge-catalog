@@ -83,8 +83,31 @@
       ],
       "engine": {
         "code": "1GD-FTV",
-        "displacement_cc": 2755,
-        "fuel": "diesel"
+        "displacement_cc": null,
+        "fuel": "diesel",
+        "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+        "displacement_claims": [
+          {
+            "value_cc": 2754,
+            "source": "toyota_gd_engine_specs_2015",
+            "scope": "Toyota global GD engine family, 2015"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_owner_manual_2016",
+            "scope": "Fortuner GUN156 1GD-FTV owner manual"
+          },
+          {
+            "value_cc": 2765,
+            "source": "toyota_fortuner_ph_2020_spec",
+            "scope": "Philippines 2020 Fortuner brochure"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_ph_2024_spec",
+            "scope": "Philippines 2024 Fortuner brochure"
+          }
+        ]
       },
       "transmission": {
         "code": "AC60F",
@@ -158,8 +181,31 @@
       ],
       "engine": {
         "code": "1GD-FTV",
-        "displacement_cc": 2755,
-        "fuel": "diesel"
+        "displacement_cc": null,
+        "fuel": "diesel",
+        "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+        "displacement_claims": [
+          {
+            "value_cc": 2754,
+            "source": "toyota_gd_engine_specs_2015",
+            "scope": "Toyota global GD engine family, 2015"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_owner_manual_2016",
+            "scope": "Fortuner GUN156 1GD-FTV owner manual"
+          },
+          {
+            "value_cc": 2765,
+            "source": "toyota_fortuner_ph_2020_spec",
+            "scope": "Philippines 2020 Fortuner brochure"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_ph_2024_spec",
+            "scope": "Philippines 2024 Fortuner brochure"
+          }
+        ]
       },
       "transmission": {
         "code": "RC61F",
@@ -199,8 +245,31 @@
       ],
       "engine": {
         "code": "1GD-FTV",
-        "displacement_cc": 2755,
-        "fuel": "diesel"
+        "displacement_cc": null,
+        "fuel": "diesel",
+        "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+        "displacement_claims": [
+          {
+            "value_cc": 2754,
+            "source": "toyota_gd_engine_specs_2015",
+            "scope": "Toyota global GD engine family, 2015"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_owner_manual_2016",
+            "scope": "Fortuner GUN156 1GD-FTV owner manual"
+          },
+          {
+            "value_cc": 2765,
+            "source": "toyota_fortuner_ph_2020_spec",
+            "scope": "Philippines 2020 Fortuner brochure"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_ph_2024_spec",
+            "scope": "Philippines 2024 Fortuner brochure"
+          }
+        ]
       },
       "transmission": {
         "code": "AC60E",
@@ -818,6 +887,66 @@
   ],
   "regional_configuration_claims": [
     {
+      "claim_id": "PH_FORTUNER_2020_VARIANT_LINEUP",
+      "market": "Philippines",
+      "source": "toyota_fortuner_ph_2020_spec",
+      "status": "OEM_PUBLISHED_VARIANT_SPECIFICATION",
+      "variants": [
+        {
+          "variant": "V Diesel 2.8 4x4 A/T",
+          "engine_code": "1GD-FTV",
+          "displacement_cc": 2765,
+          "output_hp": 174,
+          "torque_nm": 450,
+          "transmission": "6-speed automatic",
+          "drivetrain": "4x4",
+          "tyre": "265/60R18"
+        },
+        {
+          "variant": "V Diesel 2.8 4x2 A/T",
+          "engine_code": "1GD-FTV",
+          "displacement_cc": 2765,
+          "output_hp": 174,
+          "torque_nm": 450,
+          "transmission": "6-speed automatic",
+          "drivetrain": "4x2",
+          "tyre": "265/60R18"
+        },
+        {
+          "variant": "G Diesel 2.4 4x2 A/T",
+          "engine_code": "2GD-FTV",
+          "displacement_cc": 2393,
+          "output_hp": 147,
+          "torque_nm": 400,
+          "transmission": "6-speed automatic",
+          "drivetrain": "4x2",
+          "tyre": "265/65R17"
+        },
+        {
+          "variant": "G Diesel 2.4 4x2 M/T",
+          "engine_code": "2GD-FTV",
+          "displacement_cc": 2393,
+          "output_hp": 147,
+          "torque_nm": 400,
+          "transmission": "6-speed manual",
+          "drivetrain": "4x2",
+          "tyre": "265/65R17"
+        },
+        {
+          "variant": "G Gas 2.7 4x2 A/T",
+          "engine_code": "2TR-FE",
+          "displacement_cc": 2694,
+          "output_hp": 163,
+          "torque_nm": 245,
+          "transmission": "6-speed automatic",
+          "drivetrain": "4x2",
+          "tyre": "265/65R17"
+        }
+      ],
+      "exact_model_codes_printed_in_brochure": false,
+      "note": "Brochure publishes the 1GD-FTV displacement as 2,765 cc; this differs from Toyota Global's 2,754 cc and the Fortuner owner manual/2024 brochure's 2,755 cc. Preserve the conflict."
+    },
+    {
       "claim_id": "PH_FORTUNER_2024_1GD_2GD_VARIANT_LINEUP",
       "market": "Philippines",
       "source": "toyota_fortuner_ph_2024_spec",
@@ -924,7 +1053,7 @@
         {
           "value_cc": 2754,
           "source": "toyota_gd_engine_specs_2015",
-          "scope": "Toyota global GD engine family specification, 2015"
+          "scope": "Toyota Global 2015 engine-family specification"
         },
         {
           "value_cc": 2755,
@@ -932,13 +1061,18 @@
           "scope": "Fortuner GUN156 1GD-FTV owner manual"
         },
         {
+          "value_cc": 2765,
+          "source": "toyota_fortuner_ph_2020_spec",
+          "scope": "Philippines 2020 Fortuner brochure"
+        },
+        {
           "value_cc": 2755,
           "source": "toyota_fortuner_ph_2024_spec",
-          "scope": "Philippines Fortuner 2.8 variant brochure"
+          "scope": "Philippines 2024 Fortuner brochure"
         }
       ],
       "adjudication": "PRESERVE_SOURCE_SPECIFIC_PUBLISHED_VALUES",
-      "resolution": "Use 2,755 cc for the Fortuner vehicle-specific profile and retain Toyota Global's 2,754 cc as the 2015 engine-family publication. The one-cc difference is not grounds to create a separate engine identity."
+      "resolution": "No single displacement value is promoted. Toyota Global publishes 2,754 cc; the Fortuner GUN156 owner manual and 2024 PH brochure publish 2,755 cc; the 2020 PH brochure publishes 2,765 cc. Preserve all source-specific values pending Toyota EPC/vehicle-plate resolution. Engine identity remains 1GD-FTV."
     },
     {
       "field": "1GD-FTV output",
@@ -946,12 +1080,17 @@
         {
           "value_ps": 177,
           "source": "toyota_gd_engine_specs_2015",
-          "scope": "Toyota global 2015 engine specification"
+          "scope": "Toyota Global 2015 engine-family specification"
+        },
+        {
+          "value_hp": 174,
+          "source": "toyota_fortuner_ph_2020_spec",
+          "scope": "Philippines 2020 1GD-FTV V Diesel variants"
         },
         {
           "value_ps": 204,
-          "source": "toyota_ph_fortuner_2020_launch",
-          "scope": "Philippines 2020 1GD-FTV LTD/Q"
+          "source": "toyota_fortuner_ph_2024_spec",
+          "scope": "Philippines 2024 LTD/Q 2.8 variants"
         },
         {
           "value_ps": 224,
@@ -960,7 +1099,7 @@
         }
       ],
       "adjudication": "MARKET_AND_GRADE_CALIBRATION_DIFFERENCES",
-      "resolution": "Keep output values attached to their stated market, date and grade; do not promote a single universal output value."
+      "resolution": "Keep the source units and stated market/grade attached to each claim. These are market/grade calibration and publication differences; do not assign one universal 1GD-FTV output."
     }
   ],
   "manufacturer_approved_maintenance": {
@@ -1390,14 +1529,15 @@
       "2GD-FTV maintenance capacities and service intervals",
       "2TR-FE maintenance capacities and service intervals",
       "exact Gambia full model-code suffix",
-      "2010 Mexico MANN W7015 OE reference"
+      "2010 Mexico MANN W7015 OE reference",
+      "1GD-FTV displacement: Toyota sources publish 2,754 cc, 2,755 cc and 2,765 cc; source conflict remains unresolved"
     ],
     "evidence_state": "MODEL_CODE_LINEUP_AND_1GD_GUN156_MAINTENANCE_DIRECTLY_DOCUMENTED; PH/GAMBIA_VARIANTS_AND_EPC_PART_APPLICATIONS_RETAINED_WITH_EXACT_SCOPE; BATTERY_AND_UNSUPPORTED_MARKET_FIELDS_REMAIN_GAPS",
     "values_are_vehicle_identity_not_automatic_fitment": true
   },
   "provenance_policy": [
     "The 825-model master catalogue is unchanged; this package is research-only and is not a production catalogue mutation.",
-    "All 46 Toyota 2017 model-code variants are preserved as exact code strings and grouped only by matching engine, drivetrain and transmission. Grade classes and market suffixes remain distinct.",
+    "45 model-code variants from Toyota's 2017 service-manual line-up plus one exact 2022 Australian GUN156R-STTHXQ EPC code are preserved as 46 exact strings. They are grouped only by matching engine, drivetrain and transmission. Grade classes and market suffixes remain distinct.",
     "The exact 2022 AU GUN156R-STTHXQ code is retained separately; its EPC transmission descriptor ATM 6F is not silently rewritten as a full transmission assembly code.",
     "Toyota PH 2024 marketing variants and Toyota Gambia 2.4GD distributor specification are separate market claims; neither is forced into a model-code suffix not printed by the source.",
     "The 1GD-FTV owner-manual capacities and Australia service intervals apply only to the documented GUN156 1GD-FTV scope; they are not copied to 2GD or 2TR variants or treated as Kenya service advice.",
@@ -1522,6 +1662,11 @@
     "fitments_approved": 0,
     "configuration_merges": 0,
     "production_eligible": false,
-    "source_register_entries": 14
+    "source_register_entries": 14,
+    "displacement_conflict_values_1gd": [
+      2754,
+      2755,
+      2765
+    ]
   }
 }
