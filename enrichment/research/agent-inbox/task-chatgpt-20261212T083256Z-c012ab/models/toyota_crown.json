@@ -133,8 +133,38 @@
       ]
     },
     "oem_parts_context": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "part_number": "90919-02250",
+          "part_name": "Ignition coil assembly",
+          "engine": "4GR-FSE",
+          "model_codes": [
+            "GRS200"
+          ],
+          "market": "Japan",
+          "production": "2008-02 to 2009-08",
+          "quantity": 6,
+          "source_id": "japancars_crown_ignition",
+          "status": "EPC_CATALOGUE_HISTORICAL_PART",
+          "replaced_by": "90919-02256",
+          "note": "EPC-derived catalogue shows original number; supersession is catalogue-listed, confirm current supply chain and exact grade."
+        },
+        {
+          "part_number": "90919-02256",
+          "part_name": "Ignition coil assembly",
+          "engine": "4GR-FSE",
+          "model_codes": [
+            "GRS200"
+          ],
+          "market": "Japan",
+          "production": "from 2009-08 to 2012-12",
+          "quantity": 6,
+          "source_id": "japancars_crown_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "Applicable to GRS200 4GR-FSE; not to be generalized to all S200 engine families."
+        }
+      ],
       "unresolved": [
         "No exact model-linked OE part candidate in reviewed batches."
       ]
@@ -577,7 +607,9 @@
     "toyota_tanzania_value_plus",
     "toyota_rwanda_faq",
     "toyota_rwanda_vehicle_checklist",
-    "toyota_rwanda_service_brochure"
+    "toyota_rwanda_service_brochure",
+    "toyotaepc_crown_ignition",
+    "japancars_crown_ignition"
   ],
   "source_registry": {
     "crown": {
@@ -659,6 +691,16 @@
       "url": "https://www.toyotarwanda.com/media/gamme/modeles/files/153716eae38d773f1bc09a210c74e504.pdf#page=8",
       "title": "Toyota Rwanda — Quality Service Brochure",
       "scope": "Annual health check; intermediate check yearly/10,000 km normal or 5,000 km severe."
+    },
+    "toyotaepc_crown_ignition": {
+      "url": "https://toyotaepc.com/toyota/crown/GR/ignition-coil-spark-plug-glow-plug?model_dir=3312C0",
+      "title": "ToyotaEPC — Crown S200 Ignition Coil and Spark Plug diagram",
+      "scope": "Crown S200 GRS200/GRS202/GRS201/GRS208/GRS203 engine-specific parts; detailed snippet confirms GRS202 3GR-FE; use PartSouq/Japancars for GRS200 4GR-FSE."
+    },
+    "japancars_crown_ignition": {
+      "url": "https://japancars.ru/index.php?area=JP&blk_id=1901&cat=3311C0&mdf_id=110274&pn=8710330400&route=catalog%2Ftoyota",
+      "title": "JapanCars Toyota EPC catalogue — Crown GRS200 ignition coil",
+      "scope": "Japan Crown GRS200 4GR-FSE; 90919-02250 2008-02 to 2009-08 replaced by 90919-02256 from 2009-08; quantity 6."
     }
   },
   "unresolved_exceptions": [
@@ -749,6 +791,36 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": [],
+  "fitment_candidates": [
+    {
+      "part_number": "90919-02250",
+      "part_name": "Ignition coil assembly",
+      "engine": "4GR-FSE",
+      "model_codes": [
+        "GRS200"
+      ],
+      "market": "Japan",
+      "production": "2008-02 to 2009-08",
+      "quantity": 6,
+      "source_id": "japancars_crown_ignition",
+      "status": "EPC_CATALOGUE_HISTORICAL_PART",
+      "replaced_by": "90919-02256",
+      "note": "EPC-derived catalogue shows original number; supersession is catalogue-listed, confirm current supply chain and exact grade."
+    },
+    {
+      "part_number": "90919-02256",
+      "part_name": "Ignition coil assembly",
+      "engine": "4GR-FSE",
+      "model_codes": [
+        "GRS200"
+      ],
+      "market": "Japan",
+      "production": "from 2009-08 to 2012-12",
+      "quantity": 6,
+      "source_id": "japancars_crown_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "Applicable to GRS200 4GR-FSE; not to be generalized to all S200 engine families."
+    }
+  ],
   "regional_maintenance_crosswalk": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/regional-maintenance-crosswalk.json"
 }

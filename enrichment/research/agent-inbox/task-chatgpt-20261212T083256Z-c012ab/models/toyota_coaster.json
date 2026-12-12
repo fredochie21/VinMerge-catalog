@@ -139,10 +139,43 @@
       ]
     },
     "oem_parts_context": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "part_number": "23300-V4010",
+          "part_name": "Fuel filter assembly",
+          "engine": "1GD-FTV",
+          "model_codes": [
+            "GDB60",
+            "GDB70",
+            "GDB80"
+          ],
+          "market": "Japan",
+          "production": "2022-01 to 2025-03",
+          "quantity": 1,
+          "source_id": "toyotaepc_coaster_fuel_filter",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "ToyotaEPC lists exact 1GD-FTV GDB60/70/80. End date 2025-03; do not infer continued use after this date."
+        },
+        {
+          "part_number": "23390-51080",
+          "part_name": "Fuel filter element assembly",
+          "engine": "1GD-FTV",
+          "model_codes": [
+            "GDB60",
+            "GDB70"
+          ],
+          "market": "Japan",
+          "production": "2025 Coaster catalog",
+          "quantity": 1,
+          "source_id": "partsouq_coaster_fuel_filter",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "2025 diagram lists an element-level component, not confirmed as a supersession for 23300-V4010; assembly hierarchy and VIN scope need dealer confirmation."
+        }
+      ],
       "unresolved": [
-        "No exact model-linked OE part candidate in reviewed batches."
+        "No exact model-linked OE part candidate in reviewed batches.",
+        "Coaster 2025 fuel-filter diagram lists element 23390-51080; relationship to earlier complete assembly 23300-V4010 is not a confirmed supersession. Check VIN-specific EPC."
       ]
     },
     "vin_history_context": {
@@ -669,7 +702,9 @@
     "toyota_tanzania_value_plus",
     "toyota_rwanda_faq",
     "toyota_rwanda_vehicle_checklist",
-    "toyota_rwanda_service_brochure"
+    "toyota_rwanda_service_brochure",
+    "toyotaepc_coaster_fuel_filter",
+    "partsouq_coaster_fuel_filter"
   ],
   "source_registry": {
     "toyota75": {
@@ -776,6 +811,16 @@
       "url": "https://www.toyotarwanda.com/media/gamme/modeles/files/153716eae38d773f1bc09a210c74e504.pdf#page=8",
       "title": "Toyota Rwanda — Quality Service Brochure",
       "scope": "Annual health check; intermediate check yearly/10,000 km normal or 5,000 km severe."
+    },
+    "toyotaepc_coaster_fuel_filter": {
+      "url": "https://toyotaepc.com/toyota/coaster/JP/fuel-filter",
+      "title": "ToyotaEPC — Coaster Japan Fuel Filter diagram",
+      "scope": "Japan Coaster 2017-present; 1GD-FTV GDB60/GDB70/GDB80."
+    },
+    "partsouq_coaster_fuel_filter": {
+      "url": "https://partsouq.com/catalogs/toyota/diagram/vin/jtgacab80s6002368/ci1sx/engine-fuel-tool-s6pcgx/fuel-filter-d6pjwh/plain/",
+      "title": "PartSouq — Toyota Coaster 2025 fuel filter diagram",
+      "scope": "2025 Coaster GDB60/GDB70; lists element 23390-51080 and other fuel-filter components; not a confirmed replacement of 23300-V4010."
     }
   },
   "unresolved_exceptions": [
@@ -878,7 +923,39 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": [],
+  "fitment_candidates": [
+    {
+      "part_number": "23300-V4010",
+      "part_name": "Fuel filter assembly",
+      "engine": "1GD-FTV",
+      "model_codes": [
+        "GDB60",
+        "GDB70",
+        "GDB80"
+      ],
+      "market": "Japan",
+      "production": "2022-01 to 2025-03",
+      "quantity": 1,
+      "source_id": "toyotaepc_coaster_fuel_filter",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "ToyotaEPC lists exact 1GD-FTV GDB60/70/80. End date 2025-03; do not infer continued use after this date."
+    },
+    {
+      "part_number": "23390-51080",
+      "part_name": "Fuel filter element assembly",
+      "engine": "1GD-FTV",
+      "model_codes": [
+        "GDB60",
+        "GDB70"
+      ],
+      "market": "Japan",
+      "production": "2025 Coaster catalog",
+      "quantity": 1,
+      "source_id": "partsouq_coaster_fuel_filter",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "2025 diagram lists an element-level component, not confirmed as a supersession for 23300-V4010; assembly hierarchy and VIN scope need dealer confirmation."
+    }
+  ],
   "oem_technical_evidence": {
     "source_ids": [
       "toyota_coaster_om_2024"

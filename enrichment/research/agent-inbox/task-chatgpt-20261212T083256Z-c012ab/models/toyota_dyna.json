@@ -280,10 +280,56 @@
       ]
     },
     "oem_parts_context": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "part_number": "19850-11040",
+          "part_name": "Glow plug assembly",
+          "engine": "1GD-FTV",
+          "model_codes": [
+            "GDY231",
+            "GDY281"
+          ],
+          "market": "Japan",
+          "production": "2021-08 to 2026-01",
+          "quantity": 4,
+          "source_id": "toyotaepc_dyna_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "ToyotaEPC lists 1GD-FTV GDY231/GDY281. Check any 2026-02 onward part change."
+        },
+        {
+          "part_number": "90919-02260",
+          "part_name": "Ignition coil assembly",
+          "engine": "1TR-FE",
+          "model_codes": [
+            "TRY230"
+          ],
+          "market": "Japan",
+          "production": "2021-08 onward current catalog",
+          "quantity": 4,
+          "source_id": "partsouq_dyna_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "PartSouq 2021-08 onward TRY230-PGMCK lists this number; NGK Japan independently cross-references 90919-02260 for TRY220/TRY230 1TR-FE."
+        },
+        {
+          "part_number": "90919-02248",
+          "part_name": "Ignition coil assembly (supplier cross-reference conflict)",
+          "engine": "1TR-FE",
+          "model_codes": [
+            "TRY220",
+            "TRY230"
+          ],
+          "market": "Japan",
+          "production": "Astemo catalog 2003-08 onward",
+          "quantity": 4,
+          "source_id": "astemo_dyna_ignition",
+          "status": "QUARANTINED_SOURCE_CONFLICT",
+          "note": "Astemo 2026 catalogue references 90919-02248 while NGK/PartSouq cite 90919-02260. Do not resolve without Toyota EPC VIN-specific supersession chain."
+        }
+      ],
       "unresolved": [
-        "The 2022 manual provides oil filter wrench part references 09228-64010 (1GD-FTV) and 09228-06502 (1TR-FE), but these are tool part numbers, not replacement filter OE part numbers; no fitment claim created."
+        "The 2022 manual provides oil filter wrench part references 09228-64010 (1GD-FTV) and 09228-06502 (1TR-FE), but these are tool part numbers, not replacement filter OE part numbers; no fitment claim created.",
+        "1TR-FE coil cross-reference differs between Astemo (90919-02248) and NGK/PartSouq (90919-02260); retain both with conflict disposition."
       ]
     },
     "vin_history_context": {
@@ -1166,7 +1212,11 @@
     "toyota_tanzania_value_plus",
     "toyota_rwanda_faq",
     "toyota_rwanda_vehicle_checklist",
-    "toyota_rwanda_service_brochure"
+    "toyota_rwanda_service_brochure",
+    "toyotaepc_dyna_ignition",
+    "partsouq_dyna_ignition",
+    "ngk_dyna_ignition",
+    "astemo_dyna_ignition"
   ],
   "source_registry": {
     "dyna": {
@@ -1263,6 +1313,26 @@
       "url": "https://www.toyotarwanda.com/media/gamme/modeles/files/153716eae38d773f1bc09a210c74e504.pdf#page=8",
       "title": "Toyota Rwanda — Quality Service Brochure",
       "scope": "Annual health check; intermediate check yearly/10,000 km normal or 5,000 km severe."
+    },
+    "toyotaepc_dyna_ignition": {
+      "url": "https://toyotaepc.com/toyota/dyna/JP/ignition-coil-spark-plug-glow-plug?model_dir=731180",
+      "title": "ToyotaEPC — Dyna Japan Ignition Coil and Glow Plug diagram",
+      "scope": "Dyna Japan; 1GD-FTV GDY231/GDY281 from 2021-08; 1TR-FE TRY230 from 2021-08."
+    },
+    "partsouq_dyna_ignition": {
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Toyota&cid=2&q=&ssd=%24%2AKwENOSgSe0pxUHthangXMVVBYWZ4QVB5QEQcVgUcYxoTHFoZXFoJQUtQXH9FG1gPDFYFDBUaWVddGVxKQAoODRoTHFBVRFJWCwsPAAcLG0YYHh1bfkIaXF0bAUZKQwYPDQ4PHBUbRAEAHQQZGm9_a3orSlgfHFRbHQQZGTM6Pg0OCXQSeXdhMCM1HRIZGkldGwFGSkILCG4aEx4bXQ8MVgUeC0UAAAAANdh1kg%3D%3D%24&uid=384964&vid=0",
+      "title": "PartSouq — Dyna TRY230 1TR-FE genuine parts diagram",
+      "scope": "TRY230-PGMCK 2021-08 onward, Japan catalog; 90919-02260 coil."
+    },
+    "ngk_dyna_ignition": {
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/search/vehicle_type/result?car=%E3%83%80%E3%82%A4%E3%83%8A&cc=&maker=%E3%83%88%E3%83%A8%E3%82%BF&product=2&type=1",
+      "title": "NGK Japan — Dyna ignition coil application",
+      "scope": "TRY220/TRY230 1TR-FE, 2003-07 onward, NGK U5166 stock 48542, Toyota OE reference 90919-02260, quantity 4."
+    },
+    "astemo_dyna_ignition": {
+      "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/Catalog_IGCOIL_application_2026.pdf#page=34",
+      "title": "Astemo 2026 Ignition Coil Application Catalogue",
+      "scope": "TRY220/TRY230 1TR-FE, 2003-08 onward, cross-reference 90919-02248; differs from PartSouq/NGK 90919-02260 and is quarantined as a supplier-catalogue conflict."
     }
   },
   "unresolved_exceptions": [
@@ -1367,7 +1437,52 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": [],
+  "fitment_candidates": [
+    {
+      "part_number": "19850-11040",
+      "part_name": "Glow plug assembly",
+      "engine": "1GD-FTV",
+      "model_codes": [
+        "GDY231",
+        "GDY281"
+      ],
+      "market": "Japan",
+      "production": "2021-08 to 2026-01",
+      "quantity": 4,
+      "source_id": "toyotaepc_dyna_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "ToyotaEPC lists 1GD-FTV GDY231/GDY281. Check any 2026-02 onward part change."
+    },
+    {
+      "part_number": "90919-02260",
+      "part_name": "Ignition coil assembly",
+      "engine": "1TR-FE",
+      "model_codes": [
+        "TRY230"
+      ],
+      "market": "Japan",
+      "production": "2021-08 onward current catalog",
+      "quantity": 4,
+      "source_id": "partsouq_dyna_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "PartSouq 2021-08 onward TRY230-PGMCK lists this number; NGK Japan independently cross-references 90919-02260 for TRY220/TRY230 1TR-FE."
+    },
+    {
+      "part_number": "90919-02248",
+      "part_name": "Ignition coil assembly (supplier cross-reference conflict)",
+      "engine": "1TR-FE",
+      "model_codes": [
+        "TRY220",
+        "TRY230"
+      ],
+      "market": "Japan",
+      "production": "Astemo catalog 2003-08 onward",
+      "quantity": 4,
+      "source_id": "astemo_dyna_ignition",
+      "status": "QUARANTINED_SOURCE_CONFLICT",
+      "note": "Astemo 2026 catalogue references 90919-02248 while NGK/PartSouq cite 90919-02260. Do not resolve without Toyota EPC VIN-specific supersession chain."
+    }
+  ],
   "oem_technical_evidence": {
     "source_ids": [
       "toyota_dyna_om_2024",
