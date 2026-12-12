@@ -24,6 +24,10 @@ except ImportError:
     _HAS_JSONSCHEMA = False
 
 ROOT = Path(__file__).parent.parent.parent
+TASK_QUEUE_MODULE = ROOT / "orchestration" / "task_queue"
+if str(TASK_QUEUE_MODULE.resolve()) not in sys.path:
+    sys.path.insert(0, str(TASK_QUEUE_MODULE.resolve()))
+from assignment_guard import assignment_errors
 QUEUE_SCHEMA = ROOT / "orchestration" / "task_queue" / "queue_schema.json"
 LEDGER_SCHEMA = ROOT / "orchestration" / "ledger" / "gap_ledger_schema.json"
 LEDGER_FILE = ROOT / "orchestration" / "ledger" / "gap_ledger.json"
@@ -79,17 +83,29 @@ def validate_task_files() -> list[str]:
     if not QUEUE_SCHEMA.exists():
         return [f"queue_schema.json not found at {QUEUE_SCHEMA}"]
     schema = _load(QUEUE_SCHEMA)
-    for p in QUEUE_DIR.glob("task-*.json"):
+    tasks = []
+    for p in sorted(QUEUE_DIR.glob("task-*.json")):
         try:
             task = _load(p)
         except Exception as exc:
             errors.append(f"{p.name}: JSON parse error: {exc}")
             continue
+        if not isinstance(task, dict):
+            errors.append(f"{p.name}: task must be an object")
+            continue
+        tasks.append(task)
+        if task.get("task_id") != p.stem:
+            errors.append(f"{p.name}: task_id does not match filename")
         errs = _validate_schema(task, schema, p.name)
         errors.extend(errs)
         # Safety rule: completed tasks must have evidence_branch set
         if task.get("status") == "completed" and not task.get("evidence_branch"):
             errors.append(f"{p.name}: completed task has no evidence_branch")
+    try:
+        ledger = _load(LEDGER_FILE) if LEDGER_FILE.exists() else None
+        errors.extend(assignment_errors(tasks, ledger))
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        errors.append(f"Could not validate assignment scopes: {exc}")
     return errors
 
 
@@ -106,6 +122,10 @@ def validate_ledger() -> list[str]:
 
     errs = _validate_schema(ledger, schema, "gap_ledger.json")
     errors.extend(errs)
+
+    ids = [r.get("canonical_model_id") for r in ledger.get("records", [])]
+    if len(ids) != len(set(ids)):
+        errors.append("Duplicate canonical model IDs in gap ledger")
 
     # Rule: no slice may be 'verified' without at least one evidence_ref
     for rec in ledger.get("records", []):

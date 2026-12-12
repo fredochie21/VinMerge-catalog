@@ -56,7 +56,7 @@ def _save(path: Path, data):
 
 def _hash_refs(refs: list[str]) -> str:
     """Stable hash of a sorted, normalised list of evidence refs."""
-    normalised = sorted(r.strip().lower() for r in refs if r.strip())
+    normalised = sorted(set(r.strip() for r in refs if r.strip()))
     return hashlib.sha256(json.dumps(normalised).encode()).hexdigest()[:16]
 
 
@@ -84,6 +84,10 @@ def apply_submission(ledger: dict, submission: dict) -> tuple[dict, list[str], l
         new_refs = item.get("evidence_refs", [])
         notes = item.get("notes")
 
+        if not isinstance(new_refs, list) or not new_refs or not all(isinstance(r, str) and r.strip() for r in new_refs):
+            conflicts.append(f"{mid}/{slice_name}: nonempty evidence references required")
+            continue
+
         if not mid or not slice_name:
             conflicts.append(f"Submission record missing canonical_model_id or slice: {item}")
             continue
@@ -102,14 +106,25 @@ def apply_submission(ledger: dict, submission: dict) -> tuple[dict, list[str], l
         existing_refs = existing.get("evidence_refs") or []
         new_hash = _hash_refs(new_refs)
 
+        # A prior conflict is released only by independent adjudication, never
+        # by replaying matching refs or writing a different status.
+        if existing.get("conflict_flag"):
+            conflicts.append(f"{mid}/{slice_name}: existing unresolved conflict; review required")
+            continue
+
         if existing_refs and existing.get("status") in (
             "evidence_pending_review", "verified"
         ):
             existing_hash = _hash_refs(existing_refs)
+            if new_hash == existing_hash:
+                # Idempotent evidence replay: preserve owner, status and notes.
+                applied.append(f"{mid}/{slice_name}")
+                continue
             if new_hash != existing_hash:
                 # Conflict: different evidence from a different agent
                 existing["conflict_flag"] = True
-                existing["notes"] = (
+                prior_notes = existing.get("notes") or ""
+                existing["notes"] = prior_notes + ("\n" if prior_notes else "") + (
                     f"CONFLICT: existing evidence from {existing.get('agent_id')!r} "
                     f"(hash={existing_hash}) differs from new submission by {agent_id!r} "
                     f"(hash={new_hash}). Human review required before verification."
@@ -119,6 +134,10 @@ def apply_submission(ledger: dict, submission: dict) -> tuple[dict, list[str], l
                     f"{existing.get('agent_id')!r} and {agent_id!r}"
                 )
                 continue  # Do NOT overwrite — human must resolve
+
+        if existing.get("status") == "verified":
+            conflicts.append(f"{mid}/{slice_name}: verified slice is protected; independent review required")
+            continue
 
         # No conflict: apply submission
         existing["status"] = "evidence_pending_review"

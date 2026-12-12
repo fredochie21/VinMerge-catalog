@@ -1,5 +1,8 @@
 # VinMerge Multi-Agent Coordination Ledger
 
+> **Current operating rules (12 Dec 2026):** [Read the coordination addendum](COORDINATION_ADDENDUM_2026-12-12.md). It supersedes dated availability and ownership statements below; the original historical ledger is retained.
+
+
 **Last updated:** 2026-12-10  
 **Updated by:** Kiro Crew  
 **Source of truth:** This file + `orchestration/task_queue/` JSON files  

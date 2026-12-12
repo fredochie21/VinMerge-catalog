@@ -153,10 +153,10 @@ def test_hash_refs_order_independent():
     assert a == b
 
 
-def test_hash_refs_case_normalised():
-    a = _hash_refs(["https://Example.COM/Page"])
+def test_hash_refs_preserves_case_sensitive_path():
+    a = _hash_refs(["https://example.com/Page"])
     b = _hash_refs(["https://example.com/page"])
-    assert a == b
+    assert a != b
 
 
 def test_missing_fields_in_submission():
