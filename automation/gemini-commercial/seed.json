@@ -1,0 +1,1241 @@
+{
+  "status": "unreviewed_research_only",
+  "production_eligible": false,
+  "source": "User-supplied Gemini checkpoint JSON, preserved unchanged; not independently verified",
+  "checkpoints": [
+    {
+      "checkpoint_id": "GEMINI-EA-CV-002-2026-12-12",
+      "worker_id": "GEMINI-EA-CV-001",
+      "scope": "Priority Commercial Vehicles (Ashok Leyland 6 models, Force Urbania, UD Trucks Croner)",
+      "toyota_assignment_touched": false,
+      "github_modified": false,
+      "production_eligible_global": false,
+      "records": [
+        {
+          "record_id": "VM-CV2-001",
+          "model_id": "ASHOK_LEYLAND_BOSS",
+          "market": "India",
+          "generation": "ICV Boss 1115 (i-Gen6 / BS-VI)",
+          "configuration": "4-cyl H-series 3.8L, S636 6-speed OD",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series 4-cylinder 3.8L",
+          "transmission_code": "S636",
+          "transmission_technology": "6-speed Overdrive Manual",
+          "attribute_path": "powertrain.oem_engine_and_gearbox_spec",
+          "value": {
+            "displacement_l": 3.8,
+            "power_kw": 110,
+            "clutch_dia_mm": 330,
+            "gearbox_code": "S636",
+            "gvw_kg": 11440
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_SPEC",
+          "source_url": "https://www.ashokleyland.com/in/trucks/icv/boss-1115/specification",
+          "document_page_or_section": "ICV BOSS Specification — Engine / Clutch / Transmission / Weights",
+          "supporting_evidence": "Engine H-series 4 cylinder ... Power 110 kW. Cubic Capacity 3.8L. Clutch 330 mm clutch dia. Gear box S636 Gearbox. Gear box Type 6 speed Over Drive. GVW 11,440 kg.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-002",
+          "model_id": "ASHOK_LEYLAND_BOSS",
+          "market": "Export / International",
+          "generation": "Boss Export (H-series Euro IV/V)",
+          "configuration": "H-series Engine with ZF 5S / 6S Gearbox",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series (Euro IV/V)",
+          "transmission_code": "ZF 5S / 6S",
+          "transmission_technology": "Manual synchromesh gearbox",
+          "attribute_path": "maintenance.fluid_grades_and_intervals_candidate",
+          "value": {
+            "engine_oil_grades": "SAE 5W-40 / 10W-40 / 15W-40 (API CJ-4, CI-4 PLUS, ACEA E7-04)",
+            "engine_oil_interval_km": 20000,
+            "gearbox_oil_grades": "SAE 80W-90 / 75W-90 API GL-4 (ZF TE-ML 02B, 16A, 17A, 19A, MB 235.5)",
+            "gearbox_oil_interval_km": 40000,
+            "rear_axle_oil_interval_km": 40000
+          },
+          "unit": "km",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY",
+          "source_url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "document_page_or_section": "Lubrication Chart - Boss Export (Pub. WC: GOODS LUB:0818:112)",
+          "supporting_evidence": "ENGINE ... Every 20,000 km ... H-SERIES ENGINE ZF GEAR BOX (5S / 6S) ... GEAR BOX ... Every 40,000 km ... REAR AXLE ... Every 40,000 km",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-003",
+          "model_id": "ASHOK_LEYLAND_CAPTAIN",
+          "market": "India",
+          "generation": "Captain BS-IV (3718 / 3723 / 3532 Tipper)",
+          "configuration": "H-series CRS iEGR (3718) & N-series CRS iEGR (3723 / 3532)",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series CRS iEGR / N-series CRS iEGR",
+          "transmission_code": null,
+          "transmission_technology": "8-speed Manual (3718/3723) / 9-speed Manual 8F+1CR+1R (3532)",
+          "attribute_path": "powertrain_and_tyres.variant_matrix",
+          "value": {
+            "captain_3718": {
+              "engine": "H-series CRS iEGR",
+              "power_bhp": 180,
+              "torque_nm": 660,
+              "gearbox": "8-Speed Manual",
+              "tyre_size": "10 x 20-16PR"
+            },
+            "captain_3723": {
+              "engine": "N-series CRS iEGR",
+              "power_bhp": 230,
+              "torque_nm": 800,
+              "gearbox": "8-Speed Manual",
+              "tyre_size": "10 x 20-16PR"
+            },
+            "captain_3532_tipper": {
+              "engine": "6-cyl N-series CRS iEGR",
+              "power_hp": 320,
+              "torque_nm": 1250,
+              "gearbox": "9-speed manual (8F+1CR+1R)",
+              "gvw_kg": 33640,
+              "tyre_size": "11x20 - 18 PR Mining"
+            }
+          },
+          "unit": "mixed",
+          "verification_tier": "RESEARCH_CANDIDATE_BROCHURE_EXCERPT",
+          "source_url": "https://www.scribd.com/document/683961784/Captain-3718",
+          "document_page_or_section": "Captain 3718 / 3723 / 3532 Technical Specifications",
+          "supporting_evidence": "Captain 3718 BSIV: H series CRS engine with iEGR, 180 Bhp @ 2400 rpm, 660 Nm @ 1200-1900 rpm, Gearbox 8-Speed, Front/Rear Tyre 10 x 20-16PR. Captain 3723 BSIV: N series CRS engine with iEGR, 230 Bhp, 800 Nm.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-004",
+          "model_id": "ASHOK_LEYLAND_LYNX",
+          "market": "Kenya / East Africa (RHD Export)",
+          "generation": "Lynx Smart E3 RHD",
+          "configuration": "H-series 4-cyl 3.8L Diesel, 5-speed ZF",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series 4 cylinder 3.8L",
+          "transmission_code": "ZF 5-Speed (6.5 FGR)",
+          "transmission_technology": "5-speed Manual",
+          "attribute_path": "powertrain.oem_kenya_rhd_spec",
+          "value": {
+            "displacement_l": 3.8,
+            "power_hp": 120,
+            "torque_nm": 415,
+            "gearbox": "ZF Gearbox with 6.5 FGR (5 Speed)",
+            "fuel_tank_l": 115
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_SPEC",
+          "source_url": "https://www.ashokleyland.com/ke/buses/brands/lynx-smart-e3-rhd/specification",
+          "document_page_or_section": "Lynx Smart E3 RHD — Specifications",
+          "supporting_evidence": "Engine type H-series 4 cylinder Diesel engine. Power 120 hp. Torque 415 Nm. Cubic Capacity 3.8 L. Type ZF Gearbox with 6.5 FGR. Speed 5 Speed. Capacity 115 L.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-005",
+          "model_id": "ASHOK_LEYLAND_LYNX",
+          "market": "India",
+          "generation": "Lynx Smart BS-IV",
+          "configuration": "BS-IV Bus Maintenance Schedule",
+          "wmi_prefix": "MB1",
+          "engine_code": null,
+          "transmission_code": null,
+          "transmission_technology": "Manual",
+          "attribute_path": "fluids_and_filters.bs4_maintenance_schedule_candidate",
+          "value": {
+            "engine_oil_grade": "15W-40 API CK-4 (1000 hr interval)",
+            "transmission_oil_grade": "80W-90 API GL-5",
+            "transmission_oil_capacity_l": 6.5,
+            "transmission_oil_interval": "120,000 km / 12 months / 3,000 hours",
+            "axle_oil_grade": "80W-90 API GL-5",
+            "axle_oil_capacity_l": 10.0,
+            "axle_oil_interval": "120,000 km / 12 months / 3,000 hours",
+            "coolant_capacity_l": 22.0,
+            "power_steering_fluid_capacity_l": 0.5,
+            "clutch_fluid_spec_and_capacity_l": {
+              "spec": "DOT 4",
+              "capacity_l": 0.5
+            },
+            "oem_filters": {
+              "spin_on_oil_filter": "FPA00300",
+              "fuel_pre_filter": "FHJ01000",
+              "main_fuel_filter": "FHN00400"
+            }
+          },
+          "unit": "L",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY",
+          "source_url": "https://www.scribd.com/document/795040508/Ashok-Leyland-Bus-Bsiv-Recommended-Filters-Lubes-12-8-24-1",
+          "document_page_or_section": "Maintenance Schedule of Ashok Leyland Lynx Smart BS IV with Recommended Oils & Filters",
+          "supporting_evidence": "ENGINE OIL 15W-40 API CK4 1000 REPLACE ... AXLE OIL 80W-90 API GL5 10 Lts 120000KM / 12 MONTH / 3000 ... Transmission Oil 80W-90 API GL5 6.5 Lts ... COOLANT 22 Lts ... POWERSTEERING 0.5 Lts ... CLUTCH OIL DOT4 0.5 Lts",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-006",
+          "model_id": "ASHOK_LEYLAND_MITR",
+          "market": "India",
+          "generation": "MiTR BS-VI (3700 mm WB & 4270 mm WB Staff/School Bus)",
+          "configuration": "ZD30 DDTi CRDi 2953 cc, 5-speed Manual",
+          "wmi_prefix": "MB1",
+          "engine_code": "ZD30 DDTi CRDi",
+          "transmission_code": null,
+          "transmission_technology": "Fully synchronized 5-speed Manual Gearbox",
+          "attribute_path": "powertrain_battery_and_tyres.oem_bs6_spec",
+          "value": {
+            "displacement_cc": 2953,
+            "power_kw": 104.3,
+            "power_hp": 140,
+            "torque_nm": 360,
+            "clutch_dia_mm": 310,
+            "fuel_tank_l": 90,
+            "system_voltage_v": 12,
+            "battery_ah_non_ac": 75,
+            "battery_ah_ac": 110,
+            "alternator_a_non_ac": 90,
+            "alternator_a_ac": 140,
+            "tyre_size_3700_wb": "7.00 x 16, 14 PR",
+            "tyre_size_4270_wb": "7.50 x 16, 16 PR"
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_SPEC",
+          "source_url": "https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/sabooautozone/pdfs/Ashok-Leyland-MiTR-Staff-Bus-Brochure.pdf",
+          "document_page_or_section": "Technical Specifications (FSD LS) — MiTR 3700 mm WB & 4270 mm WB",
+          "supporting_evidence": "ZD30 DDTI CRD Engine BS VI. 2953 cc. 104.3 KW @ 2750 rpm. 360 Nm @ 1350-2750 rpm. Fully synchronized 5 speed Manual Gearbox. 90L. 7.00 x 16, 14 PR (6650kg) / 7.5 x 16, 16 PR (7200kg). Single Pole 12V. Battery in Ah (Non AC/AC) 75/110. Alternator (A) 90/140.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-007",
+          "model_id": "ASHOK_LEYLAND_OYSTER",
+          "market": "Export / UAE / International",
+          "generation": "Oyster E4",
+          "configuration": "H-series 6-cyl 5.7L Diesel, 5-speed ZF",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series 6 cylinder 5.7L",
+          "transmission_code": "ZF 5-Speed (5.96 FGR)",
+          "transmission_technology": "5-speed Manual",
+          "attribute_path": "powertrain.oem_export_e4_spec",
+          "value": {
+            "displacement_l": 5.7,
+            "power_hp": 160,
+            "torque_nm": 550,
+            "gearbox": "ZF Gearbox with 5.96 FGR (5 Speed)"
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_SPEC",
+          "source_url": "https://www.ashokleyland.com/ae/buses/brands/oyster-e4/specification",
+          "document_page_or_section": "Oyster E4 — Specifications",
+          "supporting_evidence": "Engine type H-series 6 cylinder Diesel engine. Power 160 hp. Torque 550 Nm. Cubic Capacity 5.7L. Type ZF Gearbox with 5.96 FGR. Speed 5 Speed.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-008",
+          "model_id": "ASHOK_LEYLAND_OYSTER",
+          "market": "India / Export",
+          "generation": "Oyster Bus (Operator Manual)",
+          "configuration": "Valeo Diaphragm Clutch, Manual Gearbox",
+          "wmi_prefix": "MB1",
+          "engine_code": null,
+          "transmission_code": null,
+          "transmission_technology": "Manual",
+          "attribute_path": "maintenance.warranty_wear_limits_and_manual_index",
+          "value": {
+            "manual_chapters": {
+              "maintenance_procedure": "6.16",
+              "engine": "6.17",
+              "valeo_diaphragm_clutch": "6.43",
+              "gear_box": "6.44"
+            },
+            "wear_limits": {
+              "brake_lining": "16,000 km / 6 months",
+              "fan_belt": "16,000 km / 6 months",
+              "clutch_facing": "32,000 km / 9 months",
+              "bearings_and_uj": "32,000 km / 9 months",
+              "shock_absorber": "10,000 km / 3 months"
+            }
+          },
+          "unit": "km",
+          "verification_tier": "VERIFIED_OEM_MANUAL_EXCERPT",
+          "source_url": "https://www.scribd.com/document/811214912/Oyster-Operator-Manual",
+          "document_page_or_section": "Table of Contents & Section 1.04 Attention Owners",
+          "supporting_evidence": "Maintenance Procedure 6.16. Engine 6.17. Diaphragm Clutch - Valeo 6.43. Gear Box 6.44. ... Clutch Facing 32000 kms / 9 months. Brake Lining 16000 kms / 6 months.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-009",
+          "model_id": "ASHOK_LEYLAND_PARTNER",
+          "market": "India & South Africa Export",
+          "generation": "Partner BS-IV / BS-VI & South Africa Partner 31 TDCR",
+          "configuration": "ZD30 DDTi 2953 cc, 5-speed Manual (4-Tyre & 6-Tyre)",
+          "wmi_prefix": "MB1",
+          "engine_code": "ZD30 DDTi",
+          "transmission_code": null,
+          "transmission_technology": "5-speed Fully Synchronized Manual Overdrive Gearbox (Cable Shift)",
+          "attribute_path": "powertrain_battery_and_tyres.oem_variant_matrix",
+          "value": {
+            "displacement_cc": 2953,
+            "power_bs4_hp": 118,
+            "torque_bs4_nm": 320,
+            "power_bs6_and_sa_kw": 103,
+            "power_bs6_and_sa_hp": 140,
+            "torque_bs6_and_sa_nm": 360,
+            "clutch_dia_mm": "280 mm (BS4) / 310 mm (BS6 & SA 31 TDCR)",
+            "fuel_tank_l": 90,
+            "battery": "1 x 75 Ah",
+            "alternator": "70 A (LS) / 90 A (LX)",
+            "tyre_4_tyre_india": "8.25 x 16-16 PR",
+            "tyre_6_tyre_india": "7.50 x 16-16 PR",
+            "tyre_south_africa_31_tdcr": "215/75 R17.5"
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_BROCHURE",
+          "source_url": "https://etglashokleyland.com/img/partner.pdf",
+          "document_page_or_section": "Partner BS-IV/BS-VI Brochures & South Africa Partner 31 TDCR Technical Specifications",
+          "supporting_evidence": "ZD30 2953cc, 103kW @ 2750 RPM, 360 Nm @ 1350-2600 RPM, 310mm dia. single dry plate, Full synchronized manual gearbox 5 forward/1 reverse, 215/75 R17.5. India brochure: Battery 1 x 75 AH, 8.25 x 16-16 PR (4-Tyre) / 7.50 x 16-16 PR (6-Tyre).",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-010",
+          "model_id": "FORCE_URBANIA",
+          "market": "India / Export",
+          "generation": "Urbania (2023–2026 SWB 3350 / MWB 3615 / LWB 4400)",
+          "configuration": "FM2.6CR ED 2596 cc Diesel, 5F+1R Manual",
+          "wmi_prefix": "MC1",
+          "engine_code": "FM2.6CR ED",
+          "transmission_code": null,
+          "transmission_technology": "Manual Synchromesh 5F+1R (Cable Shift)",
+          "attribute_path": "powertrain_and_tyres.oem_brochure_spec",
+          "value": {
+            "displacement_cc": 2596,
+            "bore_x_stroke_mm": "90.9 x 100",
+            "output_2023_spec": "85 kW (114 hp)",
+            "output_2026_dx_spec": "100 kW (134 hp) @ 2950 rpm",
+            "torque_nm": "350 Nm @ 1400-2200 rpm",
+            "gearbox": "Manual Synchromesh 5F+1R",
+            "tyre_size_and_type": "235/65 R16 C, Radial Tubeless (with TPMS)",
+            "fuel_tank_l": 70,
+            "wheelbases_mm": [
+              3350,
+              3615,
+              4400
+            ]
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_BROCHURE",
+          "source_url": "https://autocatalogarchive.com/wp-content/uploads/2026/08/Force-Urbania-DX-2026-IN.pdf",
+          "document_page_or_section": "Force Urbania Technical Specifications (2023 & 2026 DX Brochures)",
+          "supporting_evidence": "FM2.6CR ED. 4 Cyl. Common Rail, DI TCIC. 90.9 x 100. 2596 cc. 100 kW (134 hp) @ 2950 rpm. 350 Nm @ 1400-2200 rpm. Tyre size & Type: 235/65 R16 C, Radial Tubeless. Tank Capacity: 70 (L). Gear box: Manual Synchromesh 5F+1R.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-011",
+          "model_id": "UD_TRUCKS_CRONER",
+          "market": "Southern, Central & East Africa (SAF) / Global",
+          "generation": "Croner (MKE / LKE / PKE / GKE)",
+          "configuration": "GH5E (5.1L 4-cyl) & GH8E (7.7L 6-cyl) with Manual 6/9-speed or Allison 2500/3000",
+          "wmi_prefix": "JPC / MNP",
+          "engine_code": "GH5E / GH8E",
+          "transmission_code": "6-speed Sync (1000 Nm) / 9-speed Sync (1190 Nm) / Allison 2500 / Allison 3000",
+          "transmission_technology": "Manual Synchromesh / Automatic Torque-Converter",
+          "attribute_path": "powertrain_and_vin.oem_manual_matrix",
+          "value": {
+            "wmi_codes": [
+              "JPC",
+              "MNP"
+            ],
+            "saf_market_engines": [
+              "GH5E (5-litre)",
+              "GH8E (Euro-3 / Euro-5)"
+            ],
+            "transmissions": [
+              "6 SPEED SYNC. MAN. TRANS. (1000 NM)",
+              "9 SPEED SYNC. MAN. TRANS. (1190 NM)",
+              "ALLISON 2500 SERIES",
+              "6 SPEED ALLISON 3000 SERIES"
+            ]
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_MANUAL_EXCERPT",
+          "source_url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf",
+          "document_page_or_section": "Croner Owners Manual (Dec 21) — Regional Engine & Transmission Matrix (SAF / SEA)",
+          "supporting_evidence": "ALLISON 2500 SERIES. GH8E (Euro-3). SYNC. MAN. TRANS. 1000 NM, 6 SPEED ... 1190 NM, 9 SPEED. 6 SPEED ALLISON 3000 SERIES. GH8E (Euro-5) ... SAF. Southern, Central and East Africa. GH5E. 5 litre Engine. SEA.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-012",
+          "model_id": "UD_TRUCKS_CRONER",
+          "market": "Global / Export",
+          "generation": "Croner LKE210 (GH5E) & PKE280 / GKE240 (GH8E)",
+          "configuration": "Engine Oil Fill Capacity Candidate (With Filter)",
+          "wmi_prefix": "JPC / MNP",
+          "engine_code": "GH5E / GH8E",
+          "transmission_code": null,
+          "transmission_technology": null,
+          "attribute_path": "engine_oil.capacity_with_filter_l_candidate",
+          "value": {
+            "LKE210_GH5E_l": 13.0,
+            "PKE280_GH8E_l": 24.0,
+            "GKE240_GH8E_l": 24.0
+          },
+          "unit": "L",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY",
+          "source_url": "https://engineoiljournal.com/ud-trucks-engine-oil-capacity-chart/",
+          "document_page_or_section": "UD Trucks Engine Oil Capacity Chart",
+          "supporting_evidence": "UD Croner LKE210 | GH5E | 13 / 13.7 | Yes ... UD Croner PKE280 | GH8E | 24 / 25.4 | Yes ... UD Croner GKE240 | GH8E | 24 / 25.4 | Yes",
+          "production_eligible": false
+        }
+      ],
+      "media_licensing_audit": {
+        "status": "NO_MODEL_EXACT_FREE_LICENSED_PHOTOS_VERIFIED_IN_BATCH",
+        "findings": [
+          {
+            "model_id": "UD_TRUCKS_CRONER",
+            "source_url": "https://commons.wikimedia.org/wiki/Category:UD_Croner",
+            "status": "CATEGORY_EMPTY_0_FILES"
+          },
+          {
+            "model_id": "ASHOK_LEYLAND_PARTNER",
+            "source_url": "https://commons.wikimedia.org/wiki/Category:Nissan_Atlas",
+            "status": "SIBLING_CATEGORY_ONLY_NOT_EXACT_ASHOK_LEYLAND_BADGED_PHOTO"
+          },
+          {
+            "model_ids": [
+              "ASHOK_LEYLAND_BOSS",
+              "ASHOK_LEYLAND_CAPTAIN",
+              "ASHOK_LEYLAND_LYNX",
+              "ASHOK_LEYLAND_MITR",
+              "ASHOK_LEYLAND_OYSTER",
+              "FORCE_URBANIA"
+            ],
+            "source_url": "https://commons.wikimedia.org/",
+            "status": "UNVERIFIED_NO_EXACT_CC_BY_OR_CC0_FILE_LOCATED"
+          }
+        ]
+      }
+    },
+    {
+      "checkpoint_id": "GEMINI-EA-CV-003-2026-12-12",
+      "continues_from_checkpoint_id": "GEMINI-EA-CV-002-2026-12-12",
+      "worker_id": "GEMINI-EA-CV-001",
+      "toyota_assignment_touched": false,
+      "github_modified": false,
+      "production_eligible_global": false,
+      "new_or_corrected_records": [
+        {
+          "record_id": "VM-CV2-013",
+          "model_id": "ASHOK_LEYLAND_BOSS",
+          "market": "India",
+          "generation": "Boss 1215 HB (i-Gen6 / BS-VI)",
+          "configuration": "4-cyl H-series BS-VI (150 H), 6-speed OD Manual, 11,990 kg GVW",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series BS-VI 4-cyl (150 H)",
+          "transmission_code": null,
+          "transmission_technology": "6-speed Synchromesh Overdrive Manual (6.93:1 1st, cable shift)",
+          "attribute_path": "electrical_driveline_and_tyres.bs6_1215hb_spec",
+          "value": {
+            "power_hp_at_2400_rpm": 148,
+            "torque_nm": 450,
+            "clutch_dia_mm": 330,
+            "rear_axle": "Fully floating single-speed hypoid (5.71:1)",
+            "battery_spec": "12V, 120 Ah",
+            "alternator_a": 90,
+            "tyre_sizes": [
+              "8.25 x 20 (bias)",
+              "8.25 R20 (radial)"
+            ],
+            "fuel_tank_l": 208,
+            "def_tank_l": 24
+          },
+          "unit": "mixed",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY_SPEC_SHEET",
+          "source_url": "https://www.equipmentsfinder.com/models/ashok-leyland-boss",
+          "document_page_or_section": "Ashok Leyland Boss Specifications — Boss 1215 HB (archived Dec 2023)",
+          "supporting_evidence": "Engine model: H series BS-VI, 4-cylinder, common rail, i-Gen6 technology (150 H). Max power: 148 hp @ 2,400 rpm. Torque: 450 Nm. Gearbox: 6-speed synchromesh overdrive gearbox, first gear ratio 6.93:1. Electrical system: 12 V, 120 Ah battery, 90 A alternator. Rear axle: 5.71:1. Tyres: 8.25 x 20 or 8.25 R20. Fuel tank: 208 L, DEF tank: 24 L.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-014",
+          "model_id": "ASHOK_LEYLAND_BOSS",
+          "market": "Export / International",
+          "generation": "Boss Export (H-series Euro IV/V)",
+          "configuration": "Ambient-temperature lubricant grades & non-engine service intervals",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series (Euro IV/V)",
+          "transmission_code": "ZF 5S / 6S",
+          "transmission_technology": "Manual synchromesh gearbox",
+          "attribute_path": "lubricants_and_intervals.export_full_aggregate_table_candidate",
+          "value": {
+            "engine_oil_interval_km": 20000,
+            "gearbox_oil_interval_km": 40000,
+            "rear_axle_oil_interval_km": 40000,
+            "rear_axle_grades": {
+              "summer_above_minus_12c": "SAE 85W-90 API GL-5/MT-1",
+              "moderate_above_minus_35c": "SAE 75W-90 synthetic API GL-5/MT-1",
+              "extreme_winter_above_minus_35c": "SAE 75W-90 synthetic API GL-5/MT-1"
+            },
+            "power_steering_fluid": "DEXRON II D (every 50,000 km or 1 year)",
+            "brake_fluid": "DOT-4 FMVSS 116",
+            "cab_tilt_oil": "ISO VG 15 hydraulic (every 100,000 km or 2 years)",
+            "coolant": "JIS K 2234 Class 2 (50:50 up to -30C / 60:40 up to -40C; every 120,000 km or 1 year)",
+            "hub_greasing": "Lithium complex NLGI 2/3 ASTM D 4950-GC-LB (rear 40,000 km; front 80,000 km)",
+            "chassis_greasing_km": 10000
+          },
+          "unit": "km",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY",
+          "source_url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "document_page_or_section": "Lubrication Chart - Boss Export (Pub. WC: GOODS LUB:0818:112)",
+          "supporting_evidence": "GEAR BOX Every 40,000 km (SAE 80W-90 / 75W-90 API GL-4). POWER STEERING Every 50,000 km or 1 year (DEXRON II D). REAR AXLE Every 40,000 km (SAE 85W-90 / 75W-90 API GL-5/MT-1). RADIATOR COOLANT Every 1,20,000 km or 1 year. CAB TILT OIL Every 1,00,000 km or 2 years. CHASSIS GREASING Every 10,000 km.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-015",
+          "model_id": "ASHOK_LEYLAND_CAPTAIN",
+          "market": "India",
+          "generation": "Captain 3118 BS-IV",
+          "configuration": "6-cyl H-series 5.7L CRS TCIC iEGR (5660 cc), 8S1110 8-speed Manual, 8x2, 31,000 kg GVW",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series 5.7L CRS TCIC iEGR (5660 cc)",
+          "transmission_code": "8S1110",
+          "transmission_technology": "8-speed Manual with 380 mm clutch & booster",
+          "attribute_path": "powertrain_electrical_and_warranty.captain_3118_bs4_spec",
+          "value": {
+            "displacement_cc": 5660,
+            "power_hp_at_2400_rpm": 180,
+            "torque_nm_at_1200_1900_rpm": 660,
+            "gearbox_code": "8S1110",
+            "gvw_kg": 31000,
+            "fuel_tank_l": 400,
+            "battery_spec": "24V, 150 Ah (For AC)",
+            "standard_warranty": "4 years / 400,000 km"
+          },
+          "unit": "mixed",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY_SPEC_SHEET",
+          "source_url": "https://www.trucksbuses.com/trucks/cargo-truck/ashok-leyland-captain-3118-bsiv/specifications",
+          "document_page_or_section": "Ashok Leyland Captain 3118 BS-IV Specifications",
+          "supporting_evidence": "Engine: 6 cylinder H Series 5.7L CRS TCIC iEGR, 5660 cc, 180 HP @ 2400 rpm, 660 Nm @ 1200-1900 rpm. Gearbox: 8S1110 8-speed manual. Battery: 24V, 150 Ah (For AC). Fuel tank: 400 L. Standard warranty: 4 Years / 4 Lakh Km.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-016",
+          "model_id": "ASHOK_LEYLAND_LYNX",
+          "market": "India",
+          "generation": "Lynx Smart & Lynx Strong",
+          "configuration": "H-series 4-cyl 3.84L Turbo Charged Aftercooled DI Diesel",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series 4-cyl 3.84L TCIC DI",
+          "transmission_code": null,
+          "transmission_technology": "5-speed Overdrive (Strong) / 5-speed Direct or 6-speed OD (Smart)",
+          "attribute_path": "electrical_and_driveline.oem_smart_and_strong_spec",
+          "value": {
+            "displacement_l": 3.84,
+            "power_kw": 110,
+            "torque_nm": 450,
+            "system_voltage": "12V (Non-AC) / 24V (AC)",
+            "battery_capacity_ah": "130 Ah (Non-AC) / 150 Ah (AC)",
+            "alternator_capacity_a": "90 A (Non-AC) / 150 A (AC)",
+            "fuel_tank_l": "185 L (Strong) / 115 L or 185 L (Smart)",
+            "def_tank_l": 24
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_SPEC",
+          "source_url": "https://www.ashokleyland.com/in/buses/brands/lynx-strong/specification",
+          "document_page_or_section": "Lynx Strong & Lynx Smart Specifications — Engine / Electrical / Fuel & DEF",
+          "supporting_evidence": "H series 4 cylinder Turbo Charged and After cooled, DI engine. Power 110 kW. Torque 450 Nm. Cubic Capacity 3.84 L. System Voltage 12 V (Non A.C.) | 24 V (A.C.). Battery Capacity 130 Ah (Non A.C.) | 150 Ah (A.C.). Alternator Capacity 90 A (Non A.C.) | 150 A (A.C.).",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-017",
+          "model_id": "ASHOK_LEYLAND_MITR",
+          "market": "India",
+          "generation": "MiTR BS-VI (3700 mm WB & 4270 mm WB School Bus)",
+          "configuration": "ZD30 DDTi 2953 cc, 5-speed Manual, Parabolic Suspension",
+          "wmi_prefix": "MB1",
+          "engine_code": "ZD30 DDTi",
+          "transmission_code": null,
+          "transmission_technology": "Fully synchronized 5-speed Manual Gearbox",
+          "attribute_path": "chassis_and_tyres.bs6_school_bus_spec",
+          "value": {
+            "displacement_cc": 2953,
+            "power_hp_at_2750_rpm": 140,
+            "torque_nm_at_1350_2600_rpm": 360,
+            "clutch_dia_mm": 310,
+            "fuel_tank_l": 90,
+            "tyre_count": "2 front, 4 rear, 1 spare",
+            "suspension": "Parabolic leaf springs front & rear with double-acting shock absorbers",
+            "brakes": "Dual circuit hydraulic with vacuum assist; transmission-mounted mechanical parking brake"
+          },
+          "unit": "mixed",
+          "verification_tier": "RESEARCH_CANDIDATE_BROCHURE_EXCERPT",
+          "source_url": "https://www.scribd.com/document/995146331/MiTRSchoolBus-PDF-1",
+          "document_page_or_section": "Technical Specifications — BS6 MiTR School Bus (3700 WB & 4270 WB)",
+          "supporting_evidence": "ZD30 DDTi Common Rail Diesel Engine, 2953 cc, 140 HP @ 2750 rpm, 360 Nm @ 1350-2600 rpm, 310 mm clutch, 5 speed Manual Gearbox, Fuel Tank 90 L, Front 2 / Rear 4 / Spare 1 tyres.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-018",
+          "model_id": "ASHOK_LEYLAND_OYSTER",
+          "market": "India / Export",
+          "generation": "Oyster Bus (Operator Manual)",
+          "configuration": "Maintenance & warranty wear-limit baseline",
+          "wmi_prefix": "MB1",
+          "engine_code": null,
+          "transmission_code": null,
+          "transmission_technology": "Manual (Valeo diaphragm clutch)",
+          "attribute_path": "maintenance.warranty_wear_limits_vs_service_intervals",
+          "value": {
+            "shock_absorber_warranty_limit": "10,000 km / 3 months",
+            "brake_lining_and_fan_belt_warranty_limit": "16,000 km / 6 months",
+            "clutch_facing_and_bearings_warranty_limit": "32,000 km / 9 months",
+            "manual_fluid_sections_requiring_full_pdf_pages": [
+              "6.16 Maintenance Procedure",
+              "6.17 Engine",
+              "6.43 Diaphragm Clutch - Valeo",
+              "6.44 Gear Box",
+              "6.65 Recommended Lubricants",
+              "6.66 Filling Points"
+            ]
+          },
+          "unit": "km",
+          "verification_tier": "VERIFIED_OEM_MANUAL_EXCERPT",
+          "source_url": "https://www.scribd.com/document/811214912/Oyster-Operator-Manual",
+          "document_page_or_section": "Contents & Section 1.04 Attention Owners — Wear and Tear Components",
+          "supporting_evidence": "Benefits of warranty will apply up to the limit specified for wear and tear items listed below ... Shock absorber 10,000 km / 3 months. Brake Lining 16000 kms / 6 months. Clutch Facing 32000 kms / 9 months.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-019",
+          "model_id": "ASHOK_LEYLAND_PARTNER",
+          "market": "India & Export (LHD / RHD)",
+          "generation": "Partner (ZD30 DDTi)",
+          "configuration": "Periodic maintenance schedule intervals (5,000–120,000 km)",
+          "wmi_prefix": "MB1",
+          "engine_code": "ZD30 DDTi",
+          "transmission_code": null,
+          "transmission_technology": "5-speed Manual",
+          "attribute_path": "maintenance.service_schedule_intervals_km",
+          "value": {
+            "engine_oil_and_filter_replace_interval_km": 10000,
+            "fuel_filter_and_pre_filter_replace_interval_km": 10000,
+            "air_filter_element_replace_interval_km": 60000,
+            "engine_coolant_replace_interval_km": 80000,
+            "secondary_air_element_replace_interval_km": 120000
+          },
+          "unit": "km",
+          "verification_tier": "VERIFIED_OEM_MANUAL_EXCERPT",
+          "source_url": "https://www.scribd.com/document/721568623/LHD-Partner-English-OM",
+          "document_page_or_section": "Maintenance and Do-It-Yourself (p. 67+) — Periodic Maintenance Table",
+          "supporting_evidence": "Engine oil and oil [filter] Replace 10000. Fuel filter & Pre-filter element Replace 10000. Air element ... Replace 60000. Engine coolant ... Replace 80000. Air element (Secondary) Replace 120000.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-020",
+          "model_id": "ASHOK_LEYLAND_PARTNER",
+          "market": "India",
+          "generation": "Partner BS-VI (4-Tyre & 6-Tyre)",
+          "configuration": "ZD30 DDTi 2953 cc with SCR, 140 HP @ 2750 rpm, 360 Nm, 5-speed Manual",
+          "wmi_prefix": "MB1",
+          "engine_code": "ZD30 DDTi (BS-VI SCR)",
+          "transmission_code": null,
+          "transmission_technology": "Fully synchronized 5-speed Manual (4-tyre) / 5-speed Overdrive Synchro (6-tyre)",
+          "attribute_path": "powertrain_and_gvw.bs6_4_and_6_tyre_spec",
+          "value": {
+            "displacement_cc": 2953,
+            "power_hp_at_2750_rpm": 140,
+            "torque_nm_at_1350_2750_rpm": 360,
+            "clutch_dia_mm": 310,
+            "fuel_tank_l": 90,
+            "aftertreatment": "Selective Catalytic Reduction (SCR)",
+            "gvw_options_kg": [
+              6250,
+              7200,
+              7490
+            ]
+          },
+          "unit": "mixed",
+          "verification_tier": "RESEARCH_CANDIDATE_BROCHURE_EXCERPT",
+          "source_url": "https://www.scribd.com/document/579819024/ashok-leyland-partner-bsvi",
+          "document_page_or_section": "Partner BS6 Technical Specifications (4-Tyre & 6-Tyre)",
+          "supporting_evidence": "ZD30 Diesel Engine with DDTi ... 2953 cc. 140 HP @ 2750 rpm. 360 Nm @ 1350-2750 rpm. 310 mm Diameter. Fully syncronised 5 speed gearbox Manual. Fuel Tank Capacity 90 L. Selective Catalytic Reduction (SCR).",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-021",
+          "model_id": "FORCE_URBANIA",
+          "market": "India",
+          "generation": "Urbania (3350 mm WB 9+D Staff/Passenger)",
+          "configuration": "FM2.6CR ED 2596 cc Diesel, 5F+1R Manual, 3,625 kg GVW",
+          "wmi_prefix": "MC1",
+          "engine_code": "FM2.6CR ED",
+          "transmission_code": null,
+          "transmission_technology": "Manual Synchromesh 5F+1R",
+          "attribute_path": "chassis_and_tyres.3350wb_9plus1_spec",
+          "value": {
+            "displacement_cc": 2596,
+            "power_hp": 115,
+            "torque_nm": 350,
+            "gvw_kg": 3625,
+            "wheelbase_mm": 3350,
+            "tyre_size": "235/65 R16 C",
+            "fuel_tank_l": 70,
+            "brakes": "Disc front & rear with ABS"
+          },
+          "unit": "mixed",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY_SPEC_SHEET",
+          "source_url": "https://motorfloor.com/buses/details/force/urbania-3350wb-9",
+          "document_page_or_section": "Force Urbania 3350WB (9+D) Specifications",
+          "supporting_evidence": "Engine Disp. 2596 CC. 70 LITRES. Diesel. GVW 3625 KG. Torque 350 NM. Engine Power 115 hp. Gearbox 5F+1R. Front/Rear Tyre 235/65 R16 C.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-022",
+          "model_id": "UD_TRUCKS_CRONER",
+          "market": "GCC / Southern, Central & East Africa (SAF) / Global ISO",
+          "generation": "Croner (MKE / LKE / PKE / GKE / PDE)",
+          "configuration": "VIN & data plate regulatory fields by market",
+          "wmi_prefix": "JPC / MNP",
+          "engine_code": "GH5E / GH8E",
+          "transmission_code": "6-speed Manual / 9-speed Manual / Allison 2500 / Allison 3000",
+          "transmission_technology": "Manual Synchromesh / Automatic",
+          "attribute_path": "vin_and_identification.oem_data_plate_fields",
+          "value": {
+            "wmi_prefixes": [
+              "JPC",
+              "MNP"
+            ],
+            "gcc_plate_fields": [
+              "Name and Country of manufacturer",
+              "Year and month of production",
+              "GVW (kg)",
+              "GAW (kg)"
+            ],
+            "saf_plate_fields": [
+              "Name of manufacturer",
+              "Engine Net Power (kW)",
+              "GVM (kg)",
+              "GCM (kg)",
+              "GA(fr)/GAU(fr)/AU(fr)/A(fr)",
+              "GA(rr)/GAU(rr)/AU(rr)/A(rr)",
+              "D/T (kg)",
+              "V (kg)",
+              "T (kg)",
+              "Model Job"
+            ],
+            "iso_plate_fields": [
+              "VIN number",
+              "Allowable GVW",
+              "Allowable front axle weight",
+              "Allowable rear axle weight",
+              "Colour number",
+              "Specification of vehicle type",
+              "Vehicle type"
+            ]
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_MANUAL_EXCERPT",
+          "source_url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf",
+          "document_page_or_section": "Croner Owners Manual (Dec 21) — VIN Plate (GCC), VIN and Data Plate (SAF), VIN Plate ISO",
+          "supporting_evidence": "VIN Plate - GCC: 1: Name and Country of the manufacturer, 2: Year and month of production, 3: GVW (kg), 4: GAW (kg). VIN and Data Plate - SAF: 1: Name of manufacturer, 2: Engine Net Power (kW), 3: GVM (kg)... VIN Plate ISO: 1: VIN number, 2: Allowable GVW...",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-023",
+          "model_id": "UD_TRUCKS_CRONER",
+          "market": "Australia (ADR / Euro 5)",
+          "generation": "Croner PD 25 280 (6x2)",
+          "configuration": "GH8E 7,698 cc 6-cyl Euro 5 (206 kW / 280 PS, 1,050 Nm), Allison 3000 Series, 415 L Fuel + 50 L AdBlue",
+          "wmi_prefix": "JPC / MNP",
+          "engine_code": "GH8E (7,698 cc Euro 5)",
+          "transmission_code": "Allison 3000 Series (6-speed)",
+          "transmission_technology": "Automatic Torque-Converter (ratios: 3.49 1st, 1.86 2nd, 1.41 3rd, 1.00 4th, 0.75 5th, Rev 5.03)",
+          "attribute_path": "powertrain_wheels_and_warranty.pd_25_280_euro5_spec",
+          "value": {
+            "displacement_cc": 7698,
+            "bore_x_stroke_mm": "110 x 135",
+            "compression_ratio": "17.5:1",
+            "power_kw_ps_at_2200_rpm": "206 kW (280 PS)",
+            "torque_nm_at_1100_rpm": 1050,
+            "fuel_tank_l": 415,
+            "adblue_tank_l": 50,
+            "wheels": "8.25in x 22.5in rim, 165 mm offset, ISO 10-stud 335 mm PCD",
+            "tyre_options": [
+              "295/80 R22.5 Bridgestone R294Z",
+              "11R 22.5 Bridgestone M766Z",
+              "275/70 R22.5 (Alcoa alloy)"
+            ],
+            "standard_warranty": "36 months / 300,000 km",
+            "extended_warranty": "60 months / 350,000 km"
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_SPEC",
+          "source_url": "https://www.udtrucks.com/sites/default/files/2022-12/Croner%20PD%2025%20280_updated%20July%202021.pdf",
+          "document_page_or_section": "UD Trucks Croner PD 25 280 Specification Sheet (updated July 2021)",
+          "supporting_evidence": "GH8E. 6 cylinder, 4 stroke diesel engine. 7,698 cc. 110 mm x 135 mm. 17.5:1. 206 kW (280 PS) @ 2,200 rpm. 1,050 Nm (774 lb.ft) @ 1,100 rpm. 415 litre alloy tank. Euro 5 emission standard. SCR 50 litres. Wheels: 8.25in x 22.5in rim with 165mm offset and ISO 10 stud pattern (335mm PCD). Standard warranty+ 36 months / 300,000 kms.",
+          "production_eligible": false
+        }
+      ],
+      "slice_coverage_status": {
+        "covered_in_batch_and_continuation": [
+          "vin_and_chassis_identification",
+          "engine_codes_and_specs",
+          "transmission_codes_and_specs",
+          "engine_oil_grade_and_capacity",
+          "transmission_fluid_grade_and_capacity",
+          "differential_axle_fluid_grade_and_capacity",
+          "coolant_spec_and_capacity",
+          "battery_and_electrical",
+          "maintenance_intervals_and_severe_duty",
+          "wheels_and_tyre_pressures"
+        ],
+        "remaining_unresolved_across_8_models": [
+          "exact_numeric_fluid_fill_volumes_from_unextracted_pdf_pages (Croner Sections 11/13, Oyster Ch. 6, Partner LHD/RHD OM, Force Urbania OM)",
+          "cold_tyre_inflation_pressures_by_axle_and_load_for_all_8_models",
+          "oem_filter_and_brake_part_numbers_beyond_lynx_bs4_candidate (FPA00300/FHJ01000/FHN00400)",
+          "model_exact_commercial_licensed_photographs"
+        ]
+      }
+    },
+    {
+      "checkpoint_id": "GEMINI-EA-CV-004-2026-12-12",
+      "continues_from_checkpoint_id": "GEMINI-EA-CV-003-2026-12-12",
+      "worker_id": "GEMINI-EA-CV-001",
+      "toyota_assignment_touched": false,
+      "github_modified": false,
+      "production_eligible_global": false,
+      "source_access_log": [
+        {
+          "url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf",
+          "status": "PARTIAL_SNIPPET_RETURNED_PAGES_1_TO_12",
+          "note": "Verified Foreword, Section 1.1 drivetrain table (Rigid 4x2, Rigid 6x2, Tractor 4x2), Section 1.2 abbreviations, and VIN/plate locations; body sections including Sections 11 & 13 not exposed in snippet."
+        },
+        {
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2026/08/Force-Urbania-DX-2026-IN.pdf",
+          "status": "SUCCESS_EXCERPT_PAGES_1_TO_6",
+          "note": "Verified FM2.6CR ED (100 kW / 134 hp @ 2950 rpm, 350 Nm @ 1400-2200 rpm, 2596 cc), FG32/5 5F+1R gearbox, 235/65 R16 C tyres, 70 L fuel tank, TPMS, and SWB/MWB/LWB dimensions; service fluid volumes and tyre pressures not listed in brochure."
+        },
+        {
+          "url": "https://etglashokleyland.com/img/partner.pdf",
+          "status": "SUCCESS_EXCERPT_PAGES_1_TO_4",
+          "note": "Verified South Africa Partner 31 TDCR (ZD30 2953 cc, 103 kW @ 2750 rpm, 360 Nm @ 1350-2600 rpm, 5F+1R cable shift, 215/75 R17.5, 90 L fuel tank, 7200 kg GVW); fluid capacities and maintenance intervals not in brochure."
+        }
+      ],
+      "new_or_corrected_records": [
+        {
+          "record_id": "VM-CV2-024",
+          "model_id": "ASHOK_LEYLAND_PARTNER",
+          "market": "South Africa",
+          "generation": "Partner 31 TDCR (4-Ton Workhorse)",
+          "configuration": "ZD30 2953 cc Turbo-Diesel DOHC (103 kW / 360 Nm), 5F+1R Cable Shift Manual, 7,200 kg GVW",
+          "wmi_prefix": "MB1",
+          "engine_code": "ZD30",
+          "transmission_code": null,
+          "transmission_technology": "5-speed Fully Synchronized Manual (5F+1R, Cable Shift)",
+          "attribute_path": "chassis_and_driveline.south_africa_31_tdcr_oem_spec",
+          "value": {
+            "displacement_cc": 2953,
+            "power_kw_at_2750_rpm": 103,
+            "torque_nm_at_1350_2600_rpm": 360,
+            "clutch_dia_mm": 310,
+            "clutch_type": "Single dry plate, diaphragm push type",
+            "front_suspension": "Parabolic leaf springs with double-acting shock absorbers",
+            "rear_suspension": "Semi-elliptic leaf springs with double-acting shock absorbers",
+            "brakes": "Dual circuit hydraulic, vacuum-assisted + LCRV, drum type",
+            "tyre_size": "215/75 R17.5",
+            "fuel_tank_l": 90,
+            "wheelbase_mm": 3320,
+            "front_axle_laden_kg": 2181,
+            "rear_axle_laden_kg": 5019,
+            "gvw_kg": 7200,
+            "rated_payload_kg": 4101
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_BROCHURE",
+          "source_url": "https://etglashokleyland.com/img/partner.pdf",
+          "document_page_or_section": "Technical Specifications (Page 4)",
+          "supporting_evidence": "ZD30, 4 cylinders, Turbo-charged with Double Overhead Camshaft, 2953cc, 103kW @ 2750 RPM, 360 Nm @ 1350-2600 RPM, 310mm dia., single dry plate, diaphragm push type, Full synchronized manual gearbox 5 forward/1 reverse, cable shift, 215/75 R17.5, 90 Litre, GVW 7200 Kg.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-025",
+          "model_id": "ASHOK_LEYLAND_PARTNER",
+          "market": "LHD Export / International",
+          "generation": "Partner (LHD Owner's Manual)",
+          "configuration": "Rear Axle (Gulf Axle NxG) & Non-A/C Coolant Service Candidate",
+          "wmi_prefix": "MB1",
+          "engine_code": null,
+          "transmission_code": null,
+          "transmission_technology": null,
+          "attribute_path": "fluids_and_intervals.lhd_om_axle_and_non_ac_coolant_candidate",
+          "value": {
+            "rear_axle_unit": "Gulf Axle NxG",
+            "rear_axle_capacity_l": 5.2,
+            "rear_axle_interval_km": 40000,
+            "coolant_non_ac_fluid": "Gulf Eurocool Dura Max",
+            "coolant_non_ac_capacity_l": 11.0,
+            "coolant_non_ac_interval": "80,000 km / 1 year"
+          },
+          "unit": "L",
+          "verification_tier": "RESEARCH_CANDIDATE_MANUAL_SNIPPET",
+          "source_url": "https://www.scribd.com/document/721568623/LHD-Partner-English-OM",
+          "document_page_or_section": "Maintenance / Fluids Table (snippet excerpt)",
+          "supporting_evidence": "Rear Axle Gulf Axle NxG 5.2 Lit 40000. ENGINE COOLANT. For Non A/C Version Gulf Eurocool Dura Max 11 Lit 80000 Km / 1 year.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-026",
+          "model_id": "FORCE_URBANIA",
+          "market": "India",
+          "generation": "Urbania DX (2026)",
+          "configuration": "FM2.6CR ED (100 kW / 134 hp, 350 Nm), FG32/5 5F+1R Gearbox, SWB (3350) / MWB (3615) / LWB (4400)",
+          "wmi_prefix": "MC1",
+          "engine_code": "FM2.6CR ED",
+          "transmission_code": "FG32/5",
+          "transmission_technology": "5-speed Manual Synchromesh (5F+1R, Cable Shift)",
+          "attribute_path": "chassis_driveline_and_dimensions.dx_2026_oem_spec",
+          "value": {
+            "displacement_cc": 2596,
+            "bore_x_stroke_mm": "90.9 x 100",
+            "power_kw_hp_at_2950_rpm": "100 kW (134 hp)",
+            "torque_nm_at_1400_2200_rpm": "350 Nm",
+            "gearbox_model": "FG32/5",
+            "gearbox_speeds": "5 Speed, Manual Synchromesh 5F+1R, Cable shift",
+            "tyre_size": "235/65 R16 C, Radial Tubeless",
+            "tpms_equipped": true,
+            "fuel_tank_l": 70,
+            "dimensions_by_wheelbase_mm": {
+              "swb_3350": {
+                "length_mm": 5440,
+                "width_mm": 2095,
+                "height_mm": 2550,
+                "gvw_kg": 3750,
+                "ground_clearance_mm": 170
+              },
+              "mwb_3615": {
+                "length_mm": 6225,
+                "width_mm": 2095,
+                "height_mm": 2550,
+                "gvw_kg": 4260,
+                "ground_clearance_mm": 170
+              },
+              "lwb_4400": {
+                "length_mm": 7010,
+                "width_mm": 2095,
+                "height_mm": 2550,
+                "gvw_kg": 4685,
+                "ground_clearance_mm": 170
+              }
+            }
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_BROCHURE",
+          "source_url": "https://autocatalogarchive.com/wp-content/uploads/2026/08/Force-Urbania-DX-2026-IN.pdf",
+          "document_page_or_section": "Technical Specifications (Page 6)",
+          "supporting_evidence": "FM2.6CR ED, 4 Cyl. Common Rail, DI TCIC, 90.9 x 100, 2596 cc, 100 kW (134 hp) @ 2950 rpm, 350 Nm @ 1400-2200 rpm, FG32/5, 5 Speed, Manual Synchromesh 5F+1R, 235/65 R16 C, Radial Tubeless, Tank Capacity 70 (L), TPMS.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-027",
+          "model_id": "UD_TRUCKS_CRONER",
+          "market": "LHD & RHD Global (EMEA / SAF / SEA / GCC)",
+          "generation": "Croner Series (Rigid 4x2, Rigid 6x2, Tractor 4x2)",
+          "configuration": "GH5E (Euro-3/4) & GH8E (Euro-3/5) with 6-speed/9-speed Manual or Allison 2500/3000",
+          "wmi_prefix": "JPC / MNP",
+          "engine_code": "GH5E / GH8E",
+          "transmission_code": "SYNC. MAN. TRANS. 1000 NM (6sp) / 1300 NM (6sp) / 1190 NM (9sp) / ALLISON 2500 / ALLISON 3000 (6sp)",
+          "transmission_technology": "Manual Synchromesh / Allison Automatic",
+          "attribute_path": "driveline_and_vin_location.oem_manual_ch1",
+          "value": {
+            "rigid_4x2_configs": [
+              "GH5E (Euro-3 and Euro-4) + 6-speed Manual (1000 Nm) or 6-speed Allison 2500",
+              "GH8E (Euro-3) + 6-speed Manual (1000 Nm / 1300 Nm), 9-speed Manual (1190 Nm), or 6-speed Allison 3000",
+              "GH8E (Euro-5) + 6-speed Allison 3000"
+            ],
+            "rigid_6x2_configs": [
+              "GH8E (Euro-3) + 6-speed Manual (1000 Nm), 9-speed Manual (1190 Nm), or 6-speed Allison 3000",
+              "GH8E (Euro-5) + 6-speed Allison 3000"
+            ],
+            "tractor_4x2_configs": [
+              "GH8E (Euro-3 and Euro-5) + 6-speed Allison 3000, 6-speed Manual (1000 Nm / 1300 Nm), or 9-speed Manual (1190 Nm)"
+            ],
+            "vin_chassis_stamp_location": "Punched on front of chassis frame, right-hand side",
+            "id_plate_location": "Above foot step (LHS for LHD, RHS for RHD)"
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_MANUAL_EXCERPT",
+          "source_url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf",
+          "document_page_or_section": "Section 1.1 Introduction (Page 7) & Section 1.2 Vehicle Identification (Page 12)",
+          "supporting_evidence": "RIGID 4 x 2: GH5E (Euro-3 and Euro-4) ... GH8E (Euro-3) ... GH8E (Euro-5); RIGID 6 x 2: GH8E (Euro-3) ... GH8E (Euro-5); Tractor 4 x 2: GH8E (Euro-3 and Euro-5). The VIN number is punched on the front of the chassis frame, on right hand side.",
+          "production_eligible": false
+        }
+      ],
+      "corrections_to_prior_records": [
+        {
+          "target_record_id": "VM-CV2-010",
+          "correction": "Clarified that the 85 kW (114 hp) output applies to the 2023 Force Urbania brochure whereas the 2026 DX brochure lists 100 kW (134 hp) @ 2950 rpm and 350 Nm @ 1400-2200 rpm; do not treat either brochure as a complete workshop fluid/interval manual."
+        },
+        {
+          "target_record_id": "VM-CV2-022",
+          "correction": "Confirmed VIN plate regulatory fields for GCC, SAF, and ISO plates from Croner Owners Manual (Dec 21), while explicitly excluding complete VDS/VIS decoding tables until OEM VIN structure documentation is verified."
+        }
+      ]
+    },
+    {
+      "checkpoint_id": "GEMINI-EA-CV-005-2026-12-12",
+      "continues_from_checkpoint_id": "GEMINI-EA-CV-004-2026-12-12",
+      "worker_id": "GEMINI-EA-CV-001",
+      "toyota_assignment_touched": false,
+      "github_modified": false,
+      "production_eligible_global": false,
+      "records": [
+        {
+          "record_id": "VM-CV2-028",
+          "supersedes": "VM-CV2-025",
+          "model_id": "ASHOK_LEYLAND_PARTNER",
+          "market": "LHD Export / International",
+          "generation": "Partner (LHD Owner's Manual)",
+          "configuration": "Rear Axle Lubricant Product & Interval (Corrected from VM-CV2-025)",
+          "wmi_prefix": "MB1",
+          "engine_code": null,
+          "transmission_code": null,
+          "transmission_technology": null,
+          "attribute_path": "lubricants.rear_axle_fluid_product_and_interval_km",
+          "value": {
+            "component_role": "rear_axle_lubricant",
+            "lubricant_product_name": "Gulf Axle NxG",
+            "capacity_l": 5.2,
+            "interval_km": 40000
+          },
+          "unit": "L",
+          "verification_tier": "RESEARCH_CANDIDATE_MANUAL_SNIPPET_CORRECTED",
+          "source_url": "https://www.scribd.com/document/721568623/LHD-Partner-English-OM",
+          "document_page_or_section": "Periodic Maintenance / Lubricants Table (corrected classification)",
+          "supporting_evidence": "Rear Axle Gulf Axle NxG 5.2 Lit 40000. Gear Box KINETIC ALK32 Gulf Gear TX 80W90 40000. Power Steering Gulf Power Steering NxG 1.5 Lit 80000.",
+          "applicability_notes": "Corrected VM-CV2-025 so Gulf Axle NxG is recorded as a rear-axle lubricant product (5.2 L, 40,000 km interval) rather than an axle hardware designation.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-029",
+          "supersedes": null,
+          "model_id": "ASHOK_LEYLAND_PARTNER",
+          "market": "India",
+          "generation": "Partner Super 914 ICV",
+          "configuration": "ZD30 4-cyl 2.9L TCIC Diesel (104 kW), S636 6-speed OD Gearbox, 9,150 kg GVW",
+          "wmi_prefix": "MB1",
+          "engine_code": "ZD30 (2.9L TCIC)",
+          "transmission_code": "S636",
+          "transmission_technology": "6-speed Overdrive Manual",
+          "attribute_path": "powertrain.partner_super_914_oem_spec",
+          "value": {
+            "power_kw": 104,
+            "displacement_l": 2.9,
+            "clutch_dia_mm": 310,
+            "clutch_type": "Single plate dry type",
+            "gearbox_code": "S636",
+            "gearbox_speeds": "6 speed OD",
+            "gvw_kg": 9150,
+            "loading_span_m": [
+              4.3,
+              5.2,
+              6.2,
+              6.8
+            ]
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_SPEC",
+          "source_url": "https://www.ashokleyland.com/in/trucks/icv/partner-super-914/specification",
+          "document_page_or_section": "PARTNER SUPER Specification — Engine / Clutch / Transmission / Weights and dimensions",
+          "supporting_evidence": "Engine ZD30 4 cylinder. Engine type Compression Ignition Turbo-charged Inter-Cooled. Power 104 kW. Cubic Capacity 2.9L. Clutch Size 310 mm clutch dia. Gear Box S636 Gearbox. Gear Box Type 6 speed OD. GVW 9,150 kg.",
+          "applicability_notes": "Distinguishes Partner Super 914 (S636 6-speed OD, 9,150 kg GVW) from 5-speed Partner 31 TDCR (7,200 kg GVW).",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-030",
+          "supersedes": null,
+          "model_id": "ASHOK_LEYLAND_BOSS",
+          "market": "UAE / Export",
+          "generation": "Boss 913 E3",
+          "configuration": "H-series 4-cyl 3.8L Diesel (130 hp / 450 Nm), ZF 6-speed (6.93 FGR), 225/75 R17.5 Tubeless",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series 4 cylinder 3.8L",
+          "transmission_code": "ZF 6-Speed (6.93 FGR)",
+          "transmission_technology": "6-speed Manual",
+          "attribute_path": "powertrain_and_tyres.boss_913_e3_oem_spec",
+          "value": {
+            "power_hp": 130,
+            "torque_nm": 450,
+            "displacement_l": 3.8,
+            "clutch_type": "Diaphragm clutch",
+            "clutch_dia_mm": 330,
+            "gearbox": "ZF Gearbox with 6.93 FGR (6 Speed)",
+            "fuel_tank_l": "208 L (105 L for 14ft)",
+            "tyre_spec": "225/75 R17.5 tubeless"
+          },
+          "unit": "mixed",
+          "verification_tier": "VERIFIED_OEM_SPEC",
+          "source_url": "https://www.ashokleyland.com/ae/truck/tippers/boss-913-e3/specification",
+          "document_page_or_section": "Boss 913 E3 Specification — Engine / Engine [Clutch & Gearbox] / Fuel Tank / Tyre",
+          "supporting_evidence": "Engine type H-series 4 cylinder Diesel engine. Power 130 hp. Torque 450 Nm. Cubic Capacity 3.8L. Type Diaphragm clutch. Size 330 mm clutch dia. Type ZF Gearbox with 6.93 FGR. Speed 6 Speed. Tyre Type 225/75 R17.5 tubeless.",
+          "applicability_notes": "Adds export E3 Boss 913 tyre and ZF 6-speed (6.93 FGR) specification; cold tyre pressures and fluid fill volumes remain unresolved.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-031",
+          "supersedes": null,
+          "model_id": "ASHOK_LEYLAND_CAPTAIN",
+          "market": "India",
+          "generation": "Captain 3718 Plus BS-IV",
+          "configuration": "H-series 5.7L CRS iEGR (5660 cc, 180 HP @ 2400 rpm, 660 Nm), 8-speed Manual, 37,000 kg GVW",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series 5.7L CRS iEGR (5660 cc)",
+          "transmission_code": null,
+          "transmission_technology": "8-speed Manual",
+          "attribute_path": "maintenance.captain_3718_plus_bs4_oil_interval_candidate",
+          "value": {
+            "engine_oil_interval_km": 80000,
+            "gvw_kg": 37000
+          },
+          "unit": "km",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY_SPEC_SHEET",
+          "source_url": "https://www.trucksbuses.com/trucks/cargo-truck/ashok-leyland-captain-3718-plus-bsiv",
+          "document_page_or_section": "Ashok Leyland Captain 3718 Specifications — Service Interval",
+          "supporting_evidence": "GVW (Kg) 37000 Kg. Engine H Series 5.7L CRS. iEGR Technology. Service Interval 80,000 Km (Oil change).",
+          "applicability_notes": "Secondary portal listing; requires cross-checking against Ashok Leyland Captain BS-IV operator manual before treating 80,000 km as a baseline oil interval.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-032",
+          "supersedes": null,
+          "model_id": "ASHOK_LEYLAND_OYSTER",
+          "market": "India",
+          "generation": "Oyster BS-VI Bus Chassis",
+          "configuration": "H-series CRS i-Gen6 4-cyl 3839 cc (147 HP @ 2400 rpm, 450 Nm), S5.36 DD / S6.36 OD Synchromesh, 235/75 R17.5",
+          "wmi_prefix": "MB1",
+          "engine_code": "H-series CRS i-Gen6 3839 cc",
+          "transmission_code": "S5.36 DD / S6.36 OD",
+          "transmission_technology": "5-speed Direct Drive / 6-speed Overdrive Synchromesh (Cable Shift)",
+          "attribute_path": "driveline_electrical_and_tyres.oyster_bs6_chassis_spec_candidate",
+          "value": {
+            "displacement_cc": 3839,
+            "power_hp_at_2400_rpm": 147,
+            "torque_nm_at_1250_2000_rpm": 450,
+            "clutch_dia_mm": 330,
+            "gearbox_options": [
+              "S5.36 DD",
+              "S6.36 OD"
+            ],
+            "tyre_size": "235/75 R17.5 (Tubeless radial)",
+            "battery_non_ac": "12V-130 Ah, 85 Amp",
+            "battery_ac": "24V-150 Ah, 150 Amp",
+            "fuel_tank_l": "115 L (3900/4200 wb) / 185 L (4900/5200 wb)",
+            "def_tank_l": 24,
+            "gvw_kg": 11110
+          },
+          "unit": "mixed",
+          "verification_tier": "RESEARCH_CANDIDATE_SECONDARY_SPEC_SHEET",
+          "source_url": "https://www.trucksbuses.com/buses/school-staff/ashok-leyland-oyster/specifications",
+          "document_page_or_section": "Ashok Leyland Oyster BS6 Bus Chassis Specifications",
+          "supporting_evidence": "Engine Displacement 3839 cc. Power 147 HP@2400 rpm. Torque 450 Nm@1250-2000 rpm. Gearbox S5.36 DD / S6.36 OD Synchromesh. Tyres 235/75 R17.5. Electricals Battery 12V-130 Ah, 85 Amp (Non AC) 24V-150 Ah, 150 Amp (AC). Ad Blue 24 Litres.",
+          "applicability_notes": "Distinguishes 3,839 cc BS-VI Oyster bus chassis (S5.36 DD / S6.36 OD, 235/75 R17.5) from export 5.7 L Oyster E4 (ZF 5-speed).",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-033",
+          "supersedes": null,
+          "model_id": "FORCE_URBANIA",
+          "market": "India",
+          "generation": "Urbania (FM2.6CR ED)",
+          "configuration": "Air intake / oil-separator hose part number reference T006",
+          "wmi_prefix": "MC1",
+          "engine_code": "FM2.6CR ED",
+          "transmission_code": null,
+          "transmission_technology": "Manual",
+          "attribute_path": "parts.oil_sep_to_inlet_pipe_hose_t006_candidate",
+          "value": {
+            "part_description": "Hose (Oil Sep to Inlet Pipe) T1 FM2.6CR",
+            "oem_brand": "FORCE MOTORS",
+            "part_number_prefix": "T006"
+          },
+          "unit": null,
+          "verification_tier": "RESEARCH_CANDIDATE_AFTERMARKET_CATALOG",
+          "source_url": "https://boodmo.com/catalog/4184-intake_pipe_air_filter/77578-force_urbania-2_6l_13p/",
+          "document_page_or_section": "Force Urbania 2.6L Air Intake Hose Catalogue Entry",
+          "supporting_evidence": "HOSE (OIL SEP TO INLET PIPE) T1 FM2.6CR FORCE MOTORST006...9882 P/N T006",
+          "applicability_notes": "Secondary spare-parts listing; masked digits in part number require Force Motors EPC verification before catalog promotion.",
+          "production_eligible": false
+        },
+        {
+          "record_id": "VM-CV2-034",
+          "supersedes": null,
+          "model_id": "UD_TRUCKS_CRONER",
+          "market": "Euro 5 / Global Export",
+          "generation": "Croner (GH5E / GH8E, 10.4–26 t GVW)",
+          "configuration": "AdBlue SCR tank options, consumption rate & PTO availability",
+          "wmi_prefix": "JPC / MNP",
+          "engine_code": "GH5E / GH8E",
+          "transmission_code": "6-speed Manual / 9-speed Manual / Allison Automatic",
+          "transmission_technology": "Manual Synchromesh / Automatic",
+          "attribute_path": "aftertreatment_and_pto.euro5_scr_and_pto_oem_spec",
+          "value": {
+            "adblue_tank_sizes_l": [
+              20,
+              50
+            ],
+            "adblue_composition": "32.5% urea and 67.5% deionized water",
+            "adblue_consumption_pct_of_diesel": "4-5%",
+            "engine_pto_available": [
+              "GH5E",
+              "GH8E"
+            ],
+            "transmission_pto_available": [
+              "6-speed manual",
+              "9-speed manual"
+            ],
+            "gvw_range_tonnes": "10.4 to 26"
+          },
+          "unit": "L",
+          "verification_tier": "VERIFIED_OEM_BROCHURE",
+          "source_url": "https://www.udtrucks.com/sites/default/files/2022-12/UD%20Trucks%20Croner%20Euro5%20Brochure.pdf",
+          "document_page_or_section": "Croner Euro5 Brochure — Wide Model Offering / Optimized Drivelines / AdBlue",
+          "supporting_evidence": "Croner has 2 Adblue tank sizes - 20L and 50L. ... consumption of Adblue is approximately 4-5% of diesel used. ... Engine PTO (Power Take-Off) option is available for both the GH5E and GH8E engines. Transmission PTO option for 6-speed and 9-speed manual transmissions.",
+          "production_eligible": false
+        }
+      ],
+      "unresolved_blockers_this_batch": [
+        {
+          "models": [
+            "UD_TRUCKS_CRONER"
+          ],
+          "attributes": [
+            "exact_engine_oil_litres_gh5e_gh8e",
+            "exact_transmission_fluid_litres_manual_and_allison_2500_3000",
+            "exact_rear_axle_and_coolant_litres",
+            "severe_duty_intervals",
+            "cold_tyre_pressures_by_axle_and_load"
+          ],
+          "blocker_reason": "Croner Owners Manual - Dec 21.pdf is only partially surfaced in search snippets; direct full-PDF inspection or local PDF extraction is required for Sections 11 and 13 fluid tables."
+        },
+        {
+          "models": [
+            "ASHOK_LEYLAND_BOSS",
+            "ASHOK_LEYLAND_CAPTAIN",
+            "ASHOK_LEYLAND_LYNX",
+            "ASHOK_LEYLAND_MITR",
+            "ASHOK_LEYLAND_OYSTER",
+            "ASHOK_LEYLAND_PARTNER",
+            "FORCE_URBANIA"
+          ],
+          "attributes": [
+            "exact_engine_and_gearbox_fluid_fill_litres_where_missing",
+            "cold_tyre_inflation_pressures_by_axle_and_load",
+            "full_oem_filter_and_brake_part_numbers"
+          ],
+          "blocker_reason": "Brochures and search snippets omit cold inflation pressure charts, full OEM service part numbers, and unindexed internal manual fluid tables."
+        },
+        {
+          "models": [
+            "ALL_8_ASSIGNED_MODELS"
+          ],
+          "attributes": [
+            "vds_vis_character_decoding_beyond_wmi",
+            "model_exact_commercial_licensed_photographs"
+          ],
+          "blocker_reason": "Open search results do not provide model-specific VDS/VIS decoding tables or verified commercial-licensed exterior photos for these 8 commercial models."
+        }
+      ]
+    }
+  ]
+}
