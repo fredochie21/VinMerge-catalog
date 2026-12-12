@@ -30,9 +30,82 @@
       "configuration_status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE_VERIFIED",
       "confidence": "HIGH",
       "source_ids": [
-        "toyota_coaster_om_2024"
+        "toyota_coaster_om_2024",
+        "toyota_coaster_catalog_2024"
       ],
-      "applicability": "Japan diesel bus and van body family only; not LPG BZB40 or non-Japan 1HZ/N04C/2TR variants."
+      "applicability": "Japan diesel bus and van body family only; not LPG BZB40 or non-Japan 1HZ/N04C/2TR variants.",
+      "full_model_codes": [
+        {
+          "code": "2KG-GDB70-ZXTEY",
+          "grade": "GX",
+          "body": "Long bus",
+          "seating": 24,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB70-ZXTEY(G)",
+          "grade": "GX 26-seat package",
+          "body": "Long bus",
+          "seating": 26,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB60-ZRTEY",
+          "grade": "GX",
+          "body": "Standard bus",
+          "seating": 25,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB70-ZXTNY",
+          "grade": "LX",
+          "body": "Long bus",
+          "seating": 24,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB70-ZXTNY(L)",
+          "grade": "LX 27-seat package",
+          "body": "Long bus",
+          "seating": 27,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB60-ZRTNY",
+          "grade": "LX",
+          "body": "Standard bus",
+          "seating": 25,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB80-ZXTNY",
+          "grade": "LX",
+          "body": "Super-long bus",
+          "seating": 13,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB70V-ZRTNY",
+          "grade": "LX",
+          "body": "Long van",
+          "seating": "9 + 1,250 kg payload",
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB60V-ZRTNY",
+          "grade": "LX",
+          "body": "Standard van",
+          "seating": "9 + 1,250 kg payload",
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB60-ZKTSY",
+          "grade": "Nursery bus",
+          "body": "Standard bus",
+          "seating": "3 adults + 39 children",
+          "transmission": "6AT"
+        }
+      ]
     }
   ],
   "slice_evidence": {
@@ -170,11 +243,94 @@
           "engine": "1GD-FTV",
           "drive": "FR",
           "status": "OEM_VERIFIED_CONFIGURATION"
+        },
+        {
+          "source_id": "toyota_coaster_catalog_2024",
+          "locator": "2024-10 brochure pp.36–37",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "transmission": "6AT",
+          "power_kw": 110,
+          "power_ps": 150,
+          "full_model_codes": [
+            {
+              "code": "2KG-GDB70-ZXTEY",
+              "grade": "GX",
+              "body": "Long bus",
+              "seating": 24,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB70-ZXTEY(G)",
+              "grade": "GX 26-seat package",
+              "body": "Long bus",
+              "seating": 26,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB60-ZRTEY",
+              "grade": "GX",
+              "body": "Standard bus",
+              "seating": 25,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB70-ZXTNY",
+              "grade": "LX",
+              "body": "Long bus",
+              "seating": 24,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB70-ZXTNY(L)",
+              "grade": "LX 27-seat package",
+              "body": "Long bus",
+              "seating": 27,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB60-ZRTNY",
+              "grade": "LX",
+              "body": "Standard bus",
+              "seating": 25,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB80-ZXTNY",
+              "grade": "LX",
+              "body": "Super-long bus",
+              "seating": 13,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB70V-ZRTNY",
+              "grade": "LX",
+              "body": "Long van",
+              "seating": "9 + 1,250 kg payload",
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB60V-ZRTNY",
+              "grade": "LX",
+              "body": "Standard van",
+              "seating": "9 + 1,250 kg payload",
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB60-ZKTSY",
+              "grade": "Nursery bus",
+              "body": "Standard bus",
+              "seating": "3 adults + 39 children",
+              "transmission": "6AT"
+            }
+          ],
+          "status": "OEM_GRADE_AND_FULL_MODEL_CODE_VERIFIED"
         }
       ],
       "unresolved": [
         "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile.",
-        "No retrieved source maps all seating/grade/body equipment options or individual VIN serial/WMI ranges; transmission model code not established in the vehicle-code table."
+        "No retrieved source maps all seating/grade/body equipment options or individual VIN serial/WMI ranges; transmission model code not established in the vehicle-code table.",
+        "Japan catalogue model-code grades are not a cross-market VIN decoding table; verify the vehicle's exact plate before applying trim-level fitment."
       ]
     },
     "maintenance_regional": {
@@ -343,7 +499,8 @@
     "toyota75",
     "lineup2012",
     "coaster",
-    "toyota_coaster_om_2024"
+    "toyota_coaster_om_2024",
+    "toyota_coaster_catalog_2024"
   ],
   "source_registry": {
     "toyota75": {
@@ -385,6 +542,11 @@
       "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2024/INNOVA/GUN142R-MDMSXD/category/1/vin/MHFJB8EM8R1141161",
       "title": "Toyota EPC-derived 2024 Indonesia Innova GUN142R-MDMSXD catalogue record",
       "scope": "Third-party EPC index; frame GUN142, engine 2GD-FTV, RHD, Indonesia, 2.4G grade, 5-speed MT, production 2020-09 onward. Corroborative parts catalogue only, not Toyota-issued manual."
+    },
+    "toyota_coaster_catalog_2024": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/coaster/coaster_main_202410.pdf",
+      "title": "Toyota Coaster October 2024 official model and grade specification catalogue",
+      "scope": "Japan 2WD Coaster bus/van model and grade codes, body lengths, seating, 6AT and 1GD-FTV output."
     }
   },
   "unresolved_exceptions": [

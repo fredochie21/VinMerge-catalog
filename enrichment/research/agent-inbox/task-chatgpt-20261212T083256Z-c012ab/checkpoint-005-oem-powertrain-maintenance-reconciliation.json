@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_OEM_POWERTRAIN_MAINTENANCE_RECONCILIATION_005_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "4b83a6c9b7a31ca4b51ec014ef62ddb45f84ac71",
+  "sources": {
+    "toyota_dyna_om_2022": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25621_2_2206.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, June 2022 revision, official Toyota Japan",
+      "scope": "Japan 1.0-ton GDY231/GDY281 diesel 1GD-FTV and TRY230 petrol 1TR-FE. Historical 2022 scope only; not transferred to 2024–2025 model-year specs."
+    },
+    "toyota_coaster_catalog_2024": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/coaster/coaster_main_202410.pdf",
+      "title": "Toyota Coaster October 2024 official model and grade specification catalogue",
+      "scope": "Japan 2WD Coaster bus/van model and grade codes, body lengths, seating, 6AT and 1GD-FTV output."
+    }
+  },
+  "findings": {
+    "TOYOTA_COASTER": {
+      "verified": [
+        "Full Japan 2024 grade/full model codes including GX/LX, bus/van, seating and 6AT recovered from official Oct 2024 brochure.",
+        "Model type base codes and 1GD-FTV FR retained from 2024–25 owner's manual."
+      ],
+      "quarantined": [
+        "These codes do not apply to non-Japan market Coaster or other engines."
+      ]
+    },
+    "TOYOTA_DYNA": {
+      "verified": [
+        "Historical Japan 2022 1-ton manual exact engine family mapping GDY231/GDY281=1GD-FTV and TRY230=1TR-FE.",
+        "Diesel oil: 6.5 L drain only / 6.9 L with filter; C5 0W-20; 20,000 km/12 months, severe 10,000 km/6 months.",
+        "Petrol oil: 4.9 L / 5.3 L; SP 0W-20; 15,000 km/12 months.",
+        "2022 SLLC coolant capacities by cab/transmission; ATF WS 9.7/8.7 L; manual GL-3 75W-90 2.4/2.2 L; 2 years/40,000 km gearbox fluid change."
+      ],
+      "partial": [
+        "2024–25 1.0t manual and 2025 catalogue family mapping verified, but current-year maintenance fluid data remain unresolved.",
+        "No tyre pressure, exact wheel dimensions or starter battery data found."
+      ],
+      "quarantined": [
+        "Do not copy 2022 service specs into 2024–25 Dyna package; model year revision differs."
+      ]
+    }
+  },
+  "scope": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}

@@ -91,6 +91,42 @@
         "toyota_dyna_catalog_2025"
       ],
       "applicability": "Japan 1.0-ton cargo family only. Does not cover separate 2.0-ton Dyna/Dutro family or export specifications."
+    },
+    {
+      "profile_key": "TOYOTA_DYNA_1TON_JP_2022_GDY_TRY",
+      "generation": "Japan Dyna Cargo 1.0-ton series, June 2022 owner manual",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2022-06 manual revision",
+      "chassis_model_codes": [
+        "GDY231",
+        "GDY281",
+        "TRY230"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1GD-FTV",
+          "fuel": "diesel",
+          "model_codes": [
+            "GDY231",
+            "GDY281"
+          ]
+        },
+        {
+          "engine_code": "1TR-FE",
+          "fuel": "petrol",
+          "model_codes": [
+            "TRY230"
+          ]
+        }
+      ],
+      "configuration_status": "OEM_OWNER_MANUAL_VERIFIED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_dyna_om_2022"
+      ],
+      "applicability": "Historical Japan 1.0-ton family only. Distinct from 2024–2025 manual revision; not 2.0-ton Dyna."
     }
   ],
   "slice_evidence": {
@@ -165,7 +201,7 @@
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-type/engine/transmission-specific OE part number and supersession chain independently verified. Manual maintenance part number for filter wrench is not an OE replacement part number; do not treat as fitment evidence."
+        "The 2022 manual provides oil filter wrench part references 09228-64010 (1GD-FTV) and 09228-06502 (1TR-FE), but these are tool part numbers, not replacement filter OE part numbers; no fitment claim created."
       ]
     },
     "vin_history_context": {
@@ -345,24 +381,161 @@
       ]
     },
     "maintenance_regional": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-9, engine oil interval table",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "interval_km": 20000,
+          "interval_months": 12,
+          "severe_interval_km": 10000,
+          "severe_interval_months": 6,
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-9, engine oil interval table",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "interval_km": 15000,
+          "interval_months": 12,
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "13-10, oil filter interval table",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "interval_km": 20000,
+          "severe_interval_km": 10000,
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "13-10, oil filter interval table",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "interval_km": 15000,
+          "severe_interval_km": 7500,
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        }
+      ],
       "unresolved": [
-        "2024–2025 Dyna manual found, but retrieved text extraction did not expose the service schedule tables reliably. The 2021 manual's 20,000 km diesel / 15,000 km petrol oil-filter interval is not transferred to 2024–2025 models. Need exact matching maintenance note and severe-condition schedule."
+        "2022 manual interval must not be treated as 2024–2025 schedule. Regional Kenyan severe conditions need local validation; severe condition interval in Japan manual is a manufacturer-defined schedule, not an East Africa recommendation."
       ]
     },
     "fluids_engine_trans": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-9, engine oil exchange schedule and capacities",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "oil_change_only_l": 6.5,
+          "oil_and_filter_l": 6.9,
+          "oil": "Toyota Genuine Motor Oil C5 0W-20 ACEA C5; alternatives Toyota DL-1 0W-30/5W-30",
+          "interval": "1 year or 20,000 km",
+          "severe_interval": "6 months or 10,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-9, engine oil exchange schedule and capacities",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "oil_change_only_l": 4.9,
+          "oil_and_filter_l": 5.3,
+          "oil": "Toyota Genuine Motor Oil SP 0W-20 API SP/RC ILSAC GF-6A; alternative SN 5W-30 API SN/RC",
+          "interval": "1 year or 15,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-29, automatic transmission fluid",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "transmission_fluid": "Toyota Genuine Auto Fluid Type WS",
+          "capacity_l": 9.7,
+          "change_interval": "2 years or 40,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-29, automatic transmission fluid",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "transmission_fluid": "Toyota Genuine Auto Fluid Type WS",
+          "capacity_l": 8.7,
+          "change_interval": "2 years or 40,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-11 and 14-29, manual transmission oil",
+          "market": "Japan",
+          "transmission_codes": [
+            "R451",
+            "R452"
+          ],
+          "fluid": "Toyota Genuine MG Gear Oil Special II",
+          "specification": "API GL-3 SAE 75W-90",
+          "capacity_l": 2.4,
+          "change_interval": "2 years or 40,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-11 and 14-29, manual transmission oil",
+          "market": "Japan",
+          "transmission_codes": [
+            "R351F"
+          ],
+          "fluid": "Toyota Genuine MG Gear Oil Special II",
+          "specification": "API GL-3 SAE 75W-90",
+          "capacity_l": 2.2,
+          "change_interval": "2 years or 40,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        }
+      ],
       "unresolved": [
-        "No 2024–2025 exact model-specific engine-oil capacity/grade, coolant capacity or transmission fluid specification was extracted from the official manual. Do not reuse 2021 data or supplier catalogue quantities."
+        "All fluid quantities and schedules in these rows apply only to the June 2022 Japan 1.0-ton manual. Do not transfer to 2024–2025 Dyna without matching updated service documentation. Oil capacities are reference refill quantities; confirm dipstick/level."
       ]
     },
     "fluids_coolant": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "13-24 and service data",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_options": [
+            {
+              "concentration_percent": 30,
+              "freeze_protection_c": -12
+            },
+            {
+              "concentration_percent": 50,
+              "freeze_protection_c": -30
+            }
+          ],
+          "capacities_l": {
+            "diesel_single_cab_mt": 9.9,
+            "diesel_single_cab_at": 9.8,
+            "diesel_double_cab_mt": 11,
+            "diesel_double_cab_at": 10.9,
+            "diesel_intercooler_circuit": 1.8,
+            "petrol_mt": 9.9,
+            "petrol_at": 9.8
+          },
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        }
+      ],
       "unresolved": [
-        "Exact 2024–2025 Dyna coolant chemistry/capacity not recovered from the accessible manual text."
+        "Capacities depend on cab and transmission and apply only to 2022 Japan 1.0-ton variants."
       ]
     },
     "battery_spec": {
@@ -440,7 +613,8 @@
     "dyna",
     "dyna2004",
     "toyota_dyna_om_2024",
-    "toyota_dyna_catalog_2025"
+    "toyota_dyna_catalog_2025",
+    "toyota_dyna_om_2022"
   ],
   "source_registry": {
     "dyna": {
@@ -462,6 +636,11 @@
       "url": "https://toyota.jp/pages/contents/request/webcatalog/dynacargo_1t/dynacargo_1t_main_202506.pdf",
       "title": "Toyota Dyna Cargo 1.0–1.75 ton June 2025 official specifications catalogue",
       "scope": "Japanese-market 1.0–1.75t cargo configurations; model codes, payload, cab/body, drivetrain, transmission and engine tables."
+    },
+    "toyota_dyna_om_2022": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25621_2_2206.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, June 2022 revision, official Toyota Japan",
+      "scope": "Japan 1.0-ton GDY231/GDY281 diesel 1GD-FTV and TRY230 petrol 1TR-FE. Historical 2022 scope only; not transferred to 2024–2025 model-year specs."
     }
   },
   "unresolved_exceptions": [
