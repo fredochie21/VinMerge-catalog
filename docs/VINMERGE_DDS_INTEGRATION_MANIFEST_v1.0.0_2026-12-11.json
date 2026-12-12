@@ -16,18 +16,18 @@
   "research_coverage_snapshot": {
     "manufacturer_batches": 51,
     "models_in_batches": 622,
-    "models_with_configuration_profiles": 289,
-    "configuration_profile_records": 320,
-    "unprofiled_batched_models": 333,
+    "models_with_configuration_profiles": 290,
+    "configuration_profile_records": 323,
+    "unprofiled_batched_models": 332,
     "models_outside_batches": 203,
     "outside_batch_models_unreserved": 183,
     "gemini_reserved_models": 20,
     "gemini_task_id": "task-gemini-20261210T063739Z-ffe45f",
     "gemini_task_status": "queued",
     "gemini_output_artifact": null,
-    "unreserved_models_remaining": 516,
-    "model_packages_committed": 4,
-    "model_configurations_added": 9
+    "unreserved_models_remaining": 515,
+    "model_packages_committed": 5,
+    "model_configurations_added": 13
   },
   "jdm_evidence_pilot": {
     "branch": "enrich/evidence-pilot-jdm-2026-12-06",
@@ -209,9 +209,9 @@
     "canonical_models": 825,
     "tracked_fields": 19,
     "total_field_slots": 15675,
-    "models_with_field_evidence": 7,
-    "fields_with_external_source_evidence": 66,
-    "direct_field_values_recorded": 141,
+    "models_with_field_evidence": 9,
+    "fields_with_external_source_evidence": 95,
+    "direct_field_values_recorded": 227,
     "evidence_models": [
       "JEEP_RENEGADE",
       "MAZDA_BIANTE",
@@ -219,11 +219,13 @@
       "TOYOTA_4RUNNER_SURF",
       "TOYOTA_AURIS",
       "TOYOTA_BELTA",
-      "TOYOTA_PASSO"
+      "TOYOTA_CAMRY",
+      "TOYOTA_PASSO",
+      "TOYOTA_SIENTA"
     ],
     "status": "RESEARCH_MATRIX_INCREMENTALLY_POPULATED_PENDING_MARKET_REVIEW",
     "jdm_crosswalk_refs_mapped_into_matrix": 0,
-    "note": "The matrix now contains 66 evidence-backed field slots / 141 values across seven canonical models. Four Toyota packages add nine configuration profiles and source-linked engine, maintenance, parts, tyre/wheel and image-rights references. All remain pending market review. The 3,258-reference JDM crosswalk has not been bulk-projected into every field.",
+    "note": "Authoritative matrix contains 95 evidence-backed field slots / 227 values across 9 canonical models. Camry's XV50/XV70 configuration, fluids, battery, tyre/wheel, image-rights and OEM parts fields are now staged; all remain pending independent review and market/VIN scoping.",
     "candidate_matrix_artifact_id": 16525419285,
     "candidate_overlay_artifact_id": 16527045695,
     "validation_run_id": 48793400767,
@@ -412,6 +414,22 @@
         "exact M700A CC BY-SA 4.0 photo"
       ],
       "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "path": "enrichment/research/verified-model-packages/toyota-camry-xv50-xv70-jp-regional-variants-2026-12-12.json",
+      "configuration_profiles": 4,
+      "notable_evidence": [
+        "AVV50 / 2AR-FXE / 2,493 cc / 2011-09 to 2017-07",
+        "AXVH70 2WD / A25A-FXS / 3NM / 4.0 Ah Li-ion traction battery",
+        "AXVH75 E-Four / A25A-FXS / 3NM+1MM / 6.5 Ah NiMH traction battery",
+        "Australia RHD AXVH70R-AEXDBQ / CVT / 2020-08 to 2021-02",
+        "Toyota owner-manual oil, coolant, transaxle, rear-drive, brake, battery and tyre specifications",
+        "Swiss 1TB180 approval retained as market-specific",
+        "Four OEM part numbers; fitment publication pending",
+        "XV70 photograph with CC BY-SA 4.0 terms"
+      ],
+      "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW"
     }
   ],
   "identifier_resolution": {
@@ -424,6 +442,11 @@
     "namespace_exceptions": 15,
     "descriptive_transmission_assignments": 246,
     "production_master_modified": false,
-    "production_eligible": false
+    "production_eligible": false,
+    "camry_wmi_case_review": {
+      "cases_reviewed": 2,
+      "fully_resolved": 0,
+      "finding": "JT and 4T remain incomplete two-character prefixes; JTN, 4T1 and 4T4 are source-backed market/plant candidates only."
+    }
   }
 }

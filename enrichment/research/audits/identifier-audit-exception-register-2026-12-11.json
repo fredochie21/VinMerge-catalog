@@ -281,27 +281,56 @@
       "canonical_model_id": "TOYOTA_CAMRY",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
-      "source_ref": null,
-      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "source_ref": "nhtsa_camry_wmi_2007_2011",
+      "provenance_status": "PARTIAL_PREFIX_MARKET_AND_PLANT_CANDIDATES_DOCUMENTED_EXACT_ASSIGNMENT_PENDING",
       "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
       "resolution_evidence": [
-        "nhtsa_vin_handbook"
+        {
+          "source_ref": "nhtsa_wmi_three_character_rule",
+          "claim": "WMI is three characters; a two-character prefix cannot be promoted to a complete WMI."
+        },
+        {
+          "source_ref": "nhtsa_camry_wmi_2007_2011",
+          "claim": "Historical Camry plant mappings include 4T1 (TMMK), 4T4 (SIA) and JTN (Tsutsumi); prefix alone does not distinguish plant."
+        }
       ],
       "resolved_value": null,
-      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
+      "resolution_note": "49 CFR 565.4(a) requires three WMI characters. Toyota T-SB-0039-15 documents 4T1 for TMMK and 4T4 for SIA Camry/Camry HV in 2007-2011. 4T remains plant-dependent and cannot be assigned uniquely without full VIN and plant.",
+      "source_refs": [
+        "nhtsa_wmi_three_character_rule",
+        "nhtsa_camry_wmi_2007_2011"
+      ],
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_CAMRY",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
-      "source_ref": null,
-      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "source_ref": "toyota_camry_rhd_partsouq_2020",
+      "provenance_status": "PARTIAL_PREFIX_MARKET_AND_PLANT_CANDIDATES_DOCUMENTED_EXACT_ASSIGNMENT_PENDING",
       "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
       "resolution_evidence": [
-        "nhtsa_vin_handbook"
+        {
+          "source_ref": "nhtsa_wmi_three_character_rule",
+          "claim": "WMI is three characters; a two-character prefix cannot be promoted to a complete WMI."
+        },
+        {
+          "source_ref": "nhtsa_camry_wmi_2007_2011",
+          "claim": "Historical Camry plant mappings include 4T1 (TMMK), 4T4 (SIA) and JTN (Tsutsumi); prefix alone does not distinguish plant."
+        },
+        {
+          "source_ref": "toyota_camry_rhd_partsouq_2020",
+          "claim": "A VIN-scoped 2020 Australia RHD AXVH70R catalogue example begins JTN; this resolves only that example."
+        }
       ],
       "resolved_value": null,
-      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
+      "resolution_note": "49 CFR 565.4(a) requires three WMI characters. Toyota T-SB-0039-15 documents JTN for 2007-2011 Tsutsumi Camry/Camry HV; a VIN-scoped 2020 Australia RHD AXVH70R catalogue example begins JTN. JT remains incomplete and cannot be assigned globally without the actual VIN and plant.",
+      "source_refs": [
+        "nhtsa_wmi_three_character_rule",
+        "nhtsa_camry_wmi_2007_2011",
+        "toyota_camry_rhd_partsouq_2020"
+      ],
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COASTER",
@@ -4916,6 +4945,24 @@
       "url": "https://www.mitsubishi-fuso.com/en/product/new-super-great/",
       "locator": "Official Super Great product page explicitly identifies chassis model FS84VVZ1TC.",
       "authority": "OEM_PRIMARY"
+    },
+    "nhtsa_wmi_three_character_rule": {
+      "publisher": "NHTSA/eCFR",
+      "authority": "US_FEDERAL_REGULATION",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-565/section-565.4",
+      "locator": "49 CFR 565.4(a): WMI is first three VIN characters"
+    },
+    "nhtsa_camry_wmi_2007_2011": {
+      "publisher": "NHTSA/Toyota Motor Sales USA",
+      "authority": "OEM_TSB_PUBLISHED_BY_NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10141610-9999.pdf#page=3",
+      "locator": "Toyota T-SB-0039-15 Rev1 p.3: 2007-2011 Camry/Camry HV TMMK=4T1, SIA=4T4, Tsutsumi=JTN"
+    },
+    "toyota_camry_rhd_partsouq_2020": {
+      "publisher": "PartSouq Toyota EPC mirror",
+      "authority": "THIRD_PARTY_VIN_SCOPED_EPC_MIRROR",
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2020/CAMRY-HYBRID/AXVH70R-AEXDBQ/category/1/vin/JTNBA3HK003002595",
+      "locator": "2020-11 AXVH70R-AEXDBQ; RHD Australia; sample VIN begins JTN"
     }
   },
   "resolution_summary": {
