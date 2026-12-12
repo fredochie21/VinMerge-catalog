@@ -191,9 +191,9 @@
     "Continue the remaining 330 unprofiled batched models and 183 unreserved outside-batch models (513 total); preserve the 20 Gemini reservations. Toyota Rush and Fortuner are now in committed research packages pending independent review.",
     "Resolve the 76 incomplete two-character WMI prefixes from full VIN/manufacturer/market evidence; obtain model-specific support for the six remaining ZACC cases; do not assign WMI from a partial prefix.",
     "Identifier resolution: 83/83 WMI exception cases documented (76 incomplete prefixes, 1 ZAC Renegade resolved, 6 ZACC model scopes unproven); all 15 namespace cases source-backed with target mapping pending schema approval; 24/78 duplicate groups classified/reclassified, 54 unadjudicated and 59 with provenance gaps; 2/246 descriptive transmission assignments source-backed, 244 unresolved. Production gate remains blocked.",
-    "Review the 987 fitment records for exact vehicle applicability, OEM supersession, rights and commercial data reuse; eight original Toyota supplier/OE candidates plus four Fortuner EPC part-number applications remain review-only and unapproved.",
-    "Review the 880 maintenance records for OEM manual/service-note support, exact engine/transmission/market applicability and actual service intervals; Fortuner now has Toyota-approved 1GD GUN156/Australia data, but 2GD/2TR and Kenya schedules remain open.",
-    "Review the 812 image candidates for exact variant match, commercial-use rights, attribution/share-alike obligations, file hash and asset ingestion approval; the Fortuner GUN156 Legender CC BY-SA 4.0 candidate has rights metadata reviewed but is not mirrored.",
+    "Continue model-by-model review of the 987 fitment candidates. Rush's two VIC filter candidates are supplier-source-backed and Toyota EPC-mirror corroborated, but remain unapproved pending exact VIN and commercial reuse review. Preserve all source payload references and do not infer fitment from shared model names.",
+    "Continue review of 880 maintenance records. Rush's CAP oil refill reference is corroborated by Toyota owner manual; service intervals, battery group/CCA and market-specific maintenance schedules remain open.",
+    "Continue rights review of 812 image candidates. Rush's Commons author-dedicated public-domain candidate has license terms recorded, but visual match and local asset acquisition remain pending; do not treat metadata as image ingestion approval.",
     "Continue populating the 825×19 technical field matrix with independently validated source claims; keep pending-market-review distinct from OEM-approved and production-eligible.",
     "Keep PR #19 open and draft; recompare with upstream main before controlled file-level integration and preserve Phase 2 and Parts Product Master contracts."
   ],
@@ -211,7 +211,7 @@
     "total_field_slots": 15675,
     "models_with_field_evidence": 11,
     "fields_with_external_source_evidence": 123,
-    "direct_field_values_recorded": 356,
+    "direct_field_values_recorded": 358,
     "evidence_models": [
       "JEEP_RENEGADE",
       "MAZDA_BIANTE",
@@ -470,13 +470,14 @@
       "path": "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
       "configuration_profiles": 3,
       "notable_evidence": [
-        "CBA/ABA-J200E FR 4AT; CBA/ABA-J210E full-time 4WD 4AT/5MT",
-        "3SZ-VE 1,495 cc, 80 kW/109 PS",
-        "Toyota 2010 owner manual engine oil, ATF, gear oil, coolant, brake fluid, tyre and wheel specifications",
-        "DENSO Toyota OE spark plug 90048-51188-000 / SXU22PR9",
-        "Two Commons photographs with public-domain and CC BY-SA 3.0/GFDL terms recorded"
+        "Three Toyota OEM-backed first-generation Japan-market configurations: J200E FR/4AT; J210E full-time 4WD/4AT; J210E full-time 4WD/5MT.",
+        "3SZ-VE 1,495 cc, 80 kW/109 PS; Toyota Global/U-Car plus MLIT ABA-J200E regulatory snapshot corroboration.",
+        "Toyota 2010 owner manual and CAP Style J200･210E oil refill reference agree: 2.9 L oil-only / 3.2 L with filter; ATF T-IV 4.6 L; coolant 5.5 L MT / 5.8 L AT; tyre 215/65R16 98S and 16×6J wheels.",
+        "DENSO spark plug Toyota OE 90048-51188-000 / SXU22PR9.",
+        "VIC oil filter C-932 / OE 15601-97202 and air filter A-1016 / OE 17801-B1010 cross-checked against Toyota EPC catalogue mirrors; oil-filter supersession 15601-B2030 recorded. Final VIN fitment and commercial data reuse approval remain pending.",
+        "One JDM Commons public-domain author-dedication photo and one J210E CC BY-SA 3.0/GFDL photo rights-recorded; visual review and local asset mirror remain pending."
       ],
-      "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW"
+      "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW; JDM_FITMENT_AND_MAINTENANCE_CROSSCHECKED"
     }
   ],
   "identifier_resolution": {
