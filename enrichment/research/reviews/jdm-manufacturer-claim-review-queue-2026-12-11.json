@@ -10106,6 +10106,1536 @@
       }
     },
     {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_ZVW30_2ZRFXE_3JM_P410",
+      "derived_record_ref": "sha256:9e8abed28d80c04431d174e345d9eb1c19925c7ef7af49c6e395a96be3c3e326",
+      "derived_record_sha256": "9e8abed28d80c04431d174e345d9eb1c19925c7ef7af49c6e395a96be3c3e326",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW30 / third generation",
+        "market_scope": [
+          "Japan",
+          "United States"
+        ],
+        "production_period": "2009-04 to 2015-12",
+        "drivetrain": "2WD",
+        "source_ids": [
+          "toyota_prius_2010_service_manual_p410",
+          "toyota_prius_2014_owner_manual",
+          "toyota_prius_epc_xw30_oil_filter",
+          "toyota_prius_epc_xw30_air_filter",
+          "cap-oil-2024",
+          "nhtsa_toyota_prius_2010_model_label"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_ZVW50_2ZRFXE_1NM_P610",
+      "derived_record_ref": "sha256:7ad80a40f5a0a35256bd7f460d4555ccae42252ee08af044786c26cc51bf9c0c",
+      "derived_record_sha256": "7ad80a40f5a0a35256bd7f460d4555ccae42252ee08af044786c26cc51bf9c0c",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW50 / fourth generation",
+        "market_scope": [
+          "Japan",
+          "Europe",
+          "Switzerland"
+        ],
+        "production_period": "2015-11 to 2018-12",
+        "drivetrain": "2WD",
+        "source_ids": [
+          "toyota_prius_2015_owner_manual",
+          "toyota_prius_2016_service_manual_p610",
+          "vic-2019",
+          "fedro-tas-tyres",
+          "toyota_prius_toyota_tech_eu_zvw50_code"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_ZVW51_2ZRFXE_1NM_P610",
+      "derived_record_ref": "sha256:ea138a5b26db30c7527724d946e50d26cf76be459d890b32220f4e72398a3143",
+      "derived_record_sha256": "ea138a5b26db30c7527724d946e50d26cf76be459d890b32220f4e72398a3143",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW50 / fourth generation facelift",
+        "market_scope": [
+          "Japan"
+        ],
+        "production_period": "2015-12 to 2023-01; 6AA type from 2020-07",
+        "drivetrain": "2WD",
+        "source_ids": [
+          "toyota_prius_2015_owner_manual",
+          "toyota_prius_flat_rate_manual_p610",
+          "mlit-2022-mlit-gas"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_ZVW55_2ZRFXE_1NM1MM_P610_AWD",
+      "derived_record_ref": "sha256:1df95027e3c5a8d0d2324051a51fc37199a218bb714f3f4100902f76a608fc83",
+      "derived_record_sha256": "1df95027e3c5a8d0d2324051a51fc37199a218bb714f3f4100902f76a608fc83",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW50 / fourth generation E-Four",
+        "market_scope": [
+          "Japan",
+          "Australia"
+        ],
+        "production_period": "2015-12 to 2022-12; Australia approval 2018-01 to 2022-12",
+        "drivetrain": "AWD / E-Four",
+        "source_ids": [
+          "toyota_prius_2015_owner_manual",
+          "toyota_prius_flat_rate_manual_p610",
+          "toyota_prius_australia_zvw55_approval"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_MXWH60_M20AFXS_1VM_PB10",
+      "derived_record_ref": "sha256:d504986d38cc0ffd4c801d7c522a751c2c918e52d531372e24918adfcbf191ef",
+      "derived_record_sha256": "d504986d38cc0ffd4c801d7c522a751c2c918e52d531372e24918adfcbf191ef",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW60 / fifth generation HEV",
+        "market_scope": [
+          "Japan"
+        ],
+        "production_period": "2022-12 onward",
+        "drivetrain": "2WD",
+        "source_ids": [
+          "toyota_prius_xw60_2023_catalog",
+          "toyota_prius_xw60_2023_transaxle_matrix",
+          "toyota_prius_2026_owner_manual_hev"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_MXWH65_M20AFXS_1VM1WM_PB10Q810_AWD",
+      "derived_record_ref": "sha256:ebac1f020e5a5aa3dc1f321d3aa484684df74152a37505c43b99278cea1f745f",
+      "derived_record_sha256": "ebac1f020e5a5aa3dc1f321d3aa484684df74152a37505c43b99278cea1f745f",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW60 / fifth generation HEV E-Four",
+        "market_scope": [
+          "Japan"
+        ],
+        "production_period": "2022-12 onward",
+        "drivetrain": "E-Four AWD",
+        "source_ids": [
+          "toyota_prius_xw60_2023_catalog",
+          "toyota_prius_xw60_2023_transaxle_matrix",
+          "toyota_prius_2026_owner_manual_hev"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_ZVW60_2ZRFXE_1VM_PA10",
+      "derived_record_ref": "sha256:de497123db84b89067a9e612beeeca86b0f93f01bbcc87e9e89a5c1fe2362d94",
+      "derived_record_sha256": "de497123db84b89067a9e612beeeca86b0f93f01bbcc87e9e89a5c1fe2362d94",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW60 / fifth generation 1.8 HEV",
+        "market_scope": [
+          "Japan"
+        ],
+        "production_period": "2022-12 onward",
+        "drivetrain": "2WD",
+        "source_ids": [
+          "toyota_prius_xw60_2023_catalog",
+          "toyota_prius_xw60_2023_transaxle_matrix",
+          "toyota_prius_2026_owner_manual_hev"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_ZVW65_2ZRFXE_1VM1WM_PB10Q810_AWD",
+      "derived_record_ref": "sha256:61e255c30cda566ecb3c1baa7221bda30d923874e957d6c331a9b760446e4101",
+      "derived_record_sha256": "61e255c30cda566ecb3c1baa7221bda30d923874e957d6c331a9b760446e4101",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW60 / fifth generation 1.8 HEV E-Four",
+        "market_scope": [
+          "Japan"
+        ],
+        "production_period": "2022-12 onward",
+        "drivetrain": "E-Four AWD",
+        "source_ids": [
+          "toyota_prius_xw60_2023_catalog",
+          "toyota_prius_xw60_2023_transaxle_matrix",
+          "toyota_prius_2026_owner_manual_hev"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "canonical_model_ids": [
+        "TOYOTA_PRIUS"
+      ],
+      "profile_key": "TOYOTA_PRIUS_MXWH61_M20AFXS_1VM_PB12_PHEV",
+      "derived_record_ref": "sha256:11246d0c24f0f1df3cb2b7de2eb8f389a2691d327100c63166860283b2096380",
+      "derived_record_sha256": "11246d0c24f0f1df3cb2b7de2eb8f389a2691d327100c63166860283b2096380",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PRIUS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_PRIUS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "プリウス",
+              "engine": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 39,
+                "source_model_label": "プリウス",
+                "manufacturer_type_approval_code": "6AA-ZVW51",
+                "engine_code_as_reported": "2ZR\n（内燃機関）\n1NM\n（電動機）",
+                "displacement_l": 1.797,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0017",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Prius",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q213115",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Prius",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_PRIUS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "PRIUS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 98,
+                "source_frame_as_reported": "ZVW50",
+                "source_type_code": "DAA-ZVW50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-12",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Prius",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89414,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB140",
+                "type_as_reported": "XW5",
+                "variant": "ZVW50L-AHXEBW",
+                "version": null,
+                "vin_prefix": "JTDK.3FU.........",
+                "approval_date": "2020-08-17",
+                "selection_method": "exact_label_or_explicit_model_family_pattern"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_PRIUS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PRIUS",
+              "engine": "2ZRFXE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 17,
+                "frame_code_as_reported": "ZVW30",
+                "engine_code_as_reported": "2ZRFXE",
+                "build_from": "2009-05",
+                "build_to": "2015-12",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XW60 / fifth generation PHEV",
+        "market_scope": [
+          "Japan",
+          "Australia"
+        ],
+        "production_period": "2022-12 to 2025-02 (Australian approval scope)",
+        "drivetrain": "FWD",
+        "source_ids": [
+          "toyota_prius_2026_owner_manual_phev",
+          "toyota_prius_australia_mxwh61_approval"
+        ]
+      }
+    },
+    {
       "manufacturer_batch_path": "enrichment/research/nissan-export-configurations-batch-004-2026-12-11.json",
       "canonical_model_id": "NISSAN_X_TRAIL",
       "canonical_model_ids": [
