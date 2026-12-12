@@ -593,11 +593,39 @@
           "rotation_interval_km": 5000,
           "status": "OEM_OWNER_MANUAL_TYRE_DATA",
           "note": "Pressure is placard dependent. Manual does not state PCD, offset or centre bore."
+        },
+        {
+          "source_id": "toyota_fj_factory_wheels_2012",
+          "market": "Japan",
+          "production": "2012-07 revision onward, GSJ15W",
+          "factory_fitments": [
+            {
+              "grade": "Standard / Color Package / Off-road Package",
+              "size": "265/70R17 115S",
+              "wheel": "17x7.5J",
+              "offset_mm": 15
+            },
+            {
+              "grade": "Color Package option",
+              "size": "245/60R20 107H",
+              "wheel": "20x7J",
+              "offset_mm": 15
+            }
+          ],
+          "pcd_mm": 139.7,
+          "stud_count": 6,
+          "centre_bore_mm": 106,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
         }
       ],
       "unresolved": [
         "Manual directs confirmation on driver-side tyre placard. Rim dimensions, PCD, offset and centre bore not stated.",
-        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment."
+        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment.",
+        "Toyota Japan factory wheel FAQ is grade-specific and 2012 revision; confirm 20-inch option and current placard. Tyre pressure comes from 2014 owner manual and is 220 kPa front/rear for the listed sizes."
       ]
     },
     "imagery_rights_cleared": {
@@ -646,7 +674,10 @@
     "toyotaepc_fj_ignition",
     "partsouq_innova_glowplug",
     "toyotaepc_innova_glowplug",
-    "partsouq_markx_ignition"
+    "partsouq_markx_ignition",
+    "toyota_fj_factory_wheels_2010",
+    "toyota_fj_factory_wheels_2011",
+    "toyota_fj_factory_wheels_2012"
   ],
   "source_registry": {
     "fj": {
@@ -763,6 +794,18 @@
       "url": "https://partsouq.com/catalogs/toyota/diagram/frame/grx1306067043/cl2ap/engine-fuel-tool-s8gssh/ignition-coil-spark-plug-glow-plug-d8guld/plain/",
       "title": "PartSouq — Toyota Mark X GRX130 ignition coil diagram",
       "scope": "Japan GRX130 4GR-FSE; 90919-02256, six coils, production 2009-10 to 2016-11; related GRX135 and GRX133 engine family listed in catalogue."
+    },
+    "toyota_fj_factory_wheels_2010": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_fjcruiser_149857.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — FJ Cruiser 2010-11"
+    },
+    "toyota_fj_factory_wheels_2011": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_fjcruiser_162611.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — FJ Cruiser 2011-11"
+    },
+    "toyota_fj_factory_wheels_2012": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_fjcruiser_173032.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — FJ Cruiser 2012-07"
     }
   },
   "unresolved_exceptions": [
