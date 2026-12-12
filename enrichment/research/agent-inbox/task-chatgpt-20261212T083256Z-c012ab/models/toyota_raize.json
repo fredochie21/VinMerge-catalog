@@ -376,11 +376,20 @@
           "market": "Kenya",
           "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
           "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.473",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval_km": 5000,
+          "classification": "OEM_OWNER_MANUAL_MAINTENANCE_TASK_NOT_ENGINE_OIL_INTERVAL"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
-        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet."
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+        "Engine oil replacement interval is in separate Maintenance Note; not extracted from owner's manual."
       ]
     },
     "fluids_engine_trans": {
@@ -467,17 +476,54 @@
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.607",
+          "market": "Japan",
+          "battery_type_codes": {
+            "petrol_without_electric_parking_brake": "M-42",
+            "petrol_with_electric_parking_brake": "N-55",
+            "hybrid_auxiliary": "LN0"
+          },
+          "status": "OEM_OWNER_MANUAL_BATTERY_TYPE"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Manual provides battery type codes only; chemistry, exact dimensions, Ah, CCA and terminal polarity not specified. Do not infer those from JIS code without a manufacturer battery catalogue."
       ]
     },
     "tyres_wheels": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.608",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "195/65R16 92H",
+              "wheel": "16x6J",
+              "front_kpa": 240,
+              "rear_kpa": 240
+            },
+            {
+              "size": "195/60R17 90H",
+              "wheel": "17x6J",
+              "front_kpa": 240,
+              "rear_kpa": 240
+            }
+          ],
+          "spare": {
+            "size": "T135/80D16 101M",
+            "wheel": "16x4T",
+            "pressure_kpa": 420
+          }
+        }
+      ],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "PCD, offset and centre bore not stated; confirm grade and placard."
       ]
     },
     "imagery_rights_cleared": {
