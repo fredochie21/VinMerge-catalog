@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "RAIZE_1KR_VET_GS_YUASA_BATTERY_APPLICATION_020_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "5c513d75763eeb1a441f4cb350b958735a662ea3",
+  "sources": {
+    "fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%97%EF%BD%B2%EF%BD%BD%EF%BE%9E",
+      "scope": "A200A/A210A 1KR-VET 2019-11 onward, ISS, M-42 standard/cold."
+    },
+    "product": {
+      "url": "https://shop.kts-web.com/products/er-m-42-55b20l-qq-e-3694k",
+      "scope": "GS Yuasa ER-M-55/55B20L replacement for M-42; 42Ah/20h; dimensions 197x128x202/227mm."
+    }
+  },
+  "finding": "GS Yuasa official vehicle application database lists M-42 for Toyota Raize A200A 2WD and A210A 4WD with 1KR-VET, from 2019-11, ISS, standard and cold-climate. GS Yuasa ECO.R replacement ER-M-55/55B20L is 12V, 42Ah/20h, 197x128x202/227mm; CCA not published in retrieved product sheet.",
+  "unresolved": [
+    "Exact grade/EPB option must be checked; A201A WA-VE/N-55 rows are not part of the assigned 1KR-VET variant.",
+    "No CCA or installed terminal layout in retrieved manufacturer product specification; verify actual battery label."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}

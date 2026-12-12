@@ -656,10 +656,40 @@
             "BATTERY-N55-GS-ASTRA-ISS"
           ],
           "status": "OEM_OWNER_MANUAL_BATTERY_TYPE"
+        },
+        {
+          "source_id": "gs_yuasa_raize_fitment",
+          "market": "Japan",
+          "model_codes": [
+            "5BA-A200A",
+            "5BA-A210A",
+            "3BA-A210A"
+          ],
+          "engine": "1KR-VET 1.0L turbo",
+          "drive": "2WD/4WD",
+          "production": "2019-11 onward",
+          "environment": "ISS",
+          "standard": "M-42",
+          "cold": "M-42",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_spec_ref": "BATTERY-M42-GS-YUASA-ER-M55",
+          "capacity_ah_20hr": 42,
+          "cca_a": null,
+          "dimensions_mm": {
+            "length": 197,
+            "width": 128,
+            "case_height": 202,
+            "total_height": 227
+          },
+          "status": "MANUFACTURER_PRODUCT_SPEC"
         }
       ],
       "unresolved": [
-        "Manufacturer product data provide dimensions/capacity/CCA for product variants, but M42/N55 codes are available from multiple product lines with different ratings. Confirm installed brand/part number, grade, EPB and charging strategy. Battery polarity and exact installed product remain unverified."
+        "Manufacturer product data provide dimensions/capacity/CCA for product variants, but M42/N55 codes are available from multiple product lines with different ratings. Confirm installed brand/part number, grade, EPB and charging strategy. Battery polarity and exact installed product remain unverified.",
+        "GS Yuasa application lists M-42 for A200A/A210A 1KR-VET ISS. Electric parking-brake variant/other A201A WA-VE is outside this assigned 1KR-VET profile and must not be conflated. CCA not published."
       ]
     },
     "tyres_wheels": {
@@ -775,7 +805,9 @@
     "toyotaepc_premio_ignition",
     "partsouq_premio_ignition",
     "toyotaepc_ractis_ignition",
-    "toyotaepc_raize_ignition"
+    "toyotaepc_raize_ignition",
+    "gs_yuasa_raize_fitment",
+    "gs_yuasa_m42_product"
   ],
   "source_registry": {
     "raize": {
@@ -892,6 +924,16 @@
       "url": "https://toyotaepc.com/toyota/raize/GR/ignition-coil-spark-plug-glow-plug",
       "title": "ToyotaEPC — Raize ignition coil and spark plug",
       "scope": "A200A/A210A 1KR-VET; 90919-02281 from 2019-10."
+    },
+    "gs_yuasa_raize_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%97%EF%BD%B2%EF%BD%BD%EF%BE%9E",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan 5BA-A200A/A210A 1KR-VET 1.0 turbo ISS, 2019-11 onward: M-42 standard and cold climate."
+    },
+    "gs_yuasa_m42_product": {
+      "url": "https://shop.kts-web.com/products/er-m-42-55b20l-qq-e-3694k",
+      "title": "GS Yuasa ECO.R Revolution M-42 replacement battery product specification",
+      "scope": "12V, 42Ah/20h, 197x128x202/227mm; CCA not stated."
     }
   },
   "unresolved_exceptions": [
