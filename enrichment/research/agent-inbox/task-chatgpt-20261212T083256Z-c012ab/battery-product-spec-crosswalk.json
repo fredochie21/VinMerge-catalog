@@ -13,7 +13,8 @@
     "gs_astra_iss": "https://www.gs.astra.co.id/media/olofri3l/automotive_gs_iss.pdf",
     "gs_yuasa_hybrid_auxiliary": "https://gyb.gs-yuasa.com/products/car/eco-r-hybrid-v2/",
     "exide_mldin66": "https://www.exidecare.com/find-exide/products/exide-mileage/mldin66",
-    "innova_crysta_battery_supplier": "https://www.batteryboss.in/car-batteries/toyota/toyota-innova-crysta-diesel"
+    "innova_crysta_battery_supplier": "https://www.batteryboss.in/car-batteries/toyota/toyota-innova-crysta-diesel",
+    "gs_yuasa_hj_series": "https://gyb.gs-yuasa.com/assets/data/catalog_car_2021.5.pdf#page=5 (GS Yuasa official HJ battery catalogue; exact HJ-55D23L-C product row)"
   },
   "product_specs": [
     {
@@ -372,13 +373,33 @@
       "dimensions_mm": null,
       "source": "innova_crysta_battery_supplier",
       "applicability_note": "Retailer lists this for Innova Crysta Diesel; no manufacturer dimensions/CCA retrieved."
+    },
+    {
+      "id": "BATTERY-HJ-55D23L-C-GS-YUASA",
+      "type_code": "55D23L-C",
+      "manufacturer": "GS Yuasa HJ series",
+      "chemistry": "Lead-acid automotive battery; exact plate technology not stated in retrieved manufacturer catalogue",
+      "capacity_ah_5hr": 48,
+      "capacity_ah_20hr": null,
+      "cca_a": null,
+      "dimensions_mm": {
+        "length": 232,
+        "width": 173,
+        "case_height": 202,
+        "total_height": 225
+      },
+      "weight_kg": 18.5,
+      "normal_charge_current_a": 4.8,
+      "terminal_layout": "L (type code suffix)",
+      "terminal_type": "Protruding terminal (manufacturer catalogue)",
+      "source": "gs_yuasa_hj_series",
+      "applicability_note": "Exact manufacturer model HJ-55D23L-C. GS Yuasa catalogue associates this special-fitment battery with Toyota Crown and Auris; GS Yuasa vehicle application database lists 55D23L-C as standard fitment for Crown S200 GRS200/201/202/203 and GRS204. CCA and 20-hour capacity are not published in the retrieved HJ product table."
     }
   ],
   "unresolved_codes": [
-    "55D23L-C: exact suffix variant not mapped to a manufacturer product specification; do not assume Y5-55D23L is a drop-in equivalent.",
-    "S65D26L: Toyota hybrid auxiliary-battery application code found, but no product specification matched.",
     "M42/N55/Q55/S-85: idle-stop products; do not substitute a standard flooded battery without checking vehicle charging strategy and battery-management requirements.",
     "JIS type code does not define one universal CCA/capacity across manufacturers; product-line differences are demonstrated by the two 55D23L references.",
-    "M42, N55 and Q85 can map to different manufacturer product series with different capacity/CCA; use exact product label and vehicle application, not the type code alone."
+    "M42, N55 and Q85 can map to different manufacturer product series with different capacity/CCA; use exact product label and vehicle application, not the type code alone.",
+    "HJ-55D23L-C product specifications are now mapped at 5-hour capacity and dimensions; 20-hour capacity and CCA remain unpublished in the retrieved GS Yuasa HJ catalogue. Do not substitute Y5-55D23L or infer CCA."
   ]
 }
