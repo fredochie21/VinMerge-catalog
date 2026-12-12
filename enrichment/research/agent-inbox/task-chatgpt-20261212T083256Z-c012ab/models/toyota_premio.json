@@ -357,11 +357,20 @@
           "market": "Kenya",
           "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
           "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.285",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval": "At every regular inspection",
+          "classification": "OEM_MAINTENANCE_TASK_NOT_FIXED_KM_INTERVAL"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
-        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet."
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+        "Periodic maintenance schedule is in separate Maintenance Note; engine oil interval not published in this manual."
       ]
     },
     "fluids_engine_trans": {
@@ -443,17 +452,55 @@
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
-      "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
-      ]
-    },
-    "tyres_wheels": {
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Owner manual battery-care section does not provide starter battery chemistry, case size, Ah, CCA or polarity."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.364",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "185/65R15 88S",
+              "wheel": "15x6J",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            },
+            {
+              "size": "195/65R15 91S",
+              "wheel": "15x6J",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            },
+            {
+              "size": "195/55R16 87V",
+              "wheel": "16x6J",
+              "front_kpa": 220,
+              "rear_kpa": 200
+            }
+          ],
+          "spares": [
+            {
+              "size": "T125/70D16 96M",
+              "wheel": "16x4T",
+              "pressure_kpa": 420
+            },
+            {
+              "size": "T135/80D16 101M",
+              "wheel": "16x4T",
+              "pressure_kpa": 420
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "Manual does not specify PCD, offset or centre bore; confirm exact grade placard and hub before wheel interchange."
       ]
     },
     "imagery_rights_cleared": {
