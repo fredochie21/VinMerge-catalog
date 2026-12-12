@@ -5,7 +5,7 @@
   "status": "RESEARCH_ONLY_NO_PRODUCTION_PROMOTION",
   "repository": "fredochie21/VinMerge-catalog",
   "research_branch": "research/audit-continuation-2026-12-11",
-  "research_commit": "7db05999ab9b850056c7b71e3dab62baadb6aaa6",
+  "research_commit": "215e542452eae5040f74eebfe899d47d19f02cca",
   "authoritative_vehicle_universe": {
     "canonical_models": 825,
     "manufacturers": 85,
@@ -16,18 +16,18 @@
   "research_coverage_snapshot": {
     "manufacturer_batches": 51,
     "models_in_batches": 622,
-    "models_with_configuration_profiles": 288,
-    "configuration_profile_records": 318,
-    "unprofiled_batched_models": 334,
+    "models_with_configuration_profiles": 289,
+    "configuration_profile_records": 320,
+    "unprofiled_batched_models": 333,
     "models_outside_batches": 203,
     "outside_batch_models_unreserved": 183,
     "gemini_reserved_models": 20,
     "gemini_task_id": "task-gemini-20261210T063739Z-ffe45f",
     "gemini_task_status": "queued",
     "gemini_output_artifact": null,
-    "unreserved_models_remaining": 517,
-    "model_packages_committed": 3,
-    "model_configurations_added": 7
+    "unreserved_models_remaining": 516,
+    "model_packages_committed": 4,
+    "model_configurations_added": 9
   },
   "jdm_evidence_pilot": {
     "branch": "enrich/evidence-pilot-jdm-2026-12-06",
@@ -54,28 +54,28 @@
     "exact_profile_key_overlap_with_manufacturer_batches": 0,
     "note": "All 3,258 crosswalk profile references resolve to exact source batch/key entries across 63 batches. No payloads copied. Exact profile-key overlap with the current manufacturer batches is zero; this does not prove semantic non-overlap because 270 of the 311 manufacturer profile records have no stable profile_key and require claim/configuration-level reconciliation.",
     "claim_review_queue": {
-      "validation_run_id": 48905557765,
-      "manufacturer_profile_records": 318,
-      "canonical_models": 288,
+      "validation_run_id": 48906299423,
+      "manufacturer_profile_records": 320,
+      "canonical_models": 289,
       "records_without_stable_profile_key": 270,
-      "same_model_candidate_pairs": 1244,
+      "same_model_candidate_pairs": 1248,
       "exact_profile_key_overlap": 0,
-      "candidate_pairs_with_exact_engine_code_overlap": 116,
-      "candidate_pairs_with_exact_model_code_overlap": 16,
-      "candidate_pairs_with_both_engine_and_model_code_overlap": 14,
+      "candidate_pairs_with_exact_engine_code_overlap": 120,
+      "candidate_pairs_with_exact_model_code_overlap": 18,
+      "candidate_pairs_with_both_engine_and_model_code_overlap": 16,
       "candidate_pairs_with_exact_transmission_text_overlap": 7,
-      "candidate_pairs_with_any_exact_token_overlap": 122,
+      "candidate_pairs_with_any_exact_token_overlap": 126,
       "manufacturer_records_with_any_exact_token_overlap": 82,
       "candidate_pairs_with_exact_market_string_match": 1,
       "candidate_pair_tiers": {
-        "model_and_engine_exact": 14,
-        "engine_only_exact": 99,
+        "model_and_engine_exact": 16,
+        "engine_only_exact": 101,
         "engine_and_transmission_exact": 3,
         "model_code_only_exact": 2,
         "transmission_text_only_exact": 4
       },
       "review_status": "TRIAGE_AND_MODEL_LEVEL_ADJUDICATION_IN_PROGRESS_NOT_DUPLICATE_OR_FITMENT_APPROVAL",
-      "note": "The 1,244 candidate relationships include 31 additional references arising from seven newly committed manufacturer configuration profiles across three Toyota canonical models. Package-level adjudications preserve petrol, hybrid, turbo, JDM, Swiss regulatory and generation differences. No duplicate approval, configuration merge or fitment creation."
+      "note": "The 1,248 candidate relationships include 35 additional references from nine newly committed manufacturer configuration profiles across four Toyota canonical models. Package-level adjudications preserve exact powertrain, market, production, drivetrain and generation distinctions. No duplicate approval, configuration merge or fitment creation."
     },
     "fitment_status": {
       "total": 987,
@@ -117,30 +117,30 @@
   "customer_facing_release_gates": {
     "vehicle_decoding": {
       "status": "BLOCKED",
-      "reason": "The corrected audit reproduces 83 WMI exceptions, 78 duplicate chassis/frame groups, 15 namespace exceptions and 246 descriptive transmission assignments. One model-specific WMI (Jeep Renegade ZAC) is source-resolved; 76 two-character prefixes are classified as incomplete WMI fragments but need full VIN/market evidence; six ZACC assignments remain model-scope unresolved. Duplicate, namespace and transmission cases still require provenance-backed adjudication.",
+      "reason": "Corrected audit reproduces 83 WMI exceptions, 78 duplicate chassis/frame groups, 15 namespace exceptions and 246 descriptive transmission assignments. One model-specific WMI (Jeep Renegade ZAC) is source-resolved; 76 two-character prefixes are classified as incomplete WMI fragments but need full VIN/market evidence; six ZACC assignments remain model-scope unresolved. Duplicate, namespace and transmission cases still require provenance-backed adjudication.",
       "permitted_use": "Internal research and controlled test fixtures only."
     },
     "vehicle_specifications": {
       "status": "REVIEW_REQUIRED",
-      "reason": "Seven configuration profiles across three Toyota canonical models have been added with explicit market, period, chassis/model code, engine and transmission distinctions. They remain research packages pending independent validation and exact vehicle-level applicability checks.",
+      "reason": "Nine configuration profiles across four Toyota canonical models now have source-backed engine, chassis/model-code, production, drivetrain and transmission evidence. They remain research packages pending independent validation and exact vehicle-level applicability checks.",
       "permitted_use": "Internal research display only; no unqualified customer-facing exact-configuration claims."
     },
     "maintenance_and_fluids": {
       "status": "REVIEW_REQUIRED",
       "evidence_records": 880,
-      "reason": "Toyota owner-manual specifications are now recorded for Belta KSP92/SCP92/NCP96 and Auris NRE185H 8NR-FTS. Surf and Auris 2ZR-FAE maintenance references remain secondary-source only. Service intervals and battery specifications remain unestablished where the relevant maintenance note/manual was not available. The full 880-record evidence set remains pending review.",
+      "reason": "Toyota owner-manual specifications are recorded for Belta KSP92/SCP92/NCP96, Auris NRE185H 8NR-FTS and Passo M700A/M710A, including the Passo M-42 battery type. Surf and Auris 2ZR-FAE maintenance references remain secondary-source only. Service intervals and battery CCA/polarity remain open where not specified. The full 880-record evidence set remains pending review.",
       "permitted_use": "Internal research only; retain exact market and model-year scope."
     },
     "parts_matching": {
       "status": "BLOCKED",
       "evidence_records": 987,
-      "reason": "Seven supplier/OE part-number cross-references have been captured in three Toyota model packages. They remain pending Toyota EPC diagram/supersession checks and commercial reuse assessment; none is approved production fitment. The full 987-record set remains pending.",
+      "reason": "Eight supplier/OE part candidates have been captured in four Toyota model packages. They remain pending EPC diagram/supersession checks and commercial reuse assessment; none is approved production fitment. The full 987-record set remains pending.",
       "permitted_use": "Internal evidence review only; no automatic fitment promotion."
     },
     "vehicle_and_part_imagery": {
       "status": "BLOCKED",
       "candidate_assets": 812,
-      "reason": "Three model-specific photographs have generation/model-type evidence and documented CC BY-SA/GFDL licensing terms. No local asset copy, image hash or production ingestion has occurred; all candidate assets remain pending rights and image-quality review.",
+      "reason": "Four model-specific photographs have generation/model-type evidence and documented CC BY-SA/GFDL licensing terms. No local asset copy, image hash or production ingestion has occurred; all candidate assets remain pending rights and image-quality review.",
       "permitted_use": "Internal review only; do not publish candidates until attribution/share-alike obligations and exact asset use are approved."
     }
   },
@@ -175,31 +175,31 @@
     "production_policy": "No writes to main, no master LFS replacement, no production promotion and no DDS customer-facing release until all applicable gates pass."
   },
   "validation_evidence": {
-    "github_actions_run_id": 48905557765,
+    "github_actions_run_id": 48906299423,
     "job": "research-validation",
     "job_conclusion": "success",
-    "manufacturer_batch_coverage_validator": "PASS: 51 batches reconcile against the 825-model manufacturer index; Toyota batch coverage updated to 20 profiled canonical models / 18 pending.",
-    "manufacturer_index_and_825x19_matrix_reconciliation": "PASS: 825 models, 19 tracked fields; 6 models with field evidence; 52 evidence-backed slots / 121 direct field values pending market review; all source references resolve to committed evidence packages.",
+    "manufacturer_batch_coverage_validator": "PASS: all 51 batches reconcile against the 825-model manufacturer index; Toyota batch coverage is 21 profiled canonical models / 17 pending.",
+    "manufacturer_index_and_825x19_matrix_reconciliation": "PASS: 825 models, 19 tracked fields; 7 models with field evidence; 66 evidence-backed slots / 141 direct field values pending market review; all source references resolve to committed evidence packages.",
     "jdm_825_model_pointer_crosswalk": "PASS: 3,258/3,258 references across 63 source batches resolve to exact source batch/profile keys.",
-    "jdm_manufacturer_claim_review": "PASS: 318 manufacturer records / 288 canonical models; 270 without original stable profile keys receive derived SHA-256 references; 1,244 same-model candidate relationships triaged; 122 exact-token overlap signals; one exact market-string match; no duplicate approvals or merges.",
-    "identifier_snapshot_audit": "PASS: corrected regex reproduces 83 WMI occurrences, 78 duplicate chassis/frame groups, 15 namespace exceptions and 246 descriptive transmission assignments. Research register source-resolves one WMI; remaining provenance work remains open.",
-    "incremental_model_packages": "PASS: Toyota Hilux Surf GRN215W/1GR-FE; Auris E180 ZRE186H/2ZR-FAE, ZWE186H/2ZR-FXE and NRE185H/8NR-FTS; Belta XP90 KSP92/1KR-FE, SCP92/2SZ-FE and NCP96/2NZ-FE.",
-    "worklist": "PASS: 334 unprofiled batched models + 183 outside-batch unreserved models = 517 remaining; all 20 Gemini reservations preserved.",
+    "jdm_manufacturer_claim_review": "PASS: 320 manufacturer records / 289 canonical models; 270 without original stable profile keys receive derived SHA-256 references; 1,248 same-model candidate relationships triaged; 126 exact-token overlap signals; one exact market-string match; no duplicate approvals or merges.",
+    "identifier_snapshot_audit": "PASS: corrected regex reproduces 83 WMI occurrences, 78 duplicate chassis/frame groups, 15 namespace exceptions and 246 descriptive transmission assignments. One WMI resolved; 76 partial prefixes and six model-scope assignments remain unresolved.",
+    "incremental_model_packages": "PASS: Toyota Hilux Surf (1 profile); Auris E180 (3 profiles); Belta XP90 (3 profiles); Passo M700A/M710A (2 profiles).",
+    "worklist": "PASS: 333 unprofiled batched models + 183 outside-batch unreserved models = 516 remaining; all 20 Gemini reservations preserved.",
     "production_gate": "BLOCKED_AS_REQUIRED"
   },
   "next_actions": [
-    "Continue the remaining 334 batched and 183 unreserved outside-batch models using the existing JDM crosswalk; preserve all 20 Gemini reservations and remove models from the pending worklist only after actual source-backed profiles are committed.",
+    "Continue the remaining 333 batched and 183 unreserved outside-batch models using existing JDM evidence; preserve all 20 Gemini reservations and retire a model from the worklist only after source-backed profiles are committed.",
     "Resolve the 76 incomplete two-character WMI prefixes from full VIN/manufacturer/market evidence; obtain model-specific support for the six remaining ZACC cases; do not assign WMI from a partial prefix.",
     "Adjudicate the 78 duplicate chassis/frame groups, 15 namespace exceptions and 246 descriptive transmission assignments against original manufacturer/EPC/regulatory sources; retain exact case provenance and do not merge automatically.",
-    "Review the 987 fitment records for exact vehicle applicability, OEM supersession, rights and commercial data reuse; the seven Toyota supplier/OE references remain review-only.",
-    "Review the 880 maintenance records for OEM manual/service-note support, exact engine/transmission/market applicability and actual service intervals; battery specifications remain gaps unless a manufacturer source is found.",
+    "Review the 987 fitment records for exact vehicle applicability, OEM supersession, rights and commercial data reuse; eight Toyota supplier/OE part candidates remain review-only.",
+    "Review the 880 maintenance records for OEM manual/service-note support, exact engine/transmission/market applicability and actual service intervals; battery specifications remain incomplete where only battery type is stated.",
     "Review the 812 image candidates for exact variant match, commercial-use rights, attribution/share-alike obligations, file hash and asset ingestion approval.",
     "Continue populating the 825×19 technical field matrix with independently validated source claims; keep pending-market-review distinct from OEM-approved and production-eligible.",
-    "Keep PR #19 open and draft; recompare with upstream main before any controlled file-level integration and preserve Phase 2 and Parts Product Master contracts."
+    "Keep PR #19 open and draft; recompare with upstream main before controlled file-level integration and preserve Phase 2 and Parts Product Master contracts."
   ],
   "manufacturer_profile_key_audit": {
-    "profile_records": 318,
-    "records_with_profile_key": 48,
+    "profile_records": 320,
+    "records_with_profile_key": 50,
     "records_without_profile_key": 270,
     "duplicate_profile_keys": 0,
     "exact_key_overlap_with_jdm_pilot": 0,
@@ -209,20 +209,21 @@
     "canonical_models": 825,
     "tracked_fields": 19,
     "total_field_slots": 15675,
-    "models_with_field_evidence": 6,
-    "fields_with_external_source_evidence": 52,
-    "direct_field_values_recorded": 121,
+    "models_with_field_evidence": 7,
+    "fields_with_external_source_evidence": 66,
+    "direct_field_values_recorded": 141,
     "evidence_models": [
       "JEEP_RENEGADE",
       "MAZDA_BIANTE",
       "MAZDA_CX_8",
       "TOYOTA_4RUNNER_SURF",
       "TOYOTA_AURIS",
-      "TOYOTA_BELTA"
+      "TOYOTA_BELTA",
+      "TOYOTA_PASSO"
     ],
     "status": "RESEARCH_MATRIX_INCREMENTALLY_POPULATED_PENDING_MARKET_REVIEW",
     "jdm_crosswalk_refs_mapped_into_matrix": 0,
-    "note": "The matrix now includes source-linked model-level evidence for the three Toyota packages and the source-backed Jeep Renegade WMI. These are 52 evidence-backed field slots / 121 values across six canonical models, all pending market review. The 3,258-reference crosswalk has not been bulk-projected into the matrix; do not infer field coverage from model profile counts or same-model candidates.",
+    "note": "The matrix now contains 66 evidence-backed field slots / 141 values across seven canonical models. Four Toyota packages add nine configuration profiles and source-linked engine, maintenance, parts, tyre/wheel and image-rights references. All remain pending market review. The 3,258-reference JDM crosswalk has not been bulk-projected into every field.",
     "candidate_matrix_artifact_id": 16525419285,
     "candidate_overlay_artifact_id": 16527045695,
     "validation_run_id": 48793400767,
@@ -323,12 +324,12 @@
     "base_branch": "main",
     "base_sha": "978db851999e289414340107c7391fdaff506925",
     "head_branch": "research/audit-continuation-2026-12-11",
-    "head_sha": "7db05999ab9b850056c7b71e3dab62baadb6aaa6",
+    "head_sha": "215e542452eae5040f74eebfe899d47d19f02cca",
     "merge_base_sha": "63c7f49c26a0af00dc78821bae289293c2e4078c",
-    "commits_ahead": 299,
+    "commits_ahead": 308,
     "commits_behind": 38,
     "main_changed_paths_since_merge_base": 20,
-    "research_changed_paths_since_merge_base": 90,
+    "research_changed_paths_since_merge_base": 95,
     "overlapping_paths": [
       ".github/workflows/gap-ledger-report.yml"
     ],
@@ -354,9 +355,9 @@
     ],
     "main_tree_note": "A documentation-only research note was briefly created on main and immediately deleted; the current tree is restored, but the two add/delete commits remain in history."
   },
-  "latest_research_validation_run_id": 48905557765,
+  "latest_research_validation_run_id": 48906299423,
   "latest_research_validation_conclusion": "success",
-  "latest_research_validation_interpretation": "Research validation passed for the current incremental evidence packages, matrix source references, batch coverage, worklist, semantic triage and corrected identifier register. This does not resolve the remaining 82 WMI cases or other identifier categories and does not authorize production promotion.",
+  "latest_research_validation_interpretation": "Research validation passed for the four incremental Toyota packages, matrix source references, batch coverage, dynamic worklist, JDM pointer reconciliation, semantic triage, corrected identifier register and durable persistence. This does not resolve remaining identifier cases or authorize production promotion.",
   "research_evidence_packages": [
     {
       "canonical_model_id": "TOYOTA_4RUNNER_SURF",
@@ -396,6 +397,19 @@
         "Toyota owner-manual oil/coolant/CVT/ATF/differential/brake/tyre/wheel specifications",
         "three supplier/OE spark/filter references",
         "CC BY-SA first-generation photograph"
+      ],
+      "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "path": "enrichment/research/verified-model-packages/toyota-passo-m700a-m710a-jp-2026-12-12.json",
+      "configuration_profiles": 2,
+      "notable_evidence": [
+        "M700A 2WD / M710A 4WD / 1KR-FE / CVT",
+        "Toyota owner-manual oil, coolant, CVT, 4WD transfer/differential, brake fluid and M-42 battery type",
+        "tyre/wheel options",
+        "NGK U5496 coil candidate with OE unresolved",
+        "exact M700A CC BY-SA 4.0 photo"
       ],
       "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW"
     }
