@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_OE_PART_NUMBER_SUPERSESSION_AND_FUEL_FILTER_VARIANT_RESOLUTION_030_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "289e953290ac429f20cccb0403d1f23e5ae94939",
+  "sources": [
+    {
+      "id": "toyotaepc_premio_ignition",
+      "url": "https://toyotaepc.com/toyota/premio-allion/JP/ignition-coil-spark-plug-glow-plug?model_dir=271160",
+      "finding": "NZT260 1NZ-FE 90919-02248 05/2007-10/2010; 90919-02260 from 10/2010 replaces 02248. ZRT26# coils 90919-02252 to 07/2010, then 02258. Spark plug 90919-01253 to 03/2015 then 01275."
+    },
+    {
+      "id": "partsouq_dyna_1trfe_legacy_supersession",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/JP/2007/DYNA-TOYOACE/KDY281-PBMBY/catalog/731170/category/1/diagram/1901/illustration/195233",
+      "finding": "Dyna/Toyoace 1TR-FE TRY220/TRY230 90919-02260 is parent-linked to 90919-02248 in the EPC-derived diagram."
+    },
+    {
+      "id": "toyotaepc_coaster_fuel_filter",
+      "url": "https://toyotaepc.com/toyota/coaster/JP/fuel-filter",
+      "finding": "1GD-FTV GDB60/70/80 23300-V4010 fuel-filter assembly 2022-01 to 2025-03."
+    },
+    {
+      "id": "partsouq_coaster_fuel_filter",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2022/COASTER/GDB70L-ZGTSYV/catalog/811240/category/2/diagram/2302/illustration/230720",
+      "finding": "1GD-FTV GDB70 element 23390-36760 2022-01 to 2023-12; N04C XZB70/80 element 23390-51080 2018-01 to 2022-01."
+    }
+  ],
+  "resolutions": {
+    "dyna_1TRFE_coil": {
+      "previous_conflict": [
+        "90919-02248",
+        "90919-02260"
+      ],
+      "disposition": "SUPERSESSION_RELATIONSHIP_CONFIRMED",
+      "current_candidate": "90919-02260",
+      "legacy_number": "90919-02248",
+      "fitment_approved": false
+    },
+    "premio_1NZFE_coil": {
+      "previous_conflict": [
+        "90919-02248",
+        "90919-02260"
+      ],
+      "disposition": "OE_DATE_SPLIT_AND_NGK_SUPPLIER_INTERCHANGE_CONFIRMED",
+      "original_oe": "90919-02248 through 2010-10",
+      "replacement_oe": "90919-02260 from 2010-10",
+      "ngk_supplier_part": "U5166 / stock 48542",
+      "fitment_approved": false
+    },
+    "coaster_fuel_filter": {
+      "previous_conflict": [
+        "23300-V4010",
+        "23390-51080"
+      ],
+      "disposition": "DISTINCT_ASSEMBLY_AND_ENGINE_SPECIFIC_ELEMENTS_CONFIRMED",
+      "assembly": "23300-V4010 1GD-FTV GDB60/70/80 2022-01 to 2025-03",
+      "element_1gd": "23390-36760 1GD-FTV GDB70 2022-01 to 2023-12",
+      "element_n04c": "23390-51080 N04C XZB70/80 2018-01 to 2022-01",
+      "fitment_approved": false
+    }
+  },
+  "limits": [
+    "Current 2021+ Dyna TRY230 90919-02260 remains PartSouq/NGK-derived candidate, not Toyota dealer VIN-specific fitment approval.",
+    "Coaster 23390-36760 is verified only for GDB70 2022-2023; no inference to GDB60/GDB80 or later years.",
+    "No parts candidate in these packages is approved for production."
+  ],
+  "controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  }
+}

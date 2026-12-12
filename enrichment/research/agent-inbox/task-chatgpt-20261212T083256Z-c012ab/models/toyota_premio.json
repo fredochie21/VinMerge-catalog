@@ -179,7 +179,8 @@
             "toyota_premio_epc",
             "ngk_premio_coil"
           ],
-          "status": "EPC_SUPERSESSION_AND_SUPPLIER_CROSS_REFERENCE_CONFLICT_REVIEW"
+          "status": "EPC_SUPERSESSION_CONFIRMED_AND_NGK_SUPPLIER_INTERCHANGE",
+          "note": "Toyota EPC-derived catalog establishes OE 90919-02248 from 2007-05 to 2010-10 and 90919-02260 from 2010-10 as its replacement. NGK U5166 supplier application spans 2007-06 to 2014-08 and cross-references the later OE number; this is a replacement cross-reference, not evidence that 02260 was the original OE from 2007. Exact fitment still requires VIN/build-date check."
         },
         {
           "part_number": "90919-02248",
@@ -277,7 +278,7 @@
       ],
       "unresolved": [
         "Toyota EPC and NGK application dates differ for 2007–2010 NZT260. 90919-02260 is EPC replacement from 10/2010; confirm Toyota VIN-specific applicability for pre-10/2010 cars before supply. No fitment approved.",
-        "1NZ-FE ignition-coil timeline conflicts with NGK application list; retain Toyota EPC split 90919-02248 to 2010-10 then 02260, and quarantine supplier cross-reference until Toyota dealer VIN lookup."
+        "The 1NZ-FE coil date discrepancy is resolved as an OE supersession/supplier-interchange relationship: 90919-02248 original through 2010-10; 90919-02260 replacement from 2010-10; NGK U5166 supplier application spans 2007-2014. No fitment approved until VIN/build date checked."
       ]
     },
     "vin_history_context": {
@@ -1279,7 +1280,8 @@
         "toyota_premio_epc",
         "ngk_premio_coil"
       ],
-      "status": "EPC_SUPERSESSION_AND_SUPPLIER_CROSS_REFERENCE_CONFLICT_REVIEW"
+      "status": "EPC_SUPERSESSION_CONFIRMED_AND_NGK_SUPPLIER_INTERCHANGE",
+      "note": "Toyota EPC-derived catalog establishes OE 90919-02248 from 2007-05 to 2010-10 and 90919-02260 from 2010-10 as its replacement. NGK U5166 supplier application spans 2007-06 to 2014-08 and cross-references the later OE number; this is a replacement cross-reference, not evidence that 02260 was the original OE from 2007. Exact fitment still requires VIN/build-date check."
     },
     {
       "part_number": "90919-02248",

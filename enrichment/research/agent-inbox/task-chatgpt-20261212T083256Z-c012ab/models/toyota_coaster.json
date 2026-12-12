@@ -143,7 +143,7 @@
       "claims": [
         {
           "part_number": "23300-V4010",
-          "part_name": "Fuel filter assembly",
+          "part_name": "FILTER ASSY, FUEL (complete assembly)",
           "engine": "1GD-FTV",
           "model_codes": [
             "GDB60",
@@ -155,27 +155,43 @@
           "quantity": 1,
           "source_id": "toyotaepc_coaster_fuel_filter",
           "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
-          "note": "ToyotaEPC lists exact 1GD-FTV GDB60/70/80. End date 2025-03; do not infer continued use after this date."
+          "note": "ToyotaEPC exact current catalog row; complete assembly, not an element-only part."
+        },
+        {
+          "part_number": "23390-36760",
+          "part_name": "ELEMENT ASSY, FUEL FILTER (service element)",
+          "engine": "1GD-FTV",
+          "model_codes": [
+            "GDB70"
+          ],
+          "market": "General/Coaster GDB70",
+          "production": "2022-01 to 2023-12",
+          "quantity": 1,
+          "source_id": "partsouq_coaster_fuel_filter",
+          "status": "PARTS_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "Partsouq 2022 GDB70 catalog lists this element for 1GD-FTV; exact GDB60/GDB80 and post-2023 applicability not established."
         },
         {
           "part_number": "23390-51080",
-          "part_name": "Fuel filter element assembly",
-          "engine": "1GD-FTV",
+          "part_name": "ELEMENT ASSY, FUEL FILTER (service element)",
+          "engine": "N04C",
           "model_codes": [
-            "GDB60",
-            "GDB70"
+            "XZB70",
+            "XZB80"
           ],
-          "market": "Japan",
-          "production": "2025 Coaster catalog",
+          "market": "Japan/General Coaster",
+          "production": "2018-01 to 2022-01",
           "quantity": 1,
           "source_id": "partsouq_coaster_fuel_filter",
-          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
-          "note": "2025 diagram lists an element-level component, not confirmed as a supersession for 23300-V4010; assembly hierarchy and VIN scope need dealer confirmation."
+          "status": "PARTS_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "Partsouq catalog assigns this element to N04C XZB70/XZB80. It is not the 1GD-FTV GDB60/70/80 filter and is not a supersession of 23300-V4010."
         }
       ],
       "unresolved": [
-        "No exact model-linked OE part candidate in reviewed batches.",
-        "Coaster 2025 fuel-filter diagram lists element 23390-51080; relationship to earlier complete assembly 23300-V4010 is not a confirmed supersession. Check VIN-specific EPC."
+        "23390-36760 is verified only for 1GD-FTV GDB70 2022-2023 in the retrieved Partsouq diagram; do not extend to GDB60/GDB80 or later production.",
+        "23390-51080 is N04C XZB70/XZB80 2018-2022 only; do not apply to GDB60/70/80 1GD-FTV.",
+        "23300-V4010 complete assembly is catalogued for GDB60/70/80 1GD-FTV 2022-01 to 2025-03; current replacement after 2025-03 requires VIN-specific EPC.",
+        "All candidates remain unapproved pending VIN-specific dealer EPC and physical connector/installation check."
       ]
     },
     "vin_history_context": {
@@ -846,7 +862,7 @@
     "partsouq_coaster_fuel_filter": {
       "url": "https://partsouq.com/catalogs/toyota/diagram/vin/jtgacab80s6002368/ci1sx/engine-fuel-tool-s6pcgx/fuel-filter-d6pjwh/plain/",
       "title": "PartSouq — Toyota Coaster 2025 fuel filter diagram",
-      "scope": "2025 Coaster GDB60/GDB70; lists element 23390-51080 and other fuel-filter components; not a confirmed replacement of 23300-V4010."
+      "scope": "2022-2025 Coaster catalogue with distinct engine variants: 1GD-FTV GDB60/70/80 assembly 23300-V4010; GDB70 1GD-FTV element 23390-36760 (2022-2023); N04C XZB70/80 element 23390-51080 (2018-2022). These are separate engine-specific assembly/element entries, not a common supersession chain."
     },
     "cars_japan_coaster_2024_wheel_geometry": {
       "url": "https://cars-japan.net/wheel/yea00100242024.html",
@@ -958,7 +974,7 @@
   "fitment_candidates": [
     {
       "part_number": "23300-V4010",
-      "part_name": "Fuel filter assembly",
+      "part_name": "FILTER ASSY, FUEL (complete assembly)",
       "engine": "1GD-FTV",
       "model_codes": [
         "GDB60",
@@ -970,22 +986,36 @@
       "quantity": 1,
       "source_id": "toyotaepc_coaster_fuel_filter",
       "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
-      "note": "ToyotaEPC lists exact 1GD-FTV GDB60/70/80. End date 2025-03; do not infer continued use after this date."
+      "note": "ToyotaEPC exact current catalog row; complete assembly, not an element-only part."
+    },
+    {
+      "part_number": "23390-36760",
+      "part_name": "ELEMENT ASSY, FUEL FILTER (service element)",
+      "engine": "1GD-FTV",
+      "model_codes": [
+        "GDB70"
+      ],
+      "market": "General/Coaster GDB70",
+      "production": "2022-01 to 2023-12",
+      "quantity": 1,
+      "source_id": "partsouq_coaster_fuel_filter",
+      "status": "PARTS_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "Partsouq 2022 GDB70 catalog lists this element for 1GD-FTV; exact GDB60/GDB80 and post-2023 applicability not established."
     },
     {
       "part_number": "23390-51080",
-      "part_name": "Fuel filter element assembly",
-      "engine": "1GD-FTV",
+      "part_name": "ELEMENT ASSY, FUEL FILTER (service element)",
+      "engine": "N04C",
       "model_codes": [
-        "GDB60",
-        "GDB70"
+        "XZB70",
+        "XZB80"
       ],
-      "market": "Japan",
-      "production": "2025 Coaster catalog",
+      "market": "Japan/General Coaster",
+      "production": "2018-01 to 2022-01",
       "quantity": 1,
       "source_id": "partsouq_coaster_fuel_filter",
-      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
-      "note": "2025 diagram lists an element-level component, not confirmed as a supersession for 23300-V4010; assembly hierarchy and VIN scope need dealer confirmation."
+      "status": "PARTS_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "Partsouq catalog assigns this element to N04C XZB70/XZB80. It is not the 1GD-FTV GDB60/70/80 filter and is not a supersession of 23300-V4010."
     }
   ],
   "oem_technical_evidence": {

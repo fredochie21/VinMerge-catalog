@@ -309,7 +309,9 @@
           "quantity": 4,
           "source_id": "partsouq_dyna_ignition",
           "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
-          "note": "PartSouq 2021-08 onward TRY230-PGMCK lists this number; NGK Japan independently cross-references 90919-02260 for TRY220/TRY230 1TR-FE."
+          "note": "Current TRY230 1TR-FE candidate from 2021-08 onward PartSouq/NGK. Historical Toyota EPC-derived Dyna diagram shows 90919-02260 as replacement/parent-linked to 90919-02248; this resolves the number discrepancy as a supersession relationship, not two concurrent fitments. Exact current vehicle VIN still requires dealer EPC.",
+          "replaces": "90919-02248",
+          "supersession_source_id": "partsouq_dyna_1trfe_legacy_supersession"
         },
         {
           "part_number": "90919-02248",
@@ -320,16 +322,17 @@
             "TRY230"
           ],
           "market": "Japan",
-          "production": "Astemo catalog 2003-08 onward",
+          "production": "Legacy 1TR-FE TRY220/TRY230 reference; supersession relationship shown in Dyna EPC-derived diagram",
           "quantity": 4,
           "source_id": "astemo_dyna_ignition",
-          "status": "QUARANTINED_SOURCE_CONFLICT",
-          "note": "Astemo 2026 catalogue references 90919-02248 while NGK/PartSouq cite 90919-02260. Do not resolve without Toyota EPC VIN-specific supersession chain."
+          "status": "SUPERSEDED_HISTORICAL_REFERENCE",
+          "note": "Astemo catalog's 90919-02248 reference is retained as legacy OE/cross-reference. Dyna EPC-derived parts diagram links replacement 90919-02260 to parent 90919-02248. Do not supply 02248 as current without VIN-specific dealer EPC.",
+          "replaced_by": "90919-02260"
         }
       ],
       "unresolved": [
         "The 2022 manual provides oil filter wrench part references 09228-64010 (1GD-FTV) and 09228-06502 (1TR-FE), but these are tool part numbers, not replacement filter OE part numbers; no fitment claim created.",
-        "1TR-FE coil cross-reference differs between Astemo (90919-02248) and NGK/PartSouq (90919-02260); retain both with conflict disposition."
+        "The 90919-02248/02260 discrepancy is resolved as a supersession relationship; 02260 is the replacement reference. Current 2021+ TRY230 fitment remains an unapproved PartSouq/NGK candidate pending dealer VIN-specific Toyota EPC."
       ]
     },
     "vin_history_context": {
@@ -1340,7 +1343,8 @@
     "astemo_dyna_ignition",
     "toyotaepc_dyna_wheel",
     "toyota_dyna_2024_specs",
-    "mho_dyna_gdy281_2024_manual_extraction"
+    "mho_dyna_gdy281_2024_manual_extraction",
+    "partsouq_dyna_1trfe_legacy_supersession"
   ],
   "source_registry": {
     "dyna": {
@@ -1482,6 +1486,11 @@
       "source_type": "SECONDARY_TECHNICAL_EXTRACTION",
       "primary_source": "toyota_dyna_om_2024",
       "reviewed_for": "2024-06 to 2025-12 GDY281 1GD-FTV 4WD; exact cab/transmission limitations preserved."
+    },
+    "partsouq_dyna_1trfe_legacy_supersession": {
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/JP/2007/DYNA-TOYOACE/KDY281-PBMBY/catalog/731170/category/1/diagram/1901/illustration/195233",
+      "title": "PartSouq Toyota Dyna/Toyoace 2007 EPC-derived ignition coil diagram",
+      "scope": "Dyna/Toyoace 1TR-FE TRY220/TRY230 historical engine variant; Toyota EPC-derived diagram lists 90919-02260 with parent part 90919-02248 for 2003-08 to 2010-11. Used only to establish legacy replacement relationship, not current 2021+ frame fitment."
     }
   },
   "unresolved_exceptions": [
@@ -1615,7 +1624,9 @@
       "quantity": 4,
       "source_id": "partsouq_dyna_ignition",
       "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
-      "note": "PartSouq 2021-08 onward TRY230-PGMCK lists this number; NGK Japan independently cross-references 90919-02260 for TRY220/TRY230 1TR-FE."
+      "note": "Current TRY230 1TR-FE candidate from 2021-08 onward PartSouq/NGK. Historical Toyota EPC-derived Dyna diagram shows 90919-02260 as replacement/parent-linked to 90919-02248; this resolves the number discrepancy as a supersession relationship, not two concurrent fitments. Exact current vehicle VIN still requires dealer EPC.",
+      "replaces": "90919-02248",
+      "supersession_source_id": "partsouq_dyna_1trfe_legacy_supersession"
     },
     {
       "part_number": "90919-02248",
@@ -1626,11 +1637,12 @@
         "TRY230"
       ],
       "market": "Japan",
-      "production": "Astemo catalog 2003-08 onward",
+      "production": "Legacy 1TR-FE TRY220/TRY230 reference; supersession relationship shown in Dyna EPC-derived diagram",
       "quantity": 4,
       "source_id": "astemo_dyna_ignition",
-      "status": "QUARANTINED_SOURCE_CONFLICT",
-      "note": "Astemo 2026 catalogue references 90919-02248 while NGK/PartSouq cite 90919-02260. Do not resolve without Toyota EPC VIN-specific supersession chain."
+      "status": "SUPERSEDED_HISTORICAL_REFERENCE",
+      "note": "Astemo catalog's 90919-02248 reference is retained as legacy OE/cross-reference. Dyna EPC-derived parts diagram links replacement 90919-02260 to parent 90919-02248. Do not supply 02248 as current without VIN-specific dealer EPC.",
+      "replaced_by": "90919-02260"
     }
   ],
   "oem_technical_evidence": {
