@@ -75,11 +75,17 @@ def main():
         outside.append(row)
 
     if len(batched) != index["totals"]["canonical_models_in_batches_not_yet_profiled"]:
-        raise SystemExit(f"Expected 337 batched unprofiled models, found {len(batched)}")
+        raise SystemExit(f"Batched unprofiled model count does not match the committed index: {len(batched)}")
     if len(outside) != index["totals"]["remaining_models_not_reserved"]:
-        raise SystemExit(f"Expected 183 unreserved outside-batch models, found {len(outside)}")
-    if len(reserved) != index["totals"]["reserved_by_existing_agent_task"] or len(reserved) != 20:
+        raise SystemExit(f"Outside-batch unreserved model count does not match the committed index: {len(outside)}")
+    if len(reserved) != index["totals"]["reserved_by_existing_agent_task"]:
         raise SystemExit(f"Gemini reservation drift: {len(reserved)} reserved IDs")
+
+    prior_worklist = root / "enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json"
+    completed_packages = []
+    if prior_worklist.exists():
+        prior = json.loads(prior_worklist.read_text(encoding="utf-8"))
+        completed_packages = prior.get("completed_model_packages", [])
     missing_refs = [x["canonical_model_id"] for x in batched + outside if not x["jdm_evidence_profile_refs"]]
     if missing_refs:
         raise SystemExit(f"Missing JDM evidence crosswalk references for remaining models: {missing_refs[:20]}")
@@ -110,6 +116,7 @@ def main():
         },
         "priority_make_order": PRIORITY_MAKES,
         "gemini_reservations": reservations,
+        "completed_model_packages": completed_packages,
         "batched_unprofiled_models": batched,
         "outside_batch_unreserved_models": outside,
         "policy": [
