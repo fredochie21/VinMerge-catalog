@@ -171,10 +171,38 @@
       ]
     },
     "oem_parts_context": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "part_number": "90919-02260",
+          "part_name": "Ignition coil assembly",
+          "engine": "1NZ-FE",
+          "model_codes": [
+            "NCP120"
+          ],
+          "market": "Japan",
+          "production": "from 2010-11",
+          "quantity": 4,
+          "source_id": "toyotaepc_ractis_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE"
+        },
+        {
+          "part_number": "90919-01243",
+          "part_name": "Spark plug",
+          "engine": "1NZ-FE",
+          "model_codes": [
+            "NCP120"
+          ],
+          "market": "Japan",
+          "production": "from 2010-11",
+          "quantity": 4,
+          "source_id": "toyotaepc_ractis_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE"
+        }
+      ],
       "unresolved": [
-        "No exact model-linked OE part candidate in reviewed batches."
+        "No exact model-linked OE part candidate in reviewed batches.",
+        "No Toyota EPC ignition-coil part number yet verified for 2014 NSP120/NSP122 1NR-FKE or 1NR-FE Ractis; do not extrapolate from NCP120 1NZ-FE or Vitz."
       ]
     },
     "vin_history_context": {
@@ -965,7 +993,11 @@
     "toyota_tanzania_value_plus",
     "toyota_rwanda_faq",
     "toyota_rwanda_vehicle_checklist",
-    "toyota_rwanda_service_brochure"
+    "toyota_rwanda_service_brochure",
+    "toyotaepc_premio_ignition",
+    "partsouq_premio_ignition",
+    "toyotaepc_ractis_ignition",
+    "toyotaepc_raize_ignition"
   ],
   "source_registry": {
     "ractis": {
@@ -1058,6 +1090,26 @@
       "url": "https://www.toyotarwanda.com/media/gamme/modeles/files/153716eae38d773f1bc09a210c74e504.pdf#page=8",
       "title": "Toyota Rwanda — Quality Service Brochure",
       "scope": "Annual health check; intermediate check yearly/10,000 km normal or 5,000 km severe."
+    },
+    "toyotaepc_premio_ignition": {
+      "url": "https://toyotaepc.com/toyota/premio-allion/JP/ignition-coil-spark-plug-glow-plug?model_dir=271160",
+      "title": "ToyotaEPC — Premio/Allion Japan ignition coil and spark plug",
+      "scope": "Premio T260 Japan NZT260 1NZ-FE and ZRT260/ZRT265 2ZR/3ZR engines; production timeline shown per part."
+    },
+    "partsouq_premio_ignition": {
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=Toyota&gid=9&q=NZT260-3175267",
+      "title": "PartSouq — Premio/Allion NZT260/ZRT26# ignition coil catalogue",
+      "scope": "Japan 1NZ-FE NZT260 and 2ZR/3ZR ZRT26#; original and later replacement numbers."
+    },
+    "toyotaepc_ractis_ignition": {
+      "url": "https://toyotaepc.com/toyota/ractis/GR/ignition-coil-spark-plug-glow-plug",
+      "title": "ToyotaEPC — Ractis ignition coil and spark plug",
+      "scope": "2010-2016 Ractis NCP120/NCP125/NSP120/NSP122; exact snippet covers 1NZ-FE NCP120."
+    },
+    "toyotaepc_raize_ignition": {
+      "url": "https://toyotaepc.com/toyota/raize/GR/ignition-coil-spark-plug-glow-plug",
+      "title": "ToyotaEPC — Raize ignition coil and spark plug",
+      "scope": "A200A/A210A 1KR-VET; 90919-02281 from 2019-10."
     }
   },
   "unresolved_exceptions": [
@@ -1168,7 +1220,34 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": [],
+  "fitment_candidates": [
+    {
+      "part_number": "90919-02260",
+      "part_name": "Ignition coil assembly",
+      "engine": "1NZ-FE",
+      "model_codes": [
+        "NCP120"
+      ],
+      "market": "Japan",
+      "production": "from 2010-11",
+      "quantity": 4,
+      "source_id": "toyotaepc_ractis_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE"
+    },
+    {
+      "part_number": "90919-01243",
+      "part_name": "Spark plug",
+      "engine": "1NZ-FE",
+      "model_codes": [
+        "NCP120"
+      ],
+      "market": "Japan",
+      "production": "from 2010-11",
+      "quantity": 4,
+      "source_id": "toyotaepc_ractis_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE"
+    }
+  ],
   "quarantined_configuration_profiles": [
     {
       "profile_key": "TOYOTA_RACTIS_NCP120_1NRFE_JP_2010",
