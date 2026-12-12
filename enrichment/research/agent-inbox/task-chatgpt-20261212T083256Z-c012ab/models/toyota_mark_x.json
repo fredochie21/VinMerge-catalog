@@ -368,17 +368,77 @@
       ]
     },
     "fluids_engine_trans": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_markx_om_2012",
+          "locator": "p.440",
+          "oil": "Toyota Castle Motor Oil SN 0W-20, 5W-20, 5W-30, 10W-30",
+          "capacity_l": {
+            "FR": {
+              "drain": 5.9,
+              "filter": 6.3
+            },
+            "four_wd": {
+              "drain": 6,
+              "filter": 6.4
+            }
+          }
+        },
+        {
+          "source_id": "toyota_markx_om_2012",
+          "locator": "p.413",
+          "transmission_fluid": "Toyota Genuine Auto Fluid WS",
+          "capacity_l": {
+            "FR_2GR_FSE": 7.9,
+            "FR_4GR_FSE": 7.5,
+            "four_wd_4GR_FSE": 9.4
+          }
+        },
+        {
+          "source_id": "toyota_markx_om_2012",
+          "locator": "p.414",
+          "front_differential": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.7,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_markx_om_2012",
+          "locator": "p.414",
+          "rear_differential": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": {
+            "2GR_FSE": 1.35,
+            "4GR_FSE": 1.15
+          }
+        }
+      ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Reference refill quantities; ATF replacement directed to Toyota dealer. Japan X130 only."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_markx_om_2012",
+          "locator": "p.413",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "2GR-FSE": 9.2,
+            "4GR-FSE": 9.4
+          }
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Reference capacity only; Japan X130."
       ]
     },
     "battery_spec": {
