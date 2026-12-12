@@ -552,10 +552,44 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "gs_yuasa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "KDY231"
+          ],
+          "engine": "1KD-FTV 3.0L diesel",
+          "year": "2012-2015",
+          "standard": "105D31L",
+          "cold": "80D26L x 2",
+          "product_spec_refs": [
+            "BATTERY-105D31L-GS-Y5",
+            "BATTERY-80D26L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "TRY230"
+          ],
+          "engine": "1TR-FE 2.0L petrol",
+          "year": "2009-2015",
+          "standard": "34B19L (MT) or 50D20L (AT)",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-34B19L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        }
+      ],
       "unresolved": [
-        "No exact battery case, chemistry, Ah, CCA or polarity found in retrieved 2024–2025 manual text."
+        "No exact battery case, chemistry, Ah, CCA or polarity found in retrieved 2024–2025 manual text.",
+        "No GS Yuasa application row found for current GDY231/GDY281 1GD-FTV or 2024 TRY230; do not transfer KDY231/older TRY230 battery types to new generation."
       ]
     },
     "tyres_wheels": {
@@ -652,7 +686,8 @@
     "toyota_dyna_om_2022",
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
-    "dyna_2025_visual_reference"
+    "dyna_2025_visual_reference",
+    "gs_yuasa_dyna_battery_fitment"
   ],
   "source_registry": {
     "dyna": {
@@ -694,6 +729,11 @@
       "url": "https://ameblo.jp/chunichimotors/entry-12890980495.html",
       "title": "Chunichi Motors blog — GDY231 Toyota Dyna delivery, March 2025",
       "scope": "Visual identification only; exact GDY231 model code in page title. No commercial reuse license found."
+    },
+    "gs_yuasa_dyna_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official Dyna vehicle battery application database",
+      "scope": "Japan KDY231 1KD-FTV diesel and TRY230 1TR-FE petrol historical rows; not current GDY231/TRY230 2024 fitment."
     }
   },
   "unresolved_exceptions": [
