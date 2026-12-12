@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T100731Z-a3c91e",
+  "reservation_commit": "beaa34c66e719ba1d8df82e695d37dcbb05edb97",
+  "model_ids": [
+    "HONDA_ACTY",
+    "HONDA_AIRWAVE",
+    "HONDA_CR_Z"
+  ],
+  "slices": [
+    "specs_configuration"
+  ],
+  "production_eligible": false,
+  "fitment_eligible": false,
+  "independent_review_required": true,
+  "sources": {
+    "acty": {
+      "url": "https://www.honda.co.jp/auto-archive/actytruck/2021/common/pdf/actytruck_spec_list.pdf#page=1",
+      "title": "Honda ACTY TRUCK 2021 archived specifications",
+      "locator": "p.1 主要諸元, columns TOWN/SDX/ATTACK/STD",
+      "market": "JP",
+      "document_scope": "2021 archived model sheet only"
+    },
+    "airwave": {
+      "url": "https://www.honda.co.jp/factbook/auto/AIRWAVE/200504/12.html",
+      "title": "Honda AIRWAVE Fact Book April 2005: Specifications",
+      "locator": "主要諸元 table, G/G Skyroof/L/L Skyroof columns",
+      "market": "JP",
+      "document_scope": "April 2005 launch configuration only"
+    },
+    "crz": {
+      "url": "https://www.honda.co.jp/factbook/auto/CR-Z/201002/H1-H4.pdf#page=1",
+      "title": "Honda CR-Z February 2010 Fact Book: Specifications",
+      "locator": "p.1 主要諸元 table, alpha/beta CVT and 6MT columns",
+      "market": "JP",
+      "document_scope": "February 2010 launch model only"
+    }
+  },
+  "profiles": [
+    {
+      "profile_id": "HONDA_ACTY_HA8_JP_2021_5MT",
+      "canonical_model_id": "HONDA_ACTY",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "acty",
+      "grade_scope": [
+        "TOWN 2WD",
+        "SDX 2WD",
+        "STD 2WD"
+      ],
+      "configuration": {
+        "engine_code": "E07Z",
+        "engine_displacement_cc": 656,
+        "fuel_type": "regular unleaded gasoline",
+        "engine_power_kw": 33,
+        "engine_torque_nm": 59,
+        "seats": 2,
+        "fuel_tank_l": 37,
+        "max_payload_kg": 350,
+        "model_type_code": "EBD-HA8",
+        "drivetrain": "2WD",
+        "transmission_technology": "MANUAL",
+        "transmission_description": "5-speed manual"
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    },
+    {
+      "profile_id": "HONDA_ACTY_HA9_JP_2021_5MT",
+      "canonical_model_id": "HONDA_ACTY",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "acty",
+      "grade_scope": [
+        "TOWN 4WD",
+        "SDX 4WD"
+      ],
+      "configuration": {
+        "engine_code": "E07Z",
+        "engine_displacement_cc": 656,
+        "fuel_type": "regular unleaded gasoline",
+        "engine_power_kw": 33,
+        "engine_torque_nm": 59,
+        "seats": 2,
+        "fuel_tank_l": 37,
+        "max_payload_kg": 350,
+        "model_type_code": "EBD-HA9",
+        "drivetrain": "4WD",
+        "transmission_technology": "MANUAL",
+        "transmission_description": "5-speed manual"
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    },
+    {
+      "profile_id": "HONDA_ACTY_HA9_JP_2021_ATTACK",
+      "canonical_model_id": "HONDA_ACTY",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "acty",
+      "grade_scope": [
+        "ATTACK 4WD"
+      ],
+      "configuration": {
+        "engine_code": "E07Z",
+        "engine_displacement_cc": 656,
+        "fuel_type": "regular unleaded gasoline",
+        "engine_power_kw": 33,
+        "engine_torque_nm": 59,
+        "seats": 2,
+        "fuel_tank_l": 37,
+        "max_payload_kg": 350,
+        "model_type_code": "EBD-HA9",
+        "drivetrain": "4WD",
+        "transmission_technology": "MANUAL",
+        "transmission_description": "5-speed manual with ultra-low and ultra-reverse"
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    },
+    {
+      "profile_id": "HONDA_AIRWAVE_GJ1_JP_2005_G",
+      "canonical_model_id": "HONDA_AIRWAVE",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "airwave",
+      "grade_scope": [
+        "G",
+        "G Skyroof"
+      ],
+      "configuration": {
+        "engine_code": "L15A",
+        "engine_displacement_cc": 1496,
+        "fuel_type": "regular unleaded gasoline",
+        "engine_power_kw": 81,
+        "engine_torque_nm": 143,
+        "seats": 5,
+        "fuel_tank_l": 42,
+        "transmission_technology": "CVT",
+        "model_type_code": "DBA-GJ1",
+        "drivetrain": "FF",
+        "transmission_description": "Honda Multimatic S CVT (Prosmatec)"
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    },
+    {
+      "profile_id": "HONDA_AIRWAVE_GJ1_JP_2005_L",
+      "canonical_model_id": "HONDA_AIRWAVE",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "airwave",
+      "grade_scope": [
+        "L",
+        "L Skyroof"
+      ],
+      "configuration": {
+        "engine_code": "L15A",
+        "engine_displacement_cc": 1496,
+        "fuel_type": "regular unleaded gasoline",
+        "engine_power_kw": 81,
+        "engine_torque_nm": 143,
+        "seats": 5,
+        "fuel_tank_l": 42,
+        "transmission_technology": "CVT",
+        "model_type_code": "DBA-GJ1",
+        "drivetrain": "FF",
+        "transmission_description": "Honda Multimatic S CVT (Prosmatec with 7-speed mode)"
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    },
+    {
+      "profile_id": "HONDA_AIRWAVE_GJ2_JP_2005_G",
+      "canonical_model_id": "HONDA_AIRWAVE",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "airwave",
+      "grade_scope": [
+        "G",
+        "G Skyroof"
+      ],
+      "configuration": {
+        "engine_code": "L15A",
+        "engine_displacement_cc": 1496,
+        "fuel_type": "regular unleaded gasoline",
+        "engine_power_kw": 81,
+        "engine_torque_nm": 143,
+        "seats": 5,
+        "fuel_tank_l": 42,
+        "transmission_technology": "CVT",
+        "model_type_code": "DBA-GJ2",
+        "drivetrain": "4WD",
+        "transmission_description": "Honda Multimatic S CVT (Prosmatec)"
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    },
+    {
+      "profile_id": "HONDA_AIRWAVE_GJ2_JP_2005_L",
+      "canonical_model_id": "HONDA_AIRWAVE",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "airwave",
+      "grade_scope": [
+        "L",
+        "L Skyroof"
+      ],
+      "configuration": {
+        "engine_code": "L15A",
+        "engine_displacement_cc": 1496,
+        "fuel_type": "regular unleaded gasoline",
+        "engine_power_kw": 81,
+        "engine_torque_nm": 143,
+        "seats": 5,
+        "fuel_tank_l": 42,
+        "transmission_technology": "CVT",
+        "model_type_code": "DBA-GJ2",
+        "drivetrain": "4WD",
+        "transmission_description": "Honda Multimatic S CVT (Prosmatec with 7-speed mode)"
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    },
+    {
+      "profile_id": "HONDA_CR_Z_ZF1_JP_2010_CVT",
+      "canonical_model_id": "HONDA_CR_Z",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "crz",
+      "grade_scope": [
+        "alpha",
+        "beta"
+      ],
+      "configuration": {
+        "engine_code": "LEA",
+        "engine_displacement_cc": 1496,
+        "fuel_type": "regular unleaded gasoline",
+        "seats": 4,
+        "fuel_tank_l": 40,
+        "model_type_code": "DAA-ZF1",
+        "drivetrain": "FF",
+        "hybrid_system": "IMA",
+        "motor_code": "MF6",
+        "motor_power_kw": 10,
+        "motor_torque_nm": 78,
+        "transmission_technology": "CVT",
+        "transmission_description": "Honda Multimatic S CVT (Prosmatec with speed mode)",
+        "engine_power_kw": 83,
+        "engine_torque_nm": 144
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    },
+    {
+      "profile_id": "HONDA_CR_Z_ZF1_JP_2010_6MT",
+      "canonical_model_id": "HONDA_CR_Z",
+      "slice": "specs_configuration",
+      "market": "JP",
+      "source_id": "crz",
+      "grade_scope": [
+        "alpha",
+        "beta"
+      ],
+      "configuration": {
+        "engine_code": "LEA",
+        "engine_displacement_cc": 1496,
+        "fuel_type": "regular unleaded gasoline",
+        "seats": 4,
+        "fuel_tank_l": 40,
+        "model_type_code": "DAA-ZF1",
+        "drivetrain": "FF",
+        "hybrid_system": "IMA",
+        "motor_code": "MF6",
+        "motor_power_kw": 10,
+        "motor_torque_nm": 78,
+        "transmission_technology": "MANUAL",
+        "transmission_description": "6-speed manual",
+        "engine_power_kw": 84,
+        "engine_torque_nm": 145
+      },
+      "status": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW",
+      "production_eligible": false,
+      "fitment_eligible": false,
+      "unresolved": [
+        "Exact production-month boundaries outside source snapshot",
+        "Transmission assembly code",
+        "Maintenance and fluid capacities",
+        "OEM parts fitment and supersessions",
+        "Market applicability outside Japan"
+      ]
+    }
+  ],
+  "jdm_reconciliation": [
+    {
+      "canonical_model_id": "HONDA_ACTY",
+      "prior_refs": [
+        {
+          "key": "CAP-OIL-HONDA_ACTY-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-HONDA_ACTY-036",
+          "batch": "MASTER-EVIDENCE-2026-12-06-036",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-HONDA_ACTY-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-HONDA_ACTY-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "disposition": "Reference-only; no JDM claims imported or merged. Prior manufacturer batch has no documented profiles for model; compare exact variants before any ledger promotion."
+    },
+    {
+      "canonical_model_id": "HONDA_AIRWAVE",
+      "prior_refs": [
+        {
+          "key": "IMAGE-TITLE-HONDA_AIRWAVE-036",
+          "batch": "MASTER-EVIDENCE-2026-12-06-036",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JOYFULL-HONDA_AIRWAVE-049",
+          "batch": "MASTER-EVIDENCE-2026-12-06-049",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "JP-HONDA_AIRWAVE-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-HONDA_AIRWAVE-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "disposition": "Reference-only; no JDM claims imported or merged. Prior manufacturer batch has no documented profiles for model; compare exact variants before any ledger promotion."
+    },
+    {
+      "canonical_model_id": "HONDA_CR_Z",
+      "prior_refs": [
+        {
+          "key": "CAP-OIL-HONDA_CR_Z-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "FEDRO-TYRE-HONDA_CR_Z-027",
+          "batch": "MASTER-EVIDENCE-2026-12-06-027",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-HONDA_CR_Z-013",
+          "batch": "MASTER-EVIDENCE-2026-12-06-013",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-HONDA_CR_Z-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-HONDA_CR_Z-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "disposition": "Reference-only; no JDM claims imported or merged. Prior manufacturer batch has no documented profiles for model; compare exact variants before any ledger promotion."
+    }
+  ]
+}
