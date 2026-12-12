@@ -325,11 +325,20 @@
           "market": "Kenya",
           "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
           "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.260",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval_km": 5000,
+          "classification": "OEM_OWNER_MANUAL_MAINTENANCE_TASK_NOT_ENGINE_OIL_INTERVAL"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
-        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet."
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+        "Engine oil replacement schedule is in separate Maintenance Note; not published in this manual."
       ]
     },
     "fluids_engine_trans": {
@@ -418,17 +427,61 @@
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
-      "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
-      ]
-    },
-    "tyres_wheels": {
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "2012 Vitz owner manual does not give starter battery type, chemistry, case size, Ah, CCA or polarity."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "pp.372-373",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "165/70R14 81S",
+              "wheel": "14x5J",
+              "front_kpa": 250,
+              "rear_kpa": 240
+            },
+            {
+              "size": "175/65R15 84H",
+              "wheel": "15x5J or 15x5.5J",
+              "front_kpa": 230,
+              "rear_kpa": 220
+            },
+            {
+              "size": "195/50R16 84V",
+              "wheel": "16x6J",
+              "front_kpa": 220,
+              "rear_kpa": 200
+            },
+            {
+              "size": "205/45R17 84W",
+              "wheel": "17x7J",
+              "front_kpa": 220,
+              "rear_kpa": 220
+            }
+          ],
+          "spares": [
+            {
+              "size": "T125/70D15 95M",
+              "wheel": "15x4T",
+              "pressure_kpa": 420
+            },
+            {
+              "size": "T125/70D16 96M",
+              "wheel": "16x4T",
+              "pressure_kpa": 420
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "PCD, offset and centre bore not in manual; check vehicle grade and placard."
       ]
     },
     "imagery_rights_cleared": {
