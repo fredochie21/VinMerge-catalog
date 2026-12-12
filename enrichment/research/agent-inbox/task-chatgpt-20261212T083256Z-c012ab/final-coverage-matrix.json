@@ -2,8 +2,9 @@
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261212T083256Z-c012ab",
   "branch": "research/secondary-chatgpt-toyota12-20261212",
-  "validated_against_head": "a18e9f62b5ab94dbd446ae7abc5b38cd24f32dc7",
-  "description": "Consolidated 12-model by 14-slice evidence matrix. Structural coverage is not technical completion. Each slice includes current status, claim counts, exact source IDs and unresolved issue notes.",
+  "validated_against_head": "00745535faad3e9a06999063b52074fee3d18cc7",
+  "description": "Consolidated model-by-slice evidence matrix. Structural coverage is not technical completion. Every slice carries current status, claim classifications, exact source IDs and unresolved issue notes.",
+  "classification_method": "OEM/manual/EPC/manufacturer-application claims classified verified at evidence-claim level; candidate, secondary, pending and unclassified claims classified partial; explicit conflicts/rejections separate from intentionally quarantined generation/licensing candidates; unresolved notes counted separately. No fitment or production approval inferred.",
   "summary": {
     "models": 12,
     "profiles": 39,
@@ -11,10 +12,11 @@
     "model_slice_combinations": 168,
     "claim_classification": {
       "verified": 219,
-      "partial": 445,
-      "conflicting": 6
+      "partial": 447,
+      "conflicting": 0,
+      "quarantined": 4
     },
-    "unresolved_issue_notes": 310,
+    "unresolved_issue_notes": 311,
     "slice_classification": {
       "verified": 0,
       "partial": 130,
@@ -30,6 +32,7 @@
       "originalPixels": 1,
       "cc0": 6,
       "ccBySa": 15,
+      "unlicensed": 3,
       "quarantined": 8
     }
   },
@@ -52,7 +55,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -67,7 +71,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_coaster_om_2024"
@@ -84,7 +89,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "partsouq_coaster_fuel_filter",
@@ -105,7 +111,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -120,7 +127,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -135,7 +143,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "coaster",
@@ -157,7 +166,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "coaster",
@@ -176,7 +186,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_coaster_catalog_2024",
@@ -196,7 +207,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 11,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_coaster_om_2024",
@@ -226,7 +238,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_coaster_om_2024"
@@ -243,7 +256,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_coaster_om_2024"
@@ -259,8 +273,9 @@
           "claim_count": 2,
           "claim_classification": {
             "verified": 1,
-            "partial": 0,
-            "conflicting": 1
+            "partial": 1,
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "battery-product-spec-crosswalk.json",
@@ -279,7 +294,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "cars_japan_coaster_2024_wheel_geometry",
@@ -299,7 +315,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -330,7 +347,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -345,7 +363,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -360,7 +379,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "japancars_crown_ignition"
@@ -377,7 +397,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -392,7 +413,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -407,7 +429,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "crown",
@@ -427,7 +450,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "crown"
@@ -444,7 +468,8 @@
           "claim_classification": {
             "verified": 4,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "crown",
@@ -462,7 +487,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 10,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -492,7 +518,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_crown_om_2010",
@@ -510,7 +537,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_crown_om_2010",
@@ -528,7 +556,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "gs_yuasa_crown_battery_fitment",
@@ -548,7 +577,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "fitmentlab_crown_grs200_factory_wheels",
@@ -570,7 +600,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -601,7 +632,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -616,7 +648,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 5,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_dyna_catalog_2025",
@@ -634,7 +667,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "astemo_dyna_ignition",
@@ -654,7 +688,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -669,7 +704,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -684,7 +720,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "dyna",
@@ -705,7 +742,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "dyna",
@@ -723,7 +761,8 @@
           "claim_classification": {
             "verified": 4,
             "partial": 8,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "dyna",
@@ -744,7 +783,8 @@
           "claim_classification": {
             "verified": 5,
             "partial": 10,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_dyna_om_2022",
@@ -775,7 +815,8 @@
           "claim_classification": {
             "verified": 10,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_dyna_om_2022",
@@ -793,7 +834,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "mho_dyna_gdy281_2024_manual_extraction",
@@ -814,7 +856,8 @@
           "claim_classification": {
             "verified": 9,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "battery-product-spec-crosswalk.json",
@@ -836,7 +879,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_dyna_catalog_2025",
@@ -856,7 +900,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -884,7 +929,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -899,7 +945,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_fj_om_2010",
@@ -918,7 +965,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyotaepc_fj_ignition"
@@ -935,7 +983,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -950,7 +999,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -965,7 +1015,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "fj",
@@ -986,7 +1037,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "fj",
@@ -1005,7 +1057,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 5,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "fj",
@@ -1027,7 +1080,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 12,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_fj_om_2010",
@@ -1059,7 +1113,8 @@
           "claim_classification": {
             "verified": 4,
             "partial": 8,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_fj_om_2010",
@@ -1078,7 +1133,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_fj_om_2010",
@@ -1097,7 +1153,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "battery-product-spec-crosswalk.json",
@@ -1119,7 +1176,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_fj_factory_wheels_2012",
@@ -1142,7 +1200,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1171,7 +1230,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1186,7 +1246,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_bharat_innova_2024",
@@ -1206,7 +1267,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "partsouq_innova_glowplug",
@@ -1224,7 +1286,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1239,7 +1302,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1254,7 +1318,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 5,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "imv",
@@ -1278,7 +1343,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "imv",
@@ -1298,7 +1364,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "imv",
@@ -1319,7 +1386,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 12,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_bharat_warranty",
@@ -1352,7 +1420,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1367,7 +1436,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1382,7 +1452,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "amaron_innova_crysta_application",
@@ -1403,7 +1474,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "innova_crysta_2015_wheel_fitment",
@@ -1423,7 +1495,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 1
+            "conflicting": 0,
+            "quarantined": 1
           },
           "source_ids": [],
           "unresolved": [
@@ -1455,7 +1528,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1470,7 +1544,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_markx_om_2012",
@@ -1488,7 +1563,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "partsouq_markx_ignition"
@@ -1505,7 +1581,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1520,7 +1597,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1535,7 +1613,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "markx1",
@@ -1556,7 +1635,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "markx1",
@@ -1574,7 +1654,8 @@
           "claim_classification": {
             "verified": 5,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "markx1",
@@ -1593,7 +1674,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 11,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -1625,7 +1707,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 5,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_markx_om_2012",
@@ -1643,7 +1726,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_markx_om_2012",
@@ -1661,7 +1745,8 @@
           "claim_classification": {
             "verified": 5,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "gs_yuasa_mark_x_battery_fitment",
@@ -1682,7 +1767,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_markx_factory_wheels_2012",
@@ -1705,7 +1791,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1734,7 +1821,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1749,7 +1837,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_premio_om_2016"
@@ -1766,7 +1855,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 7,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ngk_premio_coil",
@@ -1786,7 +1876,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1801,7 +1892,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -1816,7 +1908,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "premio",
@@ -1836,7 +1929,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ngk_premio_coil",
@@ -1855,7 +1949,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "premio",
@@ -1873,7 +1968,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 11,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -1904,7 +2000,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_premio_om_2016"
@@ -1921,7 +2018,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_premio_om_2016"
@@ -1938,7 +2036,8 @@
           "claim_classification": {
             "verified": 14,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "gs_yuasa_premio_battery_fitment",
@@ -1959,7 +2058,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_premio_factory_wheels_2012",
@@ -1981,7 +2081,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "commons_premio_nzt260_2016"
@@ -2012,7 +2113,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2027,7 +2129,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_ractis_om_2010",
@@ -2045,7 +2148,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyotaepc_ractis_ignition"
@@ -2063,7 +2167,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2078,7 +2183,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_ractis_om_2010",
@@ -2096,7 +2202,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ractis",
@@ -2116,7 +2223,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ractis",
@@ -2135,7 +2243,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ractis",
@@ -2154,7 +2263,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 11,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -2185,7 +2295,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_ractis_om_2010",
@@ -2203,7 +2314,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_ractis_om_2010",
@@ -2221,7 +2333,8 @@
           "claim_classification": {
             "verified": 13,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "battery-product-spec-crosswalk.json",
@@ -2243,7 +2356,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_ractis_factory_wheels_2010",
@@ -2266,7 +2380,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 1
+            "conflicting": 0,
+            "quarantined": 1
           },
           "source_ids": [
             "commons_ractis_nsp120_2015"
@@ -2298,7 +2413,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2313,7 +2429,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_raize_catalog_2025",
@@ -2331,7 +2448,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ngk_raize_coil",
@@ -2350,7 +2468,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2365,7 +2484,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2380,7 +2500,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "raize",
@@ -2402,7 +2523,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ngk_raize_coil",
@@ -2423,7 +2545,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "raize",
@@ -2444,7 +2567,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 11,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -2475,7 +2599,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 8,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_raize_om_2021",
@@ -2493,7 +2618,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_raize_om_2021",
@@ -2511,7 +2637,8 @@
           "claim_classification": {
             "verified": 8,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "battery-product-spec-crosswalk.json",
@@ -2533,7 +2660,8 @@
           "claim_classification": {
             "verified": 5,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_raize_2020_owner_manual",
@@ -2556,7 +2684,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2584,7 +2713,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2599,7 +2729,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_succeed_catalog_2015",
@@ -2617,7 +2748,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 6,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyotaepc_succeed_ignition"
@@ -2634,7 +2766,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2649,7 +2782,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2664,7 +2798,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "engine1nz",
@@ -2686,7 +2821,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "engine1nz",
@@ -2705,7 +2841,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 5,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "engine1nz",
@@ -2725,7 +2862,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 11,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -2756,7 +2894,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 6,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_succeed_om_2016",
@@ -2774,7 +2913,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_succeed_om_2016",
@@ -2792,7 +2932,8 @@
           "claim_classification": {
             "verified": 9,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "gs_yuasa_succeed_battery_fitment",
@@ -2811,7 +2952,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_succeed_factory_wheels_2010",
@@ -2834,7 +2976,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2867,7 +3010,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2882,7 +3026,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_vitz_hybrid_spec_2017",
@@ -2901,7 +3046,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 6,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ngk_vitz_coil",
@@ -2920,7 +3066,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2935,7 +3082,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -2951,7 +3099,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -2972,7 +3121,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "ngk_vitz_coil",
@@ -2992,7 +3142,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_vitz_hybrid_spec_2017",
@@ -3013,7 +3164,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 12,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -3046,7 +3198,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 8,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_vitz_om_2012",
@@ -3064,7 +3217,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_vitz_om_2012",
@@ -3082,7 +3236,8 @@
           "claim_classification": {
             "verified": 13,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "gs_yuasa_vehicle_fitment",
@@ -3103,7 +3258,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_vitz_factory_wheels_2012",
@@ -3128,7 +3284,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -3159,7 +3316,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -3174,7 +3332,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_wish_om_2010",
@@ -3192,7 +3351,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyotaepc_wish_ignition"
@@ -3209,7 +3369,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 0,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [],
           "unresolved": [
@@ -3224,7 +3385,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_wish_om_2012"
@@ -3242,7 +3404,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 3,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -3262,8 +3425,9 @@
           "claim_count": 4,
           "claim_classification": {
             "verified": 0,
-            "partial": 3,
-            "conflicting": 1
+            "partial": 4,
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_wish_om_2012",
@@ -3271,7 +3435,8 @@
             "wish2"
           ],
           "unresolved": [
-            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators.",
+            "The 2015 manual front-pressure values align with the 2012 revision; rear pressure for 195/65R15 remains null until the original table cell or vehicle placard is inspected."
           ]
         },
         {
@@ -3282,7 +3447,8 @@
           "claim_classification": {
             "verified": 4,
             "partial": 4,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_wish_om_2010",
@@ -3303,7 +3469,8 @@
           "claim_classification": {
             "verified": 1,
             "partial": 13,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_kenya_service_check_2021",
@@ -3338,7 +3505,8 @@
           "claim_classification": {
             "verified": 4,
             "partial": 6,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_wish_om_2010",
@@ -3357,7 +3525,8 @@
           "claim_classification": {
             "verified": 2,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_wish_om_2010",
@@ -3376,7 +3545,8 @@
           "claim_classification": {
             "verified": 11,
             "partial": 1,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "furukawa_wish_battery_fitment",
@@ -3397,7 +3567,8 @@
           "claim_classification": {
             "verified": 3,
             "partial": 2,
-            "conflicting": 0
+            "conflicting": 0,
+            "quarantined": 0
           },
           "source_ids": [
             "toyota_wish_factory_wheels_2012",
@@ -3420,7 +3591,8 @@
           "claim_classification": {
             "verified": 0,
             "partial": 1,
-            "conflicting": 2
+            "conflicting": 0,
+            "quarantined": 2
           },
           "source_ids": [],
           "unresolved": [

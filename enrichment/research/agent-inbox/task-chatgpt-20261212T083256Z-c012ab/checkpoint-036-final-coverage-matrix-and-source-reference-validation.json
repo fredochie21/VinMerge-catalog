@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_FINAL_COVERAGE_MATRIX_AND_SOURCE_REFERENCE_VALIDATION_036_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "validated_against_head": "00745535faad3e9a06999063b52074fee3d18cc7",
+  "summary": {
+    "models": 12,
+    "profiles": 39,
+    "slices_per_model": 14,
+    "model_slice_combinations": 168,
+    "claim_classification": {
+      "verified": 219,
+      "partial": 447,
+      "conflicting": 0,
+      "quarantined": 4
+    },
+    "unresolved_issue_notes": 311,
+    "slice_classification": {
+      "verified": 0,
+      "partial": 130,
+      "conflicting": 0,
+      "unresolved": 38
+    },
+    "source_id_references": 319,
+    "fitment_candidates": 40,
+    "fitment_approved": 0,
+    "image_candidates": 24,
+    "image_review": {
+      "metadataPages": 11,
+      "originalPixels": 1,
+      "cc0": 6,
+      "ccBySa": 15,
+      "unlicensed": 3,
+      "quarantined": 8
+    }
+  },
+  "validation": {
+    "schema_contract": "PASS — all 12 model packages satisfy required properties and all 14 slice objects are well formed; source IDs and claim references resolve; unresolved arrays are strings; profile keys unique.",
+    "source_references": "PASS — all claim source_id and secondary_source_id references resolve to per-model source_registry entries, including task-local battery crosswalk.",
+    "coverage": "PASS — 12 models × 14 slices = 168 combinations represented."
+  },
+  "scope_controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  },
+  "disposition": "PARTIAL_RESEARCH_HANDOFF_PENDING_INDEPENDENT_REVIEW"
+}
