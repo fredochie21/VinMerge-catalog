@@ -300,10 +300,32 @@
           "drivetrain": "2WD",
           "period": "2016-09 to 2017-10",
           "scope": "VIC 2019 p.154."
+        },
+        {
+          "source_id": "toyota_wish_om_2010",
+          "locator": "p.321",
+          "market": "Japan",
+          "model_codes": [
+            "ZGE20G",
+            "ZGE20W",
+            "ZGE21G",
+            "ZGE22W",
+            "ZGE25G",
+            "ZGE25W"
+          ],
+          "engines": [
+            "2ZR-FAE",
+            "3ZR-FAE"
+          ],
+          "drivetrain": [
+            "FF",
+            "4WD"
+          ],
+          "transmission": "CVT"
         }
       ],
       "unresolved": [
-        "ZNE10/14G first-generation 1ZZ-FE and ZGE20G second-generation 2ZR-FAE are separate. 2.0L first-gen 1AZ-FSE source must be treated as its own grade family."
+        "Japan April 2010 owner manual scope; later revisions and export market profiles separate."
       ]
     },
     "maintenance_regional": {
@@ -341,25 +363,67 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_WISH",
-          "ref": "CAP-TOYOTA_WISH-051",
-          "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
-          "locator": "p.10 / ZNE10/14G / 1ZZ-FE / 2005-09 to 2009-04",
-          "oil_only_l": 4,
-          "oil_filter_l": 4.2,
-          "market": "Japan supplier catalogue",
-          "status": "PENDING_OEM_VERIFICATION"
+          "source_id": "toyota_wish_om_2010",
+          "locator": "p.315",
+          "oil": "Toyota Genuine Motor Oil SM 0W-20, SM 5W-30, SM 10W-30; SL 5W-20/10W-30",
+          "capacity_l": {
+            "drain": 3.9,
+            "filter": 4.2
+          }
+        },
+        {
+          "source_id": "toyota_wish_om_2010",
+          "locator": "p.316",
+          "transmission_fluid": "Toyota Genuine CVT Fluid TC",
+          "capacity_l": {
+            "3ZR-FAE_FF": 8.7,
+            "2ZR-FAE_FF": 8.1,
+            "2ZR-FAE_4WD": 8
+          }
+        },
+        {
+          "source_id": "toyota_wish_om_2010",
+          "locator": "p.317",
+          "rear_differential": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.5,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_wish_om_2010",
+          "locator": "p.317",
+          "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.8,
+          "applicability": "4WD only"
         }
       ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Reference refill quantities; CVT replacement directed to Toyota dealer. Japan ZGE20 family only."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_wish_om_2010",
+          "locator": "p.316",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": 5.5,
+          "engines": [
+            "2ZR-FAE",
+            "3ZR-FAE"
+          ]
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Reference capacity only; Japan ZGE20 family."
       ]
     },
     "battery_spec": {
