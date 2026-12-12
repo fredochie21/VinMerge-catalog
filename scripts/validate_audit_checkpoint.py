@@ -17,8 +17,11 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-WMI_FIELD = "manufacturer_wmi_routing"\n\nEXPECTED = {
-    "canonical_models": 825,\n    "wmi_exceptions": 83,
+WMI_FIELD = "manufacturer_wmi_routing"
+
+EXPECTED = {
+    "canonical_models": 825,
+    "wmi_exceptions": 83,
     "duplicate_identifier_groups": 78,
     "descriptive_transmission_assignments": 246,
 }
@@ -34,6 +37,14 @@ FIELD_MAP = {
 
 def load(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def extract_records(catalog: dict) -> list[dict]:
+    """Flatten the accepted 825-master schema without changing record content."""
+    inventory = catalog.get("master_vehicle_inventory")
+    if not isinstance(inventory, dict):
+        raise SystemExit("FAIL: catalog must contain master_vehicle_inventory")
+    return [record for batch_records in inventory.values() for record in batch_records]
 
 
 def main() -> int:
