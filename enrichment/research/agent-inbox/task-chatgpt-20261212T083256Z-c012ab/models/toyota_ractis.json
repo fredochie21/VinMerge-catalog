@@ -102,12 +102,33 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "p.353",
+          "market": "Japan",
+          "codes": [
+            [
+              "NSP120",
+              "1NR-FE",
+              "FF"
+            ],
+            [
+              "NCP120",
+              "1NZ-FE",
+              "FF"
+            ],
+            [
+              "NCP125",
+              "1NZ-FE",
+              "4WD"
+            ]
+          ]
+        }
+      ],
       "unresolved": [
-        [
-          "Toyota release supports engine/displacement/drive and CVT but retrieved text does not establish exact NCP120/NSP120 type code; retain as generation-family records pending type-level validation."
-        ]
+        "Wheelchair body variants NSP122/NCP122 excluded."
       ]
     },
     "oem_parts_context": {
@@ -229,10 +250,29 @@
           "drivetrain": "2WD",
           "period": "2014-05 to 2016-08",
           "scope": "VIC 2019 p.102."
+        },
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "p.353",
+          "market": "Japan",
+          "codes": [
+            "NSP120",
+            "NCP120",
+            "NCP125"
+          ],
+          "engines": [
+            "1NR-FE",
+            "1NZ-FE"
+          ],
+          "drivetrain": [
+            "FF",
+            "4WD"
+          ],
+          "transmission": "Super CVT-i"
         }
       ],
       "unresolved": [
-        "SCP100 2SZ-FE is first generation; NSP120 1NR family is second generation/facelift. Supplier 1NR-FKE differs from generic 1NR notation in MLIT; preserve exact source strings."
+        "2010-2011 Japan only; later XP120 facelift and export variants excluded."
       ]
     },
     "maintenance_regional": {
@@ -273,21 +313,47 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_RACTIS",
-          "ref": "CAP-OIL-TOYOTA_RACTIS-028",
-          "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
-          "locator": "p.19 / SCP100 / 2SZ-FE / 2005-10 to 2010-11",
-          "oil_only_l": 2.9,
-          "oil_filter_l": 3.2,
-          "viscosity_tokens": [
-            "0W-20"
-          ],
-          "market": "Japan supplier catalogue",
-          "status": "PENDING_OEM_VERIFICATION"
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "pp.347-348",
+          "oil": "Toyota Genuine Motor Oil SM 0W-20, SM 5W-30, SM 10W-30; SL 5W-20/10W-30 alternatives",
+          "capacity_l": {
+            "1NR-FE": {
+              "drain": 3.2,
+              "filter": 3.4
+            },
+            "1NZ-FE": {
+              "drain": 3.4,
+              "filter": 3.7
+            }
+          }
+        },
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "p.350",
+          "cvt_fluid": "Toyota Genuine CVT Fluid TC",
+          "capacity_l": {
+            "1NR_FE_FF": 6.5,
+            "1NZ_FE_FF": 8.09,
+            "1NZ_FE_4WD": 7.98
+          }
+        },
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "p.350",
+          "rear_differential": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.5,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "p.350",
+          "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.45,
+          "applicability": "4WD only"
         }
       ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Reference refill values; CVT fluid replacement is dealer service. Japan 2010-2011 only."
       ]
     },
     "fluids_coolant": {
