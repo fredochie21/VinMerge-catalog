@@ -41,6 +41,56 @@
       "source_ids": [
         "dyna"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_DYNA_1TON_JP_2024_2025_GDY_TRY",
+      "generation": "Japan Dyna Cargo 1.0-ton series covered by June 2024–December 2025 manual and June 2025 catalogue",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2024-06 to 2025-12",
+      "chassis_model_codes": [
+        "GDY231",
+        "GDY231M",
+        "GDY281",
+        "GDY281M",
+        "TRY230"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1GD-FTV",
+          "displacement_cc": 2754,
+          "fuel": "diesel",
+          "model_codes": [
+            "GDY231",
+            "GDY231M",
+            "GDY281",
+            "GDY281M"
+          ]
+        },
+        {
+          "engine_code": "1TR-FE",
+          "displacement_cc": 1998,
+          "fuel": "petrol",
+          "model_codes": [
+            "TRY230"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "6AT AC60E",
+        "6AT AC60F",
+        "5MT R451",
+        "5MT R351F",
+        "5MT R452"
+      ],
+      "configuration_status": "OEM_OWNER_MANUAL_AND_CATALOGUE_FAMILY_VERIFIED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_dyna_om_2024",
+        "toyota_dyna_catalog_2025"
+      ],
+      "applicability": "Japan 1.0-ton cargo family only. Does not cover separate 2.0-ton Dyna/Dutro family or export specifications."
     }
   ],
   "slice_evidence": {
@@ -52,19 +102,70 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY231",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY231M",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY281",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY281M",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "TRY230",
+          "engine": "1TR-FE"
+        },
+        {
+          "source_id": "toyota_dyna_catalog_2025",
+          "locator": "pp.35–37, main specifications/environment tables",
+          "market": "Japan",
+          "diesel_engine": "1GD-FTV",
+          "diesel_displacement_l": 2.754,
+          "petrol_engine": "1TR-FE",
+          "petrol_displacement_l": 1.998,
+          "transmission_variants": [
+            "6AT AC60E",
+            "6AT AC60F",
+            "5MT R451",
+            "5MT R351F",
+            "5MT R452"
+          ],
+          "status": "OEM_CATALOGUE_FAMILY_VERIFIED"
+        }
+      ],
       "unresolved": [
-        [
-          "Do not merge Dyna 1-ton and 2-ton; exact model codes, engine-code-to-chassis mapping, cab/wheelbase/axle/gearbox and export variants remain quarantined."
-        ]
+        "The current sources cover Japan 1.0-ton series; 2.0-ton series, Dutro/Hino badge and export configurations remain separate."
       ]
     },
     "oem_parts_context": {
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-linked OE part candidate in reviewed batches."
+        "No exact model-type/engine/transmission-specific OE part number and supersession chain independently verified. Manual maintenance part number for filter wrench is not an OE replacement part number; do not treat as fitment evidence."
       ]
     },
     "vin_history_context": {
@@ -185,38 +286,90 @@
           "approval": "3TA539",
           "approval_date": "2016-05-19",
           "scope": "Swiss approval dataset row 184753; specific Dyna 200 4.0 SWB."
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY231",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY231M",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY281",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY281M",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "TRY230",
+          "engine": "1TR-FE"
+        },
+        {
+          "source_id": "toyota_dyna_catalog_2025",
+          "locator": "pp.35–37, main specifications/environment tables",
+          "market": "Japan",
+          "diesel_engine": "1GD-FTV",
+          "diesel_displacement_l": 2.754,
+          "petrol_engine": "1TR-FE",
+          "petrol_displacement_l": 1.998,
+          "transmission_variants": [
+            "6AT AC60E",
+            "6AT AC60F",
+            "5MT R451",
+            "5MT R351F",
+            "5MT R452"
+          ],
+          "status": "OEM_CATALOGUE_FAMILY_VERIFIED"
         }
       ],
       "unresolved": [
-        "Do not combine TRY230 2.0 petrol, TRC600 2.7 petrol and Swiss XZU419L diesel. The 2011 two-ton diesel-hybrid launch is a separate family claim; not tied to these codes."
+        "The 2025 catalogue differentiates cab, deck, payload, drivetrain and type codes; do not use a single engine/transmission pairing for all Dyna. Exact per-frame gearbox mapping must be taken from the specific full model-type code, not only GDY/TRY base prefix."
       ]
     },
     "maintenance_regional": {
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "Supplier oil refill references only; no OEM service interval validated."
+        "2024–2025 Dyna manual found, but retrieved text extraction did not expose the service schedule tables reliably. The 2021 manual's 20,000 km diesel / 15,000 km petrol oil-filter interval is not transferred to 2024–2025 models. Need exact matching maintenance note and severe-condition schedule."
       ]
     },
     "fluids_engine_trans": {
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "No 2024–2025 exact model-specific engine-oil capacity/grade, coolant capacity or transmission fluid specification was extracted from the official manual. Do not reuse 2021 data or supplier catalogue quantities."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Exact 2024–2025 Dyna coolant chemistry/capacity not recovered from the accessible manual text."
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No exact battery case, chemistry, Ah, CCA or polarity found in retrieved 2024–2025 manual text."
       ]
     },
     "tyres_wheels": {
@@ -230,10 +383,39 @@
           "market": "Switzerland",
           "size": "205/75R17.5 124M; 6.00x17.5 ET127",
           "status": "PENDING_APPROVAL_AND_AXLE_REVIEW"
+        },
+        {
+          "source_id": "toyota_dyna_catalog_2025",
+          "locator": "pp.35–36, JH25/JH15 calculation tables",
+          "market": "Japan",
+          "applicability": "Specific 1.0-ton flatbed calculation configurations only",
+          "examples": [
+            {
+              "engine": "1GD-FTV",
+              "transmission": "5MT R451",
+              "tyre_size": "165R13 6PR LT"
+            },
+            {
+              "engine": "1GD-FTV",
+              "transmission": "5MT R351F",
+              "tyre_size": "145R13 8PR LT"
+            },
+            {
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60E",
+              "tyre_size": "145R13 8PR LT"
+            },
+            {
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60F",
+              "tyre_size": "145R13 8PR LT"
+            }
+          ],
+          "status": "OEM_CATALOGUE_CALCULATION_CONDITION_ONLY"
         }
       ],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Tyre sizes above are stated for particular fuel-consumption calculation vehicle configurations and are not a universal fitment list. No pressure, wheel dimensions, PCD, offset or centre bore verified. The Swiss XZU419L Dyna 200 4.0 candidate remains a separate unrelated 2-ton class and quarantined."
       ]
     },
     "imagery_rights_cleared": {
@@ -256,7 +438,9 @@
   },
   "source_ids": [
     "dyna",
-    "dyna2004"
+    "dyna2004",
+    "toyota_dyna_om_2024",
+    "toyota_dyna_catalog_2025"
   ],
   "source_registry": {
     "dyna": {
@@ -268,6 +452,16 @@
       "url": "https://global.toyota/en/detail/1619433",
       "title": "Toyota improves Dyna/Toyoace 1-ton and Coaster (2004-07-29)",
       "scope": "Dyna/Toyoace 1-ton diesel 2KD-FTV 2.5L; do not transfer to all Dyna weights/markets"
+    },
+    "toyota_dyna_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25670_1_2405.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, production Jun 2024–Dec 2025, official Toyota Japan",
+      "scope": "Japanese-market 1.0-ton Dyna variants GDY231/GDY231M/GDY281/GDY281M (1GD-FTV) and TRY230 (1TR-FE); manual p.4 lists covered types/engines."
+    },
+    "toyota_dyna_catalog_2025": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/dynacargo_1t/dynacargo_1t_main_202506.pdf",
+      "title": "Toyota Dyna Cargo 1.0–1.75 ton June 2025 official specifications catalogue",
+      "scope": "Japanese-market 1.0–1.75t cargo configurations; model codes, payload, cab/body, drivetrain, transmission and engine tables."
     }
   },
   "unresolved_exceptions": [
@@ -350,5 +544,21 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": []
+  "fitment_candidates": [],
+  "oem_technical_evidence": {
+    "source_ids": [
+      "toyota_dyna_om_2024",
+      "toyota_dyna_catalog_2025"
+    ],
+    "verified_configuration": "Japan 1.0-ton Dyna Cargo 2024-06 to 2025-12: GDY231/GDY231M/GDY281/GDY281M 1GD-FTV; TRY230 1TR-FE",
+    "not_verified": [
+      "full 2.0-ton mapping",
+      "per-full-model-code gearbox combinations",
+      "oil/coolant/ATF service specs",
+      "battery size/CCA",
+      "tyre pressures and wheel offsets",
+      "OE part supersessions",
+      "Kenya severe-duty maintenance schedule"
+    ]
+  }
 }

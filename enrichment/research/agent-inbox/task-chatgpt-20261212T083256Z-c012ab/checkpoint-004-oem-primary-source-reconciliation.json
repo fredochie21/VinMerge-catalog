@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_OEM_PRIMARY_SOURCE_RECONCILIATION_004_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "c7f9ca2242a5e2e802604097275a7977f9c96ce2",
+  "scope_models": [
+    "TOYOTA_COASTER",
+    "TOYOTA_DYNA",
+    "TOYOTA_INNOVA"
+  ],
+  "sources": {
+    "toyota_coaster_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/coaster/COASTER_OM_JP_M36772_1_2401.pdf",
+      "title": "Toyota Coaster Owner's Manual, production Jan 2024–Dec 2025, official Toyota Japan",
+      "scope": "Japanese-market diesel Coaster; exact model codes GDB60/GDB70/GDB80/GDB60V/GDB70V and 1GD-FTV; pages 389–396. Not universal to non-Japan Coaster."
+    },
+    "toyota_dyna_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25670_1_2405.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, production Jun 2024–Dec 2025, official Toyota Japan",
+      "scope": "Japanese-market 1.0-ton Dyna variants GDY231/GDY231M/GDY281/GDY281M (1GD-FTV) and TRY230 (1TR-FE); manual p.4 lists covered types/engines."
+    },
+    "toyota_dyna_catalog_2025": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/dynacargo_1t/dynacargo_1t_main_202506.pdf",
+      "title": "Toyota Dyna Cargo 1.0–1.75 ton June 2025 official specifications catalogue",
+      "scope": "Japanese-market 1.0–1.75t cargo configurations; model codes, payload, cab/body, drivetrain, transmission and engine tables."
+    },
+    "toyota_innova_om_2024": {
+      "url": "https://ownersmanual-media.toyotabharat.com/innova-crysta-om-aug-2024-1.pdf",
+      "title": "Toyota Innova Crysta Owner's Manual Aug 2024, Toyota Bharat-hosted manual",
+      "scope": "Multi-market model-code decoder: TGN140/TGN141/GUN142/GUN143; factory and destination codes; transmission code; does not itself prove every specific vehicle grade."
+    },
+    "toyota_innova_epc_2024": {
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2024/INNOVA/GUN142R-MDMSXD/category/1/vin/MHFJB8EM8R1141161",
+      "title": "Toyota EPC-derived 2024 Indonesia Innova GUN142R-MDMSXD catalogue record",
+      "scope": "Third-party EPC index; frame GUN142, engine 2GD-FTV, RHD, Indonesia, 2.4G grade, 5-speed MT, production 2020-09 onward. Corroborative parts catalogue only, not Toyota-issued manual."
+    }
+  },
+  "findings": {
+    "TOYOTA_COASTER": {
+      "verified": [
+        "Japan 2024–2025 model types GDB60/GDB70/GDB80/GDB60V/GDB70V; 1GD-FTV; FR",
+        "7.0 L oil only / 7.5 L with filter; Toyota Genuine C5 0W-20 ACEA C5, DL-1 0W-30/5W-30 alternatives",
+        "Oil/filter interval 15,000 km / 12 months for short-frame manual schedule",
+        "Coolant Toyota SLLC; frame/heater/reheat capacities recorded",
+        "1GD-FTV ATF Type T-IV 13.1 L; rear diff GL-5 SAE85W-90 3.8 L",
+        "Short-frame bus tyre 215/70R17.5 118/116N LT; 17.5x6.00; 500/300 kPa cold; wheel nut 515 Nm"
+      ],
+      "partial": [
+        "Other frame lengths and equipment have coolant capacities but tyre pressure table not fully transcribed for all variants",
+        "No complete maintenance schedule note; only oil/filter interval extracted"
+      ],
+      "unresolved": [
+        "battery",
+        "PCD/offset/centre bore",
+        "OE parts/supersessions",
+        "Kenya severe-condition schedule",
+        "VIN WMI/serial decoding",
+        "LPG BZB40 and export variants"
+      ]
+    },
+    "TOYOTA_DYNA": {
+      "verified": [
+        "Japan 1.0-ton 2024-06 to 2025-12 manual model types GDY231/GDY231M/GDY281/GDY281M with 1GD-FTV and TRY230 with 1TR-FE",
+        "2025 catalogue lists 2.754 L 1GD-FTV diesel and 1.998 L 1TR-FE petrol; gearbox families AC60E/AC60F, R451/R351F/R452"
+      ],
+      "partial": [
+        "Conditional tyre size examples only for specified 1.0-ton flatbed calculation configurations"
+      ],
+      "unresolved": [
+        "2.0-ton series",
+        "oil/coolant/ATF specs",
+        "battery",
+        "pressures and wheel dimensions",
+        "OE parts",
+        "severe-duty maintenance"
+      ]
+    },
+    "TOYOTA_INNOVA": {
+      "verified": [
+        "Toyota owner-manual code decoder: TGN140=1TR-FE, TGN141=2TR-FE, GUN142=2GD-FTV, GUN143=1GD-FTV",
+        "factory, transmission and destination suffix decoding",
+        "2024 Indonesia EPC example GUN142R-MDMSXD, 2GD-FTV, 2.4G, RHD, 5MT"
+      ],
+      "partial": [
+        "Existing Malaysian 1TR-FE 2.0G/2.0E 205/65R16 brochure candidate remains country/grade scoped"
+      ],
+      "unresolved": [
+        "first generation vs Crysta vs Zenix exact generation separation",
+        "oil/coolant/ATF specs",
+        "battery",
+        "tyre pressures/PCD/offset/centre bore",
+        "OE parts",
+        "Kenya severe-duty maintenance"
+      ]
+    }
+  },
+  "safety": {
+    "no_shared_ledgers_modified": true,
+    "no_other_assignments_modified": true,
+    "no_production_modified": true,
+    "no_task_queue_modified": true,
+    "no_ci_configuration_modified": true,
+    "no_pr_created": true,
+    "no_merge": true,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  }
+}

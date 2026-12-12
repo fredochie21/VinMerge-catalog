@@ -53,12 +53,56 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_innova_om_2024",
+          "locator": "p.10, Checking your vehicle's model",
+          "market_scope": "Multi-market Innova Crysta model-code convention",
+          "basic_code_engine_map": {
+            "TGN140": "1TR-FE",
+            "TGN141": "2TR-FE",
+            "GUN142": "2GD-FTV",
+            "GUN143": "1GD-FTV"
+          },
+          "manufacturing_code_map": {
+            "D": "Indonesia",
+            "E": "Malaysia",
+            "M": "Philippines",
+            "U": "Vietnam",
+            "X": "India"
+          },
+          "transmission_code_map": {
+            "T": "Automatic",
+            "M": "5-speed manual",
+            "F": "6-speed manual"
+          },
+          "destination_code_map": {
+            "D": "Indonesia etc.",
+            "E": "Malaysia",
+            "F": "Latin America",
+            "M": "Philippines etc.",
+            "T": "Thailand",
+            "U": "Vietnam",
+            "V": "Middle East",
+            "X": "India etc.",
+            "blank": "General countries"
+          },
+          "model_code_label_location": "Manufacturer's label/plate or certification regulation label",
+          "status": "OEM_OWNER_MANUAL_MODEL_CODE_DECODER"
+        },
+        {
+          "source_id": "toyota_innova_epc_2024",
+          "frame_model_code": "GUN142R-MDMSXD",
+          "engine": "2GD-FTV",
+          "grade": "2.4G",
+          "transmission": "5MT",
+          "market": "Indonesia",
+          "production_date": "2024-08"
+        }
+      ],
       "unresolved": [
-        [
-          "Do not equate India-market Innova with Kijang Innova, export IMV, or later Crysta/Zenix. Chassis codes, exact engine codes, gearbox, drive, grade and country/date boundaries remain quarantined."
-        ]
+        "Other GUN143/ TGN140/TGN141 engine families are identified by Toyota manual decoder but exact per-grade chassis/market/date combinations still require EPC corroboration."
       ]
     },
     "oem_parts_context": {
@@ -92,6 +136,12 @@
             "innova",
             "imv"
           ]
+        },
+        {
+          "source_id": "toyota_innova_om_2024",
+          "market": "India/Indonesia/Malaysia/Philippines/Vietnam/Thailand/Middle East/general destination code families",
+          "basis": "Toyota owner manual destination code decoder",
+          "scope": "Proves marketed destination categories, not Kenya fleet share."
         }
       ],
       "unresolved": [
@@ -112,6 +162,14 @@
           "source_url": "https://global.toyota/en/detail/210334",
           "source_title": "Toyota plans global vehicle-and-parts supply network (IMV Project, 2002-09-19)",
           "scope": "IMV project regional manufacturing/supply context; not exact Innova trim mapping"
+        },
+        {
+          "source_id": "toyota_innova_om_2024",
+          "scope": "Toyota-hosted owner manual; exact code decoder for Innova Crysta multi-market variants."
+        },
+        {
+          "source_id": "toyota_innova_epc_2024",
+          "scope": "Third-party EPC index, Indonesia RHD 2.4G, GUN142, 2GD-FTV, 5MT; corroborative only."
         }
       ],
       "unresolved": [
@@ -171,10 +229,58 @@
           "engine": "1GD-FTV",
           "period_from": "2015-06",
           "scope": "MANN 2024–2026 p.433; heading/variant/engine family inconsistency means quarantine pending source-page visual review."
+        },
+        {
+          "source_id": "toyota_innova_om_2024",
+          "locator": "p.10, Checking your vehicle's model",
+          "market_scope": "Multi-market Innova Crysta model-code convention",
+          "basic_code_engine_map": {
+            "TGN140": "1TR-FE",
+            "TGN141": "2TR-FE",
+            "GUN142": "2GD-FTV",
+            "GUN143": "1GD-FTV"
+          },
+          "manufacturing_code_map": {
+            "D": "Indonesia",
+            "E": "Malaysia",
+            "M": "Philippines",
+            "U": "Vietnam",
+            "X": "India"
+          },
+          "transmission_code_map": {
+            "T": "Automatic",
+            "M": "5-speed manual",
+            "F": "6-speed manual"
+          },
+          "destination_code_map": {
+            "D": "Indonesia etc.",
+            "E": "Malaysia",
+            "F": "Latin America",
+            "M": "Philippines etc.",
+            "T": "Thailand",
+            "U": "Vietnam",
+            "V": "Middle East",
+            "X": "India etc.",
+            "blank": "General countries"
+          },
+          "model_code_label_location": "Manufacturer's label/plate or certification regulation label",
+          "status": "OEM_OWNER_MANUAL_MODEL_CODE_DECODER"
+        },
+        {
+          "source_id": "toyota_innova_epc_2024",
+          "locator": "EPC vehicle identity record",
+          "market": "Indonesia",
+          "frame_model_code": "GUN142R-MDMSXD",
+          "engine": "2GD-FTV",
+          "transmission": "5-speed manual",
+          "grade": "2.4G",
+          "steering": "RHD",
+          "production_date": "2024-08",
+          "status": "THIRD_PARTY_EPC_CORROBORATION"
         }
       ],
       "unresolved": [
-        "Indonesia 2GD-FTV, Malaysian 1TR-FE 2.0 petrol, and catalogue 1GD-FTV/2.8 diesel references are distinct market/powertrain branches. Do not assume same model code or chassis."
+        "Do not infer the code suffix positions from incomplete VIN alone; use manufacturer plate and full model code. This 2024 Crysta decoder must not be retroactively applied to first-generation 2005 Innova profiles or later Zenix."
       ]
     },
     "maintenance_regional": {
@@ -188,21 +294,24 @@
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified.",
+        "Toyota Innova Crysta Aug 2024 manual located and code decoder verified; exact engine oil capacity/grade and transmission fluid capacity not recovered in accessible extracted text. Retain null; no supplier capacity promoted."
       ]
     },
     "fluids_coolant": {
       "status": "QUARANTINED_NOT_VALIDATED",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls.",
+        "Exact coolant type/capacity not recovered from accessible Toyota manual extraction; retain null."
       ]
     },
     "battery_spec": {
       "status": "QUARANTINED_NOT_VALIDATED",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls.",
+        "No vehicle battery dimensions, chemistry, Ah or CCA recovered; retain null. Electronic-key battery is not the starter battery."
       ]
     },
     "tyres_wheels": {
@@ -242,7 +351,9 @@
   },
   "source_ids": [
     "innova",
-    "imv"
+    "imv",
+    "toyota_innova_om_2024",
+    "toyota_innova_epc_2024"
   ],
   "source_registry": {
     "innova": {
@@ -254,6 +365,16 @@
       "url": "https://global.toyota/en/detail/210334",
       "title": "Toyota plans global vehicle-and-parts supply network (IMV Project, 2002-09-19)",
       "scope": "IMV project regional manufacturing/supply context; not exact Innova trim mapping"
+    },
+    "toyota_innova_om_2024": {
+      "url": "https://ownersmanual-media.toyotabharat.com/innova-crysta-om-aug-2024-1.pdf",
+      "title": "Toyota Innova Crysta Owner's Manual Aug 2024, Toyota Bharat-hosted manual",
+      "scope": "Multi-market model-code decoder: TGN140/TGN141/GUN142/GUN143; factory and destination codes; transmission code; does not itself prove every specific vehicle grade."
+    },
+    "toyota_innova_epc_2024": {
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2024/INNOVA/GUN142R-MDMSXD/category/1/vin/MHFJB8EM8R1141161",
+      "title": "Toyota EPC-derived 2024 Indonesia Innova GUN142R-MDMSXD catalogue record",
+      "scope": "Third-party EPC index; frame GUN142, engine 2GD-FTV, RHD, Indonesia, 2.4G grade, 5-speed MT, production 2020-09 onward. Corroborative parts catalogue only, not Toyota-issued manual."
     }
   },
   "unresolved_exceptions": [
@@ -327,5 +448,21 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": []
+  "fitment_candidates": [],
+  "oem_technical_evidence": {
+    "source_ids": [
+      "toyota_innova_om_2024",
+      "toyota_innova_epc_2024"
+    ],
+    "verified_configuration": "Toyota Crysta code decoder maps TGN140/141 and GUN142/143 to engines and destination/transmission codes; EPC confirms 2024 Indonesia GUN142R-MDMSXD 2GD-FTV 2.4G RHD 5MT.",
+    "not_verified": [
+      "per-generation applicability to first-generation Innova",
+      "full grade/chassis matrix",
+      "oil/coolant/ATF service specs",
+      "starter battery size/CCA",
+      "tyre pressure/wheel PCD offset centre bore",
+      "OE part supersessions",
+      "Kenya installed fleet share"
+    ]
+  }
 }

@@ -8,7 +8,33 @@
   "package_status": "RESEARCH_CHECKPOINT_PARTIAL_PENDING_SOURCE_EXTRACTION",
   "production_eligible": false,
   "fitment_approved": false,
-  "configuration_profiles": [],
+  "configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_COASTER_GDB60_GDB70_GDB80_JP_2024_2025_1GDFTV",
+      "generation": "Current Japan diesel Coaster family covered by Jan 2024–Dec 2025 manual",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2024-01 to 2025-12",
+      "chassis_model_codes": [
+        "GDB60",
+        "GDB70",
+        "GDB80",
+        "GDB60V",
+        "GDB70V"
+      ],
+      "engine_code": "1GD-FTV",
+      "engine_displacement_cc": 2754,
+      "drivetrain": "FR",
+      "transmission": "Automatic transmission; exact gearbox model code not stated in retrieved owner-manual table",
+      "configuration_status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE_VERIFIED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_coaster_om_2024"
+      ],
+      "applicability": "Japan diesel bus and van body family only; not LPG BZB40 or non-Japan 1HZ/N04C/2TR variants."
+    }
+  ],
   "slice_evidence": {
     "vin_identity": {
       "status": "PARTIAL_MODEL_IDENTITY_ONLY",
@@ -18,12 +44,25 @@
       ]
     },
     "model_variant_identity": {
-      "status": "UNRESOLVED",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "pp.396–397",
+          "codes": [
+            "GDB60",
+            "GDB70",
+            "GDB80",
+            "GDB60V",
+            "GDB70V"
+          ],
+          "engine": "1GD-FTV",
+          "drive": "FR",
+          "market": "Japan"
+        }
+      ],
       "unresolved": [
-        [
-          "Exact chassis/model-type codes, market-specific engine/transmission, seating/body derivatives, production intervals and all technical slices are not established by retrieved Toyota primary material. Keep the three JDM configuration references as unverified leads; image reference is identity-only."
-        ]
+        "This covers Japan 1GD diesel only; LPG BZB40 and other export-market engines remain separate."
       ]
     },
     "oem_parts_context": {
@@ -116,55 +155,170 @@
           "drivetrain": "2WD",
           "period": "2007-08 to 2017-01",
           "scope": "VIC 2019 p.25; supplier application only."
+        },
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "pp.396–397, Vehicle specifications table",
+          "market": "Japan",
+          "vehicle_codes": [
+            "GDB60",
+            "GDB70",
+            "GDB80",
+            "GDB60V",
+            "GDB70V"
+          ],
+          "engine": "1GD-FTV",
+          "drive": "FR",
+          "status": "OEM_VERIFIED_CONFIGURATION"
         }
       ],
       "unresolved": [
-        "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile."
+        "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile.",
+        "No retrieved source maps all seating/grade/body equipment options or individual VIN serial/WMI ranges; transmission model code not established in the vehicle-code table."
       ]
     },
     "maintenance_regional": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "p.391, short-frame diesel schedule notice",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "engine_oil_filter_interval_km": 15000,
+          "maximum_months": 12,
+          "conditions": "Short-frame vehicle schedule; maintenance note separately required for full inspection operations."
+        }
+      ],
       "unresolved": [
-        "Supplier oil refill references only; no OEM service interval validated."
+        "Do not generalize the 15,000 km/12 month oil+filter interval to all frame lengths, non-Japan markets or severe-duty schedules without matching maintenance note. Kenya dust/load/stop-start operation requires Toyota severe-condition schedule confirmation."
       ]
     },
     "fluids_engine_trans": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "pp.389–390",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "oil_change_only_l": 7,
+          "oil_and_filter_l": 7.5,
+          "oil_recommended": "Toyota Genuine Motor Oil C5 0W-20",
+          "specification": "ACEA C5",
+          "alternatives": [
+            {
+              "oil": "Toyota Genuine Motor Oil DL-1 0W-30",
+              "specification": "JASO DL-1"
+            },
+            {
+              "oil": "Toyota Genuine Motor Oil DL-1 5W-30",
+              "specification": "JASO DL-1"
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_SPEC"
+        },
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "p.393",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "transmission_fluid": "Toyota Genuine Auto Fluid Type T-IV",
+          "capacity_l": 13.1,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        },
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "p.393",
+          "market": "Japan",
+          "rear_differential_fluid": "Toyota Genuine Hypoid Gear Oil SX",
+          "specification": "API GL-5 SAE 85W-90",
+          "capacity_l": 3.8,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        }
+      ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Transmission fluid capacity is reference fill quantity; Toyota instructs dealer replacement. Confirm vehicle's exact gearbox and service procedure before workshop use. Oil quantity is reference drain/refill; dipstick final level governs."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "pp.391–392",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_options": [
+            {
+              "concentration_percent": 30,
+              "freeze_protection_c": -12
+            },
+            {
+              "concentration_percent": 50,
+              "freeze_protection_c": -35
+            }
+          ],
+          "capacities_l_by_frame_and_heater": {
+            "short_frame": {
+              "standard_no_reheat": 16.9,
+              "cold_spec_power_heater_not_fitted": 18.6,
+              "cold_spec_power_heater_fitted": 20.6,
+              "reheat_standard": 17.9,
+              "reheat_cold_spec_heater_not_fitted": 19.6,
+              "reheat_cold_spec_heater_fitted": 21.6
+            },
+            "long_frame": {
+              "standard_no_reheat": 17.3,
+              "cold_spec_power_heater_not_fitted": 19,
+              "cold_spec_power_heater_fitted": 22.4,
+              "reheat_standard": 18.3,
+              "reheat_cold_spec_heater_not_fitted": 20,
+              "reheat_cold_spec_heater_fitted": 23.4
+            },
+            "super_long_frame": {
+              "standard_no_reheat": 16.9,
+              "cold_spec_power_heater_not_fitted": 19.8,
+              "cold_spec_power_heater_fitted": 22.6,
+              "reheat_standard": 17.9,
+              "reheat_cold_spec_heater_not_fitted": 20.8,
+              "reheat_cold_spec_heater_fitted": 23.6
+            }
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Capacity varies by frame, heater and reheat equipment. Confirm vehicle equipment before refill; these are Japan manual values, not generic Coaster capacities."
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Toyota Coaster 2024–2025 owner manual accessed; retrieved pages contain no battery case size, chemistry, Ah, CCA or polarity specification. Do not infer from battery voltage or alternator."
       ]
     },
     "tyres_wheels": {
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_COASTER",
-          "ref": "TYRE-TOYOTA_COASTER-052",
-          "source": "https://www.toyotazambia.co.zm/wp-content/uploads/2024/07/June-2024-Coaster-Spec.pdf",
-          "locator": "June 2024 Coaster bus 30 seats",
-          "market": "Zambia",
-          "size": "215/70 R17.5-Y H",
-          "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "p.395, tyre/wheel size and cold pressure table",
+          "market": "Japan",
+          "applicability": "Short-frame bus, excluding nursery bus and van",
+          "tyre_size": "215/70R17.5 118/116N LT",
+          "wheel_size": "17.5x6.00",
+          "cold_pressure_kpa": {
+            "front": 500,
+            "rear": 300
+          },
+          "wheel_nut_torque_nm": 515,
+          "status": "OEM_OWNER_MANUAL_CONFIGURATION_SCOPED"
         }
       ],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Manual specifies that pressure must be confirmed on the vehicle placard; values are for the named short-frame bus group only. PCD, offset and centre bore not specified in retrieved manual. Do not apply to long/super-long frame, nursery bus or van."
       ]
     },
     "imagery_rights_cleared": {
@@ -188,7 +342,8 @@
   "source_ids": [
     "toyota75",
     "lineup2012",
-    "coaster"
+    "coaster",
+    "toyota_coaster_om_2024"
   ],
   "source_registry": {
     "toyota75": {
@@ -205,6 +360,31 @@
       "url": "https://global.toyota/en/detail/1619433",
       "title": "Toyota improves Dyna/Toyoace 1-ton and Coaster (2004-07-29)",
       "scope": "Coaster model update confirmation only; exact engine/chassis mapping not in retrieved excerpt"
+    },
+    "toyota_coaster_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/coaster/COASTER_OM_JP_M36772_1_2401.pdf",
+      "title": "Toyota Coaster Owner's Manual, production Jan 2024–Dec 2025, official Toyota Japan",
+      "scope": "Japanese-market diesel Coaster; exact model codes GDB60/GDB70/GDB80/GDB60V/GDB70V and 1GD-FTV; pages 389–396. Not universal to non-Japan Coaster."
+    },
+    "toyota_dyna_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25670_1_2405.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, production Jun 2024–Dec 2025, official Toyota Japan",
+      "scope": "Japanese-market 1.0-ton Dyna variants GDY231/GDY231M/GDY281/GDY281M (1GD-FTV) and TRY230 (1TR-FE); manual p.4 lists covered types/engines."
+    },
+    "toyota_dyna_catalog_2025": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/dynacargo_1t/dynacargo_1t_main_202506.pdf",
+      "title": "Toyota Dyna Cargo 1.0–1.75 ton June 2025 official specifications catalogue",
+      "scope": "Japanese-market 1.0–1.75t cargo configurations; model codes, payload, cab/body, drivetrain, transmission and engine tables."
+    },
+    "toyota_innova_om_2024": {
+      "url": "https://ownersmanual-media.toyotabharat.com/innova-crysta-om-aug-2024-1.pdf",
+      "title": "Toyota Innova Crysta Owner's Manual Aug 2024, Toyota Bharat-hosted manual",
+      "scope": "Multi-market model-code decoder: TGN140/TGN141/GUN142/GUN143; factory and destination codes; transmission code; does not itself prove every specific vehicle grade."
+    },
+    "toyota_innova_epc_2024": {
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2024/INNOVA/GUN142R-MDMSXD/category/1/vin/MHFJB8EM8R1141161",
+      "title": "Toyota EPC-derived 2024 Indonesia Innova GUN142R-MDMSXD catalogue record",
+      "scope": "Third-party EPC index; frame GUN142, engine 2GD-FTV, RHD, Indonesia, 2.4G grade, 5-speed MT, production 2020-09 onward. Corroborative parts catalogue only, not Toyota-issued manual."
     }
   },
   "unresolved_exceptions": [
@@ -285,5 +465,18 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": []
+  "fitment_candidates": [],
+  "oem_technical_evidence": {
+    "source_ids": [
+      "toyota_coaster_om_2024"
+    ],
+    "verified_configuration": "Japan GDB60/GDB70/GDB80/GDB60V/GDB70V, 1GD-FTV, FR",
+    "not_verified": [
+      "battery size/CCA",
+      "PCD/offset/centre bore",
+      "OE parts supersessions",
+      "VIN WMI/serial decode",
+      "Kenya severe-duty schedule"
+    ]
+  }
 }
