@@ -1059,11 +1059,51 @@
           },
           "status": "OEM_OWNER_MANUAL_TYRE_DATA",
           "note": "2012 manual differs from 2010 manual for 195/65R15 pressure; retain both source-scoped values and use actual vehicle placard."
+        },
+        {
+          "source_id": "toyota_wish_factory_wheels_2012",
+          "market": "Japan",
+          "production": "2012-04 facelift onward",
+          "factory_fitments": [
+            {
+              "grade": "1.8X/1.8A",
+              "size": "195/65R15 91S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "1.8S 2WD",
+              "size": "195/60R16 89H",
+              "wheel": "16x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "1.8S 4WD",
+              "size": "195/65R15 91S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "2.0Z",
+              "size": "215/50R17 91V",
+              "wheel": "17x7J",
+              "offset_mm": 45
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 5,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
         }
       ],
       "unresolved": [
         "Rim dimensions, PCD, offset and centre bore not in manual; confirm door placard for exact grade.",
-        "Wheel geometry is secondary Fitment Lab reference data and is explicitly unverified; other ZGE20/ZGE25 grades require separate checks."
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly unverified; other ZGE20/ZGE25 grades require separate checks.",
+        "Factory fitment FAQ is grade-specific; pressure remains governed by owner manual and vehicle placard."
       ]
     },
     "imagery_rights_cleared": {
@@ -1158,7 +1198,8 @@
     "partsouq_vitz_ignition",
     "toyotaepc_wish_ignition",
     "partsouq_wish_ignition",
-    "commons_wish_ae20_2014"
+    "commons_wish_ae20_2014",
+    "toyota_wish_factory_wheels_2012"
   ],
   "source_registry": {
     "wish": {
@@ -1281,6 +1322,10 @@
       "url": "https://commons.wikimedia.org/wiki/File:Toyota_WISH_2.0Z_(ZGE22W)_front.JPG",
       "title": "Wikimedia Commons — Toyota Wish 2.0Z ZGE22W front photograph",
       "scope": "Second-generation AE20, exact Japan ZGE22W 2.0Z front view."
+    },
+    "toyota_wish_factory_wheels_2012": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_wish_169432.pdf",
+      "title": "Toyota Japan factory tyre/wheel specification FAQ — Wish 2012-04"
     }
   },
   "unresolved_exceptions": [
