@@ -233,10 +233,23 @@
           "oil_filter_l": 4.2,
           "market": "Japan supplier catalogue",
           "status": "PENDING_OEM_VERIFICATION"
+        },
+        {
+          "source_id": "toyota_kenya_service_package",
+          "market": "Kenya",
+          "recommendation": "Service every 5,000 km according to country maintenance plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_CADENCE_NOT_OIL_CHANGE_INTERVAL"
+        },
+        {
+          "source_id": "toyota_kenya_vehicle_checklist",
+          "market": "Kenya",
+          "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
         }
       ],
       "unresolved": [
-        "Supplier oil refill references only; no OEM service interval validated."
+        "Supplier oil refill references only; no OEM service interval validated.",
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet."
       ]
     },
     "fluids_engine_trans": {
@@ -305,7 +318,9 @@
   },
   "source_ids": [
     "wish",
-    "wish2"
+    "wish2",
+    "toyota_kenya_service_package",
+    "toyota_kenya_vehicle_checklist"
   ],
   "source_registry": {
     "wish": {
@@ -317,6 +332,16 @@
       "url": "https://global.toyota/en/detail/306764",
       "title": "Toyota launches redesigned Wish (2009-04-02)",
       "scope": "Second-generation Japan Wish; Valvematic engine and Super CVT-i; exact engine codes not in retrieved excerpt"
+    },
+    "toyota_kenya_service_package": {
+      "url": "https://toyotacfao.com/ke/en/toyota-package",
+      "title": "Toyota Kenya / CFAO Mobility Kenya — Toyota Services Packages",
+      "scope": "Kenya distributor service package page; recommends service every 5,000 km according to country maintenance plan. Not a model-specific oil-change interval."
+    },
+    "toyota_kenya_vehicle_checklist": {
+      "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
+      "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
+      "scope": "Kenya local checklist recommends daily pre-operation checks and service every 6 months or 5,000 km. General regional service guidance."
     }
   },
   "unresolved_exceptions": [
