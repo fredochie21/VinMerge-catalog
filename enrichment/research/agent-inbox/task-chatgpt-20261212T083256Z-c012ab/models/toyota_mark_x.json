@@ -85,6 +85,51 @@
       "source_ids": [
         "markx2"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_MARK_X_X130_JP_2012_GRX130_GRX133_GRX135",
+      "generation": "Second-generation X130 Mark X, Japan",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2009-10 to 2016-11; 2012 manual revision",
+      "chassis_model_codes": [
+        "DBA-GRX130",
+        "DBA-GRX133",
+        "DBA-GRX135"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "4GR-FSE",
+          "displacement_cc": 2499,
+          "model_codes": [
+            "GRX130"
+          ],
+          "drive": "FR"
+        },
+        {
+          "engine_code": "4GR-FSE",
+          "displacement_cc": 2499,
+          "model_codes": [
+            "GRX135"
+          ],
+          "drive": "4WD"
+        },
+        {
+          "engine_code": "2GR-FSE",
+          "displacement_cc": 3456,
+          "model_codes": [
+            "GRX133"
+          ],
+          "drive": "FR"
+        }
+      ],
+      "transmission": "Super Intelligent 6AT",
+      "configuration_status": "OEM_OWNER_MANUAL_AND_TOYOTA_CATALOGUE_VERIFIED",
+      "source_ids": [
+        "toyota_markx_om_2012",
+        "toyota_markx_u_car"
+      ]
     }
   ],
   "slice_evidence": {
@@ -96,12 +141,45 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_markx_om_2012",
+          "locator": "p.416",
+          "market": "Japan",
+          "codes": [
+            [
+              "GRX130",
+              "4GR-FSE",
+              "FR"
+            ],
+            [
+              "GRX135",
+              "4GR-FSE",
+              "4WD"
+            ],
+            [
+              "GRX133",
+              "2GR-FSE",
+              "FR"
+            ]
+          ]
+        },
+        {
+          "source_id": "toyota_markx_u_car",
+          "model": "GRX130",
+          "engine": "4GR-FSE",
+          "transmission": "6AT"
+        },
+        {
+          "source_id": "toyota_markx_u_car",
+          "model": "GRX133",
+          "engine": "2GR-FSE",
+          "transmission": "6AT"
+        }
+      ],
       "unresolved": [
-        [
-          "The retrieved Toyota releases support generation/engine/grade families but do not expose exact GRX120/GRX130 type codes; do not promote these provisional chassis labels without EPC confirmation. 4WD and FR must remain distinct."
-        ]
+        "Earlier X120 GRX120/GRX125 generation and later year-specific trim changes are separate profiles."
       ]
     },
     "oem_parts_context": {
@@ -355,7 +433,9 @@
     "markx1",
     "markx2",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "toyota_markx_om_2012",
+    "toyota_markx_u_car"
   ],
   "source_registry": {
     "markx1": {
@@ -377,6 +457,16 @@
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
       "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
       "scope": "Kenya local checklist recommends daily pre-operation checks and service every 6 months or 5,000 km. General regional service guidance."
+    },
+    "toyota_markx_om_2012": {
+      "url": "https://manual.toyota.jp/pdf/markx/markx_201208.pdf",
+      "title": "Toyota Mark X Owner Manual August 2012, Toyota Japan",
+      "scope": "Japan GRX130/GRX133/GRX135; engine oil, coolant, ATF WS, differential, tyre and maintenance data."
+    },
+    "toyota_markx_u_car": {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MARK_X/",
+      "title": "Toyota Japan official Mark X model and grade catalogue",
+      "scope": "GRX130 4GR-FSE 2.5 FR, GRX135 4GR-FSE 2.5 4WD, GRX133 2GR-FSE 3.5 FR; 6AT."
     }
   },
   "unresolved_exceptions": [
