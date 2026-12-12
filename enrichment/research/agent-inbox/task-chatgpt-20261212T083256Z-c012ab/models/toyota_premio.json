@@ -45,6 +45,60 @@
       "source_ids": [
         "premio"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_PREMIO_T260_JP_2016_NZT260_ZRT260_ZRT261_ZRT265",
+      "generation": "T260 second-generation Premio, Japan",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2007-06 to 2019-09; 2016 manual revision",
+      "chassis_model_codes": [
+        "DBA-NZT260",
+        "DBA-ZRT260",
+        "DBA-ZRT261",
+        "DBA-ZRT265"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "model_codes": [
+            "NZT260"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "2ZR-FAE",
+          "displacement_cc": 1797,
+          "model_codes": [
+            "ZRT260"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "2ZR-FAE",
+          "displacement_cc": 1797,
+          "model_codes": [
+            "ZRT265"
+          ],
+          "drive": "4WD"
+        },
+        {
+          "engine_code": "3ZR-FAE",
+          "displacement_cc": 1986,
+          "model_codes": [
+            "ZRT261"
+          ],
+          "drive": "FF"
+        }
+      ],
+      "transmission": "Super CVT-i",
+      "configuration_status": "OEM_OWNER_MANUAL_AND_TOYOTA_UCAR_VERIFIED",
+      "source_ids": [
+        "toyota_premio_om_2016",
+        "toyota_premio_u_car_2016"
+      ]
     }
   ],
   "slice_evidence": {
@@ -56,12 +110,38 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.366",
+          "market": "Japan",
+          "codes": [
+            [
+              "NZT260",
+              "1NZ-FE",
+              "FF"
+            ],
+            [
+              "ZRT260",
+              "2ZR-FAE",
+              "FF"
+            ],
+            [
+              "ZRT265",
+              "2ZR-FAE",
+              "4WD"
+            ],
+            [
+              "ZRT261",
+              "3ZR-FAE",
+              "FF"
+            ]
+          ]
+        }
+      ],
       "unresolved": [
-        [
-          "Toyota release does not provide full NZT260/ZRT260 type strings or full year-by-year grade applicability. Do not assume all 1.8 grades are identical or infer parts/fluids/battery/tyres from engine family."
-        ]
+        "The 2016 manual revision covers the T260 family; confirm actual build month and grade."
       ]
     },
     "oem_parts_context": {
@@ -332,7 +412,9 @@
   "source_ids": [
     "premio",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "toyota_premio_om_2016",
+    "toyota_premio_u_car_2016"
   ],
   "source_registry": {
     "premio": {
@@ -359,6 +441,16 @@
       "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/list.pdf#page=14",
       "title": "NGK official ignition-coil application catalogue, page 14",
       "scope": "Premio NZT260 1NZ-FE; U5166 stock 48542; OE cross-reference 90919-02260; 4 required; 2007-06 to 2014-08. Wider supplier application span conflicts with Toyota EPC original-number timeline."
+    },
+    "toyota_premio_om_2016": {
+      "url": "https://toyota.jp/pages/contents/premio/002_p_020/pdf/spec/premio_201606.pdf",
+      "title": "Toyota Premio Owner Manual June 2016, Toyota Japan",
+      "scope": "Japan T260, all four engine/frame/drivetrain variants, maintenance data and tyre pressure."
+    },
+    "toyota_premio_u_car_2016": {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-PREMIO/",
+      "title": "Toyota Japan official Premio model and grade catalogue",
+      "scope": "2007-2019 Japan Premio grades; NZT260/ZRT260/ZRT261/ZRT265 and CVT."
     }
   },
   "unresolved_exceptions": [
