@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "VINMERGE-TOYOTA-AURIS-E180-JP-VARIANTS-2026-12-12",
+  "canonical_model_id": "TOYOTA_AURIS",
+  "package_status": "MULTI_CONFIGURATION_SOURCE_CORROBORATED_WITH_MARKET_SCOPED_PARTS_MAINTENANCE_AND_IMAGE_EVIDENCE",
+  "integration_status": "RESEARCH_ONLY_INCREMENTAL_CANDIDATE",
+  "production_eligible": false,
+  "research_date": "2026-12-12",
+  "baseline_master_unchanged": true,
+  "configurations": [
+    {
+      "profile_key": "TOYOTA_AURIS_ZRE186H_2ZRFAE_JP_001",
+      "model_code": "ZRE186H",
+      "model_type_examples": [
+        "DBA-ZRE186H-BHFNP",
+        "DBA-ZRE186H-BHXNP"
+      ],
+      "market": "Japan",
+      "generation": "Second generation / E180",
+      "engine_code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "fuel": "Petrol",
+      "drivetrain": "2WD representative Toyota model types",
+      "transmission_variants": [
+        {
+          "model_type": "DBA-ZRE186H-BHFNP",
+          "grade": "RS",
+          "transmission": "6-speed manual"
+        },
+        {
+          "model_type": "DBA-ZRE186H-BHXNP",
+          "grade": "180G",
+          "transmission": "CVT"
+        }
+      ],
+      "production_period": "2012-08 to 2018-05 (Japan EPC catalogue period; exact end-of-production not independently confirmed by Toyota lineage source)",
+      "source_adjudication": "Toyota lineage plus Toyota 2016 technical sheet and Japan EPC catalogue; 2ZR-FAE remains distinct from the hybrid 2ZR-FXE.",
+      "confidence": "HIGH_FOR_ENGINE_AND_MODEL_CODE; TRANSMISSION_GRADE_ASSOCIATION_EPC_SUPPORTED",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_AURIS_ZWE186H_2ZRFXE_JP_001",
+      "model_code": "ZWE186H",
+      "model_type_examples": [
+        "DAA-ZWE186H-BHXNB",
+        "DAA-ZWE186H-BHXNB-V"
+      ],
+      "market": "Japan",
+      "generation": "Second generation / E180",
+      "engine_code": "2ZR-FXE",
+      "displacement_cc": 1797,
+      "fuel": "Hybrid petrol-electric",
+      "drivetrain": "Front-wheel drive",
+      "transmission": "Electronically controlled continuously variable transmission (hybrid e-CVT)",
+      "production_period": "2016-04 to 2018-05 (Toyota technical specification and Japan EPC catalogue coverage)",
+      "source_adjudication": "Toyota 2016 official environmental specification and Japan EPC listing independently identify DAA-ZWE186H with 2ZR-FXE; separate from ZRE186H 2ZR-FAE.",
+      "confidence": "HIGH_FOR_ENGINE_MODEL_TYPE_AND_HYBRID_IDENTITY",
+      "production_eligible": false
+    }
+  ],
+  "maintenance_reference_candidates": [
+    {
+      "configuration": "TOYOTA_AURIS_ZRE186H_2ZRFAE_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "engine": "2ZR-FAE",
+      "frame_code": "ZRE186H",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "viscosity_as_reported": "0W-20",
+      "source": "cap_oil_2024",
+      "source_locator": "CAP Style Japanese filter catalogue, PDF page 11; ZRE186H / 2ZR-FAE / 2016-05 to 2018-03",
+      "status": "SECONDARY_REFERENCE_ONLY_NOT_MANUFACTURER_APPROVED",
+      "limitation": "Supplier reference, not Toyota owner's/service manual. No Toyota-approved oil specification or service interval is asserted."
+    }
+  ],
+  "parts_cross_references": [
+    {
+      "configuration": "TOYOTA_AURIS_ZWE186H_2ZRFXE_JP_001",
+      "category": "Oil filter",
+      "supplier_brand": "VIC",
+      "supplier_part_number": "C-110",
+      "oe_reference": "90915-10003",
+      "application_period": "2017-09 to 2018-03",
+      "source": "vic_2019_auris",
+      "status": "SUPPLIER_APPLICATION_CROSS_REFERENCE_PENDING_TOYOTA_EPC_DIAGRAM_AND_SUPERSESSION",
+      "fitment_approved": false
+    },
+    {
+      "configuration": "TOYOTA_AURIS_ZWE186H_2ZRFXE_JP_001",
+      "category": "Air filter",
+      "supplier_brand": "VIC",
+      "supplier_part_number": "A-1027",
+      "oe_reference": "17801-37021",
+      "application_period": "2017-09 to 2018-03",
+      "source": "vic_2019_auris",
+      "status": "SUPPLIER_APPLICATION_CROSS_REFERENCE_PENDING_TOYOTA_EPC_DIAGRAM_AND_SUPERSESSION",
+      "fitment_approved": false
+    }
+  ],
+  "regional_tyre_wheel_approval": {
+    "market": "Switzerland",
+    "authority": "Swiss Federal Roads Office (FEDRO / ASTRA)",
+    "approval_number": "1XT193",
+    "type_as_reported": "HE15U",
+    "variant_as_reported": "ZWE186?-DHX?BW",
+    "source": "fedro_tas_tyres",
+    "source_locator": "TAS_Automobil.xlsb, Daten worksheet, row 118229, chTyreRims field",
+    "packages": [
+      {
+        "tyre": "205/55R16 91V",
+        "wheel": "6.5x16 ET45"
+      },
+      {
+        "tyre": "225/45R17 91W",
+        "wheel": "7x17 ET50"
+      }
+    ],
+    "status": "REGULATORY_REGIONAL_APPROVAL_EVIDENCE_PENDING_EXACT_VARIANT_MATCH",
+    "limitation": "Swiss approval only; do not generalise to all Japan-market or Kenya-imported Auris vehicles. Preserve exact tyre/load/speed and wheel width/offset."
+  },
+  "photographic_asset": {
+    "status": "EXACT_MODEL_TYPE_PHOTOGRAPH_AND_COMMERCIAL_LICENSE_VERIFIED_ASSET_NOT_MIRRORED",
+    "file_title": "Toyota AURIS HYBRID G Package (DAA-ZWE186H-BHXNB-V) front.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Toyota_AURIS_HYBRID%22G_Package%22_(DAA-ZWE186H-BHXNB-V)_front.JPG",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Toyota_AURIS_HYBRID%22G_Package%22_%28DAA-ZWE186H-BHXNB-V%29_front.JPG",
+    "creator": "Tokumeigakarinoaoshima",
+    "description": "Front photograph of the exact DAA-ZWE186H-BHXNB-V Toyota Auris Hybrid G Package model type.",
+    "date": "2016-05-07",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_use": "Permitted subject to attribution and share-alike obligations; do not imply Toyota endorsement.",
+    "attribution": "Tokumeigakarinoaoshima, 'Toyota AURIS HYBRID G Package (DAA-ZWE186H-BHXNB-V) front.JPG', Wikimedia Commons",
+    "generation_variant_match": "EXACT_MODEL_TYPE_MATCH",
+    "local_asset_copy": false,
+    "sha256": null
+  },
+  "semantic_adjudications": [
+    {
+      "source_profile": "CAP-OIL-TOYOTA_AURIS-028",
+      "decision": "VALID_JP_PETROL_CONFIGURATION",
+      "rationale": "ZRE186H / 2ZR-FAE / 2016-05 to 2018-03; supplier maintenance reference for petrol variant only."
+    },
+    {
+      "source_profile": "VIC-TOYOTA_AURIS-025",
+      "decision": "VALID_JP_HYBRID_CONFIGURATION",
+      "rationale": "ZWE186H / 2ZR-FXE / 2017-09 to 2018-03; supplier part references for hybrid variant only."
+    },
+    {
+      "source_profile": "FEDRO-TYRE-TOYOTA_AURIS-027",
+      "decision": "REGIONAL_VARIANT_EVIDENCE_KEEP_SEPARATE",
+      "rationale": "Swiss approval record for type HE15U and variant ZWE186?-DHX?BW; tyre/wheel options are market-approval-specific and are not universal Auris specifications."
+    },
+    {
+      "source_profile": "IMAGE-TITLE-TOYOTA_AURIS-062",
+      "decision": "REJECT_AS_EXACT_VARIANT_IMAGE",
+      "rationale": "2006 Toyota Auris image is first-generation; it does not represent second-generation E180 ZRE186H or ZWE186H."
+    }
+  ],
+  "unresolved": {
+    "manufacturer_approved_service_intervals": "NOT_ESTABLISHED",
+    "manufacturer_approved_engine_oil_specification": "NOT_ESTABLISHED",
+    "hybrid_transaxle_fluid_specification_or_capacity": "NOT_ESTABLISHED",
+    "coolant_specification_or_capacity": "NOT_ESTABLISHED",
+    "brake_fluid_specification_or_interval": "NOT_ESTABLISHED",
+    "battery_specification": "NOT_ESTABLISHED",
+    "exact_transmission_unit_codes": "NOT_ESTABLISHED",
+    "exact_tyre_placard_applicability_for_each_grade": "NOT_ESTABLISHED"
+  },
+  "source_register": {
+    "toyota_auris_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60017710/",
+      "locator": "Second-generation Auris release date 2012-08-20; ZRE186H model types; 2ZR-FAE 1,797 cc engine; representative 2WD grades.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_auris_2016_specs": {
+      "publisher": "Toyota Japan",
+      "url": "https://toyota.jp/pages/contents/auris/002_p_005/pdf/spec/auris_ecology_201604.pdf",
+      "locator": "April 2016 official environmental specification; DAA-ZWE186H / 2ZR-FXE / 1.797 L / FWD / electrically controlled CVT; DBA-ZRE186H / 2ZR-FAE / 1.797 L petrol variants and transmission types.",
+      "authority": "OEM_PRIMARY"
+    },
+    "partsouq_auris_jp_epc": {
+      "publisher": "PartSouq Toyota EPC catalogue mirror",
+      "url": "https://partsouq.com/en/catalog/genuine/pick?c=Toyota&model=AURIS",
+      "locator": "Japan Auris model-code entries: ZRE186H-BHFNP 6MT, ZRE186H-BHXNP CVT and ZWE186H-BHXNB CVT/e-CVT; production periods from 2012-08 and 2016-04 respectively.",
+      "authority": "EPC_MIRROR"
+    },
+    "denso_auris_spark_plug_catalogue": {
+      "publisher": "DENSO",
+      "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/catalog/pdf/catalog_4_japan.pdf",
+      "locator": "PDF page 30; AURIS ZRE186H / 2ZR-FAE and AURIS HYBRID ZWE186H / 2ZR-FXE listed separately.",
+      "authority": "OEM_SUPPLIER_CATALOGUE"
+    },
+    "cap_oil_2024": {
+      "publisher": "CAP Style Co., Ltd.",
+      "url": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "PDF page 11; Auris ZRE186H / 2ZR-FAE / 2016-05 to 2018-03; 3.9 L oil-only, 4.2 L with filter, 0W-20 as reported.",
+      "authority": "AFTERMARKET_MAINTENANCE_REFERENCE"
+    },
+    "vic_2019_auris": {
+      "publisher": "Eiken Industries Co., Ltd. (VIC)",
+      "url": "https://keyparts.jp/wp-content/uploads/2019/05/VIC_2019_CATALOG.pdf",
+      "locator": "PDF page 9; Auris DAA-ZWE186H / 2ZR-FXE / 2017-09 to 2018-03; C-110 / 90915-10003 oil filter; A-1027 / 17801-37021 air filter.",
+      "authority": "AFTERMARKET_APPLICATION_CATALOGUE"
+    },
+    "fedro_tas_tyres": {
+      "publisher": "Swiss Federal Roads Office (FEDRO / ASTRA)",
+      "url": "https://opendata.astra.admin.ch/ivzod/4000-Typengenehmigungen_TAS/4300-Datensaetze/TAS_Automobil.xlsb",
+      "locator": "Daten worksheet row 118229, approval 1XT193, chTyreRims field; Swiss type HE15U; ZWE186 hybrid variant.",
+      "authority": "GOVERNMENT_PRIMARY"
+    },
+    "commons_auris_hybrid_2016": {
+      "publisher": "Wikimedia Commons / Tokumeigakarinoaoshima",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_AURIS_HYBRID%22G_Package%22_(DAA-ZWE186H-BHXNB-V)_front.JPG",
+      "locator": "File description and license section; exact model type, creator, date, file history and CC BY-SA 4.0.",
+      "authority": "RIGHTS_METADATA_SOURCE"
+    }
+  },
+  "provenance_policy": [
+    "Auris ZRE186H petrol and ZWE186H hybrid are separate configurations; do not merge 2ZR-FAE and 2ZR-FXE claims.",
+    "Swiss type-approval tyre/wheel data is regional and must not be generalised to Japan or Kenya without matching vehicle approval/placard.",
+    "Supplier oil capacities and OE part-number cross-references remain review-only until Toyota manual/EPC supersession checks are completed.",
+    "No source evidence is promoted to production fitment or manufacturer-approved service data."
+  ]
+}
