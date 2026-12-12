@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "checkpoint": "VINMERGE_IDENTIFIER_AUDIT_2026-12-11",
-  "status": "RESEARCH_CASE_ROWS_COMPLETE_PROVENANCE_INCOMPLETE",
+  "status": "RESEARCH_CASE_ROWS_COMPLETE_PARTIAL_SOURCE_RESOLUTION_PROVENANCE_INCOMPLETE",
   "production_eligible": false,
   "snapshot": {
     "path": "catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json",
@@ -27,581 +27,1087 @@
       "value": "ZACC",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "SOURCE_REVIEWED_MODEL_SCOPE_UNRESOLVED",
+      "resolution_status": "ZAC_CANDIDATE_NOT_PROVEN_FOR_THIS_JEEP_MODEL",
+      "resolution_evidence": [
+        "nhtsa_mid_stellantis_europe",
+        "nhtsa_fca_wmi_guide_my2020"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source supports ZAC for FCA Italy and specifically documents Jeep Renegade; it does not establish ZAC for this other Jeep model. Do not assign ZAC without the vehicle's market/manufacturer VIN submission or a model-specific WMI source. The fourth character C is not part of WMI."
     },
     {
       "canonical_model_id": "JEEP_COMMANDER",
       "value": "ZACC",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "SOURCE_REVIEWED_MODEL_SCOPE_UNRESOLVED",
+      "resolution_status": "ZAC_CANDIDATE_NOT_PROVEN_FOR_THIS_JEEP_MODEL",
+      "resolution_evidence": [
+        "nhtsa_mid_stellantis_europe",
+        "nhtsa_fca_wmi_guide_my2020"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source supports ZAC for FCA Italy and specifically documents Jeep Renegade; it does not establish ZAC for this other Jeep model. Do not assign ZAC without the vehicle's market/manufacturer VIN submission or a model-specific WMI source. The fourth character C is not part of WMI."
     },
     {
       "canonical_model_id": "JEEP_COMPASS",
       "value": "ZACC",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "SOURCE_REVIEWED_MODEL_SCOPE_UNRESOLVED",
+      "resolution_status": "ZAC_CANDIDATE_NOT_PROVEN_FOR_THIS_JEEP_MODEL",
+      "resolution_evidence": [
+        "nhtsa_mid_stellantis_europe",
+        "nhtsa_fca_wmi_guide_my2020"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source supports ZAC for FCA Italy and specifically documents Jeep Renegade; it does not establish ZAC for this other Jeep model. Do not assign ZAC without the vehicle's market/manufacturer VIN submission or a model-specific WMI source. The fourth character C is not part of WMI."
     },
     {
       "canonical_model_id": "JEEP_GLADIATOR",
       "value": "ZACC",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "SOURCE_REVIEWED_MODEL_SCOPE_UNRESOLVED",
+      "resolution_status": "ZAC_CANDIDATE_NOT_PROVEN_FOR_THIS_JEEP_MODEL",
+      "resolution_evidence": [
+        "nhtsa_mid_stellantis_europe",
+        "nhtsa_fca_wmi_guide_my2020"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source supports ZAC for FCA Italy and specifically documents Jeep Renegade; it does not establish ZAC for this other Jeep model. Do not assign ZAC without the vehicle's market/manufacturer VIN submission or a model-specific WMI source. The fourth character C is not part of WMI."
     },
     {
       "canonical_model_id": "JEEP_GRAND_CHEROKEE",
       "value": "ZACC",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "SOURCE_REVIEWED_MODEL_SCOPE_UNRESOLVED",
+      "resolution_status": "ZAC_CANDIDATE_NOT_PROVEN_FOR_THIS_JEEP_MODEL",
+      "resolution_evidence": [
+        "nhtsa_mid_stellantis_europe",
+        "nhtsa_fca_wmi_guide_my2020"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source supports ZAC for FCA Italy and specifically documents Jeep Renegade; it does not establish ZAC for this other Jeep model. Do not assign ZAC without the vehicle's market/manufacturer VIN submission or a model-specific WMI source. The fourth character C is not part of WMI."
     },
     {
       "canonical_model_id": "JEEP_RENEGADE",
       "value": "ZACC",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_RESOLVED_MODEL_SCOPE_SUPPORTED",
+      "resolution_status": "WMI_RESOLVED_ZAC_FOR_FCA_ITALY_RENEGADE",
+      "resolution_evidence": [
+        "nhtsa_mid_stellantis_europe",
+        "nhtsa_fca_wmi_guide_my2020"
+      ],
+      "resolved_value": "ZAC",
+      "trailing_character_observation": "C",
+      "resolution_note": "NHTSA MID registers ZAC to FCA Italy/Stellantis Europe and lists Jeep Renegade under that manufacturer. FCA's NHTSA-hosted MY2020 guide defines WMI as positions 1–3 and identifies ZAC for FCA Italy MPV; the fourth character is outside WMI. This resolves the WMI namespace value only, not the complete VIN or exact vehicle's position-4 meaning."
     },
     {
       "canonical_model_id": "JEEP_WRANGLER",
       "value": "ZACC",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "SOURCE_REVIEWED_MODEL_SCOPE_UNRESOLVED",
+      "resolution_status": "ZAC_CANDIDATE_NOT_PROVEN_FOR_THIS_JEEP_MODEL",
+      "resolution_evidence": [
+        "nhtsa_mid_stellantis_europe",
+        "nhtsa_fca_wmi_guide_my2020"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source supports ZAC for FCA Italy and specifically documents Jeep Renegade; it does not establish ZAC for this other Jeep model. Do not assign ZAC without the vehicle's market/manufacturer VIN submission or a model-specific WMI source. The fourth character C is not part of WMI."
     },
     {
       "canonical_model_id": "TOYOTA_4RUNNER_SURF",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_4RUNNER_SURF",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_ALLION",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_ALLION",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_ALPHARD",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_ALPHARD",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_AQUA",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_AQUA",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_AURIS",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_AURIS",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_BELTA",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_BELTA",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_CAMRY",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_CAMRY",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_COASTER",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_COASTER",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA_AXIO",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA_AXIO",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA_FIELDER",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA_FIELDER",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_CROWN",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_CROWN",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_C_HR",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_C_HR",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_DYNA",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_DYNA",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_FJ_CRUISER",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_FJ_CRUISER",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_FORTUNER",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_FORTUNER",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_HARRIER",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_HARRIER",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_HIACE",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_HIACE",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_HILUX",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_HILUX",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_INNOVA",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_INNOVA",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_MARK_X",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_MARK_X",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_NOAH",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_NOAH",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_PASSO",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_PASSO",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_PREMIO",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_PREMIO",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_PRIUS",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_PRIUS",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_PROBOX",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_PROBOX",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_RACTIS",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_RACTIS",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_RAIZE",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_RAIZE",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_RAV4",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_RAV4",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_RUSH",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_RUSH",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_SIENTA",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_SIENTA",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_SUCCEED",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_SUCCEED",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_VELLFIRE",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_VELLFIRE",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_VITZ_YARIS",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_VITZ_YARIS",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_VOXY",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_VOXY",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_WISH",
       "value": "4T",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     },
     {
       "canonical_model_id": "TOYOTA_WISH",
       "value": "JT",
       "field_path": "identifier_fields.manufacturer_wmi_routing",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "WMI_LENGTH_RULE_VERIFIED_EXACT_ASSIGNMENT_PENDING",
+      "resolution_status": "PARTIAL_PREFIX_NOT_A_COMPLETE_WMI",
+      "resolution_evidence": [
+        "nhtsa_vin_handbook"
+      ],
+      "resolved_value": null,
+      "resolution_note": "The source value is only two characters. NHTSA defines WMI as VIN positions 1–3; this fragment cannot be assigned as a complete WMI. Preserve the original value and obtain the complete VIN or manufacturer/market-specific WMI record before resolution."
     }
   ],
   "duplicate_identifier_groups": [
@@ -3513,5 +4019,44 @@
     "identifier_normalization_performed": false,
     "fitment_created": false,
     "production_promotion": false
+  },
+  "source_register": {
+    "nhtsa_vin_handbook": {
+      "publisher": "NHTSA / U.S. Department of Transportation",
+      "url": "https://vpic.nhtsa.dot.gov/documents/ManufacturerHandbook.pdf",
+      "locator": "VIN section definitions: WMI occupies positions 1–3; VDS positions 4–8; manufacturer submissions populate vPIC.",
+      "authority": "GOVERNMENT_PRIMARY",
+      "supports": [
+        "WMI length and position definition"
+      ]
+    },
+    "nhtsa_mid_stellantis_europe": {
+      "publisher": "NHTSA Manufacturer Identification Database",
+      "url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/1029",
+      "locator": "Stellantis Europe SPA (previously FCA Italy S.p.A.); brand names FIAT, Jeep, Ram; Jeep model list includes Renegade; WMI list includes ZAC, ZFB and ZFA; updated 2026-11-10.",
+      "authority": "GOVERNMENT_PRIMARY",
+      "supports": [
+        "manufacturer/WMI registration and current model scope"
+      ]
+    },
+    "nhtsa_fca_wmi_guide_my2020": {
+      "publisher": "FCA Italy S.p.A. VIN Code Guide hosted in NHTSA MID",
+      "url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/8cea33e9-9045-4603-afbd-7a181ce11562",
+      "locator": "MY2020 NAFTA VIN structure: positions 1–3 are WMI; ZAC identifies FCA Italy MPV; position 4 is brake system/GVWR; Jeep Renegade position 5–7 variant table.",
+      "authority": "MANUFACTURER_SUBMITTED_GOVERNMENT_HOSTED_PRIMARY",
+      "supports": [
+        "ZAC WMI",
+        "Jeep Renegade model-specific code scope",
+        "fourth VIN character is outside WMI"
+      ]
+    }
+  },
+  "resolution_summary": {
+    "wmi_exception_rows": 83,
+    "complete_wmi_resolved": 1,
+    "partial_prefix_length_classified_but_exact_wmi_unresolved": 76,
+    "zacc_model_scope_unresolved": 6,
+    "production_master_modified": false,
+    "production_eligible": false
   }
 }
