@@ -460,12 +460,12 @@
       }
     ],
     "fitment_record_count": 2,
-    "fitment_review_status": "PENDING_SOURCE_LEVEL_ADJUDICATION",
+    "fitment_review_status": "SUPPLIER_CANDIDATES_REVIEWED_AND_OE_REFERENCES_CORROBORATED; FINAL_VIN_FITMENT_AND_COMMERCIAL_REUSE_APPROVAL_PENDING",
     "maintenance_record_count": 1,
-    "maintenance_review_status": "PENDING_SOURCE_LEVEL_ADJUDICATION",
+    "maintenance_review_status": "CAP_OIL_CAPACITY_RECORD_CORROBORATED_BY_TOYOTA_OWNER_MANUAL; SERVICE_INTERVALS_NOT_ESTABLISHED",
     "image_candidate_count": 1,
     "image_candidate_key": "IMAGE-TITLE-TOYOTA_RUSH-062",
-    "image_review_status": "COMMONS_PUBLIC_DOMAIN_LICENSE_REVIEWED; LOCAL_ASSET_NOT_MIRRORED",
+    "image_review_status": "PUBLIC_DOMAIN_AUTHOR_DEDICATION_RECORDED; VISUAL_MATCH_AND_LOCAL_ASSET_PENDING",
     "fitment_records": [
       {
         "batch": "MASTER-EVIDENCE-2026-12-06-025",
@@ -558,12 +558,6 @@
       "locator": "Japan car catalogue: RUSH 1500, J200E/J210E, 3SZ-VE, SXU22PR9, Toyota OE 90048-51188-000, quantity 4; 2006.1-2010.4 and 2010.4 onward.",
       "authority": "OEM_SUPPLIER_PRIMARY"
     },
-    "commons_toyota_rush_2009": {
-      "publisher": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Rush.jpg",
-      "locator": "File page states author TTTNIS, own work dated 8 March 2009, 2951×1557, public-domain release by copyright holder.",
-      "authority": "RIGHTS_SOURCE_PRIMARY"
-    },
     "commons_toyota_rush_j210e_2006": {
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Toyota_Rush_001.jpg",
@@ -643,12 +637,35 @@
       "status": "OEM_SUPPLIER_APPLICATION_CORROBORATED"
     },
     {
-      "claim": "Commercial-use photographic assets and their license terms",
+      "claim": "Toyota MLIT 2016 publication independently records ABA-J200E, 3SZ, 1.495 L and 4AT (E-LTC); it is a publication snapshot, not manufacture date.",
       "source_ids": [
-        "commons_toyota_rush_2009",
-        "commons_toyota_rush_j210e_2006"
+        "mlit-2016-2016-gas"
       ],
-      "status": "RIGHTS_TERMS_RECORDED_LOCAL_MIRROR_PENDING"
+      "status": "GOVERNMENT_REGULATORY_RECORD_CORROBORATED"
+    },
+    {
+      "claim": "CAP Style 2024 supplier refill reference for J200･210E / 3SZVE (2.9 L oil-only; 3.2 L with filter) matches Toyota's 2010 owner manual.",
+      "source_ids": [
+        "cap-oil-2024",
+        "toyota_rush_owner_manual_2010"
+      ],
+      "status": "SUPPLIER_REFERENCE_CORROBORATED_BY_OEM_OWNER_MANUAL"
+    },
+    {
+      "claim": "VIC oil and air filter candidates for ABA-J200E/3SZ-VE have Toyota OE references 15601-97202 and 17801-B1010; Toyota EPC mirrors list these for 3SZVE J200/J210 from 2008-11, with 15601-B2030 replacing the oil filter number.",
+      "source_ids": [
+        "vic-2019",
+        "toyota_rush_oem_parts_oil_filter",
+        "toyota_rush_oem_parts_air_filter"
+      ],
+      "status": "SUPPLIER_CANDIDATES_OE_CATALOGUE_CORROBORATED_PENDING_FITMENT_APPROVAL"
+    },
+    {
+      "claim": "The existing Commons Rush image candidate has a public-domain author-dedication statement; visual match, generation and pixel content remain unchecked.",
+      "source_ids": [
+        "commons-toyota_rush-062"
+      ],
+      "status": "LICENSE_METADATA_REVIEWED_VISUAL_REVIEW_PENDING"
     }
   ],
   "unresolved": [
