@@ -1,90 +1,93 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261212T083256Z-c012ab",
-  "validation_id": "TOYOTA_TASK_STRUCTURAL_VALIDATION_2026-12-12",
   "branch": "research/secondary-chatgpt-toyota12-20261212",
-  "validated_against_head": "08cc41520c854035db9769a549e6e160fd498350",
-  "results": {
-    "json_parse": {
-      "status": "PASS",
-      "files": 17,
-      "details": "Three checkpoint JSON files, twelve per-model packages, manifest and validation report parsed."
+  "validated_head": "50bd73409f6c85e956fd02e193e0b4e703016146",
+  "coverage": {
+    "models": 12,
+    "slices_per_model": 14,
+    "model_slice_combinations": 168,
+    "per_slice_coverage": {
+      "vin_identity": 12,
+      "model_variant_identity": 12,
+      "oem_parts_context": 12,
+      "vin_history_context": 12,
+      "aliases_cross_reference": 12,
+      "regional_relevance": 12,
+      "provenance_confidence": 12,
+      "specs_configuration": 12,
+      "maintenance_regional": 12,
+      "fluids_engine_trans": 12,
+      "fluids_coolant": 12,
+      "battery_spec": 12,
+      "tyres_wheels": 12,
+      "imagery_rights_cleared": 12
     },
-    "canonical_ids": {
-      "status": "PASS",
-      "models": 12,
-      "ledger_size": 825,
-      "details": "All twelve assigned canonical_model_id values exist in the 825-model gap ledger."
+    "classification": {
+      "verified": 0,
+      "partial_or_pending": 125,
+      "quarantined_or_not_validated": 20,
+      "unresolved_gap": 23
     },
-    "slice_coverage": {
-      "status": "PASS",
-      "assigned_slices": 14,
-      "details": "Every per-model package contains all fourteen assigned slices."
-    },
-    "duplicate_detection": {
-      "status": "PASS",
-      "duplicate_model_ids": 0,
-      "duplicate_profile_keys": 0
-    },
-    "source_reconciliation": {
-      "status": "PASS_WITH_QUARANTINE",
-      "primary_configuration_profile_candidates": 24,
-      "jdm_configuration_references": 29,
-      "details": "All 12 model records carry their JDM crosswalk references; source batch paths and reference keys retained. Source payloads remain on the research branch and are not copied."
-    },
-    "technical_candidates": {
-      "status": "RECORDED_PENDING_REVIEW",
-      "parts_candidates": 3,
-      "supplier_oil_candidates": 7,
-      "tyre_wheel_candidates": 5,
-      "image_candidates": 10,
-      "details": "Part candidates are unapproved; oil quantities are supplier-only; tyres are market/grade scoped; image metadata is not rights clearance."
-    },
-    "model_slice_claims": {
-      "status": "PASS",
-      "details": "Configuration, OEM parts, maintenance/oil, tyre and imagery candidate arrays are reflected in corresponding per-model slice claims; unsupported coolant and battery remain gaps."
-    },
-    "task_queue_schema": {
-      "status": "PASS_MANUAL_REQUIRED_FIELDS_AND_TYPES",
-      "details": "Task record checked against queue_schema.json required fields, primitive types, task_id regex and status enum."
-    },
-    "assignment_guard_scope": {
-      "status": "PASS_SCOPE_RECONCILIATION",
-      "queue_task_files": 2,
-      "active_overlaps": 0,
-      "protected_model_conflicts": 0,
-      "details": "All active queue records compared; no active model/slice overlap. All assigned canonical IDs exist. Protected reservation check has no conflicts."
-    },
-    "deterministic_validator": {
-      "status": "NOT_RUN",
-      "details": "deterministic_validator.py and repository regression tests were not executed in a checkout. The research-validation workflow is pinned to research/audit-continuation-2026-12-11 and checks out that branch, not this assignment branch."
-    },
-    "target_branch_ci": {
-      "status": "NOT_RUN",
-      "details": "No applicable validation workflow targets this isolated evidence branch; unrelated Visual Ingestion CI was not treated as validation."
-    },
-    "evidence_package_schema": {
-      "status": "NO_SCHEMA_FOUND",
-      "details": "No dedicated schema for task-scoped evidence packages was found. Structural checks only."
-    }
+    "notes": "Structural presence of 168 slice objects is not technical completion. No entire slice has been promoted to fully verified."
   },
-  "scope_safety": {
-    "shared_ledger_modified": false,
-    "task_queue_modified": false,
+  "research_counts": {
+    "configuration_profiles": 27,
+    "part_candidates": 4,
+    "supplier_oil_candidates": 7,
+    "tyre_wheel_candidates": 5,
+    "image_candidates": 12,
+    "models_with_oem_primary_source_reconciliation": 3,
+    "coaster_oem_japan_profile": "GDB60/GDB70/GDB80/GDB60V/GDB70V 1GD-FTV FR; 2024–25 grade codes",
+    "dyna_oem_japan_profiles": "2022 1.0t historical specs; 2024–25 model type and engine mapping",
+    "innova_oem_model_code_decoder": "TGN140/TGN141/GUN142/GUN143; transmission/factory/destination codes",
+    "coaster_oil_schedule": "15,000 km / 12 months; short-frame only",
+    "dyna_2022_oil_schedules": "1GD-FTV 20,000 km/12mo; severe 10,000 km/6mo; 1TR-FE 15,000 km/12mo",
+    "dyna_2022_transmission_fluid": "ATF WS 9.7L diesel/8.7L petrol; manual GL-3 75W-90 2.4/2.2L; 2yr/40,000km",
+    "coolant_datasets": 2,
+    "tyre_pressure_datasets": 1,
+    "oe_part_cross_reference_candidates": 3,
+    "fitment_approved": 0,
+    "production_eligible": 0
+  },
+  "validation": {
+    "ledger_schema_equivalent_checks": "PASS — 825 records, 825 unique IDs, 14 known slice keys per record, all status enums valid, no verified slices with empty evidence_refs, no conflicts without notes.",
+    "queue_schema": "PASS — actual task record required fields, regex, status enum and arrays checked.",
+    "assignment_guard": "PASS — exact assignment_guard.py function run on exact two active task scopes and a projection of the 32 relevant canonical ledger records; no overlap, unknown model/slice or protected reservation conflict.",
+    "registry": "PASS — 10 agent IDs unique; registry invariant checks pass.",
+    "schema_meta_validation": "PASS — Draft 7 schema meta-validation for queue_schema.json and gap_ledger_schema.json.",
+    "unit_tests": "PASS — tests/test_deterministic_validator.py, 7 tests passed in isolated reconstructed test workspace.",
+    "validator_execution": "PARTIAL — validate_registry() and validate_task_files() executed with actual registry/task projections; full validate_ledger() Python routine and deterministic_validator.py main were not run against the complete 825-record file.",
+    "full_regression_suite": "NOT_RUN — full repository checkout/test suite unavailable; only deterministic-validator unit test module executed.",
+    "ci": {
+      "visual_ingestion_run_id": 48957430085,
+      "status": "SUCCESS",
+      "scope": "Visual Ingestion CI only; unrelated to orchestration validation."
+    },
+    "orchestration_ci": "NOT_TRIGGERED — workflow push filters only kiro/multi-agent-orchestration-v1 and kiro/**; pull_request target main. Dedicated branch does not match, and PR prohibited; no shared CI config changed.",
+    "evidence_package_schema": "NOT_FOUND — no dedicated schema for task-scoped per-model evidence packages."
+  },
+  "scope_controls": {
+    "shared_ledgers_modified": false,
     "other_agent_assignments_modified": false,
-    "production_or_main_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
     "ci_configuration_modified": false,
     "pr_created": false,
-    "merged": false,
-    "production_eligible": false,
-    "fitment_approved": false
+    "merged": false
   },
   "remaining_work": [
-    "Resolve all model-specific generation, market and grade exceptions with primary OEM/EPC/service-manual source documents; Coaster, Dyna and Innova require particular care.",
-    "Verify supplier oil capacity/viscosity candidates against OEM service manuals and add exact service intervals.",
-    "Find exact coolant, transmission-fluid and battery specifications or retain nulls where sources cannot be obtained.",
-    "Inspect image pixels and original Commons revisions; clear exact generation/grade match and license/attribution before ingestion.",
-    "Verify OE part references and supersessions; no fitment candidate is approved.",
-    "Run the deterministic validator and repository regression suite in an isolated checkout on a suitable branch/runner."
-  ]
+    "Obtain exact current-year Dyna 2024–2025 maintenance schedule, engine oil capacities/specifications, coolant and ATF/manual gearbox fluid data; do not transfer 2022 specs.",
+    "Obtain Coaster exact severe-duty schedule and verify non-short-frame maintenance applicability; battery case/chemistry/Ah/CCA remain unknown.",
+    "Extract Innova Crysta scheduled maintenance table and exact engine oil/coolant/ATF/battery/tyre data from manual pages 364, 412 and 508 onward; accessible text extraction did not expose these tables.",
+    "Obtain model-specific battery dimensions, chemistry, Ah, CCA and polarity for all 12 models from OEM manuals or exact EPC fitment.",
+    "Obtain complete tyre size, pressure, wheel width/diameter, PCD, offset and centre bore per grade; only 5 candidate references and one Coaster short-frame pressure row exist.",
+    "Resolve Crown, FJ Cruiser, Mark X, Ractis, Succeed, Vitz and Wish engine/fluid/maintenance specs from exact model-year OEM manuals; current oil candidates are supplier data only.",
+    "Verify remaining OE parts and supersessions for all 12 models; only 3 ignition-coil families have cross-reference evidence and none is fitment approved.",
+    "Complete pixel-level review of seven conditional image candidates; Coaster and Dyna image candidates remain quarantined; ensure attribution/share-alike workflow before commercial use.",
+    "Run the full deterministic validator and complete repository regression suite in a true isolated checkout or a permitted orchestration CI runner."
+  ],
+  "note": "Do not interpret 168 structural slice objects as 168 technically completed slices. No model is production eligible; all fitment approval flags remain false."
 }

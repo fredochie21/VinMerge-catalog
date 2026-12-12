@@ -6,25 +6,15 @@
   "evidence_branch": "research/secondary-chatgpt-toyota12-20261212",
   "base_commit": "4adf8bf5341eb7b1c8c714e2930224a3a823bec7",
   "checkpoint_commits": [
-    "bda93cc85db6c4e22200f872f884eafebaac42ee",
-    "f1b3ae1d785d837295b9fe816cac9595a5187b02",
-    "96f015e0f9866fb209e0f73cdd4ece86866de1e7",
-    "a989f41a7c64160c71546720ddb30ae5a521219d",
-    "b0db3918120a12efad800407e7505a4b6ee826a1",
-    "9d9d79bce2208967739b563ebb58e107a940c6a3",
-    "4973f5eded2c63c684c58fe5885491c5d10162f8",
-    "ef0df6660503a26316dfcc9d994e18f4828cd90f",
-    "af3cfbe6aef5bb1e98e1ee9b8200c83684ff7559",
-    "587adcecc540d9cfc881ce7f80a58371b96eb243",
-    "376e1fd6e7130f783d52f6e6f4cf93b6da74fe99",
-    "606269bd79395049993bc1f504e491c620892b13",
-    "c961cac2423edb5a60303be8fdfd40210008dab1",
-    "bce25c6ca1a27e3d9f001d3cddffb9af6ad7d990",
-    "d55a3f9ebce50b5c9f0706c2c7f22c38014e5329",
-    "a0dc1205b4ce3ea6d3e0e824e4fa641ebcb97bb1",
-    "2ad5535d90b5b9071ec189f0d3ba10f0d7bc48ce",
-    "629faf5705deee73909fea57071c472bdea2f072",
-    "08cc41520c854035db9769a549e6e160fd498350"
+    "4b83a6c9b7a31ca4b51ec014ef62ddb45f84ac71",
+    "96ddc70d66658bae88f11881f80bf2d87e1459dd",
+    "914b7ffd357d3325b8d238eaf746ee9aeb89785f",
+    "8e38564051d60b2da9b289014f375cb071990954",
+    "f94066921764b303613b3503c40929788cc6e67b",
+    "b10f37d03aec58a45b1da883e69b8795e0c3775c",
+    "bd03f46a02ed71d56636f357d02294cbea28dfe5",
+    "7f42c62468fef1d454b730375ef65673cd1c9159",
+    "50bd73409f6c85e956fd02e193e0b4e703016146"
   ],
   "model_ids": [
     "TOYOTA_COASTER",
@@ -93,67 +83,45 @@
   "checkpoint_artifacts": [
     "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-001-toyota-12-model-configuration-candidates.json",
     "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-002-jdm-crosswalk-review.json",
-    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-003-technical-slice-candidates.json"
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-003-technical-slice-candidates.json",
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-004-oem-primary-source-reconciliation.json",
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-005-oem-powertrain-maintenance-reconciliation.json",
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-006-image-identity-and-license-review.json",
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-007-ignition-coil-oe-cross-reference-reconciliation.json",
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-008-coverage-and-validation.json"
   ],
   "validation": {
-    "json_parse": {
-      "status": "PASS",
-      "files": 16,
-      "details": "Three checkpoint files, twelve per-model packages, and manifest parsed as JSON."
+    "ledger_schema_equivalent_checks": "PASS — 825 records, 825 unique IDs, 14 known slice keys per record, all status enums valid, no verified slices with empty evidence_refs, no conflicts without notes.",
+    "queue_schema": "PASS — actual task record required fields, regex, status enum and arrays checked.",
+    "assignment_guard": "PASS — exact assignment_guard.py function run on exact two active task scopes and a projection of the 32 relevant canonical ledger records; no overlap, unknown model/slice or protected reservation conflict.",
+    "registry": "PASS — 10 agent IDs unique; registry invariant checks pass.",
+    "schema_meta_validation": "PASS — Draft 7 schema meta-validation for queue_schema.json and gap_ledger_schema.json.",
+    "unit_tests": "PASS — tests/test_deterministic_validator.py, 7 tests passed in isolated reconstructed test workspace.",
+    "validator_execution": "PARTIAL — validate_registry() and validate_task_files() executed with actual registry/task projections; full validate_ledger() Python routine and deterministic_validator.py main were not run against the complete 825-record file.",
+    "full_regression_suite": "NOT_RUN — full repository checkout/test suite unavailable; only deterministic-validator unit test module executed.",
+    "ci": {
+      "visual_ingestion_run_id": 48957430085,
+      "status": "SUCCESS",
+      "scope": "Visual Ingestion CI only; unrelated to orchestration validation."
     },
-    "canonical_ids": {
-      "status": "PASS",
-      "models": 12,
-      "ledger_size": 825,
-      "details": "All twelve assigned canonical_model_id values were found in the existing 825-model gap ledger."
-    },
-    "slice_coverage": {
-      "status": "PASS",
-      "assigned_slices": 14,
-      "details": "Each of the twelve per-model files contains all fourteen reserved slice keys."
-    },
-    "duplicate_detection": {
-      "status": "PASS",
-      "duplicate_model_ids": 0,
-      "duplicate_profile_keys": 0
-    },
-    "task_queue_schema": {
-      "status": "PASS_MANUAL_REQUIRED_FIELDS_AND_TYPES",
-      "details": "Task record checked against queue_schema.json required fields, primitive types, task_id regex and status enum."
-    },
-    "assignment_guard_scope": {
-      "status": "PASS_SCOPE_RECONCILIATION",
-      "queue_task_files": 2,
-      "active_overlaps": 0,
-      "protected_model_conflicts": 0,
-      "details": "Compared all active task records; no shared model/slice overlap. Reserved model IDs are present in canonical ledger."
-    },
-    "deterministic_validator": {
-      "status": "NOT_RUN",
-      "details": "Repository deterministic_validator.py and pytest/unittest suite were not executed in a repository checkout. The research-validation workflow is pinned to research/audit-continuation-2026-12-11 and checks out that branch, not this isolated assignment branch."
-    },
-    "target_branch_ci": {
-      "status": "NOT_RUN",
-      "details": "No applicable target-branch CI workflow exists for this isolated branch. An unrelated Visual Ingestion CI run was observed and not treated as validation."
-    },
-    "evidence_package_schema": {
-      "status": "NO_SCHEMA_FOUND",
-      "details": "No dedicated JSON Schema for task-scoped model evidence packages exists in the repository tree; output package fields were structurally checked only."
-    }
+    "orchestration_ci": "NOT_TRIGGERED — workflow push filters only kiro/multi-agent-orchestration-v1 and kiro/**; pull_request target main. Dedicated branch does not match, and PR prohibited; no shared CI config changed.",
+    "evidence_package_schema": "NOT_FOUND — no dedicated schema for task-scoped per-model evidence packages."
   },
   "research_disposition": {
-    "models_with_primary_configuration_candidates": 11,
-    "primary_configuration_profile_candidates": 24,
-    "existing_jdm_configuration_references_reviewed": 29,
-    "parts_candidates": 3,
+    "configuration_profiles": 27,
+    "models_with_primary_oem_reconciliation": 3,
+    "part_candidates": 4,
     "supplier_oil_candidates": 7,
     "tyre_wheel_candidates": 5,
-    "image_candidates": 10,
-    "maintenance_intervals_verified": 0,
-    "coolant_specs_verified": 0,
-    "transmission_fluid_specs_verified": 0,
-    "battery_specs_verified": 0,
-    "imagery_rights_cleared": 0,
+    "image_candidates": 12,
+    "visual_preview_inspections": 3,
+    "image_metadata_license_reviews": 10,
+    "image_quarantined": 2,
+    "coaster_oil_schedule_verified_scope": "Japan short-frame 1GD-FTV only",
+    "dyna_oil_schedules_verified_scope": "Japan 2022 1-ton 1GD-FTV and 1TR-FE only",
+    "coolant_datasets": 2,
+    "tyre_pressure_datasets": 1,
+    "oe_part_cross_reference_candidates": 3,
     "fitment_approvals": 0,
     "production_eligible": 0
   },
@@ -165,5 +133,17 @@
   "pr_created": false,
   "merged": false,
   "latest_evidence_head_before_validation_commit": "08cc41520c854035db9769a549e6e160fd498350",
-  "validation_report_path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/validation-report.json"
+  "validation_report_path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/validation-report.json",
+  "latest_evidence_head_before_manifest_commit": "50bd73409f6c85e956fd02e193e0b4e703016146",
+  "scope_controls": {
+    "shared_ledgers_modified": false,
+    "other_agent_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
 }
