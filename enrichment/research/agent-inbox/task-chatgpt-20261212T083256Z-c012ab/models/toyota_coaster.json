@@ -597,8 +597,20 @@
           "year_from": "2023-03",
           "standard": "105D31R x 2",
           "cold": "105D31R x 2",
-          "product_spec_ref": "BATTERY-105D31R-GS-Y5-2024CAT",
-          "status": "BATTERY_MANUFACTURER_APPLICATION"
+          "product_spec_ref": "BATTERY-105D31R-GS-Y5-2026CAT",
+          "status": "MANUFACTURER_APPLICATION_AND_CURRENT_PRODUCT_SPEC",
+          "capacity_ah_20hr": 84,
+          "capacity_ah_5hr": null,
+          "cca_reported_a": 655,
+          "cca_confirmed": true,
+          "cca_standard": "SAE",
+          "dimensions_mm": {
+            "length": 305,
+            "width": 173,
+            "case_height": 202,
+            "total_height": 225
+          },
+          "note": "GS Yuasa vehicle application lists 105D31R x2 for 2KG-GDB60/GDB70/GDB80 1GD-FTV; March 2026 Y5 catalogue gives 84Ah/20h, 655A SAE CCA, 305x173x202/225mm, layout code 0. The earlier 700A/304x171x201/222 catalogue record is retained as historical revision, not current."
         },
         {
           "source_id": "battery-product-spec-crosswalk.json",
@@ -618,7 +630,7 @@
       ],
       "unresolved": [
         "Toyota Coaster 2024–2025 owner manual accessed; retrieved pages contain no battery case size, chemistry, Ah, CCA or polarity specification. Do not infer from battery voltage or alternator.",
-        "GS Yuasa Y5 105D31R/L catalogue lists 700A SAE CCA, while another GS Yuasa Y5 105D31L record in the crosswalk lists 655A SAE; do not publish a confirmed CCA until model/revision and test standard are reconciled. Confirm pair quantity, tray and wiring on vehicle."
+        "Confirm the physical installed battery label, R terminal orientation/layout, hold-down and paired-battery condition before replacement; the 2026 product specification does not override a different market-specific or modified vehicle installation."
       ]
     },
     "tyres_wheels": {
@@ -746,7 +758,8 @@
     "toyota_rwanda_service_brochure",
     "toyotaepc_coaster_fuel_filter",
     "partsouq_coaster_fuel_filter",
-    "cars_japan_coaster_2024_wheel_geometry"
+    "cars_japan_coaster_2024_wheel_geometry",
+    "gs_yuasa_y5_2026_catalog"
   ],
   "source_registry": {
     "toyota75": {
@@ -868,6 +881,15 @@
       "url": "https://cars-japan.net/wheel/yea00100242024.html",
       "title": "Cars Japan — Coaster 2024 factory wheel specification table",
       "scope": "2024-01 to 2026-01 Japan 2KG-GDB60/GDB70/GDB80 bus and van variants; secondary catalog-derived wheel geometry, not Toyota factory FAQ."
+    },
+    "gs_yuasa_y5_2026_catalog": {
+      "url": "https://www.gs-yuasa.com/en/products/pdf/YUASA_Automotive_Battery_Made%20in%20Japan.pdf",
+      "title": "GS Yuasa Automotive Battery Catalogue, March 2026, Y5 series JIS table",
+      "scope": "Current GS Yuasa Y5 105D31R and 105D31L product specifications; page 2. Vehicle fitment is independently established by GS Yuasa Japan application table for 2KG-GDB60/GDB70/GDB80 1GD-FTV from 2023-03.",
+      "locators": [
+        "p.2 Y5-105D31R row",
+        "p.2 Y5-105D31L row"
+      ]
     }
   },
   "unresolved_exceptions": [

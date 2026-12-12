@@ -21,7 +21,8 @@
     "amaron_innova_crysta_application": "https://amaron-prod-images.s3.ap-south-1.amazonaws.com/s3fs-public/Documents/Application-chart.pdf#page=5",
     "amaron_din65_product_spec": "https://amaron-prod-images.s3.ap-south-1.amazonaws.com/s3fs-public/Documents/International%20Operations%20-%20AMARON.pdf#page=2",
     "gs_yuasa_raize_fitment": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%97%EF%BD%B2%EF%BD%BD%EF%BE%9E",
-    "gs_yuasa_m42_product": "https://shop.kts-web.com/products/er-m-42-55b20l-qq-e-3694k"
+    "gs_yuasa_m42_product": "https://shop.kts-web.com/products/er-m-42-55b20l-qq-e-3694k",
+    "gs_yuasa_y5_2026_catalog": "https://www.gs-yuasa.com/en/products/pdf/YUASA_Automotive_Battery_Made%20in%20Japan.pdf (March 2026 catalogue, p.2 Y5 JIS table; 105D31R and 105D31L rows)."
   },
   "product_specs": [
     {
@@ -389,7 +390,23 @@
         "total_height": 222
       },
       "source": "gs_yuasa_105d31r",
-      "applicability_note": "GS Yuasa Y5 catalog row for 105D31R/L. CCA 700A differs from another retrieved GS Yuasa Y5 105D31L record (655A); retain as a catalog-revision conflict until product generation and standard are reconciled."
+      "applicability_note": "Historical GS Yuasa JIS catalogue row. March 2026 current Y5 catalogue supersedes this product-spec revision: both 105D31R and 105D31L are 84Ah/20h, 655A SAE CCA, dimensions 305x173x202/225mm. Retain 700A only as historical catalogue value, not current.",
+      "status": "HISTORICAL_CATALOGUE_REVISION_NOT_CURRENT",
+      "cca_confirmed": false,
+      "historical_spec": {
+        "capacity_ah_20hr": 84,
+        "capacity_ah_5hr": 68,
+        "cca_reported_a": 700,
+        "cca_standard": "SAE",
+        "dimensions_mm": {
+          "length": 304,
+          "width": 171,
+          "case_height": 201,
+          "total_height": 222
+        },
+        "source": "gs_yuasa_105d31r"
+      },
+      "replaced_by": "BATTERY-105D31R-GS-Y5-2026CAT"
     },
     {
       "id": "BATTERY-85D26L-FURUKAWA-ALTICA",
@@ -570,6 +587,28 @@
         }
       ],
       "applicability_note": "Duplicate product records consolidated. The two source observations differ by 1mm case height and use N-55/N55 type spelling; retain case_height null pending original manufacturer datasheet confirmation."
+    },
+    {
+      "id": "BATTERY-105D31R-GS-Y5-2026CAT",
+      "type_code": "105D31R",
+      "manufacturer": "GS Yuasa Y5 series",
+      "chemistry": "Lead-acid maintenance-free (wet/calcium plate, calcium/expanded grid)",
+      "capacity_ah_20hr": 84,
+      "capacity_ah_5hr": null,
+      "cca_a": 655,
+      "cca_standard": "SAE",
+      "reserve_capacity_min": 156,
+      "dimensions_mm": {
+        "length": 305,
+        "width": 173,
+        "case_height": 202,
+        "total_height": 225
+      },
+      "charge_current_a": 6.4,
+      "terminal_layout": "R suffix; manufacturer catalogue layout code 0",
+      "handle": "Removable type",
+      "source": "gs_yuasa_y5_2026_catalog",
+      "applicability_note": "Current March 2026 GS Yuasa Y5 JIS catalogue p.2. Manufacturer vehicle-application database separately lists 105D31R x2 for Japan 2KG-GDB60/GDB70/GDB80 1GD-FTV from 2023-03. Product spec is current; use with exact model/application and verify installed label."
     }
   ],
   "unresolved_codes": [

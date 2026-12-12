@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_COASTER_GS_YUASA_105D31R_CURRENT_2026_PRODUCT_REVISION_031_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "1f0768d97c1703a99f65f10b92041351baf2972f",
+  "sources": {
+    "vehicle_application": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%BA%EF%BD%B0%EF%BD%BD%EF%BE%80%EF%BD%B0",
+    "product_spec": "https://www.gs-yuasa.com/en/products/pdf/YUASA_Automotive_Battery_Made%20in%20Japan.pdf"
+  },
+  "findings": {
+    "vehicle_application": "Japan 2KG-GDB60/GDB70/GDB80 1GD-FTV from 2023-03; standard and cold climate 105D31R x2.",
+    "current_product": {
+      "model": "Y5-105D31R",
+      "capacity_ah_20hr": 84,
+      "cca_a": 655,
+      "cca_standard": "SAE",
+      "reserve_capacity_min": 156,
+      "dimensions_mm": {
+        "length": 305,
+        "width": 173,
+        "case_height": 202,
+        "total_height": 225
+      },
+      "charge_current_a": 6.4,
+      "layout_code": 0,
+      "source_revision": "GS Yuasa March 2026 catalogue p.2"
+    },
+    "historical_product_spec": {
+      "capacity_ah_20hr": 84,
+      "capacity_ah_5hr": 68,
+      "cca_reported_a": 700,
+      "dimensions_mm": {
+        "length": 304,
+        "width": 171,
+        "case_height": 201,
+        "total_height": 222
+      },
+      "source": "Earlier GS Yuasa general JIS catalogue; retained as historical revision only."
+    }
+  },
+  "resolution": "The apparent 700A versus 655A discrepancy is a manufacturer catalogue revision difference. The current March 2026 Y5 catalogue specifies 655A SAE for both 105D31R and 105D31L; 700A is historical and not used as current spec.",
+  "limits": [
+    "The Y5 catalogue is a product specification, not an independent vehicle application; the separate GS Yuasa fitment table supplies the Coaster 105D31R x2 application.",
+    "Do not transfer 105D31R to Dyna; Dyna's 2024 Furukawa application rows specify 105D31L or dual 85D26L depending on spec A/B.",
+    "Confirm actual vehicle labels, paired battery state, terminal orientation and hold-down before ordering."
+  ],
+  "controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}
