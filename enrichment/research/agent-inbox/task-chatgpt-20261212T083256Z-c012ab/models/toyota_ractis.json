@@ -357,24 +357,66 @@
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "p.349",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "1NR-FE": 4.7,
+            "1NZ-FE": 5
+          }
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Reference capacity only; Japan XP120 2010-2011."
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
-      "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
-      ]
-    },
-    "tyres_wheels": {
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Manual gives jump-start guidance but no starter battery chemistry, case size, Ah, CCA or polarity."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "p.351",
+          "cold_pressure_kpa": 230,
+          "fitments": [
+            {
+              "engine": "1NR-FE FF",
+              "size": "175/60R16 82H"
+            },
+            {
+              "engine": "1NZ-FE FF",
+              "size": "175/60R16 82H"
+            },
+            {
+              "engine": "1NZ-FE 4WD",
+              "size": "175/60R16 82H"
+            },
+            {
+              "engine": "1NZ-FE FF",
+              "size": "185/60R16 86H"
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "Rim width, PCD, offset and centre bore not in manual; verify exact grade placard."
       ]
     },
     "imagery_rights_cleared": {
