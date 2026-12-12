@@ -383,10 +383,18 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_crown_grs200",
+          "applicability": "GRS200 2.5L FR grades only",
+          "battery_type_code": "55D23L",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        }
+      ],
       "unresolved": [
-        "Manual instructs checking electrolyte level/specific gravity but gives no battery size, chemistry, Ah, CCA or polarity."
+        "Manual instructs checking electrolyte level/specific gravity but gives no battery size, chemistry, Ah, CCA or polarity.",
+        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified."
       ]
     },
     "tyres_wheels": {
@@ -404,10 +412,22 @@
             "size": "T155/70D17 110M",
             "pressure_kpa": 420
           }
+        },
+        {
+          "source_id": "toyota_crown_grs200",
+          "applicability": "GRS200 2.5L FR grades only",
+          "tyre_size": "215/55R17",
+          "original_wheel": "17x7J",
+          "offset_mm": 45,
+          "pcd": "5H-114.3",
+          "centre_bore_mm": 60,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
         }
       ],
       "unresolved": [
-        "Rim dimensions, PCD, offset and centre bore not stated; check placard."
+        "Rim dimensions, PCD, offset and centre bore not stated; check placard.",
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment."
       ]
     },
     "imagery_rights_cleared": {
@@ -440,7 +460,8 @@
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
     "toyota_crown_om_2010",
-    "toyota_crown_u_car_2010"
+    "toyota_crown_u_car_2010",
+    "toyota_crown_grs200"
   ],
   "source_registry": {
     "crown": {
@@ -467,6 +488,11 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CROWN/201002/10060417/",
       "title": "Toyota Japan Crown GRS204 2010 catalogue",
       "scope": "GRS204 2GR-FSE 3.5L FR 6AT."
+    },
+    "toyota_crown_grs200": {
+      "url": "https://fitment.tokyo/en/cars/toyota/crown-royal/grs200",
+      "title": "FITMENT LAB Japan original wheel/battery reference data",
+      "scope": "GRS200 2.5L FR grades only; source explicitly labels values as unverified reference data, not OEM fitment approval."
     }
   },
   "unresolved_exceptions": [

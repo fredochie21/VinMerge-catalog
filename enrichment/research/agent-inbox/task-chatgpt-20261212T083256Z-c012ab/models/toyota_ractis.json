@@ -382,10 +382,18 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_ractis_ncp120",
+          "applicability": "NCP120 1.5L 2WD CVT only; S grade alternate 16x5.5J+45; NCP125 4WD not confirmed",
+          "battery_type_code": "Q55",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        }
+      ],
       "unresolved": [
-        "Manual gives jump-start guidance but no starter battery chemistry, case size, Ah, CCA or polarity."
+        "Manual gives jump-start guidance but no starter battery chemistry, case size, Ah, CCA or polarity.",
+        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified."
       ]
     },
     "tyres_wheels": {
@@ -413,10 +421,22 @@
               "size": "185/60R16 86H"
             }
           ]
+        },
+        {
+          "source_id": "toyota_ractis_ncp120",
+          "applicability": "NCP120 1.5L 2WD CVT only; S grade alternate 16x5.5J+45; NCP125 4WD not confirmed",
+          "tyre_size": "175/60R16",
+          "original_wheel": "16x5.5J",
+          "offset_mm": 39,
+          "pcd": "5H-100",
+          "centre_bore_mm": 54,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
         }
       ],
       "unresolved": [
-        "Rim width, PCD, offset and centre bore not in manual; verify exact grade placard."
+        "Rim width, PCD, offset and centre bore not in manual; verify exact grade placard.",
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment."
       ]
     },
     "imagery_rights_cleared": {
@@ -469,7 +489,8 @@
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
     "toyota_ractis_om_2010",
-    "toyota_ractis_u_car_2010"
+    "toyota_ractis_u_car_2010",
+    "toyota_ractis_ncp120"
   ],
   "source_registry": {
     "ractis": {
@@ -496,6 +517,11 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RACTIS/",
       "title": "Toyota Japan official Ractis 2010-2011 catalogue",
       "scope": "Official grade records for NCP120, NSP120 and NCP125; CVT."
+    },
+    "toyota_ractis_ncp120": {
+      "url": "https://fitment.tokyo/en/cars/toyota/ractis/ncp120",
+      "title": "FITMENT LAB Japan original wheel/battery reference data",
+      "scope": "NCP120 1.5L 2WD CVT only; S grade alternate 16x5.5J+45; NCP125 4WD not confirmed; source explicitly labels values as unverified reference data, not OEM fitment approval."
     }
   },
   "unresolved_exceptions": [

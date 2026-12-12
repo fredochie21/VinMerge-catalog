@@ -452,10 +452,18 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_premio_nzt260",
+          "applicability": "NZT260 1.5L 2WD; ZRT260 page also reports 15x6J+45/5H-100/54mm",
+          "battery_type_code": "46B24L",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        }
+      ],
       "unresolved": [
-        "Owner manual battery-care section does not provide starter battery chemistry, case size, Ah, CCA or polarity."
+        "Owner manual battery-care section does not provide starter battery chemistry, case size, Ah, CCA or polarity.",
+        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified."
       ]
     },
     "tyres_wheels": {
@@ -497,10 +505,22 @@
               "pressure_kpa": 420
             }
           ]
+        },
+        {
+          "source_id": "toyota_premio_nzt260",
+          "applicability": "NZT260 1.5L 2WD; ZRT260 page also reports 15x6J+45/5H-100/54mm",
+          "tyre_size": "185/65R15",
+          "original_wheel": "15x6J",
+          "offset_mm": 45,
+          "pcd": "5H-100",
+          "centre_bore_mm": 54,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
         }
       ],
       "unresolved": [
-        "Manual does not specify PCD, offset or centre bore; confirm exact grade placard and hub before wheel interchange."
+        "Manual does not specify PCD, offset or centre bore; confirm exact grade placard and hub before wheel interchange.",
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment."
       ]
     },
     "imagery_rights_cleared": {
@@ -552,7 +572,8 @@
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
     "toyota_premio_om_2016",
-    "toyota_premio_u_car_2016"
+    "toyota_premio_u_car_2016",
+    "toyota_premio_nzt260"
   ],
   "source_registry": {
     "premio": {
@@ -589,6 +610,11 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-PREMIO/",
       "title": "Toyota Japan official Premio model and grade catalogue",
       "scope": "2007-2019 Japan Premio grades; NZT260/ZRT260/ZRT261/ZRT265 and CVT."
+    },
+    "toyota_premio_nzt260": {
+      "url": "https://fitment.tokyo/en/cars/toyota/premio/nzt260",
+      "title": "FITMENT LAB Japan original wheel/battery reference data",
+      "scope": "NZT260 1.5L 2WD; ZRT260 page also reports 15x6J+45/5H-100/54mm; source explicitly labels values as unverified reference data, not OEM fitment approval."
     }
   },
   "unresolved_exceptions": [
