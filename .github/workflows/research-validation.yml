@@ -265,6 +265,27 @@ jobs:
           assert rush_package["jdm_evidence_references"]["fitment_record_count"] == 2
           assert rush_package["production_eligible"] is False
           source_ids.update(rush_source_ids)
+          c_hr_package = json.loads((root / 'enrichment/research/verified-model-packages/toyota-c-hr-ax10-jp-regional-variants-2026-12-12.json').read_text())
+          c_hr_source_ids = set(c_hr_package['source_register'])
+          assert c_hr_package['canonical_model_id'] == 'TOYOTA_C_HR'
+          assert c_hr_package['production_eligible'] is False
+          assert c_hr_package['fitment_approved'] is False
+          assert c_hr_package['original_825_model_master_modified'] is False
+          assert len(c_hr_package['configuration_profiles']) == 8
+          assert len(c_hr_package['model_code_variants']) == 13
+          assert c_hr_package['summary']['unique_full_model_type_codes'] == 53
+          assert set(c_hr_package['summary']['transmission_codes']) == {'EC6A','EC69','K114','K313','K313F','P610','P711'}
+          assert len(c_hr_package['maintenance_specifications']) == 18
+          assert len(c_hr_package['parts_cross_references']) == 8
+          assert len(c_hr_package['fitment_adjudications']) == 2
+          assert all(x['fitment_approved'] is False for x in c_hr_package['fitment_adjudications'])
+          assert c_hr_package['jdm_evidence_references']['reviewed_counts'] == {'configuration_profiles':4,'fitment_records':2,'maintenance_records':2,'image_candidates':1}
+          assert c_hr_package['photographic_assets'][0]['license'] == 'CC BY-SA 4.0'
+          assert c_hr_package['photographic_assets'][0]['commercial_use'] is True
+          assert c_hr_package['identifier_exception_review']['master_rewrite_authorized'] is False
+          assert c_hr_package['identifier_exception_review']['original_value_is_universal'] is False
+          source_ids.update(c_hr_source_ids)
+          print('C-HR AX10: 8 profiles, 53 exact model types, 7 transmission codes, 18 maintenance records, 8 OE parts, 2 JDM fitments and rights-reviewed image; research-only gates preserved')
           audit_register = json.loads((root / "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json").read_text())
           assert audit_register["resolution_summary"]["wmi_exception_rows"] == 83
           assert audit_register["resolution_summary"]["complete_wmi_resolved"] == 1
@@ -453,7 +474,8 @@ jobs:
               'enrichment/research/verified-model-packages/toyota-sienta-170-jp-variants-2026-12-12.json',
               'enrichment/research/verified-model-packages/toyota-camry-xv50-xv70-jp-regional-variants-2026-12-12.json',
               'enrichment/research/verified-model-packages/toyota-fortuner-an150-an160-regional-variants-2026-12-12.json',
-              'enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json'
+              'enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-c-hr-ax10-jp-regional-variants-2026-12-12.json'
           ]
           manifest = {'schema_version':'1.1.0','checkpoint':'VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11','status':'RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN','source_workflow_run_id':int(os.environ['GITHUB_RUN_ID']),'source_commit':os.environ['GITHUB_SHA'],'source_branch':'research/audit-continuation-2026-12-11','manufacturer_coverage':index['totals'],'technical_field_matrix':{'canonical_models':matrix['counts']['canonical_models'],'tracked_fields':matrix['counts']['tracked_fields'],'models_with_field_evidence':matrix['counts']['models_with_field_evidence'],'evidence_slots_pending_review':matrix['counts']['fields_with_external_source_evidence'],'direct_field_values_pending_review':matrix['counts']['direct_field_values_recorded']},'identifier_resolution_summary':audit.get('resolution_summary',{}),'verified_model_packages':[{'path':path,'sha256':digest(Path(path)),'canonical_model_id':json.loads(Path(path).read_text(encoding='utf-8'))['canonical_model_id']} for path in model_packages],'artifacts':{'identifier_exception_register':{'path':str(audit_path),'sha256':digest(audit_path),'counts':audit['observed_counts'],'status':audit['status'],'resolution_summary':audit.get('resolution_summary',{})},'jdm_manufacturer_claim_review_queue':{'path':str(queue_path),'sha256':digest(queue_path),'manufacturer_profile_records':len(records),'stable_profile_keys':sum(bool(x.get('stable_source_profile_key_present')) for x in records),'missing_stable_profile_keys':sum(not x.get('stable_source_profile_key_present') for x in records),'same_model_candidate_references':sum(x.get('candidate_jdm_profile_ref_count',0) for x in records)},'jdm_semantic_triage_register':{'path':'enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json','sha256':digest(Path('enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json')),'summary':json.loads(Path('enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json').read_text(encoding='utf-8'))['summary']},'unprofiled_model_jdm_worklist':{'path':'enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json','sha256':digest(Path('enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json')),'summary':json.loads(Path('enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json').read_text(encoding='utf-8'))['summary']}},'safeguards':{'original_825_model_master_modified':False,'production_identifier_gate_weakened':False,'identifier_values_normalized':False,'fitment_created':False,'configuration_records_merged':False,'source_provenance_rewritten':False,'customer_facing_promotion':False},'limitations':['Identifier exception rows remain preserved; one model-specific WMI is resolved, 76 two-character prefixes are classified as incomplete, six ZACC model assignments remain unresolved, and provenance for the remaining identifier groups is still open.','JDM semantic triage and model packages preserve exact market/configuration scopes; they do not approve duplicate merging, compatibility, production fitment or automatic configuration merges.','Supplier maintenance and part-number references remain review-only unless supported by manufacturer-authorized service or EPC evidence.','All 20 Gemini-reserved model IDs remain reserved.']}
           Path('enrichment/research/reviews/research-evidence-manifest-2026-12-11.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
