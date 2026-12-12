@@ -25,6 +25,36 @@
         "succeed",
         "engine1nz"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_SUCCEED_NCP160V_JP_2014_2018",
+      "generation": "Second-generation Succeed commercial van",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2014-09 to 2018-12 manual/catal ogue scope",
+      "chassis_model_codes": [
+        "DBE-NCP160V",
+        "DBE-NCP165V"
+      ],
+      "engine_code": "1NZ-FE",
+      "displacement_cc": 1496,
+      "drivetrain_map": {
+        "NCP160V": "FF",
+        "NCP165V": "4WD"
+      },
+      "transmission": "Super CVT-i",
+      "grades": [
+        "TX",
+        "UL-X",
+        "UL",
+        "U"
+      ],
+      "source_ids": [
+        "toyota_succeed_om_2016",
+        "toyota_succeed_catalog_2015"
+      ],
+      "configuration_status": "OEM_OWNER_MANUAL_AND_TOYOTA_CATALOGUE_VERIFIED"
     }
   ],
   "slice_evidence": {
@@ -36,12 +66,38 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.298",
+          "market": "Japan",
+          "codes": [
+            [
+              "NCP160V",
+              "1NZ-FE",
+              "FF"
+            ],
+            [
+              "NCP165V",
+              "1NZ-FE",
+              "4WD"
+            ]
+          ]
+        },
+        {
+          "source_id": "toyota_succeed_catalog_2015",
+          "grades": [
+            "TX",
+            "UL-X",
+            "UL",
+            "U"
+          ],
+          "transmission": "Super CVT-i"
+        }
+      ],
       "unresolved": [
-        [
-          "Probox and Succeed were distinct launch nameplates/market channels in 2002; later Toyota notices say Probox was also sold under Succeed name. Do not globally alias every generation. NCP51V/other chassis and diesel variants need EPC/year/market corroboration."
-        ]
+        "Earlier NCP51V/NCP55V Succeed and Succeed Wagon NCP58G/NCP59G are separate generations/body variants."
       ]
     },
     "oem_parts_context": {
@@ -273,7 +329,9 @@
     "engine1nz",
     "succeedAlias",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "toyota_succeed_om_2016",
+    "toyota_succeed_catalog_2015"
   ],
   "source_registry": {
     "succeed": {
@@ -300,6 +358,16 @@
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
       "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
       "scope": "Kenya local checklist recommends daily pre-operation checks and service every 6 months or 5,000 km. General regional service guidance."
+    },
+    "toyota_succeed_om_2016": {
+      "url": "https://manual.toyota.jp/pdf/succeed/succeed_201608.pdf",
+      "title": "Toyota Succeed Owner Manual August 2016, Toyota Japan",
+      "scope": "Japan NCP160V/NCP165V 1NZ-FE 1.5L FF/4WD; engine oil, coolant, CVT, transfer/differential and tyre specifications."
+    },
+    "toyota_succeed_catalog_2015": {
+      "url": "https://toyota.jp/pages/contents/succeed/001_b_001/pdf/spec/succeed_spec_201503.pdf",
+      "title": "Toyota Succeed official specifications March 2015",
+      "scope": "NCP160V/NCP165V grade full model codes, 1NZ-FE 1.5L, Super CVT-i and 2WD/4WD."
     }
   },
   "unresolved_exceptions": [
