@@ -1,0 +1,626 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_JDM_CROSSWALK_REVIEW_002_2026-12-12",
+  "repository": "fredochie21/VinMerge-catalog",
+  "evidence_branch": "research/secondary-chatgpt-toyota12-20261212",
+  "source_branch": "enrich/evidence-pilot-jdm-2026-12-06",
+  "source_batch_paths": {
+    "002": "enrichment/research/master-evidence-2026-12-06-002.json",
+    "003": "enrichment/research/master-evidence-2026-12-06-003.json",
+    "005": "enrichment/research/master-evidence-2026-12-06-005.json",
+    "008": "enrichment/research/master-evidence-2026-12-06-008.json",
+    "015": "enrichment/research/master-evidence-2026-12-06-015.json",
+    "016": "enrichment/research/master-evidence-2026-12-06-016.json",
+    "019": "enrichment/research/master-evidence-2026-12-06-019.json",
+    "025": "enrichment/research/master-evidence-2026-12-06-025.json",
+    "027": "enrichment/research/master-evidence-2026-12-06-027.json",
+    "028": "enrichment/research/master-evidence-2026-12-06-028.json",
+    "029": "enrichment/research/master-evidence-2026-12-06-029.json",
+    "049": "enrichment/research/master-evidence-2026-12-06-049.json",
+    "051": "enrichment/research/master-evidence-2026-12-06-051.json",
+    "052": "enrichment/research/master-evidence-2026-12-06-052.json",
+    "062": "enrichment/research/master-evidence-2026-12-07-062.json"
+  },
+  "scope": "Read-only review of reserved Toyota models' existing JDM reference claims. No source payloads copied; no crosswalk or ledger modified.",
+  "models": {
+    "TOYOTA_COASTER": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_COASTER-REG008",
+          "batch": "008",
+          "market": "JP",
+          "type_approval": "2KG-GDB60",
+          "engine": "1GD (as reported)",
+          "displacement_cc": 2754,
+          "power_kw": 110,
+          "transmission": "6AT",
+          "scope": "MLIT 2026 heavy-bus table row 9; type approval is not chassis-prefix proof."
+        },
+        {
+          "ref": "VIC-TOYOTA_COASTER-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "BZB40",
+          "type_code": "NBG-BZB40",
+          "engine": "1BZ-FPE",
+          "displacement_cc": 4100,
+          "fuel": "LP",
+          "drivetrain": "2WD",
+          "period": "2007-08 to 2017-01",
+          "scope": "VIC 2019 p.25; supplier application only."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [
+        {
+          "ref": "TYRE-TOYOTA_COASTER-052",
+          "batch": "052",
+          "market": "Zambia",
+          "scope": "June 2024 30-seat Coaster bus; tyre size 215/70 R17.5-Y H; no approval/pressure/substitution."
+        }
+      ],
+      "imagery": [
+        {
+          "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+          "batch": "015",
+          "scope": "Wikidata/Commons label association only; no generation or visual verification."
+        }
+      ],
+      "quarantine": [
+        "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile."
+      ]
+    },
+    "TOYOTA_CROWN": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_CROWN-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "6AA-AZSH20",
+          "engine": "A25A (ICE) + 1KM (motor) as reported",
+          "displacement_l": 2.487,
+          "transmission": "CVT (E)",
+          "scope": "MLIT 2022 gas table sheet Toyota row 136; classification 0057–0060,0063–0065,0070–0072."
+        },
+        {
+          "ref": "VIC-TOYOTA_CROWN-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "ARS210",
+          "type_code": "DBA-ARS210",
+          "engine": "8AR-FTS",
+          "displacement_cc": 2000,
+          "drivetrain": "2WD",
+          "period": "2015-10 to 2018-06",
+          "scope": "VIC 2019 p.42."
+        },
+        {
+          "ref": "JOYFULL-TOYOTA_CROWN-049",
+          "batch": "049",
+          "market": "JP supplier",
+          "frame": "AZSH20",
+          "engine": "A25A-FXS",
+          "period": "2018-06 to 2022-07",
+          "scope": "Joyfull Mag Power V1/V2 Crown Hybrid heading; oil application only."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [],
+      "imagery": [
+        {
+          "ref": "IMAGE-IDENTITY-TOYOTA_CROWN-015",
+          "batch": "015",
+          "scope": "Wikidata/Commons exact label only; visual/generation validation not done."
+        }
+      ],
+      "quarantine": [
+        "Older S200 lineage grades GRS200/202/203 and later AZSH20 hybrid/ARS210 turbo are separate generation/powertrain branches. Do not map MLIT 6AA-AZSH20 engine/motor row to generic Crown."
+      ]
+    },
+    "TOYOTA_DYNA": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_DYNA-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "3BF-TRY230",
+          "engine": "1TR (as reported)",
+          "displacement_cc": 1998,
+          "transmission": "5MT",
+          "scope": "MLIT 2022 van table sheet Toyota row 35."
+        },
+        {
+          "ref": "VIC-TOYOTA_DYNA-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "TRC600",
+          "type_code": "ABG-TRC600",
+          "engine": "2TR-FE",
+          "displacement_cc": 2700,
+          "drivetrain": "2WD",
+          "period": "2011-07 to 2016-05",
+          "scope": "VIC 2019 p.128."
+        },
+        {
+          "ref": "FEDRO-TYRE-TOYOTA_DYNA-027",
+          "batch": "027",
+          "market": "CH",
+          "variant": "XZU419L-TKFRDW3",
+          "type_as_reported": "U4Q",
+          "engine": "N04C-UH",
+          "approval": "3TA539",
+          "approval_date": "2016-05-19",
+          "scope": "Swiss approval dataset row 184753; specific Dyna 200 4.0 SWB."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [],
+      "imagery": [
+        {
+          "ref": "IMAGE-IDENTITY-TOYOTA_DYNA-015",
+          "batch": "015",
+          "scope": "Wikidata/Commons label only."
+        }
+      ],
+      "quarantine": [
+        "Do not combine TRY230 2.0 petrol, TRC600 2.7 petrol and Swiss XZU419L diesel. The 2011 two-ton diesel-hybrid launch is a separate family claim; not tied to these codes."
+      ]
+    },
+    "TOYOTA_FJ_CRUISER": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_FJ_CRUISER-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "CBA-GSJ15W",
+          "engine": "1GR (as reported)",
+          "displacement_l": 3.955,
+          "transmission": "5AT x2 (E/LTC)",
+          "scope": "MLIT 2016 gas table Toyota row 162."
+        },
+        {
+          "ref": "VIC-TOYOTA_FJ_CRUISER-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "GSJ15W",
+          "type_code": "CBA-GSJ15W",
+          "engine": "1GR-FE",
+          "displacement_cc": 4000,
+          "drivetrain": "4WD",
+          "period": "2010-12 to 2018-01",
+          "scope": "VIC 2019 p.53."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [
+        {
+          "ref": "TYRE-TOYOTA_FJ_CRUISER-052",
+          "batch": "052",
+          "market": "Canada",
+          "scope": "2008 all-season radial option P265/70R17; not transferable to Japan GSJ15W or all grades."
+        }
+      ],
+      "imagery": [
+        {
+          "ref": "IMAGE-TITLE-TOYOTA_FJ_CRUISER-062",
+          "batch": "062",
+          "scope": "Commons title-only image candidate; pixel/generation match not checked, license metadata not approved."
+        }
+      ],
+      "quarantine": [
+        "Canada 2008 tyre candidate is market/year scoped and not a Japan GSJ15W tyre recommendation."
+      ]
+    },
+    "TOYOTA_INNOVA": {
+      "configuration": [
+        {
+          "ref": "ID-TOYOTA_INNOVA-OEM019",
+          "batch": "019",
+          "market": "ID",
+          "engine": "2GD-FTV",
+          "scope": "Indonesia Innova diesel brochure; exact model grade/chassis/year absent in crosswalk."
+        },
+        {
+          "ref": "MANN-TOYOTA_INNOVA-029",
+          "batch": "029",
+          "market": "Catalogue market unspecified",
+          "model_heading": "Kijang Innova / Condor (TGN4, KUN4)",
+          "variant_as_reported": "2.8 D (GUN12)",
+          "engine": "1GD-FTV",
+          "period_from": "2015-06",
+          "scope": "MANN 2024–2026 p.433; heading/variant/engine family inconsistency means quarantine pending source-page visual review."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [
+        {
+          "ref": "TYRE-TOYOTA_INNOVA-052",
+          "batch": "052",
+          "market": "Malaysia",
+          "scope": "Innova 2.0G/2.0E AT, 1TR-FE; tyre size 205/65R16; no grade-specific placard or pressure claim."
+        }
+      ],
+      "imagery": [
+        {
+          "ref": "IMAGE-IDENTITY-TOYOTA_INNOVA-015",
+          "batch": "015",
+          "scope": "Wikidata/Commons label only."
+        }
+      ],
+      "quarantine": [
+        "Indonesia 2GD-FTV, Malaysian 1TR-FE 2.0 petrol, and catalogue 1GD-FTV/2.8 diesel references are distinct market/powertrain branches. Do not assume same model code or chassis."
+      ]
+    },
+    "TOYOTA_MARK_X": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_MARK_X-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "DBA-GRX130",
+          "engine": "4GR (as reported)",
+          "displacement_l": 2.499,
+          "transmission": "6AT",
+          "scope": "MLIT 2016 gas table Toyota row 144."
+        },
+        {
+          "ref": "VIC-TOYOTA_MARK_X-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "GRX120",
+          "type_code": "DBA-GRX120",
+          "engine": "4GR-FSE",
+          "displacement_cc": 2500,
+          "drivetrain": "2WD",
+          "period": "2004-11 to 2009-10",
+          "scope": "VIC 2019 p.88."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [
+        {
+          "ref": "TYRE-TOYOTA_MARK_X-052",
+          "batch": "052",
+          "market": "JP supplier",
+          "scope": "2014–2019 Mark X 250G GRX130 standard tyre size 215/60R16 95H; supplier source only."
+        }
+      ],
+      "imagery": [
+        {
+          "ref": "IMAGE-IDENTITY-TOYOTA_MARK_X-015",
+          "batch": "015",
+          "scope": "Wikidata/Commons label only."
+        }
+      ],
+      "quarantine": [
+        "GRX120 first generation and GRX130 second generation must remain separate. Exact grade/drive/tyre option must be VIN-verified."
+      ]
+    },
+    "TOYOTA_PREMIO": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_PREMIO-001",
+          "batch": "002",
+          "market": "JP",
+          "frame": "NZT260",
+          "engine": "1NZ-FE",
+          "grade": "1.5F",
+          "drivetrain": "FWD",
+          "transmission": "Super CVT-i",
+          "scope": "Toyota 2007-06 launch table + NGK frame application."
+        },
+        {
+          "ref": "CAP-OIL-TOYOTA_PREMIO-028",
+          "batch": "028",
+          "market": "JP supplier",
+          "frame": "ZRT261",
+          "engine": "3ZR-FAE",
+          "period": "2016-06 to 2021-03",
+          "scope": "CAP-OIL 2024 p.18; supplier oil application only."
+        }
+      ],
+      "parts": [
+        {
+          "source_batch": "002",
+          "category": "Ignition coil",
+          "frame": "NZT260",
+          "engine": "1NZ-FE",
+          "brand": "NGK",
+          "part_number": "U5166",
+          "oe_reference": "90919-02260",
+          "period": "2007-06 to 2014-08",
+          "status": "PENDING_REVIEW",
+          "fitment_approved": false
+        }
+      ],
+      "maintenance": [],
+      "tyres": [],
+      "imagery": [
+        {
+          "batch": "002",
+          "scope": "DBA-NZT260 1.5F EX Package photo candidate; CC BY-SA 4.0 metadata recorded, visual and rights validation pending."
+        }
+      ],
+      "quarantine": [
+        "Do not merge 1NZ-FE NZT260 and 3ZR-FAE ZRT261; parts candidate is only for stated period and needs OE supersession check."
+      ]
+    },
+    "TOYOTA_RACTIS": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_RACTIS-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "DBA-NSP120",
+          "engine": "1NR (as reported)",
+          "displacement_l": 1.329,
+          "transmission": "CVT",
+          "scope": "MLIT 2016 gas table Toyota row 82."
+        },
+        {
+          "ref": "CAP-OIL-TOYOTA_RACTIS-028",
+          "batch": "028",
+          "market": "JP supplier",
+          "frame": "SCP100",
+          "engine": "2SZ-FE",
+          "period": "2005-10 to 2010-11",
+          "scope": "CAP-OIL 2024 p.19; supplier oil application only."
+        },
+        {
+          "ref": "VIC-TOYOTA_RACTIS-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "NSP120",
+          "type_code": "DBA-NSP120",
+          "engine": "1NR-FKE",
+          "drivetrain": "2WD",
+          "period": "2014-05 to 2016-08",
+          "scope": "VIC 2019 p.102."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [],
+      "imagery": [
+        {
+          "ref": "IMAGE-IDENTITY-TOYOTA_RACTIS-015",
+          "batch": "015",
+          "scope": "Wikidata/Commons label only."
+        }
+      ],
+      "quarantine": [
+        "SCP100 2SZ-FE is first generation; NSP120 1NR family is second generation/facelift. Supplier 1NR-FKE differs from generic 1NR notation in MLIT; preserve exact source strings."
+      ]
+    },
+    "TOYOTA_RAIZE": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_RAIZE-001",
+          "batch": "003",
+          "market": "JP",
+          "frames": [
+            "A200A",
+            "A210A"
+          ],
+          "engine": "1KR-VET",
+          "transmission": "D-CVT",
+          "drivetrain": "FWD/4WD",
+          "scope": "Toyota 2019-11 launch; excludes 1.2 and hybrid."
+        },
+        {
+          "ref": "CAP-OIL-TOYOTA_RAIZE-028",
+          "batch": "028",
+          "market": "JP supplier",
+          "frame": "A210A",
+          "engine": "1KR-VET",
+          "period": "2021-11 to 2022-11",
+          "scope": "CAP-OIL 2024 p.19; supplier oil application only."
+        }
+      ],
+      "parts": [
+        {
+          "source_batch": "003",
+          "category": "Ignition coil",
+          "brand": "NGK",
+          "part_number": "U5496",
+          "oe_reference": null,
+          "frames": [
+            "A200A",
+            "A210A"
+          ],
+          "engine": "1KR-VET",
+          "from": "2019-10",
+          "status": "PENDING_REVIEW",
+          "fitment_approved": false
+        }
+      ],
+      "maintenance": [],
+      "tyres": [],
+      "imagery": [
+        {
+          "batch": "003",
+          "scope": "A200A Z 2WD photo candidate, CC BY-SA 4.0 metadata recorded; rights/visual validation pending."
+        }
+      ],
+      "quarantine": [
+        "NGK U5496 OE reference unresolved. Toyota 2023 notice identifies discontinued specification period 2019-11 to 2021-10; scope-specific adjudication required."
+      ]
+    },
+    "TOYOTA_SUCCEED": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_SUCCEED-OEM016",
+          "batch": "016",
+          "market": "JP",
+          "model": "Succeed 1.5",
+          "engine": "1NZ-FE",
+          "displacement_l": 1.5,
+          "drivetrain": [
+            "FWD",
+            "4WD"
+          ],
+          "transmission": "Super CVT-i",
+          "scope": "Toyota 2014-08-06 launch; Succeed table."
+        },
+        {
+          "ref": "VIC-TOYOTA_SUCCEED-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "NCP51V",
+          "type_code": "DBE-NCP51V",
+          "engine": "1NZ-FE",
+          "displacement_cc": 1500,
+          "drivetrain": "2WD",
+          "period": "2010-06 to 2014-08",
+          "scope": "VIC 2019 p.114."
+        },
+        {
+          "ref": "CAP-OIL-TOYOTA_SUCCEED-028",
+          "batch": "028",
+          "market": "JP supplier",
+          "frame": "NHP160V",
+          "engine": "1NZ-FXE",
+          "period": "2018-12 to 2020-05",
+          "scope": "CAP-OIL 2024 p.14; hybrid application only."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [],
+      "imagery": [
+        {
+          "ref": "IMAGE-IDENTITY-TOYOTA_SUCCEED-015",
+          "batch": "015",
+          "scope": "Wikidata/Commons label only."
+        }
+      ],
+      "quarantine": [
+        "Probox and Succeed launched as distinct commercial vans in 2002; later badge/name equivalence is context-dependent. NCP51V petrol and NHP160V hybrid are distinct."
+      ]
+    },
+    "TOYOTA_VITZ_YARIS": {
+      "configuration": [
+        {
+          "ref": "JP-TOYOTA_VITZ_YARIS-001",
+          "batch": "002",
+          "market": "JP",
+          "frame": "NHP130",
+          "engine": "1NZ-FXE",
+          "fuel": "petrol hybrid",
+          "drivetrain": "FWD",
+          "scope": "Toyota 2017-01 hybrid launch + NGK application; Vitz hybrid only."
+        },
+        {
+          "ref": "JOYFULL-TOYOTA_VITZ_YARIS-049",
+          "batch": "049",
+          "market": "JP supplier",
+          "frame": "MXPA10",
+          "engine": "M15A-FKS",
+          "period_from": "2020-02",
+          "scope": "Yaris heading, MXPA10, M15A-FKS, Reiwa 2.2 onward; oil application only."
+        }
+      ],
+      "parts": [
+        {
+          "source_batch": "002",
+          "category": "Ignition coil",
+          "frame": "NHP130",
+          "engine": "1NZ-FXE",
+          "brand": "NGK",
+          "part_number": "U5586",
+          "oe_reference": "90919-02265",
+          "period": "2017-01 to 2020-03",
+          "status": "PENDING_REVIEW",
+          "fitment_approved": false
+        }
+      ],
+      "maintenance": [],
+      "tyres": [],
+      "imagery": [
+        {
+          "ref": "IMAGE-TITLE-TOYOTA_VITZ_YARIS-062",
+          "batch": "062",
+          "scope": "Commons title says Vitz(Yaris) Japan 2010; creator Raiko, CC BY-SA 3.0 metadata; generation and pixels not reviewed."
+        }
+      ],
+      "quarantine": [
+        "Japanese Vitz hybrid NHP130 and later Yaris MXPA10 M15A-FKS are not one configuration. Vitz/Yaris is a market naming relationship, not universal chassis interchange."
+      ]
+    },
+    "TOYOTA_WISH": {
+      "configuration": [
+        {
+          "ref": "CAP-TOYOTA_WISH-051",
+          "batch": "051",
+          "market": "JP supplier",
+          "frame": "ZNE10/14G",
+          "engine": "1ZZ-FE",
+          "period": "2005-09 to 2009-04",
+          "scope": "CAP-OIL 2024 p.10; supplier oil application."
+        },
+        {
+          "ref": "JP-TOYOTA_WISH-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "DBA-ZGE20G",
+          "engine": "2ZR (as reported)",
+          "displacement_l": 1.797,
+          "transmission": "CVT",
+          "scope": "MLIT 2016 gas table Toyota row 122."
+        },
+        {
+          "ref": "VIC-TOYOTA_WISH-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "ZGE20G",
+          "type_code": "DBA-ZGE20G",
+          "engine": "2ZR-FAE",
+          "displacement_cc": 1800,
+          "drivetrain": "2WD",
+          "period": "2016-09 to 2017-10",
+          "scope": "VIC 2019 p.154."
+        }
+      ],
+      "parts": [],
+      "maintenance": [],
+      "tyres": [],
+      "imagery": [
+        {
+          "ref": "IMAGE-TITLE-TOYOTA_WISH-062",
+          "batch": "062",
+          "scope": "Commons title-only; creator Mytho88, CC BY-SA 3.0 metadata; generation/pixels not reviewed."
+        }
+      ],
+      "quarantine": [
+        "ZNE10/14G first-generation 1ZZ-FE and ZGE20G second-generation 2ZR-FAE are separate. 2.0L first-gen 1AZ-FSE source must be treated as its own grade family."
+      ]
+    }
+  },
+  "global_disposition": {
+    "source_reference_reviewed": true,
+    "source_payload_copied": false,
+    "authoritative_completion_credit": false,
+    "fitment_approvals": 0,
+    "maintenance_claims_promoted": 0,
+    "fluid_claims_promoted": 0,
+    "battery_claims_promoted": 0,
+    "tyre_substitutions_approved": 0,
+    "image_assets_ingested": 0,
+    "production_eligible": false
+  },
+  "validation_notes": [
+    "Every source profile retains its original evidence key and source-batch pointer.",
+    "MLIT model-type approval codes are not automatically treated as chassis prefixes.",
+    "Supplier catalogue rows remain application candidates, not approved fitments.",
+    "Image title/Wikidata identity candidates remain unverified until actual image and revision license inspection.",
+    "No maintenance or fluid claim was promoted in this checkpoint because exact grade/market/page locator verification is still outstanding.",
+    "No unsupported values were filled; unresolved conflicts remain quarantined."
+  ]
+}
