@@ -84,7 +84,7 @@ def main() -> int:
         if key in wmi_keys:
             errors.append(f"WMI: duplicate exception row {key}")
         wmi_keys.add(key)
-        if value not in by_id[mid].get("identifier_fields", {}).get("wmi", []):
+        if value not in by_id[mid].get("identifier_fields", {}).get(WMI_FIELD, []):
             errors.append(f"WMI: {mid} does not contain {value!r} at identifier_fields.wmi")
         exception_type = item.get("exception_type")
         if exception_type not in {"length", "manufacturer_assignment", "namespace", "market_scope", "other"}:
@@ -98,7 +98,7 @@ def main() -> int:
 
     # Every non-three-character WMI occurrence must be accounted for in the revised register.
     for rec in records:
-        for value in rec.get("identifier_fields", {}).get("wmi", []):
+        for value in rec.get("identifier_fields", {}).get(WMI_FIELD, []):
             if len(value) != 3 and (rec["model_id"], value) not in wmi_keys:
                 errors.append(f"WMI: unregistered non-three-character value {rec['model_id']}/{value}")
 
