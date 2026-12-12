@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "RAIZE_FACTORY_TYRE_PRESSURE_AND_WHEEL_GEOMETRY_021_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "bf33ee3cf8f9435c6887ec88d6d73a282dba358d",
+  "sources": {
+    "toyota_raize_2020_owner_manual": {
+      "url": "https://toyota.jp/pages/contents/ownersmanual/pdf/raize/raize_202003.pdf",
+      "title": "Toyota Raize 2020 Owner's Manual, Toyota Japan",
+      "scope": "Japan 2019-11 to 2021-10 Raize A200A/A210A 1KR-VET; tyre pressure 240 kPa cold front/rear for listed 195/65R16 and 195/60R17."
+    },
+    "toyota_raize_factory_tyre_wheel_faq": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_raize_0194173.pdf",
+      "title": "Toyota Japan — Raize factory tyre and wheel size FAQ",
+      "scope": "2019-11-05 onward Raize; grade-specific factory tyre/wheel, PCD, inset, hub bore and stud hole count."
+    }
+  },
+  "findings": {
+    "factory_packages": [
+      {
+        "grade": "X/X-S/G",
+        "tire": "195/65R16 92H",
+        "wheel": "16x6J",
+        "offset_mm": 40,
+        "pcd": "4x100",
+        "centre_bore_mm": 54,
+        "stud_count": 4,
+        "hub_hole_mm": 14
+      },
+      {
+        "grade": "Z",
+        "tire": "195/60R17 90H",
+        "wheel": "17x6J",
+        "offset_mm": 40,
+        "pcd": "4x100",
+        "centre_bore_mm": 54,
+        "stud_count": 4,
+        "hub_hole_mm": 13
+      }
+    ],
+    "pressures": "Toyota 2020 owner manual lists 240 kPa cold front/rear for both tyre sizes; temporary spare 420 kPa.",
+    "scope": "Japan A200A/A210A 1KR-VET 2019-11 first-generation; later facelifts/EPB configurations not assumed."
+  },
+  "unresolved": [
+    "No factory wheel/tyre package verified for 2021-11 onward A210A facelift in this checkpoint.",
+    "Use door-jamb placard as controlling value if it differs from archived manual."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}

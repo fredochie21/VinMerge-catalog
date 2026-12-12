@@ -749,11 +749,72 @@
           "pcd": "5H-100",
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION",
           "centre_bore_mm": null
+        },
+        {
+          "source_id": "toyota_raize_factory_tyre_wheel_faq",
+          "market": "Japan",
+          "model_codes": [
+            "5BA-A200A",
+            "5BA-A210A"
+          ],
+          "production": "2019-11-05 onward, first-generation Raize",
+          "fitments": [
+            {
+              "grade": "X / X-S / G",
+              "size": "195/65R16 92H",
+              "wheel_size": "16x6J",
+              "wheel_type": "steel with full cap (X/X-S) or alloy (G)",
+              "offset_mm": 40,
+              "pcd_mm": 100,
+              "stud_count": 4,
+              "centre_bore_mm": 54,
+              "hub_bolt_hole_diameter_mm": 14
+            },
+            {
+              "grade": "Z",
+              "size": "195/60R17 90H",
+              "wheel_size": "17x6J",
+              "wheel_type": "alloy",
+              "offset_mm": 40,
+              "pcd_mm": 100,
+              "stud_count": 4,
+              "centre_bore_mm": 54,
+              "hub_bolt_hole_diameter_mm": 13
+            }
+          ],
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_raize_2020_owner_manual",
+          "locator": "p.394",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "195/65R16 92H",
+              "cold_pressure_kpa": {
+                "front": 240,
+                "rear": 240
+              }
+            },
+            {
+              "size": "195/60R17 90H",
+              "cold_pressure_kpa": {
+                "front": 240,
+                "rear": 240
+              }
+            }
+          ],
+          "spare": {
+            "pressure_kpa": 420
+          },
+          "pressure_check_interval": "Toyota recommends monthly gauge check",
+          "status": "OEM_OWNER_MANUAL_TYRE_PRESSURE"
         }
       ],
       "unresolved": [
         "PCD, offset and centre bore not stated; confirm grade and placard.",
-        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment."
+        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment.",
+        "These are Japan-market first-generation A200A/A210A factory packages only. Later 2021-11+ A210A and A201A variants require their own manual/FAQ; verify actual placard and wheel marking before fitment."
       ]
     },
     "imagery_rights_cleared": {
@@ -807,7 +868,9 @@
     "toyotaepc_ractis_ignition",
     "toyotaepc_raize_ignition",
     "gs_yuasa_raize_fitment",
-    "gs_yuasa_m42_product"
+    "gs_yuasa_m42_product",
+    "toyota_raize_2020_owner_manual",
+    "toyota_raize_factory_tyre_wheel_faq"
   ],
   "source_registry": {
     "raize": {
@@ -934,6 +997,16 @@
       "url": "https://shop.kts-web.com/products/er-m-42-55b20l-qq-e-3694k",
       "title": "GS Yuasa ECO.R Revolution M-42 replacement battery product specification",
       "scope": "12V, 42Ah/20h, 197x128x202/227mm; CCA not stated."
+    },
+    "toyota_raize_2020_owner_manual": {
+      "url": "https://toyota.jp/pages/contents/ownersmanual/pdf/raize/raize_202003.pdf",
+      "title": "Toyota Raize 2020 Owner's Manual, Toyota Japan",
+      "scope": "Japan 2019-11 to 2021-10 Raize A200A/A210A 1KR-VET; tyre pressure 240 kPa cold front/rear for listed 195/65R16 and 195/60R17."
+    },
+    "toyota_raize_factory_tyre_wheel_faq": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_raize_0194173.pdf",
+      "title": "Toyota Japan — Raize factory tyre and wheel size FAQ",
+      "scope": "2019-11-05 onward Raize; grade-specific factory tyre/wheel, PCD, inset, hub bore and stud hole count."
     }
   },
   "unresolved_exceptions": [
