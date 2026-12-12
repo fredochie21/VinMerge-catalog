@@ -560,11 +560,40 @@
           "centre_bore_mm": 60,
           "thread": "M12x1.5",
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "fitmentlab_crown_grs200_factory_wheels",
+          "market": "Japan",
+          "model_code": "GRS200",
+          "engine": "4GR-FSE 2.5L",
+          "production": "2008-02 to 2012-12",
+          "factory_fitments": [
+            {
+              "grade": "Royal Saloon standard/early grades",
+              "size": "215/55R17",
+              "wheel": "17x7J",
+              "offset_mm": 45,
+              "period": "2008-02 to 2010-02; selected grades through 2012"
+            },
+            {
+              "grade": "Royal Saloon Premium/Special Package later grades",
+              "size": "215/60R16",
+              "wheel": "16x7J",
+              "offset_mm": 45,
+              "period": "2010-02 to 2012-12"
+            }
+          ],
+          "pcd_mm": 114.3,
+          "stud_count": 5,
+          "centre_bore_mm": 60,
+          "status": "SECONDARY_CATALOGUE_REFERENCE_PENDING_VEHICLE_LABEL",
+          "note": "FITMENT LAB notes grade/year variants; verify wheel markings and tyre placard on exact GRS200 before use."
         }
       ],
       "unresolved": [
         "Rim dimensions, PCD, offset and centre bore not stated; check placard.",
-        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment."
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+        "No Toyota-hosted factory wheel FAQ for GRS200 Royal Saloon located; this geometry is a secondary catalog reference only. Confirm against factory tyre placard and wheel casting."
       ]
     },
     "imagery_rights_cleared": {
@@ -609,7 +638,8 @@
     "toyota_rwanda_vehicle_checklist",
     "toyota_rwanda_service_brochure",
     "toyotaepc_crown_ignition",
-    "japancars_crown_ignition"
+    "japancars_crown_ignition",
+    "fitmentlab_crown_grs200_factory_wheels"
   ],
   "source_registry": {
     "crown": {
@@ -701,6 +731,11 @@
       "url": "https://japancars.ru/index.php?area=JP&blk_id=1901&cat=3311C0&mdf_id=110274&pn=8710330400&route=catalog%2Ftoyota",
       "title": "JapanCars Toyota EPC catalogue — Crown GRS200 ignition coil",
       "scope": "Japan Crown GRS200 4GR-FSE; 90919-02250 2008-02 to 2009-08 replaced by 90919-02256 from 2009-08; quantity 6."
+    },
+    "fitmentlab_crown_grs200_factory_wheels": {
+      "url": "https://fitment.tokyo/en/cars/toyota/crown-royal/grs200",
+      "title": "FITMENT LAB — Crown Royal GRS200 original tyre and wheel dimensions",
+      "scope": "Japan GRS200 4GR-FSE 2008-02 to 2012-12; secondary catalog-derived reference, not Toyota factory FAQ."
     }
   },
   "unresolved_exceptions": [
