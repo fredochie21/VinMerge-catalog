@@ -322,7 +322,7 @@ jobs:
               prior = json.loads(prior_path.read_text(encoding='utf-8'))
               generated = json.loads(generated_path.read_text(encoding='utf-8'))
               sections = ('wmi_exceptions', 'duplicate_identifier_groups', 'namespace_misclassifications', 'descriptive_transmission_assignments')
-              annotations = ('resolution_status', 'resolution_evidence', 'resolved_value', 'trailing_character_observation', 'resolution_note', 'provenance_status', 'source_ref', 'source_refs')
+              annotations = ('resolution_status', 'resolution_evidence', 'resolved_value', 'trailing_character_observation', 'resolution_note', 'provenance_status', 'source_ref', 'source_refs', 'expected_field_path', 'resolved_namespace', 'generation_label', 'recommended_profile_attribute', 'target_field_approval', 'namespace_resolution_status', 'series_alias_source_status', 'production_eligible')
               def row_key(row):
                   return tuple(row.get(k) for k in ('canonical_model_id', 'value', 'field_path', 'current_field_path', 'group_id', 'identifier'))
               for section in sections:
@@ -333,6 +333,12 @@ jobs:
                           for key in annotations:
                               if key in old_row:
                                   row[key] = old_row[key]
+              namespace_rows = generated.get('namespace_misclassifications', [])
+              assert len(namespace_rows) == 15
+              assert all(row.get('resolved_namespace') == 'MODEL_GENERATION_SERIES' for row in namespace_rows)
+              assert all(row.get('expected_field_path') == 'vinmerge_vehicle_profiles.generation' for row in namespace_rows)
+              assert all(row.get('source_refs') for row in namespace_rows)
+              assert all(row.get('target_field_approval') == 'PENDING_SCHEMA_OWNER_CONFIRMATION' for row in namespace_rows)
               generated['source_register'] = prior.get('source_register', generated.get('source_register', {}))
               if prior.get('resolution_summary'):
                   generated['resolution_summary'] = prior['resolution_summary']
