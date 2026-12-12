@@ -296,7 +296,7 @@ jobs:
               for item in model["fields"].values():
                   if item["status"] == "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW":
                       assert set(item["source_refs"]).issubset(source_ids)
-          print("PASS: matrix source references resolve to Mazda technical records or the incremental Toyota Surf evidence package.")
+          print("PASS: matrix source references resolve to committed manufacturer evidence packages and their source registers.")
 
 
           crosswalk = json.loads((root / "orchestration/ledger/jdm_evidence_pilot_825_crosswalk_2026-12-11.json").read_text())
