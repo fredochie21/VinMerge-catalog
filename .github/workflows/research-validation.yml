@@ -144,8 +144,8 @@ jobs:
           assert {x["model_code"] for x in auris_package["configurations"]} == {"ZRE186H", "ZWE186H", "NRE185H"}
           assert auris_package["configurations"][2]["model_type"] == "DBA-NRE185H"
           assert auris_package["configurations"][2]["engine_code"] == "8NR-FTS"
-          assert auris_package["maintenance_reference_candidates"][1]["engine_coolant_l"] == 6.4
-          assert auris_package["maintenance_reference_candidates"][2]["specification"] == "Toyota Genuine CVT Fluid FE"
+          assert auris_package["maintenance_reference_candidates"][2]["engine_coolant_l"] == 6.4
+          assert auris_package["maintenance_reference_candidates"][3]["specification"] == "Toyota Genuine CVT Fluid FE"
           assert auris_package["configurations"][0]["transmission_variants"][0]["transmission_code"] == "6F"
           assert auris_package["regional_tyre_wheel_approval"]["market"] == "Switzerland"
           assert auris_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
