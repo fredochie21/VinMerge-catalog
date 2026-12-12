@@ -1147,8 +1147,26 @@
         "TOYOTA_ALPHARD",
         "TOYOTA_VELLFIRE"
       ],
-      "source_refs": [],
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_refs": [
+        "toyota_alphard_vellfire_2008_release",
+        "toyota_alphard_2008_model_catalog",
+        "toyota_vellfire_2008_model_catalog"
+      ],
+      "provenance_status": "OEM_NAMEPLATE_AND_MODEL_TYPE_CORROBORATED_LITERAL_SERIES_ALIAS_NOT_PRINTED_VERBATIM",
+      "resolution_status": "SOURCE_BACKED_GENERATION_SERIES_CLASSIFICATION",
+      "adjudicated_namespace": "generation_series",
+      "shared_exact_model_type_codes": [
+        "DBA-ANH20W",
+        "DBA-ANH25W",
+        "DBA-GGH20W",
+        "DBA-GGH25W"
+      ],
+      "distinct_nameplate_evidence": true,
+      "duplicate_identity_confirmed": false,
+      "canonical_identity_resolution": "KEEP_ALPHARD_AND_VELLFIRE_AS_DISTINCT_CANONICAL_MODELS",
+      "exact_identifier_value_provenance_status": "GENERATION_SERIES_SEGMENT_INFERRED_FROM_OEM_MODEL_TYPE_CODES; LITERAL_SHORT_FORM_NOT_PRINTED_VERBATIM",
+      "resolution_note": "Toyota's 2008 release treats Alphard and Vellfire as separate nameplates with distinct design identities and dealer channels. Toyota's official model catalog lists the same ANH20W/ANH25W/GGH20W/GGH25W type codes under both nameplates. AH20 is therefore a shared generation-series segment, not a unique chassis/frame identifier; retain Alphard and Vellfire separately.",
+      "production_eligible": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1157,8 +1175,23 @@
         "TOYOTA_ALPHARD",
         "TOYOTA_VELLFIRE"
       ],
-      "source_refs": [],
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_refs": [
+        "toyota_alphard_vellfire_2015_release",
+        "toyota_alphard_2015_model_catalog",
+        "toyota_vellfire_2015_model_catalog"
+      ],
+      "provenance_status": "OEM_NAMEPLATE_AND_MODEL_TYPE_CORROBORATED_LITERAL_SERIES_ALIAS_NOT_PRINTED_VERBATIM",
+      "resolution_status": "SOURCE_BACKED_GENERATION_SERIES_CLASSIFICATION",
+      "adjudicated_namespace": "generation_series",
+      "shared_exact_model_type_codes": [
+        "DBA-AGH30W"
+      ],
+      "distinct_nameplate_evidence": true,
+      "duplicate_identity_confirmed": false,
+      "canonical_identity_resolution": "KEEP_ALPHARD_AND_VELLFIRE_AS_DISTINCT_CANONICAL_MODELS",
+      "exact_identifier_value_provenance_status": "GENERATION_SERIES_SEGMENT_INFERRED_FROM_OEM_MODEL_TYPE_CODES; LITERAL_SHORT_FORM_NOT_PRINTED_VERBATIM",
+      "resolution_note": "Toyota's 2015 release separately launches redesigned Alphard and Vellfire. Toyota's official model catalogs show DBA-AGH30W for both the Alphard 2.5 S and Vellfire 2.5 Z. AH30 is a shared generation-series segment, not a unique chassis/frame identifier; retain separate nameplates and grade identities.",
+      "production_eligible": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1167,8 +1200,25 @@
         "TOYOTA_ALPHARD",
         "TOYOTA_VELLFIRE"
       ],
-      "source_refs": [],
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_refs": [
+        "toyota_alphard_vellfire_2023_release",
+        "toyota_alphard_2023_model_catalog",
+        "toyota_vellfire_2023_model_catalog",
+        "toyota_alphard_hybrid_2023_model_catalog",
+        "toyota_vellfire_hybrid_2023_model_catalog"
+      ],
+      "provenance_status": "OEM_NAMEPLATE_AND_MODEL_TYPE_CORROBORATED_LITERAL_SERIES_ALIAS_NOT_PRINTED_VERBATIM",
+      "resolution_status": "SOURCE_BACKED_GENERATION_SERIES_CLASSIFICATION",
+      "adjudicated_namespace": "generation_series",
+      "shared_exact_model_type_codes": [
+        "6AA-AAHH40W"
+      ],
+      "distinct_nameplate_evidence": true,
+      "duplicate_identity_confirmed": false,
+      "canonical_identity_resolution": "KEEP_ALPHARD_AND_VELLFIRE_AS_DISTINCT_CANONICAL_MODELS",
+      "exact_identifier_value_provenance_status": "GENERATION_SERIES_SEGMENT_INFERRED_FROM_OEM_MODEL_TYPE_CODES; LITERAL_SHORT_FORM_NOT_PRINTED_VERBATIM",
+      "resolution_note": "Toyota's 2023 release distinguishes the new Alphard and Vellfire and identifies Vellfire-exclusive Z Premier grade, suspension tuning and powertrain. Toyota's official catalogs show shared hybrid type 6AA-AAHH40W, while the gasoline type codes differ: Alphard 3BA-AGH40W and Vellfire 5BA-TAHA40W. AH40 is a generation-series segment, not a unique chassis/frame identifier; retain distinct canonical nameplates and powertrain variants.",
+      "production_eligible": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -4963,6 +5013,116 @@
       "authority": "THIRD_PARTY_VIN_SCOPED_EPC_MIRROR",
       "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2020/CAMRY-HYBRID/AXVH70R-AEXDBQ/category/1/vin/JTNBA3HK003002595",
       "locator": "2020-11 AXVH70R-AEXDBQ; RHD Australia; sample VIN begins JTN"
+    },
+    "toyota_alphard_vellfire_2008_release": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/jp/newsroom/toyota/21792464.html",
+      "locator": "12 May 2008 release: Alphard and Vellfire launched as separate nameplates through different Toyota dealer channels; the release explicitly distinguishes their design identities.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "Distinct canonical nameplates",
+        "2008 second-generation launch context"
+      ]
+    },
+    "toyota_alphard_2008_model_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALPHARD/",
+      "locator": "2008-2015 generation listing; exact model types DBA-ANH20W, DBA-ANH25W, DBA-GGH20W and DBA-GGH25W.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "AH20 generation model-type evidence",
+        "Alphard exact model codes"
+      ]
+    },
+    "toyota_vellfire_2008_model_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-VELLFIRE/",
+      "locator": "2008-2015 generation listing; exact model types DBA-ANH20W, DBA-ANH25W, DBA-GGH20W and DBA-GGH25W.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "AH20 generation model-type evidence",
+        "Vellfire exact model codes"
+      ]
+    },
+    "toyota_alphard_vellfire_2015_release": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/download/25354655/",
+      "locator": "26 January 2015 Toyota release announcing redesigned Alphard and Vellfire as separately named Japanese-market minivans.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "Distinct canonical nameplates",
+        "2015 generation transition"
+      ]
+    },
+    "toyota_alphard_2015_model_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALPHARD/201501/10095416/",
+      "locator": "2015 Alphard 2.5 S: exact type DBA-AGH30W, 2AR-FE, 2,493 cc.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "AH30 shared exact model-type code",
+        "Alphard type code AGH30W"
+      ]
+    },
+    "toyota_vellfire_2015_model_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-VELLFIRE/201501/10095386/",
+      "locator": "2015 Vellfire 2.5 Z: exact type DBA-AGH30W, 2AR-FE, 2,493 cc.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "AH30 shared exact model-type code",
+        "Vellfire type code AGH30W"
+      ]
+    },
+    "toyota_alphard_vellfire_2023_release": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/39287317.html",
+      "locator": "21 June 2023 launch: separate all-new Alphard and Vellfire nameplates; Vellfire has exclusive Z Premier grade, special suspension tuning and an exclusive powertrain unit.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "Distinct canonical nameplates",
+        "Vellfire-specific 2023 configuration"
+      ]
+    },
+    "toyota_alphard_2023_model_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALPHARD/202306/10149467/",
+      "locator": "2023 Alphard Z: exact type 3BA-AGH40W, 2AR-FE, 2,493 cc.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "AH40 model-type evidence",
+        "Alphard AGH40W code"
+      ]
+    },
+    "toyota_vellfire_2023_model_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-VELLFIRE/202306/10149476/",
+      "locator": "2023 Vellfire Z Premier: exact type 5BA-TAHA40W, T24A-FTS, 2,393 cc, 8AT.",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "AH40 model-type evidence",
+        "Vellfire TAHA40W code"
+      ]
+    },
+    "toyota_alphard_hybrid_2023_model_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALPHARD_HYBRID/",
+      "locator": "2023 Alphard Hybrid grades: exact type 6AA-AAHH40W (2WD) and AAHH45W (4WD).",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "AH40 shared hybrid model-type code",
+        "Alphard AAHH40W code"
+      ]
+    },
+    "toyota_vellfire_hybrid_2023_model_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-VELLFIRE_HYBRID/",
+      "locator": "2023 Vellfire Hybrid grades: exact type 6AA-AAHH40W (2WD) and AAHH45W (4WD).",
+      "authority": "OEM_PRIMARY",
+      "supports": [
+        "AH40 shared hybrid model-type code",
+        "Vellfire AAHH40W code"
+      ]
     }
   },
   "resolution_summary": {
@@ -4978,14 +5138,16 @@
     "namespace_target_field_pending_schema_approval": 15,
     "namespace_unresolved_classification": 0,
     "duplicate_identifier_groups_total": 78,
-    "duplicate_groups_reclassified_as_generation_series": 8,
-    "duplicate_groups_source_backed_reclassified": 8,
-    "duplicate_groups_pending_provenance": 62,
+    "duplicate_groups_reclassified_as_generation_series": 11,
+    "duplicate_groups_source_backed_reclassified": 11,
+    "duplicate_groups_pending_provenance": 65,
     "duplicate_groups_canonical_nameplate_alias_classified": 8,
     "duplicate_groups_with_exact_identifier_source": 3,
     "duplicate_groups_with_exact_identifier_source_pending": 5,
-    "duplicate_groups_classified_or_reclassified": 16,
-    "duplicate_groups_unadjudicated": 62,
-    "duplicate_groups_source_backed_alias_relationship": 8
+    "duplicate_groups_classified_or_reclassified": 19,
+    "duplicate_groups_unadjudicated": 59,
+    "duplicate_groups_source_backed_alias_relationship": 8,
+    "duplicate_groups_shared_generation_series_across_distinct_nameplates": 3,
+    "duplicate_groups_literal_series_alias_provenance_pending": 3
   }
 }
