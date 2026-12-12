@@ -867,11 +867,84 @@
           "centre_bore_mm": 54,
           "thread": "M12x1.5",
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_premio_factory_wheels_2012",
+          "market": "Japan",
+          "production": "2012-12 revision onward",
+          "factory_fitments": [
+            {
+              "grade": "1.5F/1.5F EX/1.5F L",
+              "drive": "2WD",
+              "size": "185/65R15 88S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "1.8X",
+              "drive": "2WD/4WD",
+              "size": "195/65R15 91S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "2.0G/2.0G EX",
+              "drive": "2WD",
+              "size": "195/55R16 86V",
+              "wheel": "16x6J",
+              "offset_mm": 45
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 5,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_premio_factory_wheels_2016",
+          "market": "Japan",
+          "production": "2016-06 facelift onward",
+          "factory_fitments": [
+            {
+              "grade": "1.5F",
+              "drive": "2WD",
+              "size": "185/65R15 88S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "1.8X",
+              "drive": "2WD/4WD",
+              "size": "195/65R15 91S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "2.0G",
+              "drive": "2WD",
+              "size": "195/55R16 87V",
+              "wheel": "16x6J",
+              "offset_mm": 45
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 5,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
         }
       ],
       "unresolved": [
         "Manual does not specify PCD, offset or centre bore; confirm exact grade placard and hub before wheel interchange.",
-        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment."
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+        "Premio tyre/wheel fitment is grade/drive dependent; 2.0G 16-inch and 1.5F/1.8X 15-inch packages are distinct. Use actual placard for cold pressure."
       ]
     },
     "imagery_rights_cleared": {
@@ -938,7 +1011,9 @@
     "toyotaepc_premio_ignition",
     "partsouq_premio_ignition",
     "toyotaepc_ractis_ignition",
-    "toyotaepc_raize_ignition"
+    "toyotaepc_raize_ignition",
+    "toyota_premio_factory_wheels_2012",
+    "toyota_premio_factory_wheels_2016"
   ],
   "source_registry": {
     "premio": {
@@ -1050,6 +1125,14 @@
       "url": "https://toyotaepc.com/toyota/raize/GR/ignition-coil-spark-plug-glow-plug",
       "title": "ToyotaEPC — Raize ignition coil and spark plug",
       "scope": "A200A/A210A 1KR-VET; 90919-02281 from 2019-10."
+    },
+    "toyota_premio_factory_wheels_2012": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_premio_178152.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Premio 2012-12"
+    },
+    "toyota_premio_factory_wheels_2016": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_premio_0188639.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Premio 2016-06"
     }
   },
   "unresolved_exceptions": [
