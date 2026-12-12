@@ -58,6 +58,24 @@
       "source_adjudication": "Toyota 2016 official environmental specification and Japan EPC listing independently identify DAA-ZWE186H with 2ZR-FXE; separate from ZRE186H 2ZR-FAE.",
       "confidence": "HIGH_FOR_ENGINE_MODEL_TYPE_AND_HYBRID_IDENTITY",
       "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "model_code": "NRE185H",
+      "model_type": "DBA-NRE185H",
+      "grade": "120T / 120T RS Package",
+      "market": "Japan",
+      "generation": "Second generation / E180",
+      "body": "5-door hatchback",
+      "engine_code": "8NR-FTS",
+      "engine_description": "1.2-litre direct-injection turbo petrol",
+      "displacement_cc": 1196,
+      "drivetrain": "2WD / front-wheel drive",
+      "transmission": "CVT",
+      "production_period": "2015-04 to 2018-03",
+      "source_adjudication": "Toyota 2015 launch release identifies the new 8NR-FTS engine and 120T grade; Toyota Japan catalog specifies DBA-NRE185H and 1,196 cc; 2015–2018 Toyota owner manual directly documents 8NR-FTS maintenance specifications.",
+      "confidence": "HIGH_FOR_ENGINE_MODEL_CODE_MARKET_AND_POWERTRAIN",
+      "production_eligible": false
     }
   ],
   "maintenance_reference_candidates": [
@@ -73,6 +91,82 @@
       "source_locator": "CAP Style Japanese filter catalogue, PDF page 11; ZRE186H / 2ZR-FAE / 2016-05 to 2018-03",
       "status": "SECONDARY_REFERENCE_ONLY_NOT_MANUFACTURER_APPROVED",
       "limitation": "Supplier reference, not Toyota owner's/service manual. No Toyota-approved oil specification or service interval is asserted."
+    },
+    {
+      "configuration": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "engine": "8NR-FTS",
+      "oil_only_l": 3.7,
+      "oil_and_filter_l": 4,
+      "specification": "Toyota Genuine Castle Motor Oil ECO TURBO 0W-20 (factory fill); other listed Toyota SN 0W-20 / 5W-20 / 5W-30 grades per manual",
+      "quality_specifications": [
+        "API SN/RC",
+        "ILSAC GF-5"
+      ],
+      "source": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Toyota owner manual pages 384–386; 8NR-FTS engine section",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "limitation": "Reference fill quantity; check final level using Toyota's prescribed warm-up/settling procedure."
+    },
+    {
+      "configuration": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "engine": "8NR-FTS",
+      "engine_coolant_l": 6.4,
+      "intercooler_coolant_l": 2.1,
+      "specification": "Toyota Genuine Super Long Life Coolant",
+      "source": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Toyota owner manual page 388",
+      "status": "OEM_OWNER_MANUAL_REFERENCE"
+    },
+    {
+      "configuration": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "TRANSMISSION_FLUID_REFERENCE",
+      "transmission": "CVT",
+      "drivetrain": "FF / front-wheel drive",
+      "capacity_l": 7.47,
+      "specification": "Toyota Genuine CVT Fluid FE",
+      "source": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Toyota owner manual page 388",
+      "status": "OEM_OWNER_MANUAL_REFERENCE"
+    },
+    {
+      "configuration": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "BRAKE_FLUID_SPEC_REFERENCE",
+      "specification": "Toyota Genuine Brake Fluid 2500H-A",
+      "source": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Toyota owner manual page 390",
+      "status": "OEM_OWNER_MANUAL_REFERENCE"
+    },
+    {
+      "configuration": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "TYRE_WHEEL_APPROVAL",
+      "source": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Toyota owner manual page 391; exact grade-to-wheel mapping is not shown in the summary table",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "options": [
+        {
+          "tyre": "195/65R15 91H",
+          "wheel": "15x6J",
+          "cold_pressure_kpa": 240
+        },
+        {
+          "tyre": "195/65R15 91S",
+          "wheel": "15x6J",
+          "cold_pressure_kpa": 240
+        },
+        {
+          "tyre": "205/55R16 91V",
+          "wheel": "16x6.5J",
+          "cold_pressure_kpa": 230
+        },
+        {
+          "tyre": "225/45R17 91W",
+          "wheel": "17x7J",
+          "cold_pressure_kpa": 230
+        }
+      ],
+      "limitation": "Use the exact door placard and vehicle grade to select the applicable option; manual table does not provide PCD or wheel offset."
     }
   ],
   "parts_cross_references": [
@@ -156,6 +250,11 @@
       "source_profile": "IMAGE-TITLE-TOYOTA_AURIS-062",
       "decision": "REJECT_AS_EXACT_VARIANT_IMAGE",
       "rationale": "2006 Toyota Auris image is first-generation; it does not represent second-generation E180 ZRE186H or ZWE186H."
+    },
+    {
+      "source_profile": "JP-TOYOTA_AURIS-REG005",
+      "decision": "VALID_JP_TURBO_CONFIGURATION_KEEP_SEPARATE",
+      "rationale": "MLIT 2016 snapshot reports DBA-NRE185H, 8NR, 1,196 cc and CVT; Toyota's official April 2015 release and official model specification resolve the engine as 8NR-FTS and confirm the 120T variant. It is a distinct turbo-petrol configuration, not a conflict with ZRE186H 2ZR-FAE petrol or ZWE186H 2ZR-FXE hybrid."
     }
   ],
   "unresolved": {
@@ -164,9 +263,10 @@
     "hybrid_transaxle_fluid_specification_or_capacity": "NOT_ESTABLISHED",
     "coolant_specification_or_capacity": "NOT_ESTABLISHED",
     "brake_fluid_specification_or_interval": "NOT_ESTABLISHED",
-    "battery_specification": "NOT_ESTABLISHED",
+    "battery_specification": "NOT_ESTABLISHED_IN_OWNER_MANUAL",
     "exact_transmission_unit_codes": "NOT_ESTABLISHED",
-    "exact_tyre_placard_applicability_for_each_grade": "NOT_ESTABLISHED"
+    "exact_tyre_placard_applicability_for_each_grade": "NOT_ESTABLISHED",
+    "service_intervals": "SEPARATE_TOYOTA_MAINTENANCE_NOTE_REQUIRED"
   },
   "source_register": {
     "toyota_auris_lineage": {
@@ -222,6 +322,24 @@
       "url": "https://partsfan.com/toyota/jp/65da0059cc2dd6a793f681ba9aa13710/",
       "locator": "Japan Auris model list; ZRE186H-BHFNP RS variant: MTM 6F; ZRE186H-BHXNP CVT; ZWE186H-BHXNB CVT; model period from 2012-08 and hybrid from 2016-04.",
       "authority": "EPC_MIRROR"
+    },
+    "toyota_auris_turbo_press_release": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/22797864.html",
+      "locator": "2015-04-06 Japan release; partially redesigned Auris; 120T grade with newly developed 1.2-litre direct-injection turbo engine 8NR-FTS.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_auris_turbo_120t_spec": {
+      "publisher": "Toyota Japan",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-AURIS/201604/10103376/",
+      "locator": "2016-04 Auris 120T RS Package; DBA-NRE185H; 8NR-FTS; 1,196 cc; intercooled turbo; premium petrol; 5-door hatchback.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_auris_turbo_manual_2015": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/auris/auris_201503.pdf",
+      "locator": "Pages 383–391; 8NR-FTS engine oil 3.7/4.0 L and ECO TURBO 0W-20; coolant 6.4 L engine + 2.1 L intercooler; CVT Fluid FE 7.47 L; brake fluid 2500H-A; tyre/wheel options.",
+      "authority": "OEM_PRIMARY"
     }
   },
   "provenance_policy": [
@@ -229,6 +347,7 @@
     "Swiss type-approval tyre/wheel data is regional and must not be generalised to Japan or Kenya without matching vehicle approval/placard.",
     "Supplier oil capacities and OE part-number cross-references remain review-only until Toyota manual/EPC supersession checks are completed.",
     "No source evidence is promoted to production fitment or manufacturer-approved service data.",
-    "The 6F designation is recorded as a supplier/EPC gear-shift code for the ZRE186H-BHFNP RS manual variant only; CVT and hybrid e-CVT unit codes remain unestablished."
+    "The 6F designation is recorded as a supplier/EPC gear-shift code for the ZRE186H-BHFNP RS manual variant only; CVT and hybrid e-CVT unit codes remain unestablished.",
+    "NRE185H / 8NR-FTS is a third distinct Japan-market E180 powertrain branch; it must not be collapsed into ZRE186H petrol or ZWE186H hybrid."
   ]
 }
