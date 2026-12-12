@@ -17,14 +17,14 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-EXPECTED = {
-    "wmi_exceptions": 83,
+WMI_FIELD = "manufacturer_wmi_routing"\n\nEXPECTED = {
+    "canonical_models": 825,\n    "wmi_exceptions": 83,
     "duplicate_identifier_groups": 78,
     "descriptive_transmission_assignments": 246,
 }
 ACCEPTED_VALID_WMI = {"ZFA", "ZLA"}
 FIELD_MAP = {
-    "wmi": "wmi",
+    "wmi": WMI_FIELD,
     "chassis_frame_codes": "chassis_frame_codes",
     "manufacturer_model_codes": "manufacturer_model_codes",
     "engine_codes": "engine_codes",
@@ -44,8 +44,8 @@ def main() -> int:
 
     catalog = load(args.catalog)
     checkpoint = load(args.checkpoint)
-    records = catalog.get("slices", [])
-    if len(records) != 825:
+    records = extract_records(catalog)
+    if len(records) != EXPECTED["canonical_models"]:
         raise SystemExit(f"FAIL: catalogue slice count {len(records)} != 825")
     by_id = {r["model_id"]: r for r in records}
     if len(by_id) != 825:
@@ -85,7 +85,7 @@ def main() -> int:
             errors.append(f"WMI: duplicate exception row {key}")
         wmi_keys.add(key)
         if value not in by_id[mid].get("identifier_fields", {}).get(WMI_FIELD, []):
-            errors.append(f"WMI: {mid} does not contain {value!r} at identifier_fields.wmi")
+            errors.append(f"WMI: {mid} does not contain {value!r} at identifier_fields.manufacturer_wmi_routing")
         exception_type = item.get("exception_type")
         if exception_type not in {"length", "manufacturer_assignment", "namespace", "market_scope", "other"}:
             errors.append(f"WMI: {mid}/{value} has invalid or missing exception_type")
