@@ -1,0 +1,3435 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "validated_against_head": "a18e9f62b5ab94dbd446ae7abc5b38cd24f32dc7",
+  "description": "Consolidated 12-model by 14-slice evidence matrix. Structural coverage is not technical completion. Each slice includes current status, claim counts, exact source IDs and unresolved issue notes.",
+  "summary": {
+    "models": 12,
+    "profiles": 39,
+    "slices_per_model": 14,
+    "model_slice_combinations": 168,
+    "claim_classification": {
+      "verified": 219,
+      "partial": 445,
+      "conflicting": 6
+    },
+    "unresolved_issue_notes": 310,
+    "slice_classification": {
+      "verified": 0,
+      "partial": 130,
+      "conflicting": 0,
+      "unresolved": 38
+    },
+    "source_id_references": 319,
+    "fitment_candidates": 40,
+    "fitment_approved": 0,
+    "image_candidates": 24,
+    "image_review": {
+      "metadataPages": 11,
+      "originalPixels": 1,
+      "cc0": 6,
+      "ccBySa": 15,
+      "quarantined": 8
+    }
+  },
+  "models": [
+    {
+      "model_id": "TOYOTA_COASTER",
+      "model": "Coaster",
+      "profile_keys": [
+        "TOYOTA_COASTER_GDB60_GDB70_GDB80_JP_2024_2025_1GDFTV"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 3,
+      "image_candidates": 2,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_coaster_om_2024"
+          ],
+          "unresolved": [
+            "This covers Japan 1GD diesel only; LPG BZB40 and other export-market engines remain separate."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "partsouq_coaster_fuel_filter",
+            "toyotaepc_coaster_fuel_filter"
+          ],
+          "unresolved": [
+            "23390-36760 is verified only for 1GD-FTV GDB70 2022-2023 in the retrieved Partsouq diagram; do not extend to GDB60/GDB80 or later production.",
+            "23390-51080 is N04C XZB70/XZB80 2018-2022 only; do not apply to GDB60/70/80 1GD-FTV.",
+            "23300-V4010 complete assembly is catalogued for GDB60/70/80 1GD-FTV 2022-01 to 2025-03; current replacement after 2025-03 requires VIN-specific EPC.",
+            "All candidates remain unapproved pending VIN-specific dealer EPC and physical connector/installation check."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "coaster",
+            "lineup2012",
+            "toyota75",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "coaster",
+            "lineup2012",
+            "toyota75"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_coaster_catalog_2024",
+            "toyota_coaster_om_2024"
+          ],
+          "unresolved": [
+            "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile.",
+            "No retrieved source maps all seating/grade/body equipment options or individual VIN serial/WMI ranges; transmission model code not established in the vehicle-code table.",
+            "Japan catalogue model-code grades are not a cross-market VIN decoding table; verify the vehicle's exact plate before applying trim-level fitment."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 11,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 11,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_coaster_om_2024",
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Do not generalize the 15,000 km/12 month oil+filter interval to all frame lengths, non-Japan markets or severe-duty schedules without matching maintenance note. Kenya dust/load/stop-start operation requires Toyota severe-condition schedule confirmation.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow the exact market-specific Maintenance Note and severe-use table."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_coaster_om_2024"
+          ],
+          "unresolved": [
+            "Transmission fluid capacity is reference fill quantity; Toyota instructs dealer replacement. Confirm vehicle's exact gearbox and service procedure before workshop use. Oil quantity is reference drain/refill; dipstick final level governs."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_coaster_om_2024"
+          ],
+          "unresolved": [
+            "Capacity varies by frame, heater and reheat equipment. Confirm vehicle equipment before refill; these are Japan manual values, not generic Coaster capacities."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 0,
+            "conflicting": 1
+          },
+          "source_ids": [
+            "battery-product-spec-crosswalk.json",
+            "gs_yuasa_coaster_battery_fitment"
+          ],
+          "unresolved": [
+            "Toyota Coaster 2024–2025 owner manual accessed; retrieved pages contain no battery case size, chemistry, Ah, CCA or polarity specification. Do not infer from battery voltage or alternator.",
+            "Confirm the physical installed battery label, R terminal orientation/layout, hold-down and paired-battery condition before replacement; the 2026 product specification does not override a different market-specific or modified vehicle installation."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "cars_japan_coaster_2024_wheel_geometry",
+            "toyota_coaster_om_2024"
+          ],
+          "unresolved": [
+            "Manual specifies that pressure must be confirmed on the vehicle placard; values are for the named short-frame bus group only. PCD, offset and centre bore not specified in retrieved manual. Do not apply to long/super-long frame, nursery bus or van.",
+            "The 2024–2025 manual's p.394 table provides 500/300 kPa for short-frame buses excluding nursery buses and 600/325 kPa for nursery, long-frame and super-long-frame buses. The van row has no separately stated pressure in the table; leave null and confirm the placard. PCD, offset and centre bore remain unverified.",
+            "2024 Cars Japan listing gives 215/70R17.5 for current GDB60/70/80; checkpoint-010 long-frame 225/70R17.5 candidate belongs to a different/earlier configuration or remains conflicting. Keep both scoped by exact model code and build date; confirm placard."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Preview inspection and license metadata are not full-resolution asset clearance. Preserve attribution/share-alike where required; verify full-resolution pixels and checksum before production use.",
+            "2026 Toyota Coaster GDB70L-ZETSYR, Taiwan market: licence, resolution and model identity metadata recorded; original file pixels/integrity not inspected. The selected 2026 image is LHD Taiwan-market and must not be used as a Kenya RHD-facing image."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_CROWN",
+      "model": "Crown",
+      "profile_keys": [
+        "TOYOTA_CROWN_GRS200_4GRFSE_JP_001",
+        "TOYOTA_CROWN_GRS202_3GRFSE_JP_001",
+        "TOYOTA_CROWN_GRS203_3GRFSE_JP_001",
+        "TOYOTA_CROWN_S200_JP_2010_GRS200_204"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 2,
+      "image_candidates": 1,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Do not generalize the three representative lineage grades to all Crown Athlete/Royal/Hybrid/Majesta codes. Hybrid GWS204, 2GR-FSE variants and later generations require separate primary evidence."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "japancars_crown_ignition"
+          ],
+          "unresolved": [
+            "No exact model-linked OE part candidate in reviewed batches."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "crown",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "crown"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 4,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "crown",
+            "toyota_crown_om_2012"
+          ],
+          "unresolved": [
+            "Older S200 lineage grades GRS200/202/203 and later AZSH20 hybrid/ARS210 turbo are separate generation/powertrain branches. Do not map MLIT 6AA-AZSH20 engine/motor row to generic Crown."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 11,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 10,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow the exact market-specific Maintenance Note and severe-use table.",
+            "2012-06 manual covers final S200 non-hybrid production; separate periodic maintenance schedule/maintenance notebook not included in owner's manual."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 6,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_crown_om_2010",
+            "toyota_crown_om_2012"
+          ],
+          "unresolved": [
+            "Reference fill quantities; Japan S200 non-hybrid scope only."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_crown_om_2010",
+            "toyota_crown_om_2012"
+          ],
+          "unresolved": [
+            "Reference capacities only; Japan S200 non-hybrid."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "gs_yuasa_crown_battery_fitment",
+            "toyota_crown_grs200"
+          ],
+          "unresolved": [
+            "Manual instructs checking electrolyte level/specific gravity but gives no battery size, chemistry, Ah, CCA or polarity.",
+            "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
+            "GS Yuasa HJ-55D23L-C now has an exact manufacturer product spec (48Ah at 5h; dimensions 232x173x202/225mm; CCA and 20h capacity not published). The S200 cold-climate 80D26L and GWS204 hybrid S65D26L remain distinct product/application variants."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "fitmentlab_crown_grs200_factory_wheels",
+            "toyota_crown_grs200",
+            "toyota_crown_om_2010",
+            "toyota_crown_om_2012"
+          ],
+          "unresolved": [
+            "Rim dimensions, PCD, offset and centre bore not stated; check placard.",
+            "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+            "No Toyota-hosted factory wheel FAQ for GRS200 Royal Saloon located; this geometry is a secondary catalog reference only. Confirm against factory tyre placard and wheel casting."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Conditional license review only; not production-cleared until required attribution and asset handling checks are applied.",
+            "Toyota Crown S200 Royal, Japan: licence, resolution and model identity metadata recorded; original file pixels/integrity not inspected. "
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_DYNA",
+      "model": "Dyna",
+      "profile_keys": [
+        "TOYOTA_DYNA_1TON_2KDFTV_JP_2004",
+        "TOYOTA_DYNA_2TON_DIESEL_HYBRID_JP_2011",
+        "TOYOTA_DYNA_1TON_JP_2024_2025_GDY_TRY",
+        "TOYOTA_DYNA_1TON_JP_2022_GDY_TRY"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 3,
+      "image_candidates": 2,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 6,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 5,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_dyna_catalog_2025",
+            "toyota_dyna_om_2024"
+          ],
+          "unresolved": [
+            "The current sources cover Japan 1.0-ton series; 2.0-ton series, Dutro/Hino badge and export configurations remain separate."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "astemo_dyna_ignition",
+            "partsouq_dyna_ignition",
+            "toyotaepc_dyna_ignition"
+          ],
+          "unresolved": [
+            "The 2022 manual provides oil filter wrench part references 09228-64010 (1GD-FTV) and 09228-06502 (1TR-FE), but these are tool part numbers, not replacement filter OE part numbers; no fitment claim created.",
+            "The 90919-02248/02260 discrepancy is resolved as a supersession relationship; 02260 is the replacement reference. Current 2021+ TRY230 fitment remains an unapproved PartSouq/NGK candidate pending dealer VIN-specific Toyota EPC."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "dyna",
+            "dyna2004",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "dyna",
+            "dyna2004"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 4,
+            "partial": 8,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "dyna",
+            "dyna2004",
+            "toyota_dyna_catalog_2025",
+            "toyota_dyna_om_2024"
+          ],
+          "unresolved": [
+            "The 2025 catalogue differentiates cab, deck, payload, drivetrain and type codes; do not use a single engine/transmission pairing for all Dyna. Exact per-frame gearbox mapping must be taken from the specific full model-type code, not only GDY/TRY base prefix.",
+            "The official June 2025 1.0–1.75t catalogue mapping is now recorded for the listed single-cab type codes. Do not extend these gearbox mappings to unlisted 2.0t Dyna/Dutro families or other markets."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 15,
+          "claim_classification": {
+            "verified": 5,
+            "partial": 10,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_dyna_om_2022",
+            "toyota_dyna_om_2024",
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Current 2024–2025 Japan 1.0t manual oil intervals now supersede the prior 2022-only research gap for the covered model family. The 2022 manual remains historical evidence only; no current interval is asserted for 2.0t or export-market Dyna.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow the exact market-specific Maintenance Note and severe-use table."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 10,
+          "claim_classification": {
+            "verified": 10,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_dyna_om_2022",
+            "toyota_dyna_om_2024"
+          ],
+          "unresolved": [
+            "Current 2024–2025 1.0t engine-oil and transmission-fluid data are now recorded. No transfer of these capacities/intervals to 2.0t or export-market Dyna is permitted. Coolant capacities/specification remain unverified in this checkpoint."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "mho_dyna_gdy281_2024_manual_extraction",
+            "toyota_dyna_om_2022",
+            "toyota_dyna_om_2024"
+          ],
+          "unresolved": [
+            "Capacities depend on cab and transmission and apply only to 2022 Japan 1.0-ton variants.",
+            "2024-2025 coolant mixture replacement interval is a secondary transcription of the Toyota manual and remains pending original page-image verification.",
+            "The 2024-2025 table is for the Japan 1.0-ton family only; do not transfer to the separate 2.0-ton series or export-market variants."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 10,
+          "claim_classification": {
+            "verified": 9,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "battery-product-spec-crosswalk.json",
+            "furukawa_dyna_battery_fitment",
+            "gs_yuasa_dyna_battery_fitment"
+          ],
+          "unresolved": [
+            "No exact battery case, chemistry, Ah, CCA or polarity found in retrieved 2024–2025 manual text.",
+            "No GS Yuasa application row found for current GDY231/GDY281 1GD-FTV or 2024 TRY230; do not transfer KDY231/older TRY230 battery types to new generation.",
+            "50D20L product Ah/dimensions/CCA not established from accessible Furukawa catalogue. Furukawa application table's spec A/B/C variants require actual vehicle option/build sheet; no single battery may be assigned to all TRY230.",
+            "Furukawa product series differs within the same JIS type: 85D26L Altica 55Ah/5h vs TTX-5L 60Ah/5h; 105D31L Altica 64Ah/5h vs TTX-7L 76Ah/5h. Exact series/CCA must be read from installed battery."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_dyna_catalog_2025",
+            "toyotaepc_dyna_wheel"
+          ],
+          "unresolved": [
+            "Tyre sizes above are stated for particular fuel-consumption calculation vehicle configurations and are not a universal fitment list. No pressure, wheel dimensions, PCD, offset or centre bore verified. The Swiss XZU419L Dyna 200 4.0 candidate remains a separate unrelated 2-ton class and quarantined.",
+            "Dyna 2021-2026 EPC wheel diagram supplies 13x4J and 15x5J type-specific disc wheel candidates; PCD, offset, centre bore and tyre inflation pressure remain unavailable from the diagram. Verify door-jamb tyre placard and wheel stamping.",
+            "2025 catalogue establishes front 175/75R15 only for the listed GDY281 single-cab 4WD diesel family; pressure, rear size by exact grade, wheel dimensions, PCD, offset and centre bore remain unresolved."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "GAP",
+          "classification": "unresolved",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "U10 Commons image is wrong generation; current GDY231 image is visual-reference only and has no reuse license. No commercially reusable exact-generation image found."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_FJ_CRUISER",
+      "model": "FJ Cruiser",
+      "profile_keys": [
+        "TOYOTA_FJ_CRUISER_GSJ15W_1GRFE_JP_001",
+        "TOYOTA_FJ_CRUISER_GSJ15W_JP_2010_2018_1GRFE"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 1,
+      "image_candidates": 1,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_fj_om_2010",
+            "toyota_fj_om_2014",
+            "toyota_fj_u_car"
+          ],
+          "unresolved": [
+            "US/export market manual and 6MT variants are outside this Japan GSJ15W profile."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyotaepc_fj_ignition"
+          ],
+          "unresolved": [
+            "No exact model-linked OE part candidate in reviewed batches."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "fj",
+            "fjlaunch",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "fj",
+            "fjlaunch",
+            "toyota_fj_om_2014"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 5,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "fj",
+            "fjlaunch",
+            "toyota_fj_om_2010",
+            "toyota_fj_om_2014",
+            "toyota_fj_om_2017",
+            "toyota_fj_u_car"
+          ],
+          "unresolved": [
+            "Only Japan GSJ15W; US/other export engine/transmission variants require separate profile."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 12,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_fj_om_2010",
+            "toyota_fj_om_2014",
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
+            "Owner manual refers to separate Maintenance Note for periodic service; engine oil interval and severe-duty schedule not in this manual.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 4,
+            "partial": 8,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_fj_om_2010",
+            "toyota_fj_om_2014",
+            "toyota_fj_om_2017"
+          ],
+          "unresolved": [
+            "Reference capacities only; transmission fluid replacement directed to Toyota dealer. Japan GSJ15W only."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_fj_om_2010",
+            "toyota_fj_om_2014",
+            "toyota_fj_om_2017"
+          ],
+          "unresolved": [
+            "Reference capacity only; Japan GSJ15W."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "battery-product-spec-crosswalk.json",
+            "gs_yuasa_fj_cruiser_battery_fitment",
+            "toyota_fj_gsj15w_fitment"
+          ],
+          "unresolved": [
+            "Owner manual has jump-start and battery-care instructions but no starter battery chemistry, case size, Ah, CCA or polarity.",
+            "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified.",
+            "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement.",
+            "GS Yuasa product record provides 20-hour capacity, SAE CCA and case dimensions; terminal polarity/installed configuration not established."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 5,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_fj_factory_wheels_2012",
+            "toyota_fj_gsj15w_fitment",
+            "toyota_fj_om_2010",
+            "toyota_fj_om_2014",
+            "toyota_fj_om_2017"
+          ],
+          "unresolved": [
+            "Manual directs confirmation on driver-side tyre placard. Rim dimensions, PCD, offset and centre bore not stated.",
+            "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment.",
+            "Toyota Japan factory wheel FAQ is grade-specific and 2012 revision; confirm 20-inch option and current placard. Tyre pressure comes from 2014 owner manual and is 220 kPa front/rear for the listed sizes."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Photographed in USA; left-hand-drive export image, not exact Japan RHD-market representation. Exterior model identity only."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_INNOVA",
+      "model": "Innova",
+      "profile_keys": [
+        "TOYOTA_INNOVA_IMV_INDIA_PETROL_2005",
+        "TOYOTA_INNOVA_IMV_INDIA_DIESEL_2005",
+        "TOYOTA_INNOVA_CRYSTA_INDIA_2024_GUN142_2GD"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 2,
+      "image_candidates": 2,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_bharat_innova_2024",
+            "toyota_innova_epc_2024",
+            "toyota_innova_model_decoder_2024",
+            "toyota_innova_om_2024"
+          ],
+          "unresolved": [
+            "Full type suffix has additional positions not decoded in retrieved page; India current Crysta is GUN142/2GD-FTV."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "partsouq_innova_glowplug",
+            "toyotaepc_innova_glowplug"
+          ],
+          "unresolved": [
+            "No exact model-linked OE part candidate in reviewed batches."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 5,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 5,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "imv",
+            "innova",
+            "toyota_india_warranty_maintenance",
+            "toyota_innova_om_2024",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated.",
+            "Do not transfer India free-service visit intervals to Kenyan used imports."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "imv",
+            "innova",
+            "toyota_innova_epc_2024",
+            "toyota_innova_om_2024"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "imv",
+            "innova",
+            "toyota_bharat_innova_2024",
+            "toyota_innova_epc_2024",
+            "toyota_innova_om_2024"
+          ],
+          "unresolved": [
+            "Do not transfer older GUN143 1GD-FTV 2.8L or TGN140/TGN141 petrol data to current 2024 GUN142 diesel."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 12,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_bharat_warranty",
+            "toyota_india_warranty_maintenance",
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+            "Toyota Bharat states these are free-labour visits only; lubricants, consumables and parts are chargeable. Do not infer oil/filter replacement at each milestone from this page.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Toyota India free-service visits are not the full periodic-maintenance schedule and are not transferable to used JDM imports in Kenya. Owner manual p.364 schedule was not extractable.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "GAP",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "2024 owner manual technical data table p.508 is referenced, but oil grade/capacity and transmission fluid table text could not be retrieved; no values inferred."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "GAP",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "2024 owner manual coolant capacity/specification table not extractable in this session."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 5,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "amaron_innova_crysta_application",
+            "battery-product-spec-crosswalk.json",
+            "exide_mldin66",
+            "innova_crysta_battery_supplier"
+          ],
+          "unresolved": [
+            "Toyota manual technical data page 508 battery table was not retrievable; no OEM battery type, chemistry, CCA or exact dimensions confirmed. Confirm actual vehicle battery label and terminal layout; do not treat DIN65/DIN66 retailer options as Toyota-approved fitment.",
+            "Amaron application is explicitly for 2016 Innova Crysta Diesel; 2024 model-year/grade/destination fitment not independently confirmed. Verify the actual battery label and tray before selecting."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "innova_crysta_2015_wheel_fitment",
+            "innova_crysta_2023_wheel_fitment",
+            "toyota_bharat_innova_2024"
+          ],
+          "unresolved": [
+            "Tyre pressures, wheel width, PCD, offset and centre bore not stated in retrieved spec sheet; owner manual pressure table remains unextracted.",
+            "Innova Crysta wheel geometry is from secondary fitment databases, not Toyota factory FAQ. 2015-2021 and 2023-2026 17-inch offsets differ (+42 vs +35); retain generation split and verify exact destination/grade/placard."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 1
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Preview inspection and license metadata are not full-resolution asset clearance. Verify original file pixels/checksum and apply required attribution/share-alike before production use.",
+            "Crysta image has verified CC BY-SA 4.0 metadata and preview match; full-resolution checksum and attribution implementation remain outstanding."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_MARK_X",
+      "model": "Mark X",
+      "profile_keys": [
+        "TOYOTA_MARK_X_GRX120_4GRFSE_JP_001",
+        "TOYOTA_MARK_X_GRX120_3GRFSE_JP_001",
+        "TOYOTA_MARK_X_GRX130_4GRFSE_JP_001",
+        "TOYOTA_MARK_X_GRX130_2GRFSE_JP_001",
+        "TOYOTA_MARK_X_X130_JP_2012_GRX130_GRX133_GRX135"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 1,
+      "image_candidates": 1,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_markx_om_2012",
+            "toyota_markx_u_car"
+          ],
+          "unresolved": [
+            "Earlier X120 GRX120/GRX125 generation and later year-specific trim changes are separate profiles."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "partsouq_markx_ignition"
+          ],
+          "unresolved": [
+            "No exact model-linked OE part candidate in reviewed batches."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "markx1",
+            "markx2",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "markx1",
+            "markx2"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 5,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "markx1",
+            "markx2",
+            "toyota_markx_om_2014"
+          ],
+          "unresolved": [
+            "GRX120 first generation and GRX130 second generation must remain separate. Exact grade/drive/tyre option must be VIN-verified."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 11,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 11,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_markx_om_2012",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+            "Engine oil schedule is in separate Maintenance Note; manual does not give oil change interval.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table.",
+            "2014-09 Mark X manual covers GRX130/133/135 through 2016-10. The later 2016-11–2019-12 manual PDF was not accessible through the source reader; do not assume all values unchanged for that later build."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 5,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_markx_om_2012",
+            "toyota_markx_om_2014"
+          ],
+          "unresolved": [
+            "Reference refill quantities; ATF replacement directed to Toyota dealer. Japan X130 only."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_markx_om_2012",
+            "toyota_markx_om_2014"
+          ],
+          "unresolved": [
+            "Reference capacity only; Japan X130."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 6,
+          "claim_classification": {
+            "verified": 5,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "gs_yuasa_mark_x_battery_fitment",
+            "gs_yuasa_vehicle_fitment",
+            "toyota_markx_grx130"
+          ],
+          "unresolved": [
+            "Owner manual has jump-start/battery maintenance instructions but no starter battery case size, chemistry, Ah, CCA or polarity.",
+            "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
+            "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 5,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_markx_factory_wheels_2012",
+            "toyota_markx_factory_wheels_2016",
+            "toyota_markx_grx130",
+            "toyota_markx_om_2012",
+            "toyota_markx_om_2014"
+          ],
+          "unresolved": [
+            "Wheel width, PCD, offset and centre bore not confirmed in this manual. Verify placard and actual grade.",
+            "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+            "Mark X factory wheel packages vary by grade/engine: do not transfer 350S/350RDS 18/19-inch wheel data to 250G/250S 16-inch variants. Use placard for pressure."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Preview inspection and license metadata are not full-resolution asset clearance. Verify original file pixels/checksum and apply required attribution/share-alike before production use."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_PREMIO",
+      "model": "Premio",
+      "profile_keys": [
+        "TOYOTA_PREMIO_NZT260_1NZFE_JP_2007",
+        "TOYOTA_PREMIO_ZRT260_2ZRFE_JP_2007",
+        "TOYOTA_PREMIO_T260_JP_2016_NZT260_ZRT260_ZRT261_ZRT265"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 8,
+      "image_candidates": 3,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_premio_om_2016"
+          ],
+          "unresolved": [
+            "The 2016 manual revision covers the T260 family; confirm actual build month and grade."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 8,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 7,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ngk_premio_coil",
+            "toyota_premio_epc",
+            "toyotaepc_premio_ignition"
+          ],
+          "unresolved": [
+            "Toyota EPC and NGK application dates differ for 2007–2010 NZT260. 90919-02260 is EPC replacement from 10/2010; confirm Toyota VIN-specific applicability for pre-10/2010 cars before supply. No fitment approved.",
+            "The 1NZ-FE coil date discrepancy is resolved as an OE supersession/supplier-interchange relationship: 90919-02248 original through 2010-10; 90919-02260 replacement from 2010-10; NGK U5166 supplier application spans 2007-2014. No fitment approved until VIN/build date checked."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "premio",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ngk_premio_coil",
+            "premio",
+            "toyota_premio_epc"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 5,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "premio",
+            "toyota_premio_om_2016"
+          ],
+          "unresolved": [
+            "2016 manual applies to Japan T260; model-year and grade check required."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 11,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_premio_om_2016",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+            "Periodic maintenance schedule is in separate Maintenance Note; engine oil interval not published in this manual.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_premio_om_2016"
+          ],
+          "unresolved": [
+            "Reference refill values; Toyota instructs CVT fluid replacement at dealer. Japan T260 only."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_premio_om_2016"
+          ],
+          "unresolved": [
+            "Reference capacity only; Japan T260."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 15,
+          "claim_classification": {
+            "verified": 14,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "gs_yuasa_premio_battery_fitment",
+            "gs_yuasa_vehicle_fitment",
+            "toyota_premio_nzt260"
+          ],
+          "unresolved": [
+            "Owner manual battery-care section does not provide starter battery chemistry, case size, Ah, CCA or polarity.",
+            "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
+            "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_premio_factory_wheels_2012",
+            "toyota_premio_factory_wheels_2016",
+            "toyota_premio_nzt260",
+            "toyota_premio_om_2016"
+          ],
+          "unresolved": [
+            "Manual does not specify PCD, offset or centre bore; confirm exact grade placard and hub before wheel interchange.",
+            "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+            "Premio tyre/wheel fitment is grade/drive dependent; 2.0G 16-inch and 1.5F/1.8X 15-inch packages are distinct. Use actual placard for cold pressure."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "commons_premio_nzt260_2016"
+          ],
+          "unresolved": [
+            "Preview inspection and license metadata are not full-resolution asset clearance. Verify original file pixels/checksum and apply required attribution/share-alike before production use.",
+            "Toyota Premio 1.5F EX Package (DBA-NZT260-AEXEK) front: Commons metadata and resolution confirmed, but original image pixels not yet opened; verify visual condition, generation/grade and original-file integrity before use."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_RACTIS",
+      "model": "Ractis",
+      "profile_keys": [
+        "TOYOTA_RACTIS_XP120_JP_2010_2011_NCP120_NSP120_NCP125",
+        "TOYOTA_RACTIS_XP120_JP_2014_2016_NSP120_NSP122_NCP120_NCP125"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 2,
+      "image_candidates": 4,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_ractis_om_2010",
+            "toyota_ractis_om_2014"
+          ],
+          "unresolved": [
+            "Wheelchair body variants NSP122/NCP122 excluded."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyotaepc_ractis_ignition"
+          ],
+          "unresolved": [
+            "No exact model-linked OE part candidate in reviewed batches.",
+            "No Toyota EPC ignition-coil part number yet verified for 2014 NSP120/NSP122 1NR-FKE or 1NR-FE Ractis; do not extrapolate from NCP120 1NZ-FE or Vitz."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_ractis_om_2010",
+            "toyota_ractis_om_2014"
+          ],
+          "unresolved": [
+            "Do not alias NSP120 and NCP120; separate engine and frame namespaces."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ractis",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ractis",
+            "toyota_ractis_om_2010",
+            "toyota_ractis_om_2014"
+          ],
+          "unresolved": [
+            "Verify model type suffix and build month from chassis plate/EPC for individual vehicles."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ractis",
+            "toyota_ractis_om_2010",
+            "toyota_ractis_om_2014"
+          ],
+          "unresolved": [
+            "2010-2011 Japan only; later XP120 facelift and export variants excluded."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 11,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_ractis_om_2014",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "2014-2016 manual directs scheduled maintenance to separate Maintenance Note; no engine-oil replacement interval is established by this owner manual.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_ractis_om_2010",
+            "toyota_ractis_om_2014"
+          ],
+          "unresolved": [
+            "Reference refill values; CVT fluid replacement is dealer service. Japan 2010-2011 only."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_ractis_om_2010",
+            "toyota_ractis_om_2014"
+          ],
+          "unresolved": [
+            "Reference capacity only; Japan XP120 2010-2011."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 14,
+          "claim_classification": {
+            "verified": 13,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "battery-product-spec-crosswalk.json",
+            "gs_yuasa_ractis_battery_fitment",
+            "toyota_ractis_ncp120"
+          ],
+          "unresolved": [
+            "Manual gives jump-start guidance but no starter battery chemistry, case size, Ah, CCA or polarity.",
+            "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
+            "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue.",
+            "Q55/S-85 product data provide 5-hour capacity and case dimensions but no CCA or terminal polarity; confirm installed label, terminal layout and tray before selection."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 5,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_ractis_factory_wheels_2010",
+            "toyota_ractis_factory_wheels_2014",
+            "toyota_ractis_ncp120",
+            "toyota_ractis_om_2010",
+            "toyota_ractis_om_2014"
+          ],
+          "unresolved": [
+            "Rim width, PCD, offset and centre bore not in manual; verify exact grade placard.",
+            "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+            "Factory wheel geometry applies to Japan XP120; 175/60R16 vs 185/60R16 is grade-specific. Do not apply to XP100 first generation."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 1
+          },
+          "source_ids": [
+            "commons_ractis_nsp120_2015"
+          ],
+          "unresolved": [
+            "Preview inspection and license metadata are not full-resolution asset clearance. Preserve attribution/share-alike where required; verify full-resolution pixels and checksum before production use.",
+            "Toyota Ractis 1.3G 2WD (NSP120) front: Commons metadata and resolution confirmed, but original image pixels not yet opened; verify visual condition, generation/grade and original-file integrity before use."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_RAIZE",
+      "model": "Raize",
+      "profile_keys": [
+        "TOYOTA_RAIZE_A200A_1KRVET_JP_FWD_001",
+        "TOYOTA_RAIZE_A210A_1KRVET_JP_AWD_001",
+        "TOYOTA_RAIZE_JP_2024_A201A_A202A_A210A"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 2,
+      "image_candidates": 1,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_raize_catalog_2025",
+            "toyota_raize_om_2024"
+          ],
+          "unresolved": [
+            "2019-2021 A200A/A210A 1KR-VET remains separate from 2021-2025 A201A/A202A/A210A powertrain revision."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ngk_raize_coil",
+            "toyota_raize_epc",
+            "toyotaepc_raize_ignition"
+          ],
+          "unresolved": [
+            "Cross-reference supported by EPC-derived catalogue and NGK manufacturer application list; exact vehicle grade/production/VIN and current supersession status must be checked before sale. No fitment approved."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "raize",
+            "raize4wd",
+            "raizeSpecs",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ngk_raize_coil",
+            "raize",
+            "raize4wd",
+            "raizeSpecs",
+            "toyota_raize_epc"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 6,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "raize",
+            "raize4wd",
+            "raizeSpecs",
+            "toyota_raize_om_2021",
+            "toyota_raize_om_2024"
+          ],
+          "unresolved": [
+            "The 2024 manual identifies the base model codes but full grade suffixes from 2025 catalogue; confirm exact production month/grade."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 11,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_raize_om_2024",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+            "Engine oil replacement interval is in separate Maintenance Note; not extracted from owner's manual.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 10,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 8,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_raize_om_2021",
+            "toyota_raize_om_2024"
+          ],
+          "unresolved": [
+            "Reference fill quantities; CVT and hybrid transmission fluid replacement directed to Toyota dealer. Japan 2024 manual scope."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_raize_om_2021",
+            "toyota_raize_om_2024"
+          ],
+          "unresolved": [
+            "Reference capacities only; hybrid has separate engine and power-control-unit cooling circuits."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 9,
+          "claim_classification": {
+            "verified": 8,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "battery-product-spec-crosswalk.json",
+            "gs_yuasa_raize_battery_fitment",
+            "gs_yuasa_raize_fitment",
+            "toyota_raize_a210a_fitment",
+            "toyota_raize_om_2024"
+          ],
+          "unresolved": [
+            "Manufacturer product data provide dimensions/capacity/CCA for product variants, but M42/N55 codes are available from multiple product lines with different ratings. Confirm installed brand/part number, grade, EPB and charging strategy. Battery polarity and exact installed product remain unverified.",
+            "GS Yuasa application lists M-42 for A200A/A210A 1KR-VET ISS. Electric parking-brake variant/other A201A WA-VE is outside this assigned 1KR-VET profile and must not be conflated. CCA not published."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 5,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_raize_2020_owner_manual",
+            "toyota_raize_a210a_fitment",
+            "toyota_raize_factory_tyre_wheel_faq",
+            "toyota_raize_om_2021",
+            "toyota_raize_om_2024"
+          ],
+          "unresolved": [
+            "PCD, offset and centre bore not stated; confirm grade and placard.",
+            "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment.",
+            "These are Japan-market first-generation A200A/A210A factory packages only. Later 2021-11+ A210A and A201A variants require their own manual/FAQ; verify actual placard and wheel marking before fitment."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Preview inspection and license metadata are not full-resolution asset clearance. Preserve attribution/share-alike where required; verify full-resolution pixels and checksum before production use."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_SUCCEED",
+      "model": "Succeed",
+      "profile_keys": [
+        "TOYOTA_SUCCEED_NCP51V_1NZFE_JP_2002_PROVISIONAL",
+        "TOYOTA_SUCCEED_NCP160V_JP_2014_2018"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 6,
+      "image_candidates": 3,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_succeed_catalog_2015",
+            "toyota_succeed_om_2016"
+          ],
+          "unresolved": [
+            "Earlier NCP51V/NCP55V Succeed and Succeed Wagon NCP58G/NCP59G are separate generations/body variants."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 6,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 6,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyotaepc_succeed_ignition"
+          ],
+          "unresolved": [
+            "No exact model-linked OE part candidate in reviewed batches."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "engine1nz",
+            "succeed",
+            "succeedAlias",
+            "toyota_kenya_service_check_2021"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "engine1nz",
+            "succeed",
+            "succeedAlias"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 6,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 5,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "engine1nz",
+            "succeed",
+            "toyota_succeed_om_2016",
+            "toyota_succeed_om_2018"
+          ],
+          "unresolved": [
+            "2016 Japan Succeed van only; earlier wagon/van generations separate."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 11,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_succeed_om_2016",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+            "Engine oil replacement schedule is in separate Maintenance Note; not stated in owner's manual.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 8,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 6,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_succeed_om_2016",
+            "toyota_succeed_om_2018"
+          ],
+          "unresolved": [
+            "Reference capacities; CVT fluid replacement must be handled by Toyota dealer."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_succeed_om_2016",
+            "toyota_succeed_om_2018"
+          ],
+          "unresolved": [
+            "Reference capacity only; Japan NCP160V/NCP165V."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 10,
+          "claim_classification": {
+            "verified": 9,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "gs_yuasa_succeed_battery_fitment",
+            "gs_yuasa_vehicle_fitment",
+            "toyota_succeed_ncp160v_fitment"
+          ],
+          "unresolved": [
+            "GS Yuasa application data is Japan-market and grade-specific. Confirm installed code, polarity and actual battery label; product specifications in battery-product-spec-crosswalk.json are manufacturer-specific examples, not universal CCA/capacity values."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 5,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_succeed_factory_wheels_2010",
+            "toyota_succeed_factory_wheels_2014",
+            "toyota_succeed_ncp160v_fitment",
+            "toyota_succeed_om_2016",
+            "toyota_succeed_om_2018"
+          ],
+          "unresolved": [
+            "Manual does not list PCD, offset or centre bore; confirm exact wheel/hub and vehicle placard.",
+            "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment.",
+            "Succeed 2014+ van tyre data is load-range LT and grade-specific; no inflation pressure in factory wheel FAQ. Use vehicle door placard and axle-load rating."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Metadata/license reviewed; full-resolution pixel inspection remains outstanding before production use.",
+            "NCP160V second-generation image is a visual reference only; no commercial-use license identified. Existing CC0 image is first-generation only.",
+            "Toyota Succeed NCP160 TX 2014 Japan: licence, resolution and model identity metadata recorded; original file pixels/integrity not inspected. "
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_VITZ_YARIS",
+      "model": "Vitz / Yaris",
+      "profile_keys": [
+        "TOYOTA_VITZ_2SZFE_JP_2002_PROVISIONAL",
+        "TOYOTA_VITZ_3GEN_JP_2010_PROVISIONAL",
+        "TOYOTA_VITZ_XP130_JP_2010_2014_KSP130_NSP130_NSP135_NCP131",
+        "TOYOTA_VITZ_XP130_JP_2017_2019_NHP130_HYBRID",
+        "TOYOTA_VITZ_XP130_JP_2017_2019_KSP130_NSP130_NSP135_NCP131"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 6,
+      "image_candidates": 1,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_vitz_hybrid_spec_2017",
+            "toyota_vitz_hybrid_ucar_2017",
+            "toyota_vitz_om_2012"
+          ],
+          "unresolved": [
+            "2017 hybrid powertrain is separate from 2010-2014 petrol variants."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 6,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 6,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ngk_vitz_coil",
+            "toyota_vitz_epc",
+            "toyotaepc_vitz_ignition"
+          ],
+          "unresolved": [
+            "Cross-reference supported by EPC-derived catalogue and NGK manufacturer application list; exact vehicle grade/production/VIN and current supersession status must be checked before sale. No fitment approved."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note.",
+            "2017 manual explicitly covers KSP130/NSP130/NSP135/NCP131 petrol variants; NHP130 hybrid remains under separate hybrid specifications and battery evidence."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "vitz",
+            "vitz2"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "ngk_vitz_coil",
+            "toyota_vitz_epc",
+            "vitz",
+            "vitz2"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_vitz_hybrid_spec_2017",
+            "toyota_vitz_om_2012",
+            "toyota_vitz_om_2017",
+            "vitz",
+            "vitz2"
+          ],
+          "unresolved": [
+            "2017-2019 Japan hybrid scope only."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 13,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 12,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist",
+            "toyota_vitz_om_2012",
+            "toyota_vitz_om_2017"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+            "Engine oil replacement schedule is in separate Maintenance Note; not published in this manual.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table.",
+            "2017 manual's periodic maintenance schedule is separate; no engine-oil replacement interval extracted."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 10,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 8,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_vitz_om_2012",
+            "toyota_vitz_om_2017"
+          ],
+          "unresolved": [
+            "Reference quantities only; CVT fluid replacement directed to Toyota dealer. Japan XP130 petrol only."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_vitz_om_2012",
+            "toyota_vitz_om_2017"
+          ],
+          "unresolved": [
+            "Reference capacity only; Japan XP130 petrol."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 16,
+          "claim_classification": {
+            "verified": 13,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "gs_yuasa_vehicle_fitment",
+            "gs_yuasa_vitz_yaris_battery_fitment",
+            "toyota_vitz_hybrid_spec_2017",
+            "toyota_vitz_nhp130_fitment",
+            "toyota_vitz_nsp130_fitment"
+          ],
+          "unresolved": [
+            "JIS/EN type codes identify application families but not a universal CCA/capacity across brands. Confirm actual battery label, polarity, dimensions and start-stop configuration. Hybrid NHP130 traction NiMH pack is distinct from the LN0 12V auxiliary battery."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 7,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_vitz_factory_wheels_2012",
+            "toyota_vitz_factory_wheels_2014",
+            "toyota_vitz_factory_wheels_2017",
+            "toyota_vitz_nhp130_fitment",
+            "toyota_vitz_nsp130_fitment",
+            "toyota_vitz_om_2012",
+            "toyota_vitz_om_2017"
+          ],
+          "unresolved": [
+            "PCD, offset and centre bore not in manual; check vehicle grade and placard.",
+            "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment.",
+            "Factory wheel data are Japan-market grade/engine specific; use actual door placard for inflation pressure. 2017 Vitz Hybrid and GR Sport grades have separate packages."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Preview inspection and license metadata are not full-resolution asset clearance. Verify original file pixels/checksum and apply required attribution/share-alike before production use."
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "TOYOTA_WISH",
+      "model": "Wish",
+      "profile_keys": [
+        "TOYOTA_WISH_ZNE10G_1ZZFE_JP_2003_PROVISIONAL",
+        "TOYOTA_WISH_ANE10G_1AZFSE_JP_2003",
+        "TOYOTA_WISH_2GEN_JP_2009",
+        "TOYOTA_WISH_ZGE20_JP_2010_2011",
+        "TOYOTA_WISH_ZGE20_JP_2012_MANUAL"
+      ],
+      "slice_count": 14,
+      "parts_candidates": 4,
+      "image_candidates": 3,
+      "slices": [
+        {
+          "slice": "vin_identity",
+          "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+          ]
+        },
+        {
+          "slice": "model_variant_identity",
+          "status": "PARTIAL_OEM_VERIFIED",
+          "classification": "partial",
+          "claim_count": 2,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_wish_om_2010",
+            "toyota_wish_om_2012"
+          ],
+          "unresolved": [
+            "First-generation Wish AE10 is a separate earlier profile; later ZGE revision and export variants need separate sources."
+          ]
+        },
+        {
+          "slice": "oem_parts_context",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyotaepc_wish_ignition"
+          ],
+          "unresolved": [
+            "No exact model-linked OE part candidate in reviewed batches."
+          ]
+        },
+        {
+          "slice": "vin_history_context",
+          "status": "MODEL_LEVEL_ONLY",
+          "classification": "unresolved",
+          "claim_count": 0,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 0,
+            "conflicting": 0
+          },
+          "source_ids": [],
+          "unresolved": [
+            "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+          ]
+        },
+        {
+          "slice": "aliases_cross_reference",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 1,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_wish_om_2012"
+          ],
+          "unresolved": [
+            "Market-name and badge relationships must be generation/date/market scoped; see model-specific note.",
+            "2015 owner-manual data applies only to the second-generation Wish 2015-05–2017-11 configurations listed; retain separate ZNE/ANE and earlier ZGE manual evidence."
+          ]
+        },
+        {
+          "slice": "regional_relevance",
+          "status": "PARTIAL",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "wish",
+            "wish2"
+          ],
+          "unresolved": [
+            "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+            "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+            "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+          ]
+        },
+        {
+          "slice": "provenance_confidence",
+          "status": "RECORDED",
+          "classification": "partial",
+          "claim_count": 4,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 3,
+            "conflicting": 1
+          },
+          "source_ids": [
+            "toyota_wish_om_2012",
+            "wish",
+            "wish2"
+          ],
+          "unresolved": [
+            "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+          ]
+        },
+        {
+          "slice": "specs_configuration",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 8,
+          "claim_classification": {
+            "verified": 4,
+            "partial": 4,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_wish_om_2010",
+            "toyota_wish_om_2012",
+            "wish",
+            "wish2"
+          ],
+          "unresolved": [
+            "Japan April 2010 owner manual scope; later revisions and export market profiles separate.",
+            "ZGE21G is present in the earlier 2010 manual profile but omitted from the 2012 manual model-code table; do not assume later specifications apply to that frame code without another source."
+          ]
+        },
+        {
+          "slice": "maintenance_regional",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 14,
+          "claim_classification": {
+            "verified": 1,
+            "partial": 13,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_kenya_service_check_2021",
+            "toyota_kenya_service_package",
+            "toyota_kenya_toyotacare",
+            "toyota_kenya_vehicle_checklist",
+            "toyota_rwanda_faq",
+            "toyota_rwanda_service_brochure",
+            "toyota_rwanda_vehicle_checklist",
+            "toyota_tanzania_faq",
+            "toyota_tanzania_value_plus",
+            "toyota_uganda_vehicle_checklist",
+            "toyota_wish_om_2010",
+            "toyota_wish_om_2012",
+            "toyota_wish_om_2015"
+          ],
+          "unresolved": [
+            "Supplier oil refill references only; no OEM service interval validated.",
+            "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+            "Owner manual directs periodic schedule to separate Maintenance Note; no engine oil replacement interval in this manual.",
+            "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+            "2012 owner manual refers scheduled maintenance to separate Maintenance Note; no model-specific engine-oil replacement interval is published in this manual.",
+            "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table.",
+            "2015 manual's periodic maintenance schedule remains in separate Maintenance Note; no engine-oil interval extracted."
+          ]
+        },
+        {
+          "slice": "fluids_engine_trans",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 10,
+          "claim_classification": {
+            "verified": 4,
+            "partial": 6,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_wish_om_2010",
+            "toyota_wish_om_2012",
+            "toyota_wish_om_2015"
+          ],
+          "unresolved": [
+            "Reference refill quantities; CVT replacement directed to Toyota dealer. Japan ZGE20 family only."
+          ]
+        },
+        {
+          "slice": "fluids_coolant",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 2,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_wish_om_2010",
+            "toyota_wish_om_2012",
+            "toyota_wish_om_2015"
+          ],
+          "unresolved": [
+            "Reference capacity only; Japan ZGE20 family."
+          ]
+        },
+        {
+          "slice": "battery_spec",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 12,
+          "claim_classification": {
+            "verified": 11,
+            "partial": 1,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "furukawa_wish_battery_fitment",
+            "gs_yuasa_wish_battery_fitment",
+            "toyota_wish_zge20w_fitment"
+          ],
+          "unresolved": [
+            "Manual battery care section covers electrolyte/specific gravity but no starter battery case, chemistry, Ah, CCA or polarity.",
+            "Battery type code only; chemistry, dimensions, Ah, CCA and polarity unverified.",
+            "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement."
+          ]
+        },
+        {
+          "slice": "tyres_wheels",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 5,
+          "claim_classification": {
+            "verified": 3,
+            "partial": 2,
+            "conflicting": 0
+          },
+          "source_ids": [
+            "toyota_wish_factory_wheels_2012",
+            "toyota_wish_om_2010",
+            "toyota_wish_om_2012",
+            "toyota_wish_om_2015",
+            "toyota_wish_zge20w_fitment"
+          ],
+          "unresolved": [
+            "Rim dimensions, PCD, offset and centre bore not in manual; confirm door placard for exact grade.",
+            "Wheel geometry is secondary Fitment Lab reference data and is explicitly unverified; other ZGE20/ZGE25 grades require separate checks.",
+            "Factory fitment FAQ is grade-specific; pressure remains governed by owner manual and vehicle placard."
+          ]
+        },
+        {
+          "slice": "imagery_rights_cleared",
+          "status": "EVIDENCE_PENDING_REVIEW",
+          "classification": "partial",
+          "claim_count": 3,
+          "claim_classification": {
+            "verified": 0,
+            "partial": 1,
+            "conflicting": 2
+          },
+          "source_ids": [],
+          "unresolved": [
+            "Preview inspection and license metadata are not full-resolution asset clearance. Preserve attribution/share-alike where required; verify full-resolution pixels and checksum before production use.",
+            "New AE20 ZGE22W image has CC0 metadata and correct generation; full-resolution checksum remains outstanding.",
+            "Toyota Wish 2.0Z ZGE22W, Japan: licence, resolution and model identity metadata recorded; original file pixels/integrity not inspected. "
+          ]
+        }
+      ]
+    }
+  ]
+}
