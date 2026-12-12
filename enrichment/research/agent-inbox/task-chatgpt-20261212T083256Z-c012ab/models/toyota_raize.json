@@ -121,12 +121,47 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.609",
+          "market": "Japan",
+          "codes": [
+            [
+              "A201A",
+              "WA-VE",
+              "FF"
+            ],
+            [
+              "A202A",
+              "WA-VEX",
+              "FF"
+            ],
+            [
+              "A210A",
+              "1KR-VET",
+              "4WD"
+            ]
+          ]
+        },
+        {
+          "source_id": "toyota_raize_catalog_2025",
+          "locator": "p.42",
+          "grade_codes": [
+            "5BA-A201A-GBSF",
+            "5BA-A201A-GBXF",
+            "5BA-A201A-GBLF",
+            "5AA-A202A-GBSH",
+            "5AA-A202A-GBXH",
+            "3BA-A210A-GBSV",
+            "3BA-A210A-GBXV",
+            "3BA-A210A-GBLV"
+          ]
+        }
+      ],
       "unresolved": [
-        [
-          "Toyota 2023 irregularity notice identifies a discontinued Raize specification from 2019-11 to 2021-10; the affected exact grade/specification needs separate adjudication and must not be treated as a vehicle-wide defect."
-        ]
+        "2019-2021 A200A/A210A 1KR-VET remains separate from 2021-2025 A201A/A202A/A210A powertrain revision."
       ]
     },
     "oem_parts_context": {
@@ -285,10 +320,33 @@
           "engine": "1KR-VET",
           "period": "2021-11 to 2022-11",
           "scope": "CAP-OIL 2024 p.19; supplier oil application only."
+        },
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.609",
+          "codes": [
+            "A201A",
+            "A202A",
+            "A210A"
+          ],
+          "engines": [
+            "WA-VE",
+            "WA-VEX",
+            "1KR-VET"
+          ],
+          "drivetrain": [
+            "FF",
+            "4WD"
+          ],
+          "transmission": [
+            "CVT",
+            "Hybrid transmission",
+            "D-CVT"
+          ]
         }
       ],
       "unresolved": [
-        "NGK U5496 OE reference unresolved. Toyota 2023 notice identifies discontinued specification period 2019-11 to 2021-10; scope-specific adjudication required."
+        "The 2024 manual identifies the base model codes but full grade suffixes from 2025 catalogue; confirm exact production month/grade."
       ]
     },
     "maintenance_regional": {
@@ -329,28 +387,83 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_RAIZE",
-          "ref": "CAP-OIL-TOYOTA_RAIZE-028",
-          "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
-          "locator": "p.19 / A210A / 1KR-VET / 2021-11 to 2022-11",
-          "oil_only_l": 2.9,
-          "oil_filter_l": 3.1,
-          "viscosity_tokens": [
-            "0W-20"
-          ],
-          "market": "Japan supplier catalogue",
-          "status": "PENDING_OEM_VERIFICATION"
+          "source_id": "toyota_raize_om_2024",
+          "locator": "pp.602-604",
+          "engine": "WA-VE / WA-VEX",
+          "oil": "Toyota Genuine Motor Oil SP 0W-16 API SP/RC ILSAC GF-6B",
+          "capacity_l": {
+            "drain": 3.2,
+            "filter": 3.4
+          }
+        },
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.604",
+          "engine": "1KR-VET",
+          "oil": "Toyota Genuine Motor Oil SP 0W-20 API SP/RC ILSAC GF-6A",
+          "capacity_l": {
+            "drain": 2.9,
+            "filter": 3.1
+          }
+        },
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.606",
+          "transmission": "Automatic CVT / D-CVT",
+          "fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": 6
+        },
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.606",
+          "transmission": "Hybrid transmission",
+          "fluid": "Toyota Genuine Auto Fluid WS",
+          "capacity_l": 3.78
+        },
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.607",
+          "transfer": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.3,
+          "applicability": "A210A 4WD"
+        },
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.607",
+          "rear_differential": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.36,
+          "applicability": "A210A 4WD"
         }
       ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Reference fill quantities; CVT and hybrid transmission fluid replacement directed to Toyota dealer. Japan 2024 manual scope."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.605",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "WA-VE": 4.2,
+            "1KR-VET": 4.7,
+            "WA-VEX_engine": 4.1,
+            "WA-VEX_power_control_unit": 2.1
+          }
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Reference capacities only; hybrid has separate engine and power-control-unit cooling circuits."
       ]
     },
     "battery_spec": {
