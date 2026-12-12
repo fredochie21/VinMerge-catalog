@@ -169,5 +169,77 @@
       "Exact chassis/model-type codes, market-specific engine/transmission, seating/body derivatives, production intervals and all technical slices are not established by retrieved Toyota primary material. Keep the three JDM configuration references as unverified leads; image reference is identity-only."
     ]
   ],
-  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_COASTER-REG008",
+        "batch": "008",
+        "market": "JP",
+        "type_approval": "2KG-GDB60",
+        "engine": "1GD (as reported)",
+        "displacement_cc": 2754,
+        "power_kw": 110,
+        "transmission": "6AT",
+        "scope": "MLIT 2026 heavy-bus table row 9; type approval is not chassis-prefix proof."
+      },
+      {
+        "ref": "VIC-TOYOTA_COASTER-025",
+        "batch": "025",
+        "market": "JP catalogue",
+        "frame": "BZB40",
+        "type_code": "NBG-BZB40",
+        "engine": "1BZ-FPE",
+        "displacement_cc": 4100,
+        "fuel": "LP",
+        "drivetrain": "2WD",
+        "period": "2007-08 to 2017-01",
+        "scope": "VIC 2019 p.25; supplier application only."
+      }
+    ],
+    "parts": [],
+    "maintenance": [],
+    "tyres": [
+      {
+        "ref": "TYRE-TOYOTA_COASTER-052",
+        "batch": "052",
+        "market": "Zambia",
+        "scope": "June 2024 30-seat Coaster bus; tyre size 215/70 R17.5-Y H; no approval/pressure/substitution."
+      }
+    ],
+    "imagery": [
+      {
+        "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+        "batch": "015",
+        "scope": "Wikidata/Commons label association only; no generation or visual verification."
+      }
+    ],
+    "quarantine": [
+      "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile."
+    ]
+  },
+  "engine_oil_reference_candidates": [],
+  "tyre_wheel_reference_candidates": [
+    {
+      "model": "TOYOTA_COASTER",
+      "ref": "TYRE-TOYOTA_COASTER-052",
+      "source": "https://www.toyotazambia.co.zm/wp-content/uploads/2024/07/June-2024-Coaster-Spec.pdf",
+      "locator": "June 2024 Coaster bus 30 seats",
+      "market": "Zambia",
+      "size": "215/70 R17.5-Y H",
+      "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+    }
+  ],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_COASTER",
+      "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+      "url": "https://commons.wikimedia.org/wiki/File:080003_ToyotacoasterNA220,NT407A.jpg",
+      "creator": "Him9",
+      "license": "CC BY 4.0",
+      "resolution": "4065x2710",
+      "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
 }

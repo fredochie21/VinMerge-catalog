@@ -259,5 +259,78 @@
       "Do not generalize the three representative lineage grades to all Crown Athlete/Royal/Hybrid/Majesta codes. Hybrid GWS204, 2GR-FSE variants and later generations require separate primary evidence."
     ]
   ],
-  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_CROWN-REG005",
+        "batch": "005",
+        "market": "JP",
+        "type_approval": "6AA-AZSH20",
+        "engine": "A25A (ICE) + 1KM (motor) as reported",
+        "displacement_l": 2.487,
+        "transmission": "CVT (E)",
+        "scope": "MLIT 2022 gas table sheet Toyota row 136; classification 0057–0060,0063–0065,0070–0072."
+      },
+      {
+        "ref": "VIC-TOYOTA_CROWN-025",
+        "batch": "025",
+        "market": "JP catalogue",
+        "frame": "ARS210",
+        "type_code": "DBA-ARS210",
+        "engine": "8AR-FTS",
+        "displacement_cc": 2000,
+        "drivetrain": "2WD",
+        "period": "2015-10 to 2018-06",
+        "scope": "VIC 2019 p.42."
+      },
+      {
+        "ref": "JOYFULL-TOYOTA_CROWN-049",
+        "batch": "049",
+        "market": "JP supplier",
+        "frame": "AZSH20",
+        "engine": "A25A-FXS",
+        "period": "2018-06 to 2022-07",
+        "scope": "Joyfull Mag Power V1/V2 Crown Hybrid heading; oil application only."
+      }
+    ],
+    "parts": [],
+    "maintenance": [],
+    "tyres": [],
+    "imagery": [
+      {
+        "ref": "IMAGE-IDENTITY-TOYOTA_CROWN-015",
+        "batch": "015",
+        "scope": "Wikidata/Commons exact label only; visual/generation validation not done."
+      }
+    ],
+    "quarantine": [
+      "Older S200 lineage grades GRS200/202/203 and later AZSH20 hybrid/ARS210 turbo are separate generation/powertrain branches. Do not map MLIT 6AA-AZSH20 engine/motor row to generic Crown."
+    ]
+  },
+  "engine_oil_reference_candidates": [
+    {
+      "model": "TOYOTA_CROWN",
+      "ref": "JOYFULL-TOYOTA_CROWN-049",
+      "source": "https://www.joy-full.co.jp/assets/download/magnet-power-oil-filter-vol1ver2.pdf",
+      "locator": "CROWN HYBRID / AZSH20 / A25A-FXS / H30.6–R4.7",
+      "oil_only_l": 4.6,
+      "oil_filter_l": 5,
+      "market": "Japan supplier catalogue",
+      "status": "PENDING_OEM_VERIFICATION"
+    }
+  ],
+  "tyre_wheel_reference_candidates": [],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_CROWN",
+      "ref": "IMAGE-IDENTITY-TOYOTA_CROWN-015",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Sedan_Z_Hybrid.jpg",
+      "creator": "TTTNIS",
+      "license": "CC0",
+      "resolution": "5489x2603",
+      "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
 }
