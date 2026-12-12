@@ -25,7 +25,8 @@
     "9a4686647baaa9f893736dd69080fae9beed09c0",
     "959d01785317901b50bd0f458a3878a17198f99a",
     "de95d77d784d095bc99b31fe00d128dd9877e3f3",
-    "1f2ae4d2cfb4367f716055433926e8b643c3571c"
+    "1f2ae4d2cfb4367f716055433926e8b643c3571c",
+    "d355188c2bf7539a06a315989c91cbbf97c68183"
   ],
   "model_ids": [
     "TOYOTA_COASTER",
@@ -120,7 +121,7 @@
     },
     "orchestration_ci": "NOT_TRIGGERED — workflow push filters only kiro/multi-agent-orchestration-v1 and kiro/**; pull_request target main. Dedicated branch does not match, and PR prohibited; no shared CI config changed.",
     "evidence_package_schema": "NOT_FOUND — no dedicated schema for task-scoped per-model evidence packages.",
-    "task_scoped_json_integrity": "PASS — Toyota Dyna and Coaster packages parse; each retains all 14 assigned slice keys; every source_id resolves in its source_registry; production_eligible=false and fitment_approved=false remain unchanged.",
+    "task_scoped_json_integrity": "PASS — Toyota Dyna, Coaster and Crown packages parse; each retains all 14 assigned slice keys; all source_ids resolve in source_registry; production_eligible=false and fitment_approved=false remain unchanged. Crown battery product refs resolve to the 24-entry task-scoped crosswalk.",
     "dyna_2024_2025_manual_reconciliation": "PASS — official Toyota Japan owner manual and June 2025 catalogue transcribed into the Dyna package and checkpoint 009; exact 16 full type/gearbox pairs, engine oil grades/capacities, service intervals and ATF/MTF references recorded with market scope.",
     "coaster_long_frame_tyre_reconciliation": "PASS — official Toyota Japan owner manual p.394 records tyre/wheel size, short/nursery/long/super-long bus cold pressures, 515 Nm wheel-nut torque and 5,000 km rotation; van pressure left null.",
     "crown_s200_battery_reconciliation": "PASS — GS Yuasa official vehicle-application rows reconciled to exact HJ-55D23L-C product data; separate 80D26L cold-climate and S65D26L hybrid applications preserved. CCA/20h capacity not inferred."
@@ -158,7 +159,7 @@
   "merged": false,
   "latest_evidence_head_before_validation_commit": "08cc41520c854035db9769a549e6e160fd498350",
   "validation_report_path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/validation-report.json",
-  "latest_evidence_head_before_manifest_commit": "1f2ae4d2cfb4367f716055433926e8b643c3571c",
+  "latest_evidence_head_before_manifest_commit": "d355188c2bf7539a06a315989c91cbbf97c68183",
   "scope_controls": {
     "shared_ledgers_modified": false,
     "other_agent_assignments_modified": false,
