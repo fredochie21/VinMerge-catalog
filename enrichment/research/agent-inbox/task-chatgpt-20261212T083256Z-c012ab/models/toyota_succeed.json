@@ -218,10 +218,25 @@
           "engine": "1NZ-FXE",
           "period": "2018-12 to 2020-05",
           "scope": "CAP-OIL 2024 p.14; hybrid application only."
+        },
+        {
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.298",
+          "market": "Japan",
+          "codes": [
+            "NCP160V",
+            "NCP165V"
+          ],
+          "engine": "1NZ-FE",
+          "drive": [
+            "FF",
+            "4WD"
+          ],
+          "transmission": "Super CVT-i"
         }
       ],
       "unresolved": [
-        "Probox and Succeed launched as distinct commercial vans in 2002; later badge/name equivalence is context-dependent. NCP51V petrol and NHP160V hybrid are distinct."
+        "2016 Japan Succeed van only; earlier wagon/van generations separate."
       ]
     },
     "maintenance_regional": {
@@ -262,28 +277,62 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_SUCCEED",
-          "ref": "CAP-OIL-TOYOTA_SUCCEED-028",
-          "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
-          "locator": "p.14 / NHP160V / 1NZ-FXE / 2018-12 to 2020-05",
-          "oil_only_l": 3.4,
-          "oil_filter_l": 3.7,
-          "viscosity_tokens": [
-            "0W-16"
-          ],
-          "market": "Japan supplier catalogue",
-          "status": "PENDING_OEM_VERIFICATION"
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.293",
+          "oil": "Toyota Castle Motor Oil SN 0W-20, SN 5W-20, SN 5W-30, SN 10W-30",
+          "capacity_l": {
+            "drain": 3.4,
+            "filter": 3.7
+          }
+        },
+        {
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.295",
+          "cvt_fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": {
+            "FF": 7.47,
+            "four_wd": 7.88
+          }
+        },
+        {
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.295",
+          "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.45,
+          "applicability": "4WD"
+        },
+        {
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.295",
+          "rear_differential_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 1.7,
+          "applicability": "4WD"
         }
       ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Reference capacities; CVT fluid replacement must be handled by Toyota dealer."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.295",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": 5
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Reference capacity only; Japan NCP160V/NCP165V."
       ]
     },
     "battery_spec": {
