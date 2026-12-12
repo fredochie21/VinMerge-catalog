@@ -41,7 +41,7 @@ class TransmissionRegexRegressionTests(unittest.TestCase):
 
 class AuditCheckpointSchemaRegressionTests(unittest.TestCase):
     def test_wmi_validator_uses_accepted_master_field_name(self):
-        self.assertEqual(checkpoint.WMI_FIELD, "manufacturer_wmi_routing")
+        self.assertEqual(checkpoint.WMI_FIELD, "manufacturer_wmi_routing")\n        self.assertEqual(checkpoint.FIELD_MAP["wmi"], "manufacturer_wmi_routing")\n        records = checkpoint.extract_records({"master_vehicle_inventory": {"toyota": [{"model_id": "TOYOTA_TEST"}]}})\n        self.assertEqual(records, [{"model_id": "TOYOTA_TEST"}])
         source = (ROOT / "scripts" / "generate_identifier_audit_register.py").read_text(encoding="utf-8")
         self.assertIn('fields.get("manufacturer_wmi_routing", [])', source)
 
