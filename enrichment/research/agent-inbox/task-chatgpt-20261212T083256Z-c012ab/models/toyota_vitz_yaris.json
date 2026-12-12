@@ -107,12 +107,38 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.375",
+          "market": "Japan",
+          "codes": [
+            [
+              "KSP130",
+              "1KR-FE",
+              "FF"
+            ],
+            [
+              "NSP130",
+              "1NR-FE",
+              "FF"
+            ],
+            [
+              "NSP135",
+              "1NR-FE",
+              "4WD"
+            ],
+            [
+              "NCP131",
+              "1NZ-FE",
+              "FF"
+            ]
+          ]
+        }
+      ],
       "unresolved": [
-        [
-          "Vitz and Yaris are market-name relationships, not a blanket equivalence for every Yaris sedan/hatch/export generation. Full engine/model-code/grade matrices, including 1KR-FE, 1NR-FE and 1NZ-FE variants, remain unverified in this checkpoint."
-        ]
+        "Hybrid NHP130 2017-2020 is a separate powertrain profile and is not covered by this 2012 manual."
       ]
     },
     "oem_parts_context": {
@@ -250,10 +276,29 @@
           "engine": "M15A-FKS",
           "period_from": "2020-02",
           "scope": "Yaris heading, MXPA10, M15A-FKS, Reiwa 2.2 onward; oil application only."
+        },
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.375",
+          "codes": [
+            "KSP130",
+            "NSP130",
+            "NSP135",
+            "NCP131"
+          ],
+          "engines": [
+            "1KR-FE",
+            "1NR-FE",
+            "1NZ-FE"
+          ],
+          "drive": [
+            "FF",
+            "4WD"
+          ]
         }
       ],
       "unresolved": [
-        "Japanese Vitz hybrid NHP130 and later Yaris MXPA10 M15A-FKS are not one configuration. Vitz/Yaris is a market naming relationship, not universal chassis interchange."
+        "May 2012 Japan manual scope; 2017+ NHP130 hybrid not covered."
       ]
     },
     "maintenance_regional": {
@@ -291,25 +336,85 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_VITZ_YARIS",
-          "ref": "JOYFULL-TOYOTA_VITZ_YARIS-049",
-          "source": "https://www.joy-full.co.jp/assets/download/magnet-power-oil-filter-vol1ver2.pdf",
-          "locator": "YARIS / MXPA10 / M15A-FKS / R2.2 onward",
-          "oil_only_l": 3.2,
-          "oil_filter_l": 3.4,
-          "market": "Japan supplier catalogue",
-          "status": "PENDING_OEM_VERIFICATION"
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.367",
+          "oil": "Toyota Genuine Motor Oil SN 0W-20 (1KR-FE), SN 5W-20 (1NR-FE), SN 5W-30 (1NZ-FE)",
+          "capacity_l": {
+            "1KR-FE": {
+              "drain": 2.9,
+              "filter": 3.1
+            },
+            "1NR-FE": {
+              "drain": 3.2,
+              "filter": 3.4
+            },
+            "1NZ-FE": {
+              "drain": 3.4,
+              "filter": 3.7
+            }
+          }
+        },
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.369",
+          "cvt_fluid": "Toyota Genuine CVT Fluid TC",
+          "capacity_l": {
+            "1KR-FE_FF": 6.3,
+            "1NR-FE_FF": 6.5,
+            "1NR-FE_4WD": 7.98,
+            "1NZ-FE_FF": 8.09
+          }
+        },
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.369",
+          "manual_transmission_fluid": "Toyota Genuine MG Gear Oil Special II API GL-3 SAE 75W-90",
+          "capacity_l": 1.9
+        },
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.370",
+          "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.45,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.370",
+          "rear_differential_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.5,
+          "applicability": "4WD only"
         }
       ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Reference quantities only; CVT fluid replacement directed to Toyota dealer. Japan XP130 petrol only."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_vitz_om_2012",
+          "locator": "p.368",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "1KR-FE": 4.8,
+            "1NR-FE": 4.7,
+            "1NZ-FE_AT": 5,
+            "1NZ-FE_MT": 4.8
+          }
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Reference capacity only; Japan XP130 petrol."
       ]
     },
     "battery_spec": {
