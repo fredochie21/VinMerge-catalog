@@ -265,7 +265,8 @@ jobs:
           assert rush_package["jdm_evidence_references"]["fitment_record_count"] == 2
           assert rush_package["production_eligible"] is False
           source_ids.update(rush_source_ids)
-          c_hr_package = json.loads((root / 'enrichment/research/verified-model-packages/toyota-c-hr-ax10-jp-regional-variants-2026-12-12.json').read_text())
+          c_hr_package = json.loads((root / 'enrichment/research/verified-model-packages/toyota-c-hr-ax10-jp-regional-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-prius-xw30-xw60-regional-intelligence-2026-12-12.json').read_text())
           c_hr_source_ids = set(c_hr_package['source_register'])
           assert c_hr_package['canonical_model_id'] == 'TOYOTA_C_HR'
           assert c_hr_package['production_eligible'] is False
@@ -285,6 +286,27 @@ jobs:
           assert c_hr_package['identifier_exception_review']['master_rewrite_authorized'] is False
           assert c_hr_package['identifier_exception_review']['original_value_is_universal'] is False
           source_ids.update(c_hr_source_ids)
+          prius_package = json.loads((root / 'enrichment/research/verified-model-packages/toyota-prius-xw30-xw60-regional-intelligence-2026-12-12.json').read_text())
+          prius_source_ids = set(prius_package['source_register'])
+          assert prius_package['canonical_model_id'] == 'TOYOTA_PRIUS'
+          assert prius_package['production_eligible'] is False
+          assert prius_package['fitment_approved'] is False
+          assert prius_package['original_825_model_master_modified'] is False
+          assert len(prius_package['configuration_profiles']) == 9
+          assert len(prius_package['model_code_variants']) == 9
+          assert prius_package['summary']['unique_full_model_type_codes'] == 8
+          assert set(prius_package['summary']['transmission_codes']) == {'P410','P610','PA10','PB10','Q810','PB12'}
+          assert len(prius_package['maintenance_specifications']) == 20
+          assert len(prius_package['parts_cross_references']) == 12
+          assert len(prius_package['fitment_adjudications']) == 2
+          assert all(x['fitment_approved'] is False for x in prius_package['fitment_adjudications'])
+          assert prius_package['jdm_evidence_references']['reviewed_counts'] == {'configuration_profiles':4,'fitment_records':2,'maintenance_records':2,'image_candidates':1}
+          assert prius_package['photographic_assets'][0]['license'] == 'CC0 1.0'
+          assert prius_package['photographic_assets'][0]['commercial_use'] is True
+          assert len(prius_package['identifier_exception_review']['wmi_partial_prefix_cases']) == 2
+          assert all(x['resolution_status'] == 'PARTIAL_PREFIX_CLASSIFIED_NOT_RESOLVED' for x in prius_package['identifier_exception_review']['wmi_partial_prefix_cases'])
+          source_ids.update(prius_source_ids)
+          print('Prius XW30/XW50/XW60: 9 profiles, 8 exact full type codes, 6 transaxle codes, 20 maintenance records, 12 OE parts, 2 JDM fitments, CC0 photo; WMI prefixes classified incomplete, all release gates preserved')
           print('C-HR AX10: 8 profiles, 53 exact model types, 7 transmission codes, 18 maintenance records, 8 OE parts, 2 JDM fitments and rights-reviewed image; research-only gates preserved')
           audit_register = json.loads((root / "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json").read_text())
           assert audit_register["resolution_summary"]["wmi_exception_rows"] == 83
@@ -420,7 +442,7 @@ jobs:
               prior = json.loads(prior_path.read_text(encoding='utf-8'))
               generated = json.loads(generated_path.read_text(encoding='utf-8'))
               sections = ('wmi_exceptions', 'duplicate_identifier_groups', 'namespace_misclassifications', 'descriptive_transmission_assignments')
-              annotations = ('resolution_status', 'resolution_evidence', 'resolved_value', 'trailing_character_observation', 'resolution_note', 'provenance_status', 'source_ref', 'source_refs', 'expected_field_path', 'resolved_namespace', 'generation_label', 'recommended_profile_attribute', 'target_field_approval', 'namespace_resolution_status', 'series_alias_source_status', 'production_eligible', 'duplicate_resolution_type', 'canonical_models_same_vehicle', 'duplicate_identity_confirmed', 'same_nameplate_alias', 'same_exact_vehicle_configuration', 'canonical_alias_target', 'canonicalization_status', 'identifier_value_provenance_status', 'recommended_action', 'model_nameplate_relationship', 'master_value_retained', 'master_rewrite_authorized', 'original_value_is_universal', 'variant_scoped_transmission_codes', 'variant_mappings')
+              annotations = ('resolution_status', 'resolution_evidence', 'resolved_value', 'trailing_character_observation', 'resolution_note', 'provenance_status', 'source_ref', 'source_refs', 'expected_field_path', 'resolved_namespace', 'generation_label', 'recommended_profile_attribute', 'target_field_approval', 'namespace_resolution_status', 'series_alias_source_status', 'production_eligible', 'duplicate_resolution_type', 'canonical_models_same_vehicle', 'duplicate_identity_confirmed', 'same_nameplate_alias', 'same_exact_vehicle_configuration', 'canonical_alias_target', 'canonicalization_status', 'identifier_value_provenance_status', 'recommended_action', 'model_nameplate_relationship', 'master_value_retained', 'master_rewrite_authorized', 'original_value_is_universal', 'variant_scoped_transmission_codes', 'variant_mappings', 'full_wmi_required')
               def row_key(row):
                   return tuple(row.get(k) for k in ('canonical_model_id', 'value', 'field_path', 'current_field_path', 'group_id', 'identifier'))
               for section in sections:
