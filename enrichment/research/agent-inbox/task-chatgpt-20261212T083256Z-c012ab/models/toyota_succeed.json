@@ -445,6 +445,60 @@
             "BATTERY-46B24R-TW-YUASA"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBE-NCP160V",
+          "engine": "1NZ-FE",
+          "start": "2016-08",
+          "environment": "ISS",
+          "standard": "Q-55",
+          "cold": "Q-55",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBE-NCP165V",
+          "engine": "1NZ-FE",
+          "drive": "4WD",
+          "start": "2016-08",
+          "environment": "ISS",
+          "standard": "Q-55",
+          "cold": "Q-55",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBE-NCP160V/NCP165V",
+          "engine": "1NZ-FE",
+          "start": "2014-09",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBE-NSP160V",
+          "engine": "1NR-FE",
+          "start": "2014-09",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "6AE-NHP160V",
+          "engine": "1NZ-FXE",
+          "start": "2018-12",
+          "environment": "Hybrid",
+          "standard": "LN0",
+          "cold": "LN0",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
         }
       ],
       "unresolved": [
@@ -527,7 +581,8 @@
     "toyota_succeed_catalog_2015",
     "toyota_succeed_ncp160v_fitment",
     "gs_yuasa_succeed_battery_fitment",
-    "toyota_kenya_service_check_2021"
+    "toyota_kenya_service_check_2021",
+    "gs_yuasa_vehicle_fitment"
   ],
   "source_registry": {
     "succeed": {
@@ -579,6 +634,11 @@
       "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
       "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
       "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "gs_yuasa_vehicle_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A",
+      "title": "GS Yuasa Japan official vehicle battery application database",
+      "scope": "Japan-market Toyota model-code/engine/year/grade-specific standard and cold-climate battery application. Applicability is limited to rows reproduced in the attached research checkpoint."
     }
   },
   "unresolved_exceptions": [

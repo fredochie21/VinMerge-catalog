@@ -770,6 +770,89 @@
             "BATTERY-55D23L-GS-Y5"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_wish_battery_fitment",
+          "market": "Japan",
+          "model_code": "DBA-ZGE20G",
+          "engine": "2ZR-FAE",
+          "start": "2009-09 to 2010-04",
+          "equipment": "no smart-entry/start system",
+          "standard": "34B19L",
+          "cold": "55D23L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION_VARIANT"
+        },
+        {
+          "source_id": "furukawa_wish_battery_fitment",
+          "market": "Japan",
+          "model_code": "DBA-ZGE20G",
+          "engine": "2ZR-FAE",
+          "start": "2009-10 to 2010-04",
+          "equipment": "smart-entry/start system",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION_VARIANT"
+        },
+        {
+          "source_id": "furukawa_wish_battery_fitment",
+          "market": "Japan",
+          "model_codes": [
+            "DBA-ZGE20G",
+            "DBA-ZGE20W",
+            "DBA-ZGE25G",
+            "DBA-ZGE25W"
+          ],
+          "engine": "2ZR-FAE",
+          "start": "2010-04 to 2015-05",
+          "standard_candidates": [
+            "55D23L-C",
+            "Q-55"
+          ],
+          "cold_candidates": [
+            "55D23L-C",
+            "Q-55"
+          ],
+          "status": "BATTERY_MANUFACTURER_APPLICATION_VARIANT_SPLIT",
+          "note": "Multiple standard battery entries are present for the same model codes and date band; resolve against vehicle equipment/production and installed label."
+        },
+        {
+          "source_id": "furukawa_wish_battery_fitment",
+          "market": "Japan",
+          "model_codes": [
+            "DBA-ZGE21G",
+            "DBA-ZGE22W"
+          ],
+          "engine": "3ZR-FAE",
+          "start": "2009-04 to 2010-04",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_wish_battery_fitment",
+          "market": "Japan",
+          "model_codes": [
+            "DBA-ZGE21G",
+            "DBA-ZGE22W"
+          ],
+          "engine": "3ZR-FAE",
+          "start": "2010-04 to 2015-05",
+          "standard": "55D23L-C",
+          "cold": "55D23L-C",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_wish_battery_fitment",
+          "market": "Japan",
+          "model_codes": [
+            "DBA-ZGE21G",
+            "DBA-ZGE22W"
+          ],
+          "engine": "3ZR-FAE",
+          "start": "2015-05 to 2017-10",
+          "standard": "Q-55",
+          "cold": "Q-55",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
         }
       ],
       "unresolved": [
@@ -926,7 +1009,8 @@
     "toyota_wish_zge20w_fitment",
     "gs_yuasa_wish_battery_fitment",
     "toyota_kenya_service_check_2021",
-    "toyota_wish_om_2012"
+    "toyota_wish_om_2012",
+    "furukawa_wish_battery_fitment"
   ],
   "source_registry": {
     "wish": {
@@ -979,6 +1063,11 @@
         "p.350 SLLC and CVT fluid reference capacities",
         "pp.351-352 tyre sizes, wheel widths and cold pressures"
       ]
+    },
+    "furukawa_wish_battery_fitment": {
+      "url": "https://battery-search.oshiete-battery.com/search_list.php?maker=%E3%83%88%E3%83%A8%E3%82%BF",
+      "title": "Furukawa Battery official vehicle battery application database",
+      "scope": "Japan Wish E20 model-code/engine/production/equipment rows; standard and cold-climate battery types."
     }
   },
   "unresolved_exceptions": [

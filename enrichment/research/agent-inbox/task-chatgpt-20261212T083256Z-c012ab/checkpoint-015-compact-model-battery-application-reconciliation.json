@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_COMPACT_MODEL_BATTERY_APPLICATION_RECONCILIATION_015_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "0bc8d1889456da0ec8d2fdf7ce81e32d7645967d",
+  "models_updated": [
+    "TOYOTA_PREMIO",
+    "TOYOTA_MARK_X",
+    "TOYOTA_VITZ_YARIS",
+    "TOYOTA_SUCCEED",
+    "TOYOTA_WISH",
+    "TOYOTA_RACTIS"
+  ],
+  "sources": {
+    "gs_yuasa": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A",
+      "title": "GS Yuasa Japan official vehicle battery application database",
+      "scope": "Japan-market Toyota model-code/engine/year/grade-specific standard and cold-climate battery application. Applicability is limited to rows reproduced in the attached research checkpoint."
+    },
+    "furukawa_wish": {
+      "url": "https://battery-search.oshiete-battery.com/search_list.php?maker=%E3%83%88%E3%83%A8%E3%82%BF",
+      "title": "Furukawa Battery official vehicle battery application database",
+      "scope": "Japan Wish E20 model-code/engine/production/equipment rows; standard and cold-climate battery types."
+    }
+  },
+  "findings": {
+    "TOYOTA_PREMIO": "GS Yuasa application table resolves NZT260 1NZ-FE to Q-55 ISS from 2014-09; ZRT260 2ZR-FAE 2WD to 46B24L/55D23L cold from 2012-12; ZRT265 2ZR-FAE 4WD to 55D23L from 2012-12, with 2014-09 change to 46B24L.",
+    "TOYOTA_MARK_X": "GS Yuasa application table resolves GRX130 4GR-FSE 250G standard to 46B24L/65D23L cold; F-package/equipment variants include 55D23L standard; do not infer GRX133/GRX135.",
+    "TOYOTA_VITZ_YARIS": "GS Yuasa table resolves KSP130, NSP130/135, NCP131 and NHP130 battery rows; Q55/S85/LN0/46B24L are year/equipment/hybrid specific.",
+    "TOYOTA_SUCCEED": "GS Yuasa table resolves NCP160V/NCP165V/NSP160V and NHP160V; 2014-2024 standard vs ISS/hybrid batteries differ.",
+    "TOYOTA_WISH": "Furukawa table exposes 34B19L/46B24L early fitments, 55D23L-C and Q55 later; model code/grade/equipment rows conflict for some same year bands and remain multi-candidate.",
+    "TOYOTA_RACTIS": "GS Yuasa table expands battery applicability across NSP120/NSP122 and NCP120/NCP122/NCP125; Q55/S85/46B24L depend on engine, year, wheelchair/ISS equipment."
+  },
+  "unresolved": [
+    "Wish 2ZR-FAE 2010-04 to 2015-05 has multiple manufacturer battery entries (55D23L-C and Q55) for the same broad code/date band; no single selection until vehicle equipment/label is known.",
+    "Mark X GRX133/GRX135 and some later grades not independently resolved in retrieved GS Yuasa result.",
+    "CCA, chemistry and physical size must use exact manufacturer product reference where available; battery application type code alone is not a full battery specification.",
+    "Battery applications are Japan-market only; do not apply to Kenya-imported units without checking original build specification and installed battery."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  }
+}
