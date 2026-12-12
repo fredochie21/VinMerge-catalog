@@ -256,5 +256,77 @@
       "First-generation 1.8L engine/chassis mapping and second-generation exact 2ZR-FAE/3ZR-FAE grade mapping need source-level EPC/owner manual confirmation. Do not merge Wish with Ipsum/Avensis Verso or other MPVs."
     ]
   ],
-  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "CAP-TOYOTA_WISH-051",
+        "batch": "051",
+        "market": "JP supplier",
+        "frame": "ZNE10/14G",
+        "engine": "1ZZ-FE",
+        "period": "2005-09 to 2009-04",
+        "scope": "CAP-OIL 2024 p.10; supplier oil application."
+      },
+      {
+        "ref": "JP-TOYOTA_WISH-REG005",
+        "batch": "005",
+        "market": "JP",
+        "type_approval": "DBA-ZGE20G",
+        "engine": "2ZR (as reported)",
+        "displacement_l": 1.797,
+        "transmission": "CVT",
+        "scope": "MLIT 2016 gas table Toyota row 122."
+      },
+      {
+        "ref": "VIC-TOYOTA_WISH-025",
+        "batch": "025",
+        "market": "JP catalogue",
+        "frame": "ZGE20G",
+        "type_code": "DBA-ZGE20G",
+        "engine": "2ZR-FAE",
+        "displacement_cc": 1800,
+        "drivetrain": "2WD",
+        "period": "2016-09 to 2017-10",
+        "scope": "VIC 2019 p.154."
+      }
+    ],
+    "parts": [],
+    "maintenance": [],
+    "tyres": [],
+    "imagery": [
+      {
+        "ref": "IMAGE-TITLE-TOYOTA_WISH-062",
+        "batch": "062",
+        "scope": "Commons title-only; creator Mytho88, CC BY-SA 3.0 metadata; generation/pixels not reviewed."
+      }
+    ],
+    "quarantine": [
+      "ZNE10/14G first-generation 1ZZ-FE and ZGE20G second-generation 2ZR-FAE are separate. 2.0L first-gen 1AZ-FSE source must be treated as its own grade family."
+    ]
+  },
+  "engine_oil_reference_candidates": [
+    {
+      "model": "TOYOTA_WISH",
+      "ref": "CAP-TOYOTA_WISH-051",
+      "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "p.10 / ZNE10/14G / 1ZZ-FE / 2005-09 to 2009-04",
+      "oil_only_l": 4,
+      "oil_filter_l": 4.2,
+      "market": "Japan supplier catalogue",
+      "status": "PENDING_OEM_VERIFICATION"
+    }
+  ],
+  "tyre_wheel_reference_candidates": [],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_WISH",
+      "ref": "IMAGE-TITLE-TOYOTA_WISH-062",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Wish_01.jpg",
+      "creator": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
 }

@@ -220,5 +220,78 @@
       "Vitz and Yaris are market-name relationships, not a blanket equivalence for every Yaris sedan/hatch/export generation. Full engine/model-code/grade matrices, including 1KR-FE, 1NR-FE and 1NZ-FE variants, remain unverified in this checkpoint."
     ]
   ],
-  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_VITZ_YARIS-001",
+        "batch": "002",
+        "market": "JP",
+        "frame": "NHP130",
+        "engine": "1NZ-FXE",
+        "fuel": "petrol hybrid",
+        "drivetrain": "FWD",
+        "scope": "Toyota 2017-01 hybrid launch + NGK application; Vitz hybrid only."
+      },
+      {
+        "ref": "JOYFULL-TOYOTA_VITZ_YARIS-049",
+        "batch": "049",
+        "market": "JP supplier",
+        "frame": "MXPA10",
+        "engine": "M15A-FKS",
+        "period_from": "2020-02",
+        "scope": "Yaris heading, MXPA10, M15A-FKS, Reiwa 2.2 onward; oil application only."
+      }
+    ],
+    "parts": [
+      {
+        "source_batch": "002",
+        "category": "Ignition coil",
+        "frame": "NHP130",
+        "engine": "1NZ-FXE",
+        "brand": "NGK",
+        "part_number": "U5586",
+        "oe_reference": "90919-02265",
+        "period": "2017-01 to 2020-03",
+        "status": "PENDING_REVIEW",
+        "fitment_approved": false
+      }
+    ],
+    "maintenance": [],
+    "tyres": [],
+    "imagery": [
+      {
+        "ref": "IMAGE-TITLE-TOYOTA_VITZ_YARIS-062",
+        "batch": "062",
+        "scope": "Commons title says Vitz(Yaris) Japan 2010; creator Raiko, CC BY-SA 3.0 metadata; generation and pixels not reviewed."
+      }
+    ],
+    "quarantine": [
+      "Japanese Vitz hybrid NHP130 and later Yaris MXPA10 M15A-FKS are not one configuration. Vitz/Yaris is a market naming relationship, not universal chassis interchange."
+    ]
+  },
+  "engine_oil_reference_candidates": [
+    {
+      "model": "TOYOTA_VITZ_YARIS",
+      "ref": "JOYFULL-TOYOTA_VITZ_YARIS-049",
+      "source": "https://www.joy-full.co.jp/assets/download/magnet-power-oil-filter-vol1ver2.pdf",
+      "locator": "YARIS / MXPA10 / M15A-FKS / R2.2 onward",
+      "oil_only_l": 3.2,
+      "oil_filter_l": 3.4,
+      "market": "Japan supplier catalogue",
+      "status": "PENDING_OEM_VERIFICATION"
+    }
+  ],
+  "tyre_wheel_reference_candidates": [],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_VITZ_YARIS",
+      "ref": "IMAGE-TITLE-TOYOTA_VITZ_YARIS-062",
+      "url": "https://commons.wikimedia.org/wiki/File:TOYOTA_Vitz(Yaris)_JAPAN_2010-.JPG",
+      "creator": "Raiko",
+      "license": "CC BY-SA 3.0",
+      "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
 }
