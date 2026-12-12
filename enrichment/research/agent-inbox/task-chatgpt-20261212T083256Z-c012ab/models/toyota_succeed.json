@@ -266,11 +266,20 @@
           "market": "Kenya",
           "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
           "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.229",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval_km": 5000,
+          "classification": "OEM_OWNER_MANUAL_MAINTENANCE_TASK_NOT_ENGINE_OIL_INTERVAL"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
-        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet."
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+        "Engine oil replacement schedule is in separate Maintenance Note; not stated in owner's manual."
       ]
     },
     "fluids_engine_trans": {
@@ -336,17 +345,40 @@
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
-      "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
-      ]
-    },
-    "tyres_wheels": {
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Owner manual does not state starter battery chemistry, case size, Ah, CCA or polarity."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_succeed_om_2016",
+          "locator": "p.297",
+          "market": "Japan",
+          "size": "155/80R14 88/86N LT",
+          "wheel": "14x5J",
+          "pressure_kpa": {
+            "FF": {
+              "front_unloaded": 220,
+              "front_loaded": 240,
+              "rear_unloaded": 220,
+              "rear_loaded": 290
+            },
+            "four_wd": {
+              "front_unloaded": 220,
+              "front_loaded": 240,
+              "rear_unloaded": 230,
+              "rear_loaded": 290
+            }
+          },
+          "loaded_condition": "100 kg or more cargo or 4+ occupants"
+        }
+      ],
+      "unresolved": [
+        "Manual does not list PCD, offset or centre bore; confirm exact wheel/hub and vehicle placard."
       ]
     },
     "imagery_rights_cleared": {
