@@ -313,18 +313,47 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_CROWN",
-          "ref": "JOYFULL-TOYOTA_CROWN-049",
-          "source": "https://www.joy-full.co.jp/assets/download/magnet-power-oil-filter-vol1ver2.pdf",
-          "locator": "CROWN HYBRID / AZSH20 / A25A-FXS / H30.6–R4.7",
-          "oil_only_l": 4.6,
-          "oil_filter_l": 5,
-          "market": "Japan supplier catalogue",
-          "status": "PENDING_OEM_VERIFICATION"
+          "source_id": "toyota_crown_om_2010",
+          "locator": "p.413",
+          "oil": "Toyota Genuine Motor Oil SM 0W-20, SM 5W-30, SM 10W-30; older SL 5W-20/10W-30",
+          "capacity_l": {
+            "FR": {
+              "drain": 5.9,
+              "filter": 6.3
+            },
+            "four_wd": {
+              "drain": 6,
+              "filter": 6.4
+            }
+          }
+        },
+        {
+          "source_id": "toyota_crown_om_2010",
+          "locator": "p.415",
+          "transmission_fluid": "Toyota Genuine Auto Fluid WS",
+          "capacity_l": {
+            "FR_2GR": 7.9,
+            "FR_3GR": 8,
+            "FR_4GR": 7.5,
+            "four_wd_3GR": 9.8,
+            "four_wd_4GR": 9.4
+          }
+        },
+        {
+          "source_id": "toyota_crown_om_2010",
+          "locator": "p.415",
+          "differential_fluid": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": {
+            "FR_2GR": 1.35,
+            "FR_3GR": 1.15,
+            "FR_4GR": 1.15,
+            "four_wd_front": 0.7,
+            "four_wd_rear": 1.15
+          }
         }
       ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Reference fill quantities; Japan S200 non-hybrid scope only."
       ]
     },
     "fluids_coolant": {
