@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "manifest_id": "VINMERGE-TOYOTA-12-RESERVED-ASSIGNMENT-MANIFEST-2026-12-12",
+  "repository": "fredochie21/VinMerge-catalog",
+  "evidence_branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_commit": "4adf8bf5341eb7b1c8c714e2930224a3a823bec7",
+  "checkpoint_commits": [
+    "bda93cc85db6c4e22200f872f884eafebaac42ee",
+    "f1b3ae1d785d837295b9fe816cac9595a5187b02",
+    "96f015e0f9866fb209e0f73cdd4ece86866de1e7",
+    "a989f41a7c64160c71546720ddb30ae5a521219d"
+  ],
+  "model_ids": [
+    "TOYOTA_COASTER",
+    "TOYOTA_CROWN",
+    "TOYOTA_DYNA",
+    "TOYOTA_FJ_CRUISER",
+    "TOYOTA_INNOVA",
+    "TOYOTA_MARK_X",
+    "TOYOTA_PREMIO",
+    "TOYOTA_RACTIS",
+    "TOYOTA_RAIZE",
+    "TOYOTA_SUCCEED",
+    "TOYOTA_VITZ_YARIS",
+    "TOYOTA_WISH"
+  ],
+  "model_artifacts": [
+    {
+      "canonical_model_id": "TOYOTA_COASTER",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_coaster.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_crown.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_DYNA",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_dyna.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_FJ_CRUISER",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_fj_cruiser.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_INNOVA",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_innova.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_MARK_X",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_mark_x.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_PREMIO",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_premio.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RACTIS",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_ractis.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_RAIZE",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_raize.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_SUCCEED",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_succeed.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_VITZ_YARIS",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_vitz_yaris.json"
+    },
+    {
+      "canonical_model_id": "TOYOTA_WISH",
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/models/toyota_wish.json"
+    }
+  ],
+  "checkpoint_artifacts": [
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-001-toyota-12-model-configuration-candidates.json",
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-002-jdm-crosswalk-review.json",
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-003-technical-slice-candidates.json"
+  ],
+  "validation": {
+    "json_parse": "PASS — all three checkpoint JSON files parsed after commit restoration",
+    "canonical_model_ids": "PASS — all 12 task IDs exist in the 825-model gap ledger",
+    "slice_coverage": "PASS — all 14 assigned slices represented per model",
+    "duplicate_model_ids": "PASS — 12 unique IDs",
+    "assignment_overlap": "PASS — no active queue task overlaps the 12 model IDs and 14 slices",
+    "schema": "PARTIAL — task queue record checked against queue_schema required fields/types; no evidence-package schema exists in repository",
+    "deterministic_validator": "NOT_RUN — workflow is hard-pinned to research/audit-continuation-2026-12-11 and does not validate this isolated branch",
+    "ci": "NOT_RUN_ON_TARGET_BRANCH — no applicable target-branch CI workflow; Visual Ingestion CI runs are unrelated"
+  },
+  "research_disposition": {
+    "models_with_configuration_candidates": 11,
+    "exact_configuration_candidates": 19,
+    "existing_jdm_configuration_references_reviewed": 29,
+    "supplier_oil_candidates": 7,
+    "tyre_wheel_candidates": 5,
+    "parts_candidates": 3,
+    "image_candidates": 10,
+    "maintenance_intervals_verified": 0,
+    "coolant_specs_verified": 0,
+    "transmission_fluid_specs_verified": 0,
+    "battery_specs_verified": 0,
+    "imagery_rights_cleared": 0,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  },
+  "status": "PARTIAL_RESEARCH_HANDOFF_PENDING_INDEPENDENT_REVIEW",
+  "coordinator_task_state_untouched": true,
+  "shared_ledgers_modified": false,
+  "other_assignments_modified": false,
+  "production_modified": false,
+  "pr_created": false,
+  "merged": false
+}

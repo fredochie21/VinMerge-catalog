@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "canonical_model_id": "TOYOTA_VITZ_YARIS",
+  "manufacturer": "TOYOTA",
+  "model": "Vitz / Yaris",
+  "research_date": "2026-12-12",
+  "package_status": "RESEARCH_CHECKPOINT_PARTIAL_PENDING_SOURCE_EXTRACTION",
+  "production_eligible": false,
+  "fitment_approved": false,
+  "configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_VITZ_2SZFE_JP_2002_PROVISIONAL",
+      "generation": "Japan Vitz model range; generation mapping pending",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2002-12 update",
+      "engine_code": "2SZ-FE",
+      "engine_displacement_cc": 1296,
+      "fuel": "petrol",
+      "transmission_type": "Super CVT on selected grades",
+      "configuration_status": "OEM_UPDATE_GRADE_CLAIM",
+      "confidence": "MEDIUM",
+      "source_ids": [
+        "vitz2"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_VITZ_3GEN_JP_2010_PROVISIONAL",
+      "generation": "Third generation XP130",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "launched 2010-12-22",
+      "market_name": "Vitz",
+      "configuration_status": "OEM_LAUNCH_MODEL_IDENTITY_ONLY",
+      "confidence": "MEDIUM",
+      "source_ids": [
+        "vitz"
+      ]
+    }
+  ],
+  "slice_evidence": {
+    "vin_identity": {
+      "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+      ]
+    },
+    "model_variant_identity": {
+      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "claims": [],
+      "unresolved": [
+        [
+          "Vitz and Yaris are market-name relationships, not a blanket equivalence for every Yaris sedan/hatch/export generation. Full engine/model-code/grade matrices, including 1KR-FE, 1NR-FE and 1NZ-FE variants, remain unverified in this checkpoint."
+        ]
+      ]
+    },
+    "oem_parts_context": {
+      "status": "QUARANTINED_REFERENCE_ONLY",
+      "claims": [],
+      "unresolved": [
+        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+      ]
+    },
+    "vin_history_context": {
+      "status": "MODEL_LEVEL_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+      ]
+    },
+    "aliases_cross_reference": {
+      "status": "PARTIAL",
+      "claims": [],
+      "unresolved": [
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+      ]
+    },
+    "regional_relevance": {
+      "status": "PARTIAL",
+      "claims": [
+        {
+          "market": "Japan",
+          "basis": "Toyota primary launch/lineage material",
+          "source_ids": [
+            "vitz",
+            "vitz2"
+          ]
+        }
+      ],
+      "unresolved": [
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred."
+      ]
+    },
+    "provenance_confidence": {
+      "status": "RECORDED",
+      "claims": [
+        {
+          "source_id": "vitz",
+          "source_url": "https://global.toyota/en/detail/254105",
+          "source_title": "TMC launches redesigned Vitz (2010-12-22)",
+          "scope": "Third-generation Japan Vitz launch and market context; 1.3L front-wheel-drive example, full engine/code mapping not in retrieved excerpt"
+        },
+        {
+          "source_id": "vitz2",
+          "source_url": "https://global.toyota/en/detail/1871313",
+          "source_title": "Toyota Vitz minor change (2002-12-25)",
+          "scope": "Second-generation? Japan Vitz 1.3L 2SZ-FE and Super CVT grades; do not generalize to all model years"
+        }
+      ],
+      "unresolved": [
+        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+      ]
+    },
+    "specs_configuration": {
+      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "claims": [
+        {
+          "profile_key": "TOYOTA_VITZ_2SZFE_JP_2002_PROVISIONAL",
+          "generation": "Japan Vitz model range; generation mapping pending",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "2002-12 update",
+          "engine_code": "2SZ-FE",
+          "engine_displacement_cc": 1296,
+          "fuel": "petrol",
+          "transmission_type": "Super CVT on selected grades",
+          "configuration_status": "OEM_UPDATE_GRADE_CLAIM",
+          "confidence": "MEDIUM",
+          "source_ids": [
+            "vitz2"
+          ]
+        },
+        {
+          "profile_key": "TOYOTA_VITZ_3GEN_JP_2010_PROVISIONAL",
+          "generation": "Third generation XP130",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "launched 2010-12-22",
+          "market_name": "Vitz",
+          "configuration_status": "OEM_LAUNCH_MODEL_IDENTITY_ONLY",
+          "confidence": "MEDIUM",
+          "source_ids": [
+            "vitz"
+          ]
+        }
+      ],
+      "unresolved": [
+        [
+          "Vitz and Yaris are market-name relationships, not a blanket equivalence for every Yaris sedan/hatch/export generation. Full engine/model-code/grade matrices, including 1KR-FE, 1NR-FE and 1NZ-FE variants, remain unverified in this checkpoint."
+        ]
+      ]
+    },
+    "maintenance_regional": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "fluids_engine_trans": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "fluids_coolant": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "battery_spec": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "imagery_rights_cleared": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    }
+  },
+  "source_ids": [
+    "vitz",
+    "vitz2"
+  ],
+  "source_registry": {
+    "vitz": {
+      "url": "https://global.toyota/en/detail/254105",
+      "title": "TMC launches redesigned Vitz (2010-12-22)",
+      "scope": "Third-generation Japan Vitz launch and market context; 1.3L front-wheel-drive example, full engine/code mapping not in retrieved excerpt"
+    },
+    "vitz2": {
+      "url": "https://global.toyota/en/detail/1871313",
+      "title": "Toyota Vitz minor change (2002-12-25)",
+      "scope": "Second-generation? Japan Vitz 1.3L 2SZ-FE and Super CVT grades; do not generalize to all model years"
+    }
+  },
+  "unresolved_exceptions": [
+    [
+      "Vitz and Yaris are market-name relationships, not a blanket equivalence for every Yaris sedan/hatch/export generation. Full engine/model-code/grade matrices, including 1KR-FE, 1NR-FE and 1NZ-FE variants, remain unverified in this checkpoint."
+    ]
+  ],
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+}

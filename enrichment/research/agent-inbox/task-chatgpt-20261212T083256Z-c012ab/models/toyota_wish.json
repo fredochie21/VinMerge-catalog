@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "canonical_model_id": "TOYOTA_WISH",
+  "manufacturer": "TOYOTA",
+  "model": "Wish",
+  "research_date": "2026-12-12",
+  "package_status": "RESEARCH_CHECKPOINT_PARTIAL_PENDING_SOURCE_EXTRACTION",
+  "production_eligible": false,
+  "fitment_approved": false,
+  "configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_WISH_ZNE10G_1ZZFE_JP_2003_PROVISIONAL",
+      "generation": "First generation AE10",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "launched 2003-01",
+      "engine_code": "1ZZ-FE",
+      "engine_displacement_cc": 1794,
+      "fuel": "petrol",
+      "configuration_status": "OEM_LAUNCH_MODEL_IDENTITY_ONLY_ENGINE_LINK_PENDING",
+      "confidence": "LOW",
+      "source_ids": [
+        "wish"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_WISH_ANE10G_1AZFSE_JP_2003",
+      "generation": "First generation AE10",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2.0L grades added 2003-04-25",
+      "engine_code": "1AZ-FSE",
+      "engine_displacement_cc": 1998,
+      "fuel": "petrol",
+      "transmission_type": "Super CVT",
+      "configuration_status": "OEM_GRADE_POWERTRAIN_CONFIRMED",
+      "confidence": "HIGH_FOR_2L_GRADE",
+      "source_ids": [
+        "wish",
+        "wish2"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_WISH_2GEN_JP_2009",
+      "generation": "Second generation AE20",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "launched 2009-04-02",
+      "engine_description": "Valvematic engine; exact code mapping not in retrieved release",
+      "transmission_type": "Super CVT-i",
+      "configuration_status": "OEM_LAUNCH_FAMILY_ONLY",
+      "confidence": "MEDIUM",
+      "source_ids": [
+        "wish2"
+      ]
+    }
+  ],
+  "slice_evidence": {
+    "vin_identity": {
+      "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+      ]
+    },
+    "model_variant_identity": {
+      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "claims": [],
+      "unresolved": [
+        [
+          "First-generation 1.8L engine/chassis mapping and second-generation exact 2ZR-FAE/3ZR-FAE grade mapping need source-level EPC/owner manual confirmation. Do not merge Wish with Ipsum/Avensis Verso or other MPVs."
+        ]
+      ]
+    },
+    "oem_parts_context": {
+      "status": "QUARANTINED_REFERENCE_ONLY",
+      "claims": [],
+      "unresolved": [
+        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+      ]
+    },
+    "vin_history_context": {
+      "status": "MODEL_LEVEL_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+      ]
+    },
+    "aliases_cross_reference": {
+      "status": "PARTIAL",
+      "claims": [],
+      "unresolved": [
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+      ]
+    },
+    "regional_relevance": {
+      "status": "PARTIAL",
+      "claims": [
+        {
+          "market": "Japan",
+          "basis": "Toyota primary launch/lineage material",
+          "source_ids": [
+            "wish",
+            "wish2"
+          ]
+        }
+      ],
+      "unresolved": [
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred."
+      ]
+    },
+    "provenance_confidence": {
+      "status": "RECORDED",
+      "claims": [
+        {
+          "source_id": "wish",
+          "source_url": "https://global.toyota/en/detail/1268031",
+          "source_title": "Toyota launches Wish (2003-01-20)",
+          "scope": "First-generation Japan Wish: seven-seat compact MPV; exact powertrain not in retrieved excerpt"
+        },
+        {
+          "source_id": "wish2",
+          "source_url": "https://global.toyota/en/detail/306764",
+          "source_title": "Toyota launches redesigned Wish (2009-04-02)",
+          "scope": "Second-generation Japan Wish; Valvematic engine and Super CVT-i; exact engine codes not in retrieved excerpt"
+        }
+      ],
+      "unresolved": [
+        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+      ]
+    },
+    "specs_configuration": {
+      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "claims": [
+        {
+          "profile_key": "TOYOTA_WISH_ZNE10G_1ZZFE_JP_2003_PROVISIONAL",
+          "generation": "First generation AE10",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "launched 2003-01",
+          "engine_code": "1ZZ-FE",
+          "engine_displacement_cc": 1794,
+          "fuel": "petrol",
+          "configuration_status": "OEM_LAUNCH_MODEL_IDENTITY_ONLY_ENGINE_LINK_PENDING",
+          "confidence": "LOW",
+          "source_ids": [
+            "wish"
+          ]
+        },
+        {
+          "profile_key": "TOYOTA_WISH_ANE10G_1AZFSE_JP_2003",
+          "generation": "First generation AE10",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "2.0L grades added 2003-04-25",
+          "engine_code": "1AZ-FSE",
+          "engine_displacement_cc": 1998,
+          "fuel": "petrol",
+          "transmission_type": "Super CVT",
+          "configuration_status": "OEM_GRADE_POWERTRAIN_CONFIRMED",
+          "confidence": "HIGH_FOR_2L_GRADE",
+          "source_ids": [
+            "wish",
+            "wish2"
+          ]
+        },
+        {
+          "profile_key": "TOYOTA_WISH_2GEN_JP_2009",
+          "generation": "Second generation AE20",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "launched 2009-04-02",
+          "engine_description": "Valvematic engine; exact code mapping not in retrieved release",
+          "transmission_type": "Super CVT-i",
+          "configuration_status": "OEM_LAUNCH_FAMILY_ONLY",
+          "confidence": "MEDIUM",
+          "source_ids": [
+            "wish2"
+          ]
+        }
+      ],
+      "unresolved": [
+        [
+          "First-generation 1.8L engine/chassis mapping and second-generation exact 2ZR-FAE/3ZR-FAE grade mapping need source-level EPC/owner manual confirmation. Do not merge Wish with Ipsum/Avensis Verso or other MPVs."
+        ]
+      ]
+    },
+    "maintenance_regional": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "fluids_engine_trans": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "fluids_coolant": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "battery_spec": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "imagery_rights_cleared": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    }
+  },
+  "source_ids": [
+    "wish",
+    "wish2"
+  ],
+  "source_registry": {
+    "wish": {
+      "url": "https://global.toyota/en/detail/1268031",
+      "title": "Toyota launches Wish (2003-01-20)",
+      "scope": "First-generation Japan Wish: seven-seat compact MPV; exact powertrain not in retrieved excerpt"
+    },
+    "wish2": {
+      "url": "https://global.toyota/en/detail/306764",
+      "title": "Toyota launches redesigned Wish (2009-04-02)",
+      "scope": "Second-generation Japan Wish; Valvematic engine and Super CVT-i; exact engine codes not in retrieved excerpt"
+    }
+  },
+  "unresolved_exceptions": [
+    [
+      "First-generation 1.8L engine/chassis mapping and second-generation exact 2ZR-FAE/3ZR-FAE grade mapping need source-level EPC/owner manual confirmation. Do not merge Wish with Ipsum/Avensis Verso or other MPVs."
+    ]
+  ],
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+}

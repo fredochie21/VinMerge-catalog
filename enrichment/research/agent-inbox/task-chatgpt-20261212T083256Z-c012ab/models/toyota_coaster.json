@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "canonical_model_id": "TOYOTA_COASTER",
+  "manufacturer": "TOYOTA",
+  "model": "Coaster",
+  "research_date": "2026-12-12",
+  "package_status": "RESEARCH_CHECKPOINT_PARTIAL_PENDING_SOURCE_EXTRACTION",
+  "production_eligible": false,
+  "fitment_approved": false,
+  "configuration_profiles": [],
+  "slice_evidence": {
+    "vin_identity": {
+      "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+      ]
+    },
+    "model_variant_identity": {
+      "status": "UNRESOLVED",
+      "claims": [],
+      "unresolved": [
+        [
+          "Exact chassis/model-type codes, market-specific engine/transmission, seating/body derivatives, production intervals and all technical slices are not established by retrieved Toyota primary material. Keep the three JDM configuration references as unverified leads; image reference is identity-only."
+        ]
+      ]
+    },
+    "oem_parts_context": {
+      "status": "QUARANTINED_REFERENCE_ONLY",
+      "claims": [],
+      "unresolved": [
+        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+      ]
+    },
+    "vin_history_context": {
+      "status": "MODEL_LEVEL_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+      ]
+    },
+    "aliases_cross_reference": {
+      "status": "PARTIAL",
+      "claims": [],
+      "unresolved": [
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+      ]
+    },
+    "regional_relevance": {
+      "status": "PARTIAL",
+      "claims": [
+        {
+          "market": "Japan",
+          "basis": "Toyota primary launch/lineage material",
+          "source_ids": [
+            "toyota75",
+            "lineup2012",
+            "coaster"
+          ]
+        }
+      ],
+      "unresolved": [
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred."
+      ]
+    },
+    "provenance_confidence": {
+      "status": "RECORDED",
+      "claims": [
+        {
+          "source_id": "toyota75",
+          "source_url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/conditions/product_lineup/vehicles.html",
+          "source_title": "Toyota 75 Years — Product Lineup (as of June 2012)",
+          "scope": "Toyota model existence and Japan-market lineup only"
+        },
+        {
+          "source_id": "lineup2012",
+          "source_url": "https://www.toyota.co.jp/pages/contents/jpn/company/about_toyota/gaikyo/pdf2012/databook_jp_2012.pdf",
+          "source_title": "Toyota Company Overview 2012 — Product Lineup",
+          "scope": "Model-name confirmation only"
+        },
+        {
+          "source_id": "coaster",
+          "source_url": "https://global.toyota/en/detail/1619433",
+          "source_title": "Toyota improves Dyna/Toyoace 1-ton and Coaster (2004-07-29)",
+          "scope": "Coaster model update confirmation only; exact engine/chassis mapping not in retrieved excerpt"
+        }
+      ],
+      "unresolved": [
+        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+      ]
+    },
+    "specs_configuration": {
+      "status": "UNRESOLVED",
+      "claims": [],
+      "unresolved": [
+        [
+          "Exact chassis/model-type codes, market-specific engine/transmission, seating/body derivatives, production intervals and all technical slices are not established by retrieved Toyota primary material. Keep the three JDM configuration references as unverified leads; image reference is identity-only."
+        ]
+      ]
+    },
+    "maintenance_regional": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "fluids_engine_trans": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "fluids_coolant": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "battery_spec": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "imagery_rights_cleared": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    }
+  },
+  "source_ids": [
+    "toyota75",
+    "lineup2012",
+    "coaster"
+  ],
+  "source_registry": {
+    "toyota75": {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/conditions/product_lineup/vehicles.html",
+      "title": "Toyota 75 Years — Product Lineup (as of June 2012)",
+      "scope": "Toyota model existence and Japan-market lineup only"
+    },
+    "lineup2012": {
+      "url": "https://www.toyota.co.jp/pages/contents/jpn/company/about_toyota/gaikyo/pdf2012/databook_jp_2012.pdf",
+      "title": "Toyota Company Overview 2012 — Product Lineup",
+      "scope": "Model-name confirmation only"
+    },
+    "coaster": {
+      "url": "https://global.toyota/en/detail/1619433",
+      "title": "Toyota improves Dyna/Toyoace 1-ton and Coaster (2004-07-29)",
+      "scope": "Coaster model update confirmation only; exact engine/chassis mapping not in retrieved excerpt"
+    }
+  },
+  "unresolved_exceptions": [
+    [
+      "Exact chassis/model-type codes, market-specific engine/transmission, seating/body derivatives, production intervals and all technical slices are not established by retrieved Toyota primary material. Keep the three JDM configuration references as unverified leads; image reference is identity-only."
+    ]
+  ],
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+}

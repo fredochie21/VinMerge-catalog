@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "canonical_model_id": "TOYOTA_SUCCEED",
+  "manufacturer": "TOYOTA",
+  "model": "Succeed",
+  "research_date": "2026-12-12",
+  "package_status": "RESEARCH_CHECKPOINT_PARTIAL_PENDING_SOURCE_EXTRACTION",
+  "production_eligible": false,
+  "fitment_approved": false,
+  "configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_SUCCEED_NCP51V_1NZFE_JP_2002_PROVISIONAL",
+      "generation": "First-generation commercial van family",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "launched 2002-07",
+      "engine_code": "1NZ-FE",
+      "engine_displacement_cc": 1496,
+      "fuel": "petrol",
+      "configuration_status": "ENGINE_FAMILY_CLAIM_NO_CHASSIS_CORRELATION",
+      "confidence": "MEDIUM",
+      "source_ids": [
+        "succeed",
+        "engine1nz"
+      ]
+    }
+  ],
+  "slice_evidence": {
+    "vin_identity": {
+      "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+      ]
+    },
+    "model_variant_identity": {
+      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "claims": [],
+      "unresolved": [
+        [
+          "Probox and Succeed were distinct launch nameplates/market channels in 2002; later Toyota notices say Probox was also sold under Succeed name. Do not globally alias every generation. NCP51V/other chassis and diesel variants need EPC/year/market corroboration."
+        ]
+      ]
+    },
+    "oem_parts_context": {
+      "status": "QUARANTINED_REFERENCE_ONLY",
+      "claims": [],
+      "unresolved": [
+        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+      ]
+    },
+    "vin_history_context": {
+      "status": "MODEL_LEVEL_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+      ]
+    },
+    "aliases_cross_reference": {
+      "status": "PARTIAL",
+      "claims": [],
+      "unresolved": [
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+      ]
+    },
+    "regional_relevance": {
+      "status": "PARTIAL",
+      "claims": [
+        {
+          "market": "Japan",
+          "basis": "Toyota primary launch/lineage material",
+          "source_ids": [
+            "succeed",
+            "engine1nz",
+            "succeedAlias"
+          ]
+        }
+      ],
+      "unresolved": [
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred."
+      ]
+    },
+    "provenance_confidence": {
+      "status": "RECORDED",
+      "claims": [
+        {
+          "source_id": "succeed",
+          "source_url": "https://global.toyota/en/detail/1987351",
+          "source_title": "Toyota launches Probox and Succeed commercial vans (2002-07-02)",
+          "scope": "Probox and Succeed are distinct commercial-van nameplates; do not collapse as aliases at launch"
+        },
+        {
+          "source_id": "engine1nz",
+          "source_url": "https://global.toyota/en/detail/209645",
+          "source_title": "Toyota technology display — 1NZ-FE engine",
+          "scope": "1NZ-FE 1.5L inline-four used in Probox and Succeed production vehicles"
+        },
+        {
+          "source_id": "succeedAlias",
+          "source_url": "https://global.toyota/en/newsroom/corporate/40238738.html",
+          "source_title": "Toyota response to Daihatsu certification irregularities (2023-12-20)",
+          "scope": "Toyota explicitly notes Probox was also sold under Succeed name; name equivalence is time/market dependent"
+        }
+      ],
+      "unresolved": [
+        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+      ]
+    },
+    "specs_configuration": {
+      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "claims": [
+        {
+          "profile_key": "TOYOTA_SUCCEED_NCP51V_1NZFE_JP_2002_PROVISIONAL",
+          "generation": "First-generation commercial van family",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "launched 2002-07",
+          "engine_code": "1NZ-FE",
+          "engine_displacement_cc": 1496,
+          "fuel": "petrol",
+          "configuration_status": "ENGINE_FAMILY_CLAIM_NO_CHASSIS_CORRELATION",
+          "confidence": "MEDIUM",
+          "source_ids": [
+            "succeed",
+            "engine1nz"
+          ]
+        }
+      ],
+      "unresolved": [
+        [
+          "Probox and Succeed were distinct launch nameplates/market channels in 2002; later Toyota notices say Probox was also sold under Succeed name. Do not globally alias every generation. NCP51V/other chassis and diesel variants need EPC/year/market corroboration."
+        ]
+      ]
+    },
+    "maintenance_regional": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "fluids_engine_trans": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "fluids_coolant": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "battery_spec": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    },
+    "imagery_rights_cleared": {
+      "status": "QUARANTINED_NOT_VALIDATED",
+      "claims": [],
+      "unresolved": [
+        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+      ]
+    }
+  },
+  "source_ids": [
+    "succeed",
+    "engine1nz",
+    "succeedAlias"
+  ],
+  "source_registry": {
+    "succeed": {
+      "url": "https://global.toyota/en/detail/1987351",
+      "title": "Toyota launches Probox and Succeed commercial vans (2002-07-02)",
+      "scope": "Probox and Succeed are distinct commercial-van nameplates; do not collapse as aliases at launch"
+    },
+    "engine1nz": {
+      "url": "https://global.toyota/en/detail/209645",
+      "title": "Toyota technology display — 1NZ-FE engine",
+      "scope": "1NZ-FE 1.5L inline-four used in Probox and Succeed production vehicles"
+    },
+    "succeedAlias": {
+      "url": "https://global.toyota/en/newsroom/corporate/40238738.html",
+      "title": "Toyota response to Daihatsu certification irregularities (2023-12-20)",
+      "scope": "Toyota explicitly notes Probox was also sold under Succeed name; name equivalence is time/market dependent"
+    }
+  },
+  "unresolved_exceptions": [
+    [
+      "Probox and Succeed were distinct launch nameplates/market channels in 2002; later Toyota notices say Probox was also sold under Succeed name. Do not globally alias every generation. NCP51V/other chassis and diesel variants need EPC/year/market corroboration."
+    ]
+  ],
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+}
