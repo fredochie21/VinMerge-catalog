@@ -360,11 +360,23 @@
           "market": "Kenya",
           "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
           "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_markx_om_2012",
+          "locator": "p.299",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval_km": {
+            "FR": 10000,
+            "four_wd": 5000
+          },
+          "classification": "OEM_OWNER_MANUAL_MAINTENANCE_TASK_NOT_ENGINE_OIL_INTERVAL"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
-        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet."
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+        "Engine oil schedule is in separate Maintenance Note; manual does not give oil change interval."
       ]
     },
     "fluids_engine_trans": {
@@ -442,27 +454,41 @@
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Owner manual has jump-start/battery maintenance instructions but no starter battery case size, chemistry, Ah, CCA or polarity."
       ]
     },
     "tyres_wheels": {
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_MARK_X",
-          "ref": "TYRE-TOYOTA_MARK_X-052",
-          "source": "https://tire.bridgestone.co.jp/search/car/3/316/3880/13001/15165/",
-          "locator": "2014–2019 Mark X 250G GRX130 standard size",
+          "source_id": "toyota_markx_om_2012",
+          "locator": "pp.440-441",
           "market": "Japan",
-          "size": "215/60R16 95H",
-          "status": "PENDING_GRADE_AND_PLACARD_CHECK"
+          "fitments": [
+            {
+              "size": "215/60R16 95H",
+              "front_kpa": 250,
+              "rear_kpa": 250
+            },
+            {
+              "size": "235/45R18 94W",
+              "front_kpa": 240,
+              "rear_kpa": 240
+            },
+            {
+              "size": "235/40R19 92Y",
+              "front_kpa": 240,
+              "rear_kpa": 240
+            }
+          ],
+          "spare_pressure_kpa": 420
         }
       ],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Wheel width, PCD, offset and centre bore not confirmed in this manual. Verify placard and actual grade."
       ]
     },
     "imagery_rights_cleared": {
