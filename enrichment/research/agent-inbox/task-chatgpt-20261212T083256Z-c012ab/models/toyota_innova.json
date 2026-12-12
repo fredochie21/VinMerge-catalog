@@ -423,10 +423,45 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "innova_crysta_battery_supplier",
+          "market": "India",
+          "applicability": "Innova Crysta Diesel; 2024 GUN142 2GD-FTV likely candidate only",
+          "battery_options": [
+            "DIN65 65Ah",
+            "DIN66 66Ah"
+          ],
+          "status": "SECONDARY_RETAILER_APPLICATION_CANDIDATE"
+        },
+        {
+          "source_id": "exide_mldin66",
+          "battery_product": "Exide Mileage MLDIN66",
+          "type_code": "DIN66",
+          "capacity_ah_20hr": 66,
+          "dimensions_mm": {
+            "length": 278,
+            "width": 175,
+            "height": 190
+          },
+          "terminal_layout": "Left",
+          "cca_a": null,
+          "product_spec_ref": "BATTERY-EXIDE-MLDIN66",
+          "status": "MANUFACTURER_PRODUCT_SPEC_NOT_OEM_VEHICLE_APPROVAL"
+        },
+        {
+          "source_id": "innova_crysta_battery_supplier",
+          "battery_product": "Amaron FLO DIN65 AAM-FL-565106590",
+          "capacity_ah_20hr": 65,
+          "dimensions_mm": null,
+          "cca_a": null,
+          "product_spec_ref": "BATTERY-AMARON-FLO-DIN65",
+          "status": "SECONDARY_RETAILER_PRODUCT_CANDIDATE"
+        }
+      ],
       "unresolved": [
-        "No battery chemistry, size, Ah, CCA or polarity verified from the accessible 2024 manual text."
+        "Toyota manual technical data page 508 battery table was not retrievable; no OEM battery type, chemistry, CCA or exact dimensions confirmed. Confirm actual vehicle battery label and terminal layout; do not treat DIN65/DIN66 retailer options as Toyota-approved fitment."
       ]
     },
     "tyres_wheels": {
@@ -496,7 +531,9 @@
     "toyota_kenya_vehicle_checklist",
     "toyota_bharat_warranty",
     "toyota_innova_model_decoder_2024",
-    "toyota_bharat_innova_2024"
+    "toyota_bharat_innova_2024",
+    "innova_crysta_battery_supplier",
+    "exide_mldin66"
   ],
   "source_registry": {
     "innova": {
@@ -543,6 +580,16 @@
       "url": "https://www.toyotabharat.com/showroom/innova-crysta/index.html",
       "title": "Toyota Bharat official Innova Crysta 2024/25 grade specifications",
       "scope": "G/GX/GX+/VX/ZX, 2.393L diesel, 150PS/343Nm, 5MT, tyre sizes by grade."
+    },
+    "innova_crysta_battery_supplier": {
+      "url": "https://www.batteryboss.in/car-batteries/toyota/toyota-innova-crysta-diesel",
+      "title": "BatteryBoss Innova Crysta Diesel battery application listing",
+      "scope": "Secondary retailer listing for 65Ah DIN65/66 product options; not Toyota OEM approval."
+    },
+    "exide_mldin66": {
+      "url": "https://www.exidecare.com/find-exide/products/exide-mileage/mldin66",
+      "title": "Exide official MLDIN66 product specification",
+      "scope": "66Ah C20, 278x175x190mm, left terminal layout; CCA not published."
     }
   },
   "unresolved_exceptions": [
