@@ -924,11 +924,66 @@
           },
           "status": "OEM_OWNER_MANUAL_TYRE_DATA",
           "note": "Wheel width and pressure recorded; PCD, offset and centre bore not stated. Confirm vehicle placard and actual wheel markings."
+        },
+        {
+          "source_id": "toyota_ractis_factory_wheels_2010",
+          "market": "Japan",
+          "production": "2010-11 model change onward",
+          "factory_fitments": [
+            {
+              "grade": "X/X V Package/wheelchair X/G",
+              "size": "175/60R16 82H",
+              "wheel": "16x5.5J",
+              "offset_mm": 39
+            },
+            {
+              "grade": "S",
+              "size": "185/60R16 86H",
+              "wheel": "16x5.5J",
+              "offset_mm": 45
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 5,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_ractis_factory_wheels_2014",
+          "market": "Japan",
+          "production": "2014-05 facelift onward",
+          "factory_fitments": [
+            {
+              "grade": "G Prime Style/X/wheelchair X",
+              "size": "175/60R16 82H",
+              "wheel": "16x5.5J",
+              "offset_mm": 39
+            },
+            {
+              "grade": "S",
+              "size": "185/60R16 86H",
+              "wheel": "16x5.5J",
+              "offset_mm": 45
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 5,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
         }
       ],
       "unresolved": [
         "Rim width, PCD, offset and centre bore not in manual; verify exact grade placard.",
-        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment."
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+        "Factory wheel geometry applies to Japan XP120; 175/60R16 vs 185/60R16 is grade-specific. Do not apply to XP100 first generation."
       ]
     },
     "imagery_rights_cleared": {
@@ -1000,7 +1055,9 @@
     "toyotaepc_premio_ignition",
     "partsouq_premio_ignition",
     "toyotaepc_ractis_ignition",
-    "toyotaepc_raize_ignition"
+    "toyotaepc_raize_ignition",
+    "toyota_ractis_factory_wheels_2010",
+    "toyota_ractis_factory_wheels_2014"
   ],
   "source_registry": {
     "ractis": {
@@ -1113,6 +1170,14 @@
       "url": "https://toyotaepc.com/toyota/raize/GR/ignition-coil-spark-plug-glow-plug",
       "title": "ToyotaEPC — Raize ignition coil and spark plug",
       "scope": "A200A/A210A 1KR-VET; 90919-02281 from 2019-10."
+    },
+    "toyota_ractis_factory_wheels_2010": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_ractis_150503.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Ractis 2010-11"
+    },
+    "toyota_ractis_factory_wheels_2014": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_ractis_184515.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Ractis 2014-05"
     }
   },
   "unresolved_exceptions": [
