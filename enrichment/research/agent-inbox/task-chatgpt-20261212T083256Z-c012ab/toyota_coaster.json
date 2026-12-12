@@ -1,0 +1,1005 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "canonical_model_id": "TOYOTA_COASTER",
+  "manufacturer": "TOYOTA",
+  "model": "Coaster",
+  "research_date": "2026-12-12",
+  "package_status": "RESEARCH_CHECKPOINT_PARTIAL_PENDING_SOURCE_EXTRACTION",
+  "production_eligible": false,
+  "fitment_approved": false,
+  "configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_COASTER_GDB60_GDB70_GDB80_JP_2024_2025_1GDFTV",
+      "generation": "Current Japan diesel Coaster family covered by Jan 2024–Dec 2025 manual",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2024-01 to 2025-12",
+      "chassis_model_codes": [
+        "GDB60",
+        "GDB70",
+        "GDB80",
+        "GDB60V",
+        "GDB70V"
+      ],
+      "engine_code": "1GD-FTV",
+      "engine_displacement_cc": 2754,
+      "drivetrain": "FR",
+      "transmission": "Automatic transmission; exact gearbox model code not stated in retrieved owner-manual table",
+      "configuration_status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE_VERIFIED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_coaster_om_2024",
+        "toyota_coaster_catalog_2024"
+      ],
+      "applicability": "Japan diesel bus and van body family only; not LPG BZB40 or non-Japan 1HZ/N04C/2TR variants.",
+      "full_model_codes": [
+        {
+          "code": "2KG-GDB70-ZXTEY",
+          "grade": "GX",
+          "body": "Long bus",
+          "seating": 24,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB70-ZXTEY(G)",
+          "grade": "GX 26-seat package",
+          "body": "Long bus",
+          "seating": 26,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB60-ZRTEY",
+          "grade": "GX",
+          "body": "Standard bus",
+          "seating": 25,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB70-ZXTNY",
+          "grade": "LX",
+          "body": "Long bus",
+          "seating": 24,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB70-ZXTNY(L)",
+          "grade": "LX 27-seat package",
+          "body": "Long bus",
+          "seating": 27,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB60-ZRTNY",
+          "grade": "LX",
+          "body": "Standard bus",
+          "seating": 25,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB80-ZXTNY",
+          "grade": "LX",
+          "body": "Super-long bus",
+          "seating": 13,
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB70V-ZRTNY",
+          "grade": "LX",
+          "body": "Long van",
+          "seating": "9 + 1,250 kg payload",
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB60V-ZRTNY",
+          "grade": "LX",
+          "body": "Standard van",
+          "seating": "9 + 1,250 kg payload",
+          "transmission": "6AT"
+        },
+        {
+          "code": "2KG-GDB60-ZKTSY",
+          "grade": "Nursery bus",
+          "body": "Standard bus",
+          "seating": "3 adults + 39 children",
+          "transmission": "6AT"
+        }
+      ]
+    }
+  ],
+  "slice_evidence": {
+    "vin_identity": {
+      "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+      ]
+    },
+    "model_variant_identity": {
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "pp.396–397",
+          "codes": [
+            "GDB60",
+            "GDB70",
+            "GDB80",
+            "GDB60V",
+            "GDB70V"
+          ],
+          "engine": "1GD-FTV",
+          "drive": "FR",
+          "market": "Japan"
+        }
+      ],
+      "unresolved": [
+        "This covers Japan 1GD diesel only; LPG BZB40 and other export-market engines remain separate."
+      ]
+    },
+    "oem_parts_context": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "part_number": "23300-V4010",
+          "part_name": "Fuel filter assembly",
+          "engine": "1GD-FTV",
+          "model_codes": [
+            "GDB60",
+            "GDB70",
+            "GDB80"
+          ],
+          "market": "Japan",
+          "production": "2022-01 to 2025-03",
+          "quantity": 1,
+          "source_id": "toyotaepc_coaster_fuel_filter",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "ToyotaEPC lists exact 1GD-FTV GDB60/70/80. End date 2025-03; do not infer continued use after this date."
+        },
+        {
+          "part_number": "23390-51080",
+          "part_name": "Fuel filter element assembly",
+          "engine": "1GD-FTV",
+          "model_codes": [
+            "GDB60",
+            "GDB70"
+          ],
+          "market": "Japan",
+          "production": "2025 Coaster catalog",
+          "quantity": 1,
+          "source_id": "partsouq_coaster_fuel_filter",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "2025 diagram lists an element-level component, not confirmed as a supersession for 23300-V4010; assembly hierarchy and VIN scope need dealer confirmation."
+        }
+      ],
+      "unresolved": [
+        "No exact model-linked OE part candidate in reviewed batches.",
+        "Coaster 2025 fuel-filter diagram lists element 23390-51080; relationship to earlier complete assembly 23300-V4010 is not a confirmed supersession. Check VIN-specific EPC."
+      ]
+    },
+    "vin_history_context": {
+      "status": "MODEL_LEVEL_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+      ]
+    },
+    "aliases_cross_reference": {
+      "status": "PARTIAL",
+      "claims": [],
+      "unresolved": [
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+      ]
+    },
+    "regional_relevance": {
+      "status": "PARTIAL",
+      "claims": [
+        {
+          "market": "Japan",
+          "basis": "Toyota primary launch/lineage material",
+          "source_ids": [
+            "toyota75",
+            "lineup2012",
+            "coaster"
+          ]
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km.",
+          "applicability": "Toyota Kenya dealer network inspection guidance; model-specific service requirements remain separate."
+        },
+        {
+          "crosswalk": "regional-maintenance-crosswalk.json",
+          "market_scope": [
+            "Kenya",
+            "Tanzania",
+            "Rwanda",
+            "Uganda"
+          ],
+          "classification": "REGIONAL_DISTRIBUTOR_GUIDANCE_SEPARATE_FROM_OEM_INTERVALS",
+          "summary": "Kenya inspection guidance documented; Tanzania/Rwanda service channels confirmed but intervals unpublished; Uganda interval not verified."
+        }
+      ],
+      "unresolved": [
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+        "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+        "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+      ]
+    },
+    "provenance_confidence": {
+      "status": "RECORDED",
+      "claims": [
+        {
+          "source_id": "toyota75",
+          "source_url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/conditions/product_lineup/vehicles.html",
+          "source_title": "Toyota 75 Years — Product Lineup (as of June 2012)",
+          "scope": "Toyota model existence and Japan-market lineup only"
+        },
+        {
+          "source_id": "lineup2012",
+          "source_url": "https://www.toyota.co.jp/pages/contents/jpn/company/about_toyota/gaikyo/pdf2012/databook_jp_2012.pdf",
+          "source_title": "Toyota Company Overview 2012 — Product Lineup",
+          "scope": "Model-name confirmation only"
+        },
+        {
+          "source_id": "coaster",
+          "source_url": "https://global.toyota/en/detail/1619433",
+          "source_title": "Toyota improves Dyna/Toyoace 1-ton and Coaster (2004-07-29)",
+          "scope": "Coaster model update confirmation only; exact engine/chassis mapping not in retrieved excerpt"
+        }
+      ],
+      "unresolved": [
+        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+      ]
+    },
+    "specs_configuration": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "ref": "JP-TOYOTA_COASTER-REG008",
+          "batch": "008",
+          "market": "JP",
+          "type_approval": "2KG-GDB60",
+          "engine": "1GD (as reported)",
+          "displacement_cc": 2754,
+          "power_kw": 110,
+          "transmission": "6AT",
+          "scope": "MLIT 2026 heavy-bus table row 9; type approval is not chassis-prefix proof."
+        },
+        {
+          "ref": "VIC-TOYOTA_COASTER-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "BZB40",
+          "type_code": "NBG-BZB40",
+          "engine": "1BZ-FPE",
+          "displacement_cc": 4100,
+          "fuel": "LP",
+          "drivetrain": "2WD",
+          "period": "2007-08 to 2017-01",
+          "scope": "VIC 2019 p.25; supplier application only."
+        },
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "pp.396–397, Vehicle specifications table",
+          "market": "Japan",
+          "vehicle_codes": [
+            "GDB60",
+            "GDB70",
+            "GDB80",
+            "GDB60V",
+            "GDB70V"
+          ],
+          "engine": "1GD-FTV",
+          "drive": "FR",
+          "status": "OEM_VERIFIED_CONFIGURATION"
+        },
+        {
+          "source_id": "toyota_coaster_catalog_2024",
+          "locator": "2024-10 brochure pp.36–37",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "transmission": "6AT",
+          "power_kw": 110,
+          "power_ps": 150,
+          "full_model_codes": [
+            {
+              "code": "2KG-GDB70-ZXTEY",
+              "grade": "GX",
+              "body": "Long bus",
+              "seating": 24,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB70-ZXTEY(G)",
+              "grade": "GX 26-seat package",
+              "body": "Long bus",
+              "seating": 26,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB60-ZRTEY",
+              "grade": "GX",
+              "body": "Standard bus",
+              "seating": 25,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB70-ZXTNY",
+              "grade": "LX",
+              "body": "Long bus",
+              "seating": 24,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB70-ZXTNY(L)",
+              "grade": "LX 27-seat package",
+              "body": "Long bus",
+              "seating": 27,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB60-ZRTNY",
+              "grade": "LX",
+              "body": "Standard bus",
+              "seating": 25,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB80-ZXTNY",
+              "grade": "LX",
+              "body": "Super-long bus",
+              "seating": 13,
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB70V-ZRTNY",
+              "grade": "LX",
+              "body": "Long van",
+              "seating": "9 + 1,250 kg payload",
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB60V-ZRTNY",
+              "grade": "LX",
+              "body": "Standard van",
+              "seating": "9 + 1,250 kg payload",
+              "transmission": "6AT"
+            },
+            {
+              "code": "2KG-GDB60-ZKTSY",
+              "grade": "Nursery bus",
+              "body": "Standard bus",
+              "seating": "3 adults + 39 children",
+              "transmission": "6AT"
+            }
+          ],
+          "status": "OEM_GRADE_AND_FULL_MODEL_CODE_VERIFIED"
+        }
+      ],
+      "unresolved": [
+        "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile.",
+        "No retrieved source maps all seating/grade/body equipment options or individual VIN serial/WMI ranges; transmission model code not established in the vehicle-code table.",
+        "Japan catalogue model-code grades are not a cross-market VIN decoding table; verify the vehicle's exact plate before applying trim-level fitment."
+      ]
+    },
+    "maintenance_regional": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "p.391, short-frame diesel schedule notice",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "engine_oil_filter_interval_km": 15000,
+          "maximum_months": 12,
+          "conditions": "Short-frame vehicle schedule; maintenance note separately required for full inspection operations."
+        },
+        {
+          "source_id": "toyota_kenya_service_package",
+          "market": "Kenya",
+          "recommendation": "Service every 5,000 km according to country maintenance plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_CADENCE_NOT_OIL_CHANGE_INTERVAL"
+        },
+        {
+          "source_id": "toyota_kenya_vehicle_checklist",
+          "market": "Kenya",
+          "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
+        },
+        {
+          "source_id": "toyota_kenya_toyotacare",
+          "market": "Kenya",
+          "cadence": "Every 5,000 km; ToyotaCare free service contract 24 months/20,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PLAN"
+        },
+        {
+          "source_id": "toyota_uganda_vehicle_checklist",
+          "market": "Uganda",
+          "cadence": "Every 6 months or 5,000 km, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_tanzania_faq",
+          "market": "Tanzania",
+          "cadence": "Every 6 months or 5,000 km, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_tanzania_value_plus",
+          "market": "Tanzania",
+          "cadence": "5,000 km intervals; first service after 1,000 km under Value+ plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PLAN"
+        },
+        {
+          "source_id": "toyota_rwanda_faq",
+          "market": "Rwanda",
+          "cadence": "Every 5,000 km or 6 months, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_rwanda_vehicle_checklist",
+          "market": "Rwanda",
+          "cadence": "Every 6 months or 5,000 km; daily pre-operation checks",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_rwanda_service_brochure",
+          "market": "Rwanda",
+          "cadence": "Annual health/safety check; intermediate check annually/10,000 km normal or 5,000 km severe",
+          "classification": "REGIONAL_DISTRIBUTOR_CHECK_CADENCE"
+        }
+      ],
+      "unresolved": [
+        "Do not generalize the 15,000 km/12 month oil+filter interval to all frame lengths, non-Japan markets or severe-duty schedules without matching maintenance note. Kenya dust/load/stop-start operation requires Toyota severe-condition schedule confirmation.",
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow the exact market-specific Maintenance Note and severe-use table."
+      ]
+    },
+    "fluids_engine_trans": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "pp.389–390",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "oil_change_only_l": 7,
+          "oil_and_filter_l": 7.5,
+          "oil_recommended": "Toyota Genuine Motor Oil C5 0W-20",
+          "specification": "ACEA C5",
+          "alternatives": [
+            {
+              "oil": "Toyota Genuine Motor Oil DL-1 0W-30",
+              "specification": "JASO DL-1"
+            },
+            {
+              "oil": "Toyota Genuine Motor Oil DL-1 5W-30",
+              "specification": "JASO DL-1"
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_SPEC"
+        },
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "p.393",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "transmission_fluid": "Toyota Genuine Auto Fluid Type T-IV",
+          "capacity_l": 13.1,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        },
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "p.393",
+          "market": "Japan",
+          "rear_differential_fluid": "Toyota Genuine Hypoid Gear Oil SX",
+          "specification": "API GL-5 SAE 85W-90",
+          "capacity_l": 3.8,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        }
+      ],
+      "unresolved": [
+        "Transmission fluid capacity is reference fill quantity; Toyota instructs dealer replacement. Confirm vehicle's exact gearbox and service procedure before workshop use. Oil quantity is reference drain/refill; dipstick final level governs."
+      ]
+    },
+    "fluids_coolant": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "pp.391–392",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_options": [
+            {
+              "concentration_percent": 30,
+              "freeze_protection_c": -12
+            },
+            {
+              "concentration_percent": 50,
+              "freeze_protection_c": -35
+            }
+          ],
+          "capacities_l_by_frame_and_heater": {
+            "short_frame": {
+              "standard_no_reheat": 16.9,
+              "cold_spec_power_heater_not_fitted": 18.6,
+              "cold_spec_power_heater_fitted": 20.6,
+              "reheat_standard": 17.9,
+              "reheat_cold_spec_heater_not_fitted": 19.6,
+              "reheat_cold_spec_heater_fitted": 21.6
+            },
+            "long_frame": {
+              "standard_no_reheat": 17.3,
+              "cold_spec_power_heater_not_fitted": 19,
+              "cold_spec_power_heater_fitted": 22.4,
+              "reheat_standard": 18.3,
+              "reheat_cold_spec_heater_not_fitted": 20,
+              "reheat_cold_spec_heater_fitted": 23.4
+            },
+            "super_long_frame": {
+              "standard_no_reheat": 16.9,
+              "cold_spec_power_heater_not_fitted": 19.8,
+              "cold_spec_power_heater_fitted": 22.6,
+              "reheat_standard": 17.9,
+              "reheat_cold_spec_heater_not_fitted": 20.8,
+              "reheat_cold_spec_heater_fitted": 23.6
+            }
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        }
+      ],
+      "unresolved": [
+        "Capacity varies by frame, heater and reheat equipment. Confirm vehicle equipment before refill; these are Japan manual values, not generic Coaster capacities."
+      ]
+    },
+    "battery_spec": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "gs_yuasa_coaster_battery_fitment",
+          "market": "Japan",
+          "model_codes": [
+            "2KG-GDB60",
+            "2KG-GDB70",
+            "2KG-GDB80"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2023-03",
+          "standard": "105D31R x 2",
+          "cold": "105D31R x 2",
+          "product_spec_ref": "BATTERY-105D31R-GS-Y5-2024CAT",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_spec_ref": "BATTERY-105D31R-GS-Y5-2024CAT",
+          "capacity_ah_20hr": 84,
+          "capacity_ah_5hr": 68,
+          "cca_reported_a": 700,
+          "cca_confirmed": false,
+          "dimensions_mm": {
+            "length": 304,
+            "width": 171,
+            "case_height": 201,
+            "total_height": 222
+          },
+          "status": "PRODUCT_SPEC_CATALOGUE_REVISION_CONFLICT"
+        }
+      ],
+      "unresolved": [
+        "Toyota Coaster 2024–2025 owner manual accessed; retrieved pages contain no battery case size, chemistry, Ah, CCA or polarity specification. Do not infer from battery voltage or alternator.",
+        "GS Yuasa Y5 105D31R/L catalogue lists 700A SAE CCA, while another GS Yuasa Y5 105D31L record in the crosswalk lists 655A SAE; do not publish a confirmed CCA until model/revision and test standard are reconciled. Confirm pair quantity, tray and wiring on vehicle."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_coaster_om_2024",
+          "locator": "p.394, tyre/wheel size and cold-pressure table; p.295, tyre rotation guidance",
+          "market": "Japan",
+          "applicability": "Japan 2024-2025 diesel Coaster family; pressure values are body/grade scoped and must be checked against the vehicle placard.",
+          "tyre_size": "215/70R17.5 118/116N LT",
+          "wheel_size": "17.5x6.00",
+          "cold_pressure_kpa": {
+            "short_frame_bus_excluding_nursery": {
+              "front": 500,
+              "rear": 300
+            },
+            "nursery_bus": {
+              "front": 600,
+              "rear": 325
+            },
+            "long_frame_bus": {
+              "front": 600,
+              "rear": 325
+            },
+            "super_long_frame_bus": {
+              "front": 600,
+              "rear": 325
+            },
+            "van": null
+          },
+          "wheel_nut_torque_nm": 515,
+          "status": "OEM_OWNER_MANUAL_CONFIGURATION_SCOPED",
+          "rotation_interval_km": 5000,
+          "note": "The manual table does not provide a distinct cold-pressure value in the van row; retain null for van. Tyre size and wheel size are transcribed from the common merged cells in the table. Do not infer PCD, offset or centre bore."
+        },
+        {
+          "source_id": "cars_japan_coaster_2024_wheel_geometry",
+          "market": "Japan",
+          "production": "2024-01 to 2026-01",
+          "model_codes": [
+            "2KG-GDB60-ZRTEY",
+            "2KG-GDB70-ZXTEY",
+            "2KG-GDB70-ZXTNY",
+            "2KG-GDB80-ZXTNY",
+            "2KG-GDB60V-ZRTNY",
+            "2KG-GDB70V-ZRTNY"
+          ],
+          "fitment": {
+            "tire": "215/70R17.5",
+            "wheel": "17.5x6J",
+            "offset_mm": 120,
+            "pcd_mm": 203.2,
+            "stud_count": 5,
+            "centre_bore_mm": null
+          },
+          "status": "SECONDARY_CATALOGUE_REFERENCE_PENDING_VEHICLE_LABEL",
+          "note": "Cars Japan 2024 spec table; Toyota owner manual and EPC show 17.5x6.00 wheel. Hub bore not published. Long/standard/super-long variants retain separate tyre pressure and frame applicability."
+        }
+      ],
+      "unresolved": [
+        "Manual specifies that pressure must be confirmed on the vehicle placard; values are for the named short-frame bus group only. PCD, offset and centre bore not specified in retrieved manual. Do not apply to long/super-long frame, nursery bus or van.",
+        "The 2024–2025 manual's p.394 table provides 500/300 kPa for short-frame buses excluding nursery buses and 600/325 kPa for nursery, long-frame and super-long-frame buses. The van row has no separately stated pressure in the table; leave null and confirm the placard. PCD, offset and centre bore remain unverified.",
+        "2024 Cars Japan listing gives 215/70R17.5 for current GDB60/70/80; checkpoint-010 long-frame 225/70R17.5 candidate belongs to a different/earlier configuration or remains conflicting. Keep both scoped by exact model code and build date; confirm placard."
+      ]
+    },
+    "imagery_rights_cleared": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_COASTER",
+          "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+          "url": "https://commons.wikimedia.org/wiki/File:080003_ToyotacoasterNA220,NT407A.jpg",
+          "creator": "Him9",
+          "license": "CC BY 4.0",
+          "resolution": "4065x2710",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED",
+          "disposition": "QUARANTINED_GENERATION_UNVERIFIED",
+          "source": "https://commons.wikimedia.org/wiki/File:080003_ToyotacoasterNA220,NT407A.jpg",
+          "license_claim": "CC BY 4.0",
+          "reason": "Commons file page and pixels could not be retrieved. NA220/NT407A does not match the verified GDB60/70/80 1GD-FTV 2024–25 Japan family; equivalence not established."
+        },
+        {
+          "model": "TOYOTA_COASTER",
+          "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-GDB70L-2026",
+          "source": "https://commons.wikimedia.org/wiki/File:Toyota_Coaster_GDB70L-ZETSYR.jpg",
+          "creator": "Andyfeng25",
+          "date": "2026-07-25",
+          "dimensions_px": [
+            3020,
+            2354
+          ],
+          "model_code": "GDB70L-ZETSYR",
+          "generation": "B70 Coaster, current GDB70L family",
+          "market": "Taiwan-operated bus; model code exact",
+          "license": "CC0 1.0",
+          "commercial_use": "Commercial reuse permitted under CC0 1.0; attribution not required, recommended.",
+          "visual_inspection": "PASS — image preview shows current Coaster body and bus configuration.",
+          "caveat": "Taiwan fleet photograph; not a Japanese grade/market reference.",
+          "disposition": "CONDITIONALLY_CLEARED_CC0_PENDING_ORIGINAL_FILE_INTEGRITY"
+        }
+      ],
+      "unresolved": [
+        "Preview inspection and license metadata are not full-resolution asset clearance. Preserve attribution/share-alike where required; verify full-resolution pixels and checksum before production use."
+      ]
+    }
+  },
+  "source_ids": [
+    "toyota75",
+    "lineup2012",
+    "coaster",
+    "toyota_coaster_om_2024",
+    "toyota_coaster_catalog_2024",
+    "toyota_kenya_service_package",
+    "toyota_kenya_vehicle_checklist",
+    "toyota_kenya_service_check_2021",
+    "gs_yuasa_coaster_battery_fitment",
+    "gs_yuasa_105d31r_product",
+    "toyota_kenya_toyotacare",
+    "toyota_uganda_vehicle_checklist",
+    "toyota_tanzania_faq",
+    "toyota_tanzania_value_plus",
+    "toyota_rwanda_faq",
+    "toyota_rwanda_vehicle_checklist",
+    "toyota_rwanda_service_brochure",
+    "toyotaepc_coaster_fuel_filter",
+    "partsouq_coaster_fuel_filter",
+    "cars_japan_coaster_2024_wheel_geometry"
+  ],
+  "source_registry": {
+    "toyota75": {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/conditions/product_lineup/vehicles.html",
+      "title": "Toyota 75 Years — Product Lineup (as of June 2012)",
+      "scope": "Toyota model existence and Japan-market lineup only"
+    },
+    "lineup2012": {
+      "url": "https://www.toyota.co.jp/pages/contents/jpn/company/about_toyota/gaikyo/pdf2012/databook_jp_2012.pdf",
+      "title": "Toyota Company Overview 2012 — Product Lineup",
+      "scope": "Model-name confirmation only"
+    },
+    "coaster": {
+      "url": "https://global.toyota/en/detail/1619433",
+      "title": "Toyota improves Dyna/Toyoace 1-ton and Coaster (2004-07-29)",
+      "scope": "Coaster model update confirmation only; exact engine/chassis mapping not in retrieved excerpt"
+    },
+    "toyota_coaster_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/coaster/COASTER_OM_JP_M36772_1_2401.pdf",
+      "title": "Toyota Coaster Owner's Manual, production Jan 2024–Dec 2025, official Toyota Japan",
+      "scope": "Japanese-market diesel Coaster; exact model codes GDB60/GDB70/GDB80/GDB60V/GDB70V and 1GD-FTV; pages 389–396. Not universal to non-Japan Coaster."
+    },
+    "toyota_dyna_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25670_1_2405.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, production Jun 2024–Dec 2025, official Toyota Japan",
+      "scope": "Japanese-market 1.0-ton Dyna variants GDY231/GDY231M/GDY281/GDY281M (1GD-FTV) and TRY230 (1TR-FE); manual p.4 lists covered types/engines."
+    },
+    "toyota_dyna_catalog_2025": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/dynacargo_1t/dynacargo_1t_main_202506.pdf",
+      "title": "Toyota Dyna Cargo 1.0–1.75 ton June 2025 official specifications catalogue",
+      "scope": "Japanese-market 1.0–1.75t cargo configurations; model codes, payload, cab/body, drivetrain, transmission and engine tables."
+    },
+    "toyota_innova_om_2024": {
+      "url": "https://ownersmanual-media.toyotabharat.com/innova-crysta-om-aug-2024-1.pdf",
+      "title": "Toyota Innova Crysta Owner's Manual Aug 2024, Toyota Bharat-hosted manual",
+      "scope": "Multi-market model-code decoder: TGN140/TGN141/GUN142/GUN143; factory and destination codes; transmission code; does not itself prove every specific vehicle grade."
+    },
+    "toyota_innova_epc_2024": {
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2024/INNOVA/GUN142R-MDMSXD/category/1/vin/MHFJB8EM8R1141161",
+      "title": "Toyota EPC-derived 2024 Indonesia Innova GUN142R-MDMSXD catalogue record",
+      "scope": "Third-party EPC index; frame GUN142, engine 2GD-FTV, RHD, Indonesia, 2.4G grade, 5-speed MT, production 2020-09 onward. Corroborative parts catalogue only, not Toyota-issued manual."
+    },
+    "toyota_coaster_catalog_2024": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/coaster/coaster_main_202410.pdf",
+      "title": "Toyota Coaster October 2024 official model and grade specification catalogue",
+      "scope": "Japan 2WD Coaster bus/van model and grade codes, body lengths, seating, 6AT and 1GD-FTV output."
+    },
+    "toyota_kenya_service_package": {
+      "url": "https://toyotacfao.com/ke/en/toyota-package",
+      "title": "Toyota Kenya / CFAO — Service Packages",
+      "scope": "Kenya distributor country maintenance plan; service every 5,000 km; not model-specific oil-change interval."
+    },
+    "toyota_kenya_vehicle_checklist": {
+      "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
+      "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
+      "scope": "Kenya local checklist recommends daily pre-operation checks and regular service every 6 months or 5,000 km. General regional service guidance, not model-specific OEM fluid interval."
+    },
+    "toyota_kenya_service_check_2021": {
+      "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
+      "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
+      "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "gs_yuasa_coaster_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%BA%EF%BD%B0%EF%BD%BD%EF%BE%80%EF%BD%B0",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan Coaster B60/B70/B80, 2KG-GDB60/GDB70/GDB80, 1GD-FTV, from 2023-03; standard and cold-climate battery 105D31R x2."
+    },
+    "gs_yuasa_105d31r_product": {
+      "url": "https://www.gs-yuasa.com/en/products/pdf/For_General_passenger_cars_and_Commercial_vehicles.pdf#page=5",
+      "title": "GS Yuasa Y5 battery product technical data, commercial vehicle range",
+      "scope": "Y5-105D31R/L product row; CCA reported as 700A SAE in this catalogue. Conflict with other GS Yuasa Y5 105D31L catalog record remains open."
+    },
+    "toyota_kenya_toyotacare": {
+      "url": "https://toyotacfao.com/ke/en/toyota-care",
+      "title": "ToyotaCare — Toyota Kenya",
+      "scope": "Kenya distributor service plan every 5,000 km, adapted to local driving conditions; 24 months/20,000 km free-service contract."
+    },
+    "toyota_uganda_vehicle_checklist": {
+      "url": "https://www.toyota.co.ug/en/news/toyota-uganda/vehicle-checklist",
+      "title": "Toyota Uganda — Vehicle Checklist",
+      "scope": "Uganda distributor recommends every 6 months or 5,000 km, whichever first."
+    },
+    "toyota_tanzania_faq": {
+      "url": "https://toyota.co.tz/faq-2/",
+      "title": "Toyota Tanzania — FAQ",
+      "scope": "Tanzania distributor recommends every 6 months or 5,000 km."
+    },
+    "toyota_tanzania_value_plus": {
+      "url": "https://old.toyota.co.tz/fileadmin/downloads/Toyota_Tanzania_Value_Plus_Terms.pdf",
+      "title": "Toyota Tanzania Value+ Terms",
+      "scope": "Service-plan intervals every 5,000 km, including first 1,000 km."
+    },
+    "toyota_rwanda_faq": {
+      "url": "https://www.toyotarwanda.com/en/faq",
+      "title": "Toyota Rwanda — FAQ",
+      "scope": "Rwanda distributor recommends every 5,000 km or 6 months."
+    },
+    "toyota_rwanda_vehicle_checklist": {
+      "url": "https://www.toyotarwanda.com/en/news/toyota-rwanda/vehicle-checklist",
+      "title": "Toyota Rwanda — Vehicle Checklist",
+      "scope": "Rwanda distributor reiterates 6 months or 5,000 km and daily checks."
+    },
+    "toyota_rwanda_service_brochure": {
+      "url": "https://www.toyotarwanda.com/media/gamme/modeles/files/153716eae38d773f1bc09a210c74e504.pdf#page=8",
+      "title": "Toyota Rwanda — Quality Service Brochure",
+      "scope": "Annual health check; intermediate check yearly/10,000 km normal or 5,000 km severe."
+    },
+    "toyotaepc_coaster_fuel_filter": {
+      "url": "https://toyotaepc.com/toyota/coaster/JP/fuel-filter",
+      "title": "ToyotaEPC — Coaster Japan Fuel Filter diagram",
+      "scope": "Japan Coaster 2017-present; 1GD-FTV GDB60/GDB70/GDB80."
+    },
+    "partsouq_coaster_fuel_filter": {
+      "url": "https://partsouq.com/catalogs/toyota/diagram/vin/jtgacab80s6002368/ci1sx/engine-fuel-tool-s6pcgx/fuel-filter-d6pjwh/plain/",
+      "title": "PartSouq — Toyota Coaster 2025 fuel filter diagram",
+      "scope": "2025 Coaster GDB60/GDB70; lists element 23390-51080 and other fuel-filter components; not a confirmed replacement of 23300-V4010."
+    },
+    "cars_japan_coaster_2024_wheel_geometry": {
+      "url": "https://cars-japan.net/wheel/yea00100242024.html",
+      "title": "Cars Japan — Coaster 2024 factory wheel specification table",
+      "scope": "2024-01 to 2026-01 Japan 2KG-GDB60/GDB70/GDB80 bus and van variants; secondary catalog-derived wheel geometry, not Toyota factory FAQ."
+    }
+  },
+  "unresolved_exceptions": [
+    [
+      "Exact chassis/model-type codes, market-specific engine/transmission, seating/body derivatives, production intervals and all technical slices are not established by retrieved Toyota primary material. Keep the three JDM configuration references as unverified leads; image reference is identity-only."
+    ]
+  ],
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_COASTER-REG008",
+        "batch": "008",
+        "market": "JP",
+        "type_approval": "2KG-GDB60",
+        "engine": "1GD (as reported)",
+        "displacement_cc": 2754,
+        "power_kw": 110,
+        "transmission": "6AT",
+        "scope": "MLIT 2026 heavy-bus table row 9; type approval is not chassis-prefix proof."
+      },
+      {
+        "ref": "VIC-TOYOTA_COASTER-025",
+        "batch": "025",
+        "market": "JP catalogue",
+        "frame": "BZB40",
+        "type_code": "NBG-BZB40",
+        "engine": "1BZ-FPE",
+        "displacement_cc": 4100,
+        "fuel": "LP",
+        "drivetrain": "2WD",
+        "period": "2007-08 to 2017-01",
+        "scope": "VIC 2019 p.25; supplier application only."
+      }
+    ],
+    "parts": [],
+    "maintenance": [],
+    "tyres": [
+      {
+        "ref": "TYRE-TOYOTA_COASTER-052",
+        "batch": "052",
+        "market": "Zambia",
+        "scope": "June 2024 30-seat Coaster bus; tyre size 215/70 R17.5-Y H; no approval/pressure/substitution."
+      }
+    ],
+    "imagery": [
+      {
+        "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+        "batch": "015",
+        "scope": "Wikidata/Commons label association only; no generation or visual verification."
+      }
+    ],
+    "quarantine": [
+      "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile."
+    ]
+  },
+  "engine_oil_reference_candidates": [],
+  "tyre_wheel_reference_candidates": [
+    {
+      "model": "TOYOTA_COASTER",
+      "ref": "TYRE-TOYOTA_COASTER-052",
+      "source": "https://www.toyotazambia.co.zm/wp-content/uploads/2024/07/June-2024-Coaster-Spec.pdf",
+      "locator": "June 2024 Coaster bus 30 seats",
+      "market": "Zambia",
+      "size": "215/70 R17.5-Y H",
+      "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+    }
+  ],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_COASTER",
+      "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+      "url": "https://commons.wikimedia.org/wiki/File:080003_ToyotacoasterNA220,NT407A.jpg",
+      "creator": "Him9",
+      "license": "CC BY 4.0",
+      "resolution": "4065x2710",
+      "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED",
+      "disposition": "QUARANTINED_GENERATION_UNVERIFIED",
+      "source": "https://commons.wikimedia.org/wiki/File:080003_ToyotacoasterNA220,NT407A.jpg",
+      "license_claim": "CC BY 4.0",
+      "reason": "Commons file page and pixels could not be retrieved. NA220/NT407A does not match the verified GDB60/70/80 1GD-FTV 2024–25 Japan family; equivalence not established."
+    },
+    {
+      "model": "TOYOTA_COASTER",
+      "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-GDB70L-2026",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Coaster_GDB70L-ZETSYR.jpg",
+      "creator": "Andyfeng25",
+      "date": "2026-07-25",
+      "dimensions_px": [
+        3020,
+        2354
+      ],
+      "model_code": "GDB70L-ZETSYR",
+      "generation": "B70 Coaster, current GDB70L family",
+      "market": "Taiwan-operated bus; model code exact",
+      "license": "CC0 1.0",
+      "commercial_use": "Commercial reuse permitted under CC0 1.0; attribution not required, recommended.",
+      "visual_inspection": "PASS — image preview shows current Coaster body and bus configuration.",
+      "caveat": "Taiwan fleet photograph; not a Japanese grade/market reference.",
+      "disposition": "CONDITIONALLY_CLEARED_CC0_PENDING_ORIGINAL_FILE_INTEGRITY"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
+  "fitment_candidates": [
+    {
+      "part_number": "23300-V4010",
+      "part_name": "Fuel filter assembly",
+      "engine": "1GD-FTV",
+      "model_codes": [
+        "GDB60",
+        "GDB70",
+        "GDB80"
+      ],
+      "market": "Japan",
+      "production": "2022-01 to 2025-03",
+      "quantity": 1,
+      "source_id": "toyotaepc_coaster_fuel_filter",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "ToyotaEPC lists exact 1GD-FTV GDB60/70/80. End date 2025-03; do not infer continued use after this date."
+    },
+    {
+      "part_number": "23390-51080",
+      "part_name": "Fuel filter element assembly",
+      "engine": "1GD-FTV",
+      "model_codes": [
+        "GDB60",
+        "GDB70"
+      ],
+      "market": "Japan",
+      "production": "2025 Coaster catalog",
+      "quantity": 1,
+      "source_id": "partsouq_coaster_fuel_filter",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "2025 diagram lists an element-level component, not confirmed as a supersession for 23300-V4010; assembly hierarchy and VIN scope need dealer confirmation."
+    }
+  ],
+  "oem_technical_evidence": {
+    "source_ids": [
+      "toyota_coaster_om_2024"
+    ],
+    "verified_configuration": "Japan GDB60/GDB70/GDB80/GDB60V/GDB70V, 1GD-FTV, FR",
+    "not_verified": [
+      "battery size/CCA",
+      "PCD/offset/centre bore",
+      "OE parts supersessions",
+      "VIN WMI/serial decode",
+      "Kenya severe-duty schedule"
+    ]
+  },
+  "regional_maintenance_crosswalk": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/regional-maintenance-crosswalk.json"
+}

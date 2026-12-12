@@ -1,0 +1,1379 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "canonical_model_id": "TOYOTA_PREMIO",
+  "manufacturer": "TOYOTA",
+  "model": "Premio",
+  "research_date": "2026-12-12",
+  "package_status": "RESEARCH_CHECKPOINT_PARTIAL_PENDING_SOURCE_EXTRACTION",
+  "production_eligible": false,
+  "fitment_approved": false,
+  "configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_PREMIO_NZT260_1NZFE_JP_2007",
+      "generation": "Second generation T260",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "launched 2007-06-04",
+      "engine_code": "1NZ-FE",
+      "engine_displacement_cc": 1496,
+      "drivetrain": "FWD",
+      "transmission_type": "Super CVT-i",
+      "configuration_status": "OEM_LAUNCH_GRADE_FAMILY",
+      "confidence": "HIGH",
+      "source_ids": [
+        "premio"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PREMIO_ZRT260_2ZRFE_JP_2007",
+      "generation": "Second generation T260",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "launched 2007-06-04",
+      "engine_code": "2ZR-FE",
+      "engine_displacement_cc": 1797,
+      "drivetrain_options": [
+        "FWD",
+        "4WD"
+      ],
+      "transmission_type": "Super CVT-i",
+      "configuration_status": "OEM_LAUNCH_GRADE_FAMILY",
+      "confidence": "HIGH",
+      "source_ids": [
+        "premio"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PREMIO_T260_JP_2016_NZT260_ZRT260_ZRT261_ZRT265",
+      "generation": "T260 second-generation Premio, Japan",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2007-06 to 2019-09; 2016 manual revision",
+      "chassis_model_codes": [
+        "DBA-NZT260",
+        "DBA-ZRT260",
+        "DBA-ZRT261",
+        "DBA-ZRT265"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "model_codes": [
+            "NZT260"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "2ZR-FAE",
+          "displacement_cc": 1797,
+          "model_codes": [
+            "ZRT260"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "2ZR-FAE",
+          "displacement_cc": 1797,
+          "model_codes": [
+            "ZRT265"
+          ],
+          "drive": "4WD"
+        },
+        {
+          "engine_code": "3ZR-FAE",
+          "displacement_cc": 1986,
+          "model_codes": [
+            "ZRT261"
+          ],
+          "drive": "FF"
+        }
+      ],
+      "transmission": "Super CVT-i",
+      "configuration_status": "OEM_OWNER_MANUAL_AND_TOYOTA_UCAR_VERIFIED",
+      "source_ids": [
+        "toyota_premio_om_2016",
+        "toyota_premio_u_car_2016"
+      ]
+    }
+  ],
+  "slice_evidence": {
+    "vin_identity": {
+      "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+      ]
+    },
+    "model_variant_identity": {
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.366",
+          "market": "Japan",
+          "codes": [
+            [
+              "NZT260",
+              "1NZ-FE",
+              "FF"
+            ],
+            [
+              "ZRT260",
+              "2ZR-FAE",
+              "FF"
+            ],
+            [
+              "ZRT265",
+              "2ZR-FAE",
+              "4WD"
+            ],
+            [
+              "ZRT261",
+              "3ZR-FAE",
+              "FF"
+            ]
+          ]
+        }
+      ],
+      "unresolved": [
+        "The 2016 manual revision covers the T260 family; confirm actual build month and grade."
+      ]
+    },
+    "oem_parts_context": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "category": "Ignition coil",
+          "supplier_brand": "NGK",
+          "supplier_part_number": "U5166",
+          "stock_number": "48542",
+          "engine": "1NZ-FE",
+          "frame": "NZT260",
+          "market": "Japan",
+          "quantity_required": 4,
+          "oe_reference": "90919-02248",
+          "oe_period": "2007-05 to 2010-10",
+          "source_ids": [
+            "toyota_premio_epc"
+          ],
+          "status": "EPC_REFERENCE_VERIFIED"
+        },
+        {
+          "category": "Ignition coil",
+          "supplier_brand": "NGK",
+          "supplier_part_number": "U5166",
+          "stock_number": "48542",
+          "engine": "1NZ-FE",
+          "frame": "NZT260",
+          "market": "Japan",
+          "quantity_required": 4,
+          "oe_reference": "90919-02260",
+          "oe_period": "from 2010-10; replaces 90919-02248",
+          "supplier_catalogue_period": "2007-06 to 2014-08",
+          "source_ids": [
+            "toyota_premio_epc",
+            "ngk_premio_coil"
+          ],
+          "status": "EPC_SUPERSESSION_AND_SUPPLIER_CROSS_REFERENCE_CONFLICT_REVIEW"
+        },
+        {
+          "part_number": "90919-02248",
+          "part_name": "Ignition coil assembly",
+          "engine": "1NZ-FE",
+          "model_codes": [
+            "NZT260"
+          ],
+          "market": "Japan",
+          "production": "2007-05 to 2010-10",
+          "quantity": 4,
+          "source_id": "toyotaepc_premio_ignition",
+          "status": "EPC_CATALOGUE_HISTORICAL_PART",
+          "replaced_by": "90919-02260"
+        },
+        {
+          "part_number": "90919-02260",
+          "part_name": "Ignition coil assembly",
+          "engine": "1NZ-FE",
+          "model_codes": [
+            "NZT260"
+          ],
+          "market": "Japan",
+          "production": "from 2010-10",
+          "quantity": 4,
+          "source_id": "toyotaepc_premio_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "replaces": "90919-02248",
+          "note": "NGK supplier timeline differs; keep prior 2007-2010 Toyota EPC timeline and supplier interchange quarantined."
+        },
+        {
+          "part_number": "90919-02252",
+          "part_name": "Ignition coil assembly",
+          "engine": "2ZR-FAE/3ZR-FAE",
+          "model_codes": [
+            "ZRT260",
+            "ZRT265",
+            "ZRT261"
+          ],
+          "market": "Japan",
+          "production": "2007-05 to 2010-07",
+          "quantity": 4,
+          "source_id": "toyotaepc_premio_ignition",
+          "status": "EPC_CATALOGUE_HISTORICAL_PART",
+          "replaced_by": "90919-02258"
+        },
+        {
+          "part_number": "90919-02258",
+          "part_name": "Ignition coil assembly",
+          "engine": "2ZR-FAE/3ZR-FAE",
+          "model_codes": [
+            "ZRT260",
+            "ZRT265",
+            "ZRT261"
+          ],
+          "market": "Japan",
+          "production": "from 2010-07",
+          "quantity": 4,
+          "source_id": "toyotaepc_premio_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "replaces": "90919-02252"
+        },
+        {
+          "part_number": "90919-01253",
+          "part_name": "Spark plug",
+          "engine": "2ZR-FAE/3ZR-FAE",
+          "model_codes": [
+            "ZRT260",
+            "ZRT265",
+            "ZRT261"
+          ],
+          "market": "Japan",
+          "production": "2007-05 to 2015-03",
+          "quantity": 4,
+          "source_id": "toyotaepc_premio_ignition",
+          "status": "EPC_CATALOGUE_HISTORICAL_PART",
+          "replaced_by": "90919-01275"
+        },
+        {
+          "part_number": "90919-01275",
+          "part_name": "Spark plug",
+          "engine": "2ZR-FAE/3ZR-FAE",
+          "model_codes": [
+            "ZRT260",
+            "ZRT265",
+            "ZRT261"
+          ],
+          "market": "Japan",
+          "production": "from 2015-04",
+          "quantity": 4,
+          "source_id": "toyotaepc_premio_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "replaces": "90919-01253"
+        }
+      ],
+      "unresolved": [
+        "Toyota EPC and NGK application dates differ for 2007–2010 NZT260. 90919-02260 is EPC replacement from 10/2010; confirm Toyota VIN-specific applicability for pre-10/2010 cars before supply. No fitment approved.",
+        "1NZ-FE ignition-coil timeline conflicts with NGK application list; retain Toyota EPC split 90919-02248 to 2010-10 then 02260, and quarantine supplier cross-reference until Toyota dealer VIN lookup."
+      ]
+    },
+    "vin_history_context": {
+      "status": "MODEL_LEVEL_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+      ]
+    },
+    "aliases_cross_reference": {
+      "status": "PARTIAL",
+      "claims": [],
+      "unresolved": [
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+      ]
+    },
+    "regional_relevance": {
+      "status": "PARTIAL",
+      "claims": [
+        {
+          "market": "Japan",
+          "basis": "Toyota primary launch/lineage material",
+          "source_ids": [
+            "premio"
+          ]
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km.",
+          "applicability": "Toyota Kenya dealer network inspection guidance; model-specific service requirements remain separate."
+        },
+        {
+          "crosswalk": "regional-maintenance-crosswalk.json",
+          "market_scope": [
+            "Kenya",
+            "Tanzania",
+            "Rwanda",
+            "Uganda"
+          ],
+          "classification": "REGIONAL_DISTRIBUTOR_GUIDANCE_SEPARATE_FROM_OEM_INTERVALS",
+          "summary": "Kenya inspection guidance documented; Tanzania/Rwanda service channels confirmed but intervals unpublished; Uganda interval not verified."
+        }
+      ],
+      "unresolved": [
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+        "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+        "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+      ]
+    },
+    "provenance_confidence": {
+      "status": "RECORDED",
+      "claims": [
+        {
+          "source_id": "premio",
+          "source_url": "https://global.toyota/en/detail/279186",
+          "source_title": "Toyota launches redesigned Premio and Allion (2007-06-04)",
+          "scope": "Second-generation Japan Premio: 1NZ-FE 1.5L FWD; 2ZR-FE 1.8L FWD/4WD; Super CVT-i"
+        },
+        {
+          "claim": "ignition coil OE cross-reference",
+          "source_ids": [
+            "toyota_premio_epc"
+          ],
+          "confidence": "HIGH_FOR_CATALOGUE_REFERENCE_NOT_VEHICLE_FITMENT"
+        },
+        {
+          "claim": "ignition coil OE cross-reference",
+          "source_ids": [
+            "toyota_premio_epc",
+            "ngk_premio_coil"
+          ],
+          "confidence": "HIGH_FOR_CATALOGUE_REFERENCE_NOT_VEHICLE_FITMENT"
+        }
+      ],
+      "unresolved": [
+        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+      ]
+    },
+    "specs_configuration": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "profile_key": "TOYOTA_PREMIO_NZT260_1NZFE_JP_2007",
+          "generation": "Second generation T260",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "launched 2007-06-04",
+          "engine_code": "1NZ-FE",
+          "engine_displacement_cc": 1496,
+          "drivetrain": "FWD",
+          "transmission_type": "Super CVT-i",
+          "configuration_status": "OEM_LAUNCH_GRADE_FAMILY",
+          "confidence": "HIGH",
+          "source_ids": [
+            "premio"
+          ]
+        },
+        {
+          "profile_key": "TOYOTA_PREMIO_ZRT260_2ZRFE_JP_2007",
+          "generation": "Second generation T260",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "launched 2007-06-04",
+          "engine_code": "2ZR-FE",
+          "engine_displacement_cc": 1797,
+          "drivetrain_options": [
+            "FWD",
+            "4WD"
+          ],
+          "transmission_type": "Super CVT-i",
+          "configuration_status": "OEM_LAUNCH_GRADE_FAMILY",
+          "confidence": "HIGH",
+          "source_ids": [
+            "premio"
+          ]
+        },
+        {
+          "ref": "JP-TOYOTA_PREMIO-001",
+          "batch": "002",
+          "market": "JP",
+          "frame": "NZT260",
+          "engine": "1NZ-FE",
+          "grade": "1.5F",
+          "drivetrain": "FWD",
+          "transmission": "Super CVT-i",
+          "scope": "Toyota 2007-06 launch table + NGK frame application."
+        },
+        {
+          "ref": "CAP-OIL-TOYOTA_PREMIO-028",
+          "batch": "028",
+          "market": "JP supplier",
+          "frame": "ZRT261",
+          "engine": "3ZR-FAE",
+          "period": "2016-06 to 2021-03",
+          "scope": "CAP-OIL 2024 p.18; supplier oil application only."
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.366",
+          "market": "Japan",
+          "codes": [
+            "NZT260",
+            "ZRT260",
+            "ZRT261",
+            "ZRT265"
+          ],
+          "engines": [
+            "1NZ-FE",
+            "2ZR-FAE",
+            "3ZR-FAE"
+          ],
+          "drivetrain": [
+            "FF",
+            "4WD"
+          ],
+          "transmission": "Super CVT-i"
+        }
+      ],
+      "unresolved": [
+        "2016 manual applies to Japan T260; model-year and grade check required."
+      ]
+    },
+    "maintenance_regional": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_PREMIO",
+          "ref": "CAP-OIL-TOYOTA_PREMIO-028",
+          "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+          "locator": "p.18 / ZRT261 / 3ZR-FAE / 2016-06 to 2021-03",
+          "oil_only_l": 3.9,
+          "oil_filter_l": 4.2,
+          "viscosity_tokens": [
+            "0W-20"
+          ],
+          "market": "Japan supplier catalogue",
+          "status": "PENDING_OEM_VERIFICATION"
+        },
+        {
+          "source_id": "toyota_kenya_service_package",
+          "market": "Kenya",
+          "recommendation": "Service every 5,000 km according to country maintenance plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_CADENCE_NOT_OIL_CHANGE_INTERVAL"
+        },
+        {
+          "source_id": "toyota_kenya_vehicle_checklist",
+          "market": "Kenya",
+          "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.285",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval": "At every regular inspection",
+          "classification": "OEM_MAINTENANCE_TASK_NOT_FIXED_KM_INTERVAL"
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
+        },
+        {
+          "source_id": "toyota_kenya_toyotacare",
+          "market": "Kenya",
+          "cadence": "Every 5,000 km; ToyotaCare free service contract 24 months/20,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PLAN"
+        },
+        {
+          "source_id": "toyota_uganda_vehicle_checklist",
+          "market": "Uganda",
+          "cadence": "Every 6 months or 5,000 km, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_tanzania_faq",
+          "market": "Tanzania",
+          "cadence": "Every 6 months or 5,000 km, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_tanzania_value_plus",
+          "market": "Tanzania",
+          "cadence": "5,000 km intervals; first service after 1,000 km under Value+ plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PLAN"
+        },
+        {
+          "source_id": "toyota_rwanda_faq",
+          "market": "Rwanda",
+          "cadence": "Every 5,000 km or 6 months, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_rwanda_vehicle_checklist",
+          "market": "Rwanda",
+          "cadence": "Every 6 months or 5,000 km; daily pre-operation checks",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_rwanda_service_brochure",
+          "market": "Rwanda",
+          "cadence": "Annual health/safety check; intermediate check annually/10,000 km normal or 5,000 km severe",
+          "classification": "REGIONAL_DISTRIBUTOR_CHECK_CADENCE"
+        }
+      ],
+      "unresolved": [
+        "Supplier oil refill references only; no OEM service interval validated.",
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
+        "Periodic maintenance schedule is in separate Maintenance Note; engine oil interval not published in this manual.",
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+      ]
+    },
+    "fluids_engine_trans": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.360",
+          "oil": "Toyota Castle Motor Oil SN 0W-20/5W-20/5W-30/10W-30 for 1NZ-FE; SN 5W-20/5W-30/10W-30 for 2ZR-FAE and 3ZR-FAE",
+          "capacity_l": {
+            "1NZ-FE": {
+              "drain": 3.4,
+              "filter": 3.7
+            },
+            "2ZR-FAE": {
+              "drain": 3.9,
+              "filter": 4.2
+            },
+            "3ZR-FAE": {
+              "drain": 3.9,
+              "filter": 4.2
+            }
+          }
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.362",
+          "cvt_fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": {
+            "1NZ-FE_FF": 7.5,
+            "2ZR-FAE_FF": 8,
+            "2ZR-FAE_4WD": 7.9,
+            "3ZR-FAE_FF": 8.7
+          }
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.363",
+          "rear_differential": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": 0.5,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.363",
+          "transfer_fluid": "Toyota Genuine Gear Oil Super API GL-5 SAE 75W-90",
+          "capacity_l": 0.9,
+          "applicability": "4WD only"
+        }
+      ],
+      "unresolved": [
+        "Reference refill values; Toyota instructs CVT fluid replacement at dealer. Japan T260 only."
+      ]
+    },
+    "fluids_coolant": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.362",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "1NZ-FE": 5.3,
+            "2ZR-FAE": 5.4,
+            "3ZR-FAE": 5.4
+          }
+        }
+      ],
+      "unresolved": [
+        "Reference capacity only; Japan T260."
+      ]
+    },
+    "battery_spec": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_premio_nzt260",
+          "applicability": "NZT260 1.5L 2WD; ZRT260 page also reports 15x6J+45/5H-100/54mm",
+          "battery_type_code": "46B24L",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "gs_yuasa_premio_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NZT260"
+          ],
+          "engine": "1NZ-FE 1.5L",
+          "year": "2008-2012",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_premio_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NZT260"
+          ],
+          "engine": "1NZ-FE 1.5L",
+          "year": "2014",
+          "standard": "Q55",
+          "cold": "Q55",
+          "product_spec_refs": [
+            "BATTERY-Q55-GS-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_premio_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZRT260"
+          ],
+          "engine": "2ZR-FE/2ZR-FAE 1.8L",
+          "year": "2008",
+          "standard": "46B24L",
+          "cold": "46B24L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_premio_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZRT260"
+          ],
+          "engine": "2ZR-FAE 1.8L",
+          "year": "2010",
+          "standard": "55D23L-C",
+          "cold": "55D23L-C",
+          "product_spec_refs": [],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_premio_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZRT260",
+            "ZRT265"
+          ],
+          "engine": "2ZR-FAE 1.8L",
+          "year": "2012-2014",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_premio_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZRT265"
+          ],
+          "engine": "2ZR-FE 1.8L 4WD",
+          "year": "2008",
+          "standard": "46B24L",
+          "cold": "46B24L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_premio_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZRT265"
+          ],
+          "engine": "2ZR-FAE 1.8L 4WD",
+          "year": "2010",
+          "standard": "55D23L-C",
+          "cold": "55D23L-C",
+          "product_spec_refs": [],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_premio_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZRT261"
+          ],
+          "engine": "3ZR-FAE 2.0L",
+          "year": "2008-2014",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBA-NZT260",
+          "engine": "1NZ-FE",
+          "start": "2014-09",
+          "environment": "ISS",
+          "standard": "Q-55",
+          "cold": "Q-55",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBA-ZRT265",
+          "engine": "2ZR-FAE",
+          "drive": "4WD",
+          "start": "2014-09",
+          "standard": "46B24L",
+          "cold": "46B24L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBA-ZRT260",
+          "engine": "2ZR-FAE",
+          "drive": "2WD",
+          "start": "2012-12",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBA-ZRT265",
+          "engine": "2ZR-FAE",
+          "drive": "4WD",
+          "start": "2012-12",
+          "standard": "55D23L",
+          "cold": "55D23L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBA-ZRT260/265",
+          "engine": "2ZR-FAE",
+          "start": "2010-04",
+          "standard": "55D23L-C",
+          "cold": "55D23L-C",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vehicle_fitment",
+          "market": "Japan",
+          "model_code": "DBA-NZT260",
+          "engine": "1NZ-FE",
+          "start": "2008-09",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        }
+      ],
+      "unresolved": [
+        "Owner manual battery-care section does not provide starter battery chemistry, case size, Ah, CCA or polarity.",
+        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.364",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "185/65R15 88S",
+              "wheel": "15x6J",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            },
+            {
+              "size": "195/65R15 91S",
+              "wheel": "15x6J",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            },
+            {
+              "size": "195/55R16 87V",
+              "wheel": "16x6J",
+              "front_kpa": 220,
+              "rear_kpa": 200
+            }
+          ],
+          "spares": [
+            {
+              "size": "T125/70D16 96M",
+              "wheel": "16x4T",
+              "pressure_kpa": 420
+            },
+            {
+              "size": "T135/80D16 101M",
+              "wheel": "16x4T",
+              "pressure_kpa": 420
+            }
+          ]
+        },
+        {
+          "source_id": "toyota_premio_nzt260",
+          "applicability": "NZT260 1.5L 2WD; ZRT260 page also reports 15x6J+45/5H-100/54mm",
+          "tyre_size": "185/65R15",
+          "original_wheel": "15x6J",
+          "offset_mm": 45,
+          "pcd": "5H-100",
+          "centre_bore_mm": 54,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_premio_factory_wheels_2012",
+          "market": "Japan",
+          "production": "2012-12 revision onward",
+          "factory_fitments": [
+            {
+              "grade": "1.5F/1.5F EX/1.5F L",
+              "drive": "2WD",
+              "size": "185/65R15 88S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "1.8X",
+              "drive": "2WD/4WD",
+              "size": "195/65R15 91S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "2.0G/2.0G EX",
+              "drive": "2WD",
+              "size": "195/55R16 86V",
+              "wheel": "16x6J",
+              "offset_mm": 45
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 5,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_premio_factory_wheels_2016",
+          "market": "Japan",
+          "production": "2016-06 facelift onward",
+          "factory_fitments": [
+            {
+              "grade": "1.5F",
+              "drive": "2WD",
+              "size": "185/65R15 88S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "1.8X",
+              "drive": "2WD/4WD",
+              "size": "195/65R15 91S",
+              "wheel": "15x6J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "2.0G",
+              "drive": "2WD",
+              "size": "195/55R16 87V",
+              "wheel": "16x6J",
+              "offset_mm": 45
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 5,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        }
+      ],
+      "unresolved": [
+        "Manual does not specify PCD, offset or centre bore; confirm exact grade placard and hub before wheel interchange.",
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+        "Premio tyre/wheel fitment is grade/drive dependent; 2.0G 16-inch and 1.5F/1.8X 15-inch packages are distinct. Use actual placard for cold pressure."
+      ]
+    },
+    "imagery_rights_cleared": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_PREMIO",
+          "ref": "IMAGE-IDENTITY-TOYOTA_PREMIO-COMMONS-2026",
+          "disposition": "CONDITIONAL_METADATA_REVIEW_PIXELS_PENDING",
+          "source": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Premio_(T260)_1.5F_sedan_(2016-01-07)_01.jpg",
+          "creator": "EurovisionNim",
+          "date": "2016-01-07",
+          "dimensions_px": [
+            4210,
+            2041
+          ],
+          "generation": "Second-generation T260, NZT260 1.5F",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "commercial_use": "Permitted with attribution and share-alike for adaptations.",
+          "reason": "Metadata identifies NZT260 chassis and 2008 1.5F, matching the existing T260 profile. Original pixels not retrieved."
+        },
+        {
+          "model": "TOYOTA_PREMIO",
+          "ref": "IMAGE-IDENTITY-TOYOTA_PREMIO-NZT260-2016-02",
+          "source": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Premio_(T260)_1.5F_sedan_(2016-01-07)_02.jpg",
+          "creator": "EurovisionNim",
+          "date": "2016-01-07",
+          "dimensions_px": [
+            4165,
+            2154
+          ],
+          "chassis": "NZT260",
+          "engine": "1NZ-FE",
+          "generation": "Second-generation T260 1.5F",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "commercial_use": "CC BY-SA 4.0 permits commercial reuse with attribution, license link and change notice; adaptations share alike.",
+          "visual_inspection": "PASS — rear preview shows Premio badge; Commons description confirms NZT260 and 2008 build.",
+          "disposition": "CONDITIONAL_COMMERCIAL_USE_WITH_ATTRIBUTION_SHAREALIKE"
+        }
+      ],
+      "unresolved": [
+        "Preview inspection and license metadata are not full-resolution asset clearance. Verify original file pixels/checksum and apply required attribution/share-alike before production use."
+      ]
+    }
+  },
+  "source_ids": [
+    "premio",
+    "toyota_kenya_service_package",
+    "toyota_kenya_vehicle_checklist",
+    "toyota_premio_om_2016",
+    "toyota_premio_u_car_2016",
+    "toyota_premio_nzt260",
+    "gs_yuasa_premio_battery_fitment",
+    "toyota_kenya_service_check_2021",
+    "gs_yuasa_vehicle_fitment",
+    "toyota_kenya_toyotacare",
+    "toyota_uganda_vehicle_checklist",
+    "toyota_tanzania_faq",
+    "toyota_tanzania_value_plus",
+    "toyota_rwanda_faq",
+    "toyota_rwanda_vehicle_checklist",
+    "toyota_rwanda_service_brochure",
+    "toyotaepc_premio_ignition",
+    "partsouq_premio_ignition",
+    "toyotaepc_ractis_ignition",
+    "toyotaepc_raize_ignition",
+    "toyota_premio_factory_wheels_2012",
+    "toyota_premio_factory_wheels_2016"
+  ],
+  "source_registry": {
+    "premio": {
+      "url": "https://global.toyota/en/detail/279186",
+      "title": "Toyota launches redesigned Premio and Allion (2007-06-04)",
+      "scope": "Second-generation Japan Premio: 1NZ-FE 1.5L FWD; 2ZR-FE 1.8L FWD/4WD; Super CVT-i"
+    },
+    "toyota_kenya_service_package": {
+      "url": "https://toyotacfao.com/ke/en/toyota-package",
+      "title": "Toyota Kenya / CFAO — Service Packages",
+      "scope": "Kenya distributor country maintenance plan; service every 5,000 km; not model-specific oil-change interval."
+    },
+    "toyota_kenya_vehicle_checklist": {
+      "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
+      "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
+      "scope": "Kenya local checklist recommends daily pre-operation checks and service every 6 months or 5,000 km. General regional service guidance."
+    },
+    "toyota_premio_epc": {
+      "url": "https://toyotaepc.com/toyota/premio-allion/JP/ignition-coil-spark-plug-glow-plug?model_dir=271160",
+      "title": "Toyota EPC-derived Premio/Allion NZT260 ignition system parts diagram",
+      "scope": "Japan Premio/Allion NZT260 1NZ-FE; original coil 90919-02248 05/2007–10/2010; 90919-02260 from 10/2010 replacing 02248."
+    },
+    "ngk_premio_coil": {
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/list.pdf#page=14",
+      "title": "NGK official ignition-coil application catalogue, page 14",
+      "scope": "Premio NZT260 1NZ-FE; U5166 stock 48542; OE cross-reference 90919-02260; 4 required; 2007-06 to 2014-08. Wider supplier application span conflicts with Toyota EPC original-number timeline."
+    },
+    "toyota_premio_om_2016": {
+      "url": "https://manual.toyota.jp/pdf/premio/premio_201606.pdf",
+      "title": "Toyota Premio Owner Manual June 2016, Toyota Japan",
+      "scope": "Japan T260 model family; owner manual technical data pages 360-364 and model code table p.366."
+    },
+    "toyota_premio_u_car_2016": {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-PREMIO/",
+      "title": "Toyota Japan official Premio model and grade catalogue",
+      "scope": "2007-2019 Japan Premio grades; NZT260/ZRT260/ZRT261/ZRT265 and CVT."
+    },
+    "toyota_premio_nzt260": {
+      "url": "https://fitment.tokyo/en/cars/toyota/premio/nzt260",
+      "title": "FITMENT LAB Japan original wheel/battery reference data",
+      "scope": "NZT260 1.5L 2WD; ZRT260 page also reports 15x6J+45/5H-100/54mm; source explicitly labels values as unverified reference data, not OEM fitment approval."
+    },
+    "gs_yuasa_premio_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
+    },
+    "toyota_kenya_service_check_2021": {
+      "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
+      "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
+      "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "gs_yuasa_vehicle_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A",
+      "title": "GS Yuasa Japan official vehicle battery application database",
+      "scope": "Japan-market Toyota model-code/engine/year/grade-specific standard and cold-climate battery application. Applicability is limited to rows reproduced in the attached research checkpoint."
+    },
+    "toyota_kenya_toyotacare": {
+      "url": "https://toyotacfao.com/ke/en/toyota-care",
+      "title": "ToyotaCare — Toyota Kenya",
+      "scope": "Kenya distributor service plan every 5,000 km, adapted to local driving conditions; 24 months/20,000 km free-service contract."
+    },
+    "toyota_uganda_vehicle_checklist": {
+      "url": "https://www.toyota.co.ug/en/news/toyota-uganda/vehicle-checklist",
+      "title": "Toyota Uganda — Vehicle Checklist",
+      "scope": "Uganda distributor recommends every 6 months or 5,000 km, whichever first."
+    },
+    "toyota_tanzania_faq": {
+      "url": "https://toyota.co.tz/faq-2/",
+      "title": "Toyota Tanzania — FAQ",
+      "scope": "Tanzania distributor recommends every 6 months or 5,000 km."
+    },
+    "toyota_tanzania_value_plus": {
+      "url": "https://old.toyota.co.tz/fileadmin/downloads/Toyota_Tanzania_Value_Plus_Terms.pdf",
+      "title": "Toyota Tanzania Value+ Terms",
+      "scope": "Service-plan intervals every 5,000 km, including first 1,000 km."
+    },
+    "toyota_rwanda_faq": {
+      "url": "https://www.toyotarwanda.com/en/faq",
+      "title": "Toyota Rwanda — FAQ",
+      "scope": "Rwanda distributor recommends every 5,000 km or 6 months."
+    },
+    "toyota_rwanda_vehicle_checklist": {
+      "url": "https://www.toyotarwanda.com/en/news/toyota-rwanda/vehicle-checklist",
+      "title": "Toyota Rwanda — Vehicle Checklist",
+      "scope": "Rwanda distributor reiterates 6 months or 5,000 km and daily checks."
+    },
+    "toyota_rwanda_service_brochure": {
+      "url": "https://www.toyotarwanda.com/media/gamme/modeles/files/153716eae38d773f1bc09a210c74e504.pdf#page=8",
+      "title": "Toyota Rwanda — Quality Service Brochure",
+      "scope": "Annual health check; intermediate check yearly/10,000 km normal or 5,000 km severe."
+    },
+    "toyotaepc_premio_ignition": {
+      "url": "https://toyotaepc.com/toyota/premio-allion/JP/ignition-coil-spark-plug-glow-plug?model_dir=271160",
+      "title": "ToyotaEPC — Premio/Allion Japan ignition coil and spark plug",
+      "scope": "Premio T260 Japan NZT260 1NZ-FE and ZRT260/ZRT265 2ZR/3ZR engines; production timeline shown per part."
+    },
+    "partsouq_premio_ignition": {
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=Toyota&gid=9&q=NZT260-3175267",
+      "title": "PartSouq — Premio/Allion NZT260/ZRT26# ignition coil catalogue",
+      "scope": "Japan 1NZ-FE NZT260 and 2ZR/3ZR ZRT26#; original and later replacement numbers."
+    },
+    "toyotaepc_ractis_ignition": {
+      "url": "https://toyotaepc.com/toyota/ractis/GR/ignition-coil-spark-plug-glow-plug",
+      "title": "ToyotaEPC — Ractis ignition coil and spark plug",
+      "scope": "2010-2016 Ractis NCP120/NCP125/NSP120/NSP122; exact snippet covers 1NZ-FE NCP120."
+    },
+    "toyotaepc_raize_ignition": {
+      "url": "https://toyotaepc.com/toyota/raize/GR/ignition-coil-spark-plug-glow-plug",
+      "title": "ToyotaEPC — Raize ignition coil and spark plug",
+      "scope": "A200A/A210A 1KR-VET; 90919-02281 from 2019-10."
+    },
+    "toyota_premio_factory_wheels_2012": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_premio_178152.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Premio 2012-12"
+    },
+    "toyota_premio_factory_wheels_2016": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_premio_0188639.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Premio 2016-06"
+    }
+  },
+  "unresolved_exceptions": [
+    [
+      "Toyota release does not provide full NZT260/ZRT260 type strings or full year-by-year grade applicability. Do not assume all 1.8 grades are identical or infer parts/fluids/battery/tyres from engine family."
+    ]
+  ],
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_PREMIO-001",
+        "batch": "002",
+        "market": "JP",
+        "frame": "NZT260",
+        "engine": "1NZ-FE",
+        "grade": "1.5F",
+        "drivetrain": "FWD",
+        "transmission": "Super CVT-i",
+        "scope": "Toyota 2007-06 launch table + NGK frame application."
+      },
+      {
+        "ref": "CAP-OIL-TOYOTA_PREMIO-028",
+        "batch": "028",
+        "market": "JP supplier",
+        "frame": "ZRT261",
+        "engine": "3ZR-FAE",
+        "period": "2016-06 to 2021-03",
+        "scope": "CAP-OIL 2024 p.18; supplier oil application only."
+      }
+    ],
+    "parts": [
+      {
+        "source_batch": "002",
+        "category": "Ignition coil",
+        "frame": "NZT260",
+        "engine": "1NZ-FE",
+        "brand": "NGK",
+        "part_number": "U5166",
+        "oe_reference": "90919-02260",
+        "period": "2007-06 to 2014-08",
+        "status": "PENDING_REVIEW",
+        "fitment_approved": false
+      }
+    ],
+    "maintenance": [],
+    "tyres": [],
+    "imagery": [
+      {
+        "batch": "002",
+        "scope": "DBA-NZT260 1.5F EX Package photo candidate; CC BY-SA 4.0 metadata recorded, visual and rights validation pending."
+      }
+    ],
+    "quarantine": [
+      "Do not merge 1NZ-FE NZT260 and 3ZR-FAE ZRT261; parts candidate is only for stated period and needs OE supersession check."
+    ]
+  },
+  "engine_oil_reference_candidates": [
+    {
+      "model": "TOYOTA_PREMIO",
+      "ref": "CAP-OIL-TOYOTA_PREMIO-028",
+      "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "p.18 / ZRT261 / 3ZR-FAE / 2016-06 to 2021-03",
+      "oil_only_l": 3.9,
+      "oil_filter_l": 4.2,
+      "viscosity_tokens": [
+        "0W-20"
+      ],
+      "market": "Japan supplier catalogue",
+      "status": "PENDING_OEM_VERIFICATION"
+    }
+  ],
+  "tyre_wheel_reference_candidates": [],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_PREMIO",
+      "ref": "IMAGE-IDENTITY-TOYOTA_PREMIO-COMMONS-2026",
+      "disposition": "CONDITIONAL_METADATA_REVIEW_PIXELS_PENDING",
+      "source": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Premio_(T260)_1.5F_sedan_(2016-01-07)_01.jpg",
+      "creator": "EurovisionNim",
+      "date": "2016-01-07",
+      "dimensions_px": [
+        4210,
+        2041
+      ],
+      "generation": "Second-generation T260, NZT260 1.5F",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "Permitted with attribution and share-alike for adaptations.",
+      "reason": "Metadata identifies NZT260 chassis and 2008 1.5F, matching the existing T260 profile. Original pixels not retrieved."
+    },
+    {
+      "model": "TOYOTA_PREMIO",
+      "ref": "IMAGE-IDENTITY-TOYOTA_PREMIO-NZT260-2016-02",
+      "source": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Premio_(T260)_1.5F_sedan_(2016-01-07)_02.jpg",
+      "creator": "EurovisionNim",
+      "date": "2016-01-07",
+      "dimensions_px": [
+        4165,
+        2154
+      ],
+      "chassis": "NZT260",
+      "engine": "1NZ-FE",
+      "generation": "Second-generation T260 1.5F",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "CC BY-SA 4.0 permits commercial reuse with attribution, license link and change notice; adaptations share alike.",
+      "visual_inspection": "PASS — rear preview shows Premio badge; Commons description confirms NZT260 and 2008 build.",
+      "disposition": "CONDITIONAL_COMMERCIAL_USE_WITH_ATTRIBUTION_SHAREALIKE"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
+  "fitment_candidates": [
+    {
+      "category": "Ignition coil",
+      "supplier_brand": "NGK",
+      "supplier_part_number": "U5166",
+      "stock_number": "48542",
+      "engine": "1NZ-FE",
+      "frame": "NZT260",
+      "market": "Japan",
+      "quantity_required": 4,
+      "oe_reference": "90919-02248",
+      "oe_period": "2007-05 to 2010-10",
+      "source_ids": [
+        "toyota_premio_epc"
+      ],
+      "status": "EPC_REFERENCE_VERIFIED"
+    },
+    {
+      "category": "Ignition coil",
+      "supplier_brand": "NGK",
+      "supplier_part_number": "U5166",
+      "stock_number": "48542",
+      "engine": "1NZ-FE",
+      "frame": "NZT260",
+      "market": "Japan",
+      "quantity_required": 4,
+      "oe_reference": "90919-02260",
+      "oe_period": "from 2010-10; replaces 90919-02248",
+      "supplier_catalogue_period": "2007-06 to 2014-08",
+      "source_ids": [
+        "toyota_premio_epc",
+        "ngk_premio_coil"
+      ],
+      "status": "EPC_SUPERSESSION_AND_SUPPLIER_CROSS_REFERENCE_CONFLICT_REVIEW"
+    },
+    {
+      "part_number": "90919-02248",
+      "part_name": "Ignition coil assembly",
+      "engine": "1NZ-FE",
+      "model_codes": [
+        "NZT260"
+      ],
+      "market": "Japan",
+      "production": "2007-05 to 2010-10",
+      "quantity": 4,
+      "source_id": "toyotaepc_premio_ignition",
+      "status": "EPC_CATALOGUE_HISTORICAL_PART",
+      "replaced_by": "90919-02260"
+    },
+    {
+      "part_number": "90919-02260",
+      "part_name": "Ignition coil assembly",
+      "engine": "1NZ-FE",
+      "model_codes": [
+        "NZT260"
+      ],
+      "market": "Japan",
+      "production": "from 2010-10",
+      "quantity": 4,
+      "source_id": "toyotaepc_premio_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "replaces": "90919-02248",
+      "note": "NGK supplier timeline differs; keep prior 2007-2010 Toyota EPC timeline and supplier interchange quarantined."
+    },
+    {
+      "part_number": "90919-02252",
+      "part_name": "Ignition coil assembly",
+      "engine": "2ZR-FAE/3ZR-FAE",
+      "model_codes": [
+        "ZRT260",
+        "ZRT265",
+        "ZRT261"
+      ],
+      "market": "Japan",
+      "production": "2007-05 to 2010-07",
+      "quantity": 4,
+      "source_id": "toyotaepc_premio_ignition",
+      "status": "EPC_CATALOGUE_HISTORICAL_PART",
+      "replaced_by": "90919-02258"
+    },
+    {
+      "part_number": "90919-02258",
+      "part_name": "Ignition coil assembly",
+      "engine": "2ZR-FAE/3ZR-FAE",
+      "model_codes": [
+        "ZRT260",
+        "ZRT265",
+        "ZRT261"
+      ],
+      "market": "Japan",
+      "production": "from 2010-07",
+      "quantity": 4,
+      "source_id": "toyotaepc_premio_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "replaces": "90919-02252"
+    },
+    {
+      "part_number": "90919-01253",
+      "part_name": "Spark plug",
+      "engine": "2ZR-FAE/3ZR-FAE",
+      "model_codes": [
+        "ZRT260",
+        "ZRT265",
+        "ZRT261"
+      ],
+      "market": "Japan",
+      "production": "2007-05 to 2015-03",
+      "quantity": 4,
+      "source_id": "toyotaepc_premio_ignition",
+      "status": "EPC_CATALOGUE_HISTORICAL_PART",
+      "replaced_by": "90919-01275"
+    },
+    {
+      "part_number": "90919-01275",
+      "part_name": "Spark plug",
+      "engine": "2ZR-FAE/3ZR-FAE",
+      "model_codes": [
+        "ZRT260",
+        "ZRT265",
+        "ZRT261"
+      ],
+      "market": "Japan",
+      "production": "from 2015-04",
+      "quantity": 4,
+      "source_id": "toyotaepc_premio_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "replaces": "90919-01253"
+    }
+  ],
+  "regional_maintenance_crosswalk": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/regional-maintenance-crosswalk.json"
+}

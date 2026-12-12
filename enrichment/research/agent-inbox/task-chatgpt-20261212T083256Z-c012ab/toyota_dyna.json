@@ -1,0 +1,1566 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "canonical_model_id": "TOYOTA_DYNA",
+  "manufacturer": "TOYOTA",
+  "model": "Dyna",
+  "research_date": "2026-12-12",
+  "package_status": "RESEARCH_CHECKPOINT_PARTIAL_PENDING_SOURCE_EXTRACTION",
+  "production_eligible": false,
+  "fitment_approved": false,
+  "configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_DYNA_1TON_2KDFTV_JP_2004",
+      "generation": "Dyna 1-ton family; precise platform/chassis unverified",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2004 update; exact chassis/date range unverified",
+      "engine_code": "2KD-FTV",
+      "engine_displacement_cc": 2494,
+      "fuel": "diesel",
+      "configuration_status": "OEM_POWERTRAIN_CLAIM_WITHOUT_CHASSIS_LINK",
+      "confidence": "MEDIUM",
+      "source_ids": [
+        "dyna2004"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_DYNA_2TON_DIESEL_HYBRID_JP_2011",
+      "generation": "Dyna 2-ton redesigned family",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "from 2011-07-02",
+      "powertrain_options": [
+        "diesel",
+        "diesel-hybrid"
+      ],
+      "configuration_status": "OEM_VARIANT_FAMILY_ONLY",
+      "confidence": "MEDIUM",
+      "source_ids": [
+        "dyna"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_DYNA_1TON_JP_2024_2025_GDY_TRY",
+      "generation": "Japan Dyna Cargo 1.0-ton series covered by June 2024–December 2025 manual and June 2025 catalogue",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2024-06 to 2025-12",
+      "chassis_model_codes": [
+        "GDY231",
+        "GDY231M",
+        "GDY281",
+        "GDY281M",
+        "TRY230"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1GD-FTV",
+          "displacement_cc": 2754,
+          "fuel": "diesel",
+          "model_codes": [
+            "GDY231",
+            "GDY231M",
+            "GDY281",
+            "GDY281M"
+          ]
+        },
+        {
+          "engine_code": "1TR-FE",
+          "displacement_cc": 1998,
+          "fuel": "petrol",
+          "model_codes": [
+            "TRY230"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "6AT AC60E",
+        "6AT AC60F",
+        "5MT R451",
+        "5MT R351F",
+        "5MT R452"
+      ],
+      "configuration_status": "OEM_OWNER_MANUAL_AND_CATALOGUE_FAMILY_VERIFIED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_dyna_om_2024",
+        "toyota_dyna_catalog_2025"
+      ],
+      "applicability": "Japan 1.0-ton cargo family only. Does not cover separate 2.0-ton Dyna/Dutro family or export specifications.",
+      "full_model_type_transmission_map": [
+        {
+          "full_model_type": "GDY231-TLTGC",
+          "engine": "1GD-FTV",
+          "transmission": "6AT AC60E"
+        },
+        {
+          "full_model_type": "GDY231-TLMGC",
+          "engine": "1GD-FTV",
+          "transmission": "5MT R451"
+        },
+        {
+          "full_model_type": "GDY231-TGTGC",
+          "engine": "1GD-FTV",
+          "transmission": "6AT AC60E"
+        },
+        {
+          "full_model_type": "GDY231-TGMGC",
+          "engine": "1GD-FTV",
+          "transmission": "5MT R451"
+        },
+        {
+          "full_model_type": "GDY231-TQTKC",
+          "engine": "1GD-FTV",
+          "transmission": "6AT AC60E"
+        },
+        {
+          "full_model_type": "GDY231-TQMKC",
+          "engine": "1GD-FTV",
+          "transmission": "5MT R451"
+        },
+        {
+          "full_model_type": "GDY281-TLTGC",
+          "engine": "1GD-FTV",
+          "transmission": "6AT AC60F"
+        },
+        {
+          "full_model_type": "GDY281-TLMGC",
+          "engine": "1GD-FTV",
+          "transmission": "5MT R351F"
+        },
+        {
+          "full_model_type": "GDY281-TGTGC",
+          "engine": "1GD-FTV",
+          "transmission": "6AT AC60F"
+        },
+        {
+          "full_model_type": "GDY281-TGMGC",
+          "engine": "1GD-FTV",
+          "transmission": "5MT R351F"
+        },
+        {
+          "full_model_type": "GDY281-TQTGC",
+          "engine": "1GD-FTV",
+          "transmission": "6AT AC60F"
+        },
+        {
+          "full_model_type": "GDY281-TQMGC",
+          "engine": "1GD-FTV",
+          "transmission": "5MT R351F"
+        },
+        {
+          "full_model_type": "TRY230-TLTEK",
+          "engine": "1TR-FE",
+          "transmission": "6AT AC60E"
+        },
+        {
+          "full_model_type": "TRY230-TLMEK",
+          "engine": "1TR-FE",
+          "transmission": "5MT R452"
+        },
+        {
+          "full_model_type": "TRY230-TGTEK",
+          "engine": "1TR-FE",
+          "transmission": "6AT AC60E"
+        },
+        {
+          "full_model_type": "TRY230-TGMEK",
+          "engine": "1TR-FE",
+          "transmission": "5MT R452"
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_DYNA_1TON_JP_2022_GDY_TRY",
+      "generation": "Japan Dyna Cargo 1.0-ton series, June 2022 owner manual",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2022-06 manual revision",
+      "chassis_model_codes": [
+        "GDY231",
+        "GDY281",
+        "TRY230"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1GD-FTV",
+          "fuel": "diesel",
+          "model_codes": [
+            "GDY231",
+            "GDY281"
+          ]
+        },
+        {
+          "engine_code": "1TR-FE",
+          "fuel": "petrol",
+          "model_codes": [
+            "TRY230"
+          ]
+        }
+      ],
+      "configuration_status": "OEM_OWNER_MANUAL_VERIFIED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_dyna_om_2022"
+      ],
+      "applicability": "Historical Japan 1.0-ton family only. Distinct from 2024–2025 manual revision; not 2.0-ton Dyna."
+    }
+  ],
+  "slice_evidence": {
+    "vin_identity": {
+      "status": "PARTIAL_MODEL_IDENTITY_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual VINs or fabricated VIN history. WMI/plant/serial decoding requires model-year and manufacturing-plant primary data."
+      ]
+    },
+    "model_variant_identity": {
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY231",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY231M",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY281",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY281M",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "TRY230",
+          "engine": "1TR-FE"
+        },
+        {
+          "source_id": "toyota_dyna_catalog_2025",
+          "locator": "pp.35–37, main specifications/environment tables",
+          "market": "Japan",
+          "diesel_engine": "1GD-FTV",
+          "diesel_displacement_l": 2.754,
+          "petrol_engine": "1TR-FE",
+          "petrol_displacement_l": 1.998,
+          "transmission_variants": [
+            "6AT AC60E",
+            "6AT AC60F",
+            "5MT R451",
+            "5MT R351F",
+            "5MT R452"
+          ],
+          "status": "OEM_CATALOGUE_FAMILY_VERIFIED"
+        }
+      ],
+      "unresolved": [
+        "The current sources cover Japan 1.0-ton series; 2.0-ton series, Dutro/Hino badge and export configurations remain separate."
+      ]
+    },
+    "oem_parts_context": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "part_number": "19850-11040",
+          "part_name": "Glow plug assembly",
+          "engine": "1GD-FTV",
+          "model_codes": [
+            "GDY231",
+            "GDY281"
+          ],
+          "market": "Japan",
+          "production": "2021-08 to 2026-01",
+          "quantity": 4,
+          "source_id": "toyotaepc_dyna_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "ToyotaEPC lists 1GD-FTV GDY231/GDY281. Check any 2026-02 onward part change."
+        },
+        {
+          "part_number": "90919-02260",
+          "part_name": "Ignition coil assembly",
+          "engine": "1TR-FE",
+          "model_codes": [
+            "TRY230"
+          ],
+          "market": "Japan",
+          "production": "2021-08 onward current catalog",
+          "quantity": 4,
+          "source_id": "partsouq_dyna_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "PartSouq 2021-08 onward TRY230-PGMCK lists this number; NGK Japan independently cross-references 90919-02260 for TRY220/TRY230 1TR-FE."
+        },
+        {
+          "part_number": "90919-02248",
+          "part_name": "Ignition coil assembly (supplier cross-reference conflict)",
+          "engine": "1TR-FE",
+          "model_codes": [
+            "TRY220",
+            "TRY230"
+          ],
+          "market": "Japan",
+          "production": "Astemo catalog 2003-08 onward",
+          "quantity": 4,
+          "source_id": "astemo_dyna_ignition",
+          "status": "QUARANTINED_SOURCE_CONFLICT",
+          "note": "Astemo 2026 catalogue references 90919-02248 while NGK/PartSouq cite 90919-02260. Do not resolve without Toyota EPC VIN-specific supersession chain."
+        }
+      ],
+      "unresolved": [
+        "The 2022 manual provides oil filter wrench part references 09228-64010 (1GD-FTV) and 09228-06502 (1TR-FE), but these are tool part numbers, not replacement filter OE part numbers; no fitment claim created.",
+        "1TR-FE coil cross-reference differs between Astemo (90919-02248) and NGK/PartSouq (90919-02260); retain both with conflict disposition."
+      ]
+    },
+    "vin_history_context": {
+      "status": "MODEL_LEVEL_ONLY",
+      "claims": [],
+      "unresolved": [
+        "No individual vehicle history or VIN invented. Plant/production lineage needs direct source."
+      ]
+    },
+    "aliases_cross_reference": {
+      "status": "PARTIAL",
+      "claims": [],
+      "unresolved": [
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+      ]
+    },
+    "regional_relevance": {
+      "status": "PARTIAL",
+      "claims": [
+        {
+          "market": "Japan",
+          "basis": "Toyota primary launch/lineage material",
+          "source_ids": [
+            "dyna",
+            "dyna2004"
+          ]
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km.",
+          "applicability": "Toyota Kenya dealer network inspection guidance; model-specific service requirements remain separate."
+        },
+        {
+          "crosswalk": "regional-maintenance-crosswalk.json",
+          "market_scope": [
+            "Kenya",
+            "Tanzania",
+            "Rwanda",
+            "Uganda"
+          ],
+          "classification": "REGIONAL_DISTRIBUTOR_GUIDANCE_SEPARATE_FROM_OEM_INTERVALS",
+          "summary": "Kenya inspection guidance documented; Tanzania/Rwanda service channels confirmed but intervals unpublished; Uganda interval not verified."
+        }
+      ],
+      "unresolved": [
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+        "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+        "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+      ]
+    },
+    "provenance_confidence": {
+      "status": "RECORDED",
+      "claims": [
+        {
+          "source_id": "dyna",
+          "source_url": "https://global.toyota/en/detail/243839",
+          "source_title": "TMC launches redesigned Dyna and Toyoace (2011-06-15)",
+          "scope": "Japan 2-ton Dyna/Toyoace; diesel-hybrid and diesel variants; retrieved excerpt does not identify chassis/engine combinations"
+        },
+        {
+          "source_id": "dyna2004",
+          "source_url": "https://global.toyota/en/detail/1619433",
+          "source_title": "Toyota improves Dyna/Toyoace 1-ton and Coaster (2004-07-29)",
+          "scope": "Dyna/Toyoace 1-ton diesel 2KD-FTV 2.5L; do not transfer to all Dyna weights/markets"
+        }
+      ],
+      "unresolved": [
+        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+      ]
+    },
+    "specs_configuration": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "profile_key": "TOYOTA_DYNA_1TON_2KDFTV_JP_2004",
+          "generation": "Dyna 1-ton family; precise platform/chassis unverified",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "2004 update; exact chassis/date range unverified",
+          "engine_code": "2KD-FTV",
+          "engine_displacement_cc": 2494,
+          "fuel": "diesel",
+          "configuration_status": "OEM_POWERTRAIN_CLAIM_WITHOUT_CHASSIS_LINK",
+          "confidence": "MEDIUM",
+          "source_ids": [
+            "dyna2004"
+          ]
+        },
+        {
+          "profile_key": "TOYOTA_DYNA_2TON_DIESEL_HYBRID_JP_2011",
+          "generation": "Dyna 2-ton redesigned family",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "from 2011-07-02",
+          "powertrain_options": [
+            "diesel",
+            "diesel-hybrid"
+          ],
+          "configuration_status": "OEM_VARIANT_FAMILY_ONLY",
+          "confidence": "MEDIUM",
+          "source_ids": [
+            "dyna"
+          ]
+        },
+        {
+          "ref": "JP-TOYOTA_DYNA-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "3BF-TRY230",
+          "engine": "1TR (as reported)",
+          "displacement_cc": 1998,
+          "transmission": "5MT",
+          "scope": "MLIT 2022 van table sheet Toyota row 35."
+        },
+        {
+          "ref": "VIC-TOYOTA_DYNA-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "TRC600",
+          "type_code": "ABG-TRC600",
+          "engine": "2TR-FE",
+          "displacement_cc": 2700,
+          "drivetrain": "2WD",
+          "period": "2011-07 to 2016-05",
+          "scope": "VIC 2019 p.128."
+        },
+        {
+          "ref": "FEDRO-TYRE-TOYOTA_DYNA-027",
+          "batch": "027",
+          "market": "CH",
+          "variant": "XZU419L-TKFRDW3",
+          "type_as_reported": "U4Q",
+          "engine": "N04C-UH",
+          "approval": "3TA539",
+          "approval_date": "2016-05-19",
+          "scope": "Swiss approval dataset row 184753; specific Dyna 200 4.0 SWB."
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY231",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY231M",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY281",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "GDY281M",
+          "engine": "1GD-FTV"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.4, model-type list",
+          "market": "Japan",
+          "model_type": "TRY230",
+          "engine": "1TR-FE"
+        },
+        {
+          "source_id": "toyota_dyna_catalog_2025",
+          "locator": "pp.35–37, main specifications/environment tables",
+          "market": "Japan",
+          "diesel_engine": "1GD-FTV",
+          "diesel_displacement_l": 2.754,
+          "petrol_engine": "1TR-FE",
+          "petrol_displacement_l": 1.998,
+          "transmission_variants": [
+            "6AT AC60E",
+            "6AT AC60F",
+            "5MT R451",
+            "5MT R351F",
+            "5MT R452"
+          ],
+          "status": "OEM_CATALOGUE_FAMILY_VERIFIED"
+        },
+        {
+          "source_id": "toyota_dyna_catalog_2025",
+          "locator": "2025-06 catalogue, p.32 single-cab specifications table; full vehicle type and transmission model rows",
+          "market": "Japan",
+          "applicability": "Dyna Cargo 1.0–1.75t series only; the listed type codes are catalogue configurations, not universal mappings for every Dyna/Dutro market.",
+          "exact_full_model_type_transmission_map": [
+            {
+              "full_model_type": "GDY231-TLTGC",
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60E"
+            },
+            {
+              "full_model_type": "GDY231-TLMGC",
+              "engine": "1GD-FTV",
+              "transmission": "5MT R451"
+            },
+            {
+              "full_model_type": "GDY231-TGTGC",
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60E"
+            },
+            {
+              "full_model_type": "GDY231-TGMGC",
+              "engine": "1GD-FTV",
+              "transmission": "5MT R451"
+            },
+            {
+              "full_model_type": "GDY231-TQTKC",
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60E"
+            },
+            {
+              "full_model_type": "GDY231-TQMKC",
+              "engine": "1GD-FTV",
+              "transmission": "5MT R451"
+            },
+            {
+              "full_model_type": "GDY281-TLTGC",
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60F"
+            },
+            {
+              "full_model_type": "GDY281-TLMGC",
+              "engine": "1GD-FTV",
+              "transmission": "5MT R351F"
+            },
+            {
+              "full_model_type": "GDY281-TGTGC",
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60F"
+            },
+            {
+              "full_model_type": "GDY281-TGMGC",
+              "engine": "1GD-FTV",
+              "transmission": "5MT R351F"
+            },
+            {
+              "full_model_type": "GDY281-TQTGC",
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60F"
+            },
+            {
+              "full_model_type": "GDY281-TQMGC",
+              "engine": "1GD-FTV",
+              "transmission": "5MT R351F"
+            },
+            {
+              "full_model_type": "TRY230-TLTEK",
+              "engine": "1TR-FE",
+              "transmission": "6AT AC60E"
+            },
+            {
+              "full_model_type": "TRY230-TLMEK",
+              "engine": "1TR-FE",
+              "transmission": "5MT R452"
+            },
+            {
+              "full_model_type": "TRY230-TGTEK",
+              "engine": "1TR-FE",
+              "transmission": "6AT AC60E"
+            },
+            {
+              "full_model_type": "TRY230-TGMEK",
+              "engine": "1TR-FE",
+              "transmission": "5MT R452"
+            }
+          ],
+          "engine_output": {
+            "engine": "1GD-FTV",
+            "displacement_l": 2.754,
+            "maximum_power_kw": 106,
+            "maximum_power_ps": 144,
+            "maximum_torque_nm": 300,
+            "maximum_torque_rpm": "1,200–3,200"
+          },
+          "status": "OEM_CATALOGUE_EXACT_TYPE_AND_GEARBOX_MAPPING"
+        }
+      ],
+      "unresolved": [
+        "The 2025 catalogue differentiates cab, deck, payload, drivetrain and type codes; do not use a single engine/transmission pairing for all Dyna. Exact per-frame gearbox mapping must be taken from the specific full model-type code, not only GDY/TRY base prefix.",
+        "The official June 2025 1.0–1.75t catalogue mapping is now recorded for the listed single-cab type codes. Do not extend these gearbox mappings to unlisted 2.0t Dyna/Dutro families or other markets."
+      ]
+    },
+    "maintenance_regional": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-9, engine oil interval table",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "interval_km": 20000,
+          "interval_months": 12,
+          "severe_interval_km": 10000,
+          "severe_interval_months": 6,
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-9, engine oil interval table",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "interval_km": 15000,
+          "interval_months": 12,
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "13-10, oil filter interval table",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "interval_km": 20000,
+          "severe_interval_km": 10000,
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "13-10, oil filter interval table",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "interval_km": 15000,
+          "severe_interval_km": 7500,
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_kenya_service_package",
+          "market": "Kenya",
+          "recommendation": "Service every 5,000 km according to country maintenance plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_CADENCE_NOT_OIL_CHANGE_INTERVAL"
+        },
+        {
+          "source_id": "toyota_kenya_vehicle_checklist",
+          "market": "Kenya",
+          "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.14-6, engine-oil replacement interval table",
+          "market": "Japan",
+          "applicability": "June 2024–December 2025 Dyna Cargo 1.0t manual scope; 1GD-FTV diesel and 1TR-FE petrol.",
+          "schedules": [
+            {
+              "engine": "1GD-FTV",
+              "normal": {
+                "distance_km": 20000,
+                "time_months": 12
+              },
+              "severe": {
+                "distance_km": 10000,
+                "time_months": 6
+              }
+            },
+            {
+              "engine": "1TR-FE",
+              "normal": {
+                "distance_km": 15000,
+                "time_months": 12
+              },
+              "severe": null
+            }
+          ],
+          "note": "Use whichever limit is reached first. Severe schedule is explicitly printed for diesel; no petrol severe interval inferred. Maintenance Note remains necessary for the full inspection/replacement schedule.",
+          "status": "OEM_OWNER_MANUAL_CURRENT_2024_2025"
+        },
+        {
+          "source_id": "toyota_kenya_toyotacare",
+          "market": "Kenya",
+          "cadence": "Every 5,000 km; ToyotaCare free service contract 24 months/20,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PLAN"
+        },
+        {
+          "source_id": "toyota_uganda_vehicle_checklist",
+          "market": "Uganda",
+          "cadence": "Every 6 months or 5,000 km, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_tanzania_faq",
+          "market": "Tanzania",
+          "cadence": "Every 6 months or 5,000 km, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_tanzania_value_plus",
+          "market": "Tanzania",
+          "cadence": "5,000 km intervals; first service after 1,000 km under Value+ plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PLAN"
+        },
+        {
+          "source_id": "toyota_rwanda_faq",
+          "market": "Rwanda",
+          "cadence": "Every 5,000 km or 6 months, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_rwanda_vehicle_checklist",
+          "market": "Rwanda",
+          "cadence": "Every 6 months or 5,000 km; daily pre-operation checks",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_rwanda_service_brochure",
+          "market": "Rwanda",
+          "cadence": "Annual health/safety check; intermediate check annually/10,000 km normal or 5,000 km severe",
+          "classification": "REGIONAL_DISTRIBUTOR_CHECK_CADENCE"
+        }
+      ],
+      "unresolved": [
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+        "Current 2024–2025 Japan 1.0t manual oil intervals now supersede the prior 2022-only research gap for the covered model family. The 2022 manual remains historical evidence only; no current interval is asserted for 2.0t or export-market Dyna.",
+        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow the exact market-specific Maintenance Note and severe-use table."
+      ]
+    },
+    "fluids_engine_trans": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-9, engine oil exchange schedule and capacities",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "oil_change_only_l": 6.5,
+          "oil_and_filter_l": 6.9,
+          "oil": "Toyota Genuine Motor Oil C5 0W-20 ACEA C5; alternatives Toyota DL-1 0W-30/5W-30",
+          "interval": "1 year or 20,000 km",
+          "severe_interval": "6 months or 10,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-9, engine oil exchange schedule and capacities",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "oil_change_only_l": 4.9,
+          "oil_and_filter_l": 5.3,
+          "oil": "Toyota Genuine Motor Oil SP 0W-20 API SP/RC ILSAC GF-6A; alternative SN 5W-30 API SN/RC",
+          "interval": "1 year or 15,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-29, automatic transmission fluid",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "transmission_fluid": "Toyota Genuine Auto Fluid Type WS",
+          "capacity_l": 9.7,
+          "change_interval": "2 years or 40,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-29, automatic transmission fluid",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "transmission_fluid": "Toyota Genuine Auto Fluid Type WS",
+          "capacity_l": 8.7,
+          "change_interval": "2 years or 40,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-11 and 14-29, manual transmission oil",
+          "market": "Japan",
+          "transmission_codes": [
+            "R451",
+            "R452"
+          ],
+          "fluid": "Toyota Genuine MG Gear Oil Special II",
+          "specification": "API GL-3 SAE 75W-90",
+          "capacity_l": 2.4,
+          "change_interval": "2 years or 40,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "14-11 and 14-29, manual transmission oil",
+          "market": "Japan",
+          "transmission_codes": [
+            "R351F"
+          ],
+          "fluid": "Toyota Genuine MG Gear Oil Special II",
+          "specification": "API GL-3 SAE 75W-90",
+          "capacity_l": 2.2,
+          "change_interval": "2 years or 40,000 km",
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "pp.14-5–14-7, engine-oil grades, refill quantities and change intervals",
+          "market": "Japan",
+          "engine": "1GD-FTV",
+          "recommended_oil": "Toyota Genuine Motor Oil C5 0W-20",
+          "recommended_specification": "ACEA C5 / SAE 0W-20",
+          "alternatives": [
+            "Toyota Genuine Motor Oil DL-1 0W-30 (JASO DL-1)",
+            "Toyota Genuine Motor Oil DL-1 5W-30 (JASO DL-1)"
+          ],
+          "refill_capacity_l": {
+            "oil_pan": 6.5,
+            "oil_filter": 0.4,
+            "total_with_filter": 6.9
+          },
+          "interval": {
+            "normal": "1 year or 20,000 km",
+            "severe": "6 months or 10,000 km"
+          },
+          "applicability": "Japan 1.0t 1GD-FTV covered by 2024-06 to 2025-12 manual.",
+          "status": "OEM_OWNER_MANUAL_CURRENT_2024_2025"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "pp.14-5–14-7, engine-oil grades, refill quantities and change intervals",
+          "market": "Japan",
+          "engine": "1TR-FE",
+          "recommended_oil": "Toyota Genuine Motor Oil SP 0W-20",
+          "recommended_specification": "API SP/RC, ILSAC GF-6A / SAE 0W-20",
+          "alternative": "Toyota Genuine Motor Oil SN 5W-30 (API SN/RC, ILSAC GF-6A)",
+          "refill_capacity_l": {
+            "oil_pan": 4.9,
+            "oil_filter": 0.4,
+            "total_with_filter": 5.3
+          },
+          "interval": {
+            "normal": "1 year or 15,000 km",
+            "severe": null
+          },
+          "applicability": "Japan 1.0t TRY230 1TR-FE covered by 2024-06 to 2025-12 manual.",
+          "status": "OEM_OWNER_MANUAL_CURRENT_2024_2025"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "p.14-10, ATF specification, interval and reference capacity",
+          "market": "Japan",
+          "transmission": "6AT AC60E/AC60F",
+          "fluid": "Toyota Genuine Auto Fluid Type WS",
+          "change_interval": "2 years or 40,000 km",
+          "reference_capacity_l": {
+            "diesel_1GD_FTV": 9.7,
+            "petrol_1TR_FE": 8.7
+          },
+          "note": "Reference capacity only; manual directs ATF replacement to Toyota dealer. Confirm exact vehicle type and service procedure.",
+          "status": "OEM_OWNER_MANUAL_CURRENT_2024_2025"
+        },
+        {
+          "source_id": "toyota_dyna_om_2024",
+          "locator": "pp.14-8–14-9, MT oil type, capacity and change interval",
+          "market": "Japan",
+          "transmission_fluid": "Toyota Genuine MG Gear Oil Special II GL-3 SAE 75W-90",
+          "transmission_variants": [
+            {
+              "codes": [
+                "R451",
+                "R452"
+              ],
+              "reference_capacity_l": 2.4
+            },
+            {
+              "codes": [
+                "R351F"
+              ],
+              "reference_capacity_l": 2.2
+            }
+          ],
+          "change_interval": "2 years or 40,000 km",
+          "note": "Reference quantities; follow the exact gearbox level/fill procedure and full model type.",
+          "status": "OEM_OWNER_MANUAL_CURRENT_2024_2025"
+        }
+      ],
+      "unresolved": [
+        "Current 2024–2025 1.0t engine-oil and transmission-fluid data are now recorded. No transfer of these capacities/intervals to 2.0t or export-market Dyna is permitted. Coolant capacities/specification remain unverified in this checkpoint."
+      ]
+    },
+    "fluids_coolant": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_dyna_om_2022",
+          "locator": "13-24 and service data",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_options": [
+            {
+              "concentration_percent": 30,
+              "freeze_protection_c": -12
+            },
+            {
+              "concentration_percent": 50,
+              "freeze_protection_c": -30
+            }
+          ],
+          "capacities_l": {
+            "diesel_single_cab_mt": 9.9,
+            "diesel_single_cab_at": 9.8,
+            "diesel_double_cab_mt": 11,
+            "diesel_double_cab_at": 10.9,
+            "diesel_intercooler_circuit": 1.8,
+            "petrol_mt": 9.9,
+            "petrol_at": 9.8
+          },
+          "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        }
+      ],
+      "unresolved": [
+        "Capacities depend on cab and transmission and apply only to 2022 Japan 1.0-ton variants."
+      ]
+    },
+    "battery_spec": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "gs_yuasa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "KDY231"
+          ],
+          "engine": "1KD-FTV 3.0L diesel",
+          "year": "2012-2015",
+          "standard": "105D31L",
+          "cold": "80D26L x 2",
+          "product_spec_refs": [
+            "BATTERY-105D31L-GS-Y5",
+            "BATTERY-80D26L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "TRY230"
+          ],
+          "engine": "1TR-FE 2.0L petrol",
+          "year": "2009-2015",
+          "standard": "34B19L (MT) or 50D20L (AT)",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-34B19L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "2DG-GDY231",
+            "2PG-GDY231"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2024-06",
+          "spec": "A",
+          "standard": "105D31L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "2WD 1-ton; battery fitted below passenger side cargo deck."
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "2DG-GDY231",
+            "2PG-GDY231"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2024-06",
+          "spec": "B",
+          "standard": "85D26L x2",
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "2WD 1-ton; dual battery layout."
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "2DG-GDY281",
+            "2PG-GDY281"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2024-06",
+          "spec": "A",
+          "standard": "105D31L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "4WD 1-ton; battery fitted below passenger side cargo deck."
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "2DG-GDY281",
+            "2PG-GDY281"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2024-06",
+          "spec": "B",
+          "standard": "85D26L x2",
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "4WD 1-ton; dual battery layout."
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "3BF-TRY230"
+          ],
+          "engine": "1TR-FE 2.0L petrol",
+          "year_from": "2024-06",
+          "spec": "A",
+          "standard": "50D20L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "3BF-TRY230"
+          ],
+          "engine": "1TR-FE 2.0L petrol",
+          "year_from": "2024-06",
+          "spec": "B",
+          "standard": "55D23L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "3BF-TRY230"
+          ],
+          "engine": "1TR-FE 2.0L petrol",
+          "year_from": "2024-06",
+          "spec": "C",
+          "standard": "80D26L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_spec_refs": [
+            "BATTERY-85D26L-FURUKAWA-ALTICA",
+            "BATTERY-85D26L-FURUKAWA-TTX5L",
+            "BATTERY-105D31L-FURUKAWA-ALTICA",
+            "BATTERY-105D31L-FURUKAWA-TTX7L",
+            "BATTERY-55D23L-FURUKAWA-ALTICA",
+            "BATTERY-80D26L-FURUKAWA-ALTICA"
+          ],
+          "status": "PRODUCT_CATALOGUE_SPECIFICATIONS",
+          "note": "JIS type alone does not identify product series. Keep series-specific Ah figures separate; CCA not published."
+        }
+      ],
+      "unresolved": [
+        "No exact battery case, chemistry, Ah, CCA or polarity found in retrieved 2024–2025 manual text.",
+        "No GS Yuasa application row found for current GDY231/GDY281 1GD-FTV or 2024 TRY230; do not transfer KDY231/older TRY230 battery types to new generation.",
+        "50D20L product Ah/dimensions/CCA not established from accessible Furukawa catalogue. Furukawa application table's spec A/B/C variants require actual vehicle option/build sheet; no single battery may be assigned to all TRY230.",
+        "Furukawa product series differs within the same JIS type: 85D26L Altica 55Ah/5h vs TTX-5L 60Ah/5h; 105D31L Altica 64Ah/5h vs TTX-7L 76Ah/5h. Exact series/CCA must be read from installed battery."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_DYNA",
+          "ref": "FEDRO-TYRE-TOYOTA_DYNA-027",
+          "source": "https://opendata.astra.admin.ch/ivzod/4000-Typengenehmigungen_TAS/4300-Datensaetze/TAS_Automobil.xlsb",
+          "locator": "Daten row 184753, approval 3TA539, variant XZU419L-TKFRDW3",
+          "market": "Switzerland",
+          "size": "205/75R17.5 124M; 6.00x17.5 ET127",
+          "status": "PENDING_APPROVAL_AND_AXLE_REVIEW"
+        },
+        {
+          "source_id": "toyota_dyna_catalog_2025",
+          "locator": "pp.35–36, JH25/JH15 calculation tables",
+          "market": "Japan",
+          "applicability": "Specific 1.0-ton flatbed calculation configurations only",
+          "examples": [
+            {
+              "engine": "1GD-FTV",
+              "transmission": "5MT R451",
+              "tyre_size": "165R13 6PR LT"
+            },
+            {
+              "engine": "1GD-FTV",
+              "transmission": "5MT R351F",
+              "tyre_size": "145R13 8PR LT"
+            },
+            {
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60E",
+              "tyre_size": "145R13 8PR LT"
+            },
+            {
+              "engine": "1GD-FTV",
+              "transmission": "6AT AC60F",
+              "tyre_size": "145R13 8PR LT"
+            }
+          ],
+          "status": "OEM_CATALOGUE_CALCULATION_CONDITION_ONLY"
+        },
+        {
+          "source_id": "toyotaepc_dyna_wheel",
+          "market": "Japan",
+          "production": "2021-08 to 2026-01",
+          "model_codes": [
+            "GDY231",
+            "GDY281"
+          ],
+          "wheel_candidates": [
+            {
+              "part_number": "42611-25020",
+              "position": "front/spare",
+              "size": "15x5J",
+              "type": "B",
+              "variant": "GDY231..CBU T2/TS"
+            },
+            {
+              "part_number": "42611-25030",
+              "position": "front/rear",
+              "size": "15x5J",
+              "type": "C",
+              "variant": "GDY231/GDY281..T4"
+            },
+            {
+              "part_number": "42611-25041",
+              "position": "rear",
+              "size": "13x4J",
+              "type": "D",
+              "variant": "GDY231..T2/TS 1.5t"
+            },
+            {
+              "part_number": "42601-26310",
+              "position": "rear/spare",
+              "size": "13x4J",
+              "type": "A",
+              "variant": "GDY231/GDY281..T2/TS 1.25t; front tyre 175/75R15 and rear 165R13C"
+            },
+            {
+              "part_number": "42611-25110",
+              "position": "front/rear",
+              "size": "15x5J",
+              "type": "E",
+              "variant": "GDY231..IV3; LY230, 2022-02 to 2025-03"
+            }
+          ],
+          "status": "TOYOTA_EPC_WHEEL_PARTS_CATALOGUE",
+          "note": "The EPC exposes wheel dimensions/part numbers but not PCD, offset or hub bore. The model's dual rear-wheel and single rear-wheel variants must not be merged."
+        }
+      ],
+      "unresolved": [
+        "Tyre sizes above are stated for particular fuel-consumption calculation vehicle configurations and are not a universal fitment list. No pressure, wheel dimensions, PCD, offset or centre bore verified. The Swiss XZU419L Dyna 200 4.0 candidate remains a separate unrelated 2-ton class and quarantined.",
+        "Dyna 2021-2026 EPC wheel diagram supplies 13x4J and 15x5J type-specific disc wheel candidates; PCD, offset, centre bore and tyre inflation pressure remain unavailable from the diagram. Verify door-jamb tyre placard and wheel stamping."
+      ]
+    },
+    "imagery_rights_cleared": {
+      "status": "GAP",
+      "claims": [
+        {
+          "model": "TOYOTA_DYNA",
+          "ref": "IMAGE-IDENTITY-TOYOTA_DYNA-015",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG",
+          "creator": "Tennen-Gas",
+          "license": "CC BY-SA 3.0 and GFDL 1.2+",
+          "resolution": "1280x740",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED",
+          "disposition": "QUARANTINED_GENERATION_MISMATCH",
+          "source": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG",
+          "date": "2008-01-27",
+          "dimensions_px": [
+            1280,
+            740
+          ],
+          "generation": "Dyna U10 / third generation",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "reason": "Not any assigned profile (2004 2KD family, 2011 2-ton, 2022/2024 GDY231/GDY281/TRY230). Do not use as a generic current Dyna image."
+        },
+        {
+          "model": "TOYOTA_DYNA",
+          "ref": "IMAGE-REFERENCE-TOYOTA_DYNA-GDY231-2025-CHUNICHI",
+          "source": "https://ameblo.jp/chunichimotors/entry-12890980495.html",
+          "source_image_url": "https://stat.ameba.jp/user_images/20250322/23/chunichimotors/83/1f/j/o1477110815557530238.jpg",
+          "model_code": "GDY231",
+          "date": "2025-03-22",
+          "generation": "Current GDY231 Dyna",
+          "visual_inspection": "PASS — front three-quarter view of a GDY231 flatbed truck; page title and image identify current model.",
+          "rights_status": "COPYRIGHT_UNVERIFIED_NO_REUSE",
+          "commercial_use": "Copyright/license not identified; do not download, ingest or redistribute.",
+          "disposition": "VISUAL_REFERENCE_ONLY_NO_REUSE"
+        }
+      ],
+      "unresolved": [
+        "U10 Commons image is wrong generation; current GDY231 image is visual-reference only and has no reuse license. No commercially reusable exact-generation image found."
+      ]
+    }
+  },
+  "source_ids": [
+    "dyna",
+    "dyna2004",
+    "toyota_dyna_om_2024",
+    "toyota_dyna_catalog_2025",
+    "toyota_dyna_om_2022",
+    "toyota_kenya_service_package",
+    "toyota_kenya_vehicle_checklist",
+    "dyna_2025_visual_reference",
+    "gs_yuasa_dyna_battery_fitment",
+    "toyota_kenya_service_check_2021",
+    "furukawa_dyna_battery_fitment",
+    "furukawa_truck_battery_catalog",
+    "toyota_kenya_toyotacare",
+    "toyota_uganda_vehicle_checklist",
+    "toyota_tanzania_faq",
+    "toyota_tanzania_value_plus",
+    "toyota_rwanda_faq",
+    "toyota_rwanda_vehicle_checklist",
+    "toyota_rwanda_service_brochure",
+    "toyotaepc_dyna_ignition",
+    "partsouq_dyna_ignition",
+    "ngk_dyna_ignition",
+    "astemo_dyna_ignition",
+    "toyotaepc_dyna_wheel",
+    "toyota_dyna_2024_specs"
+  ],
+  "source_registry": {
+    "dyna": {
+      "url": "https://global.toyota/en/detail/243839",
+      "title": "TMC launches redesigned Dyna and Toyoace (2011-06-15)",
+      "scope": "Japan 2-ton Dyna/Toyoace; diesel-hybrid and diesel variants; retrieved excerpt does not identify chassis/engine combinations"
+    },
+    "dyna2004": {
+      "url": "https://global.toyota/en/detail/1619433",
+      "title": "Toyota improves Dyna/Toyoace 1-ton and Coaster (2004-07-29)",
+      "scope": "Dyna/Toyoace 1-ton diesel 2KD-FTV 2.5L; do not transfer to all Dyna weights/markets"
+    },
+    "toyota_dyna_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25670_1_2405.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, production Jun 2024–Dec 2025, official Toyota Japan",
+      "scope": "Japanese-market 1.0-ton Dyna variants GDY231/GDY231M/GDY281/GDY281M (1GD-FTV) and TRY230 (1TR-FE); manual p.4 lists covered types/engines."
+    },
+    "toyota_dyna_catalog_2025": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/dynacargo_1t/dynacargo_1t_main_202506.pdf",
+      "title": "Toyota Dyna Cargo 1.0–1.75 ton June 2025 official specifications catalogue",
+      "scope": "Japanese-market 1.0–1.75t cargo configurations; model codes, payload, cab/body, drivetrain, transmission and engine tables."
+    },
+    "toyota_dyna_om_2022": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25621_2_2206.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, June 2022 revision, official Toyota Japan",
+      "scope": "Japan 1.0-ton GDY231/GDY281 diesel 1GD-FTV and TRY230 petrol 1TR-FE. Historical 2022 scope only; not transferred to 2024–2025 model-year specs."
+    },
+    "toyota_kenya_service_package": {
+      "url": "https://toyotacfao.com/ke/en/toyota-package",
+      "title": "Toyota Kenya / CFAO — Service Packages",
+      "scope": "Kenya distributor country maintenance plan; service every 5,000 km; not model-specific oil-change interval."
+    },
+    "toyota_kenya_vehicle_checklist": {
+      "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
+      "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
+      "scope": "Kenya local checklist recommends daily pre-operation checks and regular service every 6 months or 5,000 km. General regional service guidance, not model-specific OEM fluid interval."
+    },
+    "dyna_2025_visual_reference": {
+      "url": "https://ameblo.jp/chunichimotors/entry-12890980495.html",
+      "title": "Chunichi Motors blog — GDY231 Toyota Dyna delivery, March 2025",
+      "scope": "Visual identification only; exact GDY231 model code in page title. No commercial reuse license found."
+    },
+    "gs_yuasa_dyna_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official Dyna vehicle battery application database",
+      "scope": "Japan KDY231 1KD-FTV diesel and TRY230 1TR-FE petrol historical rows; not current GDY231/TRY230 2024 fitment."
+    },
+    "toyota_kenya_service_check_2021": {
+      "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
+      "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
+      "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "furukawa_dyna_battery_fitment": {
+      "url": "https://battery-search.oshiete-battery.com/search_list.php?maker=%E3%83%88%E3%83%A8%E3%82%BF",
+      "title": "Furukawa Battery official vehicle application table",
+      "scope": "Japan Dyna 1-ton family; rows for 2DG/2PG-GDY231/GDY281 1GD-FTV from 2024-06 and 3BF-TRY230 1TR-FE from 2024-06; battery type depends on spec A/B/C."
+    },
+    "furukawa_truck_battery_catalog": {
+      "url": "https://www.furukawadenchi.co.jp/products/car/pdf/car_carf.pdf#page=21",
+      "title": "Furukawa Battery official automotive battery catalogue",
+      "scope": "Furukawa Altica and TTX truck battery specifications; JIS type, 5-hour capacity, dimensions and plate technology. CCA not stated in relevant tables."
+    },
+    "toyota_kenya_toyotacare": {
+      "url": "https://toyotacfao.com/ke/en/toyota-care",
+      "title": "ToyotaCare — Toyota Kenya",
+      "scope": "Kenya distributor service plan every 5,000 km, adapted to local driving conditions; 24 months/20,000 km free-service contract."
+    },
+    "toyota_uganda_vehicle_checklist": {
+      "url": "https://www.toyota.co.ug/en/news/toyota-uganda/vehicle-checklist",
+      "title": "Toyota Uganda — Vehicle Checklist",
+      "scope": "Uganda distributor recommends every 6 months or 5,000 km, whichever first."
+    },
+    "toyota_tanzania_faq": {
+      "url": "https://toyota.co.tz/faq-2/",
+      "title": "Toyota Tanzania — FAQ",
+      "scope": "Tanzania distributor recommends every 6 months or 5,000 km."
+    },
+    "toyota_tanzania_value_plus": {
+      "url": "https://old.toyota.co.tz/fileadmin/downloads/Toyota_Tanzania_Value_Plus_Terms.pdf",
+      "title": "Toyota Tanzania Value+ Terms",
+      "scope": "Service-plan intervals every 5,000 km, including first 1,000 km."
+    },
+    "toyota_rwanda_faq": {
+      "url": "https://www.toyotarwanda.com/en/faq",
+      "title": "Toyota Rwanda — FAQ",
+      "scope": "Rwanda distributor recommends every 5,000 km or 6 months."
+    },
+    "toyota_rwanda_vehicle_checklist": {
+      "url": "https://www.toyotarwanda.com/en/news/toyota-rwanda/vehicle-checklist",
+      "title": "Toyota Rwanda — Vehicle Checklist",
+      "scope": "Rwanda distributor reiterates 6 months or 5,000 km and daily checks."
+    },
+    "toyota_rwanda_service_brochure": {
+      "url": "https://www.toyotarwanda.com/media/gamme/modeles/files/153716eae38d773f1bc09a210c74e504.pdf#page=8",
+      "title": "Toyota Rwanda — Quality Service Brochure",
+      "scope": "Annual health check; intermediate check yearly/10,000 km normal or 5,000 km severe."
+    },
+    "toyotaepc_dyna_ignition": {
+      "url": "https://toyotaepc.com/toyota/dyna/JP/ignition-coil-spark-plug-glow-plug?model_dir=731180",
+      "title": "ToyotaEPC — Dyna Japan Ignition Coil and Glow Plug diagram",
+      "scope": "Dyna Japan; 1GD-FTV GDY231/GDY281 from 2021-08; 1TR-FE TRY230 from 2021-08."
+    },
+    "partsouq_dyna_ignition": {
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Toyota&cid=2&q=&ssd=%24%2AKwENOSgSe0pxUHthangXMVVBYWZ4QVB5QEQcVgUcYxoTHFoZXFoJQUtQXH9FG1gPDFYFDBUaWVddGVxKQAoODRoTHFBVRFJWCwsPAAcLG0YYHh1bfkIaXF0bAUZKQwYPDQ4PHBUbRAEAHQQZGm9_a3orSlgfHFRbHQQZGTM6Pg0OCXQSeXdhMCM1HRIZGkldGwFGSkILCG4aEx4bXQ8MVgUeC0UAAAAANdh1kg%3D%3D%24&uid=384964&vid=0",
+      "title": "PartSouq — Dyna TRY230 1TR-FE genuine parts diagram",
+      "scope": "TRY230-PGMCK 2021-08 onward, Japan catalog; 90919-02260 coil."
+    },
+    "ngk_dyna_ignition": {
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/search/vehicle_type/result?car=%E3%83%80%E3%82%A4%E3%83%8A&cc=&maker=%E3%83%88%E3%83%A8%E3%82%BF&product=2&type=1",
+      "title": "NGK Japan — Dyna ignition coil application",
+      "scope": "TRY220/TRY230 1TR-FE, 2003-07 onward, NGK U5166 stock 48542, Toyota OE reference 90919-02260, quantity 4."
+    },
+    "astemo_dyna_ignition": {
+      "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/Catalog_IGCOIL_application_2026.pdf#page=34",
+      "title": "Astemo 2026 Ignition Coil Application Catalogue",
+      "scope": "TRY220/TRY230 1TR-FE, 2003-08 onward, cross-reference 90919-02248; differs from PartSouq/NGK 90919-02260 and is quarantined as a supplier-catalogue conflict."
+    },
+    "toyotaepc_dyna_wheel": {
+      "url": "https://toyotaepc.com/toyota/dyna/GR/disc-wheel-wheel-cap?model_dir=731280",
+      "title": "ToyotaEPC — Dyna disc wheel and wheel cap diagram 4103",
+      "scope": "GDY231/GDY281 from 2021-08; type-specific front/rear/spare disc wheel sizes and OE wheel part numbers."
+    },
+    "toyota_dyna_2024_specs": {
+      "url": "https://www.toyota-shouyousya.com/lineup/pdf/dynacargo_1t_main_202406.pdf",
+      "title": "Toyota Dyna 1-ton 2024 official specifications",
+      "scope": "2024 Japan Dyna 1-ton single/double cab; 1GD-FTV/1TR-FE, GDY231/GDY281/TRY230, 6AT/5MT model variants and load/deck/drive configurations."
+    }
+  },
+  "unresolved_exceptions": [
+    [
+      "Do not merge Dyna 1-ton and 2-ton; exact model codes, engine-code-to-chassis mapping, cab/wheelbase/axle/gearbox and export variants remain quarantined."
+    ]
+  ],
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_DYNA-REG005",
+        "batch": "005",
+        "market": "JP",
+        "type_approval": "3BF-TRY230",
+        "engine": "1TR (as reported)",
+        "displacement_cc": 1998,
+        "transmission": "5MT",
+        "scope": "MLIT 2022 van table sheet Toyota row 35."
+      },
+      {
+        "ref": "VIC-TOYOTA_DYNA-025",
+        "batch": "025",
+        "market": "JP catalogue",
+        "frame": "TRC600",
+        "type_code": "ABG-TRC600",
+        "engine": "2TR-FE",
+        "displacement_cc": 2700,
+        "drivetrain": "2WD",
+        "period": "2011-07 to 2016-05",
+        "scope": "VIC 2019 p.128."
+      },
+      {
+        "ref": "FEDRO-TYRE-TOYOTA_DYNA-027",
+        "batch": "027",
+        "market": "CH",
+        "variant": "XZU419L-TKFRDW3",
+        "type_as_reported": "U4Q",
+        "engine": "N04C-UH",
+        "approval": "3TA539",
+        "approval_date": "2016-05-19",
+        "scope": "Swiss approval dataset row 184753; specific Dyna 200 4.0 SWB."
+      }
+    ],
+    "parts": [],
+    "maintenance": [],
+    "tyres": [],
+    "imagery": [
+      {
+        "ref": "IMAGE-IDENTITY-TOYOTA_DYNA-015",
+        "batch": "015",
+        "scope": "Wikidata/Commons label only."
+      }
+    ],
+    "quarantine": [
+      "Do not combine TRY230 2.0 petrol, TRC600 2.7 petrol and Swiss XZU419L diesel. The 2011 two-ton diesel-hybrid launch is a separate family claim; not tied to these codes."
+    ]
+  },
+  "engine_oil_reference_candidates": [],
+  "tyre_wheel_reference_candidates": [
+    {
+      "model": "TOYOTA_DYNA",
+      "ref": "FEDRO-TYRE-TOYOTA_DYNA-027",
+      "source": "https://opendata.astra.admin.ch/ivzod/4000-Typengenehmigungen_TAS/4300-Datensaetze/TAS_Automobil.xlsb",
+      "locator": "Daten row 184753, approval 3TA539, variant XZU419L-TKFRDW3",
+      "market": "Switzerland",
+      "size": "205/75R17.5 124M; 6.00x17.5 ET127",
+      "status": "PENDING_APPROVAL_AND_AXLE_REVIEW"
+    }
+  ],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_DYNA",
+      "ref": "IMAGE-IDENTITY-TOYOTA_DYNA-015",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG",
+      "creator": "Tennen-Gas",
+      "license": "CC BY-SA 3.0 and GFDL 1.2+",
+      "resolution": "1280x740",
+      "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED",
+      "disposition": "QUARANTINED_GENERATION_MISMATCH",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG",
+      "date": "2008-01-27",
+      "dimensions_px": [
+        1280,
+        740
+      ],
+      "generation": "Dyna U10 / third generation",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reason": "Not any assigned profile (2004 2KD family, 2011 2-ton, 2022/2024 GDY231/GDY281/TRY230). Do not use as a generic current Dyna image."
+    },
+    {
+      "model": "TOYOTA_DYNA",
+      "ref": "IMAGE-REFERENCE-TOYOTA_DYNA-GDY231-2025-CHUNICHI",
+      "source": "https://ameblo.jp/chunichimotors/entry-12890980495.html",
+      "source_image_url": "https://stat.ameba.jp/user_images/20250322/23/chunichimotors/83/1f/j/o1477110815557530238.jpg",
+      "model_code": "GDY231",
+      "date": "2025-03-22",
+      "generation": "Current GDY231 Dyna",
+      "visual_inspection": "PASS — front three-quarter view of a GDY231 flatbed truck; page title and image identify current model.",
+      "rights_status": "COPYRIGHT_UNVERIFIED_NO_REUSE",
+      "commercial_use": "Copyright/license not identified; do not download, ingest or redistribute.",
+      "disposition": "VISUAL_REFERENCE_ONLY_NO_REUSE"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
+  "fitment_candidates": [
+    {
+      "part_number": "19850-11040",
+      "part_name": "Glow plug assembly",
+      "engine": "1GD-FTV",
+      "model_codes": [
+        "GDY231",
+        "GDY281"
+      ],
+      "market": "Japan",
+      "production": "2021-08 to 2026-01",
+      "quantity": 4,
+      "source_id": "toyotaepc_dyna_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "ToyotaEPC lists 1GD-FTV GDY231/GDY281. Check any 2026-02 onward part change."
+    },
+    {
+      "part_number": "90919-02260",
+      "part_name": "Ignition coil assembly",
+      "engine": "1TR-FE",
+      "model_codes": [
+        "TRY230"
+      ],
+      "market": "Japan",
+      "production": "2021-08 onward current catalog",
+      "quantity": 4,
+      "source_id": "partsouq_dyna_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "PartSouq 2021-08 onward TRY230-PGMCK lists this number; NGK Japan independently cross-references 90919-02260 for TRY220/TRY230 1TR-FE."
+    },
+    {
+      "part_number": "90919-02248",
+      "part_name": "Ignition coil assembly (supplier cross-reference conflict)",
+      "engine": "1TR-FE",
+      "model_codes": [
+        "TRY220",
+        "TRY230"
+      ],
+      "market": "Japan",
+      "production": "Astemo catalog 2003-08 onward",
+      "quantity": 4,
+      "source_id": "astemo_dyna_ignition",
+      "status": "QUARANTINED_SOURCE_CONFLICT",
+      "note": "Astemo 2026 catalogue references 90919-02248 while NGK/PartSouq cite 90919-02260. Do not resolve without Toyota EPC VIN-specific supersession chain."
+    }
+  ],
+  "oem_technical_evidence": {
+    "source_ids": [
+      "toyota_dyna_om_2024",
+      "toyota_dyna_catalog_2025"
+    ],
+    "verified_configuration": "Japan 1.0-ton Dyna Cargo 2024-06 to 2025-12: GDY231/GDY231M/GDY281/GDY281M 1GD-FTV; TRY230 1TR-FE",
+    "not_verified": [
+      "full 2.0-ton mapping",
+      "per-full-model-code gearbox combinations",
+      "oil/coolant/ATF service specs",
+      "battery size/CCA",
+      "tyre pressures and wheel offsets",
+      "OE part supersessions",
+      "Kenya severe-duty maintenance schedule"
+    ]
+  },
+  "regional_maintenance_crosswalk": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/regional-maintenance-crosswalk.json"
+}
