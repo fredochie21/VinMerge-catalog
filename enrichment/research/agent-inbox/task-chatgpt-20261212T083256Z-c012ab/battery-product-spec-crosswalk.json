@@ -4,8 +4,8 @@
   "checkpoint_id": "TOYOTA_BATTERY_PRODUCT_REFERENCE_CROSSWALK_011_2026-12-12",
   "note": "Product specifications are manufacturer-specific reference values, not universal specifications implied by a JIS type code. Use only after confirming the installed battery label, terminal orientation, hold-down, venting and charging-system requirements. CCA test standard is retained where stated; blank means not published.",
   "sources": {
-    "gs_yuasa_japan": "https://www.gs-yuasa.com/en/products/pdf/YUASA_Automotive_Battery_Made%20in%20Japan.pdf",
-    "gs_yuasa_ln0": "https://gyb.gs-yuasa.com/assets/data/catalog_car_2021.5.pdf#page=3",
+    "gs_yuasa_japan": "https://www.gs-yuasa.com/en/products/pdf/YUASA_Automotive_Battery_Made%20in%20Japan.pdf (March 2026 catalog)",
+    "gs_yuasa_ln0": "https://www.gs-yuasa.com/en/products/pdf/YUASA_Automotive_Battery_Made%20in%20Japan.pdf (March 2026 catalog)",
     "gs_yuasa_q55": "https://www.gs-yuasa.com/jp/nr_pdf/20090507.pdf#page=2",
     "gs_yuasa_s85": "https://www.gs-yuasa.com/en/newsrelease/pdf/20110524e.pdf#page=2",
     "taiwan_yuasa_standard": "https://www.yuasa.com.tw/product-detail.php?lang=&nId=18",
@@ -202,12 +202,105 @@
         "total_height": 190
       },
       "source": "gs_yuasa_ln0"
+    },
+    {
+      "id": "BATTERY-M42-GS-ASTRA-ISS",
+      "type_code": "M42",
+      "manufacturer": "GS Astra ISS",
+      "chemistry": "Lead-acid ISS maintenance-free; exact plate technology not stated",
+      "capacity_ah_20hr": 36,
+      "cca_a": 310,
+      "dimensions_mm": {
+        "length": 197,
+        "width": 129,
+        "case_height": 203,
+        "total_height": 227
+      },
+      "source": "gs_astra_iss"
+    },
+    {
+      "id": "BATTERY-N55-GS-ASTRA-ISS",
+      "type_code": "N55",
+      "manufacturer": "GS Astra ISS",
+      "chemistry": "Lead-acid ISS maintenance-free; exact plate technology not stated",
+      "capacity_ah_20hr": 42,
+      "cca_a": 370,
+      "dimensions_mm": {
+        "length": 238,
+        "width": 129,
+        "case_height": 203,
+        "total_height": 227
+      },
+      "source": "gs_astra_iss"
+    },
+    {
+      "id": "BATTERY-Q85-GS-ASTRA-ISS",
+      "type_code": "Q85",
+      "manufacturer": "GS Astra ISS",
+      "chemistry": "Lead-acid ISS maintenance-free; exact plate technology not stated",
+      "capacity_ah_20hr": 65,
+      "cca_a": 520,
+      "dimensions_mm": {
+        "length": 232,
+        "width": 173,
+        "case_height": 204,
+        "total_height": 225
+      },
+      "source": "gs_astra_iss"
+    },
+    {
+      "id": "BATTERY-S95-GS-ASTRA-ISS",
+      "type_code": "S95",
+      "manufacturer": "GS Astra ISS",
+      "chemistry": "Lead-acid ISS maintenance-free; exact plate technology not stated",
+      "capacity_ah_20hr": 72,
+      "cca_a": 622,
+      "dimensions_mm": {
+        "length": 260,
+        "width": 173,
+        "case_height": 204,
+        "total_height": 225
+      },
+      "source": "gs_astra_iss"
+    },
+    {
+      "id": "BATTERY-Q85-GS-YUASA-EFB",
+      "type_code": "Q-85",
+      "manufacturer": "GS Yuasa EPIY EFB",
+      "chemistry": "Enhanced flooded lead-acid (EFB)",
+      "capacity_ah_20hr": 66,
+      "cca_a": 590,
+      "cca_standard": "SAE",
+      "dimensions_mm": {
+        "length": 232,
+        "width": 173,
+        "case_height": 202,
+        "total_height": 225
+      },
+      "source": "gs_yuasa_japan"
+    },
+    {
+      "id": "BATTERY-S95-GS-YUASA-EFB",
+      "type_code": "S-95",
+      "manufacturer": "GS Yuasa EPIY EFB",
+      "chemistry": "Enhanced flooded lead-acid (EFB)",
+      "capacity_ah_20hr": 74,
+      "cca_a": 655,
+      "cca_standard": "SAE",
+      "dimensions_mm": {
+        "length": 260,
+        "width": 173,
+        "case_height": 202,
+        "total_height": 225
+      },
+      "source": "gs_yuasa_japan"
     }
   ],
   "unresolved_codes": [
     "55D23L-C: exact suffix variant not mapped to a manufacturer product specification; do not assume Y5-55D23L is a drop-in equivalent.",
     "S65D26L: Toyota hybrid auxiliary-battery application code found, but no product specification matched.",
     "M42/N55/Q55/S-85: idle-stop products; do not substitute a standard flooded battery without checking vehicle charging strategy and battery-management requirements.",
-    "JIS type code does not define one universal CCA/capacity across manufacturers; product-line differences are demonstrated by the two 55D23L references."
+    "JIS type code does not define one universal CCA/capacity across manufacturers; product-line differences are demonstrated by the two 55D23L references.",
+    "M42, N55 and Q85 can map to different manufacturer product series with different capacity/CCA; use exact product label and vehicle application, not the type code alone."
   ]
 }
