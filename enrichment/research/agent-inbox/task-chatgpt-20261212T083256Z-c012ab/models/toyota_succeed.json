@@ -345,10 +345,18 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_succeed_ncp160v_fitment",
+          "applicability": "NCP160V 1NZ-FE 2WD only; NCP165V 4WD not confirmed.",
+          "battery_type_code": "46B24L (Q55 on some variants)",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        }
+      ],
       "unresolved": [
-        "Owner manual does not state starter battery chemistry, case size, Ah, CCA or polarity."
+        "Owner manual does not state starter battery chemistry, case size, Ah, CCA or polarity.",
+        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified."
       ]
     },
     "tyres_wheels": {
@@ -375,10 +383,22 @@
             }
           },
           "loaded_condition": "100 kg or more cargo or 4+ occupants"
+        },
+        {
+          "source_id": "toyota_succeed_ncp160v_fitment",
+          "applicability": "NCP160V 1NZ-FE 2WD only; NCP165V 4WD not confirmed.",
+          "tyre_size": "155/80R14",
+          "original_wheel": "14x5J",
+          "offset_mm": 39,
+          "pcd": "4H-100",
+          "centre_bore_mm": 54,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
         }
       ],
       "unresolved": [
-        "Manual does not list PCD, offset or centre bore; confirm exact wheel/hub and vehicle placard."
+        "Manual does not list PCD, offset or centre bore; confirm exact wheel/hub and vehicle placard.",
+        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment."
       ]
     },
     "imagery_rights_cleared": {
@@ -412,7 +432,8 @@
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
     "toyota_succeed_om_2016",
-    "toyota_succeed_catalog_2015"
+    "toyota_succeed_catalog_2015",
+    "toyota_succeed_ncp160v_fitment"
   ],
   "source_registry": {
     "succeed": {
@@ -449,6 +470,11 @@
       "url": "https://toyota.jp/pages/contents/succeed/001_b_001/pdf/spec/succeed_spec_201503.pdf",
       "title": "Toyota Succeed official specifications March 2015",
       "scope": "NCP160V/NCP165V grade full model codes, 1NZ-FE 1.5L, Super CVT-i and 2WD/4WD."
+    },
+    "toyota_succeed_ncp160v_fitment": {
+      "url": "https://fitment.tokyo/en/cars/toyota/succeed/ncp160v",
+      "title": "FITMENT LAB Japan original wheel/battery reference data",
+      "scope": "NCP160V 1NZ-FE 2WD only; NCP165V 4WD not confirmed.; source labels values as unverified reference data, not OEM fitment approval."
     }
   },
   "unresolved_exceptions": [

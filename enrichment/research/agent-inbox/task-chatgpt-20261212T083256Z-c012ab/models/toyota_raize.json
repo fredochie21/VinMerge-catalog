@@ -488,10 +488,17 @@
             "hybrid_auxiliary": "LN0"
           },
           "status": "OEM_OWNER_MANUAL_BATTERY_TYPE"
+        },
+        {
+          "source_id": "toyota_raize_a210a_fitment",
+          "applicability": "A210A 1KR-VET 4WD only; 16-inch X/G and 17-inch Z grade.",
+          "battery_type_code": "M42 (N55 on some Z variants)",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
         }
       ],
       "unresolved": [
-        "Manual provides battery type codes only; chemistry, exact dimensions, Ah, CCA and terminal polarity not specified. Do not infer those from JIS code without a manufacturer battery catalogue."
+        "Manual provides battery type codes only; chemistry, exact dimensions, Ah, CCA and terminal polarity not specified. Do not infer those from JIS code without a manufacturer battery catalogue.",
+        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified."
       ]
     },
     "tyres_wheels": {
@@ -520,10 +527,42 @@
             "wheel": "16x4T",
             "pressure_kpa": 420
           }
+        },
+        {
+          "source_id": "toyota_raize_a210a_fitment",
+          "applicability": "A210A 1KR-VET 4WD only; 16-inch X/G and 17-inch Z grade.",
+          "tyre_size": "195/65R16",
+          "original_wheel": "16x6J",
+          "offset_mm": 40,
+          "pcd": "4H-100",
+          "centre_bore_mm": 54,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_raize_a210a_fitment",
+          "applicability": "A201A 1.2 petrol 2WD",
+          "tyre_size": "195/65R16 or 195/60R17",
+          "original_wheel": "16x6J",
+          "offset_mm": 40,
+          "pcd": "4H-100",
+          "centre_bore_mm": 54,
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_raize_a210a_fitment",
+          "applicability": "A202A 1.2 hybrid 2WD",
+          "tyre_size": "195/65R16 or 195/60R17",
+          "original_wheel": "16x6J",
+          "offset_mm": 40,
+          "pcd": "5H-100",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION",
+          "centre_bore_mm": null
         }
       ],
       "unresolved": [
-        "PCD, offset and centre bore not stated; confirm grade and placard."
+        "PCD, offset and centre bore not stated; confirm grade and placard.",
+        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment."
       ]
     },
     "imagery_rights_cleared": {
@@ -561,7 +600,8 @@
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
     "toyota_raize_om_2024",
-    "toyota_raize_catalog_2025"
+    "toyota_raize_catalog_2025",
+    "toyota_raize_a210a_fitment"
   ],
   "source_registry": {
     "raize": {
@@ -608,6 +648,11 @@
       "url": "https://toyota.jp/pages/contents/request/webcatalog/raize/raize_main_202507.pdf",
       "title": "Toyota Raize official July 2025 specifications catalogue",
       "scope": "Japan 2025 full model code/grade mapping for A201A/A202A/A210A."
+    },
+    "toyota_raize_a210a_fitment": {
+      "url": "https://fitment.tokyo/en/cars/toyota/raize/a210a",
+      "title": "FITMENT LAB Japan original wheel/battery reference data",
+      "scope": "A210A 1KR-VET 4WD only; 16-inch X/G and 17-inch Z grade.; source labels values as unverified reference data, not OEM fitment approval."
     }
   },
   "unresolved_exceptions": [

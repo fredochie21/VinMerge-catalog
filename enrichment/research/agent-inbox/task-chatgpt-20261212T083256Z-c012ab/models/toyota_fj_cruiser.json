@@ -311,10 +311,18 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_fj_gsj15w_fitment",
+          "applicability": "GSJ15W Japan FJ Cruiser grades; 17-inch base/standard and 20-inch Final Edition alternate.",
+          "battery_type_code": "80D26L",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        }
+      ],
       "unresolved": [
-        "Owner manual has jump-start and battery-care instructions but no starter battery chemistry, case size, Ah, CCA or polarity."
+        "Owner manual has jump-start and battery-care instructions but no starter battery chemistry, case size, Ah, CCA or polarity.",
+        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified."
       ]
     },
     "tyres_wheels": {
@@ -338,10 +346,22 @@
             }
           ],
           "spare": "245/60R20 107H emergency spare on relevant wheel package"
+        },
+        {
+          "source_id": "toyota_fj_gsj15w_fitment",
+          "applicability": "GSJ15W Japan FJ Cruiser grades; 17-inch base/standard and 20-inch Final Edition alternate.",
+          "tyre_size": "265/70R17",
+          "original_wheel": "17x7.5J",
+          "offset_mm": 15,
+          "pcd": "6H-139.7",
+          "centre_bore_mm": 106,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
         }
       ],
       "unresolved": [
-        "Manual directs confirmation on driver-side tyre placard. Rim dimensions, PCD, offset and centre bore not stated."
+        "Manual directs confirmation on driver-side tyre placard. Rim dimensions, PCD, offset and centre bore not stated.",
+        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment."
       ]
     },
     "imagery_rights_cleared": {
@@ -374,7 +394,8 @@
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
     "toyota_fj_om_2010",
-    "toyota_fj_u_car"
+    "toyota_fj_u_car",
+    "toyota_fj_gsj15w_fitment"
   ],
   "source_registry": {
     "fj": {
@@ -406,6 +427,11 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-FJ_CRUISER/",
       "title": "Toyota Japan official FJ Cruiser model catalogue",
       "scope": "CBA-GSJ15W 3955cc 1GR-FE, part-time 4WD, 5AT, 5 seats, 2010-2018 grades."
+    },
+    "toyota_fj_gsj15w_fitment": {
+      "url": "https://fitment.tokyo/en/cars/toyota/fj-cruiser/gsj15w",
+      "title": "FITMENT LAB Japan original wheel/battery reference data",
+      "scope": "GSJ15W Japan FJ Cruiser grades; 17-inch base/standard and 20-inch Final Edition alternate.; source labels values as unverified reference data, not OEM fitment approval."
     }
   },
   "unresolved_exceptions": [

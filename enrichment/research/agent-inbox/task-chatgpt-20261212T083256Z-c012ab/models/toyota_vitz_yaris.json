@@ -427,10 +427,24 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_vitz_nhp130_fitment",
+          "applicability": "NHP130 1NZ-FXE hybrid only; NSP130 petrol has separate wheel/battery data.",
+          "battery_type_code": "LN0",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "toyota_vitz_nsp130_fitment",
+          "applicability": "NSP130 1NR-FE 2WD",
+          "battery_type_code": "Q85; some variants 46B24L/S85",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        }
+      ],
       "unresolved": [
-        "2012 Vitz owner manual does not give starter battery type, chemistry, case size, Ah, CCA or polarity."
+        "2012 Vitz owner manual does not give starter battery type, chemistry, case size, Ah, CCA or polarity.",
+        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified."
       ]
     },
     "tyres_wheels": {
@@ -478,10 +492,32 @@
               "pressure_kpa": 420
             }
           ]
+        },
+        {
+          "source_id": "toyota_vitz_nhp130_fitment",
+          "applicability": "NHP130 1NZ-FXE hybrid only; NSP130 petrol has separate wheel/battery data.",
+          "tyre_size": "175/70R14",
+          "original_wheel": "14x5J",
+          "offset_mm": 39,
+          "pcd": "4H-100",
+          "centre_bore_mm": 54,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_vitz_nsp130_fitment",
+          "applicability": "NSP130 1NR-FE 2WD; most base grades",
+          "tyre_size": "165/70R14",
+          "original_wheel": "14x5J",
+          "offset_mm": 39,
+          "pcd": "4H-100",
+          "centre_bore_mm": 54,
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
         }
       ],
       "unresolved": [
-        "PCD, offset and centre bore not in manual; check vehicle grade and placard."
+        "PCD, offset and centre bore not in manual; check vehicle grade and placard.",
+        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment."
       ]
     },
     "imagery_rights_cleared": {
@@ -520,7 +556,9 @@
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
     "toyota_vitz_om_2012",
-    "toyota_vitz_u_car_2012"
+    "toyota_vitz_u_car_2012",
+    "toyota_vitz_nhp130_fitment",
+    "toyota_vitz_nsp130_fitment"
   ],
   "source_registry": {
     "vitz": {
@@ -562,6 +600,16 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-VITZ/201012/10067120/",
       "title": "Toyota Japan official Vitz 2010-2012 catalogue",
       "scope": "NSP130 1NR-FE FF Super CVT-i; paired with Toyota KSP130 and NCP131 grade records."
+    },
+    "toyota_vitz_nhp130_fitment": {
+      "url": "https://fitment.tokyo/en/cars/toyota/vitz/nhp130",
+      "title": "FITMENT LAB Japan original wheel/battery reference data",
+      "scope": "NHP130 1NZ-FXE hybrid only; NSP130 petrol has separate wheel/battery data.; source labels values as unverified reference data, not OEM fitment approval."
+    },
+    "toyota_vitz_nsp130_fitment": {
+      "url": "https://fitment.tokyo/en/cars/toyota/vitz/nsp130",
+      "title": "FITMENT LAB Vitz NSP130 wheel and battery reference",
+      "scope": "NSP130 1NR-FE 2WD; grade/year-specific tyre and wheel options."
     }
   },
   "unresolved_exceptions": [
