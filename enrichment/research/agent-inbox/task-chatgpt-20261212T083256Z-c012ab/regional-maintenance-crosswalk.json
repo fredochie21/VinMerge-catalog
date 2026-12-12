@@ -5,22 +5,28 @@
   "scope": "Kenya and East African distributor applicability; separates local inspection programmes from OEM service schedules and oil-change intervals.",
   "markets": {
     "Kenya": {
-      "status": "PARTIAL_OFFICIAL_GUIDANCE",
+      "status": "OFFICIAL_DISTRIBUTOR_GUIDANCE_CONFIRMED",
       "sources": [
+        {
+          "url": "https://toyotacfao.com/ke/en/toyota-package",
+          "publisher": "Toyota Kenya / CFAO Mobility",
+          "claim": "Toyota service packages recommend service every 5,000km according to the country's maintenance plan; model-tailored packages include filters, engine oil, inspections and fluid checks.",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PROGRAMME_NOT_JDM_OEM_INTERVAL"
+        },
         {
           "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
           "publisher": "Toyota Kenya",
           "claim": "Annual health and safety check; intermediate check every year or 5,000km.",
-          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_OIL_INTERVAL"
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE"
         },
         {
           "url": "https://cfaomobility.co.ke/faqs/",
           "publisher": "CFAO Mobility Kenya",
-          "claim": "25,000km or one-year free service programme for vehicles purchased from Toyota by CFAO.",
+          "claim": "New vehicles purchased from Toyota by CFAO receive 25,000km or one-year free service programme.",
           "classification": "NEW_VEHICLE_SALES_PROGRAMME_NOT_USED_IMPORT_MAINTENANCE_INTERVAL"
         }
       ],
-      "applicability": "Use only as Kenya dealer inspection/programme context; do not replace vehicle-specific OEM maintenance schedules."
+      "applicability": "Regional dealer service guidance only; not a model-specific Japan OEM oil-change interval. Used imports should be checked against their own Maintenance Note and actual operating conditions."
     },
     "Tanzania": {
       "status": "SERVICE_NETWORK_CONFIRMED_INTERVAL_NOT_PUBLISHED",
@@ -47,16 +53,29 @@
       "applicability": "No 5,000km/6-month interval asserted."
     },
     "Uganda": {
-      "status": "UNRESOLVED",
-      "sources": [],
-      "applicability": "No authoritative Toyota Uganda distributor interval was retrieved; do not extrapolate Kenya/Tanzania/Rwanda guidance."
+      "status": "OFFICIAL_DISTRIBUTOR_GUIDANCE_CONFIRMED",
+      "sources": [
+        {
+          "url": "https://www.toyota.co.ug/en/news/toyota-uganda/vehicle-checklist",
+          "publisher": "Toyota Uganda",
+          "claim": "Service every 6 months or 5,000km; vehicle should be inspected before each journey.",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_GUIDANCE"
+        },
+        {
+          "url": "https://toyotacfao.com/ug/en/toyota-care",
+          "publisher": "Toyota Uganda / CFAO Mobility",
+          "claim": "ToyotaCare vehicles serviced every 5,000km in accordance with the Toyota maintenance plan and adapted to local driving conditions; includes oil/filter replacement and multi-point checks.",
+          "classification": "NEW_VEHICLE_DISTRIBUTOR_SERVICE_PROGRAMME"
+        }
+      ],
+      "applicability": "Local Uganda distributor guidance; not an OEM Japan-market schedule for used JDM imports."
     }
   },
-  "regional_recommendation": "For East African use, maintain the OEM market-specific schedule and consult the local authorised distributor for severe-duty adjustments where available. Dust, rough roads, heavy payload, prolonged idling and frequent short trips are operating-condition flags, not authority to invent a shorter oil interval.",
+  "regional_recommendation": "Kenya and Uganda distributors publish 5,000km service guidance; Uganda also states 6 months or 5,000km. Treat this as local distributor programme guidance, not automatic authorization to apply a 5,000km oil interval to every used JDM variant. Follow each vehicle's market-specific OEM Maintenance Note, and ask the local authorised distributor to assess dust, rough roads, heavy payload, prolonged idling and short-trip use. Tanzania and Rwanda service channels are confirmed but their retrieved pages do not publish a maintenance interval.",
   "unresolved": [
     "No model-specific Kenya/East Africa severe-service schedule obtained for these 12 imported Toyota models.",
     "Toyota Tanzania and Toyota Rwanda pages confirm service channels but publish no interval.",
-    "Toyota Uganda interval not confirmed from an authoritative source.",
-    "Kenya new-vehicle free-service programme is not applicable evidence for used JDM imports."
+    "Local distributor schedules are new-vehicle/service-programme guidance; do not transfer them as OEM oil-change intervals for used JDM imports.",
+    "Exact owner Maintenance Notes for several Japan-market variants remain inaccessible; see per-model unresolved fields."
   ]
 }
