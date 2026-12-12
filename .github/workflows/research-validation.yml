@@ -297,7 +297,7 @@ jobs:
               if prior.get('resolution_summary'):
                   generated['resolution_summary'] = prior['resolution_summary']
                   generated['status'] = prior.get('status', generated.get('status'))
-              generated_path.write_text(json.dumps(generated, indent=2, ensure_ascii=False) + '\\n', encoding='utf-8')
+              generated_path.write_text(json.dumps(generated, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
           PY
           cp /tmp/identifier-audit-exception-register-2026-12-11.json enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json
           cp /tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json
