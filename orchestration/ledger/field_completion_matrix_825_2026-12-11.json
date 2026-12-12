@@ -97,9 +97,9 @@
     "canonical_models": 825,
     "tracked_fields": 19,
     "field_slots": 15675,
-    "fields_with_external_source_evidence": 79,
-    "models_with_field_evidence": 8,
-    "direct_field_values_recorded": 181
+    "fields_with_external_source_evidence": 95,
+    "models_with_field_evidence": 9,
+    "direct_field_values_recorded": 227
   },
   "models": [
     {
@@ -75118,7 +75118,11 @@
       "fields": {
         "vin_wmi": {
           "status": "PENDING_REVIEW_SLICE_ONLY",
-          "source_refs": [],
+          "source_refs": [
+            "nhtsa_wmi_three_character_rule",
+            "nhtsa_camry_wmi_2007_2011",
+            "toyota_camry_rhd_partsouq_2020"
+          ],
           "field_value_count": 0
         },
         "vin_vds": {
@@ -75132,29 +75136,64 @@
           "field_value_count": 0
         },
         "chassis_frame_identifiers": {
-          "status": "PENDING_REVIEW_SLICE_ONLY",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_avv50_lineage",
+            "toyota_camry_2020_jp_owner_manual",
+            "toyota_camry_2020_jp_brochure",
+            "toyota_camry_2020_jp_ucar",
+            "toyota_camry_2020_jp_ucar_efour",
+            "toyota_camry_2022_jp_ucar",
+            "toyota_camry_2022_jp_ucar_efour",
+            "toyota_camry_rhd_partsouq_2020",
+            "fedro_camry_approval_1tb180"
+          ],
+          "field_value_count": 5
         },
         "manufacturer_model_codes": {
-          "status": "PENDING_REVIEW_SLICE_ONLY",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_avv50_lineage",
+            "toyota_camry_2020_jp_owner_manual",
+            "toyota_camry_2020_jp_brochure",
+            "toyota_camry_2020_jp_ucar",
+            "toyota_camry_2020_jp_ucar_efour",
+            "toyota_camry_2022_jp_ucar",
+            "toyota_camry_2022_jp_ucar_efour",
+            "toyota_camry_rhd_partsouq_2020",
+            "fedro_camry_approval_1tb180"
+          ],
+          "field_value_count": 5
         },
         "engine_codes": {
-          "status": "PENDING_REVIEW_SLICE_ONLY",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_avv50_lineage",
+            "toyota_camry_2020_jp_brochure",
+            "toyota_camry_2020_jp_ucar",
+            "toyota_camry_2020_jp_ucar_efour",
+            "toyota_camry_rhd_partsouq_2020"
+          ],
+          "field_value_count": 2
         },
         "transmission_codes": {
-          "status": "PENDING_REVIEW_SLICE_ONLY",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_p710_service_manual",
+            "toyota_camry_2020_jp_brochure",
+            "toyota_camry_rhd_partsouq_2020"
+          ],
+          "field_value_count": 1
         },
         "production_phase_identifiers": {
-          "status": "PENDING_REVIEW_SLICE_ONLY",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_avv50_lineage",
+            "toyota_camry_2020_jp_ucar",
+            "toyota_camry_2022_jp_ucar",
+            "toyota_camry_rhd_partsouq_2020"
+          ],
+          "field_value_count": 3
         },
         "maintenance_intervals": {
           "status": "GAP",
@@ -75162,54 +75201,83 @@
           "field_value_count": 0
         },
         "engine_oil_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_2020_jp_owner_manual"
+          ],
+          "field_value_count": 5
         },
         "transmission_fluid_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_2020_jp_owner_manual"
+          ],
+          "field_value_count": 2
         },
         "differential_transfer_fluids": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_2020_jp_owner_manual"
+          ],
+          "field_value_count": 2
         },
         "coolant_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_2020_jp_owner_manual"
+          ],
+          "field_value_count": 3
         },
         "brake_fluid_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_2020_jp_owner_manual"
+          ],
+          "field_value_count": 1
         },
         "battery_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_2020_jp_owner_manual",
+            "toyota_camry_2020_jp_brochure"
+          ],
+          "field_value_count": 5
         },
         "tyre_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_2020_jp_owner_manual",
+            "toyota_camry_2020_jp_brochure",
+            "fedro_camry_approval_1tb180"
+          ],
+          "field_value_count": 3
         },
         "wheel_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_2020_jp_owner_manual",
+            "toyota_camry_2020_jp_brochure",
+            "fedro_camry_approval_1tb180"
+          ],
+          "field_value_count": 4
         },
         "vehicle_imagery_rights": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "commons_camry_xv70_photo"
+          ],
+          "field_value_count": 1
         },
         "oem_parts_evidence": {
-          "status": "PENDING_REVIEW_SLICE_ONLY",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_camry_avv50_oil_filter_epc",
+            "toyota_camry_avv50_air_filter_epc",
+            "toyota_camry_xv70_oil_filter_epc",
+            "toyota_camry_xv70_air_filter_epc",
+            "vic_camry_avv50_filters"
+          ],
+          "field_value_count": 4
         }
       }
     },
@@ -84479,6 +84547,8 @@
     "2026-12-12 incremental Belta enrichment: Toyota lineage and owner manual now populate three distinct XP90 powertrain branches (KSP92/1KR-FE, SCP92/2SZ-FE, NCP96/2NZ-FE), engine oil/coolant/transmission/differential/brake-fluid references and variant-specific tyre/wheel options. Supplier part references and a CC BY-SA first-generation photograph are linked. Service intervals and battery specification remain gaps; no exact transmission unit code or production fitment is asserted.",
     "2026-12-12: Auris NRE185H / 8NR-FTS turbo configuration added from Toyota 2015 launch release, Toyota model specification and Toyota owner manual. Matrix now records OEM engine-oil, coolant/intercooler, CVT Fluid FE, brake-fluid and tyre/wheel evidence for the turbo variant; distinct from 2ZR-FAE petrol and 2ZR-FXE hybrid.",
     "2026-12-12 incremental Passo enrichment: M700A 2WD and M710A 4WD profiles now have Toyota owner-manual evidence for 1KR-FE oil quantities/specification periods, coolant, CVT fluid, 4WD transfer/differential fluids, brake fluid, M-42 battery type and tyre/wheel options. NGK U5496 coil candidate and exact M700A CC BY-SA 4.0 photo are linked; CVT unit code, service interval, battery CCA/polarity and wheel PCD/offset remain unresolved.",
-    "2026-12-12 incremental Sienta XP170 enrichment: NSP170G 2NR-FKE 2WD, NCP175G 1NZ-FE 4WD and NHP170G 1NZ-FXE hybrid profiles populate chassis/model codes, engine codes, production phases, OEM engine oil/coolant/transmission/differential/brake-fluid and tyre/wheel evidence, plus NiMH traction battery data and licensed hybrid imagery. The 2NR-FKE oil capacity remains an explicit unresolved conflict between Toyota's 2015 oil list and 2018 owner manual; no capacity promoted."
-  ]
+    "2026-12-12 incremental Sienta XP170 enrichment: NSP170G 2NR-FKE 2WD, NCP175G 1NZ-FE 4WD and NHP170G 1NZ-FXE hybrid profiles populate chassis/model codes, engine codes, production phases, OEM engine oil/coolant/transmission/differential/brake-fluid and tyre/wheel evidence, plus NiMH traction battery data and licensed hybrid imagery. The 2NR-FKE oil capacity remains an explicit unresolved conflict between Toyota's 2015 oil list and 2018 owner manual; no capacity promoted.",
+    "Camry XV50/XV70 evidence package added 2026-12-12; all new fields remain pending independent review and market/VIN scoping."
+  ],
+  "last_incremental_package": "TOYOTA_CAMRY_XV50_XV70_2026-12-12"
 }

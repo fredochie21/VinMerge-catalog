@@ -2285,6 +2285,157 @@
       ],
       "notes": "Hybrid branch; traction battery chemistry/capacity are not a substitute for auxiliary 12V battery specifications.",
       "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "generation": "XV50 / ninth-generation",
+      "market_scope": "Japan",
+      "production_period": "2011-09 to 2017-07",
+      "model_codes": [
+        "AVV50",
+        "DAA-AVV50-AEXNB(L)",
+        "DAA-AVV50-AEXNB(G)"
+      ],
+      "engine": {
+        "code": "2AR-FXE",
+        "displacement_cc": 2493,
+        "cylinders": 4,
+        "configuration": "Inline-4 petrol hybrid"
+      },
+      "drivetrain": null,
+      "body": "4-door sedan",
+      "transmission": {
+        "code": null,
+        "description": "Hybrid transaxle; exact code not established"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_ENGINE_AND_MODEL_TYPE; DRIVETRAIN_PENDING",
+      "source_ids": [
+        "toyota_camry_avv50_lineage",
+        "vic_camry_avv50_filters",
+        "toyota_camry_avv50_oil_filter_epc",
+        "toyota_camry_avv50_air_filter_epc"
+      ],
+      "notes": "Toyota official lineage: 2011-09-05 launch, DAA-AVV50-AEXNB(L/G), 2AR-FXE, 2,493 cc; separate from XV70.",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "generation": "XV70",
+      "market_scope": "Japan",
+      "production_period": "2017-07 to 2023-12; 2020-08 phase documented",
+      "model_codes": [
+        "AXVH70",
+        "6AA-AXVH70"
+      ],
+      "engine": {
+        "code": "A25A-FXS",
+        "displacement_cc": 2487,
+        "cylinders": 4
+      },
+      "electric_motor_codes": {
+        "front": "3NM",
+        "rear": null
+      },
+      "traction_battery": {
+        "chemistry": "Lithium-ion",
+        "capacity_ah": 4
+      },
+      "drivetrain": "2WD / FF",
+      "body": "4-door sedan",
+      "transmission": {
+        "code": "P710",
+        "description": "e-CVT; P710 evidenced only in Europe AXVH70/71 service information"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_camry_2020_jp_owner_manual",
+        "toyota_camry_2020_jp_brochure",
+        "toyota_camry_2020_jp_ucar",
+        "toyota_camry_2022_jp_ucar",
+        "toyota_camry_p710_service_manual"
+      ],
+      "notes": "Toyota 2020-08 brochure distinguishes AXVH70 2WD from AXVH75 E-Four; A25A-FXS 2,487 cc, 3NM, 4.0Ah Li-ion traction battery. P710 not copied to AXVH75.",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "generation": "XV70",
+      "market_scope": "Japan",
+      "production_period": "2017-07 to 2023-12; 2020-08 phase documented",
+      "model_codes": [
+        "AXVH75",
+        "6AA-AXVH75"
+      ],
+      "engine": {
+        "code": "A25A-FXS",
+        "displacement_cc": 2487,
+        "cylinders": 4
+      },
+      "electric_motor_codes": {
+        "front": "3NM",
+        "rear": "1MM"
+      },
+      "traction_battery": {
+        "chemistry": "Nickel-metal hydride",
+        "capacity_ah": 6.5
+      },
+      "drivetrain": "E-Four / electric 4WD",
+      "body": "4-door sedan",
+      "transmission": {
+        "code": null,
+        "description": "e-CVT; exact transaxle code not asserted"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_camry_2020_jp_owner_manual",
+        "toyota_camry_2020_jp_brochure",
+        "toyota_camry_2020_jp_ucar_efour",
+        "toyota_camry_2022_jp_ucar_efour"
+      ],
+      "notes": "Toyota 2020-08 brochure: AXVH75 E-Four, A25A-FXS, 3NM front/1MM rear motors, 6.5Ah NiMH traction battery. Distinct from AXVH70.",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001",
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "generation": "XV70",
+      "market_scope": "General catalogue / Australia destination / RHD",
+      "production_period": "2020-08 to 2021-02",
+      "model_codes": [
+        "AXVH70R-AEXDBQ",
+        "AXVH70R",
+        "AXVH70"
+      ],
+      "engine": {
+        "code": "A25A-FXS",
+        "catalogue_code_as_reported": "A25AF",
+        "displacement_cc": 2487,
+        "cylinders": 4
+      },
+      "drivetrain": null,
+      "body": "4-door sedan",
+      "transmission": {
+        "code": null,
+        "description": "CVT; exact transaxle code not stated"
+      },
+      "steering_position": "RHD",
+      "destination_market": "Australia",
+      "grade": "FA20",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "MEDIUM_HIGH",
+      "source_ids": [
+        "toyota_camry_rhd_partsouq_2020",
+        "toyota_camry_2020_jp_owner_manual",
+        "toyota_camry_2020_jp_brochure"
+      ],
+      "notes": "VIN-scoped catalogue: AXVH70R-AEXDBQ, 2020-11 build, RHD, Australia, CVT, A25AF shorthand; Toyota official spec cross-checks A25A-FXS 2,487cc. Drivetrain not inferred.",
+      "production_eligible": false
     }
   ],
   "sources": {
@@ -2722,6 +2873,146 @@
       "publisher": "Wikimedia Commons / Tokumeigakarinoaoshima",
       "url": "https://commons.wikimedia.org/wiki/File:Toyota_SIENTA_HYBRID_G_(DAA-NHP170GMRXQ)_front.JPG",
       "locator": "Sienta Hybrid G / DAA-NHP170G model family; creator and CC BY-SA 4.0 license."
+    },
+    "toyota_camry_2020_jp_owner_manual": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_OWNER_MANUAL",
+      "url": "https://manual.toyota.jp/pdf/camry/camry_hybrid_202008.pdf",
+      "locator": "2020-08 owner manual pp.475-479: engine oil/capacity, coolant, transaxle, brake fluid, auxiliary battery, tyres",
+      "market": "Japan XV70"
+    },
+    "toyota_camry_2020_jp_brochure": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_BROCHURE",
+      "url": "https://toyota.jp/pages/contents/carlineup/archive/camry/2020-08/pdf/camry_main_s_202008.pdf",
+      "locator": "pp.3 and 61: 6AA-AXVH70/75, 2WD/E-Four, A25A-FXS, motors, traction battery, grade tyres/wheels",
+      "market": "Japan XV70"
+    },
+    "toyota_camry_2020_jp_ucar": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_MODEL_CATALOGUE",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CAMRY/202008/10130692/",
+      "locator": "2020-08 to 2021-02 6AA-AXVH70 / A25A-FXS / 2,487 cc",
+      "market": "Japan 2WD"
+    },
+    "toyota_camry_2020_jp_ucar_efour": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_MODEL_CATALOGUE",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CAMRY/202008/10130689/",
+      "locator": "2020-08 to 2021-02 6AA-AXVH75 / A25A-FXS / E-Four",
+      "market": "Japan E-Four"
+    },
+    "toyota_camry_2022_jp_ucar": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_MODEL_CATALOGUE",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CAMRY/202208/10144466/",
+      "locator": "2022-08 to 2023-12 6AA-AXVH70",
+      "market": "Japan 2WD"
+    },
+    "toyota_camry_2022_jp_ucar_efour": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_MODEL_CATALOGUE",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CAMRY/202208/10144476/",
+      "locator": "2022-08 to 2023-12 6AA-AXVH75",
+      "market": "Japan E-Four"
+    },
+    "toyota_camry_avv50_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_VEHICLE_LINEAGE",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60017422/",
+      "locator": "2011-09-05 Japan ninth-gen Camry; DAA-AVV50-AEXNB(L/G); 2AR-FXE 2,493 cc",
+      "market": "Japan XV50"
+    },
+    "toyota_camry_p710_service_manual": {
+      "publisher": "Toyota service information mirror",
+      "authority": "OEM_SERVICE_MANUAL_MIRROR",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Camry/XV70%20Camry%20%282017-%29/2017-2022%20Camry%20Hybrid%20AXVH70%20AXVH71%20Service%20Manual%20Europe%20%28N00295%29/N00295/manual/repair/contents/RM1000000016NBN.html",
+      "locator": "2017-2022 Europe AXVH70/AXVH71 P710 transaxle; not applied to AXVH75",
+      "market": "Europe AXVH70/71"
+    },
+    "toyota_camry_rhd_partsouq_2020": {
+      "publisher": "PartSouq Toyota EPC mirror",
+      "authority": "THIRD_PARTY_VIN_SCOPED_EPC_MIRROR",
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2020/CAMRY-HYBRID/AXVH70R-AEXDBQ/category/1/vin/JTNBA3HK003002595",
+      "locator": "2020-11 AXVH70R-AEXDBQ; A25AF; CVT; RHD; Australia; production 2020-08 to 2021-02; sample VIN begins JTN",
+      "market": "General/Australia/RHD"
+    },
+    "toyota_camry_avv50_oil_filter_epc": {
+      "publisher": "PartSouq",
+      "authority": "THIRD_PARTY_EPC_MIRROR",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Toyota&cid=1&q=4T1BF1FK2GU194258&ssd=%24%2AKwGQpLWA7cvQ6M3Ax--QvMjc_PvllJuWl4WqmdHX5PPn6-3lt7Cg5ubq8fH39u-1spf909fT4pfwl7mz2OToluL3kp2SycDR3M3k3oDXhpzZr8uOgceHmJLZ2I6cjeLYhsbLx4acytnLxMrAh5iBlZPLx8uOgc3LgJmGl87E0ZCV5off3dLPn7WSgMrQh5iB8u-118WAyteHmIGQ8sq3r5Pl75fl9pWfz8fcmoGIh8HAhpzZx9GRl52VgI-Gy5jX04Di9_OXk-iLuLC98ejlh46Bws-f19OWj4bTwYGehM7E2PWB2QAAAAC5tdyB%24&uid=173651&vid=0",
+      "locator": "AVV50 / 2AR# / 09.2011-06.2017 / oil filter 04152-31090",
+      "market": "North America EPC"
+    },
+    "toyota_camry_avv50_air_filter_epc": {
+      "publisher": "PartSouq",
+      "authority": "THIRD_PARTY_EPC_MIRROR",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/NA/2015/CAMRY-HYBRID/AVV50L-CEXNBA/category/1/diagram/1703/illustration/178373B/vin/4T1BD1FK5GU179307",
+      "locator": "AVV50 / 2AR-FXE / air cleaner filter 17801-38011",
+      "market": "North America EPC"
+    },
+    "toyota_camry_xv70_oil_filter_epc": {
+      "publisher": "ToyotaEPC",
+      "authority": "THIRD_PARTY_EPC_MIRROR",
+      "url": "https://toyotaepc.com/toyota/camry-hybrid-nap/US/oil-filter",
+      "locator": "North America XV70 AXVH70/71; 2017-2024; 90915-10009; A25#..AXVH7#",
+      "market": "North America"
+    },
+    "toyota_camry_xv70_air_filter_epc": {
+      "publisher": "ToyotaEPC",
+      "authority": "THIRD_PARTY_EPC_MIRROR",
+      "url": "https://toyotaepc.com/toyota/camry-hybrid/GR/air-cleaner?model_dir=2843A0",
+      "locator": "General XV70; A25AFXS..AXVH7#; 17801-77050 from 12/2017",
+      "market": "General"
+    },
+    "vic_camry_avv50_filters": {
+      "publisher": "VIC",
+      "authority": "AFTERMARKET_SUPPLIER_CATALOGUE",
+      "url": "https://www.vicfilters.co.jp/",
+      "locator": "JDM batch 025; AVV50 2AR-FXE; O-118 -> 04152-31090; A-1029 -> 17801-38011",
+      "market": "Supplier data"
+    },
+    "fedro_camry_approval_1tb180": {
+      "publisher": "FEDRO/ASTRA",
+      "authority": "GOVERNMENT_TYPE_APPROVAL",
+      "url": "https://www.astra.admin.ch/astra/en/home.html",
+      "locator": "JDM batch 027; 1TB180; 2020-10-12; AXVH71L-AEXDBW; 215/55R17 94W; 7.5x17 ET45",
+      "market": "Switzerland"
+    },
+    "toyota_general_oil_service_guidance": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_GENERAL_MAINTENANCE_GUIDANCE",
+      "url": "https://toyota.jp/after_service/tenken/driver/maintenance/engine_oil/?padid=from_as_tenken_driver_maintenance_to_engine_oil",
+      "locator": "General non-turbo gasoline oil 15,000km/1yr standard, 7,500km/6mo severe; vehicle-specific manual governs",
+      "market": "General Japan"
+    },
+    "toyota_general_engine_room_guidance": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_GENERAL_MAINTENANCE_GUIDANCE",
+      "url": "https://toyota.jp/after_service/tenken/driver/maintenance/engineroom/",
+      "locator": "General coolant 160,000km/7yr initial then 80,000km/4yr; air cleaner 50,000/25,000km severe; inverter coolant dealer-specific",
+      "market": "General Japan"
+    },
+    "commons_camry_xv70_photo": {
+      "publisher": "Wikimedia Commons / Benespit",
+      "authority": "OPEN_LICENSE_PHOTOGRAPH",
+      "url": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(XV70).jpg",
+      "locator": "2018 own-work XV70 photo 900x675; SHA-1 c1458acdbfb839b05dc9da1857ed623a53c90895; CC BY-SA 4.0",
+      "market": "Japan XV70"
+    },
+    "nhtsa_wmi_three_character_rule": {
+      "publisher": "NHTSA/eCFR",
+      "authority": "US_FEDERAL_REGULATION",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-565/section-565.4",
+      "locator": "49 CFR 565.4(a): WMI is first three VIN characters",
+      "market": "VIN standard"
+    },
+    "nhtsa_camry_wmi_2007_2011": {
+      "publisher": "NHTSA/Toyota Motor Sales USA",
+      "authority": "OEM_TSB_PUBLISHED_BY_NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10141610-9999.pdf#page=3",
+      "locator": "Toyota T-SB-0039-15 Rev1 p.3: 2007-2011 Camry/Camry HV TMMK=4T1, SIA=4T4, Tsutsumi=JTN",
+      "market": "2007-2011 only"
     }
   },
   "limitations": [
@@ -2888,7 +3179,6 @@
     }
   ],
   "not_yet_researched": [
-    "TOYOTA_CAMRY",
     "TOYOTA_COASTER",
     "TOYOTA_CROWN",
     "TOYOTA_C_HR",
@@ -3066,6 +3356,84 @@
       "production_eligible": false,
       "commercial_data_reuse_status": "NOT_ASSESSED",
       "notes": "OE reference unresolved; supplier application only. Verify Toyota EPC and current NGK listing before fitment publication."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+      "frame_codes": [
+        "AVV50"
+      ],
+      "engine": "2AR-FXE",
+      "category": "Oil filter",
+      "brand": "VIC O-118",
+      "manufacturer_part_number": "O-118",
+      "oe_reference": "04152-31090",
+      "source_id": "vic_camry_avv50_filters",
+      "source_locator": "SUPPLIER_TO_OE_CROSS_REFERENCE_CORROBORATED; VIN/MARKET REVIEW PENDING",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "market_scope": null,
+      "notes": "Research-only application; exact VIN/market/supersession and commercial data reuse review required before Fitment Master publication."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+      "frame_codes": [
+        "AVV50"
+      ],
+      "engine": "2AR-FXE",
+      "category": "Air cleaner filter",
+      "brand": "VIC A-1029",
+      "manufacturer_part_number": "A-1029",
+      "oe_reference": "17801-38011",
+      "source_id": "vic_camry_avv50_filters",
+      "source_locator": "SUPPLIER_TO_OE_CROSS_REFERENCE_CORROBORATED; VIN/MARKET REVIEW PENDING",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "market_scope": null,
+      "notes": "Research-only application; exact VIN/market/supersession and commercial data reuse review required before Fitment Master publication."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": null,
+      "frame_codes": [
+        "AXVH70",
+        "AXVH71"
+      ],
+      "engine": "A25AFXS",
+      "category": "Oil filter",
+      "brand": "TOYOTA",
+      "manufacturer_part_number": "90915-10009",
+      "oe_reference": "90915-10009",
+      "source_id": "toyota_camry_xv70_oil_filter_epc",
+      "source_locator": "OEM_CATALOGUE_APPLICATION_RECORDED; VIN/MARKET REVIEW PENDING",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "market_scope": "North America EPC",
+      "notes": "Research-only application; exact VIN/market/supersession and commercial data reuse review required before Fitment Master publication."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": null,
+      "frame_codes": [
+        "AXVH70",
+        "AXVH71"
+      ],
+      "engine": "A25AFXS",
+      "category": "Air cleaner filter",
+      "brand": "TOYOTA",
+      "manufacturer_part_number": "17801-77050",
+      "oe_reference": "17801-77050",
+      "source_id": "toyota_camry_xv70_air_filter_epc",
+      "source_locator": "OEM_CATALOGUE_APPLICATION_RECORDED; VIN/MARKET REVIEW PENDING",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "market_scope": "General EPC",
+      "notes": "Research-only application; exact VIN/market/supersession and commercial data reuse review required before Fitment Master publication."
     }
   ],
   "maintenance": [
@@ -3801,6 +4169,204 @@
       "status": "OEM_OWNER_MANUAL_REFERENCE",
       "production_eligible": false,
       "notes": "Rear pressure for 195/50R16 is not present in the cited table; preserve as null."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "ENGINE_OIL_SPEC_AND_CAPACITY",
+      "specification": {
+        "recommended": "Toyota Genuine Motor Oil SN 0W-16",
+        "alternatives": [
+          "SN PLUS 0W-20",
+          "SN 5W-30"
+        ],
+        "quality": "API SN/RC; ILSAC GF-5"
+      },
+      "capacity": {
+        "oil_only_l": 4.2,
+        "with_filter_l": 4.5,
+        "unit": "L"
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "locator": "pp.475-476",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "HYBRID_TRANSAXLE_FLUID",
+      "specification": {
+        "fluid": "Toyota Genuine Auto Fluid WS"
+      },
+      "capacity": {
+        "reference_l": 3.9
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "locator": "p.477",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "Toyota directs dealer consultation for replacement."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "COOLANT",
+      "specification": {
+        "fluid": "Toyota Genuine Super Long Life Coolant"
+      },
+      "capacity": {
+        "engine_l": 6.1,
+        "power_control_unit_l": 1.7
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "locator": "p.477",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
+      "category": "E_FOUR_REAR_DIFFERENTIAL_FLUID",
+      "specification": {
+        "fluid": "Toyota Genuine Auto Fluid WS"
+      },
+      "capacity": {
+        "reference_l": 1.2
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "locator": "p.477",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "E-Four only; not AXVH70 2WD."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "BRAKE_FLUID",
+      "specification": {
+        "fluid": "Toyota Genuine Brake Fluid 2500H-A"
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "locator": "p.477",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "12V_AUXILIARY_BATTERY",
+      "specification": {
+        "type": "LN2",
+        "voltage_v": 12,
+        "capacity_ah": 55,
+        "cca_a": 345
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "locator": "p.479",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "12V auxiliary battery, not traction battery."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "TRACTION_BATTERY",
+      "specification": {
+        "2wd": {
+          "chemistry": "Lithium-ion",
+          "capacity_ah": 4
+        },
+        "e_four": {
+          "chemistry": "NiMH",
+          "capacity_ah": 6.5
+        }
+      },
+      "source_id": "toyota_camry_2020_jp_brochure",
+      "locator": "p.61",
+      "status": "OEM_OFFICIAL_SPECIFICATION_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "GRADE_TYRE_WHEEL_OPTIONS",
+      "specification": {
+        "X": {
+          "tyre": "205/65R16 95H",
+          "wheel": "16x6.5J"
+        },
+        "G": {
+          "tyre": "215/55R17 94V",
+          "wheel": "17x7.5J"
+        },
+        "WS": {
+          "tyre": "215/55R17 94V",
+          "wheel": "17x7.5J"
+        },
+        "G Leather Package": {
+          "tyre": "235/45R18 94W",
+          "wheel": "18x8J"
+        },
+        "WS Leather Package": {
+          "tyre": "235/45R18 94W",
+          "wheel": "18x8J"
+        }
+      },
+      "pressure_kpa": 240,
+      "source_id": "toyota_camry_2020_jp_brochure",
+      "locator": "pp.3,61; pressure from owner manual",
+      "status": "OEM_OFFICIAL_SPECIFICATION_REFERENCE",
+      "production_eligible": false,
+      "notes": "Offset/PCD not stated."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "GENERAL_OIL_SERVICE_INTERVAL_GUIDANCE",
+      "specification": {
+        "standard": "15,000km or 1 year",
+        "severe": "7,500km or 6 months",
+        "oil_filter_standard": "15,000km",
+        "oil_filter_severe": "7,500km"
+      },
+      "source_id": "toyota_general_oil_service_guidance",
+      "status": "OEM_GENERAL_GUIDANCE_NOT_CAMRY_SPECIFIC",
+      "production_eligible": false,
+      "notes": "Not a Camry-approved schedule; vehicle-specific maintenance booklet governs."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "GENERAL_COOLANT_AIR_FILTER_INTERVAL_GUIDANCE",
+      "specification": {
+        "coolant_first": "160,000km or 7 years",
+        "coolant_subsequent": "80,000km or 4 years",
+        "air_filter_standard": "50,000km",
+        "air_filter_severe": "25,000km",
+        "inverter_coolant": "dealer-specific"
+      },
+      "source_id": "toyota_general_engine_room_guidance",
+      "status": "OEM_GENERAL_GUIDANCE_NOT_CAMRY_SPECIFIC",
+      "production_eligible": false,
+      "notes": "General Toyota guidance only; exact Camry maintenance booklet required."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH71L_SWISS_APPROVAL_001",
+      "category": "SWISS_TYRE_WHEEL_APPROVAL",
+      "specification": {
+        "approval": "1TB180",
+        "date": "2020-10-12",
+        "variant": "AXVH71L-AEXDBW",
+        "engine": "A25A-FXS",
+        "tyre": "215/55R17 94W",
+        "wheel": "7.5x17 ET45"
+      },
+      "source_id": "fedro_camry_approval_1tb180",
+      "status": "GOVERNMENT_TYPE_APPROVAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "Swiss only."
     }
   ],
   "images": [
@@ -3890,6 +4456,25 @@
       "status": "PENDING_REVIEW",
       "production_eligible": false,
       "local_asset_copy": false
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(XV70).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/2018_Toyota_Camry_%28XV70%29.jpg",
+      "file_title": "2018 Toyota Camry (XV70).jpg",
+      "creator": "Benespit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Benespit, 2018 Toyota Camry (XV70).jpg, Wikimedia Commons",
+      "commercial_use": "Permitted with attribution, license link, change disclosure and share-alike obligations",
+      "visual_match_status": "XV70_GENERATION_MATCH_CONFIRMED",
+      "rights_status": "LICENSE_TERMS_RECORDED_ATTRIBUTION_SHAREALIKE_REQUIRED",
+      "local_asset_copy": false,
+      "sha1": "c1458acdbfb839b05dc9da1857ed623a53c90895",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false
     }
-  ]
+  ],
+  "last_updated": "2026-12-12",
+  "last_updated_by": "research_batch_toyota_camry_2026_12_12"
 }
