@@ -48,6 +48,68 @@
         "raize",
         "raize4wd"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_RAIZE_JP_2024_A201A_A202A_A210A",
+      "generation": "First-generation Raize revised 1.2L petrol/hybrid and 1.0L turbo 4WD",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2021-11 onward; 2024-11 owner manual and 2025-07 catalogue",
+      "chassis_model_codes": [
+        "5BA-A201A",
+        "5AA-A202A",
+        "3BA-A210A"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "WA-VE",
+          "displacement_cc": 1196,
+          "fuel": "petrol",
+          "model_codes": [
+            "A201A"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "WA-VEX",
+          "displacement_cc": 1196,
+          "fuel": "hybrid",
+          "model_codes": [
+            "A202A"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "1KR-VET",
+          "displacement_cc": 996,
+          "fuel": "turbo petrol",
+          "model_codes": [
+            "A210A"
+          ],
+          "drive": "4WD"
+        }
+      ],
+      "transmission_options": [
+        "CVT",
+        "Hybrid transmission",
+        "D-CVT"
+      ],
+      "grade_codes": [
+        "5BA-A201A-GBSF",
+        "5BA-A201A-GBXF",
+        "5BA-A201A-GBLF",
+        "5AA-A202A-GBSH",
+        "5AA-A202A-GBXH",
+        "3BA-A210A-GBSV",
+        "3BA-A210A-GBXV",
+        "3BA-A210A-GBLV"
+      ],
+      "configuration_status": "OEM_OWNER_MANUAL_AND_TOYOTA_CATALOGUE_VERIFIED",
+      "source_ids": [
+        "toyota_raize_om_2024",
+        "toyota_raize_catalog_2025"
+      ]
     }
   ],
   "slice_evidence": {
@@ -334,7 +396,9 @@
     "raizeSpecs",
     "raize4wd",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "toyota_raize_om_2024",
+    "toyota_raize_catalog_2025"
   ],
   "source_registry": {
     "raize": {
@@ -371,6 +435,16 @@
       "url": "https://www.ngk-sparkplugs.jp/image/upload/NR25-006.pdf#page=4",
       "title": "NGK official NR25-006 application list, page 4",
       "scope": "Toyota Raize A200A/A210A, 1KR-VET turbo, 2019-10 onward, NGK U5496, 3 required."
+    },
+    "toyota_raize_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/raize/RAIZE_OM_JP_MB1253_1_2411.pdf",
+      "title": "Toyota Raize Owner Manual November 2024, Toyota Japan",
+      "scope": "Japan A201A WA-VE, A202A WA-VEX hybrid, A210A 1KR-VET; engine oil, coolant, transmission, battery, tyre specifications."
+    },
+    "toyota_raize_catalog_2025": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/raize/raize_main_202507.pdf",
+      "title": "Toyota Raize official July 2025 specifications catalogue",
+      "scope": "Japan 2025 full model code/grade mapping for A201A/A202A/A210A."
     }
   },
   "unresolved_exceptions": [
