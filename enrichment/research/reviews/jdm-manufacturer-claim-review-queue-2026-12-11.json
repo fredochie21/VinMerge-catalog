@@ -6866,6 +6866,1442 @@
       }
     },
     {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_GUN156_1GDFTV_4WD_6AT_MULTI_001",
+      "derived_record_ref": "sha256:c4840d77cd298b509f503b9430b5edb2b1d37601b4cb96f6421d00e786d821b4",
+      "derived_record_sha256": "c4840d77cd298b509f503b9430b5edb2b1d37601b4cb96f6421d00e786d821b4",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "Multiple: Australia, Philippines, South Africa/Africa",
+        "production_period": "2017.03 Toyota model-line documentation; exact AU GUN156R-STTHXQ EPC build window 2022-08 to 2023-07",
+        "model_codes": [
+          "GUN156R-STTLHQ",
+          "GUN156R-STTSHQ",
+          "GUN156R-STTMHQ",
+          "GUN156L-SDTMHM",
+          "GUN156R-SNTSHN",
+          "GUN156R-STTHXQ"
+        ],
+        "engine": {
+          "code": "1GD-FTV",
+          "displacement_cc": null,
+          "fuel": "diesel",
+          "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+          "displacement_claims": [
+            {
+              "value_cc": 2754,
+              "source": "toyota_gd_engine_specs_2015",
+              "scope": "Toyota global GD engine family, 2015"
+            },
+            {
+              "value_cc": 2755,
+              "source": "toyota_fortuner_owner_manual_2016",
+              "scope": "Fortuner GUN156 1GD-FTV owner manual"
+            },
+            {
+              "value_cc": 2765,
+              "source": "toyota_fortuner_ph_2020_spec",
+              "scope": "Philippines 2020 Fortuner brochure"
+            },
+            {
+              "value_cc": 2755,
+              "source": "toyota_fortuner_ph_2024_spec",
+              "scope": "Philippines 2024 Fortuner brochure"
+            }
+          ]
+        },
+        "transmission": "AC60F / 6AT",
+        "drivetrain": "4WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2024_spec",
+          "partsouq_fortuner_gun156_2022"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_GUN156_1GDFTV_4WD_6MT_MULTI_001",
+      "derived_record_ref": "sha256:f070dba184142cbcc52e51c47535a05af6e34ad7fa97aadaec2b33101b18610b",
+      "derived_record_sha256": "f070dba184142cbcc52e51c47535a05af6e34ad7fa97aadaec2b33101b18610b",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "Australia; South Africa/Africa",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "GUN156R-STFLHQ",
+          "GUN156R-STFSHQ",
+          "GUN156R-STFMHQ",
+          "GUN156R-SNFSHN"
+        ],
+        "engine": {
+          "code": "1GD-FTV",
+          "displacement_cc": null,
+          "fuel": "diesel",
+          "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+          "displacement_claims": [
+            {
+              "value_cc": 2754,
+              "source": "toyota_gd_engine_specs_2015",
+              "scope": "Toyota global GD engine family, 2015"
+            },
+            {
+              "value_cc": 2755,
+              "source": "toyota_fortuner_owner_manual_2016",
+              "scope": "Fortuner GUN156 1GD-FTV owner manual"
+            },
+            {
+              "value_cc": 2765,
+              "source": "toyota_fortuner_ph_2020_spec",
+              "scope": "Philippines 2020 Fortuner brochure"
+            },
+            {
+              "value_cc": 2755,
+              "source": "toyota_fortuner_ph_2024_spec",
+              "scope": "Philippines 2024 Fortuner brochure"
+            }
+          ]
+        },
+        "transmission": "RC61F / 6MT",
+        "drivetrain": "4WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2024_spec"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_GUN166_1GDFTV_2WD_6AT_SA_001",
+      "derived_record_ref": "sha256:eb0671c1aaade743c98c58799c0221db26e8090aded019e594fe66bfe05d130a",
+      "derived_record_sha256": "eb0671c1aaade743c98c58799c0221db26e8090aded019e594fe66bfe05d130a",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "South Africa/Africa",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "GUN166R-SNTSHN"
+        ],
+        "engine": {
+          "code": "1GD-FTV",
+          "displacement_cc": null,
+          "fuel": "diesel",
+          "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+          "displacement_claims": [
+            {
+              "value_cc": 2754,
+              "source": "toyota_gd_engine_specs_2015",
+              "scope": "Toyota global GD engine family, 2015"
+            },
+            {
+              "value_cc": 2755,
+              "source": "toyota_fortuner_owner_manual_2016",
+              "scope": "Fortuner GUN156 1GD-FTV owner manual"
+            },
+            {
+              "value_cc": 2765,
+              "source": "toyota_fortuner_ph_2020_spec",
+              "scope": "Philippines 2020 Fortuner brochure"
+            },
+            {
+              "value_cc": 2755,
+              "source": "toyota_fortuner_ph_2024_spec",
+              "scope": "Philippines 2024 Fortuner brochure"
+            }
+          ]
+        },
+        "transmission": "AC60E / 6AT",
+        "drivetrain": "2WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2024_spec"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_GUN155_2GDFTV_4WD_6AT_GCC_001",
+      "derived_record_ref": "sha256:080b0b4eb0433f5689d223458f51e4830328a11ba303fb8b337548d0fa390cd5",
+      "derived_record_sha256": "080b0b4eb0433f5689d223458f51e4830328a11ba303fb8b337548d0fa390cd5",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "GCC / Saudi Arabia",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "GUN155L-SDTLHV",
+          "GUN155L-STTLHV",
+          "GUN155L-SDTSHV",
+          "GUN155L-STTSHV",
+          "GUN155L-SDTHHV",
+          "GUN155L-STTHHV"
+        ],
+        "engine": {
+          "code": "2GD-FTV",
+          "displacement_cc": 2393,
+          "fuel": "diesel"
+        },
+        "transmission": "AC60F / 6AT",
+        "drivetrain": "4WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2024_spec"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_GUN165_2GDFTV_2WD_6MT_MULTI_001",
+      "derived_record_ref": "sha256:b8b9b52be2b87f7c1b0e09e6b19095af2fa503e22d382a69f0965f1d54033b35",
+      "derived_record_sha256": "b8b9b52be2b87f7c1b0e09e6b19095af2fa503e22d382a69f0965f1d54033b35",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "Philippines, GCC/Saudi Arabia, South Africa/Africa",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "GUN165L-SDFSHM",
+          "GUN165L-SDFLHV",
+          "GUN165L-STFLHV",
+          "GUN165R-SNFLHN"
+        ],
+        "engine": {
+          "code": "2GD-FTV",
+          "displacement_cc": 2393,
+          "fuel": "diesel"
+        },
+        "transmission": "RC60 / 6MT",
+        "drivetrain": "2WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2024_spec"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_GUN165_2GDFTV_2WD_6AT_MULTI_001",
+      "derived_record_ref": "sha256:41a5e55aa5b62efc9302c3aff09d00158491ba673610160db50a5c19008279cc",
+      "derived_record_sha256": "41a5e55aa5b62efc9302c3aff09d00158491ba673610160db50a5c19008279cc",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "Philippines, GCC/Saudi Arabia, South Africa/Africa",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "GUN165L-SDTSHM",
+          "GUN165L-SDTMHM",
+          "GUN165L-SDTLHV",
+          "GUN165L-STTLHV",
+          "GUN165L-SDTSHV",
+          "GUN165L-STTSHV",
+          "GUN165L-SDTHHV",
+          "GUN165L-STTHHV",
+          "GUN165R-SNTLHN"
+        ],
+        "engine": {
+          "code": "2GD-FTV",
+          "displacement_cc": 2393,
+          "fuel": "diesel"
+        },
+        "transmission": "AC60E / 6AT",
+        "drivetrain": "2WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2024_spec"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_TGN156_2TRFE_4WD_5MT_GCC_001",
+      "derived_record_ref": "sha256:f574e9575e34da7ec9e66a2cfe34e538f1bf03f38f46ed5a19c8cbf4f7c0cba7",
+      "derived_record_sha256": "f574e9575e34da7ec9e66a2cfe34e538f1bf03f38f46ed5a19c8cbf4f7c0cba7",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "GCC",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "TGN156L-SDMLKV",
+          "TGN156L-STMLKV"
+        ],
+        "engine": {
+          "code": "2TR-FE",
+          "displacement_cc": 2694,
+          "fuel": "petrol"
+        },
+        "transmission": "R151F / 5MT",
+        "drivetrain": "4WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2020_spec"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_TGN156_2TRFE_4WD_6AT_MULTI_001",
+      "derived_record_ref": "sha256:d0957478a469ca4e629b292d0703a51c68f70d534b12a238f55ace909e000612",
+      "derived_record_sha256": "d0957478a469ca4e629b292d0703a51c68f70d534b12a238f55ace909e000612",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "GCC, Egypt, General countries",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "TGN156L-SDTLKV",
+          "TGN156L-STTLKV",
+          "TGN156L-SZTLKZ",
+          "TGN156R-SDTSK",
+          "TGN156R-SDTMK"
+        ],
+        "engine": {
+          "code": "2TR-FE",
+          "displacement_cc": 2694,
+          "fuel": "petrol"
+        },
+        "transmission": "AC60F / 6AT",
+        "drivetrain": "4WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2020_spec"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_TGN166_2TRFE_2WD_5MT_GCC_001",
+      "derived_record_ref": "sha256:0e78ef589d64028ded78a773b1c7fee174dfd2afc00061f90920989ae5c36dab",
+      "derived_record_sha256": "0e78ef589d64028ded78a773b1c7fee174dfd2afc00061f90920989ae5c36dab",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "GCC",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "TGN166L-SDMLKV",
+          "TGN166L-STMLKV"
+        ],
+        "engine": {
+          "code": "2TR-FE",
+          "displacement_cc": 2694,
+          "fuel": "petrol"
+        },
+        "transmission": "R151 / 5MT",
+        "drivetrain": "2WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2020_spec"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "canonical_model_ids": [
+        "TOYOTA_FORTUNER"
+      ],
+      "profile_key": "TOYOTA_FORTUNER_TGN166_2TRFE_2WD_6AT_MULTI_001",
+      "derived_record_ref": "sha256:e2104b1f2f2003ca81a1afaaf49794c65e516ab8af7494c9c554a9a61310df0d",
+      "derived_record_sha256": "e2104b1f2f2003ca81a1afaaf49794c65e516ab8af7494c9c554a9a61310df0d",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_FORTUNER": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Fortuner",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q1424419",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Fortuner",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "PH-TOYOTA_FORTUNER-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "PH",
+              "model": "Fortuner 2.8 LTD 4x4 AT",
+              "engine": "1GD-FTV (High)",
+              "source_ids": [
+                "oem-toyota_fortuner"
+              ],
+              "claims": {
+                "nominal_displacement_l": 2.8,
+                "drive": "4WD",
+                "transmission": "AT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-039",
+            "key": "MANN-NA-TOYOTA_FORTUNER-039",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "NORTH_AMERICAN_CATALOGUE",
+              "model": "FORTUNER",
+              "engine": null,
+              "source_ids": [
+                "mann-north-america-2024"
+              ],
+              "claims": {
+                "source_locator": "PDF page 469; TOYOTA; model year 2010; FORTUNER; L4 2.7L 2694cc (2TRFE)   (Mex.); engine code field not specified; Oil filter column",
+                "model_year": 2010,
+                "engine_description_as_reported": "L4 2.7L 2694cc (2TRFE)   (Mex.)",
+                "engine_code_field_as_reported": null,
+                "vin_code_as_reported": null
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-052",
+            "key": "TYRE-TOYOTA_FORTUNER-052",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "Gambia",
+              "model": "TOYOTA_FORTUNER",
+              "source_ids": [
+                "tyre-toyota_fortuner-052"
+              ],
+              "claims": {
+                "tyre_size_candidates": [
+                  "265/65 R17"
+                ],
+                "source_locator": "Fortuner 2.4GD specification table"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fortuner AN160 / second-generation model family",
+        "market_scope": "Philippines, GCC, South Africa/Africa, Egypt, General countries",
+        "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+        "model_codes": [
+          "TGN166L-SDTSKM",
+          "TGN166L-SDTLKV",
+          "TGN166L-STTLKV",
+          "TGN166R-SNTSKN",
+          "TGN166L-SZTLKZ",
+          "TGN166R-SDTMK",
+          "TGN166R-SDTHK"
+        ],
+        "engine": {
+          "code": "2TR-FE",
+          "displacement_cc": 2694,
+          "fuel": "petrol"
+        },
+        "transmission": "AC60E / 6AT",
+        "drivetrain": "2WD",
+        "body": "SUV",
+        "source_ids": [
+          "toyota_fortuner_model_code_lineup_2017",
+          "toyota_fortuner_ph_2020_spec"
+        ]
+      }
+    },
+    {
       "manufacturer_batch_path": "enrichment/research/nissan-export-configurations-batch-004-2026-12-11.json",
       "canonical_model_id": "NISSAN_X_TRAIL",
       "canonical_model_ids": [
