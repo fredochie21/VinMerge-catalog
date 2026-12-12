@@ -137,6 +137,12 @@ jobs:
           assert toyota_package["photographic_asset"]["licenses"]
           assert toyota_package["semantic_adjudications"][3]["decision"] == "REJECT_AS_EXACT_VARIANT_IMAGE"
           source_ids.update(toyota_source_ids)
+          audit_register = json.loads((root / "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json").read_text())
+          assert audit_register["resolution_summary"]["wmi_exception_rows"] == 83
+          assert audit_register["resolution_summary"]["complete_wmi_resolved"] == 1
+          assert audit_register["resolution_summary"]["partial_prefix_length_classified_but_exact_wmi_unresolved"] == 76
+          assert audit_register["resolution_summary"]["zacc_model_scope_unresolved"] == 6
+          source_ids.update(audit_register["source_register"])
           for model in matrix["models"]:
               for item in model["fields"].values():
                   if item["status"] == "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW":
