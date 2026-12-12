@@ -6,7 +6,7 @@
     "canonical_model_count": 825,
     "main_commit": "978db851999e289414340107c7391fdaff506925",
     "branch": "research/audit-continuation-2026-12-11",
-    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion.\n2026-12-12: Added distinct Japan-market Auris E180 ZRE186H / 2ZR-FAE petrol and ZWE186H / 2ZR-FXE hybrid profiles. Added supplier filter/OE references, secondary oil-capacity reference, Swiss type-approval tyre/wheel evidence and exact model-type CC BY-SA photo. No configuration merging or production promotion.\n2026-12-12: Added three distinct Japan-market Belta XP90 powertrain profiles (KSP92/1KR-FE 2WD, SCP92/2SZ-FE 2WD, NCP96/2NZ-FE 4WD), Toyota owner-manual fluid capacities/specifications and tyre/wheel options, plus supplier OE filter/spark-plug references and a licensed XP90 photo. Service intervals and battery specification remain unestablished; no production promotion.\n2026-12-12: Semantic review of MLIT candidate JP-TOYOTA_AURIS-REG005 identified a third distinct E180 Japan variant, NRE185H / 8NR-FTS turbo. Added Toyota launch/spec/owner-manual evidence for engine oil, coolant/intercooler, CVT fluid, brake fluid and tyre/wheel options. No merge with ZRE186H petrol or ZWE186H hybrid."
+    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion.\n2026-12-12: Added distinct Japan-market Auris E180 ZRE186H / 2ZR-FAE petrol and ZWE186H / 2ZR-FXE hybrid profiles. Added supplier filter/OE references, secondary oil-capacity reference, Swiss type-approval tyre/wheel evidence and exact model-type CC BY-SA photo. No configuration merging or production promotion.\n2026-12-12: Added three distinct Japan-market Belta XP90 powertrain profiles (KSP92/1KR-FE 2WD, SCP92/2SZ-FE 2WD, NCP96/2NZ-FE 4WD), Toyota owner-manual fluid capacities/specifications and tyre/wheel options, plus supplier OE filter/spark-plug references and a licensed XP90 photo. Service intervals and battery specification remain unestablished; no production promotion.\n2026-12-12: Semantic review of MLIT candidate JP-TOYOTA_AURIS-REG005 identified a third distinct E180 Japan variant, NRE185H / 8NR-FTS turbo. Added Toyota launch/spec/owner-manual evidence for engine oil, coolant/intercooler, CVT fluid, brake fluid and tyre/wheel options. No merge with ZRE186H petrol or ZWE186H hybrid.\n2026-12-12: Added separate M700A FF and M710A 4WD Passo profiles. Toyota 2016/2017/2022 owner manuals provide engine oil, coolant, CVT, transfer/differential, brake fluid, battery M-42 and tyre/wheel references. NGK U5496 coil application remains without OE cross-reference; exact M700A photo has CC BY-SA 4.0 terms recorded. Service intervals and wheel PCD/offset remain unestablished."
   },
   "scope": [
     "TOYOTA_HILUX",
@@ -17,7 +17,7 @@
   ],
   "production_eligible": false,
   "publication_status": "PENDING_REVIEW",
-  "fitment_records": 7,
+  "fitment_records": 8,
   "profiles": [
     {
       "profile_key": "TOYOTA_HILUX_LN147_001",
@@ -2140,6 +2140,58 @@
       ],
       "notes": "MLIT 2016 record's abbreviated engine code 8NR is resolved to Toyota's full 8NR-FTS by the official Toyota launch release and model specification. This is a distinct configuration from ZRE186H 2ZR-FAE and ZWE186H 2ZR-FXE.",
       "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "canonical_model_id": "TOYOTA_PASSO",
+      "generation": "Third generation",
+      "market_scope": "Japan",
+      "production_period": "2016-04 to 2023-10",
+      "model_codes": [
+        "M700A"
+      ],
+      "body": "5-door hatchback",
+      "engine": {
+        "code": "1KR-FE",
+        "displacement_cc": 996
+      },
+      "drivetrain": "FF / 2WD",
+      "transmission": {
+        "description": "CVT"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota_passo_launch_2016",
+        "toyota_passo_manual_202212"
+      ],
+      "notes": "Toyota manuals confirm M700A FF and 1KR-FE. CVT unit code is not supplied.",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_PASSO_M710A_1KRFE_JP_001",
+      "canonical_model_id": "TOYOTA_PASSO",
+      "generation": "Third generation",
+      "market_scope": "Japan",
+      "production_period": "2016-04 to 2023-10",
+      "model_codes": [
+        "M710A"
+      ],
+      "body": "5-door hatchback",
+      "engine": {
+        "code": "1KR-FE",
+        "displacement_cc": 996
+      },
+      "drivetrain": "4WD",
+      "transmission": {
+        "description": "CVT"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota_passo_launch_2016",
+        "toyota_passo_manual_202212"
+      ],
+      "notes": "Toyota manuals confirm M710A 4WD and 1KR-FE. 4WD transfer/rear differential fluid requirements remain distinct from M700A.",
+      "production_eligible": false
     }
   ],
   "sources": {
@@ -2507,6 +2559,41 @@
       "publisher": "Toyota Japan",
       "url": "https://manual.toyota.jp/pdf/auris/auris_201503.pdf",
       "locator": "Pages 383–391; 8NR-FTS oil 3.7/4.0 L, Toyota ECO TURBO 0W-20, coolant 6.4 L + intercooler 2.1 L, CVT Fluid FE 7.47 L, brake fluid 2500H-A, tyre/wheel options."
+    },
+    "toyota_passo_launch_2016": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/23323667.html",
+      "locator": "April 2016 Passo launch; 1KR-FE 996cc; 2WD/4WD; CVT."
+    },
+    "toyota_passo_manual_201604": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/passo/passo_201604.pdf",
+      "locator": "Owner manual 2016-04 to 2017-02; 1KR-FE maintenance data."
+    },
+    "toyota_passo_manual_201703": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/passo/passo_201703.pdf",
+      "locator": "Owner manual 2017-03 to 2018-09; 1KR-FE maintenance data."
+    },
+    "toyota_passo_manual_202212": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/passo/PASSO_OM_JP_MB1236_2_2212.pdf",
+      "locator": "Pages 362–368; engine oil, coolant, CVT, transfer, rear differential, brake fluid, battery M-42, tyres and wheels."
+    },
+    "joyfull_passo_oil": {
+      "publisher": "Joyfull",
+      "url": "https://www.joy-full.co.jp/assets/download/magnet-power-oil-filter-vol1ver2.pdf",
+      "locator": "PASSO M700A / 1KR-FE / 2022-09 to 2023-10; oil-only and oil-plus-filter capacity row."
+    },
+    "ngk_passo_coil_2025": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/image/upload/NR25-006.pdf",
+      "locator": "Bulletin pages 3–4; Passo M700A/M710A 1KR-FE; 2016-04 to 2023-09; quantity 3."
+    },
+    "commons_passo_m700a_2016": {
+      "publisher": "Wikimedia Commons / Tokumeigakarinoaoshima",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_PASSO_X%22L_Package%E3%83%BBS%22_(DBA-M700A-GBNE(M))_front.jpg",
+      "locator": "Exact DBA-M700A-GBNE(M) model type, creator, date, file history and CC BY-SA 4.0 license."
     }
   },
   "limitations": [
@@ -2617,7 +2704,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_PASSO",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "PROFILED_PENDING_REVIEW"
     },
     {
       "canonical_model_id": "TOYOTA_PREMIO",
@@ -2682,7 +2769,6 @@
     "TOYOTA_FORTUNER",
     "TOYOTA_INNOVA",
     "TOYOTA_MARK_X",
-    "TOYOTA_PASSO",
     "TOYOTA_PREMIO",
     "TOYOTA_PRIUS",
     "TOYOTA_RACTIS",
@@ -2831,6 +2917,27 @@
       "production_eligible": false,
       "commercial_data_reuse_status": "NOT_ASSESSED",
       "notes": "DENSO catalogue cross-reference; verify Toyota EPC supersession and plug specification before fitment publication."
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "frame_codes": [
+        "M700A",
+        "M710A"
+      ],
+      "engine": "1KR-FE",
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "manufacturer_part_number": "U5496",
+      "oe_reference": null,
+      "quantity": 3,
+      "from_month": "2016-04",
+      "to_month": "2023-09",
+      "source_id": "ngk_passo_coil_2025",
+      "source_locator": "NGK 2025 bulletin pages 3–4; M700A/M710A / 1KR-FE",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "OE reference unresolved; supplier application only. Verify Toyota EPC and current NGK listing before fitment publication."
     }
   ],
   "maintenance": [
@@ -3184,6 +3291,143 @@
       "status": "OEM_OWNER_MANUAL_REFERENCE",
       "production_eligible": false,
       "notes": "Exact grade-to-wheel mapping and wheel PCD/offset are not supplied by this summary table; use the exact vehicle placard."
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota_passo_manual_202212",
+      "source_locator": "Owner manual pages 363–364; 1KR-FE; reference refill quantities",
+      "market": "JP",
+      "frame_codes": [
+        "M700A",
+        "M710A"
+      ],
+      "engine": "1KR-FE",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.1,
+      "oil_specification_by_period": {
+        "2016-04_to_2018-09": "Toyota Genuine Motor Oil SN 0W-20 recommended; SN 5W-30 alternative",
+        "2018-10_to_2023-10": "Toyota Genuine Motor Oil SP 0W-20 recommended; SN 5W-30 alternative"
+      },
+      "quality_specifications_by_period": {
+        "2016-04_to_2018-09": [
+          "API SN/RC",
+          "ILSAC GF-5"
+        ],
+        "2018-10_to_2023-10": [
+          "API SP/RC",
+          "ILSAC GF-6A"
+        ]
+      },
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota_passo_manual_202212",
+      "source_locator": "Owner manual page 365; 1KR-FE",
+      "market": "JP",
+      "engine": "1KR-FE",
+      "coolant_capacity_l": 4.3,
+      "coolant_specification": "Toyota Genuine Super Long Life Coolant",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "category": "TRANSMISSION_FLUID_REFERENCE",
+      "source_id": "toyota_passo_manual_202212",
+      "source_locator": "Owner manual page 365; CVT",
+      "market": "JP",
+      "transmission": "CVT",
+      "capacity_l": 5.8,
+      "fluid_specification": "Toyota Genuine CVT Fluid FE",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M710A_1KRFE_JP_001",
+      "category": "TRANSFER_CASE_FLUID_REFERENCE",
+      "source_id": "toyota_passo_manual_202212",
+      "source_locator": "Owner manual page 365; M710A 4WD",
+      "market": "JP",
+      "drivetrain": "4WD",
+      "capacity_l": 0.57,
+      "fluid_specification": "Toyota Genuine Hypoid Gear Oil SX; API GL-5; SAE 85W-90",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M710A_1KRFE_JP_001",
+      "category": "REAR_DIFFERENTIAL_FLUID_REFERENCE",
+      "source_id": "toyota_passo_manual_202212",
+      "source_locator": "Owner manual page 365; M710A 4WD",
+      "market": "JP",
+      "drivetrain": "4WD",
+      "capacity_l": 0.83,
+      "fluid_specification": "Toyota Genuine Hypoid Gear Oil SX; API GL-5; SAE 85W-90",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "category": "BRAKE_FLUID_SPEC_REFERENCE",
+      "source_id": "toyota_passo_manual_202212",
+      "source_locator": "Owner manual page 366",
+      "market": "JP",
+      "fluid_specification": "Toyota Genuine Brake Fluid 2500H-A",
+      "capacity_l": null,
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "category": "BATTERY_SPEC_REFERENCE",
+      "source_id": "toyota_passo_manual_202212",
+      "source_locator": "Owner manual page 367",
+      "market": "JP",
+      "battery_type": "M-42",
+      "cca": null,
+      "polarity": null,
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "category": "TYRE_WHEEL_APPROVAL",
+      "source_id": "toyota_passo_manual_202212",
+      "source_locator": "Owner manual page 367; standard tyre/wheel options",
+      "market": "JP",
+      "options": [
+        {
+          "tyre": "165/65R14 79S",
+          "wheel": "14x5J",
+          "cold_pressure_kpa": 250
+        },
+        {
+          "tyre": "175/55R15 77V",
+          "wheel": "15x5J",
+          "cold_pressure_kpa": 250
+        }
+      ],
+      "spare": {
+        "tyre": "T115/70D14 88M",
+        "wheel": "14x4T",
+        "cold_pressure_kpa": 420
+      },
+      "pcd": null,
+      "offset_mm": null,
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
     }
   ],
   "images": [
@@ -3240,6 +3484,23 @@
       "production_eligible": false,
       "local_asset_copy": false,
       "notes": "Exact first-generation model family photograph; exact frame/grade not visible. Do not imply Toyota endorsement."
+    },
+    {
+      "model_id": "TOYOTA_PASSO",
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_PASSO_X%22L_Package%E3%83%BBS%22_(DBA-M700A-GBNE(M))_front.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Toyota_PASSO_X%22L_Package%E3%83%BBS%22_%28DBA-M700A-GBNE%28M%29%29_front.jpg",
+      "file_title": "Toyota PASSO X L Package S (DBA-M700A-GBNE(M)) front.jpg",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Tokumeigakarinoaoshima, 'Toyota PASSO X L Package S (DBA-M700A-GBNE(M)) front.jpg', Wikimedia Commons",
+      "commercial_use": "Permitted subject to attribution and share-alike obligations",
+      "visual_match_status": "EXACT_M700A_MODEL_TYPE_MATCH",
+      "commercial_rights_status": "LICENSE_TERMS_RECORDED_ATTRIBUTION_SHAREALIKE_REQUIRED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "local_asset_copy": false
     }
   ]
 }
