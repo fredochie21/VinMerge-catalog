@@ -61,10 +61,10 @@
       ]
     },
     "oem_parts_context": {
-      "status": "QUARANTINED_REFERENCE_ONLY",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+        "No exact model-linked OE part candidate in reviewed batches."
       ]
     },
     "vin_history_context": {
@@ -118,7 +118,7 @@
       ]
     },
     "specs_configuration": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
           "profile_key": "TOYOTA_DYNA_1TON_2KDFTV_JP_2004",
@@ -152,26 +152,57 @@
           "source_ids": [
             "dyna"
           ]
+        },
+        {
+          "ref": "JP-TOYOTA_DYNA-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "3BF-TRY230",
+          "engine": "1TR (as reported)",
+          "displacement_cc": 1998,
+          "transmission": "5MT",
+          "scope": "MLIT 2022 van table sheet Toyota row 35."
+        },
+        {
+          "ref": "VIC-TOYOTA_DYNA-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "TRC600",
+          "type_code": "ABG-TRC600",
+          "engine": "2TR-FE",
+          "displacement_cc": 2700,
+          "drivetrain": "2WD",
+          "period": "2011-07 to 2016-05",
+          "scope": "VIC 2019 p.128."
+        },
+        {
+          "ref": "FEDRO-TYRE-TOYOTA_DYNA-027",
+          "batch": "027",
+          "market": "CH",
+          "variant": "XZU419L-TKFRDW3",
+          "type_as_reported": "U4Q",
+          "engine": "N04C-UH",
+          "approval": "3TA539",
+          "approval_date": "2016-05-19",
+          "scope": "Swiss approval dataset row 184753; specific Dyna 200 4.0 SWB."
         }
       ],
       "unresolved": [
-        [
-          "Do not merge Dyna 1-ton and 2-ton; exact model codes, engine-code-to-chassis mapping, cab/wheelbase/axle/gearbox and export variants remain quarantined."
-        ]
+        "Do not combine TRY230 2.0 petrol, TRC600 2.7 petrol and Swiss XZU419L diesel. The 2011 two-ton diesel-hybrid launch is a separate family claim; not tied to these codes."
       ]
     },
     "maintenance_regional": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Supplier oil refill references only; no OEM service interval validated."
       ]
     },
     "fluids_engine_trans": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
       ]
     },
     "fluids_coolant": {
@@ -189,17 +220,46 @@
       ]
     },
     "tyres_wheels": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_DYNA",
+          "ref": "FEDRO-TYRE-TOYOTA_DYNA-027",
+          "source": "https://opendata.astra.admin.ch/ivzod/4000-Typengenehmigungen_TAS/4300-Datensaetze/TAS_Automobil.xlsb",
+          "locator": "Daten row 184753, approval 3TA539, variant XZU419L-TKFRDW3",
+          "market": "Switzerland",
+          "size": "205/75R17.5 124M; 6.00x17.5 ET127",
+          "status": "PENDING_APPROVAL_AND_AXLE_REVIEW"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No pressure or substitution approval; market/grade/placard verification remains required."
       ]
     },
     "imagery_rights_cleared": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_DYNA",
+          "ref": "IMAGE-IDENTITY-TOYOTA_DYNA-015",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG",
+          "creator": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "resolution": "1280x740",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+        },
+        {
+          "model": "TOYOTA_DYNA",
+          "ref": "IMAGE-IDENTITY-TOYOTA_DYNA-015",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG",
+          "creator": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "resolution": "1280x740",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No image rights cleared; visual match, generation, source revision and license compliance not checked."
       ]
     }
   },
@@ -298,5 +358,6 @@
       "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
     }
   ],
-  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
+  "fitment_candidates": []
 }

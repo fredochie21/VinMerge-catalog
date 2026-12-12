@@ -27,10 +27,10 @@
       ]
     },
     "oem_parts_context": {
-      "status": "QUARANTINED_REFERENCE_ONLY",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+        "No exact model-linked OE part candidate in reviewed batches."
       ]
     },
     "vin_history_context": {
@@ -91,26 +91,49 @@
       ]
     },
     "specs_configuration": {
-      "status": "UNRESOLVED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "ref": "JP-TOYOTA_COASTER-REG008",
+          "batch": "008",
+          "market": "JP",
+          "type_approval": "2KG-GDB60",
+          "engine": "1GD (as reported)",
+          "displacement_cc": 2754,
+          "power_kw": 110,
+          "transmission": "6AT",
+          "scope": "MLIT 2026 heavy-bus table row 9; type approval is not chassis-prefix proof."
+        },
+        {
+          "ref": "VIC-TOYOTA_COASTER-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "BZB40",
+          "type_code": "NBG-BZB40",
+          "engine": "1BZ-FPE",
+          "displacement_cc": 4100,
+          "fuel": "LP",
+          "drivetrain": "2WD",
+          "period": "2007-08 to 2017-01",
+          "scope": "VIC 2019 p.25; supplier application only."
+        }
+      ],
       "unresolved": [
-        [
-          "Exact chassis/model-type codes, market-specific engine/transmission, seating/body derivatives, production intervals and all technical slices are not established by retrieved Toyota primary material. Keep the three JDM configuration references as unverified leads; image reference is identity-only."
-        ]
+        "Two materially different bus configurations (GDB60 diesel and BZB40 LPG) must remain separate. No universal Coaster profile."
       ]
     },
     "maintenance_regional": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Supplier oil refill references only; no OEM service interval validated."
       ]
     },
     "fluids_engine_trans": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
       ]
     },
     "fluids_coolant": {
@@ -128,17 +151,46 @@
       ]
     },
     "tyres_wheels": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_COASTER",
+          "ref": "TYRE-TOYOTA_COASTER-052",
+          "source": "https://www.toyotazambia.co.zm/wp-content/uploads/2024/07/June-2024-Coaster-Spec.pdf",
+          "locator": "June 2024 Coaster bus 30 seats",
+          "market": "Zambia",
+          "size": "215/70 R17.5-Y H",
+          "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No pressure or substitution approval; market/grade/placard verification remains required."
       ]
     },
     "imagery_rights_cleared": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_COASTER",
+          "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+          "url": "https://commons.wikimedia.org/wiki/File:080003_ToyotacoasterNA220,NT407A.jpg",
+          "creator": "Him9",
+          "license": "CC BY 4.0",
+          "resolution": "4065x2710",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+        },
+        {
+          "model": "TOYOTA_COASTER",
+          "ref": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+          "url": "https://commons.wikimedia.org/wiki/File:080003_ToyotacoasterNA220,NT407A.jpg",
+          "creator": "Him9",
+          "license": "CC BY 4.0",
+          "resolution": "4065x2710",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No image rights cleared; visual match, generation, source revision and license compliance not checked."
       ]
     }
   },
@@ -241,5 +293,6 @@
       "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
     }
   ],
-  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
+  "fitment_candidates": []
 }
