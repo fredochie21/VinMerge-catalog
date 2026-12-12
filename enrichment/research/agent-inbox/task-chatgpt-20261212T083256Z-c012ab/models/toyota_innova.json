@@ -652,10 +652,65 @@
             }
           ],
           "spare": "205/65 R16"
+        },
+        {
+          "source_id": "innova_crysta_2015_wheel_fitment",
+          "market": "India/ASEAN",
+          "model_codes": [
+            "GUN142"
+          ],
+          "engine": "2GD-FTV 2.4D",
+          "production": "2015-2021 AN140",
+          "fitments": [
+            {
+              "tire": "205/65R16",
+              "wheel": "16x6J",
+              "offset_mm": 50
+            },
+            {
+              "tire": "215/55R17",
+              "wheel": "17x7J",
+              "offset_mm": 42
+            }
+          ],
+          "pcd_mm": 114.3,
+          "stud_count": 5,
+          "centre_bore_mm": 60.1,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_CATALOGUE_REFERENCE_PENDING_OEM_LABEL"
+        },
+        {
+          "source_id": "innova_crysta_2023_wheel_fitment",
+          "market": "India/ASEAN",
+          "model_codes": [
+            "GUN142"
+          ],
+          "engine": "2GD-FTV 2.4D",
+          "production": "2023-2026 AN140 facelift",
+          "fitments": [
+            {
+              "tire": "205/65R16 95H",
+              "wheel": "16x6J",
+              "offset_mm": 50,
+              "pressure_kpa": 230
+            },
+            {
+              "tire": "215/55R17 94V",
+              "wheel": "17x6.5J",
+              "offset_mm": 35,
+              "pressure_kpa": 230
+            }
+          ],
+          "pcd_mm": 114.3,
+          "stud_count": 5,
+          "centre_bore_mm": 60.1,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_CATALOGUE_REFERENCE_PENDING_OEM_LABEL"
         }
       ],
       "unresolved": [
-        "Tyre pressures, wheel width, PCD, offset and centre bore not stated in retrieved spec sheet; owner manual pressure table remains unextracted."
+        "Tyre pressures, wheel width, PCD, offset and centre bore not stated in retrieved spec sheet; owner manual pressure table remains unextracted.",
+        "Innova Crysta wheel geometry is from secondary fitment databases, not Toyota factory FAQ. 2015-2021 and 2023-2026 17-inch offsets differ (+42 vs +35); retain generation split and verify exact destination/grade/placard."
       ]
     },
     "imagery_rights_cleared": {
@@ -734,7 +789,9 @@
     "partsouq_markx_ignition",
     "commons_innova_crysta_2016",
     "amaron_innova_crysta_application",
-    "amaron_din65_product_spec"
+    "amaron_din65_product_spec",
+    "innova_crysta_2023_wheel_fitment",
+    "innova_crysta_2015_wheel_fitment"
   ],
   "source_registry": {
     "innova": {
@@ -871,6 +928,16 @@
       "url": "https://amaron-prod-images.s3.ap-south-1.amazonaws.com/s3fs-public/Documents/International%20Operations%20-%20AMARON.pdf#page=2",
       "title": "Amaron official international battery specification leaflet",
       "scope": "DIN65 565106590: 65Ah C20, 52Ah C5, 590A CCA at -18°C, RC115min, 278x175x175mm."
+    },
+    "innova_crysta_2023_wheel_fitment": {
+      "url": "https://koleso.ee/en/valuveljed/toyota/innova-crysta/4375/an140-2023-now/8944",
+      "title": "Koleso — Innova Crysta AN140 facelift 2023-2026 wheel and tyre reference",
+      "scope": "Southeast Asia 2023-2026 2GD-FTV 2.4D; secondary fitment database."
+    },
+    "innova_crysta_2015_wheel_fitment": {
+      "url": "https://wheelpcd.co.uk/fitment-guide/toyota/innova-crysta/2020/",
+      "title": "WheelPCD — Innova Crysta 2015-2021 wheel PCD and dimensions",
+      "scope": "India/ASEAN AN140 2GD-FTV 2.4D 2015-2021; secondary fitment database."
     }
   },
   "unresolved_exceptions": [
