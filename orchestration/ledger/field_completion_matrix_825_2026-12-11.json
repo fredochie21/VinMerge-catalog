@@ -97,9 +97,9 @@
     "canonical_models": 825,
     "tracked_fields": 19,
     "field_slots": 15675,
-    "fields_with_external_source_evidence": 15,
-    "models_with_field_evidence": 2,
-    "direct_field_values_recorded": 42
+    "fields_with_external_source_evidence": 16,
+    "models_with_field_evidence": 3,
+    "direct_field_values_recorded": 56
   },
   "models": [
     {
@@ -74419,29 +74419,44 @@
           "field_value_count": 0
         },
         "chassis_frame_identifiers": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "partsouq_grn215w_epc",
+            "vic_2019_grn215w"
+          ],
+          "field_value_count": 1
         },
         "manufacturer_model_codes": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "partsouq_grn215w_epc"
+          ],
+          "field_value_count": 2
         },
         "engine_codes": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_hilux_surf_lineage",
+            "partsouq_grn215w_epc",
+            "vic_2019_grn215w"
+          ],
+          "field_value_count": 1
         },
         "transmission_codes": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "partsouq_grn215w_epc",
+            "fitment_tokyo_grn215w"
+          ],
+          "field_value_count": 1
         },
         "production_phase_identifiers": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "toyota_hilux_surf_lineage",
+            "partsouq_grn215w_epc"
+          ],
+          "field_value_count": 1
         },
         "maintenance_intervals": {
           "status": "GAP",
@@ -74449,9 +74464,11 @@
           "field_value_count": 0
         },
         "engine_oil_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "fitment_tokyo_grn215w"
+          ],
+          "field_value_count": 1
         },
         "transmission_fluid_spec": {
           "status": "GAP",
@@ -74479,24 +74496,33 @@
           "field_value_count": 0
         },
         "tyre_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "fitment_tokyo_grn215w"
+          ],
+          "field_value_count": 1
         },
         "wheel_spec": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "fitment_tokyo_grn215w"
+          ],
+          "field_value_count": 3
         },
         "vehicle_imagery_rights": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "commons_hilux_surf_2005"
+          ],
+          "field_value_count": 1
         },
         "oem_parts_evidence": {
-          "status": "GAP",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "vic_2019_grn215w",
+            "highfil_grn215w"
+          ],
+          "field_value_count": 2
         }
       }
     },
@@ -84293,5 +84319,8 @@
       }
     }
   ],
-  "notes": "Field evidence status means source-backed values are recorded in the technical evidence overlay but remain pending cross-market review. The source refs are exact IDs in enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json. All other field slots retain their prior inherited-slice statuses."
+  "notes": [
+    "Field evidence status means source-backed values are recorded in the technical evidence overlay but remain pending cross-market review. The source refs are exact IDs in enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json. All other field slots retain their prior inherited-slice statuses.",
+    "2026-12-12 incremental enrichment: TOYOTA_4RUNNER_SURF now has direct source references for GRN215W frame, model-code, 1GR-FE engine, ATM 5F transmission, N210 production phase, secondary oil-capacity/tyre/wheel references, a generation-matched CC BY-SA image rights record, and two supplier/OE part-number cross-references. These remain pending market review; no maintenance interval, OEM fluid approval, battery specification or production fitment is asserted."
+  ]
 }
