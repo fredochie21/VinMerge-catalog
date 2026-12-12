@@ -592,10 +592,40 @@
           "cca_a": null,
           "product_spec_ref": "BATTERY-AMARON-FLO-DIN65",
           "status": "SECONDARY_RETAILER_PRODUCT_CANDIDATE"
+        },
+        {
+          "source_id": "amaron_innova_crysta_application",
+          "market": "India",
+          "model": "Innova Crysta Diesel (2016)",
+          "engine": "2GD-FTV 2.4L",
+          "model_code": "GUN142 family",
+          "standard": "65Ah DIN65",
+          "manufacturer_candidates": [
+            "AAM-FL-565106590",
+            "AAM-GO-565106590"
+          ],
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "Application chart specifies model year 2016 only; not automatically extended to all 2024 GUN142 or export destinations."
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_spec_ref": "BATTERY-DIN65-AMARON-565106590",
+          "capacity_ah_20hr": 65,
+          "capacity_ah_5hr": 52,
+          "cca_a": 590,
+          "cca_standard": "Amaron at -18°C",
+          "dimensions_mm": {
+            "length": 278,
+            "width": 175,
+            "height": 175
+          },
+          "terminal_layout": "Left",
+          "status": "MANUFACTURER_PRODUCT_SPEC"
         }
       ],
       "unresolved": [
-        "Toyota manual technical data page 508 battery table was not retrievable; no OEM battery type, chemistry, CCA or exact dimensions confirmed. Confirm actual vehicle battery label and terminal layout; do not treat DIN65/DIN66 retailer options as Toyota-approved fitment."
+        "Toyota manual technical data page 508 battery table was not retrievable; no OEM battery type, chemistry, CCA or exact dimensions confirmed. Confirm actual vehicle battery label and terminal layout; do not treat DIN65/DIN66 retailer options as Toyota-approved fitment.",
+        "Amaron application is explicitly for 2016 Innova Crysta Diesel; 2024 model-year/grade/destination fitment not independently confirmed. Verify the actual battery label and tray before selecting."
       ]
     },
     "tyres_wheels": {
@@ -702,7 +732,9 @@
     "partsouq_innova_glowplug",
     "toyotaepc_innova_glowplug",
     "partsouq_markx_ignition",
-    "commons_innova_crysta_2016"
+    "commons_innova_crysta_2016",
+    "amaron_innova_crysta_application",
+    "amaron_din65_product_spec"
   ],
   "source_registry": {
     "innova": {
@@ -829,6 +861,16 @@
       "url": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg",
       "title": "Wikimedia Commons — 2016 Toyota Innova Crysta 2.4 Z front-right photograph",
       "scope": "India, first-generation AN140 Innova Crysta, 2016 2.4 Z; 2GD-FTV model family."
+    },
+    "amaron_innova_crysta_application": {
+      "url": "https://amaron-prod-images.s3.ap-south-1.amazonaws.com/s3fs-public/Documents/Application-chart.pdf#page=5",
+      "title": "Amaron official 4-wheeler application chart",
+      "scope": "Toyota Kirloskar Motor, Innova Crysta Diesel (2016), 65Ah, recommended Amaron FLO/GO part 565106590."
+    },
+    "amaron_din65_product_spec": {
+      "url": "https://amaron-prod-images.s3.ap-south-1.amazonaws.com/s3fs-public/Documents/International%20Operations%20-%20AMARON.pdf#page=2",
+      "title": "Amaron official international battery specification leaflet",
+      "scope": "DIN65 565106590: 65Ah C20, 52Ah C5, 590A CCA at -18°C, RC115min, 278x175x175mm."
     }
   },
   "unresolved_exceptions": [

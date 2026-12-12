@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "INNOVA_CRYSTA_DIESEL_AMARON_BATTERY_APPLICATION_019_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "b4005d7c3cfa55f6b7a5bc07618bb09747d54414",
+  "source_application": {
+    "url": "https://amaron-prod-images.s3.ap-south-1.amazonaws.com/s3fs-public/Documents/Application-chart.pdf#page=5",
+    "title": "Amaron official application chart",
+    "locator": "Toyota Kirloskar Motor > MPV/SUV > Innova Crysta (D) (2016); 65Ah; FLO/GO 565106590."
+  },
+  "product_spec": {
+    "url": "https://amaron-prod-images.s3.ap-south-1.amazonaws.com/s3fs-public/Documents/International%20Operations%20-%20AMARON.pdf#page=2",
+    "title": "Amaron official DIN65 technical leaflet",
+    "locator": "page 2 DIN65 row; 65Ah C20, 52Ah C5, 590A CCA, RC115, 278x175x175mm."
+  },
+  "finding": "For India-market 2016 Innova Crysta Diesel 2GD-FTV, Amaron's manufacturer application chart lists 65Ah DIN65, part 565106590 in FLO/GO series. Manufacturer product sheet gives 65Ah C20, 52Ah C5, 590A CCA at -18°C, 115min reserve capacity, 278x175x175mm. Left layout is product-series metadata; confirm the physical tray and terminals.",
+  "unresolved": [
+    "Application table explicitly says 2016; no evidence supports extending to every 2024 or non-India GUN142 destination.",
+    "Toyota owner manual battery technical data page is not accessible in current PDF extraction; no OEM battery size/CCA published in this package.",
+    "Exact installed Amaron series, battery age, polarity and tray hold-down require physical inspection."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  }
+}
