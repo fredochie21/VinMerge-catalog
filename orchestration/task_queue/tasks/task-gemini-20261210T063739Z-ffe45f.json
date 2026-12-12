@@ -1,6 +1,6 @@
 {
   "task_id": "task-gemini-20261210T063739Z-ffe45f",
-  "status": "queued",
+  "status": "awaiting_review",
   "agent_id": "gemini",
   "model_ids": [
     "ALFA_ROMEO_147",
@@ -28,16 +28,142 @@
     "fluids_engine_trans"
   ],
   "created_at": "2026-12-10T06:37:39Z",
-  "claimed_at": null,
-  "checkpoint_at": null,
+  "claimed_at": "2026-12-12T09:04:52Z",
+  "checkpoint_at": "2026-12-12T09:16:39.681Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
   "cooldown_until": null,
-  "checkpoint": null,
-  "evidence_branch": null,
-  "evidence_commit": null,
-  "review_required": false,
+  "checkpoint": {
+    "completed_model_ids": [],
+    "partial_evidence": {
+      "received_model_status_rows": 20,
+      "candidate_evidence_model_ids": [
+        "ALFA_ROMEO_147",
+        "ALFA_ROMEO_156",
+        "ALFA_ROMEO_4C",
+        "ALFA_ROMEO_GIULIA",
+        "ALFA_ROMEO_GIULIETTA",
+        "ALFA_ROMEO_MITO",
+        "ALFA_ROMEO_STELVIO",
+        "ASHOK_LEYLAND_BOSS",
+        "ASHOK_LEYLAND_DOST",
+        "AUDI_A1"
+      ],
+      "unresolved_model_ids": [
+        "ALFA_ROMEO_159",
+        "ALFA_ROMEO_166",
+        "ALFA_ROMEO_TONALE",
+        "ASHOK_LEYLAND_CAPTAIN",
+        "ASHOK_LEYLAND_ECOMET",
+        "ASHOK_LEYLAND_LYNX",
+        "ASHOK_LEYLAND_MITR",
+        "ASHOK_LEYLAND_OYSTER",
+        "ASHOK_LEYLAND_PARTNER",
+        "ASHOK_LEYLAND_VIKING"
+      ],
+      "records": 21,
+      "independently_verified_records": 0,
+      "pending_source_review": true,
+      "artifact_received": true,
+      "research_pass_closed": true,
+      "coordinator_source_adjudication": {
+        "review_commit": "9db54c5653ada63ae26fb0d9f8bf9a4f0e4c20e2",
+        "review_branch": "research/coordinator-gemini-source-review-001-20261212",
+        "review_path": "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/coordinator-source-adjudication-001-2026-12-12.json",
+        "original_records": 21,
+        "reviewed_records": 10,
+        "pending_records": 11,
+        "models_reviewed": 3,
+        "corroborated_narrow_scope": 3,
+        "partial_or_correction_required": 3,
+        "quarantined": 2,
+        "unresolved": 2,
+        "independently_verified_production_records": 0,
+        "review_complete": false,
+        "original_checkpoint_preserved": true,
+        "prior_review_reconciliation": {
+          "prior_commit": "6789d50e8e8c580b16456379655cc3b71289918b",
+          "prior_path": "enrichment/research/reviews/gemini-res20-oem-adjudication-2026-12-12.json",
+          "previous_record_ids": [
+            "VM-RES20-004",
+            "VM-RES20-005",
+            "VM-RES20-006",
+            "VM-RES20-007",
+            "VM-RES20-008",
+            "VM-RES20-009",
+            "VM-RES20-010"
+          ],
+          "overlapping_record_ids": [
+            "VM-RES20-004",
+            "VM-RES20-005",
+            "VM-RES20-006",
+            "VM-RES20-007",
+            "VM-RES20-008",
+            "VM-RES20-009"
+          ],
+          "novel_record_ids": [
+            "VM-RES20-018",
+            "VM-RES20-019",
+            "VM-RES20-020",
+            "VM-RES20-021"
+          ],
+          "cumulative_unique_reviewed_record_ids": [
+            "VM-RES20-004",
+            "VM-RES20-005",
+            "VM-RES20-006",
+            "VM-RES20-007",
+            "VM-RES20-008",
+            "VM-RES20-009",
+            "VM-RES20-010",
+            "VM-RES20-018",
+            "VM-RES20-019",
+            "VM-RES20-020",
+            "VM-RES20-021"
+          ],
+          "cumulative_unique_count": 11,
+          "cumulative_pending_count": 10,
+          "policy": "Overlapping 4C and Giulia source adjudications are corroboration, not new records or field/model credit. Retain richer prior 2016 GETRAG G217 1.4 L partial finding for 008; 2019 document does not establish exact candidate applicability. 4C and Giulia overlapping facts must be semantically deduplicated. Prior Giulietta review remains preserved."
+        },
+        "final_candidate_triage": {
+          "review_commit": "a934faaab0116cbdee271b0fc8ec25faccaf4349",
+          "review_path": "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/coordinator-source-adjudication-002-2026-12-12.json",
+          "new_unique_reviewed_record_ids": [
+            "VM-RES20-001",
+            "VM-RES20-002",
+            "VM-RES20-003",
+            "VM-RES20-011",
+            "VM-RES20-012",
+            "VM-RES20-013",
+            "VM-RES20-014",
+            "VM-RES20-015",
+            "VM-RES20-016",
+            "VM-RES20-017"
+          ],
+          "cumulative_unique_reviewed_records": 21,
+          "pending_candidate_triage_records": 0,
+          "source_adjudication_pass_complete": true,
+          "independently_verified_production_records": 0,
+          "unresolved_models": 10,
+          "original_reservation_retained": true,
+          "original_research_pass_closed": true,
+          "production_eligible": false,
+          "review_note": "Triaged every original candidate. Conflicts and secondary sources remain quarantined; exact configuration validation and human review remain pending. No model release or approval."
+        }
+      }
+    }
+  },
+  "evidence_branch": "research/audit-continuation-2026-12-11",
+  "evidence_commit": "ef62f9620d91f94ee04e082489a3519215d9285a",
+  "review_required": true,
   "failure_reason": null,
-  "output_artifact": null
+  "output_artifact": "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/gemini-res20-review-handoff-2026-12-12.json",
+  "dispatch_status": "CLOSED_HANDOFF_FOR_INDEPENDENT_REVIEW",
+  "dispatch_observation": {
+    "at": "2026-12-12T09:04:52Z",
+    "scope": "Existing 20-model reserved fluids_engine_trans batch, not new models",
+    "evidence": "Final response captured; 21 secondary candidate records across 10 models, 10 unresolved; no further research redispatch or verification credit.",
+    "surface": "Authorized existing Gemini browser conversation",
+    "final_handoff_observed_at": "2026-12-12T09:16:39.681Z"
+  }
 }

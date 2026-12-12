@@ -1,0 +1,192 @@
+{
+  "batch_id": "CHERY-EXPORT-CONFIGURATIONS-BATCH-032-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "CHERY_ARRIZO_3",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHERY_ARRIZO_5",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHERY_ARRIZO_7",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHERY_ARRIZO_8",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHERY_TIGGO_2",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHERY_TIGGO_3",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHERY_TIGGO_4",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CHERY_TIGGO_5",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHERY_TIGGO_7",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CHERY_TIGGO_8",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "CHERY_TIGGO_7",
+      "generation": "Tiggo 7 / 7 Pro export",
+      "market": "Global/Europe/Asia; destination-specific",
+      "engine_options": [
+        {
+          "family": "1.5T",
+          "displacement_cc": 1498,
+          "fuel": "petrol_turbo",
+          "transmission": "CVT25"
+        },
+        {
+          "family": "1.6 TGDI",
+          "displacement_cc": 1598,
+          "fuel": "petrol_turbo",
+          "transmission": "7DCT"
+        },
+        {
+          "family": "1.5L PHEV/HEV",
+          "displacement_cc": 1499,
+          "fuel": "hybrid_petrol",
+          "battery_kwh": 18.3
+        }
+      ],
+      "drive_options": [
+        "FWD on cited 1.5T/1.6TGDI variants"
+      ],
+      "source_ids": [
+        "chery_tiggo7_global",
+        "chery_tiggo7pro_export"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Chery global data lists 1,598 cc 1.6 TGDI/7DCT and 1,499 cc 1.5L hybrid/PHEV with 18.3 kWh battery; the regional Tiggo 7 Pro page lists 1.5T and CVT25. Do not mix these across model years/markets."
+    },
+    {
+      "model_id": "CHERY_TIGGO_8",
+      "generation": "Tiggo 8 Pro / Pro PHEV",
+      "market": "Global export",
+      "engine_options": [
+        {
+          "family": "1.6 TGDI",
+          "displacement_cc": 1598,
+          "fuel": "petrol_turbo",
+          "transmission": "7DCT"
+        },
+        {
+          "family": "2.0 TGDI",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "transmission": "7DCT",
+          "drive": "4WD on cited grade"
+        },
+        {
+          "family": "1.5T PHEV",
+          "displacement_cc": 1499,
+          "fuel": "plug_in_hybrid"
+        }
+      ],
+      "source_ids": [
+        "chery_tiggo8_pro_16tgdi",
+        "chery_tiggo8_global"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Chery official sources confirm 1.6 TGDI + 7DCT and current 2.0 TGDI + 7DCT/4WD. The PHEV 1.5T is a separate powertrain; exact battery and transmission pairing must be taken from its dedicated market sheet."
+    },
+    {
+      "model_id": "CHERY_TIGGO_4",
+      "generation": "Tiggo 4 Pro export",
+      "market": "Malaysia/Global",
+      "engine_options": [
+        {
+          "family": "1.5T petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "transmission": "CVT or 6MT by destination"
+        },
+        {
+          "family": "1.5T HEV",
+          "displacement_cc": null,
+          "fuel": "hybrid_petrol"
+        }
+      ],
+      "source_ids": [
+        "chery_tiggo4_pro_export",
+        "chery_tiggo4_hev_update"
+      ],
+      "status": "PARTIAL_DOCUMENTED_POWERTRAIN",
+      "notes": "Chery official market pages identify 1.5T and 1.5T HEV families; exact displacement, engine code and transmission pairing remain unassigned pending the market-specific spec sheet."
+    }
+  ],
+  "source_register": {
+    "chery_tiggo7_global": {
+      "publisher": "Chery International",
+      "url": "https://www.cheryinternational.com/global/models/tiggo/tiggo7/index.html",
+      "locator": "Tiggo 7 1.6 TGDI 1,598 cc, 108 kW, 7DCT; PHEV/HEV 1.5L 1,499 cc, 18.3 kWh"
+    },
+    "chery_tiggo7pro_export": {
+      "publisher": "Chery International",
+      "url": "https://www.cheryinternational.com/pc/models/tiggo/tiggo7pro/",
+      "locator": "Tiggo 7 Pro 1.5T 115 kW and CVT25 transmission; market/grade-specific"
+    },
+    "chery_tiggo8_pro_16tgdi": {
+      "publisher": "Chery International",
+      "url": "https://www.cheryinternational.com/pc/news/news1/20220317/detail-807.shtml",
+      "locator": "Tiggo 8 Pro 1.6 TGDI engine, 145 kW, 290 Nm, 7-speed wet DCT"
+    },
+    "chery_tiggo8_global": {
+      "publisher": "Chery International",
+      "url": "https://www.cheryinternational.com/global/models/tiggo/tiggo8_new/index.html",
+      "locator": "Tiggo 8 Pro 2.0 TGDI, 7DCT, 4WD; PHEV range is separate"
+    },
+    "chery_tiggo4_pro_export": {
+      "publisher": "Chery International",
+      "url": "https://www.cheryinternational.com/my/models_my/tiggo_my/tiggo4pro_my/index.shtml",
+      "locator": "Tiggo 4 Pro 1.5T export powertrain family"
+    },
+    "chery_tiggo4_hev_update": {
+      "publisher": "Chery Media House",
+      "url": "https://mediahouse.cheryinternational.com/media-assets/9099",
+      "locator": "Tiggo 4 1.5T HEV powertrain upgrade; exact capacity and transmission require regional sheet"
+    }
+  },
+  "not_yet_researched": [
+    "CHERY_ARRIZO_3",
+    "CHERY_ARRIZO_5",
+    "CHERY_ARRIZO_7",
+    "CHERY_ARRIZO_8",
+    "CHERY_TIGGO_2",
+    "CHERY_TIGGO_3",
+    "CHERY_TIGGO_5"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Chery Batch 032 contains three partially researched canonical model families; seven remain queued.",
+    "Tiggo 7/7 Pro and Tiggo 8/8 Pro powertrains vary by destination; preserve exact grade, year, engine and gearbox.",
+    "The 1.5T, 1.6 TGDI and 2.0 TGDI families are distinct; do not map engine family from the badge alone.",
+    "PHEV/HEV records must be represented as hybrid architectures, not as ICE-only fitment.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "batch_id": "MITSUBISHI-EXPORT-CONFIGURATIONS-BATCH-008-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "MITSUBISHI_ATTRAGE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_CANTER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_COLT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_DELICA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_ECLIPSE_CROSS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_FIGHTER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_GALANT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_LANCER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_MIRAGE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_OUTLANDER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_PAJERO_MONTERO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_PAJERO_SPORT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_ROSA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_RVR_ASX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_TRITON_L200",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "MITSUBISHI_DELICA",
+      "family": "Delica D:5 CV-series",
+      "model_codes": [
+        "CV5W",
+        "CV4W",
+        "CV2W",
+        "CV1W"
+      ],
+      "engine_options": [
+        {
+          "code": "4B12",
+          "displacement_cc": 2359,
+          "fuel": "petrol",
+          "model_codes": [
+            "CV5W"
+          ]
+        },
+        {
+          "code": "4B11",
+          "displacement_cc": 1998,
+          "fuel": "petrol",
+          "model_codes": [
+            "CV4W"
+          ]
+        },
+        {
+          "code": "4J11",
+          "displacement_cc": 1998,
+          "fuel": "petrol",
+          "model_codes": [
+            "CV2W"
+          ]
+        },
+        {
+          "code": "4N14",
+          "displacement_cc": 2267,
+          "fuel": "diesel",
+          "model_codes": [
+            "CV1W"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmissions": [
+        "CVT",
+        "6AT (diesel)"
+      ],
+      "source_ids": [
+        "mitsubishi_delica_d5_specs_2016",
+        "mitsubishi_delica_d5_model_code_catalogue"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "Official Mitsubishi 2016 D:5 spec sheet identifies 4N14 2.267L diesel, 4B12 2.359L petrol and 4J11 1.998L petrol. The Astemo catalogue maps CV5W/CV4W/CV2W/CV1W model codes to 4B12/4B11/4J11/4N14. Keep drive and transmission grade-specific."
+    },
+    {
+      "model_id": "MITSUBISHI_PAJERO_MONTERO",
+      "family": "Pajero IV / V80-V90",
+      "model_codes": [
+        "V83W",
+        "V93W",
+        "V87W",
+        "V97W",
+        "V88W",
+        "V98W"
+      ],
+      "engine_options": [
+        {
+          "code": "6G72",
+          "displacement_cc": 2972,
+          "fuel": "petrol",
+          "model_codes": [
+            "V83W",
+            "V93W"
+          ]
+        },
+        {
+          "code": "6G75",
+          "displacement_cc": 3828,
+          "fuel": "petrol",
+          "model_codes": [
+            "V87W",
+            "V97W"
+          ]
+        },
+        {
+          "code": "4M41",
+          "displacement_cc": 3200,
+          "fuel": "diesel",
+          "model_codes": [
+            "V88W",
+            "V98W"
+          ]
+        }
+      ],
+      "drivetrain": "4WD/Super Select by grade; exact destination/trim pending",
+      "source_ids": [
+        "mitsubishi_pajero_model_engine_crosswalk"
+      ],
+      "status": "SECONDARY_CATALOGUE_EVIDENCE",
+      "notes": "Astemo Japan catalogue identifies model-code/engine pairs and production ranges. Engine and chassis pairing is useful for research but needs primary Mitsubishi market brochure or service manual before fully verified."
+    },
+    {
+      "model_id": "MITSUBISHI_TRITON_L200",
+      "family": "Triton / L200 KB-series representative",
+      "model_codes": [
+        "KB9T"
+      ],
+      "engine_options": [
+        {
+          "code": "6G74",
+          "displacement_cc": null,
+          "fuel": "petrol"
+        }
+      ],
+      "source_ids": [
+        "mitsubishi_pajero_model_engine_crosswalk"
+      ],
+      "status": "IDENTITY_AND_ENGINE_ONLY",
+      "notes": "The source lists KB9T with 6G74 but does not provide displacement, drivetrain, destination or full production window. Do not promote this to a complete export configuration."
+    },
+    {
+      "profile_key": "MITSUBISHI_ECLIPSE_CROSS_4B40_EXPORT_001",
+      "canonical_model_id": "MITSUBISHI_ECLIPSE_CROSS",
+      "family": "Eclipse Cross first-generation export-market 1.5T",
+      "market_scope": "Europe, Australia and North America official 2017–2018 launch specifications; destination-specific outputs are not combined",
+      "production_period": "from 2017-10 export shipments; exact market end dates not asserted",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "4B40",
+          "displacement_cc": 1498,
+          "fuel": "petrol_turbo",
+          "configuration": "direct-injection MIVEC turbo"
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmission_options": [
+        "6-speed manual (Europe 2WD)",
+        "8-speed CVT with Sport Mode (2WD/4WD)"
+      ],
+      "configuration_status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "confidence": "HIGH_FOR_1.5T_LAUNCH_VARIANTS",
+      "source_ids": [
+        "mitsubishi_eclipse_cross_europe_launch_specs",
+        "mitsubishi_eclipse_cross_4b40_specs",
+        "mitsubishi_eclipse_cross_australia_specs"
+      ],
+      "notes": "Mitsubishi's Europe shipment release specifies the 1.5L direct-injection turbo with 6MT/2WD or 8-speed Sport Mode CVT/2WD or 4WD. The Australian launch spec documents the 1.5L turbo with 8-speed CVT and 2WD/4WD. Mitsubishi's technical specification identifies engine code 4B40 and 1.498 L displacement. Do not infer the separate 2.2L diesel/8AT variant from this 1.5T profile; no chassis code or universal market power output is assigned."
+    }
+  ],
+  "source_register": {
+    "mitsubishi_delica_d5_specs_2016": {
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://www.mitsubishi-motors.co.jp/lineup/delica_d5/spec/pdf/delica_d5_roadest_spec.pdf#page=1",
+      "locator": "Delica D:5 4N14 2.267L diesel; 4B12 2.359L petrol; 4J11 1.998L petrol"
+    },
+    "mitsubishi_delica_d5_model_code_catalogue": {
+      "publisher": "Astemo Japan aftermarket catalogue (secondary)",
+      "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/10000_MITSUBISHI_car_list_250404.pdf#page=3",
+      "locator": "Delica D:5 CV5W/4B12, CV4W/4B11, CV2W/4J11, CV1W/4N14 model-code crosswalk"
+    },
+    "mitsubishi_pajero_model_engine_crosswalk": {
+      "publisher": "Astemo Japan aftermarket catalogue (secondary)",
+      "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/10000_MITSUBISHI_car_list_250404.pdf#page=3",
+      "locator": "Pajero V83W/V93W 6G72; V87W/V97W 6G75; V88W/V98W 4M41; KB9T Triton 6G74"
+    },
+    "mitsubishi_eclipse_cross_europe_launch_specs": {
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2017/20171003_2.html",
+      "locator": "3 October 2017 Europe launch specifications: 1.5L direct-injection turbo; 6MT/2WD or 8-speed CVT/2WD and 4WD."
+    },
+    "mitsubishi_eclipse_cross_4b40_specs": {
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://mmc-origin.renewal.mitsubishi-motors.com/lineup/eclipse-cross/spec/spe_02.html",
+      "locator": "Official technical specification identifies 4B40 direct-injection MIVEC turbo, 1.498 L."
+    },
+    "mitsubishi_eclipse_cross_australia_specs": {
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2017/20171128_1.html",
+      "locator": "28 November 2017 Australia shipment release; 1.5L turbo, 8-speed Sport Mode CVT, 2WD/4WD."
+    }
+  },
+  "not_yet_researched": [
+    "MITSUBISHI_ATTRAGE",
+    "MITSUBISHI_CANTER",
+    "MITSUBISHI_COLT",
+    "MITSUBISHI_FIGHTER",
+    "MITSUBISHI_GALANT",
+    "MITSUBISHI_LANCER",
+    "MITSUBISHI_MIRAGE",
+    "MITSUBISHI_OUTLANDER",
+    "MITSUBISHI_PAJERO_SPORT",
+    "MITSUBISHI_ROSA",
+    "MITSUBISHI_RVR_ASX"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Mitsubishi Batch 008 is partial; only Delica D:5 has an official engine specification source in this checkpoint.",
+    "Pajero and Triton mappings are secondary-catalogue evidence and require primary Mitsubishi confirmation before full verification.",
+    "Do not merge Mitsubishi Delica D:5 with Delica Space Gear, Delica Cargo or rebadged Delica D:2/D:3 platforms.",
+    "No parts fitment or production eligibility is created."
+  ],
+  "next_manufacturer_sequence": [
+    "SUZUKI",
+    "ISUZU",
+    "DAIHATSU",
+    "HYUNDAI",
+    "KIA",
+    "ALL_REMAINING_MANUFACTURERS"
+  ]
+}

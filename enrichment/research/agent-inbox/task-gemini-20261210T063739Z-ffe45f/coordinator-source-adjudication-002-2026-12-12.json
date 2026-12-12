@@ -1,0 +1,131 @@
+{
+  "checkpoint_id": "VM-RES20-COORDINATOR-ADJUDICATION-002-2026-12-12",
+  "task_id": "task-gemini-20261210T063739Z-ffe45f",
+  "original_checkpoint": "ef62f9620d91f94ee04e082489a3519215d9285a",
+  "prior_unique_review_ids": [
+    "VM-RES20-004",
+    "VM-RES20-005",
+    "VM-RES20-006",
+    "VM-RES20-007",
+    "VM-RES20-008",
+    "VM-RES20-009",
+    "VM-RES20-010",
+    "VM-RES20-018",
+    "VM-RES20-019",
+    "VM-RES20-020",
+    "VM-RES20-021"
+  ],
+  "adjudicated_record_ids": [
+    "VM-RES20-001",
+    "VM-RES20-002",
+    "VM-RES20-003",
+    "VM-RES20-011",
+    "VM-RES20-012",
+    "VM-RES20-013",
+    "VM-RES20-014",
+    "VM-RES20-015",
+    "VM-RES20-016",
+    "VM-RES20-017"
+  ],
+  "production_eligible": false,
+  "review_scope": "Independent source and applicability triage; closure of original candidate review pass, not completion of unresolved models or authoritative acceptance.",
+  "records": [
+    {
+      "record_id": "VM-RES20-001",
+      "disposition": "CORRECTION_REQUIRED",
+      "source_urls": [
+        "https://aftersales.fiat.com/eLumData/EN/83/190_147/83_190_147_604.31.857_EN_01_05.08_L_LG/83_190_147_604.31.857_EN_01_05.08_L_LG.pdf"
+      ],
+      "review_note": "2008 Alfa 147 handbook p270: 1.6 TS 105/120 and 2.0 TS (including Selespeed) sump+filter 4.4 L, not blanket 4.5 L. Different lubricants by engine; do not generalize to all years.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-002",
+      "disposition": "CORRECTION_REQUIRED",
+      "source_urls": [
+        "https://aftersales.fiat.com/elumdata/en/83/190_147/83_190_147_604.31.320_en_06_01.05_l_lgta/83_190_147_604.31.320_en_06_01.05_l_lgta.pdf#page=256"
+      ],
+      "review_note": "2005 GTA handbook p254: 3.2 V6 24V manual and Selespeed sump+filter 5.90 L, Selenia Racing. 5.5 L secondary value cannot be treated as OEM fill.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-003",
+      "disposition": "CORRECTION_REQUIRED",
+      "source_urls": [
+        "https://aftersales.fiat.com/eLumData/EN/83/190_147/83_190_147_604.31.857_EN_01_05.08_L_LG/83_190_147_604.31.857_EN_01_05.08_L_LG.pdf",
+        "https://aftersales.fiat.com/elumdata/en/83/190_147/83_190_147_604.31.320_en_06_01.05_l_lgta/83_190_147_604.31.320_en_06_01.05_l_lgta.pdf#page=256"
+      ],
+      "review_note": "2008 p270 mechanical gearbox/differential 2.01 L for documented TS configurations, 2.1 L for JTDm 136/150; 2005 GTA manual/Selespeed mechanical 2 L with MATRYX. Selespeed hydraulic circuit is separate, 0.6 L for named variants. Do not generalize viscosity.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-011",
+      "disposition": "PARTIAL_OEM_CORROBORATION",
+      "source_urls": [
+        "https://aftersales.fiat.com/eLumData/EN/83/145_MITO/83_145_MITO_604.90.005_EN_01_05.16_L_LG/83_145_MITO_604.90.005_EN_01_05.16_L_LG.pdf#page=95"
+      ],
+      "review_note": "2016 manufacturer handbook p93 (PDF p95) confirms TCT where fitted; full proposed 2012–2018 period and exact variant pairing not established. Not a numeric fluid finding.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-012",
+      "disposition": "PARTIAL_OEM_CORROBORATION",
+      "source_urls": [
+        "https://www.alfaromeo.bg/content/dam/alfa/bg/maintenance-e-book/STELVIO_Owner_Handbook_EN.pdf#page=259",
+        "https://aftersales.fiat.com/eLumData/EN/83/630_STELVIO/83_630_STELVIO_603.93.662_EN_01_03.20_L_LG/83_630_STELVIO_603.93.662_EN_01_03.20_L_LG.pdf#page=239"
+      ],
+      "review_note": "OEM Stelvio handbook p257 lists 3.9 L sump plus separately 0.5 L filter and Selenia WR Forward 0W-20 for 2.2 JTD; 2020 OEM p237 lists 9.55535-DSX (0W-20 ACEA C2) and distinct 210 HP non-AdBlue 0W-30 DS1. Arithmetic matches 4.4 L but specific 46347914 and FPW approval across 2021–2025 unproven.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-013",
+      "disposition": "CORRECTION_REQUIRED",
+      "source_urls": [
+        "https://www.alfaromeo.bg/content/dam/alfa/bg/maintenance-e-book/STELVIO_Owner_Handbook_EN.pdf#page=259"
+      ],
+      "review_note": "OEM p257 lists automatic transmission 9.1 L and Tutela AS8; table does not establish drain-and-refill quantity. Do not publish as service refill or generalize to all transmissions.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-014",
+      "disposition": "SECONDARY_ONLY_QUARANTINE",
+      "source_urls": [
+        "https://id.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98"
+      ],
+      "review_note": "Mirrored export lubrication chart supports H-series Euro IV/V 20,000 km engine oil and 40,000 km rear axle oil; exact OEM-authenticated publication and variant/service conditions unconfirmed; gearbox interval not independently accepted. No fill evidence.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-015",
+      "disposition": "SECONDARY_ONLY_QUARANTINE",
+      "source_urls": [
+        "https://cmv360.s3.ap-southeast-1.amazonaws.com/Dost_Strong_e7330e3311.pdf#page=2"
+      ],
+      "review_note": "Manufacturer-themed brochure mirrored by third party repeats 4.4 L engine oil marketing figure for BS6 Dost Strong; no service refill versus total distinction; not a validated OEM service manual.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-016",
+      "disposition": "SECONDARY_ONLY_QUARANTINE",
+      "source_urls": [
+        "https://oils-finder.com/index.php?model_code=audia118"
+      ],
+      "review_note": "Retrieved secondary table with same displacement values and blanket approval options; publisher warns region/conditions may differ. Exact engine-code and approval matching not established by direct OEM evidence.",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-017",
+      "disposition": "SECONDARY_ONLY_QUARANTINE",
+      "source_urls": [
+        "https://oils-finder.com/index.php?model_code=audia118",
+        "https://dms.kfz-verlag.de/pub/more_downloads/en-ebook-audi-a1-gb-0111.pdf#page=1"
+      ],
+      "review_note": "Secondary lookup contains split fills; OEM manual publisher preview identifies 0DF manual gearbox for A1 GB but provides no fill quantities. Exact gearbox identifiers, quantities, interval and service operation not accepted.",
+      "production_eligible": false
+    }
+  ],
+  "distinct_total_reviewed": 21,
+  "production_records_approved": 0,
+  "unresolved_models_remain": 10,
+  "policy": "Preserve original candidates and old reservation. No production credit; further independent variant normalization required. Do not reissue original pass."
+}

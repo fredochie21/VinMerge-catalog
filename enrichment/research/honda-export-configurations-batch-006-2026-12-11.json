@@ -1,0 +1,569 @@
+{
+  "batch_id": "HONDA-EXPORT-CONFIGURATIONS-BATCH-006-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "HONDA_ACCORD",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HONDA_ACTY",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_AIRWAVE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_CITY",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_CIVIC",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HONDA_CR_V",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HONDA_CR_Z",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_FIT_JAZZ",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_FREED",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HONDA_GRACE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_INSIGHT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_MOBILIO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_N_BOX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_N_ONE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_N_WGN",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_ODYSSEY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HONDA_PILOT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_SHUTTLE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_STEPWGN",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HONDA_STREAM",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HONDA_VEZEL_HR_V",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "HONDA_FIT_JAZZ",
+      "family": "GE / 2nd generation",
+      "model_codes": [
+        "GE6",
+        "GE7",
+        "GE8",
+        "GE9"
+      ],
+      "engine_options": [
+        {
+          "code": "L13A",
+          "displacement_cc": 1339,
+          "drive": "FF",
+          "model_codes": [
+            "GE6",
+            "GE7"
+          ]
+        },
+        {
+          "code": "L15A",
+          "displacement_cc": 1496,
+          "drive": "FF",
+          "model_codes": [
+            "GE8"
+          ]
+        },
+        {
+          "code": "L15A",
+          "displacement_cc": 1496,
+          "drive": "4WD",
+          "model_codes": [
+            "GE9"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT",
+        "5AT",
+        "5MT"
+      ],
+      "source_ids": [
+        "honda_fit_ge_2007_specs",
+        "honda_fit_archive"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2007 archive maps GE6/GE7 to L13A and GE8/GE9 to L15A, with FF/4WD and gearbox combinations varying by grade."
+    },
+    {
+      "model_id": "HONDA_FIT_JAZZ",
+      "family": "GE / 2nd generation 2010 facelift",
+      "model_codes": [
+        "GE6",
+        "GE7",
+        "GE8",
+        "GE9"
+      ],
+      "engine_options": [
+        {
+          "code": "L13A",
+          "displacement_cc": 1339
+        },
+        {
+          "code": "L15A",
+          "displacement_cc": 1496
+        },
+        {
+          "code": "LDA-MF6",
+          "displacement_cc": 1339,
+          "fuel": "hybrid_petrol"
+        }
+      ],
+      "source_ids": [
+        "honda_fit_2010_factbook"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_OPTIONS",
+      "notes": "2010 Honda factbook distinguishes L13A, L15A and hybrid LDA/IMA powertrain; exact chassis/grade pairing needs the full grade table."
+    },
+    {
+      "model_id": "HONDA_VEZEL_HR_V",
+      "family": "RU / 1st generation",
+      "model_codes": [
+        "RU1",
+        "RU2",
+        "RU3",
+        "RU4"
+      ],
+      "engine_options": [
+        {
+          "code": "L15B",
+          "displacement_cc": 1496,
+          "fuel": "petrol",
+          "drive": "FF",
+          "model_codes": [
+            "RU1"
+          ]
+        },
+        {
+          "code": "L15B",
+          "displacement_cc": 1496,
+          "fuel": "petrol",
+          "drive": "4WD",
+          "model_codes": [
+            "RU2"
+          ]
+        },
+        {
+          "code": "LEB-H1",
+          "displacement_cc": 1496,
+          "fuel": "hybrid_petrol",
+          "drive": "FF",
+          "transmission": "7DCT",
+          "model_codes": [
+            "RU3"
+          ]
+        },
+        {
+          "code": "LEB-H1",
+          "displacement_cc": 1496,
+          "fuel": "hybrid_petrol",
+          "drive": "4WD",
+          "transmission": "7DCT",
+          "model_codes": [
+            "RU4"
+          ]
+        }
+      ],
+      "source_ids": [
+        "honda_vezel_2016_environment",
+        "honda_vezel_2018_specs",
+        "honda_vezel_rescue_guide"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "RU1/RU2 are petrol L15B; RU3/RU4 are hybrid LEB-H1. Honda identifies RU3 as FF and RU4 as 4WD. Do not merge petrol CVT with hybrid 7DCT variants."
+    },
+    {
+      "model_id": "HONDA_CR_V",
+      "family": "2009 model year / 3rd generation",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "K24A",
+          "displacement_cc": 2354,
+          "fuel": "petrol",
+          "drive": "2WD FF or 4WD"
+        }
+      ],
+      "source_ids": [
+        "honda_crv_2009_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Honda's 2009 official specification PDF documents K24A 2,354 cc and both 2WD FF and 4WD grades; exact chassis code is not supplied in the source excerpt and is intentionally omitted."
+    },
+    {
+      "model_id": "HONDA_STEPWGN",
+      "family": "model chronology",
+      "model_codes": [],
+      "production_periods": [
+        "1996-05 onward; generation/grade-specific"
+      ],
+      "source_ids": [
+        "honda_stepwgn_archive"
+      ],
+      "status": "IDENTITY_ONLY",
+      "notes": "Honda official archive confirms model production chronology only; engine/chassis/drive combinations remain open."
+    },
+    {
+      "model_id": "HONDA_ACCORD",
+      "family": "CU2 / 8th generation Japan",
+      "model_codes": [
+        "CU2"
+      ],
+      "engine_options": [
+        {
+          "code": "K24A",
+          "displacement_cc": 2354,
+          "drive": "FF",
+          "model_codes": [
+            "CU2"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "5AT"
+      ],
+      "source_ids": [
+        "honda_accord_cu2_2008_factbook"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2008.12 Accord/Accord Tourer factbook identifies CU2, K24A 2,354 cc, FF and 5-speed automatic. This is the Japan 2.4L grade; other markets and earlier/later generations are not inferred."
+    },
+    {
+      "model_id": "HONDA_ODYSSEY",
+      "family": "RB3/RB4 / 4th generation Japan",
+      "model_codes": [
+        "RB3",
+        "RB4"
+      ],
+      "engine_options": [
+        {
+          "code": "K24A",
+          "displacement_cc": 2354,
+          "drive": "FF",
+          "model_codes": [
+            "RB3"
+          ]
+        },
+        {
+          "code": "K24A",
+          "displacement_cc": 2354,
+          "drive": "4WD",
+          "model_codes": [
+            "RB4"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT",
+        "5AT"
+      ],
+      "source_ids": [
+        "honda_odyssey_rb3_rb4_2008_factbook"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2008.10 Odyssey factbook identifies RB3/RB4 with K24A 2,354 cc; RB3 is FF and RB4 is 4WD, with grade-dependent CVT/5AT combinations."
+    },
+    {
+      "model_id": "HONDA_ODYSSEY",
+      "family": "RC1/RC2/RC4 / 5th generation Japan",
+      "model_codes": [
+        "RC1",
+        "RC2",
+        "RC4"
+      ],
+      "engine_options": [
+        {
+          "code": "K24W",
+          "displacement_cc": 2356,
+          "drive": "FF",
+          "model_codes": [
+            "RC1"
+          ]
+        },
+        {
+          "code": "K24W",
+          "displacement_cc": 2356,
+          "drive": "4WD",
+          "model_codes": [
+            "RC2"
+          ]
+        },
+        {
+          "code": "LFA-H4",
+          "displacement_cc": 1993,
+          "fuel": "hybrid petrol",
+          "drive": "FF",
+          "model_codes": [
+            "RC4"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT",
+        "electric continuously variable transmission (hybrid)"
+      ],
+      "source_ids": [
+        "honda_odyssey_rc1_rc2_rc4_2013_2020_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2013/2020 environment sheets distinguish RC1/RC2 K24W 2,356 cc petrol (FF/4WD) from RC4 LFA-H4 1,993 cc hybrid (FF). Hybrid transmission architecture is not treated as a conventional engine gearbox."
+    },
+    {
+      "model_id": "HONDA_FREED",
+      "family": "GB3/GB4/GP3 / 1st generation Japan",
+      "model_codes": [
+        "GB3",
+        "GB4",
+        "GP3"
+      ],
+      "engine_options": [
+        {
+          "code": "L15A",
+          "displacement_cc": 1496,
+          "drive": "FF",
+          "model_codes": [
+            "GB3"
+          ]
+        },
+        {
+          "code": "L15A",
+          "displacement_cc": 1496,
+          "drive": "4WD",
+          "model_codes": [
+            "GB4"
+          ]
+        },
+        {
+          "code": "LEA-MF6",
+          "displacement_cc": 1496,
+          "fuel": "hybrid petrol",
+          "drive": "FF",
+          "model_codes": [
+            "GP3"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT",
+        "5AT"
+      ],
+      "source_ids": [
+        "honda_freed_gb3_gb4_gp3_2008_2016_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Honda's official 2008/2016 Freed factbooks map GB3 to L15A 1,496 cc FF/CVT, GB4 to L15A 1,496 cc 4WD/5AT and GP3 to LEA-MF6 hybrid FF/CVT. These are Japan market configurations."
+    },
+    {
+      "profile_key": "HONDA_CIVIC_FC1_FK7_JP_2017_001",
+      "canonical_model_id": "HONDA_CIVIC",
+      "family": "10th generation Civic Sedan FC1 / Hatchback FK7",
+      "market_scope": "Japan-market 2017 launch Sedan and Hatchback; Type R and other destination variants excluded",
+      "production_period": "from 2017-09-29; later model-year updates not included",
+      "model_codes": [
+        "FC1",
+        "FK7"
+      ],
+      "engine_options": [
+        {
+          "code": "L15B",
+          "displacement_cc": 1496,
+          "fuel": "petrol_turbo",
+          "model_codes": [
+            "FC1"
+          ],
+          "body": "Sedan",
+          "transmission": "CVT",
+          "drivetrain": "FF"
+        },
+        {
+          "code": "L15C",
+          "displacement_cc": 1496,
+          "fuel": "petrol_turbo",
+          "model_codes": [
+            "FK7"
+          ],
+          "body": "Hatchback",
+          "transmission_options": [
+            "6-speed manual",
+            "CVT"
+          ],
+          "drivetrain": "FF"
+        }
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_2017_JAPAN_LAUNCH",
+      "source_ids": [
+        "honda_civic_2017_japan_specs",
+        "honda_civic_2017_japan_launch"
+      ],
+      "notes": "Honda's 2017 Japan specification table distinguishes FC1 Sedan with L15B 1,496 cc and CVT from FK7 Hatchback with L15C 1,496 cc and 6MT or CVT; both are FF. The 2017 Japan launch date was 2017-09-29. This profile excludes FK8 Type R and non-Japan destination/engine variants."
+    }
+  ],
+  "source_register": {
+    "honda_fit_ge_2007_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/fit/200710/21.html",
+      "locator": "Fit GE6/GE7 L13A 1,339 cc; GE8/GE9 L15A 1,496 cc; FF/4WD and CVT/5AT/5MT grade combinations"
+    },
+    "honda_fit_archive": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/auto-archive/fit/",
+      "locator": "Official Fit generation/production chronology"
+    },
+    "honda_fit_2010_factbook": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/fit/201010/FIT.pdf#page=15",
+      "locator": "L13A, L15A and LDA hybrid engine families; 1,339 and 1,496 cc"
+    },
+    "honda_vezel_2016_environment": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/auto-archive/vezel/2016/webcatalog/performance/ecology/pdf/vezel_environment_list.pdf#page=1",
+      "locator": "RU3/RU4 LEB-H1 1.496L hybrid; RU1/RU2 L15B 1.496L petrol; FF/4WD and 7DCT/CVT"
+    },
+    "honda_vezel_2018_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/auto-archive/vezel/2018/common/pdf/vezel_spec_list.pdf#page=1",
+      "locator": "2018 Vezel engine/grade/drive specifications for RU1/RU2/RU3/RU4"
+    },
+    "honda_vezel_rescue_guide": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/rescue-auto/vezel/vezel201607.pdf#page=4",
+      "locator": "Honda identifies RU3 as 2WD and RU4 as 4WD hybrid frame-code prefix"
+    },
+    "honda_crv_2009_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/auto-archive/cr-v/2009/grade-data/spec.pdf#page=1",
+      "locator": "2009 CR-V K24A 2,354 cc; 2WD FF and 4WD grade tables"
+    },
+    "honda_stepwgn_archive": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/auto-archive/stepwgn/",
+      "locator": "Official Step WGN production chronology from 1996 to 2025"
+    },
+    "honda_accord_cu2_2008_factbook": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/ACCORD/200812/17.html",
+      "locator": "2008.12 Accord CU2, K24A 2,354 cc, FF, 5-speed automatic."
+    },
+    "honda_odyssey_rb3_rb4_2008_factbook": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/ODYSSEY/200810/19.html",
+      "locator": "2008.10 Odyssey RB3/RB4; K24A 2,354 cc; FF/4WD; CVT and 5AT grade combinations."
+    },
+    "honda_odyssey_rc1_rc2_rc4_2013_2020_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/auto-archive/odyssey/2020/common/pdf/odyssey_environment_list.pdf#page=1",
+      "locator": "RC1 K24W 2,356 cc FF; RC2 K24W 2,356 cc 4WD; RC4 LFA-H4 1,993 cc hybrid FF."
+    },
+    "honda_freed_gb3_gb4_gp3_2008_2016_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/FREED/200805/18.html",
+      "locator": "2008.05 Freed GB3/GB4, L15A 1,496 cc, FF/4WD, CVT/5AT; GP3 hybrid LEA-MF6 confirmed in Honda's 2016 archive."
+    },
+    "honda_civic_2017_japan_specs": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://www.honda.co.jp/factbook/auto/CIVIC/201707/20170727_civic-sedan_hatchback_p28.pdf#page=1",
+      "locator": "2017 Civic Japan specifications: FK7 Hatchback L15C 1,496 cc FF 6MT/CVT; FC1 Sedan L15B 1,496 cc FF CVT."
+    },
+    "honda_civic_2017_japan_launch": {
+      "publisher": "Honda Motor Co.",
+      "url": "https://global.honda/en/newsroom/news/2017/4170727eng-civic.html",
+      "locator": "27 July 2017 release; Japan sales of Sedan, Hatchback and Type R begin 29 September 2017."
+    }
+  },
+  "not_yet_researched": [
+    "HONDA_ACTY",
+    "HONDA_AIRWAVE",
+    "HONDA_CITY",
+    "HONDA_CR_Z",
+    "HONDA_FIT_SHUTTLE",
+    "HONDA_GRACE",
+    "HONDA_INSIGHT",
+    "HONDA_MOBILIO",
+    "HONDA_N_BOX",
+    "HONDA_N_ONE",
+    "HONDA_N_WGN",
+    "HONDA_PILOT",
+    "HONDA_SHUTTLE",
+    "HONDA_STREAM"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Honda evidence is currently limited to source-backed representative configurations for Fit, Vezel and CR-V, plus Step WGN identity chronology.",
+    "No engine, drive or transmission mapping is extrapolated from a model name alone.",
+    "For Vezel, RU1/RU2 petrol and RU3/RU4 hybrid must remain separate; for Fit, engine and drivetrain are grade-specific.",
+    "All records remain research-only pending destination-specific cross-check and independent review.",
+    "Four additional Honda evidence records added on 2026-12-11 across three canonical models: Accord CU2, Odyssey RB3/RB4 and RC1/RC2/RC4, and Freed GB3/GB4/GP3. These remain Japan-market representative configurations pending review."
+  ],
+  "next_manufacturer_sequence": [
+    "MAZDA",
+    "MITSUBISHI",
+    "SUZUKI",
+    "ISUZU",
+    "DAIHATSU",
+    "HYUNDAI",
+    "KIA",
+    "ALL_REMAINING_MANUFACTURERS"
+  ]
+}

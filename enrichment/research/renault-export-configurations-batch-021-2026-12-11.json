@@ -1,0 +1,285 @@
+{
+  "batch_id": "RENAULT-EXPORT-CONFIGURATIONS-BATCH-021-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "RENAULT_ALASKAN",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "RENAULT_CAPTUR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_CLIO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "RENAULT_DUSTER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "RENAULT_FLUENCE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_KADJAR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_KANGOO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_KOLEOS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "RENAULT_KWID",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_LAGUNA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_LOGAN",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_MASTER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_MEGANE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "RENAULT_SANDERO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_SYMBOL",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "RENAULT_TRAFIC",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "RENAULT_ALASKAN",
+      "generation": "Alaskan / export pickup",
+      "market": "Europe/Latin America export",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "M9T",
+          "displacement_cc": 2298,
+          "fuel": "diesel",
+          "family": "2.3 dCi Twin Turbo"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "7AT"
+      ],
+      "source_ids": [
+        "renault_alaskan_technical_data"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Renault official technical sheet explicitly identifies M9T 2.3 dCi Twin Turbo, 2,298 cc, 160/190 hp, 6-speed manual and 7-speed automatic. Drive and market variants must be separately decoded."
+    },
+    {
+      "model_id": "RENAULT_KOLEOS",
+      "generation": "2nd generation / HZG",
+      "market": "European/Global export",
+      "model_codes": [
+        "HZG"
+      ],
+      "engine_options": [
+        {
+          "family": "Blue dCi 150",
+          "displacement_cc": 1749,
+          "fuel": "diesel",
+          "drive": "2WD FWD",
+          "transmission": "X-Tronic CVT"
+        },
+        {
+          "family": "Blue dCi 190",
+          "displacement_cc": 1995,
+          "fuel": "diesel",
+          "drive": "4WD All Mode 4x4-i",
+          "transmission": "X-Tronic CVT"
+        }
+      ],
+      "source_ids": [
+        "renault_koleos_technical_data"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Renault official technical data differentiates 1,749 cc 2WD and 1,995 cc 4WD diesel variants. Do not treat the commercial badge 2.0 dCi as the same displacement as the 1.75 dCi."
+    },
+    {
+      "model_id": "RENAULT_DUSTER",
+      "generation": "3rd generation / DR3 India",
+      "market": "India 2026",
+      "model_codes": [
+        "DR3"
+      ],
+      "engine_options": [
+        {
+          "family": "TCe 100",
+          "displacement_cc": 999,
+          "fuel": "petrol_turbo",
+          "cylinders": 3,
+          "drive": "2WD"
+        },
+        {
+          "family": "TCe 160",
+          "displacement_cc": 1333,
+          "fuel": "petrol_turbo",
+          "cylinders": 4,
+          "drive": "2WD"
+        },
+        {
+          "family": "E-Tech 160 strong hybrid",
+          "displacement_cc": 1789,
+          "fuel": "hybrid_petrol",
+          "drive": "2WD"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "6-speed DCT",
+        "8-speed DHT"
+      ],
+      "source_ids": [
+        "renault_duster_india_2026_powertrain",
+        "renault_duster_india_2026_specs"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Renault India official technical data confirms 999 cc TCe 100, 1,333 cc TCe 160 and 1,789 cc E-Tech 160 hybrid; all cited powertrains are 2WD. Do not apply this to earlier K9K diesel or 4WD Duster variants."
+    },
+    {
+      "model_id": "RENAULT_MEGANE",
+      "generation": "4th generation / 2019 Blue dCi",
+      "market": "France/Europe",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "family": "Blue dCi 150",
+          "displacement_cc": 1749,
+          "fuel": "diesel",
+          "transmission": "EDC automatic"
+        }
+      ],
+      "source_ids": [
+        "renault_megane_blue_dci_2019"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Renault official 2019 press release lists 1,749 cc Blue dCi 150 EDC on Megane Hatchback and Estate. Engine code and exact chassis suffix remain unassigned."
+    },
+    {
+      "model_id": "RENAULT_CLIO",
+      "generation": "Clio V / 2026 update",
+      "market": "Europe 2026",
+      "model_codes": [
+        "Clio 5"
+      ],
+      "engine_options": [
+        {
+          "code": "HR12",
+          "family": "TCe 115",
+          "displacement_cc": 1200,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "code": "HR12",
+          "family": "Eco-G 120",
+          "displacement_cc": 1200,
+          "fuel": "petrol_LPG_bifuel"
+        },
+        {
+          "family": "E-Tech 160 full hybrid",
+          "displacement_cc": null,
+          "fuel": "hybrid_petrol"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "EDC dual-clutch"
+      ],
+      "source_ids": [
+        "renault_clio_2026_ecog",
+        "renault_clio_2026_powertrain"
+      ],
+      "status": "DOCUMENTED_CURRENT_POWERTRAIN",
+      "notes": "Renault 2026 global media confirms 1.2L HR12-based Eco-G 120 bi-fuel and TCe 115; E-Tech 160 hybrid remains a separate powertrain. Do not conflate LPG with petrol-only."
+    }
+  ],
+  "source_register": {
+    "renault_alaskan_technical_data": {
+      "publisher": "Renault Global Media",
+      "url": "https://media.renault.com/wp-content/uploads/2022/06/f45caaa7f6791553612965ecf0f4332a.pdf#page=1",
+      "locator": "Alaskan M9T 2.3 dCi Twin Turbo 2,298 cc; 160/190 hp; 6MT/7AT"
+    },
+    "renault_koleos_technical_data": {
+      "publisher": "Renault Global Media",
+      "url": "https://media.renault.com/wp-content/uploads/2023/03/1327a29f4835dc09806999b6213edef9.pdf#page=9",
+      "locator": "Koleos Blue dCi 150 1,749 cc 2WD and Blue dCi 190 1,995 cc 4WD; X-Tronic"
+    },
+    "renault_duster_india_2026_powertrain": {
+      "publisher": "Renault India",
+      "url": "https://www.renault.co.in/cars/renault-duster/powertrains.html",
+      "locator": "Duster TCe 100 999 cc, TCe 160 1,333 cc, E-Tech 160 1,789 cc; 6MT/6DCT/8DHT"
+    },
+    "renault_duster_india_2026_specs": {
+      "publisher": "Renault India",
+      "url": "https://www.renault.co.in/cars/renault-duster/configurator.html",
+      "locator": "DR3 TCe100 999 cc, 3-cylinder, 6MT, 2WD representative configuration"
+    },
+    "renault_megane_blue_dci_2019": {
+      "publisher": "Renault Global Media",
+      "url": "https://www.media.renault.com/new-blue-dci-150-edc-engine-for-the-entire-megane-range-and-new-limited-limited-edition-for-megane-estate/?lang=fra",
+      "locator": "Megane Blue dCi 150 EDC 1,749 cc, 2019 French specification"
+    },
+    "renault_clio_2026_ecog": {
+      "publisher": "Renault Global Media",
+      "url": "https://media.renault.com/clio-expands-its-range-with-the-new-ecog-120-hp-edc-powertrain/?lang=eng",
+      "locator": "Clio Eco-G 120 LPG/ petrol bi-fuel 1.2L engine, 2026"
+    },
+    "renault_clio_2026_powertrain": {
+      "publisher": "Renault Global Media",
+      "url": "https://media.renault.com/a-new-generation-lpg-powertrain-delivering-greater-efficiency-for-clio-captur-and-symbioz/?lang=eng",
+      "locator": "Clio TCe115 1.2L HR12, Eco-G120 and E-Tech 160 hybrid powertrain distinctions"
+    }
+  },
+  "not_yet_researched": [
+    "RENAULT_CAPTUR",
+    "RENAULT_FLUENCE",
+    "RENAULT_KADJAR",
+    "RENAULT_KANGOO",
+    "RENAULT_KWID",
+    "RENAULT_LAGUNA",
+    "RENAULT_LOGAN",
+    "RENAULT_MASTER",
+    "RENAULT_SANDERO",
+    "RENAULT_SYMBOL",
+    "RENAULT_TRAFIC"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Renault Batch 021 includes five partially researched canonical model families; eleven remain queued.",
+    "Alaskan and Renault Duster are platform-shared with Nissan/Navara or Dacia/Renault families; shared platform does not imply identical parts fitment or engine configuration.",
+    "Koleos 1.749L and 1.995L Blue dCi variants are separate engine/displacement configurations with distinct drive types.",
+    "The 2026 India Duster configuration is distinct from earlier Duster K9K diesel and 4WD export generations.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

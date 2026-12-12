@@ -1,0 +1,276 @@
+{
+  "batch_id": "MAHINDRA-EXPORT-CONFIGURATIONS-BATCH-023-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "MAHINDRA_BOLERO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_BOLERO_PICKUP",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_GENIO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_JEETO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_KUV100",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_PIK_UP",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_QUANTO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_SCORPIO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_SCORPIO_N",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_THAR",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_XUV500",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_XUV700",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAHINDRA_XYLO",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "MAHINDRA_BOLERO",
+      "market": "India 2025",
+      "engine": {
+        "family": "mHawk75",
+        "displacement_cc": 1493,
+        "fuel": "diesel"
+      },
+      "transmission": "5MT",
+      "drive": "2WD",
+      "source_ids": [
+        "mahindra_bolero_2025_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Bolero brochure confirms 1,493 cc mHawk75 diesel; all cited trims share this engine. Do not merge Bolero Neo with standard Bolero."
+    },
+    {
+      "model_id": "MAHINDRA_SCORPIO",
+      "generation": "Scorpio Classic",
+      "market": "India 2025",
+      "engine": {
+        "family": "mHawk",
+        "displacement_cc": 2184,
+        "fuel": "diesel"
+      },
+      "transmission": "6MT",
+      "drive": "2WD",
+      "source_ids": [
+        "mahindra_scorpio_classic_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Scorpio Classic brochure confirms 2,184 cc mHawk diesel and 6-speed manual; 2WD. Older Scorpio generations used different 2.2/2.6/2.5 engines and must remain separate."
+    },
+    {
+      "model_id": "MAHINDRA_SCORPIO_N",
+      "market": "India 2026",
+      "engine_options": [
+        {
+          "family": "G20 mStallion TGDi",
+          "displacement_cc": 1997,
+          "fuel": "petrol"
+        },
+        {
+          "family": "D22 mHawk",
+          "displacement_cc": 2184,
+          "fuel": "diesel"
+        }
+      ],
+      "drive_options": [
+        "RWD",
+        "4WD (diesel grades only)"
+      ],
+      "transmissions": [
+        "6MT",
+        "6AT"
+      ],
+      "source_ids": [
+        "mahindra_scorpio_n_brochure",
+        "mahindra_scorpio_n_2025_update"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official brochure and press update confirm G20 2.0 petrol and D22 2.2 diesel; RWD and selectable 4WD are grade-specific, with 6MT/6AT. Do not assign 4WD to petrol variants."
+    },
+    {
+      "model_id": "MAHINDRA_THAR",
+      "market": "India 2026 Thar OG",
+      "engine_options": [
+        {
+          "family": "D117 CRDe",
+          "displacement_cc": 1497,
+          "fuel": "diesel",
+          "drive": "RWD"
+        },
+        {
+          "family": "mHawk Diesel Gen-II",
+          "displacement_cc": 2184,
+          "fuel": "diesel",
+          "drive_options": [
+            "RWD",
+            "part-time 4WD"
+          ]
+        },
+        {
+          "family": "mStallion TGDi",
+          "displacement_cc": 1997,
+          "fuel": "petrol",
+          "drive_options": [
+            "RWD",
+            "part-time 4WD"
+          ]
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "6AT"
+      ],
+      "source_ids": [
+        "mahindra_thar_og_specs",
+        "mahindra_thar_2026_manual"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Mahindra official spec page and owner manual distinguish D117 1.5L diesel, mHawk 2.2L diesel and mStallion 2.0L petrol; 6MT/6AT and RWD/4WD are variant-specific."
+    },
+    {
+      "model_id": "MAHINDRA_XUV500",
+      "market": "India 2015–2021 representative",
+      "engine": {
+        "family": "mHawk",
+        "displacement_cc": 2179,
+        "fuel": "diesel"
+      },
+      "transmissions": [
+        "6MT",
+        "6AT"
+      ],
+      "source_ids": [
+        "mahindra_xuv500_owner_manual"
+      ],
+      "status": "DOCUMENTED_ENGINE_AND_TRANSMISSION",
+      "notes": "Official XUV500 owner manual confirms 2,179 cc mHawk diesel and 6-speed manual/automatic transmissions. Drivetrain and production year/grade remain separate and are not inferred from this manual extract."
+    },
+    {
+      "model_id": "MAHINDRA_XUV700",
+      "market": "India 2024",
+      "engine_options": [
+        {
+          "family": "mStallion TGDi",
+          "displacement_cc": 1997,
+          "fuel": "petrol"
+        },
+        {
+          "family": "mHawk CRDe",
+          "displacement_cc": 2198,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "6AT"
+      ],
+      "drive_options": [
+        "FWD",
+        "AWD on specified diesel variants"
+      ],
+      "source_ids": [
+        "mahindra_xuv700_brochure_2024"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official brochure confirms 2.0L petrol and 2.2L diesel with 6MT/6AT. AWD availability is limited to specified diesel variants; do not assign AWD to every XUV700."
+    }
+  ],
+  "source_register": {
+    "mahindra_bolero_2025_specs": {
+      "publisher": "Mahindra Auto",
+      "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw3264ff05/Bolero/3Oct_BoleroClassic_Brochure.pdf#page=11",
+      "locator": "Bolero mHawk75 1,493 cc diesel"
+    },
+    "mahindra_scorpio_classic_specs": {
+      "publisher": "Mahindra Auto",
+      "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dwecd6a256/SCRC/Scorpio-Classic-Vertical-Brochure.pdf#page=12",
+      "locator": "Scorpio Classic mHawk 2,184 cc, 6-speed manual; 2WD"
+    },
+    "mahindra_scorpio_n_brochure": {
+      "publisher": "Mahindra Auto",
+      "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw2026f092/brochures/SCN/SCN_brochure.pdf#page=24",
+      "locator": "Scorpio-N engines mHawk/mStallion, 6MT/6AT, RWD and diesel 4WD grade split"
+    },
+    "mahindra_scorpio_n_2025_update": {
+      "publisher": "Mahindra Auto",
+      "url": "https://auto.mahindra.com/press-release/mahindra-elevates-the-scorpio-n-experience.html",
+      "locator": "Scorpio-N G20 TGDi mStallion and D22 mHawk; RWD/4WD; 6-speed manual/automatic"
+    },
+    "mahindra_thar_og_specs": {
+      "publisher": "Mahindra Auto",
+      "url": "https://auto.mahindra.com/suv/thar/specs-and-features.html",
+      "locator": "Thar OG D117 1,497 cc, mHawk 2,184 cc, mStallion 1,997 cc; RWD/4WD; 6MT/6AT"
+    },
+    "mahindra_thar_2026_manual": {
+      "publisher": "Mahindra Auto",
+      "url": "https://mvault-cloudfront.mahindra.com/Owner%27s-Manual/THAR%20OG%20HTML_12OCT2026/default1.html",
+      "locator": "Thar 2.2L mHawk 2,184 cc, 1.5L 4D15 1,497 cc, 2.0L TGDi 1,997 cc; 6-speed transmissions"
+    },
+    "mahindra_xuv500_owner_manual": {
+      "publisher": "Mahindra Auto",
+      "url": "https://mvault-cloudfront.mahindra.com/2025/08/26/Owners-Manuals/XUV500_AT/owners-manual-xuv500-AT.html",
+      "locator": "XUV500 mHawk 2,179 cc, 6-speed automatic; manual version separately documents 6-speed synchromesh"
+    },
+    "mahindra_xuv700_brochure_2024": {
+      "publisher": "Mahindra Auto",
+      "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw92486f5b/X700/brochure/XUV700_BROCHURE_27_06_2024.pdf#page=12",
+      "locator": "XUV700 2.0L mStallion petrol, 2.2L mHawk diesel; 6MT/6AT"
+    }
+  },
+  "not_yet_researched": [
+    "MAHINDRA_BOLERO_PICKUP",
+    "MAHINDRA_GENIO",
+    "MAHINDRA_JEETO",
+    "MAHINDRA_KUV100",
+    "MAHINDRA_PIK_UP",
+    "MAHINDRA_QUANTO",
+    "MAHINDRA_XYLO"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Mahindra Batch 023 includes six partially researched canonical model families; seven remain queued.",
+    "Mahindra's commercial engine names mHawk, mStallion and D117 are family designations; preserve engine capacity, fuel and grade separately.",
+    "Scorpio Classic and Scorpio-N are separate generations and powertrain families.",
+    "Thar D117 1.5 diesel RWD is distinct from 2.2 mHawk and 2.0 mStallion 4WD-capable variants.",
+    "XUV500 and XUV700 engine capacities and drivetrains are not interchangeable.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

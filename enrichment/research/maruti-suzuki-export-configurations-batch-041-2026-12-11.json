@@ -1,0 +1,267 @@
+{
+  "batch_id": "MARUTI-SUZUKI-EXPORT-CONFIGURATIONS-BATCH-041-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_ALTO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_BALENO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_CIAZ",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_DZIRE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_ERTIGA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_GRAND_VITARA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_JIMNY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_SWIFT",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_VITARA_BREZZA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MARUTI_SUZUKI_WAGON_R",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "MARUTI_SUZUKI_ALTO",
+      "market": "India 2024",
+      "engine": {
+        "code": "K10C",
+        "displacement_cc": 998,
+        "fuel": "petrol_or_CNG"
+      },
+      "transmissions": [
+        "5MT",
+        "AGS"
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "maruti_alto_k10_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Maruti Suzuki official brochure confirms K10C 998 cc petrol/CNG and 5MT/AGS. CNG and petrol fuel systems are distinct vehicle configurations."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_BALENO",
+      "market": "India 2024",
+      "engine": {
+        "code": "K12N",
+        "displacement_cc": 1197,
+        "fuel": "petrol"
+      },
+      "transmissions": [
+        "5MT",
+        "AGS"
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "maruti_baleno_2024_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Maruti Suzuki official brochure confirms 1,197 cc K12N petrol, 5MT/AGS and FWD. Older Baleno generations and the Baleno RS 1.0 turbo remain separate."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_DZIRE",
+      "market": "India 2026",
+      "engine": {
+        "code": "Z12E",
+        "displacement_cc": 1197,
+        "fuel": "petrol_or_CNG"
+      },
+      "transmissions": [
+        "5MT",
+        "5AMT"
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "maruti_dzire_2026_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official 2026 Dzire brochure confirms Z12E 1,197 cc petrol/CNG and 5MT/5AMT. CNG variants are not assigned to the petrol-only engine record."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_ERTIGA",
+      "market": "India 2025",
+      "engine": {
+        "code": "K15C",
+        "displacement_cc": 1462,
+        "fuel": "petrol_or_CNG"
+      },
+      "transmissions": [
+        "5MT",
+        "6AT"
+      ],
+      "drive": "2WD FF",
+      "source_ids": [
+        "maruti_ertiga_2025_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official brochure confirms K15C 1,462 cc, petrol/CNG, 5MT/6AT and front-wheel drive. CNG grade is 5MT only in the cited table."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_JIMNY",
+      "market": "India 2023",
+      "engine": {
+        "code": "K15B",
+        "displacement_cc": 1462,
+        "fuel": "petrol"
+      },
+      "transmissions": [
+        "5MT",
+        "4AT"
+      ],
+      "drive": "ALLGRIP PRO 4WD",
+      "source_ids": [
+        "maruti_jimny_india_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official India brochure confirms K15B 1,462 cc, 5MT/4AT and ALLGRIP PRO 4WD. This is not the same as the 2WD Brezza drivetrain."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_SWIFT",
+      "market": "India 2024–2026",
+      "engine": {
+        "code": "Z12E",
+        "displacement_cc": 1197,
+        "fuel": "petrol_or_CNG"
+      },
+      "transmissions": [
+        "5MT",
+        "5AMT"
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "maruti_swift_2025_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Swift product data confirms Z12E 1,197 cc and 5MT; the CNG variant uses a separate fuel calibration. Transmission options are grade-specific."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_VITARA_BREZZA",
+      "market": "India 2022",
+      "engine": {
+        "code": "K15C",
+        "displacement_cc": 1462,
+        "fuel": "petrol"
+      },
+      "transmissions": [
+        "5MT",
+        "6AT"
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "maruti_brezza_2022_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Brezza brochure confirms K15C 1,462 cc, 5MT/6AT and FWD. Older Vitara Brezza diesel 1.3 DDiS is a separate generation/engine family."
+    },
+    {
+      "model_id": "MARUTI_SUZUKI_WAGON_R",
+      "market": "India 2024",
+      "engine_options": [
+        {
+          "code": "K10C",
+          "displacement_cc": 998,
+          "fuel": "petrol_or_CNG"
+        },
+        {
+          "code": "K12N",
+          "displacement_cc": 1197,
+          "fuel": "petrol"
+        }
+      ],
+      "transmissions": [
+        "5MT",
+        "AGS"
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "maruti_wagonr_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Wagon R brochure confirms K10C 998 cc and K12N 1,197 cc, with 5MT/AGS by grade; CNG is available on 1.0L only in the cited range."
+    }
+  ],
+  "source_register": {
+    "maruti_alto_k10_brochure": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/documents/Arena-Alto-K10-Brochure.pdf#page=5",
+      "locator": "Alto K10 K10C 998 cc petrol/CNG; 5MT/AGS"
+    },
+    "maruti_baleno_2024_brochure": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/baleno/documents/Baleno-Brochure.pdf#page=6",
+      "locator": "Baleno K12N 1,197 cc petrol; 5MT/AGS"
+    },
+    "maruti_dzire_2026_brochure": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+      "locator": "Dzire Z12E 1,197 cc petrol/CNG; 5MT/5AMT"
+    },
+    "maruti_ertiga_2025_brochure": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/ertiga/document/Ertiga_6AB_Brochure.pdf#page=7",
+      "locator": "Ertiga K15C 1,462 cc petrol/CNG; 5MT/6AT; 2WD FF"
+    },
+    "maruti_jimny_india_brochure": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/jimny/documents/Jimny-Brochure.pdf#page=8",
+      "locator": "Jimny K15B 1,462 cc; 5MT/4AT; ALLGRIP PRO 4WD"
+    },
+    "maruti_swift_2025_brochure": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/documents/Swift_Brochure.pdf#page=6",
+      "locator": "Swift Z12E 1,197 cc; petrol/CNG; 5MT/5AMT"
+    },
+    "maruti_brezza_2022_brochure": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/documents/Brezza-Brochure.pdf#page=7",
+      "locator": "Vitara Brezza K15C 1,462 cc; 5MT/6AT; FWD"
+    },
+    "maruti_wagonr_brochure": {
+      "publisher": "Maruti Suzuki India",
+      "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/documents/WagonR-Brochure.pdf#page=5",
+      "locator": "Wagon R K10C 998 cc and K12N 1,197 cc; 5MT/AGS; CNG 1.0L only"
+    }
+  },
+  "not_yet_researched": [
+    "MARUTI_SUZUKI_CIAZ",
+    "MARUTI_SUZUKI_GRAND_VITARA"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Maruti Suzuki Batch 041 contains eight partially researched canonical models; Ciaz and Grand Vitara remain queued.",
+    "MARUTI_SUZUKI and SUZUKI remain separate canonical manufacturer namespaces; no model alias or duplicate is assumed.",
+    "K-series and Z-series engine codes are retained exactly as the official brochures state; output and transmission vary by model year/grade.",
+    "Factory CNG, mild-hybrid, and petrol-only versions are separate fuel/system configurations.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

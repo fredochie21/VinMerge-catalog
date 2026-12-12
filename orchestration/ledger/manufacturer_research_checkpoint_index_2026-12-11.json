@@ -1,0 +1,1005 @@
+{
+  "schema_version": "1.0",
+  "checkpoint_id": "VINMERGE-MANUFACTURER-RESEARCH-INDEX-2026-12-11",
+  "generated_at": "2026-12-12",
+  "branch": "research/audit-continuation-2026-12-11",
+  "source": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "gap_ledger_branch": "main",
+    "gap_ledger_path": "orchestration/ledger/gap_ledger.json",
+    "gap_ledger_commit": "978db851999e289414340107c7391fdaff506925"
+  },
+  "totals": {
+    "canonical_models": 825,
+    "manufacturers_in_gap_ledger": 85,
+    "manufacturer_batches": 51,
+    "manufacturers_with_partial_evidence": 51,
+    "manufacturers_remaining": 34,
+    "canonical_models_in_batches": 622,
+    "canonical_models_with_profiles": 294,
+    "profile_records": 357,
+    "canonical_models_in_batches_not_yet_profiled": 328,
+    "canonical_models_not_in_any_batch": 203,
+    "reserved_by_existing_agent_task": 20,
+    "remaining_models_not_reserved": 183
+  },
+  "existing_agent_reservations": [
+    {
+      "task_id": "task-gemini-20261210T063739Z-ffe45f",
+      "agent_id": "gemini",
+      "status": "queued",
+      "model_count": 20,
+      "model_ids": [
+        "ALFA_ROMEO_147",
+        "ALFA_ROMEO_156",
+        "ALFA_ROMEO_159",
+        "ALFA_ROMEO_166",
+        "ALFA_ROMEO_4C",
+        "ALFA_ROMEO_GIULIA",
+        "ALFA_ROMEO_GIULIETTA",
+        "ALFA_ROMEO_MITO",
+        "ALFA_ROMEO_STELVIO",
+        "ALFA_ROMEO_TONALE",
+        "ASHOK_LEYLAND_BOSS",
+        "ASHOK_LEYLAND_CAPTAIN",
+        "ASHOK_LEYLAND_DOST",
+        "ASHOK_LEYLAND_ECOMET",
+        "ASHOK_LEYLAND_LYNX",
+        "ASHOK_LEYLAND_MITR",
+        "ASHOK_LEYLAND_OYSTER",
+        "ASHOK_LEYLAND_PARTNER",
+        "ASHOK_LEYLAND_VIKING",
+        "AUDI_A1"
+      ],
+      "scope_note": "Do not reassign while queued/claimed/in progress. No completion evidence was found in the current task record."
+    }
+  ],
+  "batches": [
+    {
+      "make": "TOYOTA",
+      "canonical_models_in_batch": 38,
+      "profile_records": 77,
+      "canonical_models_with_profiles": 26,
+      "canonical_models_not_yet_profiled": 12,
+      "path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "2026-12-12: Four previously unprofiled Toyota canonical models moved to profile coverage: Hilux Surf GRN215W / 1GR-FE; Auris E180 with ZRE186H / 2ZR-FAE, ZWE186H / 2ZR-FXE and NRE185H / 8NR-FTS; Belta XP90 with KSP92 / 1KR-FE, SCP92 / 2SZ-FE and NCP96 / 2NZ-FE; and Passo M700A/M710A. Sienta already had an NCP80 profile; three XP170 powertrain variants were added as supplemental enrichment, not counted as a new canonical model completed. 14 of 38 Toyota models remain unprofiled. Camry enriched with four market/generation-specific profiles; independent review pending. Fortuner enriched with 10 engine/drivetrain/transmission configuration-family profiles preserving 46 exact model-code variants across 1GD-FTV, 2GD-FTV and 2TR-FE. 1GD maintenance remains GUN156/Australia scoped; four Toyota EPC part numbers and one rights-reviewed photograph remain review-only. 1GD displacement conflict (2,754/2,755/2,765 cc) preserved; no fitment or production promotion. Rush enriched with 3 Japan-market J200E/J210E configuration profiles: FR/4AT, full-time 4WD/4AT and full-time 4WD/5MT. Toyota owner-manual oil, ATF, gear oil, differential, coolant, brake-fluid, tyre and wheel specifications recorded; exact gearbox unit codes, maintenance intervals and battery group/CCA remain open. DENSO Toyota OE spark plug 90048-51188-000 and two Commons photo rights reviewed. J200 identifier collision with Land Cruiser resolved as a non-unique substring; no fitment approval. C-HR AX10 enriched 2026-12-12 with 8 regional engine/transmission profiles, 53 exact full model-type codes across 13 variant groups, 18 maintenance specifications, 8 OE part references, 2 reviewed supplier fitment candidates and one CC BY-SA 4.0 rights-reviewed first-generation photograph. One descriptive transmission exception is source-mapped to EC6A/EC69/K114/K313/K313F/P610/P711; no fitment or production promotion. Prius XW30/XW50/XW60 enriched 2026-12-12 with 9 source-backed generation/market profiles, 8 exact full model-type codes, P410/P610/PA10/PB10/Q810/PB12 transmission mapping, 20 OEM maintenance specifications, 12 OE part references, 2 JDM supplier candidates, 2 JDM maintenance claims and a CC0 XW60 Z 2WD photograph. Two 2-character WMI prefixes classified as incomplete under 49 CFR 565.15(a), not assigned a complete WMI.",
+      "last_updated": "2026-12-12"
+    },
+    {
+      "make": "NISSAN",
+      "canonical_models_in_batch": 29,
+      "profile_records": 21,
+      "canonical_models_with_profiles": 16,
+      "canonical_models_not_yet_profiled": 13,
+      "path": "enrichment/research/nissan-export-configurations-batch-004-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "One additional India-market Magnite profile added 2026-12-11; 13 of 29 canonical Nissan models remain unprofiled. Evidence pending review; not production eligible."
+    },
+    {
+      "make": "SUBARU",
+      "canonical_models_in_batch": 13,
+      "profile_records": 13,
+      "canonical_models_with_profiles": 13,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/subaru-export-configurations-batch-005-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "Sambar S500J/S510J Japan truck profile added 2026-12-11; no unprofiled canonical Subaru models remain. Legacy Subaru-built and Sambar Van variants remain outside this profile and pending review."
+    },
+    {
+      "make": "HONDA",
+      "canonical_models_in_batch": 22,
+      "profile_records": 10,
+      "canonical_models_with_profiles": 8,
+      "canonical_models_not_yet_profiled": 14,
+      "path": "enrichment/research/honda-export-configurations-batch-006-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "2017 Japan Civic FC1/FK7 Sedan and Hatchback profile added 2026-12-11; 14 of 22 canonical Honda models remain unprofiled. Evidence pending review; not production eligible."
+    },
+    {
+      "make": "MAZDA",
+      "canonical_models_in_batch": 17,
+      "profile_records": 11,
+      "canonical_models_with_profiles": 11,
+      "canonical_models_not_yet_profiled": 6,
+      "path": "enrichment/research/mazda-export-configurations-batch-007-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "Four additional Japan-market profiles added during this continuation for CX-30, Carol, CX-8 and Biante. Mazda now has 11 profiled of 17 canonical batch models; six remain queued. Evidence pending review, not production eligible."
+    },
+    {
+      "make": "MITSUBISHI",
+      "canonical_models_in_batch": 15,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 11,
+      "path": "enrichment/research/mitsubishi-export-configurations-batch-008-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "Eclipse Cross 4B40 1.5T export-market profile added 2026-12-11; 11 of 23 canonical Mitsubishi models remain unprofiled. Evidence pending review; not production eligible."
+    },
+    {
+      "make": "SUZUKI",
+      "canonical_models_in_batch": 26,
+      "profile_records": 7,
+      "canonical_models_with_profiles": 7,
+      "canonical_models_not_yet_profiled": 19,
+      "path": "enrichment/research/suzuki-export-configurations-batch-009-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "Compact Jimny/Jimny Sierra K15B export-family profile added 2026-12-11; 19 of 30 canonical Suzuki models remain unprofiled. Evidence pending review; not production eligible."
+    },
+    {
+      "make": "ISUZU",
+      "canonical_models_in_batch": 22,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 17,
+      "path": "enrichment/research/isuzu-export-configurations-batch-010-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "One additional scoped configuration profile added 2026-12-11; evidence pending review and not production eligible."
+    },
+    {
+      "make": "DAIHATSU",
+      "canonical_models_in_batch": 13,
+      "profile_records": 7,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/daihatsu-export-configurations-batch-011-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "One additional scoped configuration profile added 2026-12-11; evidence pending review and not production eligible."
+    },
+    {
+      "make": "HYUNDAI",
+      "canonical_models_in_batch": 20,
+      "profile_records": 7,
+      "canonical_models_with_profiles": 7,
+      "canonical_models_not_yet_profiled": 13,
+      "path": "enrichment/research/hyundai-export-configurations-batch-012-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "One additional scoped configuration profile added 2026-12-11; evidence pending review and not production eligible."
+    },
+    {
+      "make": "KIA",
+      "canonical_models_in_batch": 15,
+      "profile_records": 9,
+      "canonical_models_with_profiles": 8,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/kia-export-configurations-batch-013-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "One additional scoped configuration profile added 2026-12-11; evidence pending review and not production eligible."
+    },
+    {
+      "make": "LEXUS",
+      "canonical_models_in_batch": 13,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 8,
+      "path": "enrichment/research/lexus-export-configurations-batch-014-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "BMW",
+      "canonical_models_in_batch": 20,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 17,
+      "path": "enrichment/research/bmw-export-configurations-batch-015-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MERCEDES_BENZ",
+      "canonical_models_in_batch": 19,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 13,
+      "path": "enrichment/research/mercedes-benz-export-configurations-batch-016-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "canonical_models_in_batch": 15,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 11,
+      "path": "enrichment/research/volkswagen-export-configurations-batch-017-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "FORD",
+      "canonical_models_in_batch": 17,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 13,
+      "path": "enrichment/research/ford-export-configurations-batch-018-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "LAND_ROVER",
+      "canonical_models_in_batch": 8,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/land-rover-export-configurations-batch-019-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "PEUGEOT",
+      "canonical_models_in_batch": 20,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 15,
+      "path": "enrichment/research/peugeot-export-configurations-batch-020-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "RENAULT",
+      "canonical_models_in_batch": 16,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 11,
+      "path": "enrichment/research/renault-export-configurations-batch-021-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "TATA",
+      "canonical_models_in_batch": 19,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 14,
+      "path": "enrichment/research/tata-export-configurations-batch-022-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MAHINDRA",
+      "canonical_models_in_batch": 13,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/mahindra-export-configurations-batch-023-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "VOLVO_CARS",
+      "canonical_models_in_batch": 12,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 8,
+      "path": "enrichment/research/volvo-cars-export-configurations-batch-024-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CHEVROLET",
+      "canonical_models_in_batch": 11,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 8,
+      "path": "enrichment/research/chevrolet-export-configurations-batch-025-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "FIAT",
+      "canonical_models_in_batch": 14,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 10,
+      "path": "enrichment/research/fiat-export-configurations-batch-026-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "HINO",
+      "canonical_models_in_batch": 7,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 4,
+      "path": "enrichment/research/hino-export-configurations-batch-027-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MITSUBISHI_FUSO",
+      "canonical_models_in_batch": 4,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/mitsubishi-fuso-export-configurations-batch-028-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "UD_TRUCKS",
+      "canonical_models_in_batch": 5,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 1,
+      "path": "enrichment/research/ud-trucks-export-configurations-batch-029-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MG",
+      "canonical_models_in_batch": 12,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/mg-export-configurations-batch-030-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "BYD",
+      "canonical_models_in_batch": 8,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/byd-export-configurations-batch-031-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CHERY",
+      "canonical_models_in_batch": 10,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/chery-export-configurations-batch-032-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "GEELY",
+      "canonical_models_in_batch": 9,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/geely-export-configurations-batch-033-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "GWM",
+      "canonical_models_in_batch": 5,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 2,
+      "path": "enrichment/research/gwm-export-configurations-batch-035-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "HAVAL",
+      "canonical_models_in_batch": 5,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/haval-export-configurations-batch-036-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "JAC",
+      "canonical_models_in_batch": 5,
+      "profile_records": 3,
+      "canonical_models_with_profiles": 3,
+      "canonical_models_not_yet_profiled": 2,
+      "path": "enrichment/research/jac-export-configurations-batch-034-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CHANGAN",
+      "canonical_models_in_batch": 8,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 4,
+      "path": "enrichment/research/changan-export-configurations-batch-037-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "JAGUAR",
+      "canonical_models_in_batch": 8,
+      "profile_records": 6,
+      "canonical_models_with_profiles": 6,
+      "canonical_models_not_yet_profiled": 2,
+      "path": "enrichment/research/jaguar-export-configurations-batch-038-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CITROEN",
+      "canonical_models_in_batch": 10,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 6,
+      "path": "enrichment/research/citroen-export-configurations-batch-039-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "OPEL",
+      "canonical_models_in_batch": 11,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 7,
+      "path": "enrichment/research/opel-export-configurations-batch-040-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MARUTI_SUZUKI",
+      "canonical_models_in_batch": 10,
+      "profile_records": 8,
+      "canonical_models_with_profiles": 8,
+      "canonical_models_not_yet_profiled": 2,
+      "path": "enrichment/research/maruti-suzuki-export-configurations-batch-041-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "SSANGYONG",
+      "canonical_models_in_batch": 8,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/ssangyong-export-configurations-batch-042-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MINI",
+      "canonical_models_in_batch": 7,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 3,
+      "path": "enrichment/research/mini-export-configurations-batch-043-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "INFINITI",
+      "canonical_models_in_batch": 11,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 6,
+      "path": "enrichment/research/infiniti-export-configurations-batch-044-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "CADILLAC",
+      "canonical_models_in_batch": 10,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 5,
+      "path": "enrichment/research/cadillac-export-configurations-batch-045-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "PORSCHE",
+      "canonical_models_in_batch": 7,
+      "profile_records": 7,
+      "canonical_models_with_profiles": 7,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/porsche-export-configurations-batch-046-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "JEEP",
+      "canonical_models_in_batch": 7,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 2,
+      "path": "enrichment/research/jeep-export-configurations-batch-047-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "TESLA",
+      "canonical_models_in_batch": 4,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/tesla-export-configurations-batch-048-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "SCANIA",
+      "canonical_models_in_batch": 5,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 1,
+      "path": "enrichment/research/scania-export-configurations-batch-049-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "Four canonical Scania series profiles retained (G/P/R/S). Noncanonical XT evidence preserved separately as unassigned observation; canonical K Series is queued for research."
+    },
+    {
+      "make": "VOLVO_TRUCKS",
+      "canonical_models_in_batch": 5,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/volvo-trucks-export-configurations-batch-050-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "MAN",
+      "canonical_models_in_batch": 5,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 1,
+      "path": "enrichment/research/man-export-configurations-batch-051-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "DAF",
+      "canonical_models_in_batch": 4,
+      "profile_records": 4,
+      "canonical_models_with_profiles": 4,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/daf-export-configurations-batch-052-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW"
+    },
+    {
+      "make": "IVECO",
+      "canonical_models_in_batch": 5,
+      "profile_records": 5,
+      "canonical_models_with_profiles": 5,
+      "canonical_models_not_yet_profiled": 0,
+      "path": "enrichment/research/iveco-export-configurations-batch-053-2026-12-11.json",
+      "status": "PARTIAL_EVIDENCE_PENDING_REVIEW",
+      "validation_note": "Previously unindexed IVECO batch 053 reconciled after the repository-wide Python validator discovered it. Five canonical Iveco models and five profile records are covered; evidence remains review-only and not production eligible."
+    }
+  ],
+  "remaining_manufacturers": [
+    {
+      "make": "ALFA_ROMEO",
+      "model_count": 10,
+      "canonical_model_ids": [
+        "ALFA_ROMEO_147",
+        "ALFA_ROMEO_156",
+        "ALFA_ROMEO_159",
+        "ALFA_ROMEO_166",
+        "ALFA_ROMEO_4C",
+        "ALFA_ROMEO_GIULIA",
+        "ALFA_ROMEO_GIULIETTA",
+        "ALFA_ROMEO_MITO",
+        "ALFA_ROMEO_STELVIO",
+        "ALFA_ROMEO_TONALE"
+      ]
+    },
+    {
+      "make": "ASHOK_LEYLAND",
+      "model_count": 9,
+      "canonical_model_ids": [
+        "ASHOK_LEYLAND_BOSS",
+        "ASHOK_LEYLAND_CAPTAIN",
+        "ASHOK_LEYLAND_DOST",
+        "ASHOK_LEYLAND_ECOMET",
+        "ASHOK_LEYLAND_LYNX",
+        "ASHOK_LEYLAND_MITR",
+        "ASHOK_LEYLAND_OYSTER",
+        "ASHOK_LEYLAND_PARTNER",
+        "ASHOK_LEYLAND_VIKING"
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model_count": 14,
+      "canonical_model_ids": [
+        "AUDI_A1",
+        "AUDI_A3",
+        "AUDI_A4",
+        "AUDI_A5",
+        "AUDI_A6",
+        "AUDI_A7",
+        "AUDI_A8",
+        "AUDI_Q2",
+        "AUDI_Q3",
+        "AUDI_Q5",
+        "AUDI_Q7",
+        "AUDI_Q8",
+        "AUDI_R8",
+        "AUDI_TT"
+      ]
+    },
+    {
+      "make": "BAIC",
+      "model_count": 8,
+      "canonical_model_ids": [
+        "BAIC_BJ40",
+        "BAIC_BJ60",
+        "BAIC_BJ80",
+        "BAIC_D20",
+        "BAIC_X25",
+        "BAIC_X35",
+        "BAIC_X55",
+        "BAIC_X7"
+      ]
+    },
+    {
+      "make": "CHRYSLER",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "CHRYSLER_300",
+        "CHRYSLER_GRAND_VOYAGER",
+        "CHRYSLER_PACIFICA",
+        "CHRYSLER_PT_CRUISER",
+        "CHRYSLER_SEBRING",
+        "CHRYSLER_TOWN_COUNTRY",
+        "CHRYSLER_VOYAGER"
+      ]
+    },
+    {
+      "make": "DACIA",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "DACIA_DUSTER",
+        "DACIA_JOGGER",
+        "DACIA_LOGAN",
+        "DACIA_SANDERO",
+        "DACIA_SPRING"
+      ]
+    },
+    {
+      "make": "DAEWOO",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "DAEWOO_CIELO_RACER",
+        "DAEWOO_LANOS",
+        "DAEWOO_LEGANZA",
+        "DAEWOO_MAGNUS",
+        "DAEWOO_MATIZ",
+        "DAEWOO_NUBIRA",
+        "DAEWOO_TACUMA_REZZO"
+      ]
+    },
+    {
+      "make": "DFSK",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "DFSK_C31",
+        "DFSK_C32",
+        "DFSK_C35",
+        "DFSK_EC35",
+        "DFSK_GLORY_500",
+        "DFSK_GLORY_560",
+        "DFSK_GLORY_580"
+      ]
+    },
+    {
+      "make": "DODGE",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "DODGE_CALIBER",
+        "DODGE_CHALLENGER",
+        "DODGE_CHARGER",
+        "DODGE_DURANGO",
+        "DODGE_GRAND_CARAVAN",
+        "DODGE_JOURNEY",
+        "DODGE_NITRO"
+      ]
+    },
+    {
+      "make": "DONGFENG",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "DONGFENG_CAPTAIN",
+        "DONGFENG_DFAC",
+        "DONGFENG_KL",
+        "DONGFENG_KR",
+        "DONGFENG_KX",
+        "DONGFENG_RICH"
+      ]
+    },
+    {
+      "make": "EXEED",
+      "model_count": 3,
+      "canonical_model_ids": [
+        "EXEED_LX",
+        "EXEED_TXL",
+        "EXEED_VX"
+      ]
+    },
+    {
+      "make": "FAW",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "FAW_BESTURN",
+        "FAW_J6",
+        "FAW_JH6",
+        "FAW_TIGER"
+      ]
+    },
+    {
+      "make": "FORCE_MOTORS",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "FORCE_MOTORS_GURKHA",
+        "FORCE_MOTORS_TRAVELLER",
+        "FORCE_MOTORS_TRAX",
+        "FORCE_MOTORS_URBANIA"
+      ]
+    },
+    {
+      "make": "FOTON",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "FOTON_AUMAN",
+        "FOTON_AUMARK",
+        "FOTON_TOANO",
+        "FOTON_TUNLAND",
+        "FOTON_VIEW"
+      ]
+    },
+    {
+      "make": "FUSO",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "FUSO_CANTER",
+        "FUSO_FIGHTER",
+        "FUSO_ROSA",
+        "FUSO_SUPER_GREAT"
+      ]
+    },
+    {
+      "make": "GAC",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "GAC_EMPOW",
+        "GAC_GN6",
+        "GAC_GS3",
+        "GAC_GS4",
+        "GAC_GS5",
+        "GAC_GS8"
+      ]
+    },
+    {
+      "make": "GENESIS",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "GENESIS_G70",
+        "GENESIS_G80",
+        "GENESIS_G90",
+        "GENESIS_GV70",
+        "GENESIS_GV80"
+      ]
+    },
+    {
+      "make": "GMC",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "GMC_ACADIA",
+        "GMC_CANYON",
+        "GMC_SIERRA",
+        "GMC_TERRAIN",
+        "GMC_YUKON"
+      ]
+    },
+    {
+      "make": "HONGQI",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "HONGQI_E_HS9",
+        "HONGQI_H5",
+        "HONGQI_H9",
+        "HONGQI_HS5",
+        "HONGQI_HS7"
+      ]
+    },
+    {
+      "make": "IVECO",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "IVECO_DAILY",
+        "IVECO_EUROCARGO",
+        "IVECO_STRALIS",
+        "IVECO_S_WAY",
+        "IVECO_TRAKKER"
+      ]
+    },
+    {
+      "make": "JAECOO",
+      "model_count": 2,
+      "canonical_model_ids": [
+        "JAECOO_J7",
+        "JAECOO_J8"
+      ]
+    },
+    {
+      "make": "JETOUR",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "JETOUR_DASHING",
+        "JETOUR_TRAVELLER",
+        "JETOUR_X70",
+        "JETOUR_X70_PLUS",
+        "JETOUR_X90",
+        "JETOUR_X90_PLUS"
+      ]
+    },
+    {
+      "make": "JMC",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "JMC_BAODIAN",
+        "JMC_CARRYING",
+        "JMC_CONQUER",
+        "JMC_VIGUS"
+      ]
+    },
+    {
+      "make": "LEAPMOTOR",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "LEAPMOTOR_C01",
+        "LEAPMOTOR_C10",
+        "LEAPMOTOR_C11",
+        "LEAPMOTOR_T03"
+      ]
+    },
+    {
+      "make": "LINCOLN",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "LINCOLN_AVIATOR",
+        "LINCOLN_MKX",
+        "LINCOLN_MKZ",
+        "LINCOLN_NAUTILUS",
+        "LINCOLN_NAVIGATOR"
+      ]
+    },
+    {
+      "make": "MAXUS",
+      "model_count": 7,
+      "canonical_model_ids": [
+        "MAXUS_D60",
+        "MAXUS_D90",
+        "MAXUS_DELIVER_9",
+        "MAXUS_MIFA_9",
+        "MAXUS_T60",
+        "MAXUS_T90",
+        "MAXUS_V80"
+      ]
+    },
+    {
+      "make": "NETA",
+      "model_count": 4,
+      "canonical_model_ids": [
+        "NETA_AYA",
+        "NETA_S",
+        "NETA_V",
+        "NETA_X"
+      ]
+    },
+    {
+      "make": "NISSAN_DIESEL_UD",
+      "model_count": 3,
+      "canonical_model_ids": [
+        "NISSAN_DIESEL_UD_BIG_THUMB",
+        "NISSAN_DIESEL_UD_CONDOR",
+        "NISSAN_DIESEL_UD_QUON"
+      ]
+    },
+    {
+      "make": "OMODA",
+      "model_count": 3,
+      "canonical_model_ids": [
+        "OMODA_C5",
+        "OMODA_C7",
+        "OMODA_E5"
+      ]
+    },
+    {
+      "make": "PROTON",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "PROTON_IRIZ",
+        "PROTON_PERSONA",
+        "PROTON_SAGA",
+        "PROTON_X50",
+        "PROTON_X70"
+      ]
+    },
+    {
+      "make": "RENAULT_TRUCKS",
+      "model_count": 5,
+      "canonical_model_ids": [
+        "RENAULT_TRUCKS_C",
+        "RENAULT_TRUCKS_D",
+        "RENAULT_TRUCKS_K",
+        "RENAULT_TRUCKS_MASTER",
+        "RENAULT_TRUCKS_T"
+      ]
+    },
+    {
+      "make": "ROLLS_ROYCE",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "ROLLS_ROYCE_CULLINAN",
+        "ROLLS_ROYCE_DAWN",
+        "ROLLS_ROYCE_GHOST",
+        "ROLLS_ROYCE_PHANTOM",
+        "ROLLS_ROYCE_SPECTRE",
+        "ROLLS_ROYCE_WRAITH"
+      ]
+    },
+    {
+      "make": "SINOTRUK_HOWO",
+      "model_count": 6,
+      "canonical_model_ids": [
+        "SINOTRUK_HOWO_HOWO_6X4",
+        "SINOTRUK_HOWO_HOWO_8X4",
+        "SINOTRUK_HOWO_HOWO_A7",
+        "SINOTRUK_HOWO_HOWO_T5G",
+        "SINOTRUK_HOWO_HOWO_T7H",
+        "SINOTRUK_HOWO_HOWO_TX"
+      ]
+    },
+    {
+      "make": "VAUXHALL",
+      "model_count": 10,
+      "canonical_model_ids": [
+        "VAUXHALL_ASTRA",
+        "VAUXHALL_COMBO",
+        "VAUXHALL_CORSA",
+        "VAUXHALL_CROSSLAND",
+        "VAUXHALL_GRANDLAND",
+        "VAUXHALL_INSIGNIA",
+        "VAUXHALL_MOKKA",
+        "VAUXHALL_MOVANO",
+        "VAUXHALL_VIVARO",
+        "VAUXHALL_ZAFIRA"
+      ]
+    },
+    {
+      "make": "VOLVO",
+      "model_count": 12,
+      "canonical_model_ids": [
+        "VOLVO_S40",
+        "VOLVO_S60",
+        "VOLVO_S80",
+        "VOLVO_S90",
+        "VOLVO_V40",
+        "VOLVO_V60",
+        "VOLVO_V70",
+        "VOLVO_V90",
+        "VOLVO_XC40",
+        "VOLVO_XC60",
+        "VOLVO_XC70",
+        "VOLVO_XC90"
+      ]
+    }
+  ],
+  "duplicate_or_ambiguous_make_namespaces": [
+    {
+      "make_names": [
+        "VOLVO_CARS",
+        "VOLVO"
+      ],
+      "reason": "Parallel canonical model namespaces contain overlapping model labels. Keep separate pending the accepted namespace audit; do not infer Volvo Trucks from the VOLVO label."
+    },
+    {
+      "make_names": [
+        "MITSUBISHI_FUSO",
+        "FUSO"
+      ],
+      "reason": "Parallel Fuso namespaces exist. Batch 028 covers MITSUBISHI_FUSO only; keep FUSO reserved for namespace reconciliation."
+    }
+  ],
+  "progress_ledger_snapshot": {
+    "researched": 661,
+    "partially_verified": 0,
+    "fully_verified": 0,
+    "integration_ready": 0,
+    "unresearched": 164,
+    "note": "Research means evidence_pending_review or in_progress exists in at least one slice; it is not verification. Manufacturer evidence batches do not change the authoritative gap ledger until reviewed and integrated."
+  },
+  "safeguards": [
+    "No production catalogue file modified.",
+    "No part fitment assignments created.",
+    "No destructive identifier normalization or namespace flattening.",
+    "No paid resource consumption initiated.",
+    "All evidence remains research-only until independent review and exact market/model-code reconciliation."
+  ],
+  "notes": [
+    "Manufacturer batches cover all canonical model IDs for each of the 31 listed manufacturers, including explicit unprofiled queues.",
+    "Manufacturer evidence profiles are partial research records and do not change the authoritative gap-ledger status until reviewed and integrated.",
+    "Volvo_Cars and VOLVO, and Mitsubishi_Fuso and FUSO, remain separate namespaces pending the accepted namespace audit.",
+    "MG, BYD, Chery and Geely are included in batches 030–033; remaining manufacturers and model IDs are recalculated from the authoritative gap ledger.",
+    "GWM and HAVAL are separate manufacturer namespaces and are included in batches 035–036; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
+    "JAC Batch 034 is included; the batch list and remaining manufacturer set are reconciled with the authoritative gap ledger.",
+    "Changan Batch 037 is included; the remaining manufacturer list is recalculated from the authoritative gap ledger.",
+    "Jaguar Batch 038 is included; remaining manufacturer IDs are recalculated from the authoritative gap ledger.",
+    "Citroën and Opel are included in batches 039–040; remaining manufacturer/model IDs are recalculated from the authoritative gap ledger.",
+    "Maruti Suzuki Batch 041 is included as a separate canonical make from Suzuki; no manufacturer alias is inferred.",
+    "SsangYong Batch 042 is included; the SSANGYONG namespace remains distinct from the current KG Mobility brand label.",
+    "MINI Batch 043 is included; MINI remains separate from BMW and all regional model identities remain unmerged.",
+    "Infiniti Batch 044 is included; model identities remain generation-specific and unmerged.",
+    "Cadillac Batch 045 is included; market-specific engine and transmission variants remain separate.",
+    "Porsche Batch 046 is included; BEV, PHEV, T-Hybrid and ICE powertrains remain distinct.",
+    "Jeep and Tesla are included in batches 047–048; EV motor/transmission fields remain separate from combustion engine identifiers.",
+    "Scania and Volvo Trucks are included in batches 049–050; VOLVO_TRUCKS remains separate from VOLVO_CARS and the unresolved VOLVO namespace.",
+    "MAN and DAF are included in batches 051–052; medium/heavy-duty engine families and chassis configurations remain separate.",
+    "Toyota C-HR AX10 received 8 source-backed regional configuration profiles and technical enrichment on 2026-12-12; one descriptive CVT assignment was variant-scoped to exact transmission codes. No WMI, production or fitment promotion.",
+    "Toyota Prius XW30/XW50/XW60 source-backed enrichment committed 2026-12-12; 9 profiles and 8 exact full model-type codes; two partial WMI prefixes classified as incomplete, not assigned."
+  ]
+}

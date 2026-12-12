@@ -1,0 +1,229 @@
+{
+  "batch_id": "SSANGYONG-EXPORT-CONFIGURATIONS-BATCH-042-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "SSANGYONG_ACTYON",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SSANGYONG_KORANDO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SSANGYONG_KYRON",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SSANGYONG_MUSSO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SSANGYONG_REXTON",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SSANGYONG_RODIUS_STAVIC",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SSANGYONG_TIVOLI",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SSANGYONG_TORRES",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "SSANGYONG_MUSSO",
+      "generation": "New Musso / 2025–2026",
+      "market": "Korea/Global export",
+      "engine_options": [
+        {
+          "family": "2.2 e-XDi diesel",
+          "displacement_cc": 2157,
+          "fuel": "diesel",
+          "transmissions": [
+            "6MT",
+            "6AT"
+          ]
+        },
+        {
+          "family": "2.0 turbo petrol",
+          "displacement_cc": 1998,
+          "fuel": "petrol_turbo",
+          "transmission": "8AT"
+        }
+      ],
+      "drive_options": [
+        "2WD",
+        "part-time 4WD"
+      ],
+      "source_ids": [
+        "kgm_musso_2026_specs",
+        "kgm_musso_2025_export"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "KGM official specification table confirms 2,157 cc diesel and 1,998 cc petrol, with 6MT/6AT diesel and 8AT petrol; 2WD/4WD depends on deck/grade."
+    },
+    {
+      "model_id": "SSANGYONG_TORRES",
+      "generation": "J100 / 1st generation",
+      "market": "Global/Europe export",
+      "engine": {
+        "family": "1.5 GDI Turbo petrol",
+        "displacement_cc": 1497,
+        "fuel": "petrol_turbo"
+      },
+      "transmissions": [
+        "6MT",
+        "6AT"
+      ],
+      "drive_options": [
+        "2WD",
+        "4WD"
+      ],
+      "source_ids": [
+        "kgm_torres_2025_specs",
+        "kgm_torres_global"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "KGM official brochure identifies 1.5 GDI Turbo 1,497 cc and 6-speed Aisin automatic; 2WD and 4WD are listed by market/grade. Torres EVX is a separate BEV model, not this ICE profile."
+    },
+    {
+      "model_id": "SSANGYONG_REXTON",
+      "generation": "Y400/G4 Rexton",
+      "market": "Global export",
+      "engine": {
+        "family": "2.2 e-XDi diesel",
+        "displacement_cc": 2157,
+        "fuel": "diesel"
+      },
+      "transmission": "7AT (market/grade-specific)",
+      "drive": "4WD on cited grade",
+      "source_ids": [
+        "kgm_rexton_2018_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "KGM/SsangYong official export brochure identifies 2.2L e-XDi diesel and 7-speed automatic on the cited Rexton grade. Exact chassis suffix and output remain to be confirmed for each destination."
+    },
+    {
+      "model_id": "SSANGYONG_TIVOLI",
+      "generation": "X100 / facelift export",
+      "market": "Europe/Global",
+      "engine_options": [
+        {
+          "family": "1.5 GDI-T petrol",
+          "displacement_cc": 1497,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "1.6 diesel",
+          "displacement_cc": 1597,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "6AT"
+      ],
+      "drive_options": [
+        "FWD",
+        "AWD by grade"
+      ],
+      "source_ids": [
+        "kgm_tivoli_2020_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Official KGM export brochure lists 1.5 GDI-T petrol and 1.6 diesel families with 6MT/6AT and FWD/AWD grade splits. Exact engine code and output are not assigned."
+    },
+    {
+      "model_id": "SSANGYONG_KORANDO",
+      "generation": "C300 / 4th generation",
+      "market": "Europe/Global export",
+      "engine_options": [
+        {
+          "family": "1.5 GDI-T petrol",
+          "displacement_cc": 1497,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "1.6 e-XDi diesel",
+          "displacement_cc": 1597,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "6AT"
+      ],
+      "drive_options": [
+        "FWD",
+        "AWD by grade"
+      ],
+      "source_ids": [
+        "kgm_korando_2020_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Official Korando export specification identifies 1.5 GDI-T petrol and 1.6 diesel, with 6MT/6AT and FWD/AWD grade options. Engine code and exact destination mapping remain pending."
+    }
+  ],
+  "source_register": {
+    "kgm_musso_2026_specs": {
+      "publisher": "KG Mobility",
+      "url": "https://www.kg-mobility.com/attached/contents/display/file/2000001000300040001/musso_catalog_20260108.pdf#page=23",
+      "locator": "Musso 2.2 diesel 2,157 cc and 2.0 petrol 1,998 cc; 6MT/6AT diesel, 8AT petrol; 2WD/4WD"
+    },
+    "kgm_musso_2025_export": {
+      "publisher": "KG Mobility",
+      "url": "https://en.kg-mobility.com/attached/contents/display/file/200000300020002/20250131145537515_FYPdY8.pdf#page=21",
+      "locator": "Musso e-XDi 220 2.2L diesel, 6MT/6AT, part-time 4WD"
+    },
+    "kgm_torres_2025_specs": {
+      "publisher": "KG Mobility",
+      "url": "https://en.kg-mobility.com/attached/contents/display/file/200000300010006/20250131144110899_U2ipVG.pdf#page=10",
+      "locator": "Torres 1.5 GDI Turbo 1,497 cc, 6-speed Aisin automatic"
+    },
+    "kgm_torres_global": {
+      "publisher": "KG Mobility",
+      "url": "https://m.kg-mobility.com/global/showroom/torres/",
+      "locator": "Torres 1.5 GDI Turbo; 2WD/4WD; 6MT/6AT"
+    },
+    "kgm_rexton_2018_specs": {
+      "publisher": "SsangYong Motor",
+      "url": "https://www.kgm-mobility.com/attached/contents/display/file/200000100010002/rexton_brochure_2018.pdf#page=8",
+      "locator": "Rexton 2.2L e-XDi diesel and 7-speed automatic export grade"
+    },
+    "kgm_tivoli_2020_specs": {
+      "publisher": "SsangYong Motor",
+      "url": "https://www.kg-mobility.com/attached/contents/display/file/200000100010001/tivoli_catalog_2020.pdf#page=15",
+      "locator": "Tivoli 1.5 GDI-T petrol and 1.6 diesel; 6MT/6AT; FWD/AWD"
+    },
+    "kgm_korando_2020_specs": {
+      "publisher": "SsangYong Motor",
+      "url": "https://www.kg-mobility.com/attached/contents/display/file/200000100010003/korando_catalog_2020.pdf#page=18",
+      "locator": "Korando 1.5 GDI-T petrol and 1.6 diesel; 6MT/6AT; FWD/AWD"
+    }
+  },
+  "not_yet_researched": [
+    "SSANGYONG_ACTYON",
+    "SSANGYONG_KYRON",
+    "SSANGYONG_RODIUS_STAVIC"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "SsangYong Batch 042 includes five partially researched canonical models; Actyon, Kyron and Rodius/Stavic remain queued.",
+    "SsangYong was rebranded as KG Mobility; the canonical make namespace remains SSANGYONG until an explicit identity migration is approved.",
+    "Musso and Torres are distinct engine/drive families; Torres EVX is a separate BEV identity and not inferred from Torres ICE.",
+    "Older Actyon/Kyron/Rodius engine variants are not mapped from newer KGM models.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

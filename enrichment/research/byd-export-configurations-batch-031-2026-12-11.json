@@ -1,0 +1,208 @@
+{
+  "batch_id": "BYD-EXPORT-CONFIGURATIONS-BATCH-031-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "BYD_ATTO_3",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "BYD_DOLPHIN",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "BYD_E6",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BYD_SEAL",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "BYD_SHARK",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "BYD_SONG_PLUS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "BYD_TANG",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "BYD_YUAN_PLUS",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "BYD_ATTO_3",
+      "market": "Europe 2023",
+      "powertrain": {
+        "type": "BEV",
+        "motor_type": "permanent magnet synchronous",
+        "motor_power_kw": 150,
+        "battery_kwh": 60.48,
+        "battery_chemistry": "Blade LFP"
+      },
+      "drive": "FWD",
+      "transmission": "single-speed reduction gear",
+      "source_ids": [
+        "byd_atto3_eu_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "BYD official European specification lists 60.48 kWh Blade battery and 150 kW motor. Destination-specific trim and charging variants remain separate."
+    },
+    {
+      "model_id": "BYD_DOLPHIN",
+      "market": "Europe/Export 2024",
+      "variants": [
+        {
+          "battery_kwh": 44.9,
+          "motor_power_kw": 70,
+          "drive": "FWD"
+        },
+        {
+          "battery_kwh": 44.9,
+          "motor_power_kw": 130,
+          "drive": "FWD"
+        },
+        {
+          "battery_kwh": 60.4,
+          "motor_power_kw": 150,
+          "drive": "FWD"
+        }
+      ],
+      "battery_chemistry": "Blade LFP",
+      "transmission": "single-speed reduction gear",
+      "source_ids": [
+        "byd_dolphin_eu_specs",
+        "byd_dolphin_export_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "BYD official specifications list 44.9/60.4 kWh and 70/130/150 kW front-drive motor grades. Some export markets use 60.48 kWh rounding; retain source-market precision."
+    },
+    {
+      "model_id": "BYD_SEAL",
+      "market": "Europe/Export",
+      "variants": [
+        {
+          "battery_kwh": 61.44,
+          "motor_power_kw": 150,
+          "drive": "RWD"
+        },
+        {
+          "battery_kwh": 82.56,
+          "motor_power_kw": 230,
+          "drive": "RWD"
+        },
+        {
+          "battery_kwh": 82.56,
+          "motor_power_kw": 390,
+          "drive": "AWD dual motor"
+        }
+      ],
+      "battery_chemistry": "Blade LFP",
+      "transmission": "single-speed reduction gear",
+      "source_ids": [
+        "byd_seal_2026_specs",
+        "byd_seal_global_launch"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "BYD official 2026 price/spec sheet lists 61.4/82.5 kWh; the global launch sheet identifies 230 kW RWD and 390 kW AWD dual-motor. Do not assign 390 kW to the single-motor RWD vehicle."
+    },
+    {
+      "model_id": "BYD_TANG",
+      "market": "Europe 2023",
+      "powertrain": {
+        "type": "BEV",
+        "motor_power_kw": 380,
+        "battery_kwh": 86.4,
+        "battery_chemistry": "Blade LFP",
+        "motor_configuration": "dual motor"
+      },
+      "drive": "AWD",
+      "transmission": "single-speed reduction gear",
+      "source_ids": [
+        "byd_tang_eu_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "BYD official European release lists 86.4 kWh LFP battery, dual motors 180+200 kW (380 kW combined), electric AWD and 7 seats."
+    },
+    {
+      "model_id": "BYD_SHARK",
+      "market": "Europe/Global PHEV pickup",
+      "powertrain": {
+        "type": "DMO plug-in hybrid",
+        "engine_family": "1.5T petrol",
+        "engine_displacement_cc": null,
+        "system_power_kw": 321,
+        "battery_kwh": null,
+        "drive": "intelligent electric AWD"
+      },
+      "transmission": "hybrid electric transmission (EHS)",
+      "source_ids": [
+        "byd_shark_eu_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "BYD official Shark page confirms 1.5T engine, 321 kW system output, DMO hybrid architecture and intelligent electric AWD. Exact engine displacement, battery capacity and engine code remain null pending the technical data sheet."
+    }
+  ],
+  "source_register": {
+    "byd_atto3_eu_specs": {
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/eu/blog/BYD-ATTO-3-awarded-with-five-Euro-NCAP-stars-what-does-it-mean",
+      "locator": "ATTO 3 60.48 kWh Blade battery, 150 kW motor, FWD"
+    },
+    "byd_dolphin_eu_specs": {
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/content/dam/byd-site/eu/pdfs/dolphin/Dolphin-0724-BPS-EN-V7-web.pdf#page=5",
+      "locator": "Dolphin 44.9/60.4 kWh LFP; 70/130/150 kW PMSM; FWD"
+    },
+    "byd_dolphin_export_specs": {
+      "publisher": "BYD Global",
+      "url": "https://www.byd.com/material/byd-site/in/product/dolphin/BYD%20DOLPHIN%20Vehicle%20Specifications.pdf#page=2",
+      "locator": "Dolphin export 44.9/60.48 kWh, 70/150 kW, FWD"
+    },
+    "byd_seal_2026_specs": {
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/material/__EU/byd-site/ro/price-list/Lista_de_preturi_BYD_Seal_2026_Nov_26.pdf#page=7",
+      "locator": "Seal 61.4/82.5 kWh Blade LFP battery variants"
+    },
+    "byd_seal_global_launch": {
+      "publisher": "BYD Global Media",
+      "url": "https://media.byd.com/byd-seal-arrives-in-europe-setting-the-standard-in-breakthrough-technology-and-stunning-design/?lang=eng",
+      "locator": "Seal 230 kW RWD and 390 kW AWD dual motor; 82.5 kWh Blade battery"
+    },
+    "byd_tang_eu_specs": {
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/eu/blog/BYD-TANG-the-ultimate-7-seater-family-companion.html",
+      "locator": "Tang 86.4 kWh LFP Blade battery, dual motors 180+200 kW, 380 kW combined, electric AWD"
+    },
+    "byd_shark_eu_specs": {
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/eu/hybrid-cars/shark",
+      "locator": "Shark DMO hybrid pickup, 1.5T engine, 321 kW system power, intelligent electric AWD"
+    }
+  },
+  "not_yet_researched": [
+    "BYD_E6",
+    "BYD_SONG_PLUS",
+    "BYD_YUAN_PLUS"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "BYD Batch 031 contains five partially researched canonical models; three remain queued.",
+    "BEV and PHEV configurations are stored separately from ICE-only vehicle identities; motor/battery specifications are not combustion-engine codes.",
+    "Battery capacity, chemistry, motor power, driven axle and system power are separate fields; do not conflate system output with single-motor output.",
+    "Yuan Plus and Atto 3 remain separate canonical model IDs until a market/brand alias relationship is verified.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

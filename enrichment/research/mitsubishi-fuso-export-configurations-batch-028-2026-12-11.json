@@ -1,0 +1,161 @@
+{
+  "batch_id": "MITSUBISHI-FUSO-EXPORT-CONFIGURATIONS-BATCH-028-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "MITSUBISHI_FUSO_CANTER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_FUSO_FIGHTER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_FUSO_ROSA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MITSUBISHI_FUSO_SUPER_GREAT",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "MITSUBISHI_FUSO_CANTER",
+      "market": "Japan MY2026 / export",
+      "model_codes": [
+        "2RG-FBA20",
+        "2RG-FBAV0",
+        "2RG-FDA20",
+        "2RG-FDA40",
+        "2RG-FDA50",
+        "2RG-FDA60",
+        "2RG-FEA20",
+        "2RG-FEAV0",
+        "2RG-FEB20",
+        "2RG-FGA20",
+        "2RG-FGA50"
+      ],
+      "engine": {
+        "code": "4P10",
+        "displacement_cc": 2998,
+        "fuel": "diesel"
+      },
+      "source_ids": [
+        "fuso_canter_2026_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Fuso official 2026 technical data maps listed Canter model types to 4P10 2,998 cc. The same source separately identifies eCanter as S40 electric drive; do not assign 4P10 to eCanter."
+    },
+    {
+      "model_id": "MITSUBISHI_FUSO_FIGHTER",
+      "market": "Japan MY2024/2026",
+      "model_codes": [
+        "2PG-FK72N",
+        "2PG-FK62N",
+        "2KG-FK72F",
+        "2KG-FK62F"
+      ],
+      "engine_options": [
+        {
+          "code": "4V20",
+          "displacement_cc": 3907,
+          "fuel": "diesel"
+        },
+        {
+          "code": "6M60",
+          "displacement_cc": 7545,
+          "fuel": "diesel"
+        }
+      ],
+      "source_ids": [
+        "fuso_fighter_2026_specs",
+        "fuso_fighter_2009_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Fuso official recall/vehicle-specification tables map 2PG-FK72N/FK62N to 4V20 3,907 cc and 2KG-FK72F/FK62F to 6M60 7,545 cc. Older Fighter generations also include 4M50/6D16; those remain separate."
+    },
+    {
+      "model_id": "MITSUBISHI_FUSO_ROSA",
+      "market": "Japan MY2026",
+      "model_codes": [
+        "2RG-BE740E",
+        "2RG-BE740G",
+        "2RG-BE740J"
+      ],
+      "engine": {
+        "code": "4P10",
+        "displacement_cc": 2998,
+        "fuel": "diesel"
+      },
+      "source_ids": [
+        "fuso_canter_2026_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Fuso official vehicle-spec table lists Rosa model types BE740E/G/J with 4P10 2,998 cc. Bus body, axle and transmission variants require individual type suffix decoding."
+    },
+    {
+      "model_id": "MITSUBISHI_FUSO_SUPER_GREAT",
+      "market": "Japan MY2024",
+      "engine_options": [
+        {
+          "code": "6S10",
+          "displacement_cc": 7697,
+          "fuel": "diesel"
+        },
+        {
+          "code": "6R20",
+          "displacement_cc": 10676,
+          "fuel": "diesel"
+        },
+        {
+          "code": "6R30",
+          "displacement_cc": 12809,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "12-speed or 16-speed AMT/manual depending grade",
+      "source_ids": [
+        "fuso_supergreat_2024_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Fuso official Super Great technical brochure lists 6S10 7.697L, 6R20 10.676L and 6R30 12.809L engine families. Model/grade-to-engine assignment must be taken from the full specification matrix."
+    }
+  ],
+  "source_register": {
+    "fuso_canter_2026_specs": {
+      "publisher": "Mitsubishi Fuso Truck and Bus Corporation",
+      "url": "https://assets.mitsubishi-fuso.com/fusoassets/2026/01/R5768.pdf#page=4",
+      "locator": "Canter 2RG model types with 4P10 2,998 cc; eCanter separately uses S40 electric drive; Rosa BE740E/G/J also 4P10"
+    },
+    "fuso_fighter_2026_specs": {
+      "publisher": "Mitsubishi Fuso Truck and Bus Corporation",
+      "url": "https://assets.mitsubishi-fuso.com/fusoassets/2026/01/R5760.pdf#page=3",
+      "locator": "Fighter 2PG-FK72N/FK62N 4V20 3,907 cc; 2KG-FK72F/FK62F 6M60 7,545 cc"
+    },
+    "fuso_fighter_2009_specs": {
+      "publisher": "Mitsubishi Fuso Truck and Bus Corporation",
+      "url": "https://www.mitsubishi-fuso.com/ja/news-recall/recall-information/2009/07/30/2361/",
+      "locator": "Fighter PDG-FK74F 6M60 7,545 cc; earlier 4M50 4,899 cc"
+    },
+    "fuso_supergreat_2024_specs": {
+      "publisher": "Mitsubishi Fuso Truck and Bus Corporation",
+      "url": "https://www.mitsubishi-fuso.com/wp-content/uploads/2024/05/MY24_Super_Great_CARGO_Brochure_Web_D796045.pdf#page=34",
+      "locator": "Super Great 6S10 7.697L, 6R20 10.676L and 6R30 12.809L; engine output/torque variants"
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Mitsubishi Fuso Batch 028 covers all four canonical Fuso model families in the gap ledger.",
+    "A parallel FUSO make namespace exists in the catalogue with overlapping model names; it is not merged or re-assigned until the accepted namespace audit explicitly resolves it.",
+    "Canter, Fighter, Rosa and Super Great are separate vehicle classes; engine family, chassis code, transmission and model year remain separate dimensions.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

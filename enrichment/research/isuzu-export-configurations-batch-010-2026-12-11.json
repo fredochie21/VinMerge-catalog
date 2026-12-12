@@ -1,0 +1,405 @@
+{
+  "batch_id": "ISUZU-EXPORT-CONFIGURATIONS-BATCH-010-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "ISUZU_D_MAX",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "ISUZU_ELF",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "ISUZU_FORWARD",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "ISUZU_FRR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_FSR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_FTR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_FVM",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_FVR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_F_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_GIGA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "ISUZU_KB",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_MU_X",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "ISUZU_NLR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_NMR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_NPR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_NPS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_NQR",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_N_SERIES",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_N_SERIES_ELF",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_RODEO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_TF_TFR_TFS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "ISUZU_TROOPER",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "ISUZU_D_MAX",
+      "model_codes": [
+        "TFS40JDR"
+      ],
+      "engine_options": [
+        {
+          "code": "4JJ3",
+          "displacement_cc": 2999,
+          "fuel": "diesel",
+          "drive": "4x4",
+          "transmission": "6AT"
+        }
+      ],
+      "market_scope": "Japan/Thailand export representative 2020 model",
+      "source_ids": [
+        "isuzu_dmax_2020_specs",
+        "isuzu_dmax_2020_annual_report"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Isuzu official source identifies TFS40JDR, 4x4, 6-speed AT, 4JJ3 2,999 cc. This single representative specification must not be generalized to all D-Max cab, drive or market variants."
+    },
+    {
+      "model_id": "ISUZU_MU_X",
+      "model_codes": [
+        "RJ5",
+        "UCS40GGR-AU",
+        "UCS87GGR-AU"
+      ],
+      "engine_options": [
+        {
+          "code": "4JJ3-TCX",
+          "displacement_cc": 2999,
+          "fuel": "diesel",
+          "drive": "4x4",
+          "transmission": "6AT",
+          "market": "Kenya/Thailand export"
+        },
+        {
+          "code": "RZ4E-MID",
+          "displacement_cc": 1898,
+          "fuel": "diesel",
+          "drive": "4x4",
+          "transmission": "6AT",
+          "market": "Kenya export"
+        }
+      ],
+      "source_ids": [
+        "isuzu_ea_mux_range",
+        "isuzu_mux_2020_global",
+        "isuzu_mux_approval_2026"
+      ],
+      "status": "DOCUMENTED_KENYA_EXPORT_CONFIGURATION",
+      "notes": "Isuzu East Africa page explicitly lists 4JJ3-TCX 2,999 cc and RZ4E-MID 1,899 cc, both 4x4 and 6AT. Later Australia approval lists RZ4F 2,164 cc as another distinct market variant; do not conflate RZ4E with RZ4F."
+    },
+    {
+      "model_id": "ISUZU_ELF",
+      "model_codes": [
+        "NLR",
+        "NMR",
+        "NNR",
+        "NPR"
+      ],
+      "engine_options": [
+        {
+          "code": "4JJ1",
+          "displacement_cc": null,
+          "model_codes": [
+            "NLR",
+            "NMR",
+            "NNR",
+            "NPR"
+          ]
+        },
+        {
+          "code": "4HK1",
+          "displacement_cc": null,
+          "model_codes": [
+            "NLR",
+            "NMR",
+            "NNR",
+            "NPR"
+          ]
+        },
+        {
+          "code": "RZ4E",
+          "displacement_cc": null,
+          "model_codes": [
+            "NLR",
+            "NMR",
+            "NNR",
+            "NPR"
+          ]
+        },
+        {
+          "code": "4JZ1",
+          "displacement_cc": null,
+          "model_codes": [
+            "NLR",
+            "NMR",
+            "NNR",
+            "NPR"
+          ]
+        }
+      ],
+      "drivetrain": "NLR/NMR/NNR/NPR listed as 4x2 in 2014+ VIN decode",
+      "source_ids": [
+        "isuzu_rmi_vin_guide",
+        "isuzu_elf_model_code_guide",
+        "isuzu_faq_engine_families"
+      ],
+      "status": "DOCUMENTED_MODEL_CODE_AND_ENGINE_FAMILY",
+      "notes": "Isuzu repair information decodes model code and engine suffix: 75=4HK1, 85=4JJ1, 87=RZ4E, 88=4JZ1. The model prefix alone is not enough to assign an engine or wheelbase; use the full VIN and engine code."
+    },
+    {
+      "model_id": "ISUZU_FORWARD",
+      "model_codes": [
+        "FRR",
+        "FSR",
+        "FSS"
+      ],
+      "engine_options": [
+        {
+          "code": "4HK1",
+          "displacement_cc": null,
+          "model_codes": [
+            "FRR",
+            "FSR",
+            "FSS"
+          ]
+        },
+        {
+          "code": "6HK1",
+          "displacement_cc": null,
+          "model_codes": [
+            "FRR",
+            "FSR"
+          ]
+        },
+        {
+          "code": "6NX1",
+          "displacement_cc": null,
+          "model_codes": [
+            "FRR",
+            "FSR"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "FRR/FSR 4x2",
+        "FSS 4x4"
+      ],
+      "source_ids": [
+        "isuzu_rmi_vin_guide",
+        "isuzu_faq_engine_families"
+      ],
+      "status": "DOCUMENTED_MODEL_CODE_AND_ENGINE_FAMILY",
+      "notes": "Isuzu repair information identifies FRR/FSR as 4x2 and FSS as 4x4 for the cited F-series VIN decoding; engine suffix 90 maps to 4HK1. Other F-series engine families require full model/year/market evidence."
+    },
+    {
+      "model_id": "ISUZU_GIGA",
+      "model_codes": [
+        "C**77",
+        "E**77",
+        "C**60",
+        "C**52",
+        "E**52"
+      ],
+      "engine_options": [
+        {
+          "code": "6UZ1-TC",
+          "displacement_cc": null,
+          "model_codes": [
+            "C**77",
+            "E**77"
+          ]
+        },
+        {
+          "code": "6NX1-TC",
+          "displacement_cc": null,
+          "model_codes": [
+            "C**60"
+          ]
+        },
+        {
+          "code": "6WG1-TC",
+          "displacement_cc": null,
+          "model_codes": [
+            "C**52",
+            "E**52"
+          ]
+        }
+      ],
+      "source_ids": [
+        "isuzu_giga_engine_code_guide",
+        "isuzu_faq_engine_families"
+      ],
+      "status": "DOCUMENTED_ENGINE_CODE_CROSSWALK",
+      "notes": "Isuzu official FAQ maps vehicle type code suffixes to 6UZ1-TC, 6NX1-TC and 6WG1-TC. Wildcard patterns are family indicators, not complete chassis identifiers."
+    },
+    {
+      "profile_key": "ISUZU_DMAX_TFS40JDR_JP_2020_001",
+      "canonical_model_id": "ISUZU_D_MAX",
+      "family": "D-MAX 2020 TFS40JDR documented 4x4 automatic configuration",
+      "market_scope": "Isuzu Japan official exhibition vehicle specification; not a universal export-market mapping",
+      "production_period": "2020 specification snapshot; exact build interval not stated",
+      "model_codes": [
+        "TFS40JDR"
+      ],
+      "engine_options": [
+        {
+          "code": "4JJ3",
+          "displacement_cc": 2999,
+          "fuel": "diesel"
+        }
+      ],
+      "drivetrain": "4x4",
+      "transmission": "6-speed automatic",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_TFS40JDR_SPEC",
+      "source_ids": [
+        "isuzu_dmax_tfs40jdr_2020_specs"
+      ],
+      "notes": "Isuzu's official D-MAX exhibition specification identifies model TFS40JDR, 4x4, 6-speed automatic, 4JJ3 2,999 cc diesel. This is one exact documented specification, not a blanket assignment to all D-MAX export markets, body styles or engines."
+    }
+  ],
+  "source_register": {
+    "isuzu_dmax_2020_specs": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://www.isuzu.co.jp/world/plaza/info/20200901/index_01_en.html",
+      "locator": "D-Max TFS40JDR 4x4, 6AT, 4JJ3 2,999 cc"
+    },
+    "isuzu_dmax_2020_annual_report": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://www.isuzu.co.jp/world/company/investor/financial/pdf/annual20e_all.pdf#page=13",
+      "locator": "2020 D-Max full model change; new 4JJ3 3.0L and RZ4E 1.9L engine families"
+    },
+    "isuzu_ea_mux_range": {
+      "publisher": "Isuzu East Africa",
+      "url": "https://www.isuzu.co.ke/mu-x-range/",
+      "locator": "Kenya market MU-X: 4JJ3-TCX 2,999 cc and RZ4E-MID 1,899 cc, both 4x4, 6-speed automatic"
+    },
+    "isuzu_mux_2020_global": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://www.isuzu-global.com/en/newsroom/20201028_01.html",
+      "locator": "2020 MU-X Thailand 4x4 automatic with 4JJ3 2,999 cc"
+    },
+    "isuzu_mux_approval_2026": {
+      "publisher": "Australian Government Road Vehicle Descriptor",
+      "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/VTADetails/RVDEngines/?apprversionid=16bde14c-485d-f111-a826-002248947549&id=413729c6-effb-eb11-a2fd-0050569e60b7",
+      "locator": "MU-X RJ5 market variants 4JJ3 2,999 cc, RZ4E 1,898 cc, RZ4F 2,164 cc; destination-specific approval"
+    },
+    "isuzu_rmi_vin_guide": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://rmi.isuzu.co.jp/introduction",
+      "locator": "2014+ N-Series VIN decoder: NLR/NMR/NNR/NPR model code; engine suffix 75=4HK1, 85=4JJ1, 87=RZ4E, 88=4JZ1; F-Series FRR/FSR 4x2 and FSS 4x4"
+    },
+    "isuzu_elf_model_code_guide": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://www.isuzu.co.jp/faq/car/pdf/acar_syo_elf01.pdf#page=1",
+      "locator": "ELF model code decoding: R=4x2 rear-wheel drive, S=4x4; 85=4JJ1 engine"
+    },
+    "isuzu_faq_engine_families": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://www.isuzu.co.jp/faq/car/",
+      "locator": "Representative ELF 4JJ1/4HK1/4JZ1; Forward 4HK1/6HK1/6NX1; Giga 6NX1/6UZ1/6WG1"
+    },
+    "isuzu_giga_engine_code_guide": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://www.isuzu.co.jp/faq/car/pdf/acar_engine_giga01.pdf#page=1",
+      "locator": "Giga vehicle type suffix mapping: C/E**77=6UZ1-TC; C**60=6NX1-TC; C/E**52=6WG1-TC"
+    },
+    "isuzu_dmax_tfs40jdr_2020_specs": {
+      "publisher": "Isuzu Motors Limited",
+      "url": "https://www.isuzu.co.jp/world/plaza/info/20200901/index_01_en.html",
+      "locator": "Isuzu Plaza official 2020 D-MAX exhibit specification: TFS40JDR, 4x4, 6-speed AT, 4JJ3 2,999 cc."
+    }
+  },
+  "not_yet_researched": [
+    "ISUZU_FRR",
+    "ISUZU_FSR",
+    "ISUZU_FTR",
+    "ISUZU_FVM",
+    "ISUZU_FVR",
+    "ISUZU_F_SERIES",
+    "ISUZU_KB",
+    "ISUZU_NLR",
+    "ISUZU_NMR",
+    "ISUZU_NPR",
+    "ISUZU_NPS",
+    "ISUZU_NQR",
+    "ISUZU_N_SERIES",
+    "ISUZU_N_SERIES_ELF",
+    "ISUZU_RODEO",
+    "ISUZU_TF_TFR_TFS",
+    "ISUZU_TROOPER"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Isuzu batch 010 uses manufacturer VIN-decoding and model-code sources; incomplete engine displacement values are intentionally null.",
+    "N-Series/ELF, F-Series/Forward and Giga heavy-duty families are not collapsed into one generic Isuzu truck profile.",
+    "D-Max and MU-X use different market-specific engine/grade combinations; RZ4E and RZ4F are distinct engines and displacements.",
+    "All records remain research-only; no part fitment or production eligibility is created."
+  ]
+}

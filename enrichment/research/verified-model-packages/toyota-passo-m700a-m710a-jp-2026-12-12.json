@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "VINMERGE-TOYOTA-PASSO-M700A-M710A-JP-2026-12-12",
+  "canonical_model_id": "TOYOTA_PASSO",
+  "package_status": "OEM_OWNER_MANUAL_BACKED_2WD_4WD_VARIANT_PACKAGE",
+  "integration_status": "RESEARCH_ONLY_INCREMENTAL_CANDIDATE",
+  "production_eligible": false,
+  "research_date": "2026-12-12",
+  "baseline_master_unchanged": true,
+  "configurations": [
+    {
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "model_code": "M700A",
+      "market": "Japan",
+      "generation": "Third generation",
+      "production_period": "2016-04 to 2023-10",
+      "body": "5-door hatchback",
+      "engine_code": "1KR-FE",
+      "displacement_cc": 996,
+      "drivetrain": "FF / 2WD",
+      "transmission": "CVT",
+      "transmission_unit_code": null,
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_PASSO_M710A_1KRFE_JP_001",
+      "model_code": "M710A",
+      "market": "Japan",
+      "generation": "Third generation",
+      "production_period": "2016-04 to 2023-10",
+      "body": "5-door hatchback",
+      "engine_code": "1KR-FE",
+      "displacement_cc": 996,
+      "drivetrain": "4WD",
+      "transmission": "CVT",
+      "transmission_unit_code": null,
+      "production_eligible": false
+    }
+  ],
+  "manufacturer_approved_maintenance": {
+    "authority": "Toyota Japan owner manuals 2016-04, 2017-03 and 2022-12 editions",
+    "applicability": "M700A FF and M710A 4WD",
+    "engine_oil": {
+      "capacity_l": {
+        "oil_only": 2.9,
+        "oil_and_filter": 3.1
+      },
+      "2016_04_to_2018_09": {
+        "recommended": "Toyota Genuine Motor Oil SN 0W-20",
+        "alternative": "Toyota Genuine Motor Oil SN 5W-30",
+        "quality": [
+          "API SN/RC",
+          "ILSAC GF-5"
+        ]
+      },
+      "2018_10_to_2023_10": {
+        "recommended": "Toyota Genuine Motor Oil SP 0W-20",
+        "alternative": "Toyota Genuine Motor Oil SN 5W-30",
+        "quality": [
+          "API SP/RC",
+          "ILSAC GF-6A"
+        ]
+      }
+    },
+    "coolant": {
+      "capacity_l": 4.3,
+      "specification": "Toyota Genuine Super Long Life Coolant",
+      "concentration_reference": "30% protects to -12°C; 50% protects to -35°C"
+    },
+    "transmission_fluid": {
+      "transmission": "CVT",
+      "capacity_l": 5.8,
+      "specification": "Toyota Genuine CVT Fluid FE"
+    },
+    "transfer_case_for_4wd": {
+      "capacity_l": 0.57,
+      "specification": "Toyota Genuine Hypoid Gear Oil SX; API GL-5; SAE 85W-90",
+      "configuration": "M710A"
+    },
+    "rear_differential_for_4wd": {
+      "capacity_l": 0.83,
+      "specification": "Toyota Genuine Hypoid Gear Oil SX; API GL-5; SAE 85W-90",
+      "configuration": "M710A"
+    },
+    "brake_fluid": {
+      "specification": "Toyota Genuine Brake Fluid 2500H-A",
+      "capacity_l": null
+    },
+    "battery": {
+      "type": "M-42",
+      "source": "Toyota 2022-12 owner manual",
+      "cca": null,
+      "polarity": null
+    },
+    "service_intervals": "NOT_IN_OWNER_MANUAL; periodic service intervals are referred to a separate Toyota Maintenance Note."
+  },
+  "tyres_and_wheels": {
+    "authority": "Toyota Japan owner manual 2022-12 edition",
+    "options": [
+      {
+        "tyre": "165/65R14 79S",
+        "wheel": "14x5J",
+        "cold_pressure_kpa_front": 250,
+        "cold_pressure_kpa_rear": 250
+      },
+      {
+        "tyre": "175/55R15 77V",
+        "wheel": "15x5J",
+        "cold_pressure_kpa_front": 250,
+        "cold_pressure_kpa_rear": 250
+      }
+    ],
+    "spare": {
+      "tyre": "T115/70D14 88M",
+      "wheel": "14x4T",
+      "cold_pressure_kpa": 420
+    },
+    "pcd": null,
+    "offset_mm": null,
+    "notes": "Toyota manual does not specify PCD or wheel offset in its maintenance-data table."
+  },
+  "supplier_part_candidates": [
+    {
+      "category": "Ignition coil",
+      "brand": "NGK",
+      "part_number": "U5496",
+      "oe_reference": null,
+      "quantity": 3,
+      "application": "M700A / M710A / 1KR-FE",
+      "application_period": "2016-04 to 2023-09",
+      "source": "ngk_passo_coil_2025",
+      "status": "SUPPLIER_APPLICATION_PENDING_OE_CROSS_REFERENCE",
+      "fitment_approved": false
+    }
+  ],
+  "photographic_asset": {
+    "status": "EXACT_M700A_MODEL_TYPE_PHOTO_AND_COMMERCIAL_LICENSE_VERIFIED_ASSET_NOT_MIRRORED",
+    "file_title": "Toyota PASSO X L Package S (DBA-M700A-GBNE(M)) front.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Toyota_PASSO_X%22L_Package%E3%83%BBS%22_(DBA-M700A-GBNE(M))_front.jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Toyota_PASSO_X%22L_Package%E3%83%BBS%22_%28DBA-M700A-GBNE%28M%29%29_front.jpg",
+    "creator": "Tokumeigakarinoaoshima",
+    "date": "2016-04-24",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_use": "Permitted subject to attribution and share-alike obligations; no Toyota endorsement implied.",
+    "attribution": "Tokumeigakarinoaoshima, 'Toyota PASSO X L Package S (DBA-M700A-GBNE(M)) front.jpg', Wikimedia Commons",
+    "visual_match_status": "EXACT_M700A_MODEL_TYPE_MATCH",
+    "local_asset_copy": false,
+    "sha256": null
+  },
+  "semantic_adjudications": [
+    {
+      "source_profile": "JOYFULL-TOYOTA_PASSO-049",
+      "decision": "COMPLEMENTARY_M700A_1KRFE_OIL_REFERENCE",
+      "rationale": "Exact M700A / 1KR-FE supplier record for 2022-09 to 2023-10; oil capacities agree with Toyota owner manual."
+    },
+    {
+      "source_profile": "NGK-U5496-TOYOTA_PASSO-003",
+      "decision": "M700A_M710A_SHARED_ENGINE_COIL_CANDIDATE",
+      "rationale": "NGK bulletin lists U5496 for M700A/M710A 1KR-FE, quantity 3; OE reference remains unresolved."
+    },
+    {
+      "source_profile": "JP-TOYOTA_PASSO-001",
+      "decision": "OEM_POWERTRAIN_CORROBORATION",
+      "rationale": "Toyota confirms 1KR-FE 996cc, 2WD/4WD and CVT; Toyota manual distinguishes M700A FF and M710A 4WD."
+    },
+    {
+      "source_profile": "IMAGE-TOYOTA_PASSO-M700A-003",
+      "decision": "EXACT_MODEL_TYPE_IMAGE_WITH_LICENSE",
+      "rationale": "Commons photo identifies DBA-M700A-GBNE(M); CC BY-SA 4.0 terms recorded."
+    }
+  ],
+  "unresolved": {
+    "maintenance_intervals": "SEPARATE_TOYOTA_MAINTENANCE_NOTE_REQUIRED",
+    "battery_cca_and_terminal_polarity": "NOT_ESTABLISHED",
+    "exact_cvt_unit_code": "NOT_ESTABLISHED",
+    "wheel_pcd_and_offset": "NOT_IN_OWNER_MANUAL_TABLE",
+    "ngk_u5496_oe_reference": "NOT_ESTABLISHED",
+    "filter_oem_part_numbers": "NOT_ESTABLISHED"
+  },
+  "source_register": {
+    "toyota_passo_launch_2016": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/23323667.html",
+      "locator": "April 2016 Passo launch; 1KR-FE 996cc; 2WD/4WD; CVT.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_passo_manual_201604": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/passo/passo_201604.pdf",
+      "locator": "Owner manual production scope 2016-04 to 2017-02; 1KR-FE oil, coolant, CVT and tyre/wheel data.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_passo_manual_201703": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/passo/passo_201703.pdf",
+      "locator": "Owner manual production scope 2017-03 to 2018-09; 1KR-FE oil, coolant, CVT and tyre/wheel data.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_passo_manual_202212": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/passo/PASSO_OM_JP_MB1236_2_2212.pdf",
+      "locator": "Pages 362–368; 1KR-FE 2.9/3.1 L; SP 0W-20/SN 5W-30; coolant 4.3 L; CVT FE 5.8 L; transfer 0.57 L; rear diff 0.83 L; brake fluid 2500H-A; battery M-42; tyres and wheels.",
+      "authority": "OEM_PRIMARY"
+    },
+    "joyfull_passo_oil": {
+      "publisher": "Joyfull",
+      "url": "https://www.joy-full.co.jp/assets/download/magnet-power-oil-filter-vol1ver2.pdf",
+      "locator": "PASSO M700A / 1KR-FE / 2022-09 to 2023-10; supplier oil capacity row.",
+      "authority": "AFTERMARKET_MAINTENANCE_REFERENCE"
+    },
+    "ngk_passo_coil_2025": {
+      "publisher": "NGK",
+      "url": "https://www.ngk-sparkplugs.jp/image/upload/NR25-006.pdf",
+      "locator": "Bulletin pages 3–4; Passo M700A/M710A 1KR-FE; 2016-04 to 2023-09; quantity 3.",
+      "authority": "OEM_SUPPLIER_CATALOGUE"
+    },
+    "commons_passo_m700a_2016": {
+      "publisher": "Wikimedia Commons / Tokumeigakarinoaoshima",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_PASSO_X%22L_Package%E3%83%BBS%22_(DBA-M700A-GBNE(M))_front.jpg",
+      "locator": "Exact DBA-M700A-GBNE(M) model type, creator, date, file history and CC BY-SA 4.0 license.",
+      "authority": "RIGHTS_METADATA_SOURCE"
+    }
+  },
+  "provenance_policy": [
+    "M700A 2WD and M710A 4WD remain separate configurations; transfer/differential fluids apply only to M710A.",
+    "Toyota manual oil and fluid capacities are reference refill amounts; use prescribed level-check procedures.",
+    "2016–2018 and 2018–2023 engine oil specification revisions are preserved as separate manual periods.",
+    "No service interval, CVT unit code, battery CCA/polarity, wheel PCD/offset or OE coil reference is inferred.",
+    "No production fitment or customer-facing promotion is authorized."
+  ]
+}

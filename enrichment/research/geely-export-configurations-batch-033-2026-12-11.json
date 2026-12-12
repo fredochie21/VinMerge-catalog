@@ -1,0 +1,210 @@
+{
+  "batch_id": "GEELY-EXPORT-CONFIGURATIONS-BATCH-033-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "GEELY_ATLAS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "GEELY_AZKARRA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "GEELY_COOLRAY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "GEELY_EMGRAND",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "GEELY_GEOMETRY_C",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "GEELY_GX3_PRO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "GEELY_MONJARO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "GEELY_OKAVANGO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "GEELY_STARRAY",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "GEELY_COOLRAY",
+      "market": "Global/Philippines export",
+      "engine": {
+        "family": "1.5TD turbo direct injection",
+        "displacement_cc": 1499,
+        "fuel": "petrol_turbo"
+      },
+      "transmission": "7-speed wet DCT",
+      "drive": "FWD",
+      "source_ids": [
+        "geely_coolray_global",
+        "geely_coolray_philippines"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Geely official sources document 1.5TD, 7-speed wet DCT and front-drive architecture; 130 kW/255 Nm in 2019 Philippines and 128 kW/290 Nm in later global versions. Output must be production/market-specific."
+    },
+    {
+      "model_id": "GEELY_EMGRAND",
+      "generation": "4th generation / BMA",
+      "market": "Global/Philippines/China",
+      "engine": {
+        "family": "1.5L DVVT naturally aspirated",
+        "displacement_cc": 1499,
+        "fuel": "petrol"
+      },
+      "transmissions": [
+        "5MT",
+        "CVT (8 simulated ratios)"
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "geely_emgrand_2021_global",
+        "geely_emgrand_2025_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Geely official release confirms 1.5L four-cylinder DVVT, 84 kW/147 Nm and 5MT/CVT; 2025 China spec lists 1.5D and 5MT/8CVT. Market calibrations differ."
+    },
+    {
+      "model_id": "GEELY_MONJARO",
+      "market": "Global export",
+      "engine": {
+        "family": "2.0TD high-power turbo",
+        "displacement_cc": null,
+        "fuel": "petrol_turbo"
+      },
+      "transmission": "Aisin 8AT",
+      "source_ids": [
+        "geely_monjaro_global"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Geely official global page confirms 2.0TD high-power engine and Aisin 8-speed automatic. Exact displacement, engine code and drive configuration require destination-specific technical sheet."
+    },
+    {
+      "model_id": "GEELY_OKAVANGO",
+      "market": "Global export",
+      "engine": {
+        "family": "2.0TD direct-injection turbo",
+        "displacement_cc": null,
+        "fuel": "petrol_turbo"
+      },
+      "transmission": "7-speed wet DCT",
+      "source_ids": [
+        "geely_okavango_global",
+        "geely_okavango_panama"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Geely official product page confirms 2.0TD and 7DCT; regional export launch confirms 2.0TD upgrade. Displacement and engine code remain null."
+    },
+    {
+      "model_id": "GEELY_STARRAY",
+      "market": "Global export",
+      "engine": {
+        "family": "2.0TD turbo",
+        "displacement_cc": null,
+        "fuel": "petrol_turbo"
+      },
+      "transmission": "7-speed wet DCT",
+      "drive": "2WD",
+      "source_ids": [
+        "geely_starray_global"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Geely official global page identifies 2.0TD 218 hp/325 Nm, 7DCT and 2WD. Exact displacement and engine code are not published on the retrieved page."
+    },
+    {
+      "model_id": "GEELY_AZKARRA",
+      "market": "Global export",
+      "engine": {
+        "family": "1.5TD turbo direct injection",
+        "displacement_cc": null,
+        "fuel": "petrol_mild_hybrid_48v"
+      },
+      "transmission": "7-speed wet DCT",
+      "source_ids": [
+        "geely_azkarra_global"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Geely official global page confirms 1.5TD and 7DCT; 48V mild-hybrid status is market/grade-specific and must be checked against the destination brochure."
+    }
+  ],
+  "source_register": {
+    "geely_coolray_global": {
+      "publisher": "Geely Auto Global",
+      "url": "https://global.geely.com/models/new-coolray",
+      "locator": "Coolray 1.5TD, 174 hp/290 Nm, 7-speed wet DCT"
+    },
+    "geely_coolray_philippines": {
+      "publisher": "Geely Auto Global",
+      "url": "https://global.geely.com/en/news/2019/coolray-launch-philippines",
+      "locator": "Coolray 1.5L turbo direct injection, 130 kW/255 Nm, 7-speed wet DCT"
+    },
+    "geely_emgrand_2021_global": {
+      "publisher": "Geely Auto Global",
+      "url": "https://global.geely.com/en/news/2021/geely-launches-fourth-generation-emgrand",
+      "locator": "4th-generation Emgrand 1.5L four-cylinder DVVT, 84 kW/147 Nm; 5MT/CVT"
+    },
+    "geely_emgrand_2025_specs": {
+      "publisher": "Geely Auto Global",
+      "url": "https://global.geely.com/-/media/project/web-portal/parallel-car/dihao/the-4th-generation-emgrand-2025-specification-table.pdf#page=1",
+      "locator": "2025 Emgrand 1.5D, 5MT and 8CVT"
+    },
+    "geely_monjaro_global": {
+      "publisher": "Geely Auto Global",
+      "url": "https://www.geely.com/models/monjaro",
+      "locator": "Monjaro 2.0TD high-power engine and Aisin 8-speed automatic"
+    },
+    "geely_okavango_global": {
+      "publisher": "Geely Auto Global",
+      "url": "https://global.geely.com/en/models/okavango",
+      "locator": "Okavango 2.0TD direct-injection engine and 7-speed wet DCT"
+    },
+    "geely_okavango_panama": {
+      "publisher": "Geely Auto Global",
+      "url": "https://global.geely.com/en/news/2024/geely-okavango-launch-panama",
+      "locator": "2024 Okavango export 2.0TD powertrain"
+    },
+    "geely_starray_global": {
+      "publisher": "Geely Auto Global",
+      "url": "https://global.geely.com/models/starray",
+      "locator": "Starray 2.0TD 218 hp/325 Nm, 7DCT, 2WD"
+    },
+    "geely_azkarra_global": {
+      "publisher": "Geely Auto Global",
+      "url": "https://global.geely.com/en/models/azkarra",
+      "locator": "Azkarra 1.5TD and 7-speed wet DCT"
+    }
+  },
+  "not_yet_researched": [
+    "GEELY_ATLAS",
+    "GEELY_GEOMETRY_C",
+    "GEELY_GX3_PRO"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Geely Batch 033 contains six partially researched canonical model families; three remain queued.",
+    "Geely 1.5TD and 2.0TD are family labels, not unique engine codes; exact engine codes and displacements remain null where the official page does not publish them.",
+    "Coolray output varies between 2019 export and later global grades; retain destination/year-specific output values.",
+    "Geely platform families and brand-level model aliases are not used to infer fitment or model-code equivalence.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

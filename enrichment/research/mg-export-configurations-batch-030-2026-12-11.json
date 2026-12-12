@@ -1,0 +1,246 @@
+{
+  "batch_id": "MG-EXPORT-CONFIGURATIONS-BATCH-030-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "MG_4_EV",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MG_HS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MG_MARVEL_R",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MG_MG3",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MG_MG4",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MG_MG5",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MG_MG6",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MG_RX5",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MG_RX8",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MG_TF",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MG_ZS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MG_ZS_EV",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "MG_MG3",
+      "generation": "All-new MG3 Hybrid+",
+      "market": "Europe 2024",
+      "powertrain": {
+        "engine_family": "1.5L Atkinson-cycle petrol",
+        "displacement_cc": null,
+        "motor_power_kw": 100,
+        "battery_kwh": 1.83,
+        "combined_power_kw": 143
+      },
+      "transmission": "3-speed automatic",
+      "drive": "FWD",
+      "source_ids": [
+        "mg3_hybrid_2024_press"
+      ],
+      "status": "DOCUMENTED_HYBRID_CONFIGURATION",
+      "notes": "MG official launch data documents a 1.5L Atkinson petrol engine, 100 kW electric motor, 1.83 kWh battery, 143 kW combined output and 3-speed automatic. Exact engine code and displacement remain null."
+    },
+    {
+      "model_id": "MG_MG4",
+      "generation": "MG4 EV / MSP platform",
+      "market": "Europe 2024–2026",
+      "variants": [
+        {
+          "battery_kwh": 51,
+          "battery_chemistry": "LFP",
+          "motor_power_kw": 125,
+          "drive": "RWD"
+        },
+        {
+          "battery_kwh": 64,
+          "battery_chemistry": "NMC",
+          "motor_power_kw": 150,
+          "drive": "RWD"
+        },
+        {
+          "battery_kwh": 77,
+          "battery_chemistry": "NMC",
+          "motor_power_kw": 180,
+          "drive": "RWD"
+        },
+        {
+          "battery_kwh": 64,
+          "battery_chemistry": "NMC",
+          "motor_power_kw": 320,
+          "drive": "AWD dual motor"
+        }
+      ],
+      "transmission": "single-speed reduction gear",
+      "source_ids": [
+        "mg4_europe_launch",
+        "mg4_2024_technical_sheet",
+        "mg4_2026_europe"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "MG official sources identify 51/64/77 kWh battery variants, LFP/NMC chemistry and RWD/dual-motor AWD. 320 kW is XPOWER dual-motor AWD; do not treat it as a single-motor configuration."
+    },
+    {
+      "model_id": "MG_MG5",
+      "generation": "MG5 Electric",
+      "market": "Europe launch",
+      "variants": [
+        {
+          "battery_kwh": 50.3,
+          "motor_power_kw": 130,
+          "drive": "FWD"
+        },
+        {
+          "battery_kwh": 61.1,
+          "motor_power_kw": 115,
+          "drive": "FWD"
+        }
+      ],
+      "transmission": "single-speed reduction gear",
+      "source_ids": [
+        "mg5_electric_launch"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "MG official launch data identifies Standard Range 50.3 kWh / 130 kW and Long Range 61.1 kWh / 115 kW; front-wheel drive. These battery/motor pairings are market/grade-specific."
+    },
+    {
+      "model_id": "MG_ZS_EV",
+      "generation": "ZS EV / 2021 facelift",
+      "market": "Europe",
+      "variants": [
+        {
+          "battery_kwh": 50.3,
+          "motor_power_kw": 130,
+          "drive": "FWD"
+        },
+        {
+          "battery_kwh": 70,
+          "motor_power_kw": 115,
+          "drive": "FWD"
+        }
+      ],
+      "transmission": "single-speed reduction gear",
+      "source_ids": [
+        "mg_zs_ev_2021_update"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "MG official 2021 release documents Standard Range 50.3 kWh / 130 kW and Long Range 70 kWh / 115 kW, both front-wheel drive. Earlier 44.5 kWh / 105 kW ZS EV is a separate pre-facelift configuration."
+    },
+    {
+      "model_id": "MG_ZS",
+      "generation": "ZS ICE / European 2022",
+      "market": "France/Europe",
+      "engine_options": [
+        {
+          "family": "1.5 VTi-Tech",
+          "displacement_cc": null,
+          "fuel": "petrol"
+        },
+        {
+          "family": "1.0 T-GDI",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmissions": [
+        "5MT",
+        "6MT",
+        "6AT"
+      ],
+      "source_ids": [
+        "mg_zs_2022_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "MG France official release identifies 1.5 VTi-Tech and 1.0 T-GDI with manual/automatic grades. Exact displacement and engine codes remain unassigned in this evidence pass."
+    }
+  ],
+  "source_register": {
+    "mg3_hybrid_2024_press": {
+      "publisher": "MG Motor Europe",
+      "url": "https://news.mgmotor.eu/press/global-premiere-of-the-all-new-mg3/",
+      "locator": "MG3 Hybrid+ 1.5L Atkinson petrol, 100 kW electric motor, 1.83 kWh battery, 143 kW combined, 3-speed automatic, FWD"
+    },
+    "mg4_europe_launch": {
+      "publisher": "MG Motor Europe",
+      "url": "https://www.mgmotor.eu/media-centre/press-releases/mg4-electric-celebrates-its-european-launch",
+      "locator": "MG4 EV 51 kWh LFP / 64 kWh NMC, 125/150 kW, RWD"
+    },
+    "mg4_2024_technical_sheet": {
+      "publisher": "MG Motor Europe",
+      "url": "https://cdn.mgmotor.eu/files/Fiche-produit-MG4-au-01-01-24.pdf#page=2",
+      "locator": "MG4 51/64/77 kWh batteries, 125/150/180 kW single motor and 320 kW XPOWER dual motor"
+    },
+    "mg4_2026_europe": {
+      "publisher": "MG Motor Europe",
+      "url": "https://media.mgmotor.eu/MG4_EV_Brochure_Aug_2026.pdf#page=6",
+      "locator": "Current MG4 64/77 kWh variants and MSP platform; XPOWER dual-motor AWD"
+    },
+    "mg5_electric_launch": {
+      "publisher": "MG Motor Europe",
+      "url": "https://news.mgmotor.eu/press/new-mg5-electric-worlds-first-all-electric-station-wagon/",
+      "locator": "MG5 Electric 50.3 kWh/130 kW Standard Range and 61.1 kWh/115 kW Long Range, FWD"
+    },
+    "mg_zs_ev_2021_update": {
+      "publisher": "MG Motor Europe",
+      "url": "https://news.mgmotor.eu/press/2021-mg-zs-ev-renewed-design-longer-range-and-more-technology/",
+      "locator": "ZS EV 50.3 kWh/130 kW Standard Range and 70 kWh/115 kW Long Range; FWD"
+    },
+    "mg_zs_2022_specs": {
+      "publisher": "MG Motor France",
+      "url": "https://news.mgmotor.eu/wp-content/uploads/2022/06/CP-MG-Motor-poursuit-son-plan-de-croissance-en-France.pdf#page=2",
+      "locator": "ZS ICE 1.5 VTi-Tech and 1.0 T-GDI; manual and automatic grades"
+    }
+  },
+  "not_yet_researched": [
+    "MG_4_EV",
+    "MG_HS",
+    "MG_MARVEL_R",
+    "MG_MG6",
+    "MG_RX5",
+    "MG_RX8",
+    "MG_TF"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "MG Batch 030 includes five partially researched canonical models; seven remain queued.",
+    "MG ICE, hybrid and BEV variants are kept in separate powertrain records; electric motor/battery identifiers are not treated as combustion engine codes.",
+    "Battery capacity, chemistry, motor power, driven axle and model year must remain separate EV configuration fields.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

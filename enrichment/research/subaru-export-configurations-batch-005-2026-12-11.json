@@ -1,0 +1,670 @@
+{
+  "batch_id": "SUBARU-EXPORT-CONFIGURATIONS-BATCH-005-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "SUBARU_BRZ",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_EXIGA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_FORESTER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_IMPREZA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_JUSTY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_LEGACY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_LEVORG",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_OUTBACK",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_SAMBAR",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_TRIBECA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_WRX",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_WRX_STI",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUBARU_XV_CROSSTREK",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "SUBARU_BRZ",
+      "model_codes": [
+        "ZC6",
+        "ZD8"
+      ],
+      "variants": [
+        {
+          "code": "ZC6",
+          "engine": "FA20",
+          "displacement_cc": 1998,
+          "drive": "RWD",
+          "transmissions": [
+            "6MT",
+            "6AT"
+          ]
+        },
+        {
+          "code": "ZD8",
+          "engine": "FA24",
+          "displacement_cc": 2387,
+          "drive": "RWD",
+          "transmissions": [
+            "6MT",
+            "E-6AT"
+          ]
+        }
+      ],
+      "source_ids": [
+        "subaru_brZ_zc6_catalogue",
+        "subaru_brZ_zd8_specs",
+        "subaru_brZ_manual"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "ZC6 and ZD8 are separate generations; do not merge FA20 2.0L with FA24 2.4L."
+    },
+    {
+      "model_id": "SUBARU_IMPREZA",
+      "model_codes": [
+        "GP7",
+        "GU7"
+      ],
+      "variants": [
+        {
+          "code": "GP7",
+          "engine": "FB20",
+          "displacement_cc": 1995,
+          "drive": "AWD",
+          "production_period": "2011-12 to 2016-10 (representative 2012/2015 grades)"
+        },
+        {
+          "code": "GU7",
+          "engine": "FB20",
+          "displacement_cc": 1995,
+          "production_period": "2023 onward (representative 2026 grade)"
+        }
+      ],
+      "source_ids": [
+        "subaru_impreza_gp7_catalogue",
+        "subaru_impreza_gu7_catalogue"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Representative Japanese domestic specifications; export-market grades and drive options must be resolved separately."
+    },
+    {
+      "model_id": "SUBARU_XV_CROSSTREK",
+      "model_codes": [
+        "GP7",
+        "GUE",
+        "GUF"
+      ],
+      "variants": [
+        {
+          "code": "GP7",
+          "engine": "FB20",
+          "displacement_cc": 1995,
+          "drive": "AWD",
+          "production_period": "2012-10 to 2017-04 (representative 2015 grade)"
+        },
+        {
+          "code": "GUE",
+          "engine": "FB20",
+          "displacement_cc": 1995,
+          "production_period": "2024-2026 model code family"
+        },
+        {
+          "code": "GUF",
+          "engine": "FB25",
+          "displacement_cc": null,
+          "production_period": "2026 model code family"
+        }
+      ],
+      "source_ids": [
+        "subaru_xv_gp7_catalogue",
+        "subaru_model_code_reference"
+      ],
+      "status": "PARTIAL_DOCUMENTED_CONFIGURATION",
+      "notes": "GP7 is source-backed at 1,995 cc. Current GUE/GUF code families are from official model-code data; exact displacement for FB25 is not asserted in this record pending primary technical sheet."
+    },
+    {
+      "model_id": "SUBARU_FORESTER",
+      "model_codes": [
+        "SJ5",
+        "SJG",
+        "SK5"
+      ],
+      "variants": [
+        {
+          "code": "SJ5",
+          "engine": "FB20",
+          "displacement_cc": 1995,
+          "drive": "AWD",
+          "production_period": "2012-11 onward"
+        },
+        {
+          "code": "SJG",
+          "engine": "FA20",
+          "displacement_cc": 1998,
+          "drive": "AWD",
+          "production_period": "2012-11 onward"
+        },
+        {
+          "code": "SK5",
+          "engine": "CB18",
+          "displacement_cc": 1795,
+          "drive": "AWD",
+          "production_period": "2020-10 representative grade"
+        }
+      ],
+      "source_ids": [
+        "subaru_forester_sj5_sjg_catalogue",
+        "subaru_forester_sk5_catalogue",
+        "subaru_forester_official_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "SJ5 FB20 and SJG FA20 are separate 2.0L naturally aspirated/turbo configurations; SK5 CB18 is a separate 1.8L turbo configuration."
+    },
+    {
+      "model_id": "SUBARU_LEVORG",
+      "model_codes": [
+        "VM4",
+        "VMG",
+        "VN"
+      ],
+      "variants": [
+        {
+          "code": "VM4",
+          "engine": "FB16",
+          "displacement_cc": 1599,
+          "drive": "AWD",
+          "transmission": "Lineartronic CVT",
+          "production_period": "2014-06 onward"
+        },
+        {
+          "code": "VMG",
+          "engine": "FA20",
+          "displacement_cc": 1998,
+          "drive": "AWD",
+          "transmission": "Sport Lineartronic CVT",
+          "production_period": "2014-06 onward"
+        }
+      ],
+      "source_ids": [
+        "subaru_levorg_vm4_vmG_catalogue",
+        "subaru_levorg_specs",
+        "subaru_levorg_manual"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "VN is a separate generation from VM; do not propagate VM4/VMG engines to VN without its own model-specific engine sheet."
+    },
+    {
+      "model_id": "SUBARU_WRX",
+      "model_codes": [
+        "VA",
+        "VB"
+      ],
+      "variants": [
+        {
+          "code": "VA",
+          "engine": null,
+          "displacement_cc": null,
+          "production_period": "2014-08 to 2020-08"
+        },
+        {
+          "code": "VB",
+          "engine": null,
+          "displacement_cc": null,
+          "production_period": "2022-02 onward"
+        }
+      ],
+      "source_ids": [
+        "subaru_wrx_manual"
+      ],
+      "status": "IDENTITY_ONLY",
+      "notes": "Official owner-manual index verifies VA/VB model-code series and revision years; engine/market/gearbox crosswalk intentionally left open."
+    },
+    {
+      "model_id": "SUBARU_WRX_STI",
+      "model_codes": [
+        "GR",
+        "GV",
+        "VA"
+      ],
+      "variants": [
+        {
+          "code": "GR/GV",
+          "engine": null,
+          "displacement_cc": null,
+          "production_period": "2007-10 onward"
+        }
+      ],
+      "source_ids": [
+        "subaru_wrx_manual"
+      ],
+      "status": "IDENTITY_ONLY",
+      "notes": "Official owner-manual index confirms GR/GV and VA series; engine and market-specific configuration require separate grade/market sources."
+    },
+    {
+      "model_id": "SUBARU_EXIGA",
+      "family": "YA / YAM",
+      "model_codes": [
+        "YA4",
+        "YA5",
+        "YAM"
+      ],
+      "variants": [
+        {
+          "code": "YA4",
+          "engine": "EJ20",
+          "displacement_cc": 1994,
+          "market": "Japan",
+          "production_period": "2008-04 to 2010-08"
+        },
+        {
+          "code": "YA5",
+          "engine": "EJ20",
+          "displacement_cc": 1994,
+          "market": "Japan",
+          "production_period": "2008-04 to 2015-04"
+        },
+        {
+          "code": "YAM",
+          "engine": "FB25",
+          "displacement_cc": 2498,
+          "market": "Japan",
+          "production_period": "2012-05 to 2015-04"
+        }
+      ],
+      "source_ids": [
+        "subaru_exiga_astemo_catalogue"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Astemo's 2026 Subaru application catalogue maps YA4/YA5 to EJ20 2.0L and YAM to FB25 2.5L with the stated production intervals. Supplier catalogue evidence; exact trim, transmission and market variants are not inferred."
+    },
+    {
+      "model_id": "SUBARU_JUSTY",
+      "family": "M900F / M910F",
+      "model_codes": [
+        "M900F",
+        "M910F"
+      ],
+      "variants": [
+        {
+          "code": "M900F",
+          "engine": "1KR-FE",
+          "displacement_cc": 996,
+          "drive": "2WD",
+          "transmissions": [
+            "CVT"
+          ]
+        },
+        {
+          "code": "M900F",
+          "engine": "1KR-VET",
+          "displacement_cc": 996,
+          "drive": "2WD",
+          "transmissions": [
+            "CVT"
+          ],
+          "grade_scope": "turbo grades"
+        },
+        {
+          "code": "M910F",
+          "engine": "1KR-FE",
+          "displacement_cc": 996,
+          "drive": "4WD",
+          "transmissions": [
+            "CVT"
+          ]
+        },
+        {
+          "code": "M910F",
+          "engine": "1KR-VET",
+          "displacement_cc": 996,
+          "drive": "4WD",
+          "transmissions": [
+            "CVT"
+          ],
+          "grade_scope": "turbo grades"
+        }
+      ],
+      "source_ids": [
+        "subaru_justy_2017_official_specs",
+        "subaru_justy_2020_official_catalogue"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Subaru's official 2017 vehicle environment sheet identifies M900F/M910F with 1KR-FE and 1KR-VET, 996 cc; M900F is 2WD and M910F 4WD. Grade-specific turbo/non-turbo combinations must be checked against the model-year catalogue."
+    },
+    {
+      "model_id": "SUBARU_LEGACY",
+      "family": "BN/BS and BM/BR",
+      "model_codes": [
+        "BN9",
+        "BS9",
+        "BRM"
+      ],
+      "variants": [
+        {
+          "code": "BN9",
+          "engine": "FB25",
+          "displacement_cc": 2498,
+          "drive": "AWD",
+          "transmissions": [
+            "CVT"
+          ],
+          "market": "Japan",
+          "production_period": "from 2014-10"
+        },
+        {
+          "code": "BS9",
+          "engine": "FB25",
+          "displacement_cc": 2498,
+          "drive": "AWD",
+          "transmissions": [
+            "CVT"
+          ],
+          "market": "Japan",
+          "production_period": "from 2014-10"
+        },
+        {
+          "code": "BRM",
+          "engine": "FB25",
+          "displacement_cc": 2498,
+          "drive": "AWD",
+          "transmissions": [
+            "CVT"
+          ],
+          "market": "Japan",
+          "production_period": "2013"
+        }
+      ],
+      "source_ids": [
+        "subaru_legacy_bn9_official_specs",
+        "subaru_legacy_brm_official_specs",
+        "subaru_legacy_owner_manual_index"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Subaru's official catalogue identifies BN9 Legacy B4 and BRM Legacy Touring Wagon with FB25 2,498 cc; official model-year list identifies BN/BS (2014 onward) and BM/BR preceding series. Do not infer all Legacy body styles or markets share the same engine."
+    },
+    {
+      "model_id": "SUBARU_OUTBACK",
+      "family": "BS / BT",
+      "model_codes": [
+        "BS9",
+        "BT9"
+      ],
+      "variants": [
+        {
+          "code": "BS9",
+          "engine": "FB25",
+          "displacement_cc": 2498,
+          "drive": "AWD",
+          "transmissions": [
+            "CVT"
+          ],
+          "market": "Japan",
+          "production_period": "2014-10 to 2021-03"
+        },
+        {
+          "code": "BT9",
+          "engine": "FB25",
+          "displacement_cc": 2498,
+          "drive": "AWD",
+          "transmissions": [
+            "CVT"
+          ],
+          "market": "China-specific 2023 model-code example"
+        }
+      ],
+      "source_ids": [
+        "subaru_outback_bs9_official_specs",
+        "subaru_outback_bt9_service_manual",
+        "subaru_legacy_owner_manual_index"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Subaru's official catalogue identifies BS9 with FB25 2,498 cc AWD/CVT. The 2023 BT9 China service-manual example also decodes 2.5L AWD FB25/CVT. Other BT destinations and engines are not inferred from this China-specific model-code example."
+    },
+    {
+      "model_id": "SUBARU_TRIBECA",
+      "family": "B9 / WX",
+      "model_codes": [
+        "WXEBY2U"
+      ],
+      "variants": [
+        {
+          "code": "WXEBY2U",
+          "engine": "EZ30",
+          "displacement_cc": 3000,
+          "drive": "AWD",
+          "transmissions": [
+            "5AT"
+          ],
+          "market": "USA/Canada",
+          "production_period": "2007 model year"
+        }
+      ],
+      "source_ids": [
+        "subaru_tribeca_b9_service_manual"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "2007 B9 Tribeca service-manual identification decodes WXEBY2U as 3.0L AWD, USA/Canada destination, five-seat grade and 5AT; engine family EZ30. This is one market/year-specific example, not all Tribeca variants."
+    },
+    {
+      "profile_key": "SUBARU_SAMBAR_S500J_S510J_TRUCK_001",
+      "canonical_model_id": "SUBARU_SAMBAR",
+      "family": "Sambar Truck S500J/S510J (Daihatsu-supplied OEM generation)",
+      "market_scope": "Japan-market high-roof / Grand Cab truck grades in Subaru's 2018 specification",
+      "production_period": "2018-06 specification snapshot; exact build-date boundaries not stated in source",
+      "model_codes": [
+        "S500J",
+        "S510J"
+      ],
+      "engine_options": [
+        {
+          "code": "KF",
+          "displacement_cc": 658,
+          "fuel": "petrol",
+          "cylinders": 3,
+          "configuration": "DOHC"
+        }
+      ],
+      "drivetrain_options": [
+        "2WD",
+        "AWD"
+      ],
+      "transmission_options": [
+        "5-speed manual",
+        "4-speed automatic"
+      ],
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_2018_JAPAN_TRUCK_SPEC",
+      "source_ids": [
+        "subaru_sambar_2018_truck_environment_specs",
+        "subaru_sambar_2012_oem_change"
+      ],
+      "notes": "Subaru's June 2018 Sambar Truck environmental specification identifies EBD-S500J (2WD) and EBD-S510J (AWD), KF 658 cc inline-three DOHC petrol, and 5MT/4AT combinations. Subaru's 2012 launch release states the redesigned Sambar range was OEM-supplied by Daihatsu. This is a scoped later-generation truck profile only; it must not overwrite or be generalized to earlier Subaru-developed rear-engine Sambar truck/van/Dias configurations, or to the Sambar Van."
+    }
+  ],
+  "source_register": {
+    "subaru_brZ_zc6_catalogue": {
+      "publisher": "SUBARU official vehicle catalogue",
+      "url": "https://ucar.subaru.jp/img/catalog/201502_brz.pdf#page=6",
+      "locator": "ZC6, FA20 1,998 cc, RWD, 6MT/6AT"
+    },
+    "subaru_brZ_zd8_specs": {
+      "publisher": "SUBARU official specification sheet",
+      "url": "https://www.subaru.jp/brz/specification/docs/specifications.pdf#page=1",
+      "locator": "ZD8, FA24 2,387 cc, RWD, 6MT/E-6AT"
+    },
+    "subaru_brZ_manual": {
+      "publisher": "SUBARU official owner manual index",
+      "url": "https://www.subaru.jp/dealerservice/ownersmanual/brz/",
+      "locator": "ZC and ZD series and release dates"
+    },
+    "subaru_impreza_gp7_catalogue": {
+      "publisher": "SUBARU official vehicle catalogue",
+      "url": "https://ucar.subaru.jp/php/catalog/grade.php?cat_id=10078691",
+      "locator": "Impreza Sport GP7, FB20 1,995 cc, representative 2012 grade"
+    },
+    "subaru_impreza_gu7_catalogue": {
+      "publisher": "SUBARU official vehicle catalogue",
+      "url": "https://ucar.subaru.jp/php/catalog/grade.php?cat_id=10165118",
+      "locator": "Impreza GU7, FB20 1,995 cc, representative 2026 grade"
+    },
+    "subaru_xv_gp7_catalogue": {
+      "publisher": "SUBARU official vehicle catalogue",
+      "url": "https://ucar.subaru.jp/php/catalog/grade.php?cat_id=10100332",
+      "locator": "XV GP7, FB20 1,995 cc, representative 2015 grade"
+    },
+    "subaru_model_code_reference": {
+      "publisher": "JDM History (secondary transcription of MLIT model-code data)",
+      "url": "https://jdmhistory.co.uk/specs/subaru",
+      "locator": "Current Subaru model-code families GUE/GUF and other generation code families; use as discovery only, not final source for engine assignments"
+    },
+    "subaru_forester_sj5_sjg_catalogue": {
+      "publisher": "SUBARU official vehicle catalogue",
+      "url": "https://ucar.subaru.jp/img/catalog/201411_for.pdf#page=7",
+      "locator": "Forester SJ5 FB20 1,995 cc; SJG FA20 1,998 cc; AWD"
+    },
+    "subaru_forester_sk5_catalogue": {
+      "publisher": "SUBARU official vehicle catalogue",
+      "url": "https://ucar.subaru.jp/php/catalog/grade.php?cat_id=10132246",
+      "locator": "Forester SK5, CB18 1,795 cc, 2020 representative grade"
+    },
+    "subaru_forester_official_specs": {
+      "publisher": "SUBARU official model specification page",
+      "url": "https://www.subaru.jp/forester/specification/",
+      "locator": "Current Forester specifications and model documentation"
+    },
+    "subaru_levorg_vm4_vmG_catalogue": {
+      "publisher": "SUBARU official vehicle catalogue",
+      "url": "https://ucar.subaru.jp/img/catalog/201905_lev.pdf#page=8",
+      "locator": "Levorg VM4 FB16 1,599 cc; FA20 1,998 cc; AWD"
+    },
+    "subaru_levorg_specs": {
+      "publisher": "SUBARU official specification sheet",
+      "url": "https://sp.subaru.jp/levorg/levorg/content/spec/pdf/levorg_specifications.pdf#page=1",
+      "locator": "Levorg engine specifications: FB16 1,599 cc and FA20 1,998 cc"
+    },
+    "subaru_levorg_manual": {
+      "publisher": "SUBARU official owner manual index",
+      "url": "https://www.subaru.jp/dealerservice/ownersmanual/levorg/",
+      "locator": "VM and VN series and release dates"
+    },
+    "subaru_wrx_manual": {
+      "publisher": "SUBARU official owner manual index",
+      "url": "https://www.subaru.jp/dealerservice/ownersmanual/wrx/",
+      "locator": "WRX VA/VB, WRX STI GR/GV and Impreza WRX GH/GE/GR model-code and year groupings"
+    },
+    "subaru_exiga_astemo_catalogue": {
+      "publisher": "Astemo aftermarket application catalogue",
+      "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/Astemo_EMSCatalog_2026.pdf#page=58",
+      "locator": "Exiga YA4/YA5 with EJ20 2,000 cc and YAM with FB25 2,500 cc; production dates 2008.04–2015.04."
+    },
+    "subaru_justy_2017_official_specs": {
+      "publisher": "SUBARU Corporation",
+      "url": "https://www.subaru.co.jp/products/car-info/pdf/justy_170209.pdf#page=1",
+      "locator": "Official Justy grade sheet: M900F/M910F; 1KR-FE and 1KR-VET; 0.996L; 2WD/4WD."
+    },
+    "subaru_justy_2020_official_catalogue": {
+      "publisher": "SUBARU official catalogue archive",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2020/09/Subaru-Justy-2020-JPN.pdf#page=23",
+      "locator": "2020 Justy Japan catalogue: M900F/M910F; 1KR-FE and 1KR-VET 996 cc; 2WD/4WD and CVT."
+    },
+    "subaru_legacy_bn9_official_specs": {
+      "publisher": "SUBARU official catalogue",
+      "url": "https://ucar.subaru.jp/php/catalog/grade.php?baitai=iphone&cat_id=10093751",
+      "locator": "2014-10 Legacy B4 BN9 with FB25 2,498 cc, AWD and CVT."
+    },
+    "subaru_legacy_brm_official_specs": {
+      "publisher": "SUBARU official catalogue",
+      "url": "https://ucar.subaru.jp/php/catalog/grade.php?baitai=iphone&cat_id=10082866",
+      "locator": "2013-05 Legacy Touring Wagon BRM with FB25 2,498 cc."
+    },
+    "subaru_legacy_owner_manual_index": {
+      "publisher": "SUBARU Corporation",
+      "url": "https://www.subaru.jp/dealerservice/ownersmanual/legacy/",
+      "locator": "Official model-year/type index: BN/BS from 2014-10, BM/BR from 2009-05 and earlier BL/BP series."
+    },
+    "subaru_outback_bs9_official_specs": {
+      "publisher": "SUBARU official catalogue",
+      "url": "https://ucar.subaru.jp/php/catalog/grade.php?cat_id=10099515",
+      "locator": "2015-10 Outback BS9 with FB25 2,498 cc; model generation BS from 2014-10 to 2021-03."
+    },
+    "subaru_outback_bt9_service_manual": {
+      "publisher": "SUBARU service manual mirror",
+      "url": "https://jdmfsm.info/Auto/Japan/Subaru/Legacy_Outback/2023/2023%20Service%20Manual%20HTML/contents/data/sa06/sa06679f70.html",
+      "locator": "2023 China-specific BT9 model-code examples decode 2.5L AWD, FB25, CVT and destination."
+    },
+    "subaru_tribeca_b9_service_manual": {
+      "publisher": "SUBARU service manual mirror",
+      "url": "https://jdmfsm.info/Auto/Japan/Subaru/Tribeca/WX%20B9%20Tribeca%20Tribeca%20%282006-2014%29/2007%20B9%20Tribeca%20WX%20Service%20Manual%20USDM/GENERAL%20INFORMATION%20SECTION.pdf#page=12",
+      "locator": "2007 B9 Tribeca model number WXEBY2U: 3.0L AWD, US/Canada destination, 5-seat grade, 5AT; EZ30 engine."
+    },
+    "subaru_sambar_2018_truck_environment_specs": {
+      "publisher": "Subaru Corporation",
+      "url": "https://www.subaru.co.jp/products/car-info/pdf/sam_track_180605.pdf#page=1",
+      "locator": "June 2018 Sambar Truck environmental specification: S500J/S510J; KF 0.658 L; 2WD/AWD; 5MT/4AT."
+    },
+    "subaru_sambar_2012_oem_change": {
+      "publisher": "Subaru Corporation",
+      "url": "https://www.subaru.co.jp/news/archives/12_04_06/12_04_02.html",
+      "locator": "2 April 2012 redesigned Sambar launch; Subaru confirms truck and van supplied by Daihatsu under OEM agreement."
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "This batch contains source-backed representative Japanese domestic configurations and model-code evidence; it is not an exhaustive export-market matrix.",
+    "Do not generalize Japanese grades, AWD, transmission or engine choices to all export destinations.",
+    "Legacy, Outback, Exiga, Justy, Sambar and Tribeca remain queued for separate evidence collection.",
+    "All records remain research-only; no parts fitment or production eligibility is created.",
+    "Five additional evidence profiles added on 2026-12-11 for Exiga, Justy, Legacy, Outback and Tribeca. Sambar remains explicitly unprofiled. Evidence remains partial, market/model-year scoped and pending review."
+  ],
+  "next_manufacturer_sequence": [
+    "HONDA",
+    "MAZDA",
+    "MITSUBISHI",
+    "SUZUKI",
+    "ISUZU",
+    "DAIHATSU",
+    "HYUNDAI",
+    "KIA",
+    "ALL_REMAINING_MANUFACTURERS"
+  ]
+}

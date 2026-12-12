@@ -1,0 +1,180 @@
+{
+  "checkpoint_id": "VM-RES20-FLUIDS-ENGINE-TRANS-REVIEW-HANDOFF-2026-12-12",
+  "task_id": "task-gemini-20261210T063739Z-ffe45f",
+  "scope": [
+    "fluids_engine_trans"
+  ],
+  "review_status": "PENDING_INDEPENDENT_REVIEW",
+  "research_pass_closed": true,
+  "reservation_retained": true,
+  "production_eligible": false,
+  "independently_verified_records": 0,
+  "records_count": 21,
+  "model_count": 20,
+  "candidate_models": [
+    "ALFA_ROMEO_147",
+    "ALFA_ROMEO_156",
+    "ALFA_ROMEO_4C",
+    "ALFA_ROMEO_GIULIA",
+    "ALFA_ROMEO_GIULIETTA",
+    "ALFA_ROMEO_MITO",
+    "ALFA_ROMEO_STELVIO",
+    "ASHOK_LEYLAND_BOSS",
+    "ASHOK_LEYLAND_DOST",
+    "AUDI_A1"
+  ],
+  "unresolved_models": [
+    "ALFA_ROMEO_159",
+    "ALFA_ROMEO_166",
+    "ALFA_ROMEO_TONALE",
+    "ASHOK_LEYLAND_CAPTAIN",
+    "ASHOK_LEYLAND_ECOMET",
+    "ASHOK_LEYLAND_LYNX",
+    "ASHOK_LEYLAND_MITR",
+    "ASHOK_LEYLAND_OYSTER",
+    "ASHOK_LEYLAND_PARTNER",
+    "ASHOK_LEYLAND_VIKING"
+  ],
+  "inputs": [
+    "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/gemini-res20-fluids-checkpoint-001-2026-12-12.json",
+    "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/gemini-res20-fluids-checkpoint-002-2026-12-12.json"
+  ],
+  "model_status": [
+    {
+      "model_id": "ALFA_ROMEO_147",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-001",
+        "VM-RES20-002",
+        "VM-RES20-003"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_156",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-018",
+        "VM-RES20-019",
+        "VM-RES20-020",
+        "VM-RES20-021"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_159",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ALFA_ROMEO_166",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ALFA_ROMEO_4C",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-004",
+        "VM-RES20-005",
+        "VM-RES20-006"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_GIULIA",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-007",
+        "VM-RES20-008",
+        "VM-RES20-009"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_GIULIETTA",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-010"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_MITO",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-011"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_STELVIO",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-012",
+        "VM-RES20-013"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_TONALE",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_BOSS",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-014"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_CAPTAIN",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_DOST",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-015"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_ECOMET",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_LYNX",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_MITR",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_OYSTER",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_PARTNER",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_VIKING",
+      "status": "UNRESOLVED",
+      "record_ids": []
+    },
+    {
+      "model_id": "AUDI_A1",
+      "status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "record_ids": [
+        "VM-RES20-016",
+        "VM-RES20-017"
+      ]
+    }
+  ],
+  "review_constraints": [
+    "No verification credit; 21 unique candidate records, not necessarily atomic. Compound records and grouping across configurations require normalization.",
+    "Original source access failures preserved; direct OEM corroboration, exact engine/transmission applicability and refill vs total distinctions required.",
+    "Preserve 20 model reservation pending review. Do not redispatch the same research pass or promote records."
+  ]
+}

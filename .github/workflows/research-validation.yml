@@ -1,0 +1,513 @@
+name: VINMERGE Research Branch Validation
+
+on:
+  push:
+    branches:
+      - research/audit-continuation-2026-12-11
+    paths:
+      - 'enrichment/research/**'
+      - 'orchestration/ledger/**'
+      - 'scripts/**'
+      - 'docs/**'
+      - '.github/workflows/research-validation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vinmerge-research-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout authoritative research branch and Git LFS objects
+        uses: actions/checkout@v4
+        with:
+          ref: research/audit-continuation-2026-12-11
+          lfs: true
+          fetch-depth: 0
+
+      - name: Fetch JDM evidence-pilot source branch
+        run: git fetch --no-tags origin refs/heads/enrich/evidence-pilot-jdm-2026-12-06:refs/remotes/origin/enrich/evidence-pilot-jdm-2026-12-06
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regression-test escaped transmission audit regexes
+        run: python -m unittest discover -s tests -p 'test_identifier_audit_regex_regression.py' -v
+
+      - name: Validate JSON parsing for research ledger and all batch files
+        shell: python
+        run: |
+          import json
+          from pathlib import Path
+          paths = [
+              Path("orchestration/ledger/gap_ledger.json"),
+              Path("orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json"),
+              Path("orchestration/ledger/progress_ledger_825_2026-12-11.json"),
+          ]
+          paths += sorted(Path("enrichment/research").glob("*batch-*.json"))
+          for path in paths:
+              json.loads(path.read_text(encoding="utf-8"))
+          print(f"PASS: parsed {len(paths)} authoritative ledger/batch JSON files")
+
+
+      - name: Validate manufacturer index, 825-model crosswalk and field matrix
+        shell: python
+        run: |
+          import json
+          from pathlib import Path
+
+          root = Path(".")
+          index = json.loads((root / "orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json").read_text())
+          batches = sorted((root / "enrichment/research").glob("*-export-configurations-batch-*.json"))
+          assert len(batches) == index["totals"]["manufacturer_batches"] == 51
+
+          profile_models, profile_records = set(), 0
+          canonical_count = pending_count = 0
+          indexed_paths = {x["path"] for x in index["batches"]}
+          assert indexed_paths == {str(p) for p in batches}, "index paths do not exactly match manufacturer batch files"
+          for path in batches:
+              batch = json.loads(path.read_text())
+              rows = batch["canonical_models"]
+              canonical_count += len(rows)
+              pending_count += len(batch.get("not_yet_researched", []))
+              profiles = batch.get("documented_profiles", batch.get("profiles", []))
+              profile_records += len(profiles)
+              for profile in profiles:
+                  ids = profile.get("canonical_model_ids") or [profile.get("canonical_model_id") or profile.get("model_id")]
+                  profile_models.update(x for x in ids if x)
+          totals = index["totals"]
+          assert canonical_count == totals["canonical_models_in_batches"] == 622
+          assert pending_count == totals["canonical_models_in_batches_not_yet_profiled"]
+          assert len(profile_models) == totals["canonical_models_with_profiles"]
+          assert profile_records == totals["profile_records"]
+          assert totals["canonical_models_not_in_any_batch"] == 203
+          assert totals["remaining_models_not_reserved"] == 183
+          print("PASS: 51 manufacturer batches and committed index totals reconcile.")
+
+          matrix = json.loads((root / "orchestration/ledger/field_completion_matrix_825_2026-12-11.json").read_text())
+          field_names = set(matrix["fields"])
+          matrix_ids = [x["canonical_model_id"] for x in matrix["models"]]
+          assert len(matrix_ids) == len(set(matrix_ids)) == 825
+          assert len(field_names) == 19
+          assert matrix["counts"]["field_slots"] == 825 * 19
+          evidence_slots = 0
+          evidence_values = 0
+          for model in matrix["models"]:
+              assert set(model["fields"]) == field_names
+              for item in model["fields"].values():
+                  assert item["status"] in {"PENDING_REVIEW_SLICE_ONLY", "GAP", "UNMAPPED", "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW"}
+                  if item["status"] == "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW":
+                      assert item["source_refs"] and item["field_value_count"] > 0
+                      evidence_slots += 1
+                      evidence_values += item["field_value_count"]
+                  else:
+                      assert item["source_refs"] == [] and item["field_value_count"] == 0
+          assert evidence_slots == matrix["counts"]["fields_with_external_source_evidence"]
+          assert evidence_values == matrix["counts"]["direct_field_values_recorded"]
+          print(f"PASS: 825 x 19 field slots; {evidence_slots} evidence-backed slots/{evidence_values} field values remain pending market review.")
+
+          tech = json.loads((root / "enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json").read_text())
+          source_ids = {x["source_id"] for x in tech["source_register"]}
+          technical_models = {x["canonical_model_id"] for x in tech["technical_profiles"]}
+          assert technical_models == {"MAZDA_CX_8", "MAZDA_BIANTE"}
+          assert tech["production_eligible"] is False and tech["fitment_records_created"] == 0
+          assert tech["catalogue_mutations"] == 0
+          assert len(tech["source_register"]) == 15
+          assert len(tech["technical_profiles"][1]["battery_specifications"]) == 5
+          assert len(tech["technical_profiles"][1]["tyres_wheels"]["packages"]) == 2
+          assert len(tech["technical_profiles"][1]["fluids"]["coolant"]) == 4
+          print("PASS: Mazda CX-8 service/fluids/tyre data and five Biante battery variants are source-linked and review-only.")
+
+          toyota_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-4runner-surf-grn215w-1grfe-2026-12-12.json").read_text())
+          toyota_source_ids = set(toyota_package["source_register"])
+          assert toyota_package["canonical_model_id"] == "TOYOTA_4RUNNER_SURF"
+          assert toyota_package["verified_configuration"]["exact_variant"]["model_code"] == "GRN215W-GKAXK"
+          assert toyota_package["verified_configuration"]["exact_variant"]["engine_code"] == "1GR-FE"
+          assert toyota_package["verified_configuration"]["exact_variant"]["transmission_code"] == "ATM 5F"
+          assert toyota_package["production_eligible"] is False
+          assert toyota_package["maintenance_reference_candidates"]["status"] == "SECONDARY_REFERENCE_ONLY_NOT_MANUFACTURER_APPROVED"
+          assert toyota_package["photographic_asset"]["licenses"]
+          assert toyota_package["semantic_adjudications"][3]["decision"] == "REJECT_AS_EXACT_VARIANT_IMAGE"
+          source_ids.update(toyota_source_ids)
+          auris_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-auris-e180-jp-variants-2026-12-12.json").read_text())
+          auris_source_ids = set(auris_package["source_register"])
+          assert auris_package["canonical_model_id"] == "TOYOTA_AURIS"
+          assert {x["engine_code"] for x in auris_package["configurations"]} == {"2ZR-FAE", "2ZR-FXE", "8NR-FTS"}
+          assert {x["model_code"] for x in auris_package["configurations"]} == {"ZRE186H", "ZWE186H", "NRE185H"}
+          assert auris_package["configurations"][2]["model_type"] == "DBA-NRE185H"
+          assert auris_package["configurations"][2]["engine_code"] == "8NR-FTS"
+          assert auris_package["maintenance_reference_candidates"][2]["engine_coolant_l"] == 6.4
+          assert auris_package["maintenance_reference_candidates"][3]["specification"] == "Toyota Genuine CVT Fluid FE"
+          assert auris_package["configurations"][0]["transmission_variants"][0]["transmission_code"] == "6F"
+          assert auris_package["regional_tyre_wheel_approval"]["market"] == "Switzerland"
+          assert auris_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
+          assert auris_package["production_eligible"] is False
+          source_ids.update(auris_source_ids)
+          belta_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-belta-xp90-jp-variants-2026-12-12.json").read_text())
+          belta_source_ids = set(belta_package["source_register"])
+          assert belta_package["canonical_model_id"] == "TOYOTA_BELTA"
+          assert {x["engine_code"] for x in belta_package["configurations"]} == {"1KR-FE", "2SZ-FE", "2NZ-FE"}
+          assert {x["model_code"] for x in belta_package["configurations"]} == {"KSP92", "SCP92", "NCP96"}
+          assert belta_package["manufacturer_approved_maintenance"]["engine_oil"]["1KR-FE"]["oil_and_filter_l"] == 3.1
+          assert belta_package["manufacturer_approved_maintenance"]["coolant"]["1KR-FE"]["capacity_l"] == 4.8
+          assert belta_package["manufacturer_approved_maintenance"]["transmission_fluids"]["2WD_CVT"]["specification"] == "Toyota Genuine CVT Fluid TC"
+          assert belta_package["tyres_and_wheels"]["wheel_bolt_pattern"] == "4x100"
+          assert belta_package["photographic_asset"]["licenses"]
+          assert belta_package["production_eligible"] is False
+          source_ids.update(belta_source_ids)
+          passo_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-passo-m700a-m710a-jp-2026-12-12.json").read_text())
+          passo_source_ids = set(passo_package["source_register"])
+          assert passo_package["canonical_model_id"] == "TOYOTA_PASSO"
+          assert {x["model_code"] for x in passo_package["configurations"]} == {"M700A", "M710A"}
+          assert {x["engine_code"] for x in passo_package["configurations"]} == {"1KR-FE"}
+          assert passo_package["manufacturer_approved_maintenance"]["battery"]["type"] == "M-42"
+          assert passo_package["manufacturer_approved_maintenance"]["transmission_fluid"]["specification"] == "Toyota Genuine CVT Fluid FE"
+          assert passo_package["manufacturer_approved_maintenance"]["transfer_case_for_4wd"]["capacity_l"] == 0.57
+          assert passo_package["manufacturer_approved_maintenance"]["rear_differential_for_4wd"]["capacity_l"] == 0.83
+          assert passo_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
+          assert passo_package["production_eligible"] is False
+          source_ids.update(passo_source_ids)
+          sienta_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-sienta-170-jp-variants-2026-12-12.json").read_text())
+          sienta_source_ids = set(sienta_package["source_register"])
+          assert sienta_package["canonical_model_id"] == "TOYOTA_SIENTA"
+          assert {x["model_code"] for x in sienta_package["configurations"]} == {"NSP170G", "NCP175G", "NHP170G"}
+          assert {x["engine_code"] for x in sienta_package["configurations"]} == {"2NR-FKE", "1NZ-FE", "1NZ-FXE"}
+          oil_conflict = sienta_package["manufacturer_approved_maintenance"]["gasoline_2wd_2NR_FKE"]["engine_oil"]
+          assert oil_conflict["status"] == "CONFLICTING_PRIMARY_SOURCE_VALUES_NO_CAPACITY_PROMOTION"
+          assert oil_conflict["capacity_l"] is None
+          assert sienta_package["manufacturer_approved_maintenance"]["hybrid_2wd_1NZ_FXE"]["traction_battery"]["chemistry"] == "Nickel-metal hydride"
+          assert sienta_package["manufacturer_approved_maintenance"]["gasoline_4wd_1NZ_FE"]["transfer_case"]["capacity_l"] == 0.45
+          assert sienta_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
+          assert sienta_package["production_eligible"] is False
+          source_ids.update(sienta_source_ids)
+          camry_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-camry-xv50-xv70-jp-regional-variants-2026-12-12.json").read_text())
+          camry_source_ids = set(camry_package["source_register"])
+          assert camry_package["canonical_model_id"] == "TOYOTA_CAMRY"
+          assert len(camry_package["configuration_profiles"]) == 4
+          camry_profiles = {x["profile_key"]: x for x in camry_package["configuration_profiles"]}
+          assert camry_profiles["TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001"]["engine"]["code"] == "A25A-FXS"
+          assert camry_profiles["TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001"]["drivetrain"] == "2WD / FF"
+          assert camry_profiles["TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001"]["drivetrain"] == "E-Four / electric 4WD"
+          assert camry_profiles["TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001"]["electric_motor_codes"]["rear"] == "1MM"
+          assert camry_profiles["TOYOTA_CAMRY_AVV50_2ARFXE_JP_001"]["engine"]["code"] == "2AR-FXE"
+          assert camry_profiles["TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001"]["steering_position"] == "RHD"
+          assert camry_package["production_eligible"] is False
+          assert {x["oem"] for x in camry_package["parts_cross_references"]} == {"04152-31090", "17801-38011", "90915-10009", "17801-77050"}
+          assert camry_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
+          assert len(camry_package["semantic_adjudications"]) == 16
+          assert len(camry_package["maintenance_specifications"]) == 13
+          assert "6AA-AXVH70-AEXSB(L)" in camry_profiles["TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001"]["model_codes"]
+          assert "6AA-AXVH75-AEXDB" in camry_profiles["TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001"]["model_codes"]
+          cabin_filter = next(x for x in camry_package["maintenance_specifications"] if x["category"] == "CABIN_AIR_CONDITIONING_FILTER_REPLACEMENT_INTERVAL")
+          traction_filter = next(x for x in camry_package["maintenance_specifications"] if x["category"] == "HYBRID_TRACTION_BATTERY_COOLING_INTAKE_FILTER_CLEANING")
+          assert cabin_filter["specification"]["standard_interval_km"] == 15000 and cabin_filter["specification"]["severe_interval_km"] == 7500
+          assert traction_filter["specification"]["high_use_or_dusty_interval_km"] == 25000
+          assert camry_package["source_register"]["fedro_camry_approval_1tb180"]["url"].endswith("/1tb180.xlsb")
+          assert camry_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
+          source_ids.update(camry_source_ids)
+          fortuner_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-fortuner-an150-an160-regional-variants-2026-12-12.json").read_text())
+          fortuner_source_ids = set(fortuner_package["source_register"])
+          assert fortuner_package["canonical_model_id"] == "TOYOTA_FORTUNER"
+          assert len(fortuner_package["configuration_profiles"]) == 10
+          fortuner_codes = [code for profile in fortuner_package["configuration_profiles"] for code in profile["model_codes"]]
+          assert len(fortuner_codes) == len(set(fortuner_codes)) == 46
+          assert {x["engine"]["code"] for x in fortuner_package["configuration_profiles"]} == {"1GD-FTV", "2GD-FTV", "2TR-FE"}
+          assert {x["transmission"]["code"] for x in fortuner_package["configuration_profiles"]} == {"AC60F", "AC60E", "RC60", "RC61F", "R151F", "R151"}
+          assert fortuner_package["manufacturer_approved_maintenance"]["engine_oil"]["oil_and_filter_l"] == 7.5
+          assert fortuner_package["manufacturer_approved_maintenance"]["automatic_transmission"]["fluid_type"] == "Toyota Genuine ATF WS"
+          assert fortuner_package["manufacturer_approved_maintenance"]["service_schedule"]["normal_interval_km"] == 10000
+          assert len(fortuner_package["parts_cross_references"]) == 4
+          assert all(x["fitment_approved"] is False for x in fortuner_package["parts_cross_references"])
+          assert fortuner_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
+          assert fortuner_package["photographic_asset"]["local_asset_copy"] is False
+          assert {x["value_cc"] for x in fortuner_package["source_claim_conflicts"][0]["values"]} == {2754, 2755, 2765}
+          assert fortuner_package["production_eligible"] is False
+          source_ids.update(fortuner_source_ids)
+          rush_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json").read_text())
+          rush_source_ids = set(rush_package["source_register"])
+          assert rush_package["canonical_model_id"] == "TOYOTA_RUSH"
+          assert len(rush_package["configuration_profiles"]) == 3
+          assert len(rush_package["model_code_variants"]) == 6
+          unique_rush_model_types = {x["model_type"] for x in rush_package["model_code_variants"]}
+          unique_rush_model_types.update(code for x in rush_package["model_code_variants"] for code in x.get("full_model_type_codes", []))
+          assert len(unique_rush_model_types) == rush_package["summary"]["unique_full_model_type_codes"] == 7
+          assert rush_package["manufacturing_origin"]["design_and_production_company"] == "Daihatsu Motor Co., Ltd."
+          assert "Do not infer manufacturer WMI" in rush_package["manufacturing_origin"]["vin_wmi_policy"]
+          assert {x["engine"]["code"] for x in rush_package["configuration_profiles"]} == {"3SZ-VE"}
+          assert {x["transmission"]["type"] for x in rush_package["configuration_profiles"]} == {"4AT", "5MT"}
+          assert all(x["transmission"]["unit_code"] is None for x in rush_package["configuration_profiles"])
+          assert rush_package["manufacturer_approved_maintenance"]["engine_oil"]["oil_only_capacity_l"] == 2.9
+          assert rush_package["manufacturer_approved_maintenance"]["engine_oil"]["oil_and_filter_capacity_l"] == 3.2
+          assert rush_package["manufacturer_approved_maintenance"]["automatic_transmission"]["reference_capacity_l"] == 4.6
+          assert rush_package["manufacturer_approved_maintenance"]["coolant"]["reference_capacity_l"] == {"MT": 5.5, "AT": 5.8}
+          assert rush_package["manufacturer_approved_maintenance"]["tyre_wheel"]["tyre"] == "215/65R16 98S"
+          rush_oem_parts = {x["oem_part_number"]: x for x in rush_package["parts_cross_references"]}
+          assert set(rush_oem_parts) == {"90048-51188-000", "15601-97202", "17801-B1010"}
+          assert all(x["fitment_approved"] is False for x in rush_oem_parts.values())
+          assert rush_oem_parts["15601-97202"]["superseded_by"] == "15601-B2030"
+          assert rush_package["jdm_evidence_references"]["fitment_record_count"] == 2
+          assert len(rush_package["jdm_evidence_references"]["fitment_records"]) == 2
+          assert all(x["commercial_data_reuse_status"] == "NOT_ASSESSED" for x in rush_package["jdm_evidence_references"]["fitment_records"])
+          assert len(rush_package["jdm_evidence_references"]["maintenance_records"]) == 1
+          assert rush_package["jdm_evidence_references"]["maintenance_records"][0]["oil_only_l"] == 2.9
+          assert rush_package["jdm_evidence_references"]["maintenance_records"][0]["oil_and_filter_l"] == 3.2
+          assert len(rush_package["photographic_assets"]) == 2
+          assert rush_package["photographic_assets"][0]["commercial_use"] is True
+          assert rush_package["photographic_assets"][1]["license"] == "CC BY-SA 3.0 and GFDL 1.2 or later"
+          assert rush_package["jdm_evidence_references"]["fitment_record_count"] == 2
+          assert rush_package["production_eligible"] is False
+          source_ids.update(rush_source_ids)
+          c_hr_package = json.loads((root / 'enrichment/research/verified-model-packages/toyota-c-hr-ax10-jp-regional-variants-2026-12-12.json').read_text())
+          c_hr_source_ids = set(c_hr_package['source_register'])
+          assert c_hr_package['canonical_model_id'] == 'TOYOTA_C_HR'
+          assert c_hr_package['production_eligible'] is False
+          assert c_hr_package['fitment_approved'] is False
+          assert c_hr_package['original_825_model_master_modified'] is False
+          assert len(c_hr_package['configuration_profiles']) == 8
+          assert len(c_hr_package['model_code_variants']) == 13
+          assert c_hr_package['summary']['unique_full_model_type_codes'] == 53
+          assert set(c_hr_package['summary']['transmission_codes']) == {'EC6A','EC69','K114','K313','K313F','P610','P711'}
+          assert len(c_hr_package['maintenance_specifications']) == 18
+          assert len(c_hr_package['parts_cross_references']) == 8
+          assert len(c_hr_package['fitment_adjudications']) == 2
+          assert all(x['fitment_approved'] is False for x in c_hr_package['fitment_adjudications'])
+          assert c_hr_package['jdm_evidence_references']['reviewed_counts'] == {'configuration_profiles':4,'fitment_records':2,'maintenance_records':2,'image_candidates':1}
+          assert c_hr_package['photographic_assets'][0]['license'] == 'CC BY-SA 4.0'
+          assert c_hr_package['photographic_assets'][0]['commercial_use'] is True
+          assert c_hr_package['identifier_exception_review']['master_rewrite_authorized'] is False
+          assert c_hr_package['identifier_exception_review']['original_value_is_universal'] is False
+          source_ids.update(c_hr_source_ids)
+          prius_package = json.loads((root / 'enrichment/research/verified-model-packages/toyota-prius-xw30-xw60-regional-intelligence-2026-12-12.json').read_text())
+          prius_source_ids = set(prius_package['source_register'])
+          assert prius_package['canonical_model_id'] == 'TOYOTA_PRIUS'
+          assert prius_package['production_eligible'] is False
+          assert prius_package['fitment_approved'] is False
+          assert prius_package['original_825_model_master_modified'] is False
+          assert len(prius_package['configuration_profiles']) == 9
+          assert len(prius_package['model_code_variants']) == 9
+          assert prius_package['summary']['unique_full_model_type_codes'] == 8
+          assert set(prius_package['summary']['transmission_codes']) == {'P410','P610','PA10','PB10','Q810','PB12'}
+          assert len(prius_package['maintenance_specifications']) == 20
+          assert len(prius_package['parts_cross_references']) == 12
+          assert len(prius_package['fitment_adjudications']) == 2
+          assert all(x['fitment_approved'] is False for x in prius_package['fitment_adjudications'])
+          assert prius_package['jdm_evidence_references']['reviewed_counts'] == {'configuration_profiles':4,'fitment_records':2,'maintenance_records':2,'image_candidates':1}
+          assert prius_package['photographic_assets'][0]['license'] == 'CC0 1.0'
+          assert prius_package['photographic_assets'][0]['commercial_use'] is True
+          assert len(prius_package['identifier_exception_review']['wmi_partial_prefix_cases']) == 2
+          assert all(x['resolution_status'] == 'PARTIAL_PREFIX_CLASSIFIED_NOT_RESOLVED' for x in prius_package['identifier_exception_review']['wmi_partial_prefix_cases'])
+          source_ids.update(prius_source_ids)
+          print('Prius XW30/XW50/XW60: 9 profiles, 8 exact full type codes, 6 transaxle codes, 20 maintenance records, 12 OE parts, 2 JDM fitments, CC0 photo; WMI prefixes classified incomplete, all release gates preserved')
+          print('C-HR AX10: 8 profiles, 53 exact model types, 7 transmission codes, 18 maintenance records, 8 OE parts, 2 JDM fitments and rights-reviewed image; research-only gates preserved')
+          audit_register = json.loads((root / "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json").read_text())
+          assert audit_register["resolution_summary"]["wmi_exception_rows"] == 83
+          assert audit_register["resolution_summary"]["complete_wmi_resolved"] == 1
+          assert audit_register["resolution_summary"]["partial_prefix_length_classified_but_exact_wmi_unresolved"] == 76
+          assert audit_register["resolution_summary"]["zacc_model_scope_unresolved"] == 6
+          source_ids.update(audit_register["source_register"])
+          for model in matrix["models"]:
+              for item in model["fields"].values():
+                  if item["status"] == "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW":
+                      assert set(item["source_refs"]).issubset(source_ids)
+          print("PASS: matrix source references resolve to committed manufacturer evidence packages and their source registers.")
+
+
+          crosswalk = json.loads((root / "orchestration/ledger/jdm_evidence_pilot_825_crosswalk_2026-12-11.json").read_text())
+          xrows = crosswalk["models"]
+          assert len(xrows) == len({x["canonical_model_id"] for x in xrows}) == 825
+          assert len(crosswalk["source_evidence_batches"]) == 63
+          batch_ids = {x["id"] for x in crosswalk["source_evidence_batches"]}
+          for model in xrows:
+              assert model["imported_payload"] is False
+              assert model["authoritative_completion_credit"] is False
+              for ref in model["jdm_evidence_profiles"]:
+                  assert ref["batch"] in batch_ids and ref["key"]
+          assert crosswalk["summary"]["evidence_payloads_copied"] == 0
+          assert crosswalk["summary"]["authoritative_completion_credit"] == 0
+          print("PASS: 825-model JDM evidence pointers reconcile to 63 committed source batches without copying or crediting evidence.")
+
+      - name: Run repository-wide manufacturer batch coverage validator
+        run: python scripts/validate_manufacturer_batch_coverage.py
+
+      - name: Build unprofiled-model JDM evidence worklist
+        run: python scripts/build_unprofiled_model_jdm_worklist.py --root . --output /tmp/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json
+
+      - name: Reconcile JDM profile references against source payloads
+        run: python scripts/reconcile_jdm_evidence_references.py
+
+      - name: Classify same-model JDM candidate relationships without merging configurations
+        run: python scripts/classify_jdm_candidate_relations.py /tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json /tmp/jdm-semantic-triage-register-2026-12-11.json
+
+      - name: Upload hash-addressed manufacturer-to-JDM claim review queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-jdm-manufacturer-claim-review-${{ github.run_id }}
+          path: /tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json
+          retention-days: 1
+
+      - name: Upload current JDM semantic triage register
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-jdm-semantic-triage-${{ github.run_id }}
+          path: /tmp/jdm-semantic-triage-register-2026-12-11.json
+          retention-days: 1
+
+      - name: Upload remaining-model JDM evidence worklist
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-unprofiled-model-worklist-${{ github.run_id }}
+          path: /tmp/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json
+          retention-days: 1
+
+      - name: Build source-linked technical field candidate overlay
+        run: python scripts/build_technical_field_candidate_overlay.py --output /tmp/vinmerge-technical-field-candidate-overlay-2026-12-11.json
+
+      - name: Upload technical field candidate overlay
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-technical-field-candidate-overlay-${{ github.run_id }}
+          path: /tmp/vinmerge-technical-field-candidate-overlay-2026-12-11.json
+          retention-days: 1
+
+      - name: Upload non-destructive 825-model candidate matrix
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-technical-field-matrix-candidate-${{ github.run_id }}
+          path: /tmp/vinmerge-technical-field-matrix-candidate-2026-12-11.json
+          retention-days: 1
+
+      - name: Diagnose baseline LFS identifier audit (accepted corrected snapshot not recovered)
+        continue-on-error: true
+        run: |
+          test -s catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
+          sha256sum catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
+          python scripts/validate_identifier_audit_snapshot.py catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
+
+      - name: Generate exact research-only identifier exception register
+        run: python scripts/generate_identifier_audit_register.py catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json /tmp/identifier-audit-exception-register-2026-12-11.json
+
+      - name: Upload identifier exception register
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-identifier-exception-register-${{ github.run_id }}
+          path: /tmp/identifier-audit-exception-register-2026-12-11.json
+          retention-days: 1
+
+      - name: Report revised audit case-register gate
+        if: always()
+        shell: python
+        run: |
+          import json
+          from pathlib import Path
+          path = Path("enrichment/research/audit-case-register-2026-12-11.template.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          required = ("wmi_exceptions", "duplicate_identifier_groups",
+                      "namespace_misclassifications", "descriptive_transmission_assignments")
+          missing = [key for key in required if not data.get(key)]
+          if missing or data.get("source_snapshot_path") is None:
+              print("BLOCKED: exact accepted case rows/corrected snapshot pointer are not yet recovered.")
+              print("Missing case arrays: " + ", ".join(missing))
+              print("This gate is reported separately; no superseded Phase 1 data is substituted.")
+          else:
+              print("Exact audit case-register arrays and snapshot pointer are present.")
+
+
+      - name: Upload exact LFS baseline for field-level snapshot comparison
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinmerge-lfs-master-baseline-${{ github.run_id }}
+          path: catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json
+          retention-days: 1
+
+      - name: Persist exact research registers in version control
+        if: success()
+        run: |
+          mkdir -p enrichment/research/audits enrichment/research/reviews
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          prior_path = Path('enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json')
+          generated_path = Path('/tmp/identifier-audit-exception-register-2026-12-11.json')
+          if prior_path.exists():
+              prior = json.loads(prior_path.read_text(encoding='utf-8'))
+              generated = json.loads(generated_path.read_text(encoding='utf-8'))
+              sections = ('wmi_exceptions', 'duplicate_identifier_groups', 'namespace_misclassifications', 'descriptive_transmission_assignments')
+              annotations = ('resolution_status', 'resolution_evidence', 'resolved_value', 'trailing_character_observation', 'resolution_note', 'provenance_status', 'source_ref', 'source_refs', 'expected_field_path', 'resolved_namespace', 'generation_label', 'recommended_profile_attribute', 'target_field_approval', 'namespace_resolution_status', 'series_alias_source_status', 'production_eligible', 'duplicate_resolution_type', 'canonical_models_same_vehicle', 'duplicate_identity_confirmed', 'same_nameplate_alias', 'same_exact_vehicle_configuration', 'canonical_alias_target', 'canonicalization_status', 'identifier_value_provenance_status', 'recommended_action', 'model_nameplate_relationship', 'master_value_retained', 'master_rewrite_authorized', 'original_value_is_universal', 'variant_scoped_transmission_codes', 'variant_mappings', 'full_wmi_required')
+              def row_key(row):
+                  return tuple(row.get(k) for k in ('canonical_model_id', 'value', 'field_path', 'current_field_path', 'group_id', 'identifier'))
+              for section in sections:
+                  prior_rows = {row_key(row): row for row in prior.get(section, [])}
+                  for row in generated.get(section, []):
+                      old_row = prior_rows.get(row_key(row))
+                      if old_row:
+                          for key in annotations:
+                              if key in old_row:
+                                  row[key] = old_row[key]
+              namespace_rows = generated.get('namespace_misclassifications', [])
+              assert len(namespace_rows) == 15
+              assert all(row.get('resolved_namespace') == 'MODEL_GENERATION_SERIES' for row in namespace_rows)
+              assert all(row.get('expected_field_path') == 'vinmerge_vehicle_profiles.generation' for row in namespace_rows)
+              assert all(row.get('source_refs') for row in namespace_rows)
+              assert all(row.get('target_field_approval') == 'PENDING_SCHEMA_OWNER_CONFIRMATION' for row in namespace_rows)
+              duplicate_rows = generated.get('duplicate_identifier_groups', [])
+              resolved_duplicate_rows = [row for row in duplicate_rows if row.get('resolution_status') == 'SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA']
+              assert len(resolved_duplicate_rows) == 8
+              assert all(row.get('source_refs') and row.get('duplicate_identity_confirmed') is False for row in resolved_duplicate_rows)
+              alias_rows = [row for row in duplicate_rows if row.get('duplicate_resolution_type') == 'CANONICAL_NAMEPLATE_BRAND_ALIAS_NOT_DISTINCT_CANONICAL_VEHICLE']
+              assert len(alias_rows) == 8
+              assert all(row.get('same_nameplate_alias') is True for row in alias_rows)
+              assert sum(row.get('identifier_value_provenance_status') == 'OEM_EXACT_CODE_CONFIRMED' for row in alias_rows) == 3
+              generated['source_register'] = prior.get('source_register', generated.get('source_register', {}))
+              if prior.get('resolution_summary'):
+                  generated['resolution_summary'] = prior['resolution_summary']
+                  generated['status'] = prior.get('status', generated.get('status'))
+              generated_path.write_text(json.dumps(generated, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+          PY
+          cp /tmp/identifier-audit-exception-register-2026-12-11.json enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json
+          cp /tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json
+          cp /tmp/jdm-semantic-triage-register-2026-12-11.json enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json
+          cp /tmp/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          audit_path = Path('enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json')
+          queue_path = Path('enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json')
+          audit = json.loads(audit_path.read_text(encoding='utf-8'))
+          queue = json.loads(queue_path.read_text(encoding='utf-8'))
+          digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          records = queue['records']
+          index = json.loads(Path('orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json').read_text(encoding='utf-8'))
+          matrix = json.loads(Path('orchestration/ledger/field_completion_matrix_825_2026-12-11.json').read_text(encoding='utf-8'))
+          model_packages = [
+              'enrichment/research/verified-model-packages/toyota-4runner-surf-grn215w-1grfe-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-auris-e180-jp-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-belta-xp90-jp-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-passo-m700a-m710a-jp-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-sienta-170-jp-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-camry-xv50-xv70-jp-regional-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-fortuner-an150-an160-regional-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-c-hr-ax10-jp-regional-variants-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-prius-xw30-xw60-regional-intelligence-2026-12-12.json'
+          ]
+          manifest = {'schema_version':'1.1.0','checkpoint':'VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11','status':'RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN','source_workflow_run_id':int(os.environ['GITHUB_RUN_ID']),'source_commit':os.environ['GITHUB_SHA'],'source_branch':'research/audit-continuation-2026-12-11','manufacturer_coverage':index['totals'],'technical_field_matrix':{'canonical_models':matrix['counts']['canonical_models'],'tracked_fields':matrix['counts']['tracked_fields'],'models_with_field_evidence':matrix['counts']['models_with_field_evidence'],'evidence_slots_pending_review':matrix['counts']['fields_with_external_source_evidence'],'direct_field_values_pending_review':matrix['counts']['direct_field_values_recorded']},'identifier_resolution_summary':audit.get('resolution_summary',{}),'verified_model_packages':[{'path':path,'sha256':digest(Path(path)),'canonical_model_id':json.loads(Path(path).read_text(encoding='utf-8'))['canonical_model_id']} for path in model_packages],'artifacts':{'identifier_exception_register':{'path':str(audit_path),'sha256':digest(audit_path),'counts':audit['observed_counts'],'status':audit['status'],'resolution_summary':audit.get('resolution_summary',{})},'jdm_manufacturer_claim_review_queue':{'path':str(queue_path),'sha256':digest(queue_path),'manufacturer_profile_records':len(records),'stable_profile_keys':sum(bool(x.get('stable_source_profile_key_present')) for x in records),'missing_stable_profile_keys':sum(not x.get('stable_source_profile_key_present') for x in records),'same_model_candidate_references':sum(x.get('candidate_jdm_profile_ref_count',0) for x in records)},'jdm_semantic_triage_register':{'path':'enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json','sha256':digest(Path('enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json')),'summary':json.loads(Path('enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json').read_text(encoding='utf-8'))['summary']},'unprofiled_model_jdm_worklist':{'path':'enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json','sha256':digest(Path('enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json')),'summary':json.loads(Path('enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json').read_text(encoding='utf-8'))['summary']}},'safeguards':{'original_825_model_master_modified':False,'production_identifier_gate_weakened':False,'identifier_values_normalized':False,'fitment_created':False,'configuration_records_merged':False,'source_provenance_rewritten':False,'customer_facing_promotion':False},'limitations':['Identifier exception rows remain preserved; one model-specific WMI is resolved, 76 two-character prefixes are classified as incomplete, six ZACC model assignments remain unresolved, and provenance for the remaining identifier groups is still open.','JDM semantic triage and model packages preserve exact market/configuration scopes; they do not approve duplicate merging, compatibility, production fitment or automatic configuration merges.','Supplier maintenance and part-number references remain review-only unless supported by manufacturer-authorized service or EPC evidence.','All 20 Gemini-reserved model IDs remain reserved.']}
+          Path('enrichment/research/reviews/research-evidence-manifest-2026-12-11.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json enrichment/research/reviews/research-evidence-manifest-2026-12-11.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'research: persist identifier and JDM review registers'
+            git push origin HEAD:refs/heads/research/audit-continuation-2026-12-11
+          else
+            echo 'Research registers already match committed artifacts.'
+          fi

@@ -1,0 +1,245 @@
+{
+  "batch_id": "VOLVO-CARS-EXPORT-CONFIGURATIONS-BATCH-024-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "VOLVO_CARS_S40",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_S60",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_S80",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_S90",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_V40",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_V60",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_V70",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_V90",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_XC40",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_XC60",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_XC70",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLVO_CARS_XC90",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "VOLVO_CARS_XC60",
+      "generation": "MY2024",
+      "market": "European specification",
+      "engine_options": [
+        {
+          "code": "B420T2",
+          "displacement_cc": 1969,
+          "fuel": "petrol_mild_hybrid",
+          "grade": "B5"
+        },
+        {
+          "code": "B4204T52",
+          "displacement_cc": 1969,
+          "fuel": "plug_in_hybrid",
+          "grade": "T6 Recharge"
+        },
+        {
+          "code": "B4204T56",
+          "displacement_cc": 1969,
+          "fuel": "plug_in_hybrid",
+          "grade": "T8 Recharge"
+        },
+        {
+          "code": "D420T8",
+          "displacement_cc": 1969,
+          "fuel": "diesel_mild_hybrid",
+          "grade": "B4-D"
+        }
+      ],
+      "transmission": "8-speed automatic",
+      "drive": "AWD / e-AWD",
+      "source_ids": [
+        "volvo_xc60_my24_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Volvo Cars MY24 technical sheet gives exact engine codes, 1,969 cc capacity, fuel/hybrid type and AWD/e-AWD. Engine code is the correct identifier; B4/B5/T6/T8 are commercial grade designations."
+    },
+    {
+      "model_id": "VOLVO_CARS_XC90",
+      "generation": "MY2025",
+      "market": "European specification",
+      "engine_options": [
+        {
+          "grade": "B5-P AWD",
+          "displacement_cc": 1969,
+          "fuel": "petrol_mild_hybrid"
+        },
+        {
+          "grade": "T8 Recharge eAWD",
+          "displacement_cc": 1969,
+          "fuel": "plug_in_hybrid"
+        }
+      ],
+      "transmission": "automatic",
+      "drive": "AWD/eAWD",
+      "source_ids": [
+        "volvo_xc90_my25_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Official Volvo specification table confirms 1,969 cc B5 mild-hybrid petrol and T8 plug-in hybrid. Engine codes and exact gearboxes require model-specific support documentation."
+    },
+    {
+      "model_id": "VOLVO_CARS_XC40",
+      "generation": "MY2021/2022",
+      "market": "European support specification",
+      "engine_options": [
+        {
+          "code": "B3154T9",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "drive": "FWD"
+        },
+        {
+          "code": "B3154T4",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "drive": "FWD"
+        },
+        {
+          "code": "B4204T31",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "drive": "FWD/AWD"
+        },
+        {
+          "code": "B4204T36",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "drive": "AWD"
+        },
+        {
+          "code": "B420T6",
+          "displacement_cc": null,
+          "fuel": "petrol_mild_hybrid",
+          "drive": "FWD/AWD"
+        },
+        {
+          "code": "B420T10",
+          "displacement_cc": null,
+          "fuel": "petrol_mild_hybrid",
+          "drive": "AWD"
+        }
+      ],
+      "source_ids": [
+        "volvo_xc40_engine_support"
+      ],
+      "status": "DOCUMENTED_ENGINE_CODE_FAMILY",
+      "notes": "Volvo Support lists exact engine codes and drivetrain labels; displacement is deliberately null in this profile because the retrieved table does not expose it. Engine code must be read from the vehicle's own engine identification."
+    },
+    {
+      "model_id": "VOLVO_CARS_S60",
+      "generation": "MY2021/2022",
+      "market": "Global support documentation; not all engines in all markets",
+      "engine_options": [
+        {
+          "code": "B420T3",
+          "displacement_cc": null,
+          "fuel": "petrol_mild_hybrid"
+        },
+        {
+          "code": "B420T6",
+          "displacement_cc": null,
+          "fuel": "petrol_mild_hybrid"
+        },
+        {
+          "code": "B420T2",
+          "displacement_cc": null,
+          "fuel": "petrol_mild_hybrid"
+        },
+        {
+          "code": "B420T10",
+          "displacement_cc": null,
+          "fuel": "petrol_mild_hybrid"
+        }
+      ],
+      "source_ids": [
+        "volvo_s60_engine_support"
+      ],
+      "status": "DOCUMENTED_ENGINE_CODE_FAMILY",
+      "notes": "Volvo Support explicitly lists B3/B4/B5 engine codes and warns that not all engines are available in all markets. Displacement is not asserted in this source table."
+    }
+  ],
+  "source_register": {
+    "volvo_xc60_my24_specs": {
+      "publisher": "Volvo Cars",
+      "url": "https://www.volvocars.com/files/cs/v3/assets/blt0feaa88e629251fc/blt5fe9a87f7d599154/66eb09795794510dc09967be/xc60-my24-27_10_2023.pdf?branch=prod_alias#page=6",
+      "locator": "XC60 MY24 B5-P B420T2, T6 Recharge B4204T52, T8 Recharge B4204T56, B4-D D420T8; all 1,969 cc; AWD/e-AWD"
+    },
+    "volvo_xc90_my25_specs": {
+      "publisher": "Volvo Cars",
+      "url": "https://azure-eu-assets.contentstack.com/v3/assets/blt28ab7201175197d7/blt95958d99ecda1e81/66f663541a25d10a5153c553/XC90_MY25v2_05_09_24_%281%29.pdf#page=1",
+      "locator": "XC90 MY25 B5-P 1,969 cc mild hybrid and T8 Recharge 1,969 cc plug-in hybrid"
+    },
+    "volvo_xc40_engine_support": {
+      "publisher": "Volvo Cars Support",
+      "url": "https://www.volvocars.com/lb/support/car/xc40/21w46/article/b0804d54c7fc096bc0a81f6f065ad63e_8899be1dc7fc78b1c0a81f6f5a01b4ab_9421c969d4d00565c0a801517cea224d/",
+      "locator": "XC40 engine codes B3154T9/T4/T7/T2, B4204T31/T51/T36/T18, B420T4/T6/T5/T10/T2; market availability note"
+    },
+    "volvo_s60_engine_support": {
+      "publisher": "Volvo Cars Support",
+      "url": "https://www.volvocars.com/in/support/car/s60/article/b0804d54c7fc096bc0a81f6f065ad63e/8899be1dc7fc78b1c0a81f6f5a01b4ab/9421c969d4d00565c0a801517cea224d/",
+      "locator": "S60 B3 B420T3, B4 B420T6, B5 B420T2/B420T10; market availability note"
+    }
+  },
+  "not_yet_researched": [
+    "VOLVO_CARS_S40",
+    "VOLVO_CARS_S80",
+    "VOLVO_CARS_S90",
+    "VOLVO_CARS_V40",
+    "VOLVO_CARS_V70",
+    "VOLVO_CARS_V90",
+    "VOLVO_CARS_XC70",
+    "VOLVO_CARS_V60"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "VOLVO_CARS Batch 024 covers five canonical model families; seven remain queued.",
+    "The gap ledger separately contains VOLVO_* canonical IDs with the same model names. They are not merged or re-assigned here; this parallel namespace requires explicit reconciliation against the accepted namespace audit before further research to avoid duplicate work.",
+    "Volvo B3/B4/B5/T6/T8 are commercial grade labels; engine codes such as B4204T52 and D420T8 are separate identifiers.",
+    "Volvo engine availability varies by market; the manufacturer's support pages explicitly warn that not all engines are available in all markets.",
+    "All records remain research-only; no parts fitment or production eligibility is created.",
+    "V60 profile withheld because the located MY24 specification was not a Volvo Cars primary source; no V60 configuration is asserted from XC60 data."
+  ]
+}
