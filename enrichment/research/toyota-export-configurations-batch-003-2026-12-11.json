@@ -6,7 +6,7 @@
     "canonical_model_count": 825,
     "main_commit": "978db851999e289414340107c7391fdaff506925",
     "branch": "research/audit-continuation-2026-12-11",
-    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged."
+    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion."
   },
   "scope": [
     "TOYOTA_HILUX",
@@ -17,7 +17,7 @@
   ],
   "production_eligible": false,
   "publication_status": "PENDING_REVIEW",
-  "fitment_records": 0,
+  "fitment_records": 2,
   "profiles": [
     {
       "profile_key": "TOYOTA_HILUX_LN147_001",
@@ -1901,6 +1901,42 @@
         "toyota_hiace_h300_2019_2022_vin_engine_serials"
       ],
       "notes": "H300 profile preserves 1GD diesel and 7GR petrol, 6MT/6AT, RHD/LHD, body/roof/seating, grade and destination. Full nine-position model code is required. GCC standard rows exclude Saudi Arabia/UAE in some tables; package options are separate. No vehicle-level assignment or part fitment inferred."
+    },
+    {
+      "profile_key": "TOYOTA_4RUNNER_SURF_GRN215W_1GRFE_JP_001",
+      "canonical_model_id": "TOYOTA_4RUNNER_SURF",
+      "generation": "Fourth generation / N210",
+      "market_scope": "Japan-market (JDM)",
+      "production_period": "2005-08 to 2009-08",
+      "model_codes": [
+        "GRN215W",
+        "GRN215W-GKAXK",
+        "GRN215W-GKAGK"
+      ],
+      "engine": {
+        "code": "1GR-FE",
+        "displacement_cc": 3955,
+        "cylinders": 6,
+        "configuration": "V6 petrol"
+      },
+      "drivetrain": "Part-time 4WD",
+      "body": "5-door wagon",
+      "transmission": {
+        "code": "ATM 5F",
+        "description": "5-speed automatic"
+      },
+      "grade": "SSR-X TYPE (exact for GRN215W-GKAXK)",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_EXACT_GRN215W_GKAXK_CONFIGURATION",
+      "source_ids": [
+        "toyota_hilux_surf_lineage",
+        "partsouq_grn215w_epc",
+        "vic_2019_grn215w",
+        "highfil_grn215w"
+      ],
+      "notes": "Toyota lineage dates the 1GR-FE 4.0-litre V6 introduction to July 2005 and the end of the fourth-generation Surf to August 2009. Japan EPC identifies GRN215W-GKAXK as 1GRFE, ATM 5F, SSR-X TYPE, 5-door, 2005-08 to 2009-08. Supplier applications close 2009-07; retained as narrower supplier applicability, not used to shorten the vehicle production period. GRN215W-GKAGK is EPC-listed but its trim was not separately resolved. Other N210 engines and drivetrains remain separate configurations.",
+      "source_adjudication": "TWO_INDEPENDENT_CONFIGURATION_CATALOGUES_PLUS_TOYOTA_LINEAGE",
+      "production_eligible": false
     }
   ],
   "sources": {
@@ -2143,6 +2179,36 @@
       "publisher": "Toyota service information manual mirror",
       "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Hiace/H200%20Hiace%20%282004-%29/2019-2022%20Hiace%20GDH30%20GDH32%20GRH30%20GRH32%20Service%20Manual%20General%20%28N00349%29/N00349/manual/repair/contents/RM100000001G4J1.html",
       "locator": "VIN stamping and engine/transmission serial number identification for 1GD-FTV, 7GR-FKS, AC60E and RC60J."
+    },
+    "toyota_hilux_surf_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011561/index.html",
+      "locator": "Fourth-generation Hilux Surf; 1GR-FE 4.0-litre V6 introduced July 2005; production discontinued August 2009."
+    },
+    "partsouq_grn215w_epc": {
+      "publisher": "PartSouq Toyota EPC catalogue mirror",
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/JP/2005/HILUX-SURF/GRN215W-GKAXK/catalog/671170/category/1",
+      "locator": "Japan 2005 GRN215W-GKAXK; engine 1GRFE; transmission ATM 5F; SSR-X TYPE; 5-door; production 2005-08 to 2009-08."
+    },
+    "vic_2019_grn215w": {
+      "publisher": "Eiken Industries Co., Ltd. (VIC)",
+      "url": "https://keyparts.jp/wp-content/uploads/2019/05/VIC_2019_CATALOG.pdf",
+      "locator": "PDF page 73; CBA-GRN215W, 4WD, 1GR-FE, 4000 cc; oil filter C-114 / OE 90915-20004; air filter A-1011 / OE 17801-31090; 2005-08 to 2009-07."
+    },
+    "highfil_grn215w": {
+      "publisher": "Highfil",
+      "url": "https://www.highfil.com/UpLoadFile/IntroductionFolder/highfil/7238ef5e64894d40b80b6feb4ee39966.pdf",
+      "locator": "PDF page 83; CBA-GRN215W 4WD, 1GR-FE, 4000 cc; C-114 / 90915-20004 and A-1011 / 17801-31090."
+    },
+    "fitment_tokyo_grn215w": {
+      "publisher": "FITMENT LAB",
+      "url": "https://fitment.tokyo/en/cars/toyota/hilux-surf/grn215w/maintenance",
+      "locator": "GRN215W secondary maintenance/tyre/wheel application reference; not OEM-approved service data."
+    },
+    "commons_hilux_surf_2005": {
+      "publisher": "Wikimedia Commons / Mytho88",
+      "url": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Hi-Lux-Surf_01.jpg",
+      "locator": "Exact 4th-generation Surf photograph; author, file history and CC BY-SA 3.0 / CC BY-SA 2.5 / GFDL license terms."
     }
   },
   "limitations": [
@@ -2157,7 +2223,7 @@
   "canonical_models": [
     {
       "canonical_model_id": "TOYOTA_4RUNNER_SURF",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "PROFILED_PENDING_REVIEW"
     },
     {
       "canonical_model_id": "TOYOTA_ALLION",
@@ -2309,7 +2375,6 @@
     }
   ],
   "not_yet_researched": [
-    "TOYOTA_4RUNNER_SURF",
     "TOYOTA_AURIS",
     "TOYOTA_BELTA",
     "TOYOTA_CAMRY",
@@ -2330,5 +2395,82 @@
     "TOYOTA_SUCCEED",
     "TOYOTA_VITZ_YARIS",
     "TOYOTA_WISH"
+  ],
+  "fitments": [
+    {
+      "model_id": "TOYOTA_4RUNNER_SURF",
+      "profile_key": "TOYOTA_4RUNNER_SURF_GRN215W_1GRFE_JP_001",
+      "frame_codes": [
+        "GRN215W"
+      ],
+      "engine": "1GR-FE",
+      "category": "Oil filter",
+      "brand": "VIC",
+      "manufacturer_part_number": "C-114",
+      "oe_reference": "90915-20004",
+      "from_month": "2005-08",
+      "to_month": "2009-07",
+      "source_id": "vic_2019_grn215w",
+      "source_locator": "PDF page 73; independently corroborated by Highfil PDF page 83",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application cross-reference only; verify Toyota EPC diagram, supersession, exact build/VIN and rights before fitment publication."
+    },
+    {
+      "model_id": "TOYOTA_4RUNNER_SURF",
+      "profile_key": "TOYOTA_4RUNNER_SURF_GRN215W_1GRFE_JP_001",
+      "frame_codes": [
+        "GRN215W"
+      ],
+      "engine": "1GR-FE",
+      "category": "Air filter",
+      "brand": "VIC",
+      "manufacturer_part_number": "A-1011",
+      "oe_reference": "17801-31090",
+      "from_month": "2005-08",
+      "to_month": "2009-07",
+      "source_id": "vic_2019_grn215w",
+      "source_locator": "PDF page 73; independently corroborated by Highfil PDF page 83",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier application cross-reference only; verify Toyota EPC diagram, supersession, exact build/VIN and rights before fitment publication."
+    }
+  ],
+  "maintenance": [
+    {
+      "model_id": "TOYOTA_4RUNNER_SURF",
+      "profile_key": "TOYOTA_4RUNNER_SURF_GRN215W_1GRFE_JP_001",
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "engine": "1GR-FE",
+      "oil_only_l": 4.9,
+      "oil_and_filter_l": 5.2,
+      "source_id": "fitment_tokyo_grn215w",
+      "source_locator": "GRN215W maintenance page; 1GR-FE 2005/08–2009/08",
+      "status": "SECONDARY_REFERENCE_ONLY_NOT_MANUFACTURER_APPROVED",
+      "production_eligible": false,
+      "notes": "Not an OEM manual. Do not publish as manufacturer-approved service fill until Toyota owner/service manual confirmation."
+    }
+  ],
+  "images": [
+    {
+      "model_id": "TOYOTA_4RUNNER_SURF",
+      "profile_key": "TOYOTA_4RUNNER_SURF_GRN215W_1GRFE_JP_001",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Hi-Lux-Surf_01.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/2005_Toyota_Hi-Lux-Surf_01.jpg",
+      "file_title": "2005 Toyota Hi-Lux-Surf 01.jpg",
+      "creator": "Mytho88",
+      "license": "CC BY-SA 3.0 / CC BY-SA 2.5 / GFDL 1.2 or later",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Mytho88, '2005 Toyota Hi-Lux-Surf 01.jpg', Wikimedia Commons",
+      "commercial_use": "Permitted subject to selected license attribution/share-alike requirements",
+      "visual_match_status": "FOURTH_GENERATION_N210_MATCH_CONFIRMED",
+      "commercial_rights_status": "LICENSE_TERMS_RECORDED_ATTRIBUTION_SHAREALIKE_REQUIRED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "local_asset_copy": false,
+      "notes": "Exact fourth-generation Surf photograph; do not imply Toyota endorsement. Local asset acquisition and hash verification remain pending."
+    }
   ]
 }
