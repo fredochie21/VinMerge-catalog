@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_TYRE_WHEEL_GEOMETRY_AND_PRESSURE_RECONCILIATION_022_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "21ec11d9a230222fdad1e08993f6093bc2e1cd62",
+  "model_coverage": [
+    {
+      "model": "TOYOTA_COASTER",
+      "claims": 2,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 0,
+      "pressureClaims": 1,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_CROWN",
+      "claims": 3,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 1,
+      "pressureClaims": 1,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_DYNA",
+      "claims": 3,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 0,
+      "pressureClaims": 0,
+      "unresolved": 2
+    },
+    {
+      "model": "TOYOTA_FJ_CRUISER",
+      "claims": 4,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 1,
+      "pressureClaims": 1,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_INNOVA",
+      "claims": 3,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 2,
+      "pressureClaims": 0,
+      "unresolved": 2
+    },
+    {
+      "model": "TOYOTA_MARK_X",
+      "claims": 4,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 2,
+      "pressureClaims": 0,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_PREMIO",
+      "claims": 4,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 2,
+      "pressureClaims": 0,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_RACTIS",
+      "claims": 5,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 2,
+      "pressureClaims": 1,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_RAIZE",
+      "claims": 6,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 0,
+      "pressureClaims": 0,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_SUCCEED",
+      "claims": 4,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 2,
+      "pressureClaims": 1,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_VITZ_YARIS",
+      "claims": 6,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 3,
+      "pressureClaims": 0,
+      "unresolved": 3
+    },
+    {
+      "model": "TOYOTA_WISH",
+      "claims": 4,
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "pcdClaims": 1,
+      "pressureClaims": 0,
+      "unresolved": 3
+    }
+  ],
+  "verified_factory_sources": {
+    "TOYOTA_WISH": [
+      "Toyota Japan factory wheel FAQ 2012-04: 195/65R15, 195/60R16, 215/50R17; 100x5; hub54; offsets45."
+    ],
+    "TOYOTA_VITZ_YARIS": [
+      "Toyota Japan factory wheel FAQs 2012-05, 2014-04, 2017-01: 165/70R14 to 205/45R17 grade packages; 100x4; hub54; offsets39/45/50/51."
+    ],
+    "TOYOTA_RACTIS": [
+      "Toyota Japan factory wheel FAQs 2010-11, 2014-05: 175/60R16 and 185/60R16; 100x5; hub54; offsets39/45."
+    ],
+    "TOYOTA_FJ_CRUISER": [
+      "Toyota Japan factory wheel FAQ 2012-07: 265/70R17 115S or 245/60R20 107H; 139.7x6; hub106; offset15."
+    ],
+    "TOYOTA_MARK_X": [
+      "Toyota Japan factory wheel FAQs 2012-08, 2016-11: 215/60R16, 235/45R18, 235/40R19 by grade/engine; 114.3x5; hub60; offsets40/45."
+    ],
+    "TOYOTA_PREMIO": [
+      "Toyota Japan factory wheel FAQs 2012-12, 2016-06: 185/65R15, 195/65R15, 195/55R16 by grade/drive; 100x5; hub54; offset45."
+    ],
+    "TOYOTA_SUCCEED": [
+      "Toyota Japan factory wheel FAQs 2010-06, 2014-08: van/wagon 13-14 inch packages; 100x4; hub54; offset39/45."
+    ],
+    "TOYOTA_RAIZE": [
+      "Toyota Japan factory tyre/wheel FAQ and 2020 owner manual: 195/65R16 92H X/S/G or 195/60R17 90H Z; 16x6J/17x6J, 100x4, hub54, offset40; 240 kPa cold front/rear."
+    ]
+  },
+  "secondary_sources": {
+    "TOYOTA_CROWN": "FITMENT LAB GRS200 secondary reference: 215/55R17 or 215/60R16, 114.3x5, hub60, offset45; verify factory placard.",
+    "TOYOTA_INNOVA": "WheelPCD/Koleso secondary references for GUN142: 2015-21 16x6J ET50/17x7J ET42; 2023-26 16x6J ET50/17x6.5J ET35; 5x114.3, hub60.1; 230 kPa secondary only.",
+    "TOYOTA_COASTER": "Cars Japan 2024 GDB60/70/80 secondary: 215/70R17.5, 17.5x6J, ET+120, PCD203.2, 5-stud; hub bore unknown.",
+    "TOYOTA_DYNA": "ToyotaEPC wheel diagram: 13x4J and 15x5J wheel types by axle/load/dual-rear configuration; PCD, offset, hub bore not stated."
+  },
+  "pressure_status": {
+    "TOYOTA_RAIZE": "240 kPa cold front/rear, Toyota 2020 manual; spare 420 kPa.",
+    "TOYOTA_FJ_CRUISER": "220 kPa cold front/rear in 2014 manual.",
+    "TOYOTA_RACTIS": "owner manual pressure data retained in existing profile; use door placard.",
+    "TOYOTA_WISH": "owner manual pressure data retained in existing profile; use door placard.",
+    "TOYOTA_VITZ_YARIS": "owner manual pressure data retained in existing profile; use door placard.",
+    "TOYOTA_PREMIO": "owner manual pressure data retained in existing profile; use door placard.",
+    "TOYOTA_MARK_X": "owner manual pressure data retained in existing profile; use door placard.",
+    "TOYOTA_COASTER": "2024 owner manual has frame/body-specific pressure values; do not apply one value across short/long/super-long.",
+    "TOYOTA_DYNA": "2024 manual directs user to tyre-pressure label inside cab door; numeric value not extracted.",
+    "TOYOTA_INNOVA": "230 kPa in secondary 2023+ database; verify 2024 owner's manual/placard.",
+    "TOYOTA_SUCCEED": "pressure label/grade-specific; numeric pressure not verified.",
+    "TOYOTA_CROWN": "secondary fitment geometry only; pressure not verified from matching Toyota manual."
+  },
+  "conflicts": [
+    "Coaster 2024 current GDB60/70/80 listing shows 215/70R17.5; checkpoint-010 long-frame 225/70R17.5 candidate is a different/earlier configuration or unresolved conflict. Scope by exact model code/build date; do not merge.",
+    "Innova Crysta 17-inch wheel offset differs by model year in secondary databases (+42 for 2015-2021 vs +35 for 2023-2026); confirm exact grade."
+  ],
+  "unresolved": [
+    "Dyna PCD, offset, centre bore and numeric tyre pressure not established from accessible official EPC/owner manual; use wheel stamping and cab placard.",
+    "Coaster centre bore unknown; wheel geometry is secondary reference pending Toyota dealer confirmation.",
+    "Crown geometry is secondary; no Toyota factory FAQ for exact GRS200 Royal Saloon source found.",
+    "Innova geometry/pressure are secondary, not Toyota factory source.",
+    "Succeed numeric tyre pressure not verified.",
+    "For all models, use vehicle placard as controlling specification where grade, load rating or destination differs."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}
