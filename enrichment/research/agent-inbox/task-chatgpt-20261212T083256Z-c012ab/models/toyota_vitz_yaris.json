@@ -96,6 +96,36 @@
         "toyota_vitz_u_car_2012"
       ],
       "configuration_status": "OEM_OWNER_MANUAL_AND_TOYOTA_UCAR_VERIFIED"
+    },
+    {
+      "profile_key": "TOYOTA_VITZ_XP130_JP_2017_2019_NHP130_HYBRID",
+      "generation": "Third-generation XP130 Vitz hybrid",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2017-01 to 2019-09",
+      "chassis_model_codes": [
+        "DAA-NHP130",
+        "DAA-NHP130-AHXNB",
+        "DAA-NHP130-AHXEB"
+      ],
+      "engine_code": "1NZ-FXE",
+      "engine_displacement_cc": 1496,
+      "engine_power_ps": 74,
+      "motor_code": "1LM",
+      "motor_power_ps": 61,
+      "drivetrain": "FF",
+      "transmission": "Electrically controlled continuously variable transmission (e-CVT)",
+      "traction_battery": {
+        "chemistry": "Nickel-metal hydride",
+        "modules": 20,
+        "capacity_ah": 6.5
+      },
+      "source_ids": [
+        "toyota_vitz_hybrid_spec_2017",
+        "toyota_vitz_hybrid_ucar_2017"
+      ],
+      "configuration_status": "OEM_TOYOTA_SPECIFICATION_AND_UCAR_VERIFIED"
     }
   ],
   "slice_evidence": {
@@ -135,10 +165,25 @@
               "FF"
             ]
           ]
+        },
+        {
+          "source_id": "toyota_vitz_hybrid_spec_2017",
+          "market": "Japan",
+          "model_code": "DAA-NHP130",
+          "engine": "1NZ-FXE",
+          "motor": "1LM",
+          "transmission": "e-CVT",
+          "traction_battery": "NiMH 20 modules 6.5Ah"
+        },
+        {
+          "source_id": "toyota_vitz_hybrid_ucar_2017",
+          "model_code": "DAA-NHP130",
+          "grade": "Hybrid F",
+          "tyre_size": "175/70R14"
         }
       ],
       "unresolved": [
-        "Hybrid NHP130 2017-2020 is a separate powertrain profile and is not covered by this 2012 manual."
+        "2017 hybrid powertrain is separate from 2010-2014 petrol variants."
       ]
     },
     "oem_parts_context": {
@@ -295,10 +340,22 @@
             "FF",
             "4WD"
           ]
+        },
+        {
+          "source_id": "toyota_vitz_hybrid_spec_2017",
+          "model_code": "DAA-NHP130",
+          "engine": "1NZ-FXE",
+          "motor": "1LM",
+          "transmission": "e-CVT",
+          "traction_battery": {
+            "chemistry": "NiMH",
+            "modules": 20,
+            "capacity_ah": 6.5
+          }
         }
       ],
       "unresolved": [
-        "May 2012 Japan manual scope; 2017+ NHP130 hybrid not covered."
+        "2017-2019 Japan hybrid scope only."
       ]
     },
     "maintenance_regional": {
@@ -440,11 +497,25 @@
           "applicability": "NSP130 1NR-FE 2WD",
           "battery_type_code": "Q85; some variants 46B24L/S85",
           "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "toyota_vitz_hybrid_spec_2017",
+          "applicability": "NHP130 traction battery",
+          "chemistry": "NiMH",
+          "modules": 20,
+          "capacity_ah": 6.5,
+          "cca": "not applicable to traction battery",
+          "status": "OEM_TRACTION_BATTERY_SPEC"
+        },
+        {
+          "source_id": "toyota_vitz_nhp130_fitment",
+          "applicability": "NHP130 12V auxiliary battery",
+          "battery_type_code": "LN0",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
         }
       ],
       "unresolved": [
-        "2012 Vitz owner manual does not give starter battery type, chemistry, case size, Ah, CCA or polarity.",
-        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified."
+        "12V auxiliary battery chemistry, dimensions, Ah, CCA and polarity remain unverified. Do not confuse traction battery with 12V auxiliary battery."
       ]
     },
     "tyres_wheels": {
@@ -558,7 +629,9 @@
     "toyota_vitz_om_2012",
     "toyota_vitz_u_car_2012",
     "toyota_vitz_nhp130_fitment",
-    "toyota_vitz_nsp130_fitment"
+    "toyota_vitz_nsp130_fitment",
+    "toyota_vitz_hybrid_spec_2017",
+    "toyota_vitz_hybrid_ucar_2017"
   ],
   "source_registry": {
     "vitz": {
@@ -610,6 +683,16 @@
       "url": "https://fitment.tokyo/en/cars/toyota/vitz/nsp130",
       "title": "FITMENT LAB Vitz NSP130 wheel and battery reference",
       "scope": "NSP130 1NR-FE 2WD; grade/year-specific tyre and wheel options."
+    },
+    "toyota_vitz_hybrid_spec_2017": {
+      "url": "https://toyota.jp/pages/contents/vitz/003_p_017/pdf/spec/vitz_spec_201701.pdf",
+      "title": "Toyota Vitz 2017 official specifications, Toyota Japan",
+      "scope": "DAA-NHP130 1NZ-FXE hybrid, 1LM motor, e-CVT, NiMH traction battery 20 modules/6.5Ah."
+    },
+    "toyota_vitz_hybrid_ucar_2017": {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-VITZ/201701/10108195/",
+      "title": "Toyota Japan official Vitz Hybrid F 2017 catalogue",
+      "scope": "DAA-NHP130, 1NZ-FXE 1496cc, 74PS, FF e-CVT, 175/70R14."
     }
   },
   "unresolved_exceptions": [
