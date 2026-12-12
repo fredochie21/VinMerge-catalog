@@ -45,6 +45,52 @@
       "source_ids": [
         "ractis"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_RACTIS_XP120_JP_2010_2011_NCP120_NSP120_NCP125",
+      "generation": "Second-generation XP120 Ractis",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2010-11 to 2011-10",
+      "chassis_model_codes": [
+        "NSP120",
+        "NCP120",
+        "NCP125"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1NR-FE",
+          "displacement_cc": 1329,
+          "model_codes": [
+            "NSP120"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "model_codes": [
+            "NCP120"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "model_codes": [
+            "NCP125"
+          ],
+          "drive": "4WD"
+        }
+      ],
+      "transmission": "Super CVT-i",
+      "configuration_status": "OEM_OWNER_MANUAL_VERIFIED",
+      "source_ids": [
+        "toyota_ractis_om_2010",
+        "toyota_ractis_u_car_2010"
+      ],
+      "applicability": "Japan 2010-2011; wheelchair variants NSP122/NCP122 separate."
     }
   ],
   "slice_evidence": {
@@ -292,7 +338,9 @@
   "source_ids": [
     "ractis",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "toyota_ractis_om_2010",
+    "toyota_ractis_u_car_2010"
   ],
   "source_registry": {
     "ractis": {
@@ -309,6 +357,16 @@
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
       "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
       "scope": "Kenya local checklist recommends daily pre-operation checks and service every 6 months or 5,000 km. General regional service guidance."
+    },
+    "toyota_ractis_om_2010": {
+      "url": "https://manual.toyota.jp/pdf/ractis/ractis_201011.pdf",
+      "title": "Toyota Ractis Owner Manual November 2010, Toyota Japan",
+      "scope": "Japan XP120 NSP120 1NR-FE FF; NCP120 1NZ-FE FF; NCP125 1NZ-FE 4WD."
+    },
+    "toyota_ractis_u_car_2010": {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RACTIS/",
+      "title": "Toyota Japan official Ractis 2010-2011 catalogue",
+      "scope": "Official grade records for NCP120, NSP120 and NCP125; CVT."
     }
   },
   "unresolved_exceptions": [
