@@ -210,8 +210,8 @@
     "tracked_fields": 19,
     "total_field_slots": 15675,
     "models_with_field_evidence": 9,
-    "fields_with_external_source_evidence": 94,
-    "direct_field_values_recorded": 227,
+    "fields_with_external_source_evidence": 95,
+    "direct_field_values_recorded": 229,
     "evidence_models": [
       "JEEP_RENEGADE",
       "MAZDA_BIANTE",
@@ -225,7 +225,7 @@
     ],
     "status": "RESEARCH_MATRIX_INCREMENTALLY_POPULATED_PENDING_MARKET_REVIEW",
     "jdm_crosswalk_refs_mapped_into_matrix": 0,
-    "note": "Authoritative matrix contains 94 evidence-backed field slots / 227 direct values across 9 canonical models. Camry XV50/XV70 fields are staged pending independent review and exact market/VIN scoping.",
+    "note": "Camry model-specific cabin-filter and hybrid traction-battery cooling intake maintenance intervals have been added from the Toyota 2020-08 owner manual; matrix evidence remains pending independent review.",
     "candidate_matrix_artifact_id": 16525419285,
     "candidate_overlay_artifact_id": 16527045695,
     "validation_run_id": 48793400767,
@@ -427,9 +427,13 @@
         "Toyota owner-manual oil, coolant, transaxle, rear-drive, brake, battery and tyre specifications",
         "Swiss 1TB180 approval retained as market-specific",
         "Four OEM part numbers; fitment publication pending",
-        "XV70 photograph with CC BY-SA 4.0 terms"
+        "XV70 photograph with CC BY-SA 4.0 terms",
+        "Toyota owner-manual cabin A/C filter interval: 15,000 km/12 months standard; 7,500 km severe conditions.",
+        "Toyota hybrid traction-battery cooling intake filter inspection/cleaning guidance: 25,000 km under high-use/dusty conditions.",
+        "Sixteen profile-to-JDM candidate relationships adjudicated without automatic configuration merging."
       ],
-      "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW"
+      "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW",
+      "semantic_adjudications": 16
     }
   ],
   "identifier_resolution": {
