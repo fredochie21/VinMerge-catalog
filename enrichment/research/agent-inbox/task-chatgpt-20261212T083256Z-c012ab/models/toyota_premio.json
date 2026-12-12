@@ -65,10 +65,23 @@
       ]
     },
     "oem_parts_context": {
-      "status": "QUARANTINED_REFERENCE_ONLY",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_batch": "002",
+          "category": "Ignition coil",
+          "frame": "NZT260",
+          "engine": "1NZ-FE",
+          "brand": "NGK",
+          "part_number": "U5166",
+          "oe_reference": "90919-02260",
+          "period": "2007-06 to 2014-08",
+          "status": "PENDING_REVIEW",
+          "fitment_approved": false
+        }
+      ],
       "unresolved": [
-        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+        "Supplier part/part-number candidate only; no fitment approval or supersession check."
       ]
     },
     "vin_history_context": {
@@ -115,7 +128,7 @@
       ]
     },
     "specs_configuration": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
           "profile_key": "TOYOTA_PREMIO_NZT260_1NZFE_JP_2007",
@@ -153,26 +166,72 @@
           "source_ids": [
             "premio"
           ]
+        },
+        {
+          "ref": "JP-TOYOTA_PREMIO-001",
+          "batch": "002",
+          "market": "JP",
+          "frame": "NZT260",
+          "engine": "1NZ-FE",
+          "grade": "1.5F",
+          "drivetrain": "FWD",
+          "transmission": "Super CVT-i",
+          "scope": "Toyota 2007-06 launch table + NGK frame application."
+        },
+        {
+          "ref": "CAP-OIL-TOYOTA_PREMIO-028",
+          "batch": "028",
+          "market": "JP supplier",
+          "frame": "ZRT261",
+          "engine": "3ZR-FAE",
+          "period": "2016-06 to 2021-03",
+          "scope": "CAP-OIL 2024 p.18; supplier oil application only."
         }
       ],
       "unresolved": [
-        [
-          "Toyota release does not provide full NZT260/ZRT260 type strings or full year-by-year grade applicability. Do not assume all 1.8 grades are identical or infer parts/fluids/battery/tyres from engine family."
-        ]
+        "Do not merge 1NZ-FE NZT260 and 3ZR-FAE ZRT261; parts candidate is only for stated period and needs OE supersession check."
       ]
     },
     "maintenance_regional": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_PREMIO",
+          "ref": "CAP-OIL-TOYOTA_PREMIO-028",
+          "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+          "locator": "p.18 / ZRT261 / 3ZR-FAE / 2016-06 to 2021-03",
+          "oil_only_l": 3.9,
+          "oil_filter_l": 4.2,
+          "viscosity_tokens": [
+            "0W-20"
+          ],
+          "market": "Japan supplier catalogue",
+          "status": "PENDING_OEM_VERIFICATION"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Supplier oil refill references only; no OEM service interval validated."
       ]
     },
     "fluids_engine_trans": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_PREMIO",
+          "ref": "CAP-OIL-TOYOTA_PREMIO-028",
+          "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+          "locator": "p.18 / ZRT261 / 3ZR-FAE / 2016-06 to 2021-03",
+          "oil_only_l": 3.9,
+          "oil_filter_l": 4.2,
+          "viscosity_tokens": [
+            "0W-20"
+          ],
+          "market": "Japan supplier catalogue",
+          "status": "PENDING_OEM_VERIFICATION"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
       ]
     },
     "fluids_coolant": {
@@ -190,17 +249,17 @@
       ]
     },
     "tyres_wheels": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No pressure or substitution approval; market/grade/placard verification remains required."
       ]
     },
     "imagery_rights_cleared": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No image rights cleared; visual match, generation, source revision and license compliance not checked."
       ]
     }
   },
@@ -286,5 +345,19 @@
   ],
   "tyre_wheel_reference_candidates": [],
   "imagery_candidates": [],
-  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
+  "fitment_candidates": [
+    {
+      "source_batch": "002",
+      "category": "Ignition coil",
+      "frame": "NZT260",
+      "engine": "1NZ-FE",
+      "brand": "NGK",
+      "part_number": "U5166",
+      "oe_reference": "90919-02260",
+      "period": "2007-06 to 2014-08",
+      "status": "PENDING_REVIEW",
+      "fitment_approved": false
+    }
+  ]
 }
