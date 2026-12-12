@@ -4,11 +4,11 @@
   "status": "REFERENCE_ONLY_WORKLIST_READY_FOR_SOURCE_CLAIM_REVIEW",
   "summary": {
     "canonical_models": 825,
-    "batched_unprofiled_models": 332,
+    "batched_unprofiled_models": 333,
     "outside_batch_unreserved_models": 183,
-    "unreserved_models_in_worklist": 515,
+    "unreserved_models_in_worklist": 516,
     "gemini_reserved_models": 20,
-    "models_with_jdm_configuration_refs": 515,
+    "models_with_jdm_configuration_refs": 516,
     "jdm_fitment_evidence_records_total": 987,
     "jdm_maintenance_evidence_records_total": 880,
     "jdm_image_candidates_total": 812,
@@ -100,18 +100,6 @@
         "TOYOTA_PASSO_M710A_1KRFE_JP_001"
       ],
       "status": "TWO_DRIVETRAIN_VARIANTS_WITH_OEM_OWNER_MANUAL_SPECS_COMMITTED",
-      "removed_from_unprofiled_queue": true,
-      "production_eligible": false
-    },
-    {
-      "canonical_model_id": "TOYOTA_SIENTA",
-      "package_path": "enrichment/research/verified-model-packages/toyota-sienta-170-jp-variants-2026-12-12.json",
-      "profile_keys": [
-        "TOYOTA_SIENTA_NSP170G_2NRFKE_JP_001",
-        "TOYOTA_SIENTA_NCP175G_1NZFE_JP_001",
-        "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001"
-      ],
-      "status": "THREE_POWERTRAIN_VARIANTS_WITH_OEM_MAINTENANCE_AND_HYBRID_BATTERY_EVIDENCE_COMMITTED",
       "removed_from_unprofiled_queue": true,
       "production_eligible": false
     }
@@ -20430,5 +20418,19 @@
     "JDM references are pointers to existing evidence-pilot source records; no payloads are copied or counted as completed.",
     "Review claims against exact market, production period, chassis/model code, engine, transmission, drivetrain, body and grade before creating or promoting manufacturer profiles.",
     "Do not automatically merge candidate configurations, create fitment, or change authoritative gap-ledger status."
+  ],
+  "supplemental_model_enrichment_packages": [
+    {
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "package_path": "enrichment/research/verified-model-packages/toyota-sienta-170-jp-variants-2026-12-12.json",
+      "profile_keys": [
+        "TOYOTA_SIENTA_NSP170G_2NRFKE_JP_001",
+        "TOYOTA_SIENTA_NCP175G_1NZFE_JP_001",
+        "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001"
+      ],
+      "status": "SUPPLEMENTAL_VARIANT_ENRICHMENT_FOR_EXISTING_NCP80_PROFILE",
+      "removed_from_unprofiled_queue": false,
+      "production_eligible": false
+    }
   ]
 }
