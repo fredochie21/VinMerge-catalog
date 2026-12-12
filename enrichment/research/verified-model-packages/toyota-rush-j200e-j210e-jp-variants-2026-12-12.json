@@ -24,7 +24,7 @@
     "exact_transmission_unit_codes": 0,
     "maintenance_specifications": 10,
     "scheduled_service_intervals_verified": 0,
-    "oem_part_numbers": 1,
+    "oem_part_numbers": 3,
     "photographic_assets_rights_reviewed": 2,
     "jdm_configuration_references": 3,
     "jdm_fitment_records_pending_review": 2,
@@ -32,7 +32,10 @@
     "jdm_image_candidates": 1,
     "production_eligible": false,
     "fitment_approved": false,
-    "source_payloads_copied": 0
+    "source_payloads_copied": 0,
+    "jdm_fitment_records_source_reviewed": 2,
+    "jdm_maintenance_records_source_reviewed": 1,
+    "jdm_image_candidate_rights_reviewed": 1
   },
   "configuration_profiles": [
     {
@@ -66,9 +69,26 @@
       "source_ids": [
         "toyota_rush_model_lineage_2006",
         "toyota_rush_ucar_catalog",
-        "toyota_rush_owner_manual_2010"
+        "toyota_rush_owner_manual_2010",
+        "mlit-2016-2016-gas",
+        "vic-2019"
       ],
-      "notes": "Japan-market J200E is FR and 4AT. Toyota owner manual lists J200E with 3SZ-VE; Toyota U-Car catalogue lists CBA/ABA J200E with 4AT."
+      "notes": "Japan-market J200E is FR and 4AT. Toyota owner manual lists J200E with 3SZ-VE; Toyota U-Car catalogue lists CBA/ABA J200E with 4AT.",
+      "regulatory_reference": {
+        "source_id": "mlit-2016-2016-gas",
+        "source_batch": "MASTER-EVIDENCE-2026-12-06-005",
+        "source_batch_branch": "enrich/evidence-pilot-jdm-2026-12-06",
+        "source_batch_git_blob_sha": "3858fabdaab930e8bd183fd7b34a93e5e0473cdd",
+        "publication_snapshot": "2016",
+        "source_sheet": "Toyota",
+        "source_row_1_based": 135,
+        "manufacturer_type_approval_code": "ABA-J200E",
+        "engine_code_as_reported": "3SZ",
+        "displacement_l": 1.495,
+        "transmission_as_reported": "4AT (E-LTC)",
+        "type_classification": "0005-0008",
+        "note": "MLIT publication year is not manufacture date; 3SZ is retained as reported and corroborated by Toyota owner manual 3SZ-VE."
+      }
     },
     {
       "profile_key": "TOYOTA_RUSH_J210E_3SZVE_4WD_4AT_JP_001",
@@ -311,12 +331,70 @@
       "commercial_data_reuse_status": "NOT_ASSESSED",
       "cross_compatibility_status": "SAME_DENSO_APPLICATION_LISTED_FOR_J200E_AND_J210E_WITH_3SZ-VE; NO_CROSS_MODEL_EXTENSION",
       "notes": "Supplier application catalogue corroborates the Toyota OE number; retain as an OEM part-number reference, not a complete fitment approval."
+    },
+    {
+      "part_type": "oil_filter",
+      "oem_part_number": "15601-97202",
+      "oem_brand": "Toyota",
+      "supplier_brand": "VIC",
+      "supplier_part_number": "C-932",
+      "engine_code": "3SZ-VE",
+      "model_codes": [
+        "ABA-J200E"
+      ],
+      "frame_codes": [
+        "J200E"
+      ],
+      "from_month": "2010-07",
+      "to_month": "2016-03",
+      "source_ids": [
+        "vic-2019",
+        "toyota_rush_oem_parts_oil_filter"
+      ],
+      "source_locators": [
+        "VIC 2019 catalogue p.107",
+        "Toyota EPC mirror: Rush 2006-2018 J200/J210, 3SZVE, from 11/2008"
+      ],
+      "superseded_by": "15601-B2030",
+      "supersession_status": "TOYOTA_EPC_MIRROR_LISTS_15601-B2030_AS_REPLACEMENT_FOR_15601-97202",
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "cross_compatibility_status": "TOYOTA_EPC_LISTS_15601-97202_FOR_3SZVE_J200/J210_FROM_2008-11; VIC APPLICATION OVERLAPS ABA-J200E 2010-07 TO 2016-03; REPLACEMENT PART REQUIRES FINAL EPC/VIN CHECK",
+      "notes": "Supplier fitment candidate corroborated by Toyota EPC mirror. Do not offer old number as current without checking 15601-B2030 supersession and exact VIN."
+    },
+    {
+      "part_type": "air_filter",
+      "oem_part_number": "17801-B1010",
+      "oem_brand": "Toyota",
+      "supplier_brand": "VIC",
+      "supplier_part_number": "A-1016",
+      "engine_code": "3SZ-VE",
+      "model_codes": [
+        "ABA-J200E"
+      ],
+      "frame_codes": [
+        "J200E"
+      ],
+      "from_month": "2010-07",
+      "to_month": "2016-03",
+      "source_ids": [
+        "vic-2019",
+        "toyota_rush_oem_parts_air_filter"
+      ],
+      "source_locators": [
+        "VIC 2019 catalogue p.107",
+        "Toyota EPC mirror: Rush 2006-2018 J200/J210, 3SZVE, from 11/2008"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "cross_compatibility_status": "TOYOTA_EPC_LISTS_17801-B1010_FOR_3SZVE_J200/J210_FROM_2008-11; VIC APPLICATION OVERLAPS ABA-J200E 2010-07 TO 2016-03",
+      "notes": "Supplier fitment candidate corroborated by Toyota EPC mirror; do not extend to other engines, markets or generations."
     }
   ],
   "photographic_assets": [
     {
       "asset_id": "TOYOTA_RUSH_COMMONS_TTTNIS_2009",
-      "source_id": "commons_toyota_rush_2009",
+      "source_id": "commons-toyota_rush-062",
       "file_page": "https://commons.wikimedia.org/wiki/File:Toyota_Rush.jpg",
       "file_title": "Toyota Rush.jpg",
       "creator": "TTTNIS",
@@ -327,8 +405,8 @@
       "license_url": null,
       "commercial_use": true,
       "attribution_required": false,
-      "rights_review_status": "SOURCE_PAGE_STATES_WORLDWIDE_PUBLIC_DOMAIN_RELEASE",
-      "visual_match_status": "FIRST_GENERATION_RUSH_MODEL_FAMILY; EXACT_GRADE_AND_DRIVETRAIN_NOT_IDENTIFIED",
+      "rights_review_status": "PUBLIC_DOMAIN_AUTHOR_DEDICATION_VERIFIED; VISUAL_MATCH_NOT_CHECKED; NO_LOCAL_ASSET_BYTES",
+      "visual_match_status": "NOT_CHECKED_FILE_TITLE_ASSOCIATION_ONLY",
       "local_asset_copy": false,
       "sha1": null,
       "production_eligible": false
@@ -347,7 +425,7 @@
       "attribution_required": true,
       "share_alike_required": true,
       "rights_review_status": "LICENSE_TERMS_RECORDED_COMMERCIAL_REUSE_ALLOWED_WITH_ATTRIBUTION_AND_SHAREALIKE",
-      "visual_match_status": "EXACT_J210E_MODEL_AND_2006-01_TO_2008-01_PERIOD; GRADE_NOT_ESTABLISHED",
+      "visual_match_status": "FILE_PAGE_IDENTIFIES_J210E_2006-01_TO_2008-01; PIXEL_INSPECTION_NOT_PERFORMED",
       "local_asset_copy": false,
       "sha1": null,
       "production_eligible": false
@@ -359,19 +437,25 @@
       {
         "batch": "MASTER-EVIDENCE-2026-12-06-051",
         "key": "CAP-TOYOTA_RUSH-051",
-        "scope": "CAPACITY_REFERENCE",
+        "scope": "DOCUMENTED_CONFIGURATION",
+        "source_batch_branch": "enrich/evidence-pilot-jdm-2026-12-06",
+        "source_batch_git_blob_sha": "c4bf970e47f45105c1b2a688e14bb4292d45a0d1",
         "source_payload_copied": false
       },
       {
         "batch": "MASTER-EVIDENCE-2026-12-06-005",
         "key": "JP-TOYOTA_RUSH-REG005",
-        "scope": "JAPAN_REGISTRATION_REFERENCE",
+        "scope": "DOCUMENTED_CONFIGURATION",
+        "source_batch_branch": "enrich/evidence-pilot-jdm-2026-12-06",
+        "source_batch_git_blob_sha": "3858fabdaab930e8bd183fd7b34a93e5e0473cdd",
         "source_payload_copied": false
       },
       {
         "batch": "MASTER-EVIDENCE-2026-12-06-025",
         "key": "VIC-TOYOTA_RUSH-025",
-        "scope": "VEHICLE_INFORMATION_CATALOGUE_REFERENCE",
+        "scope": "DOCUMENTED_CONFIGURATION",
+        "source_batch_branch": "enrich/evidence-pilot-jdm-2026-12-06",
+        "source_batch_git_blob_sha": "0f3d9dec2698958b33690cde5a388c23e55e3e6f",
         "source_payload_copied": false
       }
     ],
@@ -381,7 +465,73 @@
     "maintenance_review_status": "PENDING_SOURCE_LEVEL_ADJUDICATION",
     "image_candidate_count": 1,
     "image_candidate_key": "IMAGE-TITLE-TOYOTA_RUSH-062",
-    "image_review_status": "COMMONS_PUBLIC_DOMAIN_LICENSE_REVIEWED; LOCAL_ASSET_NOT_MIRRORED"
+    "image_review_status": "COMMONS_PUBLIC_DOMAIN_LICENSE_REVIEWED; LOCAL_ASSET_NOT_MIRRORED",
+    "fitment_records": [
+      {
+        "batch": "MASTER-EVIDENCE-2026-12-06-025",
+        "profile_key": "VIC-TOYOTA_RUSH-025",
+        "category": "Oil filter",
+        "supplier_part_number": "C-932",
+        "oem_reference": "15601-97202",
+        "frame_code": "J200E",
+        "engine": "3SZ-VE",
+        "from_month": "2010-07",
+        "to_month": "2016-03",
+        "source_locator": "VIC PDF p.107",
+        "oem_cross_reference_status": "CORROBORATED_BY_TOYOTA_EPC_MIRROR",
+        "superseded_by": "15601-B2030",
+        "commercial_data_reuse_status": "NOT_ASSESSED",
+        "fitment_approved": false
+      },
+      {
+        "batch": "MASTER-EVIDENCE-2026-12-06-025",
+        "profile_key": "VIC-TOYOTA_RUSH-025",
+        "category": "Air filter",
+        "supplier_part_number": "A-1016",
+        "oem_reference": "17801-B1010",
+        "frame_code": "J200E",
+        "engine": "3SZ-VE",
+        "from_month": "2010-07",
+        "to_month": "2016-03",
+        "source_locator": "VIC PDF p.107",
+        "oem_cross_reference_status": "CORROBORATED_BY_TOYOTA_EPC_MIRROR",
+        "commercial_data_reuse_status": "NOT_ASSESSED",
+        "fitment_approved": false
+      }
+    ],
+    "maintenance_records": [
+      {
+        "batch": "MASTER-EVIDENCE-2026-12-06-051",
+        "profile_key": "CAP-TOYOTA_RUSH-051",
+        "category": "ENGINE_OIL_REFILL_REFERENCE",
+        "frame_expression_as_reported": "J200･210E",
+        "engine": "3SZVE",
+        "from_month": "2006-01",
+        "to_month": "2016-03",
+        "oil_only_l": 2.9,
+        "oil_and_filter_l": 3.2,
+        "source_locator": "CAP Style PDF p.19",
+        "corroboration_source": "toyota_rush_owner_manual_2010",
+        "corroboration_status": "CAP VALUES MATCH TOYOTA OWNER MANUAL",
+        "status": "SOURCE_CORROBORATED_PENDING_INDEPENDENT_REVIEW"
+      }
+    ],
+    "image_candidate": {
+      "batch": "MASTER-EVIDENCE-2026-12-07-062",
+      "key": "IMAGE-TITLE-TOYOTA_RUSH-062",
+      "source_id": "commons-toyota_rush-062",
+      "source_batch_branch": "enrich/evidence-pilot-jdm-2026-12-06",
+      "source_batch_git_blob_sha": "b8a194f4814c40b8995ad5942f26f921bf8ad8bb",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Rush.jpg",
+      "creator": "TTTNIS",
+      "license": "Public domain (author dedication)",
+      "license_url": null,
+      "commercial_rights_status": "LICENSE_TERMS_REVIEWED_PUBLIC_DOMAIN_AUTHOR_DEDICATION; VISUAL_MATCH_NOT_CHECKED",
+      "visual_match_status": "NOT_CHECKED",
+      "generation_variant_status": "NOT_CHECKED",
+      "local_asset_copy": false,
+      "status": "PENDING_REVIEW"
+    }
   },
   "source_register": {
     "toyota_rush_model_lineage_2006": {
@@ -431,6 +581,42 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER/",
       "locator": "Land Cruiser 200 listings include CBA-UZJ200W and 3BA-URJ202W.",
       "authority": "OEM_PRIMARY"
+    },
+    "cap-oil-2024": {
+      "publisher": "CAP Style Co., Ltd.",
+      "url": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "Vol.1 March 2024 data, PDF page 19; RUSH; J200･210E; 3SZVE; 2006-01 to 2016-03; oil-only 2.9 L / oil-and-filter 3.2 L.",
+      "authority": "SUPPLIER_CATALOGUE"
+    },
+    "mlit-2016-2016-gas": {
+      "publisher": "Japan Ministry of Land, Infrastructure, Transport and Tourism (MLIT)",
+      "url": "https://www.mlit.go.jp/jidosha/content/001474447.xls",
+      "locator": "2016 fuel-economy publication snapshot, Toyota sheet row 135; model ABA-J200E; engine designation 3SZ; displacement 1.495 L; transmission 4AT (E-LTC); type classification 0005-0008. Publication snapshot is not manufacture date.",
+      "authority": "GOVERNMENT_PRIMARY"
+    },
+    "vic-2019": {
+      "publisher": "Eiken Industries Co., Ltd. (VIC)",
+      "url": "https://keyparts.jp/wp-content/uploads/2019/05/VIC_2019_CATALOG.pdf",
+      "locator": "PDF page 107; Rush; ABA-J200E; 3SZ-VE; 2WD; 1500 cc; 2010-07 to 2016-03; oil filter C-932 / OE 15601-97202; air filter A-1016 / OE 17801-B1010.",
+      "authority": "SUPPLIER_CATALOGUE"
+    },
+    "commons-toyota_rush-062": {
+      "publisher": "Wikimedia Commons contributors",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Rush.jpg",
+      "locator": "File description and licensing section; creator TTTNIS; public-domain author dedication; visual match and generation not inspected in original JDM review.",
+      "authority": "RIGHTS_SOURCE"
+    },
+    "toyota_rush_oem_parts_oil_filter": {
+      "publisher": "Toyota EPC catalogue mirror",
+      "url": "https://toyotaepc.com/toyota/rush/US/oil-filter",
+      "locator": "Rush 2006-2018, North America J200/J210, 3SZVE: 15601-97202 from 11/2008; replacement 15601-B2030.",
+      "authority": "OEM_PARTS_CATALOG_MIRROR"
+    },
+    "toyota_rush_oem_parts_air_filter": {
+      "publisher": "Toyota EPC catalogue mirror",
+      "url": "https://toyotaepc.com/toyota/rush/US/air-cleaner",
+      "locator": "Rush 2006-2018, North America J200/J210, 3SZVE: 17801-B1010 from 11/2008.",
+      "authority": "OEM_PARTS_CATALOG_MIRROR"
     }
   },
   "source_evidence": [
@@ -469,9 +655,10 @@
     "Exact gearbox unit codes for 4AT and 5MT are not published in the retrieved Toyota sources; retain 4AT/5MT as verified transmission types only.",
     "Scheduled service intervals require the separate Toyota maintenance notebook; not inferred from the owner's manual.",
     "Battery group size, chemistry, CCA, polarity and terminal layout remain unverified.",
-    "Two existing JDM fitment candidates and one JDM maintenance candidate remain pending source-payload review; no automatic fitment or service-interval promotion.",
-    "The JDM image candidate has public-domain rights metadata, but neither photographic asset has been mirrored into the repository.",
-    "Japan-market evidence only; export-market, Kenya-market and local fleet applicability require separate source-backed review."
+    "Japan-market evidence only; export-market, Kenya-market and local fleet applicability require separate source-backed review.",
+    "The two VIC fitment candidates are supplier-source-backed and their Toyota OE numbers are corroborated by Toyota EPC catalogue mirrors; final VIN-specific fitment, OEM supersession and commercial data reuse approval remain pending.",
+    "The CAP Style oil-refill record (J200･210E / 3SZVE / 2006-01 to 2016-03) matches Toyota owner-manual capacities 2.9 L / 3.2 L; it remains a supplier estimate and not a service interval.",
+    "The existing Commons image candidate's public-domain author dedication is recorded, but no pixel inspection, exact grade/generation match or local asset acquisition has occurred."
   ],
   "safeguards": {
     "original_825_model_master_modified": false,
