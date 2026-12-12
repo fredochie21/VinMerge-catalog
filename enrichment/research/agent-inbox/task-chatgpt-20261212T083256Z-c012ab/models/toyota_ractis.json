@@ -54,6 +54,53 @@
         "toyota_ractis_u_car_2010"
       ],
       "applicability": "Japan 2010-2011; wheelchair variants NSP122/NCP122 separate."
+    },
+    {
+      "profile_key": "TOYOTA_RACTIS_XP120_JP_2014_2016_NSP120_NSP122_NCP120_NCP125",
+      "generation": "Second-generation XP120 Ractis, 2014-05 to 2016-07 manual scope",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2014-05 to 2016-07",
+      "chassis_model_codes": [
+        "NSP120",
+        "NSP122",
+        "NCP120",
+        "NCP125"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1NR-FKE",
+          "displacement_cc": 1329,
+          "model_codes": [
+            "NSP120",
+            "NSP122"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "model_codes": [
+            "NCP120"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "model_codes": [
+            "NCP125"
+          ],
+          "drive": "4WD"
+        }
+      ],
+      "transmission": "Super CVT-i",
+      "configuration_status": "OEM_OWNER_MANUAL_VERIFIED",
+      "source_ids": [
+        "toyota_ractis_om_2014"
+      ],
+      "applicability": "Japan 2014-05 to 2016-07 only; distinguish NSP120/NSP122 1NR-FKE from NCP120/NCP125 1NZ-FE. Confirm exact model label/build month and special equipment."
     }
   ],
   "slice_evidence": {
@@ -88,6 +135,35 @@
               "4WD"
             ]
           ]
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "locator": "p.420",
+          "market": "Japan",
+          "production_period": "2014-05 to 2016-07",
+          "codes": [
+            [
+              "NSP120",
+              "1NR-FKE",
+              "FF"
+            ],
+            [
+              "NSP122",
+              "1NR-FKE",
+              "FF"
+            ],
+            [
+              "NCP120",
+              "1NZ-FE",
+              "FF"
+            ],
+            [
+              "NCP125",
+              "1NZ-FE",
+              "4WD"
+            ]
+          ],
+          "transmission": "Super CVT-i"
         }
       ],
       "unresolved": [
@@ -115,6 +191,11 @@
           "source_id": "toyota_ractis_om_2010",
           "market": "Japan",
           "correction": "NSP120=1NR-FE 1.3 FF; NCP120=1NZ-FE 1.5 FF; NCP125=1NZ-FE 1.5 4WD."
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "locator": "p.420",
+          "correction": "NSP120/NSP122 are 1NR-FKE 1.3L FF; NCP120 is 1NZ-FE 1.5L FF; NCP125 is 1NZ-FE 1.5L 4WD. Do not collapse NSP and NCP frame prefixes."
         }
       ],
       "unresolved": [
@@ -172,6 +253,19 @@
           "conflict_resolution": "1NR-FE maps to NSP120, not NCP120; NCP120 is 1NZ-FE FF and NCP125 is 1NZ-FE 4WD.",
           "quarantined_profile_key": "TOYOTA_RACTIS_NCP120_1NRFE_JP_2010",
           "replacement_profile_key": "TOYOTA_RACTIS_XP120_JP_2010_2011_NCP120_NSP120_NCP125"
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "source_url": "https://manual.toyota.jp/pdf/ractis/ractis_201405.pdf",
+          "source_title": "Toyota Ractis Owner's Manual, May 2014 revision, Toyota Japan",
+          "locators": [
+            "pp.412-415 engine oil and refill capacities",
+            "p.416 Toyota SLLC coolant and Toyota Genuine CVT Fluid FE reference capacities",
+            "p.418 tyre sizes, wheel width and cold pressure",
+            "p.420 chassis/model code and engine/drivetrain table"
+          ],
+          "applicability": "Japan XP120 second-generation Ractis; manual production period 2014-05 to 2016-07. Applies only to listed model codes/engine/drivetrain rows, not export-market vehicles or wheelchair body variants.",
+          "confidence": "HIGH_FOR_LISTED_JAPAN_MODEL_CODES"
         }
       ],
       "unresolved": [
@@ -266,6 +360,53 @@
             "4WD"
           ],
           "transmission": "Super CVT-i"
+        },
+        {
+          "profile_key": "TOYOTA_RACTIS_XP120_JP_2014_2016_NSP120_NSP122_NCP120_NCP125",
+          "generation": "Second-generation XP120 Ractis, 2014-05 to 2016-07 manual scope",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "2014-05 to 2016-07",
+          "chassis_model_codes": [
+            "NSP120",
+            "NSP122",
+            "NCP120",
+            "NCP125"
+          ],
+          "engine_options": [
+            {
+              "engine_code": "1NR-FKE",
+              "displacement_cc": 1329,
+              "model_codes": [
+                "NSP120",
+                "NSP122"
+              ],
+              "drive": "FF"
+            },
+            {
+              "engine_code": "1NZ-FE",
+              "displacement_cc": 1496,
+              "model_codes": [
+                "NCP120"
+              ],
+              "drive": "FF"
+            },
+            {
+              "engine_code": "1NZ-FE",
+              "displacement_cc": 1496,
+              "model_codes": [
+                "NCP125"
+              ],
+              "drive": "4WD"
+            }
+          ],
+          "transmission": "Super CVT-i",
+          "configuration_status": "OEM_OWNER_MANUAL_VERIFIED",
+          "source_ids": [
+            "toyota_ractis_om_2014"
+          ],
+          "applicability": "Japan 2014-05 to 2016-07 only; distinguish NSP120/NSP122 1NR-FKE from NCP120/NCP125 1NZ-FE. Confirm exact model label/build month and special equipment."
         }
       ],
       "unresolved": [
@@ -306,12 +447,21 @@
           "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
           "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
           "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "locator": "p.288",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval_km": 5000,
+          "classification": "OEM_OWNER_MANUAL_TYRE_ROTATION_NOT_GENERAL_SERVICE_OR_OIL_INTERVAL"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
         "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
-        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa."
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+        "2014-2016 manual directs scheduled maintenance to separate Maintenance Note; no engine-oil replacement interval is established by this owner manual."
       ]
     },
     "fluids_engine_trans": {
@@ -355,6 +505,44 @@
           "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
           "capacity_l": 0.45,
           "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "locator": "pp.412-415",
+          "market": "Japan",
+          "engine": "1NR-FKE",
+          "oil": "Toyota Genuine Castle Motor Oil SAE 0W-16 preferred; also 0W-20, 5W-20, 5W-30, 10W-30 per ambient-temperature chart; API SN/RC, ILSAC GF-5",
+          "capacity_l": {
+            "drain": 3.6,
+            "with_filter": 3.8
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "locator": "p.414",
+          "market": "Japan",
+          "engine": "1NZ-FE",
+          "oil": "Toyota Genuine Castle Motor Oil 0W-20 preferred; also 5W-20, 5W-30, 10W-30; API SN/RC, ILSAC GF-5",
+          "capacity_l": {
+            "drain": 3.4,
+            "with_filter": 3.7
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "locator": "p.416",
+          "market": "Japan",
+          "transmission": "Super CVT-i",
+          "fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": {
+            "1NR-FKE_FF": 6.42,
+            "1NZ-FE_FF": 7.47,
+            "1NZ-FE_4WD": 7.88
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY",
+          "note": "Reference capacities; Toyota manual directs transmission fluid replacement to a Toyota dealer."
         }
       ],
       "unresolved": [
@@ -380,6 +568,21 @@
             "1NR-FE": 4.7,
             "1NZ-FE": 5
           }
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "locator": "p.416",
+          "market": "Japan",
+          "fluid": "Toyota Genuine Super Long Life Coolant",
+          "freeze_protection": {
+            "concentration_30_percent_c": -12,
+            "concentration_50_percent_c": -35
+          },
+          "capacity_l": {
+            "1NR-FKE": 4.9,
+            "1NZ-FE": 5
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -455,12 +658,61 @@
             "BATTERY-S85-GS-YUASA"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_ractis_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NSP120"
+          ],
+          "engine": "1NR-FKE 1.3L FF",
+          "year": "2014",
+          "standard": "Q55",
+          "cold": "S-85",
+          "product_spec_refs": [
+            "BATTERY-Q55-GS-YUASA",
+            "BATTERY-S85-GS-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_ref": "BATTERY-Q55-GS-YUASA",
+          "type_code": "Q55",
+          "manufacturer": "GS Yuasa",
+          "chemistry": "Lead-acid idle-stop battery",
+          "capacity_ah_5hr": 48,
+          "cca_a": null,
+          "dimensions_mm": {
+            "length": 230,
+            "width": 171,
+            "case_height": 200,
+            "total_height": 225
+          },
+          "status": "MANUFACTURER_PRODUCT_SPEC_CCA_NOT_PUBLISHED"
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_ref": "BATTERY-S85-GS-YUASA",
+          "type_code": "S-85",
+          "manufacturer": "GS Yuasa",
+          "chemistry": "Lead-acid idle-stop battery",
+          "capacity_ah_5hr": 55,
+          "cca_a": null,
+          "dimensions_mm": {
+            "length": 260,
+            "width": 173,
+            "case_height": 202,
+            "total_height": 225
+          },
+          "status": "MANUFACTURER_PRODUCT_SPEC_CCA_NOT_PUBLISHED"
         }
       ],
       "unresolved": [
         "Manual gives jump-start guidance but no starter battery chemistry, case size, Ah, CCA or polarity.",
         "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
-        "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue."
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue.",
+        "Q55/S-85 product data provide 5-hour capacity and case dimensions but no CCA or terminal polarity; confirm installed label, terminal layout and tray before selection."
       ]
     },
     "tyres_wheels": {
@@ -499,6 +751,44 @@
           "centre_bore_mm": 54,
           "thread": "M12x1.5",
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_ractis_om_2014",
+          "locator": "p.418",
+          "market": "Japan",
+          "fitments": [
+            {
+              "engine": "1NR-FKE FF",
+              "size": "175/60R16 82H",
+              "wheel_size": "16x5.5J",
+              "cold_pressure_kpa": 230
+            },
+            {
+              "engine": "1NZ-FE FF",
+              "size": "175/60R16 82H",
+              "wheel_size": "16x5.5J",
+              "cold_pressure_kpa": 230
+            },
+            {
+              "engine": "1NZ-FE 4WD",
+              "size": "175/60R16 82H",
+              "wheel_size": "16x5.5J",
+              "cold_pressure_kpa": 230
+            },
+            {
+              "engine": "1NZ-FE FF",
+              "size": "185/60R16 86H",
+              "wheel_size": "16x5.5J",
+              "cold_pressure_kpa": 230
+            }
+          ],
+          "spare": {
+            "size": "T125/70D16 96M",
+            "wheel_size": "16x4T",
+            "cold_pressure_kpa": 420
+          },
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA",
+          "note": "Wheel width and pressure recorded; PCD, offset and centre bore not stated. Confirm vehicle placard and actual wheel markings."
         }
       ],
       "unresolved": [
@@ -559,7 +849,8 @@
     "toyota_ractis_u_car_2010",
     "toyota_ractis_ncp120",
     "gs_yuasa_ractis_battery_fitment",
-    "toyota_kenya_service_check_2021"
+    "toyota_kenya_service_check_2021",
+    "toyota_ractis_om_2014"
   ],
   "source_registry": {
     "ractis": {
@@ -601,6 +892,17 @@
       "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
       "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
       "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "toyota_ractis_om_2014": {
+      "url": "https://manual.toyota.jp/pdf/ractis/ractis_201405.pdf",
+      "title": "Toyota Ractis Owner's Manual, May 2014 revision, Toyota Japan",
+      "scope": "Japan XP120 second-generation Ractis; manual production period 2014-05 to 2016-07. Applies only to listed model codes/engine/drivetrain rows, not export-market vehicles or wheelchair body variants.",
+      "locators": [
+        "pp.412-415 engine oil and refill capacities",
+        "p.416 Toyota SLLC coolant and Toyota Genuine CVT Fluid FE reference capacities",
+        "p.418 tyre sizes, wheel width and cold pressure",
+        "p.420 chassis/model code and engine/drivetrain table"
+      ]
     }
   },
   "unresolved_exceptions": [

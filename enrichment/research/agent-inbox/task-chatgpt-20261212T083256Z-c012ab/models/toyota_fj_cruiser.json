@@ -85,6 +85,17 @@
           "model_code": "CBA-GSJ15W",
           "transmission": "5AT",
           "seats": 5
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "cover / model specifications",
+          "market": "Japan",
+          "production_period": "2014-08 to 2016-07",
+          "model_code": "CBA-GSJ15W",
+          "engine": "1GR-FE",
+          "displacement_cc": 3955,
+          "drive": "part-time 4WD",
+          "transmission": "5AT"
         }
       ],
       "unresolved": [
@@ -163,6 +174,18 @@
           "source_url": "https://global.toyota/en/detail/325290",
           "source_title": "TMC Launches FJ Cruiser in Japan (2010-11-25)",
           "scope": "Japan 1GR-FE 4.0L, 5 Super ECT, part-time 4WD"
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "source_url": "https://manual.toyota.jp/pdf/fjcruiser/fjcruiser_201408.pdf",
+          "source_title": "Toyota FJ Cruiser Owner's Manual, August 2014 revision, Toyota Japan",
+          "locators": [
+            "p.285-286 engine oil types and reference refill capacities",
+            "p.288 Toyota SLLC coolant, ATF WS, differential and transfer capacities",
+            "p.212 cold tyre pressures and 5,000km rotation guidance"
+          ],
+          "applicability": "Japan-market GSJ15W 1GR-FE 4.0L part-time 4WD / 5AT; manual production period 2014-08 to 2016-07. Not an export-market manual.",
+          "confidence": "HIGH_FOR_JAPAN_GSJ15W_MANUAL_SCOPE"
         }
       ],
       "unresolved": [
@@ -234,6 +257,17 @@
             "Red Color Package",
             "Final Edition"
           ]
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "cover / model specifications",
+          "market": "Japan",
+          "model_code": "CBA-GSJ15W",
+          "engine": "1GR-FE",
+          "displacement_cc": 3955,
+          "drive": "part-time 4WD",
+          "transmission": "5AT",
+          "production_period": "2014-08 to 2016-07"
         }
       ],
       "unresolved": [
@@ -269,6 +303,14 @@
           "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
           "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
           "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "p.212",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval_km": 5000,
+          "classification": "OEM_OWNER_MANUAL_TYRE_ROTATION_NOT_GENERAL_SERVICE_OR_OIL_INTERVAL"
         }
       ],
       "unresolved": [
@@ -311,6 +353,46 @@
           "locator": "p.271",
           "transfer_fluid": "Toyota Genuine Transfer Gear Oil LF SAE 75W",
           "capacity_l": 1.02
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "pp.285-286",
+          "market": "Japan",
+          "engine": "1GR-FE",
+          "oil": "Toyota Castle Motor Oil API SN/RC, ILSAC GF-5; listed grades include 0W-20, 5W-20, 5W-30 and 10W-30 per ambient-temperature chart",
+          "capacity_l": {
+            "drain": 5.7,
+            "with_filter": 6.1
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "p.288",
+          "market": "Japan",
+          "transmission": "5AT",
+          "fluid": "Toyota Genuine Auto Fluid WS",
+          "capacity_l": 10.7,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY",
+          "note": "Manual says replacement should be referred to Toyota dealer."
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "p.288",
+          "market": "Japan",
+          "differential_fluid": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": {
+            "front": 1.55,
+            "rear_standard": 2.5,
+            "rear_diff_lock": 2.45
+          }
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "p.288",
+          "market": "Japan",
+          "transfer_fluid": "Toyota Genuine Transfer Gear Oil LF SAE 75W",
+          "capacity_l": 1.02
         }
       ],
       "unresolved": [
@@ -333,6 +415,18 @@
             -35
           ],
           "capacity_l": 9.8
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "p.288",
+          "market": "Japan",
+          "fluid": "Toyota Genuine Super Long Life Coolant",
+          "freeze_protection": {
+            "concentration_30_percent_c": -12,
+            "concentration_50_percent_c": -35
+          },
+          "capacity_l": 9.8,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -361,12 +455,31 @@
             "BATTERY-80D26L-GS-Y5"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_ref": "BATTERY-80D26L-GS-Y5",
+          "type_code": "80D26L",
+          "manufacturer": "GS Yuasa Y5",
+          "chemistry": "Lead-acid maintenance-free wet/calcium plate",
+          "capacity_ah_20hr": 62,
+          "cca_a": 541,
+          "cca_standard": "SAE",
+          "dimensions_mm": {
+            "length": 260,
+            "width": 173,
+            "case_height": 202,
+            "total_height": 225
+          },
+          "status": "MANUFACTURER_PRODUCT_SPEC_LINKED_TO_GS_YUASA_APPLICATION",
+          "note": "GS Yuasa Japan application: GSJ15W 1GR-FE. Polarity and installed tray/hold-down still require vehicle inspection."
         }
       ],
       "unresolved": [
         "Owner manual has jump-start and battery-care instructions but no starter battery chemistry, case size, Ah, CCA or polarity.",
         "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified.",
-        "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement."
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement.",
+        "GS Yuasa product record provides 20-hour capacity, SAE CCA and case dimensions; terminal polarity/installed configuration not established."
       ]
     },
     "tyres_wheels": {
@@ -401,6 +514,27 @@
           "centre_bore_mm": 106,
           "thread": "M12x1.5",
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_fj_om_2014",
+          "locator": "p.212",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "265/70R17 115S",
+              "front_pressure_kpa": 220,
+              "rear_pressure_kpa": 220
+            },
+            {
+              "size": "245/60R20 107H",
+              "front_pressure_kpa": 220,
+              "rear_pressure_kpa": 220
+            }
+          ],
+          "cold_pressure": true,
+          "rotation_interval_km": 5000,
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA",
+          "note": "Pressure is placard dependent. Manual does not state PCD, offset or centre bore."
         }
       ],
       "unresolved": [
@@ -441,7 +575,8 @@
     "toyota_fj_u_car",
     "toyota_fj_gsj15w_fitment",
     "gs_yuasa_fj_cruiser_battery_fitment",
-    "toyota_kenya_service_check_2021"
+    "toyota_kenya_service_check_2021",
+    "toyota_fj_om_2014"
   ],
   "source_registry": {
     "fj": {
@@ -488,6 +623,16 @@
       "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
       "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
       "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "toyota_fj_om_2014": {
+      "url": "https://manual.toyota.jp/pdf/fjcruiser/fjcruiser_201408.pdf",
+      "title": "Toyota FJ Cruiser Owner's Manual, August 2014 revision, Toyota Japan",
+      "scope": "Japan-market GSJ15W 1GR-FE 4.0L part-time 4WD / 5AT; manual production period 2014-08 to 2016-07. Not an export-market manual.",
+      "locators": [
+        "p.285-286 engine oil types and reference refill capacities",
+        "p.288 Toyota SLLC coolant, ATF WS, differential and transfer capacities",
+        "p.212 cold tyre pressures and 5,000km rotation guidance"
+      ]
     }
   },
   "unresolved_exceptions": [

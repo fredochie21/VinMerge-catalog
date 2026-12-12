@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_RACTIS_2014_AND_FJ_CRUISER_2014_OEM_MANUAL_RECONCILIATION_012_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "e5b27b3b40a60237884a1f7b80078258c7bb1920",
+  "scope_models": [
+    "TOYOTA_RACTIS",
+    "TOYOTA_FJ_CRUISER"
+  ],
+  "sources": {
+    "toyota_ractis_om_2014": {
+      "url": "https://manual.toyota.jp/pdf/ractis/ractis_201405.pdf",
+      "title": "Toyota Ractis Owner's Manual, May 2014 revision, Toyota Japan",
+      "scope": "Japan XP120 second-generation Ractis; manual production period 2014-05 to 2016-07. Applies only to listed model codes/engine/drivetrain rows, not export-market vehicles or wheelchair body variants.",
+      "locators": [
+        "pp.412-415 engine oil and refill capacities",
+        "p.416 Toyota SLLC coolant and Toyota Genuine CVT Fluid FE reference capacities",
+        "p.418 tyre sizes, wheel width and cold pressure",
+        "p.420 chassis/model code and engine/drivetrain table"
+      ]
+    },
+    "toyota_fj_om_2014": {
+      "url": "https://manual.toyota.jp/pdf/fjcruiser/fjcruiser_201408.pdf",
+      "title": "Toyota FJ Cruiser Owner's Manual, August 2014 revision, Toyota Japan",
+      "scope": "Japan-market GSJ15W 1GR-FE 4.0L part-time 4WD / 5AT; manual production period 2014-08 to 2016-07. Not an export-market manual.",
+      "locators": [
+        "p.285-286 engine oil types and reference refill capacities",
+        "p.288 Toyota SLLC coolant, ATF WS, differential and transfer capacities",
+        "p.212 cold tyre pressures and 5,000km rotation guidance"
+      ]
+    },
+    "gs_yuasa_ractis_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle application database",
+      "locator": "Japan Ractis model/engine/year standard and cold-climate battery rows"
+    },
+    "battery_product_crosswalk": {
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/battery-product-spec-crosswalk.json",
+      "title": "Task-scoped manufacturer battery product specification crosswalk",
+      "locator": "Q55, S-85 and 80D26L product records"
+    }
+  },
+  "findings": {
+    "TOYOTA_RACTIS": {
+      "configuration": "Japan XP120 2014-05 to 2016-07: NSP120/NSP122=1NR-FKE FF; NCP120=1NZ-FE FF; NCP125=1NZ-FE 4WD; Super CVT-i.",
+      "engine_oil": "1NR-FKE: 0W-16 preferred; 3.6L drain/3.8L filter. 1NZ-FE: 0W-20 preferred; 3.4L drain/3.7L filter. Listed alternatives per ambient chart.",
+      "coolant": "Toyota SLLC 4.9L 1NR-FKE / 5.0L 1NZ-FE.",
+      "transmission": "Toyota Genuine CVT Fluid FE reference capacities 6.42L 1NR-FKE FF; 7.47L 1NZ-FE FF; 7.88L 1NZ-FE 4WD. Dealer service direction.",
+      "tyres": "175/60R16 82H / 16x5.5J / 230kPa for 1NR-FKE FF and 1NZ-FE FF/4WD; 185/60R16 86H for 1NZ-FE FF; spare T125/70D16 96M 420kPa.",
+      "battery": "NSP120 1NR-FKE 2014: GS Yuasa Q55 standard / S-85 cold; Q55 48Ah/5h and 230x171x200/225mm; S-85 55Ah/5h and 260x173x202/225mm. CCA/polarity not published."
+    },
+    "TOYOTA_FJ_CRUISER": {
+      "configuration": "Japan CBA-GSJ15W 1GR-FE 3,955cc, part-time 4WD, 5AT; 2014-08 to 2016-07 manual scope.",
+      "engine_oil": "Toyota Castle Motor Oil API SN/RC, ILSAC GF-5; 0W-20/5W-20/5W-30/10W-30 by ambient chart; 5.7L drain/6.1L filter.",
+      "coolant": "Toyota SLLC 9.8L.",
+      "transmission": "Toyota Genuine Auto Fluid WS 10.7L reference; differential GL-5 SAE75W-85 and transfer LF SAE75W.",
+      "tyres": "265/70R17 115S and 245/60R20 107H, both 220kPa front/rear; 5,000km rotation.",
+      "battery": "GS Yuasa application 80D26L; 62Ah/20h, 541A SAE CCA, 260x173x202/225mm; polarity not established."
+    }
+  },
+  "unresolved": {
+    "TOYOTA_RACTIS": [
+      "Separate Maintenance Note required for service intervals; no oil-change cadence in owner manual.",
+      "PCD, offset, centre bore, wheel fastener torque and battery polarity are not stated.",
+      "Q55/S-85 CCA not published; battery application currently verified only for NSP120 1NR-FKE 2014, not all Ractis engines."
+    ],
+    "TOYOTA_FJ_CRUISER": [
+      "Separate Maintenance Note required for periodic engine service/severe-duty intervals; manual provides 5,000km tyre rotation only.",
+      "PCD/offset/centre bore and battery polarity remain unverified.",
+      "Japan manual only; do not transfer to US/export FJ configurations."
+    ]
+  },
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  }
+}
