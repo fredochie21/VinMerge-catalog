@@ -11,15 +11,17 @@
   "summary": {
     "configuration_profiles_added": 4,
     "regional_approval_records_adjudicated": 1,
-    "existing_jdm_relationships_adjudicated": 4,
+    "existing_jdm_relationships_adjudicated": 16,
     "oem_part_numbers_recorded": 4,
     "supplier_to_oe_cross_references": 2,
-    "owner_manual_spec_groups": 7,
+    "owner_manual_spec_groups": 10,
     "general_oem_service_guidance_groups": 2,
     "rights_documented_photographs": 1,
     "identifier_cases_reviewed": 2,
     "identifier_cases_resolved": 0,
-    "independent_validation": "PENDING"
+    "independent_validation": "PENDING",
+    "manufacturer_owner_manual_spec_groups": 10,
+    "model_specific_maintenance_interval_groups": 2
   },
   "configuration_profiles": [
     {
@@ -27,7 +29,7 @@
       "canonical_model_id": "TOYOTA_CAMRY",
       "generation": "XV50 / ninth-generation",
       "market_scope": "Japan",
-      "production_period": "2011-09 to 2017-07",
+      "production_period": "2011-09 Japan release; exact last AVV50 build month not established by the cited Toyota lineage; XV70 successor launched 2017-07-10",
       "model_codes": [
         "AVV50",
         "DAA-AVV50-AEXNB(L)",
@@ -51,9 +53,11 @@
         "toyota_camry_avv50_lineage",
         "vic_camry_avv50_filters",
         "toyota_camry_avv50_oil_filter_epc",
-        "toyota_camry_avv50_air_filter_epc"
+        "toyota_camry_avv50_air_filter_epc",
+        "toyota_camry_xv70_launch_2017",
+        "jdm_batch025_camry_vic"
       ],
-      "notes": "Toyota official lineage: 2011-09-05 launch, DAA-AVV50-AEXNB(L/G), 2AR-FXE, 2,493 cc; separate from XV70.",
+      "notes": "Toyota official lineage identifies 2011-09-05 Japan launch, DAA-AVV50-AEXNB(L/G), 2AR-FXE, 2,493 cc. Toyota announced the XV70 successor in Japan on 2017-07-10; exact last AVV50 build month is not asserted. Keep separate from XV70.",
       "production_eligible": false
     },
     {
@@ -64,7 +68,10 @@
       "production_period": "2017-07 to 2023-12; 2020-08 phase documented",
       "model_codes": [
         "AXVH70",
-        "6AA-AXVH70"
+        "6AA-AXVH70",
+        "6AA-AXVH70-AEXSB(L)",
+        "6AA-AXVH70-AEXNB(L)",
+        "6AA-AXVH70-AEXDB"
       ],
       "engine": {
         "code": "A25A-FXS",
@@ -92,10 +99,13 @@
         "toyota_camry_2020_jp_brochure",
         "toyota_camry_2020_jp_ucar",
         "toyota_camry_2022_jp_ucar",
-        "toyota_camry_p710_service_manual"
+        "toyota_camry_p710_service_manual",
+        "toyota_camry_xv70_launch_2017",
+        "jdm_batch005_camry_regulatory"
       ],
       "notes": "Toyota 2020-08 brochure distinguishes AXVH70 2WD from AXVH75 E-Four; A25A-FXS 2,487 cc, 3NM, 4.0Ah Li-ion traction battery. P710 not copied to AXVH75.",
-      "production_eligible": false
+      "production_eligible": false,
+      "grade": "X, G, G Leather Package, WS, WS Leather Package (availability varies by model year)"
     },
     {
       "profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
@@ -105,7 +115,10 @@
       "production_period": "2017-07 to 2023-12; 2020-08 phase documented",
       "model_codes": [
         "AXVH75",
-        "6AA-AXVH75"
+        "6AA-AXVH75",
+        "6AA-AXVH75-AEXSB(L)",
+        "6AA-AXVH75-AEXNB(L)",
+        "6AA-AXVH75-AEXDB"
       ],
       "engine": {
         "code": "A25A-FXS",
@@ -132,10 +145,12 @@
         "toyota_camry_2020_jp_owner_manual",
         "toyota_camry_2020_jp_brochure",
         "toyota_camry_2020_jp_ucar_efour",
-        "toyota_camry_2022_jp_ucar_efour"
+        "toyota_camry_2022_jp_ucar_efour",
+        "jdm_batch005_camry_regulatory"
       ],
       "notes": "Toyota 2020-08 brochure: AXVH75 E-Four, A25A-FXS, 3NM front/1MM rear motors, 6.5Ah NiMH traction battery. Distinct from AXVH70.",
-      "production_eligible": false
+      "production_eligible": false,
+      "grade": "G, G Leather Package, WS, WS Leather Package (E-Four grades documented in cited Toyota catalogues)"
     },
     {
       "profile_key": "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001",
@@ -168,7 +183,8 @@
       "source_ids": [
         "toyota_camry_rhd_partsouq_2020",
         "toyota_camry_2020_jp_owner_manual",
-        "toyota_camry_2020_jp_brochure"
+        "toyota_camry_2020_jp_brochure",
+        "toyota_camry_xv70_launch_2017"
       ],
       "notes": "VIN-scoped catalogue: AXVH70R-AEXDBQ, 2020-11 build, RHD, Australia, CVT, A25AF shorthand; Toyota official spec cross-checks A25A-FXS 2,487cc. Drivetrain not inferred.",
       "production_eligible": false
@@ -184,7 +200,7 @@
           "SN PLUS 0W-20",
           "SN 5W-30"
         ],
-        "quality": "API SN/RC; ILSAC GF-5"
+        "quality": "API SN PLUS/RC, API SN/RC, API SM/EC or ILSAC-certified engine oil, as listed in Toyota 2020-08 owner manual"
       },
       "capacity": {
         "oil_only_l": 4.2,
@@ -361,6 +377,35 @@
       "status": "GOVERNMENT_TYPE_APPROVAL_REFERENCE",
       "production_eligible": false,
       "notes": "Swiss only."
+    },
+    {
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "CABIN_AIR_CONDITIONING_FILTER_REPLACEMENT_INTERVAL",
+      "specification": {
+        "standard_interval_km": 15000,
+        "severe_interval_km": 7500,
+        "max_interval_months": 12,
+        "severe_conditions": "high-traffic or dusty areas; cold-region use noted by Toyota"
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "source_locator": "Owner manual pp.380-381; scheduled replacement guidance",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "This is the cabin air-conditioning filter, not the engine air-cleaner element. Toyota specifies 15,000 km, or 7,500 km in high-traffic/dusty/cold regions, and no more than 12 months."
+    },
+    {
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "HYBRID_TRACTION_BATTERY_COOLING_INTAKE_FILTER_CLEANING",
+      "specification": {
+        "inspection": "Inspect periodically for dust/obstruction and clean when warning appears",
+        "high_use_or_dusty_interval_km": 25000,
+        "cleaning_method": "Vacuum extraction; do not use water or compressed air"
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "source_locator": "Owner manual pp.382-386; traction-battery cooling intake/filter maintenance",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "Toyota recommends cleaning about every 25,000 km for high-use or high-dust/traffic conditions; this is cleaning of the traction-battery cooling intake filter, not battery replacement."
     }
   ],
   "parts_cross_references": [
@@ -438,14 +483,14 @@
       "publisher": "Toyota Motor Corporation",
       "authority": "OEM_OFFICIAL_OWNER_MANUAL",
       "url": "https://manual.toyota.jp/pdf/camry/camry_hybrid_202008.pdf",
-      "locator": "2020-08 owner manual pp.475-479: engine oil/capacity, coolant, transaxle, brake fluid, auxiliary battery, tyres",
+      "locator": "2020-08 Japanese Camry Hybrid owner manual pp.380-386 (cabin filter and traction-battery cooling intake maintenance) and pp.475-479 (oil, coolant, transaxle, rear drive, brake, battery and tyre specifications)",
       "market": "Japan XV70"
     },
     "toyota_camry_2020_jp_brochure": {
       "publisher": "Toyota Motor Corporation",
       "authority": "OEM_OFFICIAL_BROCHURE",
       "url": "https://toyota.jp/pages/contents/carlineup/archive/camry/2020-08/pdf/camry_main_s_202008.pdf",
-      "locator": "pp.3 and 61: 6AA-AXVH70/75, 2WD/E-Four, A25A-FXS, motors, traction battery, grade tyres/wheels",
+      "locator": "2020-08 official brochure pp.3 and 61: full 6AA-AXVH70/75 type codes, 2WD/E-Four, A25A-FXS, 3NM/1MM, traction battery chemistry/capacity and grade-specific tyres/wheels",
       "market": "Japan XV70"
     },
     "toyota_camry_2020_jp_ucar": {
@@ -533,11 +578,11 @@
       "market": "Supplier data"
     },
     "fedro_camry_approval_1tb180": {
-      "publisher": "FEDRO/ASTRA",
-      "authority": "GOVERNMENT_TYPE_APPROVAL",
-      "url": "https://www.astra.admin.ch/astra/en/home.html",
-      "locator": "JDM batch 027; 1TB180; 2020-10-12; AXVH71L-AEXDBW; 215/55R17 94W; 7.5x17 ET45",
-      "market": "Switzerland"
+      "publisher": "Swiss Federal Roads Office (FEDRO/ASTRA)",
+      "authority": "GOVERNMENT_TYPE_APPROVAL_DATASET",
+      "url": "https://www.astra.admin.ch/dam/astra/de/dokumente/fahrzeuge/typengenehmigung/1tb180.xlsb.download.xlsb/1tb180.xlsb",
+      "locator": "Official type-approval XLSB 1TB180; 2020-10-12; AXVH71L-AEXDBW; A25A-FXS; 215/55R17 94W; 7.5x17 ET45",
+      "market_scope": "Switzerland"
     },
     "toyota_general_oil_service_guidance": {
       "publisher": "Toyota Motor Corporation",
@@ -573,6 +618,41 @@
       "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10141610-9999.pdf#page=3",
       "locator": "Toyota T-SB-0039-15 Rev1 p.3: 2007-2011 Camry/Camry HV TMMK=4T1, SIA=4T4, Tsutsumi=JTN",
       "market": "2007-2011 only"
+    },
+    "toyota_camry_xv70_launch_2017": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_MODEL_LAUNCH",
+      "url": "https://global.toyota/en/newsroom/toyota/25091006.html",
+      "locator": "Toyota Japan launch release 2017-07-10; redesigned Camry introduced in Japan; A25A-FXS 2.5L hybrid and front-wheel drive X/G/Leather grades",
+      "market_scope": "Japan XV70 launch"
+    },
+    "jdm_batch005_camry_regulatory": {
+      "publisher": "Existing JDM evidence pilot",
+      "authority": "RESEARCH_SOURCE_BATCH",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-005.json",
+      "locator": "MASTER-EVIDENCE-2026-12-06-005 / JP-TOYOTA_CAMRY-REG005",
+      "market_scope": "Japan"
+    },
+    "jdm_batch025_camry_vic": {
+      "publisher": "Existing JDM evidence pilot",
+      "authority": "RESEARCH_SOURCE_BATCH",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-025.json",
+      "locator": "MASTER-EVIDENCE-2026-12-06-025 / VIC-TOYOTA_CAMRY-025",
+      "market_scope": "AVV50 supplier application"
+    },
+    "jdm_batch027_camry_fedro": {
+      "publisher": "Existing JDM evidence pilot",
+      "authority": "RESEARCH_SOURCE_BATCH",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-027.json",
+      "locator": "MASTER-EVIDENCE-2026-12-06-027 / FEDRO-TYRE-TOYOTA_CAMRY-027",
+      "market_scope": "Switzerland"
+    },
+    "jdm_batch015_camry_image_candidate": {
+      "publisher": "Existing JDM evidence pilot",
+      "authority": "RESEARCH_SOURCE_BATCH",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-015.json",
+      "locator": "MASTER-EVIDENCE-2026-12-06-015 / IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+      "market_scope": "2025 XV80 image candidate"
     }
   },
   "regional_approvals": [
@@ -590,24 +670,212 @@
   ],
   "semantic_adjudications": [
     {
-      "jdm_ref": "JP-TOYOTA_CAMRY-REG005",
-      "classification": "COMPLEMENTARY_AXVH70_JP_CONFIGURATION",
-      "decision": "Retain 2022 6AA-AXVH70 regulatory record; complements Toyota manual/brochure; does not prove AXVH75."
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+      "jdm_profile_ref": "JP-TOYOTA_CAMRY-REG005",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-005",
+      "evidence_kind": "configuration",
+      "classification": "GENERATION_DIFFERENCE_NOT_DUPLICATE",
+      "decision": "XV50 AVV50/2AR-FXE is a distinct older generation from the XV70 AXVH70 regulatory record; retain both, do not merge.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
     },
     {
-      "jdm_ref": "VIC-TOYOTA_CAMRY-025",
-      "classification": "DISTINCT_OLDER_AVV50_CONFIGURATION",
-      "decision": "Keep AVV50/2AR-FXE separate from XV70/A25A-FXS; supplier part codes are not OE numbers."
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+      "jdm_profile_ref": "VIC-TOYOTA_CAMRY-025",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-025",
+      "evidence_kind": "parts",
+      "classification": "SAME_AVV50_CONFIGURATION_AND_PARTS_EVIDENCE",
+      "decision": "VIC evidence is directly applicable to the AVV50/2AR-FXE generation scope; supplier part references are retained with separate OE corroboration.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
     },
     {
-      "jdm_ref": "FEDRO-TYRE-TOYOTA_CAMRY-027",
-      "classification": "SWISS_MARKET_SPECIFIC_APPROVAL",
-      "decision": "Keep AXVH71L-AEXDBW/1TB180/215-55R17 94W/7.5x17 ET45 Swiss-only."
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+      "jdm_profile_ref": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-027",
+      "evidence_kind": "regional_approval",
+      "classification": "GENERATION_DIFFERENCE_AND_MARKET_APPROVAL_NOT_APPLICABLE",
+      "decision": "The Swiss approval is for an XV70 AXVH71L variant; it is not an AVV50 specification.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
     },
     {
-      "jdm_ref": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+      "jdm_profile_ref": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-015",
+      "evidence_kind": "image",
       "classification": "REJECTED_GENERATION_MISMATCH",
-      "decision": "Reject 2025 XV80 photo for XV70; use 2018 XV70 Commons photo."
+      "decision": "The candidate is an XV80-era 2025 image, not an XV50 Camry photograph.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "jdm_profile_ref": "JP-TOYOTA_CAMRY-REG005",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-005",
+      "evidence_kind": "configuration",
+      "classification": "COMPLEMENTARY_SAME_AXVH70_2WD_CONFIGURATION_EVIDENCE",
+      "decision": "The 2022 Japan AXVH70 regulatory profile corroborates the AXVH70 2WD model family; keep source records and production phases separate.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "jdm_profile_ref": "VIC-TOYOTA_CAMRY-025",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-025",
+      "evidence_kind": "parts",
+      "classification": "DISTINCT_OLDER_GENERATION",
+      "decision": "VIC AVV50/2AR-FXE parts evidence does not establish XV70/A25A-FXS fitment.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "jdm_profile_ref": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-027",
+      "evidence_kind": "regional_approval",
+      "classification": "RELATED_REGIONAL_VARIANT_NOT_EXACT_MARKET_CONFIGURATION",
+      "decision": "The Swiss AXVH71L approval is related to the XV70 family but has a distinct type/market scope; do not transfer its tyre/wheel values to Japan AXVH70.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "jdm_profile_ref": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-015",
+      "evidence_kind": "image",
+      "classification": "REJECTED_GENERATION_MISMATCH",
+      "decision": "The candidate is XV80, not XV70; use the separately licensed 2018 XV70 photograph.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
+      "jdm_profile_ref": "JP-TOYOTA_CAMRY-REG005",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-005",
+      "evidence_kind": "configuration",
+      "classification": "SIBLING_CONFIGURATION_DIFFERENCE_2WD_VS_E_FOUR",
+      "decision": "The JDM record identifies AXVH70 2WD, while this profile is AXVH75 E-Four with rear motor 1MM and different traction-battery chemistry; related model family, not same configuration.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
+      "jdm_profile_ref": "VIC-TOYOTA_CAMRY-025",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-025",
+      "evidence_kind": "parts",
+      "classification": "DISTINCT_OLDER_GENERATION",
+      "decision": "VIC AVV50/2AR-FXE evidence is not AXVH75/E-Four fitment.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
+      "jdm_profile_ref": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-027",
+      "evidence_kind": "regional_approval",
+      "classification": "RELATED_REGIONAL_APPROVAL_NOT_EXACT_E_FOUR_CONFIGURATION",
+      "decision": "Swiss AXVH71L approval is a separate type/market record; its drivetrain applicability to AXVH75 is not assumed.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
+      "jdm_profile_ref": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-015",
+      "evidence_kind": "image",
+      "classification": "REJECTED_GENERATION_MISMATCH",
+      "decision": "The candidate is XV80, not XV70.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001",
+      "jdm_profile_ref": "JP-TOYOTA_CAMRY-REG005",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-005",
+      "evidence_kind": "configuration",
+      "classification": "COMPLEMENTARY_PLATFORM_EVIDENCE_REGIONAL_VARIANT",
+      "decision": "AXVH70 Japan evidence corroborates the platform family; the Australia-destination AXVH70R-AEXDBQ remains a separate RHD regional configuration.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001",
+      "jdm_profile_ref": "VIC-TOYOTA_CAMRY-025",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-025",
+      "evidence_kind": "parts",
+      "classification": "DISTINCT_OLDER_GENERATION",
+      "decision": "AVV50/2AR-FXE parts evidence is not applicable to AXVH70R/A25A-FXS.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001",
+      "jdm_profile_ref": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-027",
+      "evidence_kind": "regional_approval",
+      "classification": "RELATED_REGIONAL_APPROVAL_NOT_EXACT_EXPORT_VARIANT",
+      "decision": "Swiss AXVH71L type approval does not prove tyre/wheel fitment for Australia AXVH70R-AEXDBQ.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
+    },
+    {
+      "manufacturer_profile_key": "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001",
+      "jdm_profile_ref": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+      "source_batch": "MASTER-EVIDENCE-2026-12-06-015",
+      "evidence_kind": "image",
+      "classification": "REJECTED_GENERATION_MISMATCH",
+      "decision": "The candidate is XV80, not XV70.",
+      "adjudication_status": "MODEL_LEVEL_HUMAN_REVIEW_RECORDED",
+      "automatic_merge": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_payload_mutated": false
     }
   ],
   "identifier_exception_review": [
@@ -624,18 +892,18 @@
   ],
   "unresolved": [
     "Exact WMI needs full VIN and plant.",
-    "Camry-specific service intervals need vehicle-specific maintenance booklet; general guidance is not a Camry-approved schedule.",
     "AXVH75 transaxle code unresolved; P710 only AXVH70/71 Europe service-manual scope.",
     "AXVH70R drivetrain not stated and is not inferred.",
     "Japanese manual does not state wheel offset/PCD; ET45 is Swiss-only.",
     "EPC part applications require exact VIN/market/supersession review.",
-    "CC BY-SA photo requires attribution/share-alike compliance and local asset hash review."
+    "CC BY-SA photo requires attribution/share-alike compliance and local asset hash review.",
+    "Engine-oil, coolant and transaxle service replacement intervals remain subject to the vehicle-specific maintenance booklet; Toyota's general interval guidance is not a Camry-approved schedule."
   ],
   "original_jdm_refs": [
-    "FEDRO-TYRE-TOYOTA_CAMRY-027",
-    "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
     "JP-TOYOTA_CAMRY-REG005",
-    "VIC-TOYOTA_CAMRY-025"
+    "VIC-TOYOTA_CAMRY-025",
+    "FEDRO-TYRE-TOYOTA_CAMRY-027",
+    "IMAGE-IDENTITY-TOYOTA_CAMRY-015"
   ],
   "dds_mapping": {
     "vehicle_profile_target": "vinmerge_vehicle_profiles",

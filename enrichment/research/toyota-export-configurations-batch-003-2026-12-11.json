@@ -2291,7 +2291,7 @@
       "canonical_model_id": "TOYOTA_CAMRY",
       "generation": "XV50 / ninth-generation",
       "market_scope": "Japan",
-      "production_period": "2011-09 to 2017-07",
+      "production_period": "2011-09 Japan release; exact last AVV50 build month not established by the cited Toyota lineage; XV70 successor launched 2017-07-10",
       "model_codes": [
         "AVV50",
         "DAA-AVV50-AEXNB(L)",
@@ -2315,9 +2315,11 @@
         "toyota_camry_avv50_lineage",
         "vic_camry_avv50_filters",
         "toyota_camry_avv50_oil_filter_epc",
-        "toyota_camry_avv50_air_filter_epc"
+        "toyota_camry_avv50_air_filter_epc",
+        "toyota_camry_xv70_launch_2017",
+        "jdm_batch025_camry_vic"
       ],
-      "notes": "Toyota official lineage: 2011-09-05 launch, DAA-AVV50-AEXNB(L/G), 2AR-FXE, 2,493 cc; separate from XV70.",
+      "notes": "Toyota official lineage identifies 2011-09-05 Japan launch, DAA-AVV50-AEXNB(L/G), 2AR-FXE, 2,493 cc. Toyota announced the XV70 successor in Japan on 2017-07-10; exact last AVV50 build month is not asserted. Keep separate from XV70.",
       "production_eligible": false
     },
     {
@@ -2328,7 +2330,10 @@
       "production_period": "2017-07 to 2023-12; 2020-08 phase documented",
       "model_codes": [
         "AXVH70",
-        "6AA-AXVH70"
+        "6AA-AXVH70",
+        "6AA-AXVH70-AEXSB(L)",
+        "6AA-AXVH70-AEXNB(L)",
+        "6AA-AXVH70-AEXDB"
       ],
       "engine": {
         "code": "A25A-FXS",
@@ -2356,10 +2361,13 @@
         "toyota_camry_2020_jp_brochure",
         "toyota_camry_2020_jp_ucar",
         "toyota_camry_2022_jp_ucar",
-        "toyota_camry_p710_service_manual"
+        "toyota_camry_p710_service_manual",
+        "toyota_camry_xv70_launch_2017",
+        "jdm_batch005_camry_regulatory"
       ],
       "notes": "Toyota 2020-08 brochure distinguishes AXVH70 2WD from AXVH75 E-Four; A25A-FXS 2,487 cc, 3NM, 4.0Ah Li-ion traction battery. P710 not copied to AXVH75.",
-      "production_eligible": false
+      "production_eligible": false,
+      "grade": "X, G, G Leather Package, WS, WS Leather Package (availability varies by model year)"
     },
     {
       "profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
@@ -2369,7 +2377,10 @@
       "production_period": "2017-07 to 2023-12; 2020-08 phase documented",
       "model_codes": [
         "AXVH75",
-        "6AA-AXVH75"
+        "6AA-AXVH75",
+        "6AA-AXVH75-AEXSB(L)",
+        "6AA-AXVH75-AEXNB(L)",
+        "6AA-AXVH75-AEXDB"
       ],
       "engine": {
         "code": "A25A-FXS",
@@ -2396,10 +2407,12 @@
         "toyota_camry_2020_jp_owner_manual",
         "toyota_camry_2020_jp_brochure",
         "toyota_camry_2020_jp_ucar_efour",
-        "toyota_camry_2022_jp_ucar_efour"
+        "toyota_camry_2022_jp_ucar_efour",
+        "jdm_batch005_camry_regulatory"
       ],
       "notes": "Toyota 2020-08 brochure: AXVH75 E-Four, A25A-FXS, 3NM front/1MM rear motors, 6.5Ah NiMH traction battery. Distinct from AXVH70.",
-      "production_eligible": false
+      "production_eligible": false,
+      "grade": "G, G Leather Package, WS, WS Leather Package (E-Four grades documented in cited Toyota catalogues)"
     },
     {
       "profile_key": "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001",
@@ -2432,7 +2445,8 @@
       "source_ids": [
         "toyota_camry_rhd_partsouq_2020",
         "toyota_camry_2020_jp_owner_manual",
-        "toyota_camry_2020_jp_brochure"
+        "toyota_camry_2020_jp_brochure",
+        "toyota_camry_xv70_launch_2017"
       ],
       "notes": "VIN-scoped catalogue: AXVH70R-AEXDBQ, 2020-11 build, RHD, Australia, CVT, A25AF shorthand; Toyota official spec cross-checks A25A-FXS 2,487cc. Drivetrain not inferred.",
       "production_eligible": false
@@ -2878,14 +2892,14 @@
       "publisher": "Toyota Motor Corporation",
       "authority": "OEM_OFFICIAL_OWNER_MANUAL",
       "url": "https://manual.toyota.jp/pdf/camry/camry_hybrid_202008.pdf",
-      "locator": "2020-08 owner manual pp.475-479: engine oil/capacity, coolant, transaxle, brake fluid, auxiliary battery, tyres",
+      "locator": "2020-08 Japanese Camry Hybrid owner manual pp.380-386 (cabin filter and traction-battery cooling intake maintenance) and pp.475-479 (oil, coolant, transaxle, rear drive, brake, battery and tyre specifications)",
       "market": "Japan XV70"
     },
     "toyota_camry_2020_jp_brochure": {
       "publisher": "Toyota Motor Corporation",
       "authority": "OEM_OFFICIAL_BROCHURE",
       "url": "https://toyota.jp/pages/contents/carlineup/archive/camry/2020-08/pdf/camry_main_s_202008.pdf",
-      "locator": "pp.3 and 61: 6AA-AXVH70/75, 2WD/E-Four, A25A-FXS, motors, traction battery, grade tyres/wheels",
+      "locator": "2020-08 official brochure pp.3 and 61: full 6AA-AXVH70/75 type codes, 2WD/E-Four, A25A-FXS, 3NM/1MM, traction battery chemistry/capacity and grade-specific tyres/wheels",
       "market": "Japan XV70"
     },
     "toyota_camry_2020_jp_ucar": {
@@ -2973,11 +2987,11 @@
       "market": "Supplier data"
     },
     "fedro_camry_approval_1tb180": {
-      "publisher": "FEDRO/ASTRA",
-      "authority": "GOVERNMENT_TYPE_APPROVAL",
-      "url": "https://www.astra.admin.ch/astra/en/home.html",
-      "locator": "JDM batch 027; 1TB180; 2020-10-12; AXVH71L-AEXDBW; 215/55R17 94W; 7.5x17 ET45",
-      "market": "Switzerland"
+      "publisher": "Swiss Federal Roads Office (FEDRO/ASTRA)",
+      "authority": "GOVERNMENT_TYPE_APPROVAL_DATASET",
+      "url": "https://www.astra.admin.ch/dam/astra/de/dokumente/fahrzeuge/typengenehmigung/1tb180.xlsb.download.xlsb/1tb180.xlsb",
+      "locator": "Official type-approval XLSB 1TB180; 2020-10-12; AXVH71L-AEXDBW; A25A-FXS; 215/55R17 94W; 7.5x17 ET45",
+      "market_scope": "Switzerland"
     },
     "toyota_general_oil_service_guidance": {
       "publisher": "Toyota Motor Corporation",
@@ -3013,6 +3027,41 @@
       "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10141610-9999.pdf#page=3",
       "locator": "Toyota T-SB-0039-15 Rev1 p.3: 2007-2011 Camry/Camry HV TMMK=4T1, SIA=4T4, Tsutsumi=JTN",
       "market": "2007-2011 only"
+    },
+    "toyota_camry_xv70_launch_2017": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_OFFICIAL_MODEL_LAUNCH",
+      "url": "https://global.toyota/en/newsroom/toyota/25091006.html",
+      "locator": "Toyota Japan launch release 2017-07-10; redesigned Camry introduced in Japan; A25A-FXS 2.5L hybrid and front-wheel drive X/G/Leather grades",
+      "market_scope": "Japan XV70 launch"
+    },
+    "jdm_batch005_camry_regulatory": {
+      "publisher": "Existing JDM evidence pilot",
+      "authority": "RESEARCH_SOURCE_BATCH",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-005.json",
+      "locator": "MASTER-EVIDENCE-2026-12-06-005 / JP-TOYOTA_CAMRY-REG005",
+      "market_scope": "Japan"
+    },
+    "jdm_batch025_camry_vic": {
+      "publisher": "Existing JDM evidence pilot",
+      "authority": "RESEARCH_SOURCE_BATCH",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-025.json",
+      "locator": "MASTER-EVIDENCE-2026-12-06-025 / VIC-TOYOTA_CAMRY-025",
+      "market_scope": "AVV50 supplier application"
+    },
+    "jdm_batch027_camry_fedro": {
+      "publisher": "Existing JDM evidence pilot",
+      "authority": "RESEARCH_SOURCE_BATCH",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-027.json",
+      "locator": "MASTER-EVIDENCE-2026-12-06-027 / FEDRO-TYRE-TOYOTA_CAMRY-027",
+      "market_scope": "Switzerland"
+    },
+    "jdm_batch015_camry_image_candidate": {
+      "publisher": "Existing JDM evidence pilot",
+      "authority": "RESEARCH_SOURCE_BATCH",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-015.json",
+      "locator": "MASTER-EVIDENCE-2026-12-06-015 / IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+      "market_scope": "2025 XV80 image candidate"
     }
   },
   "limitations": [
@@ -4182,7 +4231,7 @@
           "SN PLUS 0W-20",
           "SN 5W-30"
         ],
-        "quality": "API SN/RC; ILSAC GF-5"
+        "quality": "API SN PLUS/RC, API SN/RC, API SM/EC or ILSAC-certified engine oil, as listed in Toyota 2020-08 owner manual"
       },
       "capacity": {
         "oil_only_l": 4.2,
@@ -4369,6 +4418,37 @@
       "status": "GOVERNMENT_TYPE_APPROVAL_REFERENCE",
       "production_eligible": false,
       "notes": "Swiss only."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "CABIN_AIR_CONDITIONING_FILTER_REPLACEMENT_INTERVAL",
+      "specification": {
+        "standard_interval_km": 15000,
+        "severe_interval_km": 7500,
+        "max_interval_months": 12,
+        "severe_conditions": "high-traffic or dusty areas; cold-region use noted by Toyota"
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "source_locator": "Owner manual pp.380-381; scheduled replacement guidance",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "This is the cabin air-conditioning filter, not the engine air-cleaner element. Toyota specifies 15,000 km, or 7,500 km in high-traffic/dusty/cold regions, and no more than 12 months."
+    },
+    {
+      "model_id": "TOYOTA_CAMRY",
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "category": "HYBRID_TRACTION_BATTERY_COOLING_INTAKE_FILTER_CLEANING",
+      "specification": {
+        "inspection": "Inspect periodically for dust/obstruction and clean when warning appears",
+        "high_use_or_dusty_interval_km": 25000,
+        "cleaning_method": "Vacuum extraction; do not use water or compressed air"
+      },
+      "source_id": "toyota_camry_2020_jp_owner_manual",
+      "source_locator": "Owner manual pp.382-386; traction-battery cooling intake/filter maintenance",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "Toyota recommends cleaning about every 25,000 km for high-use or high-dust/traffic conditions; this is cleaning of the traction-battery cooling intake filter, not battery replacement."
     }
   ],
   "images": [
