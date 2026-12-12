@@ -6,7 +6,7 @@
     "canonical_model_count": 825,
     "main_commit": "978db851999e289414340107c7391fdaff506925",
     "branch": "research/audit-continuation-2026-12-11",
-    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion.\n2026-12-12: Added distinct Japan-market Auris E180 ZRE186H / 2ZR-FAE petrol and ZWE186H / 2ZR-FXE hybrid profiles. Added supplier filter/OE references, secondary oil-capacity reference, Swiss type-approval tyre/wheel evidence and exact model-type CC BY-SA photo. No configuration merging or production promotion.\n2026-12-12: Added three distinct Japan-market Belta XP90 powertrain profiles (KSP92/1KR-FE 2WD, SCP92/2SZ-FE 2WD, NCP96/2NZ-FE 4WD), Toyota owner-manual fluid capacities/specifications and tyre/wheel options, plus supplier OE filter/spark-plug references and a licensed XP90 photo. Service intervals and battery specification remain unestablished; no production promotion.\n2026-12-12: Semantic review of MLIT candidate JP-TOYOTA_AURIS-REG005 identified a third distinct E180 Japan variant, NRE185H / 8NR-FTS turbo. Added Toyota launch/spec/owner-manual evidence for engine oil, coolant/intercooler, CVT fluid, brake fluid and tyre/wheel options. No merge with ZRE186H petrol or ZWE186H hybrid.\n2026-12-12: Added separate M700A FF and M710A 4WD Passo profiles. Toyota 2016/2017/2022 owner manuals provide engine oil, coolant, CVT, transfer/differential, brake fluid, battery M-42 and tyre/wheel references. NGK U5496 coil application remains without OE cross-reference; exact M700A photo has CC BY-SA 4.0 terms recorded. Service intervals and wheel PCD/offset remain unestablished."
+    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion.\n2026-12-12: Added distinct Japan-market Auris E180 ZRE186H / 2ZR-FAE petrol and ZWE186H / 2ZR-FXE hybrid profiles. Added supplier filter/OE references, secondary oil-capacity reference, Swiss type-approval tyre/wheel evidence and exact model-type CC BY-SA photo. No configuration merging or production promotion.\n2026-12-12: Added three distinct Japan-market Belta XP90 powertrain profiles (KSP92/1KR-FE 2WD, SCP92/2SZ-FE 2WD, NCP96/2NZ-FE 4WD), Toyota owner-manual fluid capacities/specifications and tyre/wheel options, plus supplier OE filter/spark-plug references and a licensed XP90 photo. Service intervals and battery specification remain unestablished; no production promotion.\n2026-12-12: Semantic review of MLIT candidate JP-TOYOTA_AURIS-REG005 identified a third distinct E180 Japan variant, NRE185H / 8NR-FTS turbo. Added Toyota launch/spec/owner-manual evidence for engine oil, coolant/intercooler, CVT fluid, brake fluid and tyre/wheel options. No merge with ZRE186H petrol or ZWE186H hybrid.\n2026-12-12: Added separate M700A FF and M710A 4WD Passo profiles. Toyota 2016/2017/2022 owner manuals provide engine oil, coolant, CVT, transfer/differential, brake fluid, battery M-42 and tyre/wheel references. NGK U5496 coil application remains without OE cross-reference; exact M700A photo has CC BY-SA 4.0 terms recorded. Service intervals and wheel PCD/offset remain unestablished.\n2026-12-12: Added separate Sienta XP170 variants NSP170G / 2NR-FKE 2WD, NCP175G / 1NZ-FE 4WD and NHP170G / 1NZ-FXE hybrid. Toyota owner manuals supply fluid, maintenance and tyre references; hybrid traction battery NiMH 20-module/6.5Ah data and licensed NHP170G image recorded. Toyota 2015 oil list (2NR-FKE 3.6/3.8L) conflicts with 2018 owner manual (3.0/3.3L); capacity remains unresolved and unpromoted."
   },
   "scope": [
     "TOYOTA_HILUX",
@@ -2192,6 +2192,99 @@
       ],
       "notes": "Toyota manuals confirm M710A 4WD and 1KR-FE. 4WD transfer/rear differential fluid requirements remain distinct from M700A.",
       "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_SIENTA_NSP170G_2NRFKE_JP_001",
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "generation": "Second generation / XP170",
+      "market_scope": "Japan",
+      "production_period": "2015-07 to 2022-08",
+      "model_codes": [
+        "NSP170G",
+        "DBA-NSP170G-MWXQB",
+        "DBA-NSP170G-MWXNB"
+      ],
+      "engine": {
+        "code": "2NR-FKE",
+        "displacement_cc": 1496
+      },
+      "drivetrain": "FF / 2WD",
+      "transmission": {
+        "description": "Super CVT-i"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota_sienta_launch_2015",
+        "toyota_sienta_2015_spec",
+        "toyota_sienta_gas_manual_201809"
+      ],
+      "notes": "2WD petrol branch; 2015 Toyota oil list and 2018 owner manual conflict on refill capacity; preserve both values pending resolution.",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_SIENTA_NCP175G_1NZFE_JP_001",
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "generation": "Second generation / XP170",
+      "market_scope": "Japan",
+      "production_period": "2015-07 to 2022-08",
+      "model_codes": [
+        "NCP175G",
+        "DBA-NCP175G-MRXQK",
+        "DBA-NCP175G-MRXNK"
+      ],
+      "engine": {
+        "code": "1NZ-FE",
+        "displacement_cc": 1496
+      },
+      "drivetrain": "4WD",
+      "transmission": {
+        "description": "Super CVT-i"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota_sienta_launch_2015",
+        "toyota_sienta_2015_spec",
+        "toyota_sienta_gas_manual_201809",
+        "toyota_sienta_2015_oil_list"
+      ],
+      "notes": "4WD petrol branch; Toyota owner manual specifies separate transfer and rear differential lubricants.",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001",
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "generation": "Second generation / XP170",
+      "market_scope": "Japan",
+      "production_period": "2015-07 to 2022-08",
+      "model_codes": [
+        "NHP170G",
+        "DAA-NHP170G-MWXQB",
+        "DAA-NHP170G-MRXQB",
+        "DAA-NHP170G-MWXNB"
+      ],
+      "engine": {
+        "code": "1NZ-FXE",
+        "displacement_cc": 1496
+      },
+      "drivetrain": "FF / 2WD",
+      "transmission": {
+        "description": "THS II hybrid transaxle / e-CVT"
+      },
+      "traction_motor_code": "2LM",
+      "traction_battery": {
+        "chemistry": "NiMH",
+        "module_count": 20,
+        "capacity_ah": 6.5
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota_sienta_launch_2015",
+        "toyota_sienta_2015_spec",
+        "toyota_sienta_hybrid_manual_202004",
+        "commons_sienta_hybrid_g_2015"
+      ],
+      "notes": "Hybrid branch; traction battery chemistry/capacity are not a substitute for auxiliary 12V battery specifications.",
+      "production_eligible": false
     }
   ],
   "sources": {
@@ -2594,6 +2687,41 @@
       "publisher": "Wikimedia Commons / Tokumeigakarinoaoshima",
       "url": "https://commons.wikimedia.org/wiki/File:Toyota_PASSO_X%22L_Package%E3%83%BBS%22_(DBA-M700A-GBNE(M))_front.jpg",
       "locator": "Exact DBA-M700A-GBNE(M) model type, creator, date, file history and CC BY-SA 4.0 license."
+    },
+    "toyota_sienta_launch_2015": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/23811859.html",
+      "locator": "2015-07-09 launch; NSP170G 2NR-FKE 2WD; NCP175G 1NZ-FE 4WD; NHP170G 1NZ-FXE hybrid 2WD; 1,496 cc."
+    },
+    "toyota_sienta_2015_spec": {
+      "publisher": "Toyota Japan",
+      "url": "https://toyota.jp/pages/contents/sienta/002_p_001/pdf/spec/sienta_spec_201507.pdf",
+      "locator": "2015-07 official specifications; exact NHP170G, NSP170G, NCP175G model-type examples and engine/drivetrain/transmission data."
+    },
+    "toyota_sienta_2015_oil_list": {
+      "publisher": "Toyota Japan",
+      "url": "https://toyota.jp/pages/contents/after_service/car_care/yohin/engine_room/engine_oil/image/engine_oil_list_201510.pdf",
+      "locator": "October 2015 Toyota oil list; NSP170G / 2NR-FKE 3.6/3.8 L (conflicts with 2018 owner manual); NCP175G / 1NZ-FE 3.4/3.7 L; NHP170G / 1NZ-FXE 3.4/3.7 L."
+    },
+    "toyota_sienta_gas_manual_201809": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/sienta/sienta_201809.pdf",
+      "locator": "Pages 499–505; 2NR-FKE and 1NZ-FE oil, coolant, CVT, 4WD transfer/differential, brake and tyre/wheel specifications."
+    },
+    "toyota_sienta_hybrid_manual_202004": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/sienta/sienta_hybrid_202004.pdf",
+      "locator": "Pages 480–483; 1NZ-FXE oil, engine/inverter coolant, hybrid transaxle fluid, brake fluid and tyre/wheel specifications."
+    },
+    "toyota_sienta_new_generation_2022": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/37542220.html",
+      "locator": "2022-08-23 announcement and start of sales for redesigned third-generation Sienta / XP210."
+    },
+    "commons_sienta_hybrid_g_2015": {
+      "publisher": "Wikimedia Commons / Tokumeigakarinoaoshima",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_SIENTA_HYBRID_G_(DAA-NHP170GMRXQ)_front.JPG",
+      "locator": "Sienta Hybrid G / DAA-NHP170G model family; creator and CC BY-SA 4.0 license."
     }
   },
   "limitations": [
@@ -2736,7 +2864,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_SIENTA",
-      "status": "RESEARCHED_PARTIAL"
+      "status": "PROFILED_PENDING_REVIEW"
     },
     {
       "canonical_model_id": "TOYOTA_SUCCEED",
@@ -3428,6 +3556,251 @@
       "offset_mm": null,
       "status": "OEM_OWNER_MANUAL_REFERENCE",
       "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NSP170G_2NRFKE_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota_sienta_2015_oil_list",
+      "source_locator": "Toyota October 2015 oil list; NSP170G / 2NR-FKE",
+      "market": "JP",
+      "frame_codes": [
+        "NSP170G"
+      ],
+      "engine": "2NR-FKE",
+      "oil_only_l": null,
+      "oil_and_filter_l": null,
+      "source_claims": [
+        {
+          "source": "toyota_sienta_2015_oil_list",
+          "oil_only_l": 3.6,
+          "oil_and_filter_l": 3.8
+        },
+        {
+          "source": "toyota_sienta_gas_manual_201809",
+          "oil_only_l": 3,
+          "oil_and_filter_l": 3.3
+        }
+      ],
+      "oil_specification": "Toyota Genuine Castle Motor Oil SN 0W-16; alternatives SN 0W-20 and SN 5W-30",
+      "status": "CONFLICTING_PRIMARY_SOURCE_VALUES_NO_CAPACITY_PROMOTION",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NCP175G_1NZFE_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota_sienta_gas_manual_201809",
+      "source_locator": "Owner manual 2018 page 499; 1NZ-FE",
+      "market": "JP",
+      "frame_codes": [
+        "NCP175G"
+      ],
+      "engine": "1NZ-FE",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.7,
+      "oil_specification": "Toyota Genuine Castle Motor Oil SN 0W-20",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota_sienta_hybrid_manual_202004",
+      "source_locator": "Hybrid owner manual 2020 page 480; 1NZ-FXE",
+      "market": "JP",
+      "frame_codes": [
+        "NHP170G"
+      ],
+      "engine": "1NZ-FXE",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.7,
+      "oil_specification": "Toyota Genuine Castle Motor Oil SN 0W-16",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NSP170G_2NRFKE_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota_sienta_gas_manual_201809",
+      "source_locator": "Owner manual 2018 page 501; 2NR-FKE",
+      "market": "JP",
+      "engine": "2NR-FKE",
+      "coolant_capacity_l": 4.9,
+      "coolant_specification": "Toyota Genuine Super Long Life Coolant",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NCP175G_1NZFE_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota_sienta_gas_manual_201809",
+      "source_locator": "Owner manual 2018 page 501; 1NZ-FE",
+      "market": "JP",
+      "engine": "1NZ-FE",
+      "coolant_capacity_l": 4.7,
+      "coolant_specification": "Toyota Genuine Super Long Life Coolant",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota_sienta_hybrid_manual_202004",
+      "source_locator": "Hybrid owner manual 2020 page 481; 1NZ-FXE",
+      "market": "JP",
+      "engine": "1NZ-FXE",
+      "engine_coolant_l": 5,
+      "inverter_coolant_l": 1.8,
+      "coolant_specification": "Toyota Genuine Super Long Life Coolant",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NSP170G_2NRFKE_JP_001",
+      "category": "TRANSMISSION_FLUID_REFERENCE",
+      "source_id": "toyota_sienta_gas_manual_201809",
+      "source_locator": "Owner manual 2018 page 502; 2WD CVT",
+      "market": "JP",
+      "drivetrain": "2WD",
+      "transmission": "CVT",
+      "capacity_l": 7.5,
+      "fluid_specification": "Toyota Genuine CVT Fluid FE",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NCP175G_1NZFE_JP_001",
+      "category": "TRANSMISSION_FLUID_REFERENCE",
+      "source_id": "toyota_sienta_gas_manual_201809",
+      "source_locator": "Owner manual 2018 page 502; 4WD CVT",
+      "market": "JP",
+      "drivetrain": "4WD",
+      "transmission": "CVT",
+      "capacity_l": 7.9,
+      "fluid_specification": "Toyota Genuine CVT Fluid FE",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001",
+      "category": "HYBRID_TRANSAXLE_FLUID_REFERENCE",
+      "source_id": "toyota_sienta_hybrid_manual_202004",
+      "source_locator": "Hybrid owner manual 2020 page 482; NHP170G",
+      "market": "JP",
+      "transmission": "Hybrid transaxle",
+      "capacity_l": 3.4,
+      "fluid_specification": "Toyota Genuine Auto Fluid WS",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NCP175G_1NZFE_JP_001",
+      "category": "DIFFERENTIAL_TRANSFER_FLUIDS",
+      "source_id": "toyota_sienta_gas_manual_201809",
+      "source_locator": "Owner manual 2018 page 503; NCP175G 4WD",
+      "market": "JP",
+      "drivetrain": "4WD",
+      "transfer_case_capacity_l": 0.45,
+      "rear_differential_capacity_l": 0.5,
+      "fluid_specification": "Toyota Genuine Differential Gear Oil LT; API GL-5; SAE 75W-85",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NSP170G_2NRFKE_JP_001",
+      "category": "BRAKE_FLUID_SPEC_REFERENCE",
+      "source_id": "toyota_sienta_gas_manual_201809",
+      "source_locator": "Owner manual 2018 page 504",
+      "market": "JP",
+      "fluid_specification": "Toyota Genuine Brake Fluid 2500H-A",
+      "capacity_l": null,
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001",
+      "category": "BRAKE_FLUID_SPEC_REFERENCE",
+      "source_id": "toyota_sienta_hybrid_manual_202004",
+      "source_locator": "Hybrid owner manual 2020 page 482",
+      "market": "JP",
+      "fluid_specification": "Toyota Genuine Brake Fluid 2500H-A",
+      "capacity_l": null,
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001",
+      "category": "TRACTION_BATTERY_SPEC_REFERENCE",
+      "source_id": "toyota_sienta_2015_spec",
+      "source_locator": "Toyota official 2015 specification; NHP170G hybrid",
+      "market": "JP",
+      "chemistry": "Nickel-metal hydride",
+      "module_count": 20,
+      "capacity_ah": 6.5,
+      "voltage": null,
+      "status": "OEM_PRIMARY_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NSP170G_2NRFKE_JP_001",
+      "category": "TYRE_WHEEL_APPROVAL",
+      "source_id": "toyota_sienta_gas_manual_201809",
+      "source_locator": "Owner manual 2018 pages 504–505; gasoline models",
+      "market": "JP",
+      "options": [
+        {
+          "tyre": "185/60R15 84H",
+          "wheel": "15x5.5J",
+          "cold_pressure_kpa_front": 240,
+          "cold_pressure_kpa_rear": 240
+        },
+        {
+          "tyre": "195/50R16 84V",
+          "wheel": "16x6J",
+          "cold_pressure_kpa_front": 240,
+          "cold_pressure_kpa_rear": 240
+        }
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001",
+      "category": "TYRE_WHEEL_APPROVAL",
+      "source_id": "toyota_sienta_hybrid_manual_202004",
+      "source_locator": "Hybrid owner manual 2020 pages 482–483; NHP170G",
+      "market": "JP",
+      "options": [
+        {
+          "tyre": "185/60R15 84H",
+          "wheel": "15x5.5J",
+          "cold_pressure_kpa_front": 240,
+          "cold_pressure_kpa_rear": 250
+        },
+        {
+          "tyre": "195/50R16 84V",
+          "wheel": "16x6J",
+          "cold_pressure_kpa_front": 240,
+          "cold_pressure_kpa_rear": null
+        }
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "Rear pressure for 195/50R16 is not present in the cited table; preserve as null."
     }
   ],
   "images": [
@@ -3497,6 +3870,22 @@
       "attribution": "Tokumeigakarinoaoshima, 'Toyota PASSO X L Package S (DBA-M700A-GBNE(M)) front.jpg', Wikimedia Commons",
       "commercial_use": "Permitted subject to attribution and share-alike obligations",
       "visual_match_status": "EXACT_M700A_MODEL_TYPE_MATCH",
+      "commercial_rights_status": "LICENSE_TERMS_RECORDED_ATTRIBUTION_SHAREALIKE_REQUIRED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "local_asset_copy": false
+    },
+    {
+      "model_id": "TOYOTA_SIENTA",
+      "profile_key": "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_SIENTA_HYBRID_G_(DAA-NHP170GMRXQ)_front.JPG",
+      "file_title": "Toyota SIENTA HYBRID G (DAA-NHP170GMRXQ) front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Tokumeigakarinoaoshima, 'Toyota SIENTA HYBRID G (DAA-NHP170GMRXQ) front.JPG', Wikimedia Commons",
+      "commercial_use": "Permitted subject to attribution and share-alike obligations",
+      "visual_match_status": "NHP170G_HYBRID_G_VARIANT_MATCH",
       "commercial_rights_status": "LICENSE_TERMS_RECORDED_ATTRIBUTION_SHAREALIKE_REQUIRED",
       "status": "PENDING_REVIEW",
       "production_eligible": false,
