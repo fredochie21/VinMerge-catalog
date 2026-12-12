@@ -434,9 +434,11 @@
           "standard": "55D23L-C",
           "cold": "80D26L",
           "product_spec_refs": [
+            "BATTERY-HJ-55D23L-C-GS-YUASA",
             "BATTERY-80D26L-GS-Y5"
           ],
-          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION",
+          "product_mapping_note": "Standard 55D23L-C maps to the exact GS Yuasa HJ-55D23L-C special-fitment product; cold-climate 80D26L maps to the separate Y5 80D26L product. Do not treat these as interchangeable."
         },
         {
           "source_id": "gs_yuasa_crown_battery_fitment",
@@ -456,7 +458,7 @@
       "unresolved": [
         "Manual instructs checking electrolyte level/specific gravity but gives no battery size, chemistry, Ah, CCA or polarity.",
         "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
-        "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue."
+        "GS Yuasa HJ-55D23L-C now has an exact manufacturer product spec (48Ah at 5h; dimensions 232x173x202/225mm; CCA and 20h capacity not published). The S200 cold-climate 80D26L and GWS204 hybrid S65D26L remain distinct product/application variants."
       ]
     },
     "tyres_wheels": {
@@ -567,6 +569,11 @@
       "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
       "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
       "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "gs_yuasa_hj_series": {
+      "url": "https://gyb.gs-yuasa.com/assets/data/catalog_car_2021.5.pdf#page=5",
+      "title": "GS Yuasa official HJ battery catalogue, May 2021",
+      "scope": "Exact special-fitment product HJ-55D23L-C; 48Ah at 5-hour rate, dimensions 232x173x202/225mm, 18.5kg, 4.8A normal charge current; CCA and 20-hour capacity not published in retrieved table."
     }
   },
   "unresolved_exceptions": [
