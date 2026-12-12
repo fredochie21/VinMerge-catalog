@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_OE_PARTS_CROSS_REFERENCE_AND_SUPERSESSION_RECONCILIATION_017_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "516c48c1c7ae04e753bec2f2b07cf72f6666d8d4",
+  "models": [
+    {
+      "model": "TOYOTA_COASTER",
+      "candidates": 2,
+      "partNumbers": [
+        "23300-V4010",
+        "23390-51080"
+      ],
+      "unapproved": 2,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_CROWN",
+      "candidates": 2,
+      "partNumbers": [
+        "90919-02250",
+        "90919-02256"
+      ],
+      "unapproved": 2,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_DYNA",
+      "candidates": 3,
+      "partNumbers": [
+        "19850-11040",
+        "90919-02260",
+        "90919-02248"
+      ],
+      "unapproved": 3,
+      "conflicts": 1
+    },
+    {
+      "model": "TOYOTA_FJ_CRUISER",
+      "candidates": 1,
+      "partNumbers": [
+        "90919-02256"
+      ],
+      "unapproved": 1,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_INNOVA",
+      "candidates": 2,
+      "partNumbers": [
+        "19850-11040"
+      ],
+      "unapproved": 2,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_MARK_X",
+      "candidates": 1,
+      "partNumbers": [
+        "90919-02256"
+      ],
+      "unapproved": 1,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_PREMIO",
+      "candidates": 8,
+      "partNumbers": [
+        null,
+        "90919-02248",
+        "90919-02260",
+        "90919-02252",
+        "90919-02258",
+        "90919-01253",
+        "90919-01275"
+      ],
+      "unapproved": 8,
+      "conflicts": 1
+    },
+    {
+      "model": "TOYOTA_RACTIS",
+      "candidates": 2,
+      "partNumbers": [
+        "90919-02260",
+        "90919-01243"
+      ],
+      "unapproved": 2,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_RAIZE",
+      "candidates": 2,
+      "partNumbers": [
+        null,
+        "90919-02281"
+      ],
+      "unapproved": 2,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_SUCCEED",
+      "candidates": 6,
+      "partNumbers": [
+        "90919-02260",
+        "90919-02257",
+        "90919-02265",
+        "90919-01243",
+        "90919-01275",
+        "90919-01284"
+      ],
+      "unapproved": 6,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_VITZ_YARIS",
+      "candidates": 6,
+      "partNumbers": [
+        null,
+        "90919-02262",
+        "90919-02270",
+        "90919-02257",
+        "90919-02260",
+        "90919-02265"
+      ],
+      "unapproved": 6,
+      "conflicts": 0
+    },
+    {
+      "model": "TOYOTA_WISH",
+      "candidates": 4,
+      "partNumbers": [
+        "90919-02252",
+        "90919-02258",
+        "90919-01253",
+        "90919-01275"
+      ],
+      "unapproved": 4,
+      "conflicts": 0
+    }
+  ],
+  "findings": {
+    "TOYOTA_COASTER": [
+      "23300-V4010 fuel filter assembly for 1GD-FTV GDB60/70/80 2022-01 to 2025-03.",
+      "2025 PartSouq diagram lists 23390-51080 element; not established as supersession for 23300-V4010."
+    ],
+    "TOYOTA_CROWN": [
+      "4GR-FSE GRS200 coil 90919-02250 (2008-02 to 2009-08) replaced by 90919-02256 from 2009-08; quantity six."
+    ],
+    "TOYOTA_DYNA": [
+      "1GD-FTV GDY231/281 glow plug 19850-11040 from 2021-08; quantity four.",
+      "1TR-FE TRY230 coil 90919-02260 in 2021+ PartSouq/NGK; Astemo catalogue cites 90919-02248 across a broader historical range. Conflict remains quarantined."
+    ],
+    "TOYOTA_FJ_CRUISER": [
+      "1GR-FE GSJ15 coil 90919-02256 from 2009-08; quantity six."
+    ],
+    "TOYOTA_INNOVA": [
+      "2GD-FTV GUN142 glow plug 19850-11040 from 2015-11; quantity four. 1GD-FTV GUN143 application is also listed for certain destinations."
+    ],
+    "TOYOTA_MARK_X": [
+      "GRX130/GRX135 4GR-FSE and GRX133 2GR-FSE coil 90919-02256, quantity six; production/grade applicability requires exact frame check."
+    ],
+    "TOYOTA_PREMIO": [
+      "1NZ-FE NZT260 coil 90919-02248 to 2010-10 then 90919-02260; 2ZR/3ZR ZRT26# coil 90919-02252 to 2010-07 then 90919-02258.",
+      "2ZR/3ZR spark plug 90919-01253 to 2015-03 then 90919-01275. NGK/Toyota EPC 1NZ timeline conflict retained."
+    ],
+    "TOYOTA_RACTIS": [
+      "1NZ-FE NCP120 coil 90919-02260 from 2010-11; 1NZ-FE spark plug 90919-01243.",
+      "No direct OE coil number for NSP120/NSP122 1NR-FE/1NR-FKE established; no cross-model extrapolation."
+    ],
+    "TOYOTA_RAIZE": [
+      "1KR-VET A200A/A210A coil 90919-02281 from 2019-10; NGK U5496 cross-reference; three coils."
+    ],
+    "TOYOTA_SUCCEED": [
+      "1NZ-FE NCP160/165 coil 90919-02260; 1NR-FE NSP160 coil 90919-02257; 1NZ-FXE NHP160 coil 90919-02265; all four per engine."
+    ],
+    "TOYOTA_VITZ_YARIS": [
+      "1KR-FE KSP130 coil 90919-02262 (replaces W2001) to 2014-04, then 90919-02270; 1NR-FE/FKE NSP130/135 02257; 1NZ-FE NCP131 02260; 1NZ-FXE NHP130 02265."
+    ],
+    "TOYOTA_WISH": [
+      "2ZR/3ZR ZGE2# coil 90919-02252 to 2010-07 then 90919-02258; spark plug 90919-01253 to 2012-04 then 90919-01275."
+    ]
+  },
+  "interpretation": "All entries are EPC-derived part candidates, not approved fitments. Exact frame/grade/build date/market and current supersession must be checked against Toyota's live VIN-specific EPC before purchase or production catalog release.",
+  "unresolved": [
+    "Coaster 23300-V4010 vs 23390-51080 assembly/element relationship not resolved; do not treat as direct supersession.",
+    "Dyna 1TR-FE coil 90919-02248 vs 90919-02260 supplier catalogue conflict remains open; 2021+ EPC/NGK support 02260, but earlier production still needs VIN-specific EPC.",
+    "Mark X GRX133/GRX135 application should be checked against exact grade and production date; 02256 is a candidate only.",
+    "Ractis 1NR-FE/1NR-FKE coil number not sourced directly; retain null.",
+    "No OEM part candidate is fitment-approved; no catalog production data changed."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  }
+}
