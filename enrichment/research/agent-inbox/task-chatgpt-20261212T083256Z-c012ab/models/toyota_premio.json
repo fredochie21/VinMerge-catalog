@@ -303,10 +303,31 @@
           "engine": "3ZR-FAE",
           "period": "2016-06 to 2021-03",
           "scope": "CAP-OIL 2024 p.18; supplier oil application only."
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.366",
+          "market": "Japan",
+          "codes": [
+            "NZT260",
+            "ZRT260",
+            "ZRT261",
+            "ZRT265"
+          ],
+          "engines": [
+            "1NZ-FE",
+            "2ZR-FAE",
+            "3ZR-FAE"
+          ],
+          "drivetrain": [
+            "FF",
+            "4WD"
+          ],
+          "transmission": "Super CVT-i"
         }
       ],
       "unresolved": [
-        "Do not merge 1NZ-FE NZT260 and 3ZR-FAE ZRT261; parts candidate is only for stated period and needs OE supersession check."
+        "2016 manual applies to Japan T260; model-year and grade check required."
       ]
     },
     "maintenance_regional": {
@@ -347,28 +368,78 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_PREMIO",
-          "ref": "CAP-OIL-TOYOTA_PREMIO-028",
-          "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
-          "locator": "p.18 / ZRT261 / 3ZR-FAE / 2016-06 to 2021-03",
-          "oil_only_l": 3.9,
-          "oil_filter_l": 4.2,
-          "viscosity_tokens": [
-            "0W-20"
-          ],
-          "market": "Japan supplier catalogue",
-          "status": "PENDING_OEM_VERIFICATION"
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.360",
+          "oil": "Toyota Castle Motor Oil SN 0W-20/5W-20/5W-30/10W-30 for 1NZ-FE; SN 5W-20/5W-30/10W-30 for 2ZR-FAE and 3ZR-FAE",
+          "capacity_l": {
+            "1NZ-FE": {
+              "drain": 3.4,
+              "filter": 3.7
+            },
+            "2ZR-FAE": {
+              "drain": 3.9,
+              "filter": 4.2
+            },
+            "3ZR-FAE": {
+              "drain": 3.9,
+              "filter": 4.2
+            }
+          }
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.362",
+          "cvt_fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": {
+            "1NZ-FE_FF": 7.5,
+            "2ZR-FAE_FF": 8,
+            "2ZR-FAE_4WD": 7.9,
+            "3ZR-FAE_FF": 8.7
+          }
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.363",
+          "rear_differential": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": 0.5,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.363",
+          "transfer_fluid": "Toyota Genuine Gear Oil Super API GL-5 SAE 75W-90",
+          "capacity_l": 0.9,
+          "applicability": "4WD only"
         }
       ],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
+        "Reference refill values; Toyota instructs CVT fluid replacement at dealer. Japan T260 only."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_premio_om_2016",
+          "locator": "p.362",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "1NZ-FE": 5.3,
+            "2ZR-FAE": 5.4,
+            "3ZR-FAE": 5.4
+          }
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Reference capacity only; Japan T260."
       ]
     },
     "battery_spec": {
