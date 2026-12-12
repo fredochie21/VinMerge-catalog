@@ -137,6 +137,17 @@ jobs:
           assert toyota_package["photographic_asset"]["licenses"]
           assert toyota_package["semantic_adjudications"][3]["decision"] == "REJECT_AS_EXACT_VARIANT_IMAGE"
           source_ids.update(toyota_source_ids)
+          auris_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-auris-e180-jp-variants-2026-12-12.json").read_text())
+          auris_source_ids = set(auris_package["source_register"])
+          assert auris_package["canonical_model_id"] == "TOYOTA_AURIS"
+          assert {x["engine_code"] for x in auris_package["configurations"]} == {"2ZR-FAE", "2ZR-FXE"}
+          assert auris_package["configurations"][0]["model_code"] == "ZRE186H"
+          assert auris_package["configurations"][1]["model_code"] == "ZWE186H"
+          assert auris_package["configurations"][0]["transmission_variants"][0]["transmission_code"] == "6F"
+          assert auris_package["regional_tyre_wheel_approval"]["market"] == "Switzerland"
+          assert auris_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
+          assert auris_package["production_eligible"] is False
+          source_ids.update(auris_source_ids)
           audit_register = json.loads((root / "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json").read_text())
           assert audit_register["resolution_summary"]["wmi_exception_rows"] == 83
           assert audit_register["resolution_summary"]["complete_wmi_resolved"] == 1
