@@ -236,6 +236,11 @@ jobs:
           assert rush_package["canonical_model_id"] == "TOYOTA_RUSH"
           assert len(rush_package["configuration_profiles"]) == 3
           assert len(rush_package["model_code_variants"]) == 6
+          unique_rush_model_types = {x["model_type"] for x in rush_package["model_code_variants"]}
+          unique_rush_model_types.update(code for x in rush_package["model_code_variants"] for code in x.get("full_model_type_codes", []))
+          assert len(unique_rush_model_types) == rush_package["summary"]["unique_full_model_type_codes"] == 7
+          assert rush_package["manufacturing_origin"]["design_and_production_company"] == "Daihatsu Motor Co., Ltd."
+          assert "Do not infer manufacturer WMI" in rush_package["manufacturing_origin"]["vin_wmi_policy"]
           assert {x["engine"]["code"] for x in rush_package["configuration_profiles"]} == {"3SZ-VE"}
           assert {x["transmission"]["type"] for x in rush_package["configuration_profiles"]} == {"4AT", "5MT"}
           assert all(x["transmission"]["unit_code"] is None for x in rush_package["configuration_profiles"])
