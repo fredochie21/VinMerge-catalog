@@ -1,6 +1,6 @@
 {
   "task_id": "task-gemini-20261210T063739Z-ffe45f",
-  "status": "in_progress",
+  "status": "awaiting_review",
   "agent_id": "gemini",
   "model_ids": [
     "ALFA_ROMEO_147",
@@ -29,7 +29,7 @@
   ],
   "created_at": "2026-12-10T06:37:39Z",
   "claimed_at": "2026-12-12T09:04:52Z",
-  "checkpoint_at": "2026-12-12T09:10:37Z",
+  "checkpoint_at": "2026-12-12T09:16:39.681Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
@@ -40,6 +40,7 @@
       "received_model_status_rows": 20,
       "candidate_evidence_model_ids": [
         "ALFA_ROMEO_147",
+        "ALFA_ROMEO_156",
         "ALFA_ROMEO_4C",
         "ALFA_ROMEO_GIULIA",
         "ALFA_ROMEO_GIULIETTA",
@@ -50,7 +51,6 @@
         "AUDI_A1"
       ],
       "unresolved_model_ids": [
-        "ALFA_ROMEO_156",
         "ALFA_ROMEO_159",
         "ALFA_ROMEO_166",
         "ALFA_ROMEO_TONALE",
@@ -62,22 +62,24 @@
         "ASHOK_LEYLAND_PARTNER",
         "ASHOK_LEYLAND_VIKING"
       ],
-      "records": 17,
+      "records": 21,
       "independently_verified_records": 0,
       "pending_source_review": true,
-      "artifact_received": true
+      "artifact_received": true,
+      "research_pass_closed": true
     }
   },
   "evidence_branch": "research/audit-continuation-2026-12-11",
-  "evidence_commit": "e6de256a1d0b5ac221303694b026fa892f8d7066",
+  "evidence_commit": "ef62f9620d91f94ee04e082489a3519215d9285a",
   "review_required": true,
   "failure_reason": null,
-  "output_artifact": "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/gemini-res20-fluids-checkpoint-001-2026-12-12.json",
-  "dispatch_status": "ADDITIVE_UNRESOLVED_MODEL_CONTINUATION_OBSERVED",
+  "output_artifact": "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/gemini-res20-review-handoff-2026-12-12.json",
+  "dispatch_status": "CLOSED_HANDOFF_FOR_INDEPENDENT_REVIEW",
   "dispatch_observation": {
     "at": "2026-12-12T09:04:52Z",
     "scope": "Existing 20-model reserved fluids_engine_trans batch, not new models",
-    "evidence": "Prompt submitted in existing connected conversation; Stop response and Gemini is typing observed. No evidence artifact received or independently verified.",
-    "surface": "Authorized existing Gemini browser conversation"
+    "evidence": "Final response captured; 21 secondary candidate records across 10 models, 10 unresolved; no further research redispatch or verification credit.",
+    "surface": "Authorized existing Gemini browser conversation",
+    "final_handoff_observed_at": "2026-12-12T09:16:39.681Z"
   }
 }
