@@ -1933,6 +1933,61 @@
       "adaptation_permission": null,
       "classification": "identity_or_fitment_verification_required",
       "reason": "No individual manufacturer part number, application record, image URL and licence have yet been jointly verified; do not download or publish."
+    },
+    {
+      "record_id": "COMPONENT_NISSAN_JUKE_F15_FTE_BL2567B1",
+      "component_type": "front_disc_brake_pad_set",
+      "brand": "FTE Automotive",
+      "part_number": "BL2567B1",
+      "vehicle_applicability": [
+        "Nissan Juke F15 1.2 DIG-T",
+        "Nissan Juke F15 1.5 dCi",
+        "Nissan Juke F15 1.6",
+        "Nissan Juke F15 1.6 DIG-T"
+      ],
+      "image_url": null,
+      "image_owner": null,
+      "licence": null,
+      "commercial_reuse": null,
+      "adaptation_permission": null,
+      "fitment_source": "https://fte-automotive.es/fileadmin/user_upload/2021.12_GB.pdf#page=158",
+      "classification": "identity_or_fitment_verification_required",
+      "reason": "Fitment and part reference found; an individually licensed photograph/direct image URL remains unverified."
+    },
+    {
+      "record_id": "COMPONENT_NISSAN_LEAF_ZE0_FTE_BS7849",
+      "component_type": "front_brake_disc",
+      "brand": "FTE Automotive",
+      "part_number": "BS7849 / BS7849B",
+      "vehicle_applicability": [
+        "Nissan Leaf ZE0 electric 80kW; Japan/UK production variants require exact part selection"
+      ],
+      "image_url": null,
+      "image_owner": null,
+      "licence": null,
+      "commercial_reuse": null,
+      "adaptation_permission": null,
+      "fitment_source": "https://fte-automotive.es/fileadmin/user_upload/2021.12_GB.pdf#page=158",
+      "classification": "identity_or_fitment_verification_required",
+      "reason": "Fitment and part references found; direct licensed photograph remains unverified."
+    },
+    {
+      "record_id": "COMPONENT_NISSAN_JUKE_F15_MEYLE_0252428016W",
+      "component_type": "front_disc_brake_pad_set",
+      "brand": "MEYLE",
+      "part_number": "025 242 8016/W (MBP0554)",
+      "vehicle_applicability": [
+        "Nissan Juke F15 06/2010 onward",
+        "Nissan Tiida 05/2004–12/2013"
+      ],
+      "image_url": null,
+      "image_owner": null,
+      "licence": null,
+      "commercial_reuse": null,
+      "adaptation_permission": null,
+      "fitment_source": "https://www.meyle.com/fileadmin/user_upload/service/downloads/kataloge/092016/Kat_Linie-Nissan_en.pdf#page=76",
+      "classification": "identity_or_fitment_verification_required",
+      "reason": "Fitment and part reference found; direct licensed photograph remains unverified."
     }
   ],
   "queues": {
@@ -2028,7 +2083,10 @@
       "COMPONENT_SPARK_PLUGS_2",
       "COMPONENT_SPARK_PLUGS_3",
       "COMPONENT_SPARK_PLUGS_4",
-      "COMPONENT_SPARK_PLUGS_5"
+      "COMPONENT_SPARK_PLUGS_5",
+      "COMPONENT_NISSAN_JUKE_F15_FTE_BL2567B1",
+      "COMPONENT_NISSAN_LEAF_ZE0_FTE_BS7849",
+      "COMPONENT_NISSAN_JUKE_F15_MEYLE_0252428016W"
     ],
     "rejected": []
   },
@@ -2038,7 +2096,10 @@
     "vehicle_images_with_commercial_adaptation_permission": 0,
     "component_records_requested": 60,
     "component_records_with_verified_part_number_fitment_image_and_licence": 0,
-    "approved_downloads": 0
+    "approved_downloads": 0,
+    "component_records_with_verified_part_number_and_fitment": 3,
+    "component_records_with_verified_direct_image_url_and_licence": 0,
+    "vehicle_generation_records_with_verified_chassis_and_years": 0
   },
   "constraints": [
     "Do not infer chassis or generation from model name alone.",
@@ -2046,5 +2107,77 @@
     "Do not treat public availability or press access as commercial reuse permission.",
     "Do not infer component fitment from visual similarity.",
     "Do not mark a source as approved until individual image and licence evidence are recorded."
+  ],
+  "research_evidence": [
+    {
+      "id": "VEHICLE_NISSAN_QASHQAI",
+      "finding": "Manufacturer newsroom model gallery includes Qashqai multi-generation imagery; one displayed photo is front three-quarter but not necessarily white-background studio photography.",
+      "source": "https://global.nissannews.com/en/channels/channel-NNG1419",
+      "evidence_type": "manufacturer_image_gallery",
+      "licence_status": "not_verified_for_commercial_reuse",
+      "classification": "permission_required"
+    },
+    {
+      "id": "VEHICLE_LEXUS_MEDIA_ARCHIVE",
+      "finding": "Official Lexus media archive lists generation-labelled archives including CT (2011–2021), GS generations (1997–2018), NX (2014–2022), RX (2015–2022), IS and ES archives.",
+      "source": "https://media.lexus.co.uk/vehicles/",
+      "evidence_type": "manufacturer_model_archive",
+      "licence_status": "individual_asset_terms_not_verified",
+      "classification": "permission_required"
+    },
+    {
+      "id": "VEHICLE_LEXUS_MODEL_YEARS",
+      "finding": "Toyota Japan used-car catalogue provides model production windows: CT 2011–2022; ES 2018 onward; GS 2005–2020; IS 2005 onward; LC 2017–2026; LM 2023 onward; LS 2006 onward; LX 2015 onward; NX 2014 onward; UX 2018–2026.",
+      "source": "https://toyota.jp/ucar/catalog/brand-LEXUS/",
+      "evidence_type": "manufacturer_model_catalogue",
+      "licence_status": "not_applicable_identity_evidence_only",
+      "classification": "identity_or_fitment_verification_required"
+    },
+    {
+      "id": "COMPONENT_NISSAN_JUKE_F15_BRAKE_PAD",
+      "component_type": "front_disc_brake_pad_set",
+      "brand": "FTE Automotive",
+      "part_number": "BL2567B1",
+      "vehicle_applicability": [
+        "Nissan Juke F15 1.2 DIG-T",
+        "Nissan Juke F15 1.5 dCi",
+        "Nissan Juke F15 1.6",
+        "Nissan Juke F15 1.6 DIG-T"
+      ],
+      "image_url": null,
+      "image_source": "https://fte-automotive.es/fileadmin/user_upload/2021.12_GB.pdf#page=158",
+      "fitment_evidence": "FTE catalogue identifies Juke F15 and listed engine variants, production from 06/2010; front axle pad set BL2567B1.",
+      "image_licence": "No individual photograph identified; PDF catalogue is technical evidence, not permission to extract/reuse product photography.",
+      "classification": "identity_or_fitment_verification_required"
+    },
+    {
+      "id": "COMPONENT_NISSAN_LEAF_ZE0_BRAKE_DISC",
+      "component_type": "front_brake_disc",
+      "brand": "FTE Automotive",
+      "part_number": "BS7849 / BS7849B",
+      "vehicle_applicability": [
+        "Nissan Leaf ZE0 electric 80 kW; production 11/2010 onward; country-of-manufacture variants separately listed"
+      ],
+      "image_url": null,
+      "image_source": "https://fte-automotive.es/fileadmin/user_upload/2021.12_GB.pdf#page=158",
+      "fitment_evidence": "FTE catalogue lists Leaf ZE0 80kW front brake discs with Japan/UK production notes and separate BS7849/BS7849B references.",
+      "image_licence": "No individual photograph identified; catalogue page is fitment evidence only.",
+      "classification": "identity_or_fitment_verification_required"
+    },
+    {
+      "id": "COMPONENT_NISSAN_JUKE_F15_BRAKE_PAD_ALT",
+      "component_type": "front_disc_brake_pad_set",
+      "brand": "MEYLE",
+      "part_number": "025 242 8016/W (MBP0554)",
+      "vehicle_applicability": [
+        "Nissan Juke F15 06/2010 onward",
+        "Nissan Tiida 05/2004–12/2013"
+      ],
+      "image_url": null,
+      "image_source": "https://www.meyle.com/fileadmin/user_upload/service/downloads/kataloge/092016/Kat_Linie-Nissan_en.pdf#page=76",
+      "fitment_evidence": "MEYLE catalogue application information explicitly lists Juke F15 and Tiida for this pad set.",
+      "image_licence": "No individual photograph identified; catalogue is fitment evidence only.",
+      "classification": "identity_or_fitment_verification_required"
+    }
   ]
 }
