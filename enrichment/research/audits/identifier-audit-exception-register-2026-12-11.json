@@ -2126,13 +2126,9 @@
       ],
       "provenance_status": "TOYOTA_OEM_FULL_MODEL_TYPES_CORROBORATE_SUBSTRING_COLLISION",
       "resolution_status": "SOURCE_BACKED_PARTIAL_STRING_COLLISION_CLASSIFIED",
-      "adjudicated_namespace": "full_model_type_code_required_non_unique_substring",
-      "shared_exact_model_type_codes": [],
-      "duplicate_identity_confirmed": false,
-      "canonical_identity_resolution": "KEEP_TOYOTA_RUSH_AND_TOYOTA_LAND_CRUISER_DISTINCT; STORE_FULL_MODEL_TYPE_CODES_ONLY",
-      "exact_identifier_value_provenance_status": "J200_SHORT_FORM_IS_NOT_A_UNIQUE_MODEL_TYPE; FULL_OEM_MODEL_TYPES_DIFFER",
       "resolution_note": "Toyota's official Rush lineage and catalogue identify Rush model types CBA-J200E/ABA-J200E and CBA-J210E/ABA-J210E. Toyota's official Land Cruiser 200 lineage/catalogue identify CBA-UZJ200W and 3BA-URJ202W. The shared substring J200 is not a common full chassis/model type and does not establish a shared platform or duplicate vehicle identity. Treat J200 as an ambiguous substring only; retain Rush and Land Cruiser as separate canonical models and require full OEM model types for identity.",
-      "production_eligible": false
+      "production_eligible": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -4729,9 +4725,7 @@
       "provenance_status": "OEM_SERVICE_MANUAL_AND_OFFICIAL_CATALOGUE_CORROBORATED_VARIANT_SCOPED_MAPPING",
       "resolution_status": "SOURCE_BACKED_VARIANT_SCOPED_MAPPING_MASTER_LABEL_NOT_UNIVERSAL",
       "resolved_value": null,
-      "master_value_retained": true,
-      "master_rewrite_authorized": false,
-      "production_eligible": false,
+      "resolution_note": "The master-level label CVT is descriptive and not universal. Toyota sources establish C-HR CVT variants (K313 2WD, K313F AWD, K114 Russia), 6MT variants (EC6A/EC69), and hybrid eCVT variants (P610 1.8L, P711 2.0L). Preserve CVT as a descriptive alias only; map exact codes to market/chassis/engine profiles. No master rewrite authorized.",
       "source_refs": [
         "toyota_c_hr_service_manual_lineup_2016_2022",
         "toyota_c_hr_2022_catalog",
@@ -4739,6 +4733,9 @@
         "toyota_c_hr_service_manual_hybrid_p711",
         "toyota_c_hr_uk_tech_specs_2021"
       ],
+      "production_eligible": false,
+      "master_value_retained": true,
+      "master_rewrite_authorized": false,
       "variant_scoped_transmission_codes": [
         "EC6A",
         "EC69",
@@ -4801,8 +4798,7 @@
           "type": "eCVT",
           "code": "P711"
         }
-      ],
-      "resolution_note": "The master-level label CVT is descriptive and not universal. Toyota sources establish C-HR CVT variants (K313 2WD, K313F AWD, K114 Russia), 6MT variants (EC6A/EC69), and hybrid eCVT variants (P610 1.8L, P711 2.0L). Preserve CVT as a descriptive alias only; map exact codes to market/chassis/engine profiles. No master rewrite authorized."
+      ]
     },
     {
       "canonical_model_id": "TOYOTA_DYNA",

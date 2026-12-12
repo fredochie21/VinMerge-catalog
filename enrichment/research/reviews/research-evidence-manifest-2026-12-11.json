@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "checkpoint": "VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11",
   "status": "RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN",
-  "source_workflow_run_id": 48944737734,
-  "source_commit": "ada1f38575ef822bc26caf044b33f02538357ea6",
+  "source_workflow_run_id": 48950213688,
+  "source_commit": "f59b5fa5a5fda26256894e843108ecaf98061304",
   "source_branch": "research/audit-continuation-2026-12-11",
   "manufacturer_coverage": {
     "canonical_models": 825,
@@ -12,9 +12,9 @@
     "manufacturers_with_partial_evidence": 51,
     "manufacturers_remaining": 34,
     "canonical_models_in_batches": 622,
-    "canonical_models_with_profiles": 291,
-    "profile_records": 337,
-    "canonical_models_in_batches_not_yet_profiled": 331,
+    "canonical_models_with_profiles": 293,
+    "profile_records": 348,
+    "canonical_models_in_batches_not_yet_profiled": 329,
     "canonical_models_not_in_any_batch": 203,
     "reserved_by_existing_agent_task": 20,
     "remaining_models_not_reserved": 183
@@ -22,9 +22,9 @@
   "technical_field_matrix": {
     "canonical_models": 825,
     "tracked_fields": 19,
-    "models_with_field_evidence": 10,
-    "evidence_slots_pending_review": 110,
-    "direct_field_values_pending_review": 324
+    "models_with_field_evidence": 12,
+    "evidence_slots_pending_review": 139,
+    "direct_field_values_pending_review": 470
   },
   "identifier_resolution_summary": {
     "wmi_exception_rows": 83,
@@ -40,22 +40,22 @@
     "namespace_unresolved_classification": 0,
     "duplicate_identifier_groups_total": 78,
     "duplicate_groups_reclassified_as_generation_series": 11,
-    "duplicate_groups_source_backed_reclassified": 11,
-    "duplicate_groups_pending_provenance": 60,
+    "duplicate_groups_source_backed_reclassified": 12,
+    "duplicate_groups_pending_provenance": 59,
     "duplicate_groups_canonical_nameplate_alias_classified": 8,
     "duplicate_groups_with_exact_identifier_source": 3,
     "duplicate_groups_with_exact_identifier_source_pending": 5,
-    "duplicate_groups_classified_or_reclassified": 23,
-    "duplicate_groups_unadjudicated": 55,
+    "duplicate_groups_classified_or_reclassified": 24,
+    "duplicate_groups_unadjudicated": 54,
     "duplicate_groups_source_backed_alias_relationship": 11,
     "duplicate_groups_shared_generation_series_across_distinct_nameplates": 3,
     "duplicate_groups_literal_series_alias_provenance_pending": 3,
     "duplicate_groups_source_backed_corporate_rebrand_alias": 3,
     "duplicate_groups_partial_source_resolved": 1,
-    "descriptive_transmission_assignments_source_backed_resolved": 2,
-    "descriptive_transmission_assignments_variant_scoped": 1,
+    "descriptive_transmission_assignments_source_backed_resolved": 3,
+    "descriptive_transmission_assignments_variant_scoped": 2,
     "descriptive_transmission_assignments_exact_code_resolved": 1,
-    "descriptive_transmission_assignments_unresolved": 244,
+    "descriptive_transmission_assignments_unresolved": 243,
     "wmi_case_register_populated": 83,
     "wmi_case_register_expected": 83,
     "wmi_partial_prefixes_source_classified": 76,
@@ -63,7 +63,8 @@
     "wmi_zac_model_scope_unresolved": 6,
     "wmi_exact_assignments_resolved": 1,
     "wmi_exact_assignments_unresolved": 82,
-    "wmi_provenance_source_refs_populated": 83
+    "wmi_provenance_source_refs_populated": 83,
+    "duplicate_groups_source_backed_substring_collisions": 1
   },
   "verified_model_packages": [
     {
@@ -100,12 +101,22 @@
       "path": "enrichment/research/verified-model-packages/toyota-fortuner-an150-an160-regional-variants-2026-12-12.json",
       "sha256": "21f346d49b2eb92618b6133c35cacfe4f8c975d9ff093f84aa7840d6c13772d8",
       "canonical_model_id": "TOYOTA_FORTUNER"
+    },
+    {
+      "path": "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+      "sha256": "d0909e101770c2676857beac959ce3a6498fe88087f913b4531f25b35fb9e711",
+      "canonical_model_id": "TOYOTA_RUSH"
+    },
+    {
+      "path": "enrichment/research/verified-model-packages/toyota-c-hr-ax10-jp-regional-variants-2026-12-12.json",
+      "sha256": "33912e1528b7615ede7522aa2f262f3b19c1fb4d57d98d529fdbb1565e911023",
+      "canonical_model_id": "TOYOTA_C_HR"
     }
   ],
   "artifacts": {
     "identifier_exception_register": {
       "path": "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json",
-      "sha256": "62896118ee01799d81515c973ac331e33864bc60e228855e13cfd7aacee38132",
+      "sha256": "42cf7478c24bc482881f448287473f8e3fc0fd21717dfe79d39a4f9f1ceb5978",
       "counts": {
         "canonical_models": 825,
         "wmi_exceptions": 83,
@@ -128,22 +139,22 @@
         "namespace_unresolved_classification": 0,
         "duplicate_identifier_groups_total": 78,
         "duplicate_groups_reclassified_as_generation_series": 11,
-        "duplicate_groups_source_backed_reclassified": 11,
-        "duplicate_groups_pending_provenance": 60,
+        "duplicate_groups_source_backed_reclassified": 12,
+        "duplicate_groups_pending_provenance": 59,
         "duplicate_groups_canonical_nameplate_alias_classified": 8,
         "duplicate_groups_with_exact_identifier_source": 3,
         "duplicate_groups_with_exact_identifier_source_pending": 5,
-        "duplicate_groups_classified_or_reclassified": 23,
-        "duplicate_groups_unadjudicated": 55,
+        "duplicate_groups_classified_or_reclassified": 24,
+        "duplicate_groups_unadjudicated": 54,
         "duplicate_groups_source_backed_alias_relationship": 11,
         "duplicate_groups_shared_generation_series_across_distinct_nameplates": 3,
         "duplicate_groups_literal_series_alias_provenance_pending": 3,
         "duplicate_groups_source_backed_corporate_rebrand_alias": 3,
         "duplicate_groups_partial_source_resolved": 1,
-        "descriptive_transmission_assignments_source_backed_resolved": 2,
-        "descriptive_transmission_assignments_variant_scoped": 1,
+        "descriptive_transmission_assignments_source_backed_resolved": 3,
+        "descriptive_transmission_assignments_variant_scoped": 2,
         "descriptive_transmission_assignments_exact_code_resolved": 1,
-        "descriptive_transmission_assignments_unresolved": 244,
+        "descriptive_transmission_assignments_unresolved": 243,
         "wmi_case_register_populated": 83,
         "wmi_case_register_expected": 83,
         "wmi_partial_prefixes_source_classified": 76,
@@ -151,34 +162,35 @@
         "wmi_zac_model_scope_unresolved": 6,
         "wmi_exact_assignments_resolved": 1,
         "wmi_exact_assignments_unresolved": 82,
-        "wmi_provenance_source_refs_populated": 83
+        "wmi_provenance_source_refs_populated": 83,
+        "duplicate_groups_source_backed_substring_collisions": 1
       }
     },
     "jdm_manufacturer_claim_review_queue": {
       "path": "enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json",
-      "sha256": "af81906b7ecb0033a323e7de2c83fa81a6c505403f067a8e700c300dcebe2a47",
-      "manufacturer_profile_records": 337,
-      "stable_profile_keys": 67,
+      "sha256": "73de017130e5dea407c15cd2ae125eeacb2799d03e1c66b0023a653c67cfdb22",
+      "manufacturer_profile_records": 348,
+      "stable_profile_keys": 78,
       "missing_stable_profile_keys": 270,
-      "same_model_candidate_references": 1310
+      "same_model_candidate_references": 1362
     },
     "jdm_semantic_triage_register": {
       "path": "enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json",
-      "sha256": "18bd86eda9fe110222ee3b599f4c2d16fe08699490f937de808544b93b887a05",
+      "sha256": "7e438b6d3d1d7d3384548a36560e556fb60f0d29382858493e6220383c76d912",
       "summary": {
-        "manufacturer_profile_records": 337,
-        "profiles_with_original_stable_profile_key": 67,
+        "manufacturer_profile_records": 348,
+        "profiles_with_original_stable_profile_key": 78,
         "profiles_without_original_stable_profile_key": 270,
         "unkeyed_profiles_assigned_derived_sha256_references": 270,
-        "same_model_candidate_relationships_triaged": 1310,
+        "same_model_candidate_relationships_triaged": 1362,
         "classification_counts": {
           "ENGINE_AND_TRANSMISSION_OVERLAP": 3,
-          "ENGINE_OVERLAP_ONLY": 105,
-          "IMAGE_IDENTITY_REFERENCE_ONLY": 290,
+          "ENGINE_OVERLAP_ONLY": 108,
+          "IMAGE_IDENTITY_REFERENCE_ONLY": 301,
           "MODEL_ALIAS_REFERENCE_ONLY": 9,
           "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 17,
           "MODEL_CODE_OVERLAP_ONLY": 2,
-          "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 880,
+          "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 918,
           "TRANSMISSION_TEXT_OVERLAP_ONLY": 4
         },
         "duplicate_approvals": 0,
@@ -189,14 +201,14 @@
     },
     "unprofiled_model_jdm_worklist": {
       "path": "enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json",
-      "sha256": "4d312280b8f2c5eb287e170fac6f0cdf355a2af53ba8b739e7ff2a80ea644193",
+      "sha256": "6ea767be274a90d89cafced9aacae93ae5e2d168fda3bd766a099660b6058568",
       "summary": {
         "canonical_models": 825,
-        "batched_unprofiled_models": 331,
+        "batched_unprofiled_models": 329,
         "outside_batch_unreserved_models": 183,
-        "unreserved_models_in_worklist": 514,
+        "unreserved_models_in_worklist": 512,
         "gemini_reserved_models": 20,
-        "models_with_jdm_configuration_refs": 514,
+        "models_with_jdm_configuration_refs": 512,
         "jdm_fitment_evidence_records_total": 987,
         "jdm_maintenance_evidence_records_total": 880,
         "jdm_image_candidates_total": 812,
