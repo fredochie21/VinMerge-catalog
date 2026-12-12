@@ -190,7 +190,7 @@
   "next_actions": [
     "Continue the remaining 331 batched and 183 unreserved outside-batch models (514 unreserved total) using existing JDM evidence; preserve all 20 Gemini reservations and retire a model from the worklist only after source-backed profiles are committed.",
     "Resolve the 76 incomplete two-character WMI prefixes from full VIN/manufacturer/market evidence; obtain model-specific support for the six remaining ZACC cases; do not assign WMI from a partial prefix.",
-    "Continue source-backed resolution of the 78 duplicate chassis/frame groups: 23 are now classified/reclassified (11 generation-series reclassifications, including 3 Alphard/Vellfire shared-series groups; 3 UD Quon corporate-rebrand variants; 1 partial B17/Sunny case); 55 remain unadjudicated and 60 retain provenance gaps. The 15 namespace classifications are source-backed but target-field mapping awaits schema-owner approval. Resolve the 246 descriptive transmission assignments case by case; do not merge automatically.",
+    "Continue source-backed identifier case resolution. WMI: 83/83 cases are now documented; 76 two-character prefixes are correctly classified as incomplete (no third-character inference), one Jeep Renegade ZAC WMI is resolved, and six other ZACC Jeep assignments remain model/plant-unproven. Namespace: all 15 cases are source-backed; target mapping awaits schema-owner approval. Duplicates: 23/78 classified or reclassified (11 generation-series, including 3 Alphard/Vellfire shared-series groups; 3 UD Quon corporate-rebrand variants; 1 partial B17/Sunny case), 55 remain unadjudicated and 60 retain provenance gaps. Transmissions: 2/246 source-backed (FJ Cruiser 5AT -> A750E 2WD/A750F 4WD; 6MT -> RA61F 4WD); 244 remain unresolved. Do not promote or normalize production identifiers.",
     "Review the 987 fitment records for exact vehicle applicability, OEM supersession, rights and commercial data reuse; eight original Toyota supplier/OE candidates plus four Fortuner EPC part-number applications remain review-only and unapproved.",
     "Review the 880 maintenance records for OEM manual/service-note support, exact engine/transmission/market applicability and actual service intervals; Fortuner now has Toyota-approved 1GD GUN156/Australia data, but 2GD/2TR and Kenya schedules remain open.",
     "Review the 812 image candidates for exact variant match, commercial-use rights, attribution/share-alike obligations, file hash and asset ingestion approval; the Fortuner GUN156 Legender CC BY-SA 4.0 candidate has rights metadata reviewed but is not mirrored.",
@@ -494,6 +494,22 @@
     "namespace_target_field_pending_schema_approval": 15,
     "audit_case_register_populated_duplicate_groups": 7,
     "audit_case_register_expected_duplicate_groups": 78,
-    "audit_case_register_production_gate": "BLOCKED"
+    "audit_case_register_production_gate": "BLOCKED",
+    "wmi_case_register_populated": 83,
+    "wmi_case_register_expected": 83,
+    "wmi_partial_prefixes_source_classified": 76,
+    "wmi_zac_renegade_resolved": 1,
+    "wmi_zac_model_scope_unresolved": 6,
+    "wmi_exact_assignments_unresolved": 82,
+    "namespace_case_register_populated": 15,
+    "namespace_case_register_expected": 15,
+    "descriptive_transmission_assignments_total": 246,
+    "descriptive_transmission_assignments_case_register_populated": 2,
+    "descriptive_transmission_assignments_source_backed_resolved": 2,
+    "descriptive_transmission_assignments_variant_scoped": 1,
+    "descriptive_transmission_assignments_exact_code_resolved": 1,
+    "descriptive_transmission_assignments_unresolved": 244,
+    "duplicate_case_register_populated": 7,
+    "duplicate_case_register_expected": 78
   }
 }
