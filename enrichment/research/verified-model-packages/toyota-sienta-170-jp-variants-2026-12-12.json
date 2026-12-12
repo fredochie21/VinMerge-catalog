@@ -67,17 +67,30 @@
     "authority": "Toyota Japan owner manuals and official technical specifications",
     "gasoline_2wd_2NR_FKE": {
       "engine_oil": {
-        "oil_only_l": 3,
-        "oil_and_filter_l": 3.3,
-        "recommended": "Toyota Genuine Castle Motor Oil SN 0W-16",
-        "alternatives": [
-          "SN 0W-20",
-          "SN 5W-30"
+        "capacity_l": null,
+        "status": "CONFLICTING_PRIMARY_SOURCE_VALUES_NO_CAPACITY_PROMOTION",
+        "source_claims": [
+          {
+            "source": "toyota_sienta_2015_oil_list",
+            "source_date": "2015-10",
+            "oil_only_l": 3.6,
+            "oil_and_filter_l": 3.8,
+            "source_locator": "Toyota official engine-oil list; NSP170G / 2NR-FKE"
+          },
+          {
+            "source": "toyota_sienta_gas_manual_201809",
+            "source_date": "2018-09",
+            "oil_only_l": 3,
+            "oil_and_filter_l": 3.3,
+            "source_locator": "Toyota 2018 owner manual page 499; 2NR-FKE"
+          }
         ],
+        "oil_specification": "Toyota Genuine Castle Motor Oil SN 0W-16; alternatives SN 0W-20 and SN 5W-30",
         "quality": [
           "API SN/RC",
           "ILSAC GF-5"
-        ]
+        ],
+        "resolution_required": "Obtain the 2015-07 initial owner-manual/service specification or Toyota technical bulletin to explain the 0.6 L discrepancy. Do not use a single capacity in customer-facing guidance."
       },
       "coolant": {
         "capacity_l": 4.9,
@@ -236,6 +249,11 @@
       "source_profile": "IMAGE-IDENTITY-TOYOTA_SIENTA-002",
       "decision": "EXACT_NHP170G_HYBRID_G_IMAGE_WITH_LICENSE",
       "rationale": "Commons file identifies the Sienta Hybrid G / DAA-NHP170G model family and records CC BY-SA 4.0; exact full model-type suffix still requires image caption/build cross-check."
+    },
+    {
+      "source_profile": "TOYOTA_2015_ENGINE_OIL_LIST_SIENTA",
+      "decision": "PRIMARY_SOURCE_CAPACITY_CONFLICT_REQUIRES_MANUAL_EDITION_REVIEW",
+      "rationale": "Toyota's 2015 oil list reports 2NR-FKE 3.6/3.8 L, while Toyota's 2018 Sienta owner manual reports 3.0/3.3 L for 2NR-FKE. Preserve both claims and do not publish a single refill capacity until Toyota resolves the difference."
     }
   ],
   "unresolved": {
@@ -264,7 +282,7 @@
     "toyota_sienta_2015_oil_list": {
       "publisher": "Toyota Japan",
       "url": "https://toyota.jp/pages/contents/after_service/car_care/yohin/engine_room/engine_oil/image/engine_oil_list_201510.pdf",
-      "locator": "October 2015 engine-oil list; NSP170G / 2NR-FKE 3.6/3.8L as published in 2015; NCP175G / 1NZ-FE 3.4/3.7L; NHP170G / 1NZ-FXE 3.4/3.7L. Later Toyota owner manual capacities supersede where they differ.",
+      "locator": "October 2015 Toyota official engine-oil list; NSP170G / 2NR-FKE reports 3.6 L oil-only and 3.8 L with filter. Conflicts with Toyota 2018 Sienta owner manual values 3.0/3.3 L; do not select without Toyota resolution.",
       "authority": "OEM_PRIMARY"
     },
     "toyota_sienta_gas_manual_201809": {
@@ -297,6 +315,7 @@
     "The 2022 XP210 Sienta is a new generation with different engines; it is excluded from this XP170 package.",
     "Toyota owner-manual refill quantities are reference values and require the prescribed level-check procedure.",
     "The hybrid traction battery chemistry/capacity is distinct from the auxiliary 12V battery; do not use the NiMH traction-battery values as a 12V replacement specification.",
-    "No maintenance interval, battery CCA, transmission unit code, wheel PCD/offset or production fitment is inferred."
+    "No maintenance interval, battery CCA, transmission unit code, wheel PCD/offset or production fitment is inferred.",
+    "A 2NR-FKE oil-capacity conflict exists between Toyota's 2015 official oil list (3.6/3.8 L) and the 2018 Sienta owner manual (3.0/3.3 L). Both claims remain recorded; no capacity is promoted pending source-edition resolution."
   ]
 }
