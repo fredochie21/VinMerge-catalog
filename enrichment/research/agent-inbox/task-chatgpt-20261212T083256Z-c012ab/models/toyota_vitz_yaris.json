@@ -1302,7 +1302,8 @@
     "toyota_vitz_factory_wheels_2012",
     "toyota_vitz_factory_wheels_2014",
     "toyota_vitz_factory_wheels_2017",
-    "toyota_vitz_om_2017"
+    "toyota_vitz_om_2017",
+    "battery-product-spec-crosswalk.json"
   ],
   "source_registry": {
     "vitz": {
@@ -1463,12 +1464,16 @@
         "pp.428-429 tyre sizes, wheels and pressures",
         "p.430 model-code/engine/drivetrain table"
       ]
+    },
+    "battery-product-spec-crosswalk.json": {
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/battery-product-spec-crosswalk.json",
+      "title": "Task-local battery product specification crosswalk",
+      "source_type": "TASK_LOCAL_EVIDENCE_ARTIFACT",
+      "scope": "Derived battery product specifications; each row links to manufacturer sources; not an independent manufacturer source."
     }
   },
   "unresolved_exceptions": [
-    [
-      "Vitz and Yaris are market-name relationships, not a blanket equivalence for every Yaris sedan/hatch/export generation. Full engine/model-code/grade matrices, including 1KR-FE, 1NR-FE and 1NZ-FE variants, remain unverified in this checkpoint."
-    ]
+    "Vitz and Yaris are market-name relationships, not a blanket equivalence for every Yaris sedan/hatch/export generation. Full engine/model-code/grade matrices, including 1KR-FE, 1NR-FE and 1NZ-FE variants, remain unverified in this checkpoint."
   ],
   "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
   "jdm_evidence_review": {

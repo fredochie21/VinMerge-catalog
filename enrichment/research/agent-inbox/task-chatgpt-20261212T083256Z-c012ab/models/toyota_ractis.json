@@ -1101,7 +1101,8 @@
     "toyota_ractis_factory_wheels_2010",
     "toyota_ractis_factory_wheels_2014",
     "commons_ractis_xp120_2nd_gen",
-    "commons_ractis_nsp120_2015"
+    "commons_ractis_nsp120_2015",
+    "battery-product-spec-crosswalk.json"
   ],
   "source_registry": {
     "ractis": {
@@ -1237,12 +1238,16 @@
       "scope": "Exact second-generation NSP120 1.3G 2WD, Japan-market; generation and chassis match candidate profile.",
       "metadata_source": "Wikimedia Commons file page",
       "review_status": "METADATA_CONFIRMED_PREVIEW_AND_ORIGINAL_PIXEL_INSPECTION_PENDING"
+    },
+    "battery-product-spec-crosswalk.json": {
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/battery-product-spec-crosswalk.json",
+      "title": "Task-local battery product specification crosswalk",
+      "source_type": "TASK_LOCAL_EVIDENCE_ARTIFACT",
+      "scope": "Derived battery product specifications; each row links to manufacturer sources; not an independent manufacturer source."
     }
   },
   "unresolved_exceptions": [
-    [
-      "Toyota release supports engine/displacement/drive and CVT but retrieved text does not establish exact NCP120/NSP120 type code; retain as generation-family records pending type-level validation."
-    ]
+    "Toyota release supports engine/displacement/drive and CVT but retrieved text does not establish exact NCP120/NSP120 type code; retain as generation-family records pending type-level validation."
   ],
   "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
   "jdm_evidence_review": {

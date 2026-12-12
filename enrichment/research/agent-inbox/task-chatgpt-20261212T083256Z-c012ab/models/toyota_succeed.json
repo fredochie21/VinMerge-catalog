@@ -992,7 +992,8 @@
     "toyota_succeed_factory_wheels_2014",
     "commons_succeed_ncp160_tx_2014",
     "toyota_succeed_om_2018",
-    "commons_succeed_ncp160_2014"
+    "commons_succeed_ncp160_2014",
+    "battery-product-spec-crosswalk.json"
   ],
   "source_registry": {
     "succeed": {
@@ -1147,12 +1148,16 @@
       "license": "CC BY-SA 4.0",
       "scope": "PASS — NCP160 TX 2014, Japan market",
       "review_status": "COMMONS_PAGE_METADATA_CONFIRMED_ORIGINAL_FILE_PIXEL_REVIEW_PENDING"
+    },
+    "battery-product-spec-crosswalk.json": {
+      "path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/battery-product-spec-crosswalk.json",
+      "title": "Task-local battery product specification crosswalk",
+      "source_type": "TASK_LOCAL_EVIDENCE_ARTIFACT",
+      "scope": "Derived battery product specifications; each row links to manufacturer sources; not an independent manufacturer source."
     }
   },
   "unresolved_exceptions": [
-    [
-      "Probox and Succeed were distinct launch nameplates/market channels in 2002; later Toyota notices say Probox was also sold under Succeed name. Do not globally alias every generation. NCP51V/other chassis and diesel variants need EPC/year/market corroboration."
-    ]
+    "Probox and Succeed were distinct launch nameplates/market channels in 2002; later Toyota notices say Probox was also sold under Succeed name. Do not globally alias every generation. NCP51V/other chassis and diesel variants need EPC/year/market corroboration."
   ],
   "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
   "jdm_evidence_review": {
