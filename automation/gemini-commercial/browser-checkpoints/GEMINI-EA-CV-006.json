@@ -1,0 +1,139 @@
+{
+  "task_id": "task-gemini-20261212T151348Z-c862e3",
+  "capture_method": "Existing authorized Gemini browser conversation; direct observed completed JSON checkpoint",
+  "status": "research_pass_closed_awaiting_review",
+  "production_eligible": false,
+  "verified_numeric_facts": 0,
+  "unresolved_records": 5,
+  "source_access_or_coverage_blockers": 3,
+  "checkpoint": {
+    "checkpoint_id": "GEMINI-EA-CV-006",
+    "continues_from": "GEMINI-EA-CV-005",
+    "scope": "fluids_engine_trans",
+    "models_in_scope": [
+      "UD_TRUCKS_CRONER",
+      "FORCE_MOTORS_URBANIA"
+    ],
+    "production_eligible": false,
+    "failed_or_incomplete_sources": [
+      {
+        "model_id": "UD_TRUCKS_CRONER",
+        "source_url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf",
+        "section_or_page": "Sections 11 & 13 (Lubricants, Capacities & Maintenance Tables)",
+        "access_status": "UNEXTRACTED_IN_SEARCH_SNIPPETS",
+        "detail": "Public search indexing of the Croner Dec 2021 PDF exposes Section 1.1 driveline tables and Section 1.2 plates/abbreviations, but does not surface internal Section 11/13 fluid capacity or lubricant approval tables."
+      },
+      {
+        "model_id": "UD_TRUCKS_CRONER",
+        "source_url": "https://www.udtrucks.com/sites/default/files/2022-10/2011-13-Owner-Manual.pdf",
+        "section_or_page": "Engine oil & Allison 3000 series fluid level reference",
+        "access_status": "PARTIAL_NON_NUMERICAL_EXCERPT",
+        "detail": "Exposes general 10W/30 mention and Allison 3000 dipstick check reference, without model-specific Croner GH5E/GH8E or Allison 2500/3000 service vs. total litre capacity tables."
+      },
+      {
+        "model_id": "FORCE_MOTORS_URBANIA",
+        "source_url": "https://forceurbania.co.in/wp-content/themes/force-urbania-v2/Urbania_Brochure_.pdf",
+        "section_or_page": "Brochure Technical Specifications (FM2.6CR ED / 5-Speed Manual)",
+        "access_status": "NO_FLUID_CAPACITIES_OR_APPROVALS_IN_SOURCE",
+        "detail": "Official Urbania brochure provides engine/transmission/chassis dimensions and 70 L fuel tank capacity, but omits engine oil capacity, gearbox oil capacity, fluid approvals, and service intervals; no public Force Urbania FM2.6CR ED / FG32/5 service manual with numeric fluid fill tables was located."
+      }
+    ],
+    "records": [
+      {
+        "record_id": "VM-CV6-001",
+        "model_id": "UD_TRUCKS_CRONER",
+        "attribute_path": "transmission.allison_2500_al256_refill_procedure_note",
+        "market": "Global (Manual Coverage)",
+        "generation": "Croner Series",
+        "engine_code": "GH5E / GH8E",
+        "transmission_code": "Allison 2500 (AL256)",
+        "transmission_technology": "Automatic Torque-Converter",
+        "fluid_approval_spec": null,
+        "capacity_basis": null,
+        "value": null,
+        "unit": "L",
+        "source_url": "https://www.manualslib.com/manual/3498075/Ud-Trucks-Croner-Series.html",
+        "page_or_section": "Croner Series Manual — Allison 2500 AL256",
+        "supporting_evidence": "Allison 2500 AL256 For oil refill contact authorised UD Trucks dealer.",
+        "applicability": "Applies to Allison 2500 (AL256) configuration in Croner manual excerpt; exact service-refill vs. total litre capacity and approved ATF specification remain unresolved.",
+        "production_eligible": false
+      },
+      {
+        "record_id": "VM-CV6-002",
+        "model_id": "UD_TRUCKS_CRONER",
+        "attribute_path": "engine_oil.gh5e_gh8e_sump_and_filter_refill_capacities",
+        "market": "SAF / SEA / GCC / EMEA",
+        "generation": "Croner (MKE / LKE / PKE / GKE)",
+        "engine_code": "GH5E / GH8E",
+        "transmission_code": null,
+        "transmission_technology": null,
+        "fluid_approval_spec": null,
+        "capacity_basis": "service_refill_with_and_without_filter",
+        "value": null,
+        "unit": "L",
+        "source_url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf",
+        "page_or_section": "Sections 11 & 13 (not surfaced in search snippets)",
+        "supporting_evidence": "Manual confirms GH5E and GH8E drivelines across Rigid 4x2, Rigid 6x2, and Tractor 4x2, but exact oil fill capacities with/without filter and OEM viscosity/approval tables were not extractable via search.",
+        "applicability": "All GH5E and GH8E Croner engine configurations across markets; unresolved pending direct Section 11/13 extraction.",
+        "production_eligible": false
+      },
+      {
+        "record_id": "VM-CV6-003",
+        "model_id": "UD_TRUCKS_CRONER",
+        "attribute_path": "transmission.manual_and_allison_2500_3000_refill_vs_total_capacities",
+        "market": "SAF / SEA / GCC / EMEA",
+        "generation": "Croner (MKE / LKE / PKE / GKE)",
+        "engine_code": "GH5E / GH8E",
+        "transmission_code": "6-speed Manual / 9-speed Manual / Allison 2500 / Allison 3000",
+        "transmission_technology": "Manual Synchromesh / Automatic Torque-Converter",
+        "fluid_approval_spec": null,
+        "capacity_basis": "service_refill_vs_total_capacity",
+        "value": null,
+        "unit": "L",
+        "source_url": "https://www.udtrucks.com/sites/default/files/2024-07/Croner%20Owners%20Manual%20-%20Dec%2021.pdf",
+        "page_or_section": "Sections 11 & 13 (not surfaced in search snippets)",
+        "supporting_evidence": "Manual confirms 6-speed (1000 Nm / 1300 Nm) and 9-speed (1190 Nm) manual gearboxes plus Allison 2500 and Allison 3000 series, but exact fluid grades and refill vs. total capacities were not extractable via search.",
+        "applicability": "All Croner manual and Allison 2500/3000 configurations; unresolved pending direct Section 11/13 extraction.",
+        "production_eligible": false
+      },
+      {
+        "record_id": "VM-CV6-004",
+        "model_id": "FORCE_MOTORS_URBANIA",
+        "attribute_path": "engine_oil.fm2_6cr_ed_refill_capacity_and_approval",
+        "market": "India / Export",
+        "generation": "Urbania (SWB / MWB / LWB)",
+        "engine_code": "FM2.6CR ED",
+        "transmission_code": "FG32/5",
+        "transmission_technology": "5-speed Manual Synchromesh (5F+1R)",
+        "fluid_approval_spec": null,
+        "capacity_basis": "service_refill_with_and_without_filter",
+        "value": null,
+        "unit": "L",
+        "source_url": "https://forceurbania.co.in/wp-content/themes/force-urbania-v2/Urbania_Brochure_.pdf",
+        "page_or_section": "Technical Specifications (no oil capacity or approval table)",
+        "supporting_evidence": "Brochure confirms FM2.6CR ED (2596 cc, 4-cyl DI TCIC) and FG32/5 5-speed manual gearbox, but provides no engine oil capacity or lubricant approval specification.",
+        "applicability": "FORCE_MOTORS_URBANIA FM2.6CR ED; unresolved pending official Force Motors Urbania service/owner fluid specification.",
+        "production_eligible": false
+      },
+      {
+        "record_id": "VM-CV6-005",
+        "model_id": "FORCE_MOTORS_URBANIA",
+        "attribute_path": "transmission.fg32_5_gearbox_fluid_capacity_and_approval",
+        "market": "India / Export",
+        "generation": "Urbania (SWB / MWB / LWB)",
+        "engine_code": "FM2.6CR ED",
+        "transmission_code": "FG32/5",
+        "transmission_technology": "5-speed Manual Synchromesh (5F+1R)",
+        "fluid_approval_spec": null,
+        "capacity_basis": "specification_fill",
+        "value": null,
+        "unit": "L",
+        "source_url": "https://forceurbania.co.in/wp-content/themes/force-urbania-v2/Urbania_Brochure_.pdf",
+        "page_or_section": "Technical Specifications (no gearbox oil capacity or approval table)",
+        "supporting_evidence": "Brochure lists FG32/5 5-speed manual synchromesh gearbox (cable shift), but provides no gearbox oil capacity or fluid approval specification.",
+        "applicability": "FORCE_MOTORS_URBANIA FG32/5 configuration; unresolved pending official Force Motors Urbania service manual data.",
+        "production_eligible": false
+      }
+    ]
+  }
+}
