@@ -490,7 +490,10 @@
           "source_id": "toyota_vitz_nhp130_fitment",
           "applicability": "NHP130 1NZ-FXE hybrid only; NSP130 petrol has separate wheel/battery data.",
           "battery_type_code": "LN0",
-          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY",
+          "product_spec_refs": [
+            "BATTERY-LN0-GS-YUASA-Y6"
+          ]
         },
         {
           "source_id": "toyota_vitz_nsp130_fitment",
@@ -511,7 +514,10 @@
           "source_id": "toyota_vitz_nhp130_fitment",
           "applicability": "NHP130 12V auxiliary battery",
           "battery_type_code": "LN0",
-          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY",
+          "product_spec_refs": [
+            "BATTERY-LN0-GS-YUASA-Y6"
+          ]
         },
         {
           "source_id": "gs_yuasa_vitz_yaris_battery_fitment",
@@ -563,8 +569,7 @@
         }
       ],
       "unresolved": [
-        "12V auxiliary battery chemistry, dimensions, Ah, CCA and polarity remain unverified. Do not confuse traction battery with 12V auxiliary battery.",
-        "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement."
+        "JIS/EN type codes identify application families but not a universal CCA/capacity across brands. Confirm actual battery label, polarity, dimensions and start-stop configuration. Hybrid NHP130 traction NiMH pack is distinct from the LN0 12V auxiliary battery."
       ]
     },
     "tyres_wheels": {
