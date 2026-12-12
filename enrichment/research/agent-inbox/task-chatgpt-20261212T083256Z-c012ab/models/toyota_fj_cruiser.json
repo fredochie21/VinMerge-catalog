@@ -103,8 +103,23 @@
       ]
     },
     "oem_parts_context": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "part_number": "90919-02256",
+          "part_name": "Ignition coil assembly",
+          "engine": "1GR-FE",
+          "model_codes": [
+            "GSJ15"
+          ],
+          "market": "Japan",
+          "production": "from 2009-08",
+          "quantity": 6,
+          "source_id": "toyotaepc_fj_ignition",
+          "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+          "note": "2014 Japan FJ Cruiser manual configuration CBA-GSJ15W 1GR-FE. Earlier 90919-02248/02260 timeline is not the current production part."
+        }
+      ],
       "unresolved": [
         "No exact model-linked OE part candidate in reviewed batches."
       ]
@@ -627,7 +642,11 @@
     "toyota_rwanda_faq",
     "toyota_rwanda_vehicle_checklist",
     "toyota_rwanda_service_brochure",
-    "toyota_bharat_warranty"
+    "toyota_bharat_warranty",
+    "toyotaepc_fj_ignition",
+    "partsouq_innova_glowplug",
+    "toyotaepc_innova_glowplug",
+    "partsouq_markx_ignition"
   ],
   "source_registry": {
     "fj": {
@@ -724,6 +743,26 @@
       "url": "https://www.toyotabharat.com/q-service/warranty/",
       "title": "Toyota Bharat — Warranty and Free Maintenance Services",
       "scope": "India-market free-labour visits: first 1,000 km/1 month, second 10,000 km/1 year, third 20,000 km/2 years; not item-level maintenance schedule."
+    },
+    "toyotaepc_fj_ignition": {
+      "url": "https://toyotaepc.com/toyota/fj-cruiser/GR/ignition-coil-spark-plug-glow-plug?model_dir=663310",
+      "title": "ToyotaEPC — FJ Cruiser ignition coil and spark plug diagram",
+      "scope": "GSJ15 1GR-FE Japan/General; 6 ignition coils."
+    },
+    "partsouq_innova_glowplug": {
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2016/INNOVA/GUN142R-MDMHYD/category/1/diagram/1901/illustration/194736A/vin/MHFAB3EM7G0002578",
+      "title": "PartSouq — Toyota Innova 2016 GUN142R-MDMHYD glow plug diagram",
+      "scope": "India/Indonesia-market GUN142 2GD-FTV 2.4 diesel; four glow plugs 19850-11040."
+    },
+    "toyotaepc_innova_glowplug": {
+      "url": "https://toyotaepc.com/toyota/innova/GR/ignition-coil-spark-plug-glow-plug?model_dir=611280",
+      "title": "ToyotaEPC — Innova AN140 ignition coil and glow plug diagram",
+      "scope": "GUN142 2GD-FTV and GUN143 1GD-FTV; 19850-11040 from 2015-11."
+    },
+    "partsouq_markx_ignition": {
+      "url": "https://partsouq.com/catalogs/toyota/diagram/frame/grx1306067043/cl2ap/engine-fuel-tool-s8gssh/ignition-coil-spark-plug-glow-plug-d8guld/plain/",
+      "title": "PartSouq — Toyota Mark X GRX130 ignition coil diagram",
+      "scope": "Japan GRX130 4GR-FSE; 90919-02256, six coils, production 2009-10 to 2016-11; related GRX135 and GRX133 engine family listed in catalogue."
     }
   },
   "unresolved_exceptions": [
@@ -812,6 +851,21 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": [],
+  "fitment_candidates": [
+    {
+      "part_number": "90919-02256",
+      "part_name": "Ignition coil assembly",
+      "engine": "1GR-FE",
+      "model_codes": [
+        "GSJ15"
+      ],
+      "market": "Japan",
+      "production": "from 2009-08",
+      "quantity": 6,
+      "source_id": "toyotaepc_fj_ignition",
+      "status": "EPC_CATALOGUE_FITMENT_CANDIDATE",
+      "note": "2014 Japan FJ Cruiser manual configuration CBA-GSJ15W 1GR-FE. Earlier 90919-02248/02260 timeline is not the current production part."
+    }
+  ],
   "regional_maintenance_crosswalk": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/regional-maintenance-crosswalk.json"
 }
