@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "checkpoint": "VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11",
   "status": "RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN",
-  "source_workflow_run_id": 48905867378,
-  "source_commit": "0a5ef66de5554c0175fb08fb2fc3a6dcd58ea4fa",
+  "source_workflow_run_id": 48906299423,
+  "source_commit": "3b3f3f88964c98e58fc64c664516454be5ab7d3e",
   "source_branch": "research/audit-continuation-2026-12-11",
   "manufacturer_coverage": {
     "canonical_models": 825,
@@ -12,9 +12,9 @@
     "manufacturers_with_partial_evidence": 51,
     "manufacturers_remaining": 34,
     "canonical_models_in_batches": 622,
-    "canonical_models_with_profiles": 288,
-    "profile_records": 318,
-    "canonical_models_in_batches_not_yet_profiled": 334,
+    "canonical_models_with_profiles": 289,
+    "profile_records": 320,
+    "canonical_models_in_batches_not_yet_profiled": 333,
     "canonical_models_not_in_any_batch": 203,
     "reserved_by_existing_agent_task": 20,
     "remaining_models_not_reserved": 183
@@ -22,9 +22,9 @@
   "technical_field_matrix": {
     "canonical_models": 825,
     "tracked_fields": 19,
-    "models_with_field_evidence": 6,
-    "evidence_slots_pending_review": 52,
-    "direct_field_values_pending_review": 121
+    "models_with_field_evidence": 7,
+    "evidence_slots_pending_review": 66,
+    "direct_field_values_pending_review": 141
   },
   "identifier_resolution_summary": {
     "wmi_exception_rows": 83,
@@ -49,6 +49,11 @@
       "path": "enrichment/research/verified-model-packages/toyota-belta-xp90-jp-variants-2026-12-12.json",
       "sha256": "c2cfb6b6c07fe9e0bca75bee36bacd436bb35e8f4de12b22655a4d6067584e2f",
       "canonical_model_id": "TOYOTA_BELTA"
+    },
+    {
+      "path": "enrichment/research/verified-model-packages/toyota-passo-m700a-m710a-jp-2026-12-12.json",
+      "sha256": "fe887b18588609d1aff2b4c89e9222463c12c28899cd67b262be6de79156f1e1",
+      "canonical_model_id": "TOYOTA_PASSO"
     }
   ],
   "artifacts": {
@@ -74,27 +79,27 @@
     },
     "jdm_manufacturer_claim_review_queue": {
       "path": "enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json",
-      "sha256": "0b79a985cdfa26119040645b6a9880cec15f14d949e84895c748bcd243a2460b",
-      "manufacturer_profile_records": 318,
-      "stable_profile_keys": 48,
+      "sha256": "9a0387684578851258dc22c1a3d34f87bcca1dfe18f198674ddbe0dde6e01e18",
+      "manufacturer_profile_records": 320,
+      "stable_profile_keys": 50,
       "missing_stable_profile_keys": 270,
-      "same_model_candidate_references": 1244
+      "same_model_candidate_references": 1248
     },
     "jdm_semantic_triage_register": {
       "path": "enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json",
-      "sha256": "a8825c18b0a4d92a46f8181cf5c4cb2b5d40307f911eaae9824113a7b68d2df3",
+      "sha256": "9f9162eb7fae7737807d06fb792d8dd012422fd16d4f2ee04613ef72f4b66589",
       "summary": {
-        "manufacturer_profile_records": 318,
-        "profiles_with_original_stable_profile_key": 48,
+        "manufacturer_profile_records": 320,
+        "profiles_with_original_stable_profile_key": 50,
         "profiles_without_original_stable_profile_key": 270,
         "unkeyed_profiles_assigned_derived_sha256_references": 270,
-        "same_model_candidate_relationships_triaged": 1244,
+        "same_model_candidate_relationships_triaged": 1248,
         "classification_counts": {
           "ENGINE_AND_TRANSMISSION_OVERLAP": 3,
-          "ENGINE_OVERLAP_ONLY": 99,
+          "ENGINE_OVERLAP_ONLY": 101,
           "IMAGE_IDENTITY_REFERENCE_ONLY": 276,
           "MODEL_ALIAS_REFERENCE_ONLY": 9,
-          "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 14,
+          "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 16,
           "MODEL_CODE_OVERLAP_ONLY": 2,
           "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 837,
           "TRANSMISSION_TEXT_OVERLAP_ONLY": 4
@@ -107,14 +112,14 @@
     },
     "unprofiled_model_jdm_worklist": {
       "path": "enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json",
-      "sha256": "9504ed2e2379e18704ecef9880bf9d9e8e18f749b9216df949df671d1d8307a8",
+      "sha256": "572bd93dd83e9d67deeffe3524f0e7ef3db4098fee8ff2afc9eede2235fd1fcf",
       "summary": {
         "canonical_models": 825,
-        "batched_unprofiled_models": 334,
+        "batched_unprofiled_models": 333,
         "outside_batch_unreserved_models": 183,
-        "unreserved_models_in_worklist": 517,
+        "unreserved_models_in_worklist": 516,
         "gemini_reserved_models": 20,
-        "models_with_jdm_configuration_refs": 517,
+        "models_with_jdm_configuration_refs": 516,
         "jdm_fitment_evidence_records_total": 987,
         "jdm_maintenance_evidence_records_total": 880,
         "jdm_image_candidates_total": 812,

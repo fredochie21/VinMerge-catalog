@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0.0",
   "status": "SEMANTIC_TRIAGE_COMPLETE_ADJUDICATION_PENDING",
-  "source_queue_sha256": "0b79a985cdfa26119040645b6a9880cec15f14d949e84895c748bcd243a2460b",
+  "source_queue_sha256": "9a0387684578851258dc22c1a3d34f87bcca1dfe18f198674ddbe0dde6e01e18",
   "summary": {
-    "manufacturer_profile_records": 318,
-    "profiles_with_original_stable_profile_key": 48,
+    "manufacturer_profile_records": 320,
+    "profiles_with_original_stable_profile_key": 50,
     "profiles_without_original_stable_profile_key": 270,
     "unkeyed_profiles_assigned_derived_sha256_references": 270,
-    "same_model_candidate_relationships_triaged": 1244,
+    "same_model_candidate_relationships_triaged": 1248,
     "classification_counts": {
       "ENGINE_AND_TRANSMISSION_OVERLAP": 3,
-      "ENGINE_OVERLAP_ONLY": 99,
+      "ENGINE_OVERLAP_ONLY": 101,
       "IMAGE_IDENTITY_REFERENCE_ONLY": 276,
       "MODEL_ALIAS_REFERENCE_ONLY": 9,
-      "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 14,
+      "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 16,
       "MODEL_CODE_OVERLAP_ONLY": 2,
       "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 837,
       "TRANSMISSION_TEXT_OVERLAP_ONLY": 4
@@ -483,6 +483,30 @@
       "stable_source_profile_key_present": true,
       "derived_record_ref": "sha256:478da0a64cf463a12d2c6fe34bc99d5d260b5e7f5c60f28e45094e2f15a1af21",
       "derived_record_sha256": "478da0a64cf463a12d2c6fe34bc99d5d260b5e7f5c60f28e45094e2f15a1af21",
+      "key_resolution_status": "SOURCE_PROFILE_KEY_PRESERVED",
+      "source_record_mutated": false
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_ids": [
+        "TOYOTA_PASSO"
+      ],
+      "source_profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "stable_source_profile_key_present": true,
+      "derived_record_ref": "sha256:30c2ee078410994407a8a3580750620d6ac65237d8bf0b08b4e28f954a7bc205",
+      "derived_record_sha256": "30c2ee078410994407a8a3580750620d6ac65237d8bf0b08b4e28f954a7bc205",
+      "key_resolution_status": "SOURCE_PROFILE_KEY_PRESERVED",
+      "source_record_mutated": false
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_ids": [
+        "TOYOTA_PASSO"
+      ],
+      "source_profile_key": "TOYOTA_PASSO_M710A_1KRFE_JP_001",
+      "stable_source_profile_key_present": true,
+      "derived_record_ref": "sha256:57f9da16663c1a2989677ee06aa494c39a15d2a7d0d22ff0298a0f3e8eafce31",
+      "derived_record_sha256": "57f9da16663c1a2989677ee06aa494c39a15d2a7d0d22ff0298a0f3e8eafce31",
       "key_resolution_status": "SOURCE_PROFILE_KEY_PRESERVED",
       "source_record_mutated": false
     },
@@ -32953,6 +32977,118 @@
       "exact_shared_transmission_text": [],
       "market_comparison": "DIFFERENT_REQUIRES_SCOPE_REVIEW",
       "manufacturer_market_scope": "JAPAN REPRESENTATIVE GRADES",
+      "jdm_market_scope": "JP_SUPPLIER_CATALOGUE",
+      "production_period_comparison": "ONE_SIDE_UNSPECIFIED",
+      "adjudication_status": "HUMAN_REVIEW_REQUIRED",
+      "duplicate_approved": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_provenance_modified": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "manufacturer_record_ref": "sha256:30c2ee078410994407a8a3580750620d6ac65237d8bf0b08b4e28f954a7bc205",
+      "manufacturer_profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "stable_source_profile_key_present": true,
+      "jdm_source_batch": "MASTER-EVIDENCE-2026-12-06-003",
+      "jdm_source_profile_key": "JP-TOYOTA_PASSO-001",
+      "jdm_scope": "DOCUMENTED_CONFIGURATION",
+      "jdm_source_fact_status": "DOCUMENTED",
+      "jdm_publication_status": "PENDING_REVIEW",
+      "classification": "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE",
+      "rationale": "Exact model/chassis-code and engine-code overlap; configuration and source scope still require review.",
+      "exact_shared_model_codes": [
+        "M700A"
+      ],
+      "exact_shared_engine_codes": [
+        "1KR-FE"
+      ],
+      "exact_shared_transmission_text": [],
+      "market_comparison": "DIFFERENT_REQUIRES_SCOPE_REVIEW",
+      "manufacturer_market_scope": "JAPAN",
+      "jdm_market_scope": "JP",
+      "production_period_comparison": "ONE_SIDE_UNSPECIFIED",
+      "adjudication_status": "HUMAN_REVIEW_REQUIRED",
+      "duplicate_approved": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_provenance_modified": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "manufacturer_record_ref": "sha256:30c2ee078410994407a8a3580750620d6ac65237d8bf0b08b4e28f954a7bc205",
+      "manufacturer_profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "stable_source_profile_key_present": true,
+      "jdm_source_batch": "MASTER-EVIDENCE-2026-12-06-049",
+      "jdm_source_profile_key": "JOYFULL-TOYOTA_PASSO-049",
+      "jdm_scope": "DOCUMENTED_CONFIGURATION",
+      "jdm_source_fact_status": "DOCUMENTED",
+      "jdm_publication_status": "PENDING_REVIEW",
+      "classification": "ENGINE_OVERLAP_ONLY",
+      "rationale": "Engine-code overlap only; this does not establish the same vehicle configuration.",
+      "exact_shared_model_codes": [],
+      "exact_shared_engine_codes": [
+        "1KR-FE"
+      ],
+      "exact_shared_transmission_text": [],
+      "market_comparison": "DIFFERENT_REQUIRES_SCOPE_REVIEW",
+      "manufacturer_market_scope": "JAPAN",
+      "jdm_market_scope": "JP_SUPPLIER_CATALOGUE",
+      "production_period_comparison": "ONE_SIDE_UNSPECIFIED",
+      "adjudication_status": "HUMAN_REVIEW_REQUIRED",
+      "duplicate_approved": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_provenance_modified": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "manufacturer_record_ref": "sha256:57f9da16663c1a2989677ee06aa494c39a15d2a7d0d22ff0298a0f3e8eafce31",
+      "manufacturer_profile_key": "TOYOTA_PASSO_M710A_1KRFE_JP_001",
+      "stable_source_profile_key_present": true,
+      "jdm_source_batch": "MASTER-EVIDENCE-2026-12-06-003",
+      "jdm_source_profile_key": "JP-TOYOTA_PASSO-001",
+      "jdm_scope": "DOCUMENTED_CONFIGURATION",
+      "jdm_source_fact_status": "DOCUMENTED",
+      "jdm_publication_status": "PENDING_REVIEW",
+      "classification": "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE",
+      "rationale": "Exact model/chassis-code and engine-code overlap; configuration and source scope still require review.",
+      "exact_shared_model_codes": [
+        "M710A"
+      ],
+      "exact_shared_engine_codes": [
+        "1KR-FE"
+      ],
+      "exact_shared_transmission_text": [],
+      "market_comparison": "DIFFERENT_REQUIRES_SCOPE_REVIEW",
+      "manufacturer_market_scope": "JAPAN",
+      "jdm_market_scope": "JP",
+      "production_period_comparison": "ONE_SIDE_UNSPECIFIED",
+      "adjudication_status": "HUMAN_REVIEW_REQUIRED",
+      "duplicate_approved": false,
+      "configuration_merge_authorized": false,
+      "fitment_authorized": false,
+      "source_provenance_modified": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "manufacturer_record_ref": "sha256:57f9da16663c1a2989677ee06aa494c39a15d2a7d0d22ff0298a0f3e8eafce31",
+      "manufacturer_profile_key": "TOYOTA_PASSO_M710A_1KRFE_JP_001",
+      "stable_source_profile_key_present": true,
+      "jdm_source_batch": "MASTER-EVIDENCE-2026-12-06-049",
+      "jdm_source_profile_key": "JOYFULL-TOYOTA_PASSO-049",
+      "jdm_scope": "DOCUMENTED_CONFIGURATION",
+      "jdm_source_fact_status": "DOCUMENTED",
+      "jdm_publication_status": "PENDING_REVIEW",
+      "classification": "ENGINE_OVERLAP_ONLY",
+      "rationale": "Engine-code overlap only; this does not establish the same vehicle configuration.",
+      "exact_shared_model_codes": [],
+      "exact_shared_engine_codes": [
+        "1KR-FE"
+      ],
+      "exact_shared_transmission_text": [],
+      "market_comparison": "DIFFERENT_REQUIRES_SCOPE_REVIEW",
+      "manufacturer_market_scope": "JAPAN",
       "jdm_market_scope": "JP_SUPPLIER_CATALOGUE",
       "production_period_comparison": "ONE_SIDE_UNSPECIFIED",
       "adjudication_status": "HUMAN_REVIEW_REQUIRED",

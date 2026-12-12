@@ -5742,6 +5742,196 @@
       }
     },
     {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PASSO",
+      "canonical_model_ids": [
+        "TOYOTA_PASSO"
+      ],
+      "profile_key": "TOYOTA_PASSO_M700A_1KRFE_JP_001",
+      "derived_record_ref": "sha256:30c2ee078410994407a8a3580750620d6ac65237d8bf0b08b4e28f954a7bc205",
+      "derived_record_sha256": "30c2ee078410994407a8a3580750620d6ac65237d8bf0b08b4e28f954a7bc205",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PASSO": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-003",
+            "key": "JP-TOYOTA_PASSO-001",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "Toyota Passo",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "toyotaPasso",
+                "ngkU5496"
+              ],
+              "claims": {
+                "frame_codes": [
+                  "M700A",
+                  "M710A"
+                ],
+                "displacement_cc": 996,
+                "drivetrain": "FWD/4WD",
+                "transmission": "CVT"
+              }
+            },
+            "exact_shared_model_codes": [
+              "M700A"
+            ],
+            "exact_shared_engine_codes": [
+              "1KR-FE"
+            ],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-049",
+            "key": "JOYFULL-TOYOTA_PASSO-049",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PASSO",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "joyfull-mag-power-v1v2"
+              ],
+              "claims": {
+                "source_locator": "PASSO heading, M700A, 1KR-FE, R4.9–R5.10; oil-only and oil-plus-filter columns",
+                "frame_code_as_reported": "M700A",
+                "date_range_as_reported": "R4.9–R5.10"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "1KR-FE"
+            ],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 2,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Third generation",
+        "market_scope": "Japan",
+        "production_period": "2016-04 to 2023-10",
+        "model_codes": [
+          "M700A"
+        ],
+        "engine": {
+          "code": "1KR-FE",
+          "displacement_cc": 996
+        },
+        "transmission": {
+          "description": "CVT"
+        },
+        "drivetrain": "FF / 2WD",
+        "body": "5-door hatchback",
+        "source_ids": [
+          "toyota_passo_launch_2016",
+          "toyota_passo_manual_202212"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_PASSO",
+      "canonical_model_ids": [
+        "TOYOTA_PASSO"
+      ],
+      "profile_key": "TOYOTA_PASSO_M710A_1KRFE_JP_001",
+      "derived_record_ref": "sha256:57f9da16663c1a2989677ee06aa494c39a15d2a7d0d22ff0298a0f3e8eafce31",
+      "derived_record_sha256": "57f9da16663c1a2989677ee06aa494c39a15d2a7d0d22ff0298a0f3e8eafce31",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_PASSO": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-003",
+            "key": "JP-TOYOTA_PASSO-001",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "Toyota Passo",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "toyotaPasso",
+                "ngkU5496"
+              ],
+              "claims": {
+                "frame_codes": [
+                  "M700A",
+                  "M710A"
+                ],
+                "displacement_cc": 996,
+                "drivetrain": "FWD/4WD",
+                "transmission": "CVT"
+              }
+            },
+            "exact_shared_model_codes": [
+              "M710A"
+            ],
+            "exact_shared_engine_codes": [
+              "1KR-FE"
+            ],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-049",
+            "key": "JOYFULL-TOYOTA_PASSO-049",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "PASSO",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "joyfull-mag-power-v1v2"
+              ],
+              "claims": {
+                "source_locator": "PASSO heading, M700A, 1KR-FE, R4.9–R5.10; oil-only and oil-plus-filter columns",
+                "frame_code_as_reported": "M700A",
+                "date_range_as_reported": "R4.9–R5.10"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "1KR-FE"
+            ],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 2,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Third generation",
+        "market_scope": "Japan",
+        "production_period": "2016-04 to 2023-10",
+        "model_codes": [
+          "M710A"
+        ],
+        "engine": {
+          "code": "1KR-FE",
+          "displacement_cc": 996
+        },
+        "transmission": {
+          "description": "CVT"
+        },
+        "drivetrain": "4WD",
+        "body": "5-door hatchback",
+        "source_ids": [
+          "toyota_passo_launch_2016",
+          "toyota_passo_manual_202212"
+        ]
+      }
+    },
+    {
       "manufacturer_batch_path": "enrichment/research/nissan-export-configurations-batch-004-2026-12-11.json",
       "canonical_model_id": "NISSAN_X_TRAIL",
       "canonical_model_ids": [
