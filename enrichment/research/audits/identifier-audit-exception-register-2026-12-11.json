@@ -1264,15 +1264,7 @@
         "toyota_corolla_10th_gen_fielder_lineage"
       ],
       "provenance_status": "OEM_LINEAGE_SOURCE_BACKED_GENERATION_LABEL_NOT_SHARED_CHASSIS",
-      "duplicate_resolution_type": "GENERATION_SERIES_TOKEN_COLLISION_NOT_SHARED_CHASSIS",
       "resolution_status": "SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA",
-      "resolved_namespace": "MODEL_GENERATION_SERIES",
-      "recommended_profile_attribute": "generation",
-      "expected_field_path": "vinmerge_vehicle_profiles.generation",
-      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
-      "canonical_models_same_vehicle": false,
-      "duplicate_identity_confirmed": false,
-      "source_ref": "toyota_corolla_10th_gen_axio_lineage",
       "resolution_evidence": [
         {
           "source_ref": "toyota_corolla_10th_gen_axio_lineage",
@@ -1286,7 +1278,15 @@
         }
       ],
       "resolution_note": "E140 is the tenth-generation Corolla/Axio/Fielder series family. Toyota lineage records identify the tenth-generation Axio and Fielder model types; E140 is generation-series metadata, not a common VIN-level chassis/frame identifier. The generic Corolla and Axio canonical records are a nameplate-to-generation-slice relationship, not proof of duplicate vehicle identity.",
-      "production_eligible": false
+      "source_ref": "toyota_corolla_10th_gen_axio_lineage",
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "production_eligible": false,
+      "duplicate_resolution_type": "GENERATION_SERIES_TOKEN_COLLISION_NOT_SHARED_CHASSIS",
+      "canonical_models_same_vehicle": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1320,15 +1320,7 @@
         "toyota_corolla_6th_gen_lineage"
       ],
       "provenance_status": "OEM_LINEAGE_SOURCE_BACKED_GENERATION_LABEL_NOT_SHARED_CHASSIS",
-      "duplicate_resolution_type": "CROSS_MANUFACTURER_GENERATION_SERIES_TOKEN_COLLISION",
       "resolution_status": "SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA",
-      "resolved_namespace": "MODEL_GENERATION_SERIES",
-      "recommended_profile_attribute": "generation",
-      "expected_field_path": "vinmerge_vehicle_profiles.generation",
-      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
-      "canonical_models_same_vehicle": false,
-      "duplicate_identity_confirmed": false,
-      "source_ref": "bmw_3series_e90_generation",
       "resolution_evidence": [
         {
           "source_ref": "bmw_3series_e90_generation",
@@ -1342,7 +1334,15 @@
         }
       ],
       "resolution_note": "BMW identifies E90 as the fifth-generation 3 Series (2005–2013), while Toyota identifies the Corolla E90-era family as the sixth-generation Corolla. The same token belongs to different manufacturers and model generations; it is not a shared chassis or duplicate vehicle identifier.",
-      "production_eligible": false
+      "source_ref": "bmw_3series_e90_generation",
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "production_eligible": false,
+      "duplicate_resolution_type": "CROSS_MANUFACTURER_GENERATION_SERIES_TOKEN_COLLISION",
+      "canonical_models_same_vehicle": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1652,15 +1652,7 @@
         "volkswagen_golf_generation_history"
       ],
       "provenance_status": "OEM_LINEAGE_SOURCE_BACKED_GENERATION_LABEL_NOT_SHARED_CHASSIS",
-      "duplicate_resolution_type": "CROSS_MODEL_GENERATION_LABEL_COLLISION_NOT_SHARED_CHASSIS",
       "resolution_status": "SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA",
-      "resolved_namespace": "MODEL_GENERATION_SERIES",
-      "recommended_profile_attribute": "generation",
-      "expected_field_path": "vinmerge_vehicle_profiles.generation",
-      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
-      "canonical_models_same_vehicle": false,
-      "duplicate_identity_confirmed": false,
-      "source_ref": "ford_fiesta_4th_generation_history",
       "resolution_evidence": [
         {
           "source_ref": "ford_fiesta_4th_generation_history",
@@ -1674,7 +1666,15 @@
         }
       ],
       "resolution_note": "Ford Fiesta fourth-generation history and Volkswagen Golf Mk4 history establish that Mk4 is a generation label on two unrelated nameplates, not a common chassis/frame identifier. Volkswagen explicitly notes that Golf Mk numbering is unofficial.",
-      "production_eligible": false
+      "source_ref": "ford_fiesta_4th_generation_history",
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "production_eligible": false,
+      "duplicate_resolution_type": "CROSS_MODEL_GENERATION_LABEL_COLLISION_NOT_SHARED_CHASSIS",
+      "canonical_models_same_vehicle": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1822,15 +1822,7 @@
         "volkswagen_transporter_t4_generation"
       ],
       "provenance_status": "OEM_LINEAGE_SOURCE_BACKED_GENERATION_LABEL_NOT_SHARED_CHASSIS",
-      "duplicate_resolution_type": "TRANSPORTER_GENERATION_LABEL_NOT_CHASSIS",
       "resolution_status": "SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA",
-      "resolved_namespace": "MODEL_GENERATION_SERIES",
-      "recommended_profile_attribute": "generation",
-      "expected_field_path": "vinmerge_vehicle_profiles.generation",
-      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
-      "canonical_models_same_vehicle": false,
-      "duplicate_identity_confirmed": false,
-      "source_ref": "volkswagen_transporter_t1_t6_generation_history",
       "resolution_evidence": [
         {
           "source_ref": "volkswagen_transporter_t1_t6_generation_history",
@@ -1844,7 +1836,15 @@
         }
       ],
       "resolution_note": "Volkswagen's official historical material identifies this value as a Transporter generation designation, not a VIN-level chassis/frame identifier. The generic Transporter nameplate and generation-specific T6 record are a nameplate-to-generation-slice relationship; preserve both records and do not merge automatically.",
-      "production_eligible": false
+      "source_ref": "volkswagen_transporter_t1_t6_generation_history",
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "production_eligible": false,
+      "duplicate_resolution_type": "TRANSPORTER_GENERATION_LABEL_NOT_CHASSIS",
+      "canonical_models_same_vehicle": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1857,15 +1857,7 @@
         "volkswagen_transporter_t1_t6_generation_history"
       ],
       "provenance_status": "OEM_LINEAGE_SOURCE_BACKED_GENERATION_LABEL_NOT_SHARED_CHASSIS",
-      "duplicate_resolution_type": "TRANSPORTER_GENERATION_LABEL_NOT_CHASSIS",
       "resolution_status": "SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA",
-      "resolved_namespace": "MODEL_GENERATION_SERIES",
-      "recommended_profile_attribute": "generation",
-      "expected_field_path": "vinmerge_vehicle_profiles.generation",
-      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
-      "canonical_models_same_vehicle": false,
-      "duplicate_identity_confirmed": false,
-      "source_ref": "volkswagen_transporter_t1_t6_generation_history",
       "resolution_evidence": [
         {
           "source_ref": "volkswagen_transporter_t1_t6_generation_history",
@@ -1874,7 +1866,15 @@
         }
       ],
       "resolution_note": "Volkswagen's official historical material identifies this value as a Transporter generation designation, not a VIN-level chassis/frame identifier. The generic Transporter nameplate and generation-specific T6 record are a nameplate-to-generation-slice relationship; preserve both records and do not merge automatically.",
-      "production_eligible": false
+      "source_ref": "volkswagen_transporter_t1_t6_generation_history",
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "production_eligible": false,
+      "duplicate_resolution_type": "TRANSPORTER_GENERATION_LABEL_NOT_CHASSIS",
+      "canonical_models_same_vehicle": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1887,15 +1887,7 @@
         "volkswagen_transporter_t1_t6_generation_history"
       ],
       "provenance_status": "OEM_LINEAGE_SOURCE_BACKED_GENERATION_LABEL_NOT_SHARED_CHASSIS",
-      "duplicate_resolution_type": "TRANSPORTER_GENERATION_LABEL_NOT_CHASSIS",
       "resolution_status": "SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA",
-      "resolved_namespace": "MODEL_GENERATION_SERIES",
-      "recommended_profile_attribute": "generation",
-      "expected_field_path": "vinmerge_vehicle_profiles.generation",
-      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
-      "canonical_models_same_vehicle": false,
-      "duplicate_identity_confirmed": false,
-      "source_ref": "volkswagen_transporter_t1_t6_generation_history",
       "resolution_evidence": [
         {
           "source_ref": "volkswagen_transporter_t1_t6_generation_history",
@@ -1904,7 +1896,15 @@
         }
       ],
       "resolution_note": "Volkswagen's official historical material identifies this value as a Transporter generation designation, not a VIN-level chassis/frame identifier. The generic Transporter nameplate and generation-specific T6 record are a nameplate-to-generation-slice relationship; preserve both records and do not merge automatically.",
-      "production_eligible": false
+      "source_ref": "volkswagen_transporter_t1_t6_generation_history",
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "production_eligible": false,
+      "duplicate_resolution_type": "TRANSPORTER_GENERATION_LABEL_NOT_CHASSIS",
+      "canonical_models_same_vehicle": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1917,15 +1917,7 @@
         "volkswagen_transporter_t6_1_t7"
       ],
       "provenance_status": "OEM_LINEAGE_SOURCE_BACKED_GENERATION_LABEL_NOT_SHARED_CHASSIS",
-      "duplicate_resolution_type": "TRANSPORTER_LIFECYCLE_GENERATION_LABEL_NOT_CHASSIS",
       "resolution_status": "SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA",
-      "resolved_namespace": "MODEL_GENERATION_SERIES",
-      "recommended_profile_attribute": "generation",
-      "expected_field_path": "vinmerge_vehicle_profiles.generation",
-      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
-      "canonical_models_same_vehicle": false,
-      "duplicate_identity_confirmed": false,
-      "source_ref": "volkswagen_transporter_t6_1_t7",
       "resolution_evidence": [
         {
           "source_ref": "volkswagen_transporter_t6_1_t7",
@@ -1934,7 +1926,15 @@
         }
       ],
       "resolution_note": "Volkswagen's official historical material identifies this value as a Transporter generation designation, not a VIN-level chassis/frame identifier. The generic Transporter nameplate and generation-specific T6 record are a nameplate-to-generation-slice relationship; preserve both records and do not merge automatically.",
-      "production_eligible": false
+      "source_ref": "volkswagen_transporter_t6_1_t7",
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "production_eligible": false,
+      "duplicate_resolution_type": "TRANSPORTER_LIFECYCLE_GENERATION_LABEL_NOT_CHASSIS",
+      "canonical_models_same_vehicle": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -1947,15 +1947,7 @@
         "volkswagen_transporter_t6_1_t7"
       ],
       "provenance_status": "OEM_LINEAGE_SOURCE_BACKED_GENERATION_LABEL_NOT_SHARED_CHASSIS",
-      "duplicate_resolution_type": "TRANSPORTER_GENERATION_LABEL_NOT_CHASSIS",
       "resolution_status": "SOURCE_BACKED_RECLASSIFICATION_TO_GENERATION_METADATA",
-      "resolved_namespace": "MODEL_GENERATION_SERIES",
-      "recommended_profile_attribute": "generation",
-      "expected_field_path": "vinmerge_vehicle_profiles.generation",
-      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
-      "canonical_models_same_vehicle": false,
-      "duplicate_identity_confirmed": false,
-      "source_ref": "volkswagen_transporter_t6_1_t7",
       "resolution_evidence": [
         {
           "source_ref": "volkswagen_transporter_t6_1_t7",
@@ -1964,7 +1956,15 @@
         }
       ],
       "resolution_note": "Volkswagen's official historical material identifies this value as a Transporter generation designation, not a VIN-level chassis/frame identifier. The generic Transporter nameplate and generation-specific T6 record are a nameplate-to-generation-slice relationship; preserve both records and do not merge automatically.",
-      "production_eligible": false
+      "source_ref": "volkswagen_transporter_t6_1_t7",
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "production_eligible": false,
+      "duplicate_resolution_type": "TRANSPORTER_GENERATION_LABEL_NOT_CHASSIS",
+      "canonical_models_same_vehicle": false,
+      "duplicate_identity_confirmed": false
     },
     {
       "namespace": "chassis_frame_codes",
