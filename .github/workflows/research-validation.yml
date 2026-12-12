@@ -188,6 +188,22 @@ jobs:
           assert sienta_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
           assert sienta_package["production_eligible"] is False
           source_ids.update(sienta_source_ids)
+          camry_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-camry-xv50-xv70-jp-regional-variants-2026-12-12.json").read_text())
+          camry_source_ids = set(camry_package["source_register"])
+          assert camry_package["canonical_model_id"] == "TOYOTA_CAMRY"
+          assert len(camry_package["configuration_profiles"]) == 4
+          camry_profiles = {x["profile_key"]: x for x in camry_package["configuration_profiles"]}
+          assert camry_profiles["TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001"]["engine"]["code"] == "A25A-FXS"
+          assert camry_profiles["TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001"]["drivetrain"] == "2WD / FF"
+          assert camry_profiles["TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001"]["drivetrain"] == "E-Four / electric 4WD"
+          assert camry_profiles["TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001"]["electric_motor_codes"]["rear"] == "1MM"
+          assert camry_profiles["TOYOTA_CAMRY_AVV50_2ARFXE_JP_001"]["engine"]["code"] == "2AR-FXE"
+          assert camry_profiles["TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001"]["steering_position"] == "RHD"
+          assert camry_package["production_eligible"] is False
+          assert {x["oem"] for x in camry_package["parts_cross_references"]} == {"04152-31090", "17801-38011", "90915-10009", "17801-77050"}
+          assert camry_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
+          assert len(camry_package["semantic_adjudications"]) == 4
+          source_ids.update(camry_source_ids)
           audit_register = json.loads((root / "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json").read_text())
           assert audit_register["resolution_summary"]["wmi_exception_rows"] == 83
           assert audit_register["resolution_summary"]["complete_wmi_resolved"] == 1
