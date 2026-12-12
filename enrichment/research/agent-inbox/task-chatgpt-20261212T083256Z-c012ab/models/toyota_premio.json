@@ -393,13 +393,56 @@
           "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
           "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
           "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
+        },
+        {
+          "source_id": "toyota_kenya_toyotacare",
+          "market": "Kenya",
+          "cadence": "Every 5,000 km; ToyotaCare free service contract 24 months/20,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PLAN"
+        },
+        {
+          "source_id": "toyota_uganda_vehicle_checklist",
+          "market": "Uganda",
+          "cadence": "Every 6 months or 5,000 km, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_tanzania_faq",
+          "market": "Tanzania",
+          "cadence": "Every 6 months or 5,000 km, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_tanzania_value_plus",
+          "market": "Tanzania",
+          "cadence": "5,000 km intervals; first service after 1,000 km under Value+ plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_PLAN"
+        },
+        {
+          "source_id": "toyota_rwanda_faq",
+          "market": "Rwanda",
+          "cadence": "Every 5,000 km or 6 months, whichever comes first",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_rwanda_vehicle_checklist",
+          "market": "Rwanda",
+          "cadence": "Every 6 months or 5,000 km; daily pre-operation checks",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE"
+        },
+        {
+          "source_id": "toyota_rwanda_service_brochure",
+          "market": "Rwanda",
+          "cadence": "Annual health/safety check; intermediate check annually/10,000 km normal or 5,000 km severe",
+          "classification": "REGIONAL_DISTRIBUTOR_CHECK_CADENCE"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
         "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
         "Periodic maintenance schedule is in separate Maintenance Note; engine oil interval not published in this manual.",
-        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa."
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
       ]
     },
     "fluids_engine_trans": {
@@ -790,7 +833,14 @@
     "toyota_premio_nzt260",
     "gs_yuasa_premio_battery_fitment",
     "toyota_kenya_service_check_2021",
-    "gs_yuasa_vehicle_fitment"
+    "gs_yuasa_vehicle_fitment",
+    "toyota_kenya_toyotacare",
+    "toyota_uganda_vehicle_checklist",
+    "toyota_tanzania_faq",
+    "toyota_tanzania_value_plus",
+    "toyota_rwanda_faq",
+    "toyota_rwanda_vehicle_checklist",
+    "toyota_rwanda_service_brochure"
   ],
   "source_registry": {
     "premio": {
@@ -800,8 +850,8 @@
     },
     "toyota_kenya_service_package": {
       "url": "https://toyotacfao.com/ke/en/toyota-package",
-      "title": "Toyota Kenya / CFAO Mobility Kenya — Toyota Services Packages",
-      "scope": "Kenya distributor service package page; recommends service every 5,000 km according to country maintenance plan. Not a model-specific oil-change interval."
+      "title": "Toyota Kenya / CFAO — Service Packages",
+      "scope": "Kenya distributor country maintenance plan; service every 5,000 km; not model-specific oil-change interval."
     },
     "toyota_kenya_vehicle_checklist": {
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
@@ -847,6 +897,41 @@
       "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A",
       "title": "GS Yuasa Japan official vehicle battery application database",
       "scope": "Japan-market Toyota model-code/engine/year/grade-specific standard and cold-climate battery application. Applicability is limited to rows reproduced in the attached research checkpoint."
+    },
+    "toyota_kenya_toyotacare": {
+      "url": "https://toyotacfao.com/ke/en/toyota-care",
+      "title": "ToyotaCare — Toyota Kenya",
+      "scope": "Kenya distributor service plan every 5,000 km, adapted to local driving conditions; 24 months/20,000 km free-service contract."
+    },
+    "toyota_uganda_vehicle_checklist": {
+      "url": "https://www.toyota.co.ug/en/news/toyota-uganda/vehicle-checklist",
+      "title": "Toyota Uganda — Vehicle Checklist",
+      "scope": "Uganda distributor recommends every 6 months or 5,000 km, whichever first."
+    },
+    "toyota_tanzania_faq": {
+      "url": "https://toyota.co.tz/faq-2/",
+      "title": "Toyota Tanzania — FAQ",
+      "scope": "Tanzania distributor recommends every 6 months or 5,000 km."
+    },
+    "toyota_tanzania_value_plus": {
+      "url": "https://old.toyota.co.tz/fileadmin/downloads/Toyota_Tanzania_Value_Plus_Terms.pdf",
+      "title": "Toyota Tanzania Value+ Terms",
+      "scope": "Service-plan intervals every 5,000 km, including first 1,000 km."
+    },
+    "toyota_rwanda_faq": {
+      "url": "https://www.toyotarwanda.com/en/faq",
+      "title": "Toyota Rwanda — FAQ",
+      "scope": "Rwanda distributor recommends every 5,000 km or 6 months."
+    },
+    "toyota_rwanda_vehicle_checklist": {
+      "url": "https://www.toyotarwanda.com/en/news/toyota-rwanda/vehicle-checklist",
+      "title": "Toyota Rwanda — Vehicle Checklist",
+      "scope": "Rwanda distributor reiterates 6 months or 5,000 km and daily checks."
+    },
+    "toyota_rwanda_service_brochure": {
+      "url": "https://www.toyotarwanda.com/media/gamme/modeles/files/153716eae38d773f1bc09a210c74e504.pdf#page=8",
+      "title": "Toyota Rwanda — Quality Service Brochure",
+      "scope": "Annual health check; intermediate check yearly/10,000 km normal or 5,000 km severe."
     }
   },
   "unresolved_exceptions": [
