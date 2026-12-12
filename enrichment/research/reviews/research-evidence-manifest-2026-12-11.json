@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "checkpoint": "VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11",
   "status": "RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN",
-  "source_workflow_run_id": 48906926477,
-  "source_commit": "9c487c3a5095c3265b098d2cefd581eafa8d0ba5",
+  "source_workflow_run_id": 48907981548,
+  "source_commit": "0cbb695fbfde517a5f22403061fe6b956314de9a",
   "source_branch": "research/audit-continuation-2026-12-11",
   "manufacturer_coverage": {
     "canonical_models": 825,
@@ -13,7 +13,7 @@
     "manufacturers_remaining": 34,
     "canonical_models_in_batches": 622,
     "canonical_models_with_profiles": 289,
-    "profile_records": 320,
+    "profile_records": 323,
     "canonical_models_in_batches_not_yet_profiled": 333,
     "canonical_models_not_in_any_batch": 203,
     "reserved_by_existing_agent_task": 20,
@@ -22,9 +22,9 @@
   "technical_field_matrix": {
     "canonical_models": 825,
     "tracked_fields": 19,
-    "models_with_field_evidence": 7,
-    "evidence_slots_pending_review": 66,
-    "direct_field_values_pending_review": 141
+    "models_with_field_evidence": 8,
+    "evidence_slots_pending_review": 79,
+    "direct_field_values_pending_review": 181
   },
   "identifier_resolution_summary": {
     "wmi_exception_rows": 83,
@@ -54,6 +54,11 @@
       "path": "enrichment/research/verified-model-packages/toyota-passo-m700a-m710a-jp-2026-12-12.json",
       "sha256": "fe887b18588609d1aff2b4c89e9222463c12c28899cd67b262be6de79156f1e1",
       "canonical_model_id": "TOYOTA_PASSO"
+    },
+    {
+      "path": "enrichment/research/verified-model-packages/toyota-sienta-170-jp-variants-2026-12-12.json",
+      "sha256": "26b27dc133edd360197084e36f132fbc6eabeb9810f7f079bfbb961659c9ac83",
+      "canonical_model_id": "TOYOTA_SIENTA"
     }
   ],
   "artifacts": {
@@ -79,29 +84,29 @@
     },
     "jdm_manufacturer_claim_review_queue": {
       "path": "enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json",
-      "sha256": "9a0387684578851258dc22c1a3d34f87bcca1dfe18f198674ddbe0dde6e01e18",
-      "manufacturer_profile_records": 320,
-      "stable_profile_keys": 50,
+      "sha256": "4172e6d58839c83b0419f0d4fdc240ef7a59de1485ffa1759a61ff85837261f4",
+      "manufacturer_profile_records": 323,
+      "stable_profile_keys": 53,
       "missing_stable_profile_keys": 270,
-      "same_model_candidate_references": 1248
+      "same_model_candidate_references": 1254
     },
     "jdm_semantic_triage_register": {
       "path": "enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json",
-      "sha256": "9f9162eb7fae7737807d06fb792d8dd012422fd16d4f2ee04613ef72f4b66589",
+      "sha256": "045d323f145e055a3873bbf6637ba087f4e4d3b1786e26b4b751f2fe1348d640",
       "summary": {
-        "manufacturer_profile_records": 320,
-        "profiles_with_original_stable_profile_key": 50,
+        "manufacturer_profile_records": 323,
+        "profiles_with_original_stable_profile_key": 53,
         "profiles_without_original_stable_profile_key": 270,
         "unkeyed_profiles_assigned_derived_sha256_references": 270,
-        "same_model_candidate_relationships_triaged": 1248,
+        "same_model_candidate_relationships_triaged": 1254,
         "classification_counts": {
           "ENGINE_AND_TRANSMISSION_OVERLAP": 3,
           "ENGINE_OVERLAP_ONLY": 101,
           "IMAGE_IDENTITY_REFERENCE_ONLY": 276,
           "MODEL_ALIAS_REFERENCE_ONLY": 9,
-          "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 16,
+          "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 17,
           "MODEL_CODE_OVERLAP_ONLY": 2,
-          "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 837,
+          "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 842,
           "TRANSMISSION_TEXT_OVERLAP_ONLY": 4
         },
         "duplicate_approvals": 0,
@@ -112,7 +117,7 @@
     },
     "unprofiled_model_jdm_worklist": {
       "path": "enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json",
-      "sha256": "572bd93dd83e9d67deeffe3524f0e7ef3db4098fee8ff2afc9eede2235fd1fcf",
+      "sha256": "954772194102785e4684edfc312bed111dca729c249fecceed9c3e181da685f2",
       "summary": {
         "canonical_models": 825,
         "batched_unprofiled_models": 333,
