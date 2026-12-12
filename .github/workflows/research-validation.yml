@@ -273,6 +273,32 @@ jobs:
         if: success()
         run: |
           mkdir -p enrichment/research/audits enrichment/research/reviews
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          prior_path = Path('enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json')
+          generated_path = Path('/tmp/identifier-audit-exception-register-2026-12-11.json')
+          if prior_path.exists():
+              prior = json.loads(prior_path.read_text(encoding='utf-8'))
+              generated = json.loads(generated_path.read_text(encoding='utf-8'))
+              sections = ('wmi_exceptions', 'duplicate_identifier_groups', 'namespace_misclassifications', 'descriptive_transmission_assignments')
+              annotations = ('resolution_status', 'resolution_evidence', 'resolved_value', 'trailing_character_observation', 'resolution_note', 'provenance_status', 'source_ref', 'source_refs')
+              def row_key(row):
+                  return tuple(row.get(k) for k in ('canonical_model_id', 'value', 'field_path', 'current_field_path', 'group_id', 'identifier'))
+              for section in sections:
+                  prior_rows = {row_key(row): row for row in prior.get(section, [])}
+                  for row in generated.get(section, []):
+                      old_row = prior_rows.get(row_key(row))
+                      if old_row:
+                          for key in annotations:
+                              if key in old_row:
+                                  row[key] = old_row[key]
+              generated['source_register'] = prior.get('source_register', generated.get('source_register', {}))
+              if prior.get('resolution_summary'):
+                  generated['resolution_summary'] = prior['resolution_summary']
+                  generated['status'] = prior.get('status', generated.get('status'))
+              generated_path.write_text(json.dumps(generated, indent=2, ensure_ascii=False) + '\\n', encoding='utf-8')
+          PY
           cp /tmp/identifier-audit-exception-register-2026-12-11.json enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json
           cp /tmp/jdm-manufacturer-claim-review-queue-2026-12-11.json enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json
           cp /tmp/jdm-semantic-triage-register-2026-12-11.json enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json
@@ -286,7 +312,13 @@ jobs:
           queue = json.loads(queue_path.read_text(encoding='utf-8'))
           digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
           records = queue['records']
-          manifest = {'schema_version':'1.0.0','checkpoint':'VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11','status':'RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN','source_workflow_run_id':int(os.environ['GITHUB_RUN_ID']),'source_commit':os.environ['GITHUB_SHA'],'source_branch':'research/audit-continuation-2026-12-11','artifacts':{'identifier_exception_register':{'path':str(audit_path),'sha256':digest(audit_path),'counts':audit['observed_counts'],'status':audit['status']},'jdm_manufacturer_claim_review_queue':{'path':str(queue_path),'sha256':digest(queue_path),'manufacturer_profile_records':len(records),'stable_profile_keys':sum(bool(x.get('stable_source_profile_key_present')) for x in records),'missing_stable_profile_keys':sum(not x.get('stable_source_profile_key_present') for x in records),'same_model_candidate_references':sum(x.get('candidate_jdm_profile_ref_count',0) for x in records)},'jdm_semantic_triage_register':{'path':'enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json','sha256':digest(Path('enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json')),'summary':json.loads(Path('enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json').read_text(encoding='utf-8'))['summary']},'unprofiled_model_jdm_worklist':{'path':'enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json','sha256':digest(Path('enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json')),'summary':json.loads(Path('enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json').read_text(encoding='utf-8'))['summary']}},'safeguards':{'original_825_model_master_modified':False,'production_identifier_gate_weakened':False,'identifier_values_normalized':False,'fitment_created':False,'configuration_records_merged':False,'source_provenance_rewritten':False,'customer_facing_promotion':False},'limitations':['The identifier register is exhaustive for the accepted snapshot but case-level source citations remain absent; source_ref fields are null or empty.','The JDM queue records candidate relationships and source-linked claims; it does not approve duplicates, compatibility, fitment or automatic configuration merges.','All 20 Gemini-reserved model IDs remain reserved.']}
+          index = json.loads(Path('orchestration/ledger/manufacturer_research_checkpoint_index_2026-12-11.json').read_text(encoding='utf-8'))
+          matrix = json.loads(Path('orchestration/ledger/field_completion_matrix_825_2026-12-11.json').read_text(encoding='utf-8'))
+          model_packages = [
+              'enrichment/research/verified-model-packages/toyota-4runner-surf-grn215w-1grfe-2026-12-12.json',
+              'enrichment/research/verified-model-packages/toyota-auris-e180-jp-variants-2026-12-12.json'
+          ]
+          manifest = {'schema_version':'1.1.0','checkpoint':'VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11','status':'RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN','source_workflow_run_id':int(os.environ['GITHUB_RUN_ID']),'source_commit':os.environ['GITHUB_SHA'],'source_branch':'research/audit-continuation-2026-12-11','manufacturer_coverage':index['totals'],'technical_field_matrix':{'canonical_models':matrix['counts']['canonical_models'],'tracked_fields':matrix['counts']['tracked_fields'],'models_with_field_evidence':matrix['counts']['models_with_field_evidence'],'evidence_slots_pending_review':matrix['counts']['fields_with_external_source_evidence'],'direct_field_values_pending_review':matrix['counts']['direct_field_values_recorded']},'identifier_resolution_summary':audit.get('resolution_summary',{}),'verified_model_packages':[{'path':path,'sha256':digest(Path(path)),'canonical_model_id':json.loads(Path(path).read_text(encoding='utf-8'))['canonical_model_id']} for path in model_packages],'artifacts':{'identifier_exception_register':{'path':str(audit_path),'sha256':digest(audit_path),'counts':audit['observed_counts'],'status':audit['status'],'resolution_summary':audit.get('resolution_summary',{})},'jdm_manufacturer_claim_review_queue':{'path':str(queue_path),'sha256':digest(queue_path),'manufacturer_profile_records':len(records),'stable_profile_keys':sum(bool(x.get('stable_source_profile_key_present')) for x in records),'missing_stable_profile_keys':sum(not x.get('stable_source_profile_key_present') for x in records),'same_model_candidate_references':sum(x.get('candidate_jdm_profile_ref_count',0) for x in records)},'jdm_semantic_triage_register':{'path':'enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json','sha256':digest(Path('enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json')),'summary':json.loads(Path('enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json').read_text(encoding='utf-8'))['summary']},'unprofiled_model_jdm_worklist':{'path':'enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json','sha256':digest(Path('enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json')),'summary':json.loads(Path('enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json').read_text(encoding='utf-8'))['summary']}},'safeguards':{'original_825_model_master_modified':False,'production_identifier_gate_weakened':False,'identifier_values_normalized':False,'fitment_created':False,'configuration_records_merged':False,'source_provenance_rewritten':False,'customer_facing_promotion':False},'limitations':['Identifier exception rows remain preserved; one model-specific WMI is resolved, 76 two-character prefixes are classified as incomplete, six ZACC model assignments remain unresolved, and provenance for the remaining identifier groups is still open.','JDM semantic triage and model packages preserve exact market/configuration scopes; they do not approve duplicate merging, compatibility, production fitment or automatic configuration merges.','Supplier maintenance and part-number references remain review-only unless supported by manufacturer-authorized service or EPC evidence.','All 20 Gemini-reserved model IDs remain reserved.']}
           Path('enrichment/research/reviews/research-evidence-manifest-2026-12-11.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
           PY
           git config user.name 'github-actions[bot]'
