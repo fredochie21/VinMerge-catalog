@@ -62,10 +62,10 @@
       ]
     },
     "oem_parts_context": {
-      "status": "QUARANTINED_REFERENCE_ONLY",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+        "No exact model-linked OE part candidate in reviewed batches."
       ]
     },
     "vin_history_context": {
@@ -119,7 +119,7 @@
       ]
     },
     "specs_configuration": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
           "profile_key": "TOYOTA_INNOVA_IMV_INDIA_PETROL_2005",
@@ -154,26 +154,41 @@
             "innova",
             "imv"
           ]
+        },
+        {
+          "ref": "ID-TOYOTA_INNOVA-OEM019",
+          "batch": "019",
+          "market": "ID",
+          "engine": "2GD-FTV",
+          "scope": "Indonesia Innova diesel brochure; exact model grade/chassis/year absent in crosswalk."
+        },
+        {
+          "ref": "MANN-TOYOTA_INNOVA-029",
+          "batch": "029",
+          "market": "Catalogue market unspecified",
+          "model_heading": "Kijang Innova / Condor (TGN4, KUN4)",
+          "variant_as_reported": "2.8 D (GUN12)",
+          "engine": "1GD-FTV",
+          "period_from": "2015-06",
+          "scope": "MANN 2024–2026 p.433; heading/variant/engine family inconsistency means quarantine pending source-page visual review."
         }
       ],
       "unresolved": [
-        [
-          "Do not equate India-market Innova with Kijang Innova, export IMV, or later Crysta/Zenix. Chassis codes, exact engine codes, gearbox, drive, grade and country/date boundaries remain quarantined."
-        ]
+        "Indonesia 2GD-FTV, Malaysian 1TR-FE 2.0 petrol, and catalogue 1GD-FTV/2.8 diesel references are distinct market/powertrain branches. Do not assume same model code or chassis."
       ]
     },
     "maintenance_regional": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Supplier oil refill references only; no OEM service interval validated."
       ]
     },
     "fluids_engine_trans": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
       ]
     },
     "fluids_coolant": {
@@ -191,17 +206,46 @@
       ]
     },
     "tyres_wheels": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_INNOVA",
+          "ref": "TYRE-TOYOTA_INNOVA-052",
+          "source": "https://toyotamuar.com/wp-content/uploads/2024/06/Brochure-Innova.pdf",
+          "locator": "p.21 / Innova 2.0G AT and 2.0E AT / 1TR-FE",
+          "market": "Malaysia",
+          "size": "205/65R16",
+          "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No pressure or substitution approval; market/grade/placard verification remains required."
       ]
     },
     "imagery_rights_cleared": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_INNOVA",
+          "ref": "IMAGE-IDENTITY-TOYOTA_INNOVA-015",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_(first_generation)_(front),_Kajang.jpg",
+          "creator": "Two hundred percent",
+          "license": "CC BY-SA 2.5",
+          "resolution": "2127x1292",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+        },
+        {
+          "model": "TOYOTA_INNOVA",
+          "ref": "IMAGE-IDENTITY-TOYOTA_INNOVA-015",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_(first_generation)_(front),_Kajang.jpg",
+          "creator": "Two hundred percent",
+          "license": "CC BY-SA 2.5",
+          "resolution": "2127x1292",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No image rights cleared; visual match, generation, source revision and license compliance not checked."
       ]
     }
   },
@@ -291,5 +335,6 @@
       "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
     }
   ],
-  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
+  "fitment_candidates": []
 }

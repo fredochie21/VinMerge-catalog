@@ -49,10 +49,10 @@
       ]
     },
     "oem_parts_context": {
-      "status": "QUARANTINED_REFERENCE_ONLY",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "JDM parts references are leads only; no OE part-number-to-exact-configuration mapping was verified in this checkpoint."
+        "No exact model-linked OE part candidate in reviewed batches."
       ]
     },
     "vin_history_context": {
@@ -106,7 +106,7 @@
       ]
     },
     "specs_configuration": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
+      "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
           "profile_key": "TOYOTA_FJ_CRUISER_GSJ15W_1GRFE_JP_001",
@@ -128,26 +128,46 @@
             "fj",
             "fjlaunch"
           ]
+        },
+        {
+          "ref": "JP-TOYOTA_FJ_CRUISER-REG005",
+          "batch": "005",
+          "market": "JP",
+          "type_approval": "CBA-GSJ15W",
+          "engine": "1GR (as reported)",
+          "displacement_l": 3.955,
+          "transmission": "5AT x2 (E/LTC)",
+          "scope": "MLIT 2016 gas table Toyota row 162."
+        },
+        {
+          "ref": "VIC-TOYOTA_FJ_CRUISER-025",
+          "batch": "025",
+          "market": "JP catalogue",
+          "frame": "GSJ15W",
+          "type_code": "CBA-GSJ15W",
+          "engine": "1GR-FE",
+          "displacement_cc": 4000,
+          "drivetrain": "4WD",
+          "period": "2010-12 to 2018-01",
+          "scope": "VIC 2019 p.53."
         }
       ],
       "unresolved": [
-        [
-          "US FJ Cruiser FR and 6MT configurations are not applicable to the Japan GSJ15W profile. Overseas destination model codes and production end require separate sources."
-        ]
+        "Canada 2008 tyre candidate is market/year scoped and not a Japan GSJ15W tyre recommendation."
       ]
     },
     "maintenance_regional": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Supplier oil refill references only; no OEM service interval validated."
       ]
     },
     "fluids_engine_trans": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified."
       ]
     },
     "fluids_coolant": {
@@ -165,17 +185,44 @@
       ]
     },
     "tyres_wheels": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_FJ_CRUISER",
+          "ref": "TYRE-TOYOTA_FJ_CRUISER-052",
+          "source": "https://media.toyota.ca/content/dam/media-toyota/general/specifications/08fjcrusier_spec_e.pdf",
+          "locator": "2008 FJ Cruiser all-season radial tyre option",
+          "market": "Canada",
+          "size": "P265/70R17",
+          "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No pressure or substitution approval; market/grade/placard verification remains required."
       ]
     },
     "imagery_rights_cleared": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "model": "TOYOTA_FJ_CRUISER",
+          "ref": "IMAGE-TITLE-TOYOTA_FJ_CRUISER-062",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota-FJ-Cruiser.jpg",
+          "creator": "IFCAR",
+          "license": "Public domain claim; license URL absent",
+          "status": "NOT_CLEARED_FILE_REVISION_AND_PIXELS_UNCHECKED"
+        },
+        {
+          "model": "TOYOTA_FJ_CRUISER",
+          "ref": "IMAGE-TITLE-TOYOTA_FJ_CRUISER-062",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota-FJ-Cruiser.jpg",
+          "creator": "IFCAR",
+          "license": "Public domain claim; license URL absent",
+          "status": "NOT_CLEARED_FILE_REVISION_AND_PIXELS_UNCHECKED"
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "No image rights cleared; visual match, generation, source revision and license compliance not checked."
       ]
     }
   },
@@ -269,5 +316,6 @@
       "status": "NOT_CLEARED_FILE_REVISION_AND_PIXELS_UNCHECKED"
     }
   ],
-  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
+  "fitment_candidates": []
 }
