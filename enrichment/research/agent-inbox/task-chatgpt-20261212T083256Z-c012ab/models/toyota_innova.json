@@ -232,12 +232,19 @@
           ],
           "classification": "REGIONAL_DISTRIBUTOR_GUIDANCE_SEPARATE_FROM_OEM_INTERVALS",
           "summary": "Kenya inspection guidance documented; Tanzania/Rwanda service channels confirmed but intervals unpublished; Uganda interval not verified."
+        },
+        {
+          "source_id": "toyota_india_warranty_maintenance",
+          "market": "India",
+          "applicability": "New Indian-market Innova Crysta only",
+          "classification": "DISTRIBUTOR_FREE_LABOUR_SERVICE_PLAN_NOT_KENYA_OR_JDM_INTERVAL"
         }
       ],
       "unresolved": [
         "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
         "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
-        "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
+        "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated.",
+        "Do not transfer India free-service visit intervals to Kenyan used imports."
       ]
     },
     "provenance_confidence": {
@@ -428,13 +435,38 @@
           "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
           "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
           "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
+        },
+        {
+          "source_id": "toyota_india_warranty_maintenance",
+          "market": "India",
+          "applicability": "Innova Crysta new-vehicle dealer programme; 'Other Models' schedule",
+          "visits": [
+            {
+              "distance_km": 1000,
+              "time_months": 1,
+              "service": "First free labour service"
+            },
+            {
+              "distance_km": 10000,
+              "time_months": 12,
+              "service": "Second free labour service"
+            },
+            {
+              "distance_km": 20000,
+              "time_months": 24,
+              "service": "Third free labour service"
+            }
+          ],
+          "classification": "DISTRIBUTOR_FREE_LABOUR_VISIT_SCHEDULE_NOT_COMPLETE_OEM_MAINTENANCE_INTERVAL",
+          "note": "Lubricants, consumables and parts charged separately; owner manual scheduled maintenance section p.364 remains authoritative."
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
         "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
         "Toyota Bharat states these are free-labour visits only; lubricants, consumables and parts are chargeable. Do not infer oil/filter replacement at each milestone from this page.",
-        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa."
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+        "Toyota India free-service visits are not the full periodic-maintenance schedule and are not transferable to used JDM imports in Kenya. Owner manual p.364 schedule was not extractable."
       ]
     },
     "fluids_engine_trans": {
@@ -563,7 +595,8 @@
     "toyota_bharat_innova_2024",
     "innova_crysta_battery_supplier",
     "exide_mldin66",
-    "toyota_kenya_service_check_2021"
+    "toyota_kenya_service_check_2021",
+    "toyota_india_warranty_maintenance"
   ],
   "source_registry": {
     "innova": {
@@ -625,6 +658,11 @@
       "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
       "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
       "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "toyota_india_warranty_maintenance": {
+      "url": "https://www.toyotabharat.com/q-service/warranty/",
+      "title": "Toyota India official warranty and free maintenance service schedule",
+      "scope": "First free labour service 1,000km/1 month; second 10,000km/1 year; third 20,000km/2 years for 'Other Models', which includes Innova Crysta. Lubricants, consumables and parts charged separately."
     }
   },
   "unresolved_exceptions": [
