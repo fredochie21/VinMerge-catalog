@@ -1,0 +1,222 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VINMERGE Toyota Task Model Evidence Package",
+  "description": "Task-local structural contract for the twelve Toyota model evidence packages. This schema validates structure, not technical truth or fitment approval.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "task_id",
+    "canonical_model_id",
+    "manufacturer",
+    "model",
+    "research_date",
+    "package_status",
+    "production_eligible",
+    "fitment_approved",
+    "configuration_profiles",
+    "slice_evidence",
+    "source_ids",
+    "source_registry",
+    "fitment_candidates",
+    "imagery_candidates"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "task_id": {
+      "type": "string",
+      "const": "task-chatgpt-20261212T083256Z-c012ab"
+    },
+    "canonical_model_id": {
+      "type": "string",
+      "pattern": "^TOYOTA_[A-Z0-9_]+$"
+    },
+    "manufacturer": {
+      "type": "string",
+      "const": "TOYOTA"
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "research_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "package_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "production_eligible": {
+      "type": "boolean",
+      "const": false
+    },
+    "fitment_approved": {
+      "type": "boolean",
+      "const": false
+    },
+    "configuration_profiles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "profile_key"
+        ],
+        "properties": {
+          "profile_key": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "slice_evidence": {
+      "type": "object",
+      "required": [
+        "vin_identity",
+        "model_variant_identity",
+        "oem_parts_context",
+        "vin_history_context",
+        "aliases_cross_reference",
+        "regional_relevance",
+        "provenance_confidence",
+        "specs_configuration",
+        "maintenance_regional",
+        "fluids_engine_trans",
+        "fluids_coolant",
+        "battery_spec",
+        "tyres_wheels",
+        "imagery_rights_cleared"
+      ],
+      "properties": {
+        "vin_identity": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "model_variant_identity": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "oem_parts_context": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "vin_history_context": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "aliases_cross_reference": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "regional_relevance": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "provenance_confidence": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "specs_configuration": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "maintenance_regional": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "fluids_engine_trans": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "fluids_coolant": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "battery_spec": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "tyres_wheels": {
+          "$ref": "#/definitions/SliceEvidence"
+        },
+        "imagery_rights_cleared": {
+          "$ref": "#/definitions/SliceEvidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "source_registry": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "fitment_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "imagery_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "unresolved_exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "jdm_reference_disposition": {
+      "type": "object"
+    },
+    "jdm_evidence_review": {
+      "type": "object"
+    },
+    "engine_oil_reference_candidates": {
+      "type": "array"
+    },
+    "tyre_wheel_reference_candidates": {
+      "type": "array"
+    },
+    "source_traceability_note": {
+      "type": "string"
+    },
+    "oem_technical_evidence": {
+      "type": "object"
+    },
+    "regional_maintenance_crosswalk": {
+      "type": "object"
+    }
+  },
+  "definitions": {
+    "SliceEvidence": {
+      "type": "object",
+      "required": [
+        "status",
+        "claims",
+        "unresolved"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claims": {
+          "type": "array"
+        },
+        "unresolved": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}
