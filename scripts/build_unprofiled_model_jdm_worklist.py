@@ -83,9 +83,11 @@ def main():
 
     prior_worklist = root / "enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json"
     completed_packages = []
+    supplemental_packages = []
     if prior_worklist.exists():
         prior = json.loads(prior_worklist.read_text(encoding="utf-8"))
         completed_packages = prior.get("completed_model_packages", [])
+        supplemental_packages = prior.get("supplemental_model_enrichment_packages", [])
     missing_refs = [x["canonical_model_id"] for x in batched + outside if not x["jdm_evidence_profile_refs"]]
     if missing_refs:
         raise SystemExit(f"Missing JDM evidence crosswalk references for remaining models: {missing_refs[:20]}")
@@ -117,6 +119,7 @@ def main():
         "priority_make_order": PRIORITY_MAKES,
         "gemini_reservations": reservations,
         "completed_model_packages": completed_packages,
+        "supplemental_model_enrichment_packages": supplemental_packages,
         "batched_unprofiled_models": batched,
         "outside_batch_unreserved_models": outside,
         "policy": [
