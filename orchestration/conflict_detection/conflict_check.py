@@ -112,9 +112,7 @@ def apply_submission(ledger: dict, submission: dict) -> tuple[dict, list[str], l
             conflicts.append(f"{mid}/{slice_name}: existing unresolved conflict; review required")
             continue
 
-        if existing_refs and existing.get("status") in (
-            "evidence_pending_review", "verified"
-        ):
+        if existing_refs:
             existing_hash = _hash_refs(existing_refs)
             if new_hash == existing_hash:
                 # Idempotent evidence replay: preserve owner, status and notes.

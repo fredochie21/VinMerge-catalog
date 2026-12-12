@@ -127,6 +127,15 @@ class EvidenceReplayTests(unittest.TestCase):
         self.assertTrue(conflicts)
         self.assertEqual(before, out)
 
+    def test_partial_evidence_is_not_overwritten(self):
+        self.record["status"] = "in_progress"
+        _, conflicts, applied = apply_submission(self.ledger, self.submission(["https://example.com/B"]))
+        self.assertTrue(conflicts)
+        self.assertFalse(applied)
+        self.assertEqual(self.record["evidence_refs"], ["https://example.com/A"])
+        self.assertEqual(self.record["status"], "in_progress")
+        self.assertTrue(self.record["conflict_flag"])
+
     def test_empty_evidence_rejected(self):
         before = copy.deepcopy(self.ledger)
         out, conflicts, _ = apply_submission(self.ledger, self.submission([]))
