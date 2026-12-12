@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "checkpoint": "VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11",
   "status": "RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN",
-  "source_workflow_run_id": 48907981548,
-  "source_commit": "0cbb695fbfde517a5f22403061fe6b956314de9a",
+  "source_workflow_run_id": 48908450875,
+  "source_commit": "220e2d48d52c14828ddeaa6f10ee7e933c0e9370",
   "source_branch": "research/audit-continuation-2026-12-11",
   "manufacturer_coverage": {
     "canonical_models": 825,
@@ -32,7 +32,12 @@
     "partial_prefix_length_classified_but_exact_wmi_unresolved": 76,
     "zacc_model_scope_unresolved": 6,
     "production_master_modified": false,
-    "production_eligible": false
+    "production_eligible": false,
+    "namespace_exception_rows": 15,
+    "namespace_reclassified_to_generation_series": 15,
+    "namespace_source_backed": 15,
+    "namespace_target_field_pending_schema_approval": 15,
+    "namespace_unresolved_classification": 0
   },
   "verified_model_packages": [
     {
@@ -64,7 +69,7 @@
   "artifacts": {
     "identifier_exception_register": {
       "path": "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json",
-      "sha256": "a48fa7f2303cf53e79d46387421f776227e68c2eda95a4126c606c80f57097ac",
+      "sha256": "23a3bb2749687d17a7b4d72e05cfbf4df198911fda19579909164cc5fb1fde80",
       "counts": {
         "canonical_models": 825,
         "wmi_exceptions": 83,
@@ -72,14 +77,19 @@
         "namespace_misclassifications": 15,
         "descriptive_transmission_assignments": 246
       },
-      "status": "RESEARCH_CASE_ROWS_COMPLETE_PARTIAL_SOURCE_RESOLUTION_PROVENANCE_INCOMPLETE",
+      "status": "PARTIALLY_RESOLVED_RESEARCH_ONLY",
       "resolution_summary": {
         "wmi_exception_rows": 83,
         "complete_wmi_resolved": 1,
         "partial_prefix_length_classified_but_exact_wmi_unresolved": 76,
         "zacc_model_scope_unresolved": 6,
         "production_master_modified": false,
-        "production_eligible": false
+        "production_eligible": false,
+        "namespace_exception_rows": 15,
+        "namespace_reclassified_to_generation_series": 15,
+        "namespace_source_backed": 15,
+        "namespace_target_field_pending_schema_approval": 15,
+        "namespace_unresolved_classification": 0
       }
     },
     "jdm_manufacturer_claim_review_queue": {
