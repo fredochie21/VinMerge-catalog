@@ -244,8 +244,16 @@ jobs:
           assert rush_package["manufacturer_approved_maintenance"]["automatic_transmission"]["reference_capacity_l"] == 4.6
           assert rush_package["manufacturer_approved_maintenance"]["coolant"]["reference_capacity_l"] == {"MT": 5.5, "AT": 5.8}
           assert rush_package["manufacturer_approved_maintenance"]["tyre_wheel"]["tyre"] == "215/65R16 98S"
-          assert rush_package["parts_cross_references"][0]["oem_part_number"] == "90048-51188-000"
-          assert rush_package["parts_cross_references"][0]["fitment_approved"] is False
+          rush_oem_parts = {x["oem_part_number"]: x for x in rush_package["parts_cross_references"]}
+          assert set(rush_oem_parts) == {"90048-51188-000", "15601-97202", "17801-B1010"}
+          assert all(x["fitment_approved"] is False for x in rush_oem_parts.values())
+          assert rush_oem_parts["15601-97202"]["superseded_by"] == "15601-B2030"
+          assert rush_package["jdm_evidence_references"]["fitment_record_count"] == 2
+          assert len(rush_package["jdm_evidence_references"]["fitment_records"]) == 2
+          assert all(x["commercial_data_reuse_status"] == "NOT_ASSESSED" for x in rush_package["jdm_evidence_references"]["fitment_records"])
+          assert len(rush_package["jdm_evidence_references"]["maintenance_records"]) == 1
+          assert rush_package["jdm_evidence_references"]["maintenance_records"][0]["oil_only_l"] == 2.9
+          assert rush_package["jdm_evidence_references"]["maintenance_records"][0]["oil_and_filter_l"] == 3.2
           assert len(rush_package["photographic_assets"]) == 2
           assert rush_package["photographic_assets"][0]["commercial_use"] is True
           assert rush_package["photographic_assets"][1]["license"] == "CC BY-SA 3.0 and GFDL 1.2 or later"
