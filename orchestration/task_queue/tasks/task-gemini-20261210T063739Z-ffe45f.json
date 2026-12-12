@@ -68,7 +68,7 @@
       "artifact_received": true,
       "research_pass_closed": true,
       "coordinator_source_adjudication": {
-        "review_commit": "6e62977328e32ddae01a07b3ac7b55e344bd4027",
+        "review_commit": "9db54c5653ada63ae26fb0d9f8bf9a4f0e4c20e2",
         "review_branch": "research/coordinator-gemini-source-review-001-20261212",
         "review_path": "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/coordinator-source-adjudication-001-2026-12-12.json",
         "original_records": 21,
@@ -81,7 +81,50 @@
         "unresolved": 2,
         "independently_verified_production_records": 0,
         "review_complete": false,
-        "original_checkpoint_preserved": true
+        "original_checkpoint_preserved": true,
+        "prior_review_reconciliation": {
+          "prior_commit": "6789d50e8e8c580b16456379655cc3b71289918b",
+          "prior_path": "enrichment/research/reviews/gemini-res20-oem-adjudication-2026-12-12.json",
+          "previous_record_ids": [
+            "VM-RES20-004",
+            "VM-RES20-005",
+            "VM-RES20-006",
+            "VM-RES20-007",
+            "VM-RES20-008",
+            "VM-RES20-009",
+            "VM-RES20-010"
+          ],
+          "overlapping_record_ids": [
+            "VM-RES20-004",
+            "VM-RES20-005",
+            "VM-RES20-006",
+            "VM-RES20-007",
+            "VM-RES20-008",
+            "VM-RES20-009"
+          ],
+          "novel_record_ids": [
+            "VM-RES20-018",
+            "VM-RES20-019",
+            "VM-RES20-020",
+            "VM-RES20-021"
+          ],
+          "cumulative_unique_reviewed_record_ids": [
+            "VM-RES20-004",
+            "VM-RES20-005",
+            "VM-RES20-006",
+            "VM-RES20-007",
+            "VM-RES20-008",
+            "VM-RES20-009",
+            "VM-RES20-010",
+            "VM-RES20-018",
+            "VM-RES20-019",
+            "VM-RES20-020",
+            "VM-RES20-021"
+          ],
+          "cumulative_unique_count": 11,
+          "cumulative_pending_count": 10,
+          "policy": "Overlapping 4C and Giulia source adjudications are corroboration, not new records or field/model credit. Retain richer prior 2016 GETRAG G217 1.4 L partial finding for 008; 2019 document does not establish exact candidate applicability. 4C and Giulia overlapping facts must be semantically deduplicated. Prior Giulietta review remains preserved."
+        }
       }
     }
   },
