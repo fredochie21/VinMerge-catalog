@@ -101886,11 +101886,13 @@
           "evidence_refs": [
             "toyota_rush_model_lineage_2006",
             "toyota_rush_ucar_catalog",
-            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json"
+            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+            "mlit-2016-2016-gas",
+            "vic-2019"
           ],
           "last_updated": "2026-12-12",
           "conflict_flag": false,
-          "notes": "Six exact CBA/ABA model-type variants consolidated into three configuration families: J200E FR/4AT; J210E 4WD/4AT; J210E 4WD/5MT."
+          "notes": "MLIT row 135 confirms ABA-J200E/3SZ/1.495L/4AT; VIC page 107 confirms ABA-J200E/3SZ-VE/2WD and 2010-07 to 2016-03. Keep MLIT publication year distinct from manufacture period."
         },
         "oem_parts_context": {
           "status": "evidence_pending_review",
@@ -101898,11 +101900,14 @@
           "task_id": "toyota-rush-j200e-j210e-enrichment-2026-12-12",
           "evidence_refs": [
             "denso_rush_spark_plug_catalog",
-            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json"
+            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+            "vic-2019",
+            "toyota_rush_oem_parts_oil_filter",
+            "toyota_rush_oem_parts_air_filter"
           ],
           "last_updated": "2026-12-12",
           "conflict_flag": false,
-          "notes": "DENSO supplier catalogue lists Toyota OE spark plug 90048-51188-000 / SXU22PR9 for J200E/J210E 3SZ-VE; application recorded, fitment approval remains false."
+          "notes": "Two VIC filter candidates reviewed: oil filter C-932 / OE 15601-97202 and air filter A-1016 / OE 17801-B1010. Toyota EPC catalogue mirrors list both for 3SZVE J200/J210 from 2008-11; 15601-97202 replacement 15601-B2030. Final VIN-specific fitment and commercial data reuse approval remain pending."
         },
         "vin_history_context": {
           "status": "evidence_pending_review",
@@ -101937,7 +101942,9 @@
           "evidence_refs": [
             "toyota_rush_model_lineage_2006",
             "toyota_rush_ucar_catalog",
-            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json"
+            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+            "mlit-2016-2016-gas",
+            "vic-2019"
           ],
           "last_updated": "2026-12-12",
           "conflict_flag": false,
@@ -101954,11 +101961,16 @@
             "denso_rush_spark_plug_catalog",
             "commons_toyota_rush_2009",
             "commons_toyota_rush_j210e_2006",
-            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json"
+            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+            "cap-oil-2024",
+            "mlit-2016-2016-gas",
+            "vic-2019",
+            "toyota_rush_oem_parts_oil_filter",
+            "toyota_rush_oem_parts_air_filter"
           ],
           "last_updated": "2026-12-12",
           "conflict_flag": false,
-          "notes": "Toyota Global lineage, Toyota Japan U-Car catalogue and Toyota owner manual are primary sources; DENSO is OEM supplier catalogue; Commons rights terms recorded."
+          "notes": "Evidence now includes Toyota Global/U-Car/owner manual, Japan MLIT regulatory record, CAP and VIC supplier catalogues, Toyota EPC catalogue mirrors, DENSO supplier catalogue and Commons licensing. All values remain research-only pending independent review."
         },
         "specs_configuration": {
           "status": "evidence_pending_review",
@@ -101968,11 +101980,13 @@
             "toyota_rush_model_lineage_2006",
             "toyota_rush_ucar_catalog",
             "toyota_rush_owner_manual_2010",
-            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json"
+            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+            "mlit-2016-2016-gas",
+            "vic-2019"
           ],
           "last_updated": "2026-12-12",
           "conflict_flag": false,
-          "notes": "3SZ-VE 1,495 cc; model types CBA/ABA-J200E and J210E; FR/4AT and full-time 4WD/4AT or 5MT. Exact gearbox unit codes not published."
+          "notes": "Toyota Global/U-Car model types J200E/J210E, MLIT ABA-J200E regulatory snapshot, VIC ABA-J200E and 3SZ-VE corroborate 3 first-generation configurations: FR/4AT, full-time 4WD/4AT, full-time 4WD/5MT."
         },
         "maintenance_regional": {
           "status": "evidence_pending_review",
@@ -101980,11 +101994,12 @@
           "task_id": "toyota-rush-j200e-j210e-enrichment-2026-12-12",
           "evidence_refs": [
             "toyota_rush_owner_manual_2010",
-            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json"
+            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+            "cap-oil-2024"
           ],
           "last_updated": "2026-12-12",
           "conflict_flag": false,
-          "notes": "Toyota Japan 2010 owner manual supplies fluid capacities, oil grades, coolant, brake fluid, tyres and wheels; separate service interval notebook not retrieved."
+          "notes": "CAP Style 2024 J200･210E / 3SZVE oil refill values 2.9L/3.2L match Toyota 2010 owner manual. This verifies refill capacity only; service intervals remain unestablished."
         },
         "fluids_engine_trans": {
           "status": "evidence_pending_review",
@@ -101992,11 +102007,12 @@
           "task_id": "toyota-rush-j200e-j210e-enrichment-2026-12-12",
           "evidence_refs": [
             "toyota_rush_owner_manual_2010",
-            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json"
+            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+            "cap-oil-2024"
           ],
           "last_updated": "2026-12-12",
           "conflict_flag": false,
-          "notes": "Engine oil 2.9 L only / 3.2 L with filter; ATF T-IV 4.6 L; MG Gear Oil Special II GL-3 75W-90; differential Hypoid LSD GL-5 85W-90. Exact gearbox unit codes remain unknown."
+          "notes": "CAP supplier oil refill record independently matches Toyota owner manual: 2.9L without filter, 3.2L with filter. ATF/gear/differential values remain Toyota-manual references; exact gearbox unit codes not established."
         },
         "fluids_coolant": {
           "status": "evidence_pending_review",
@@ -102041,11 +102057,12 @@
           "evidence_refs": [
             "commons_toyota_rush_2009",
             "commons_toyota_rush_j210e_2006",
-            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json"
+            "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+            "commons-toyota_rush-062"
           ],
           "last_updated": "2026-12-12",
           "conflict_flag": false,
-          "notes": "One Commons author-dedicated public-domain Rush photo and one exact J210E photo under CC BY-SA 3.0/GFDL. Commercial use allowed subject to respective terms; no local asset mirror."
+          "notes": "Existing JDM Commons image candidate has a public-domain author-dedication statement. License terms recorded, but visual match/generation not checked and no local asset bytes/hash acquired; rights metadata is not production ingestion approval."
         }
       }
     },
