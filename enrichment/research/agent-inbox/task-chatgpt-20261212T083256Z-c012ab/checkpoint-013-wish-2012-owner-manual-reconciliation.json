@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_WISH_2012_OWNER_MANUAL_AND_TYRE_REVISION_RECONCILIATION_013_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "a1d07c85ebc3d22d771355773e9a740e4ea27bbf",
+  "source": {
+    "id": "toyota_wish_om_2012",
+    "url": "https://manual.toyota.jp/pdf/wish/wish_201204.pdf",
+    "title": "Toyota Wish Owner's Manual, April 2012 revision, Toyota Japan",
+    "scope": "Japan second-generation Wish model codes listed on p.354: ZGE22W 3ZR-FAE 2.0L FF; ZGE20G/ZGE20W 2ZR-FAE 1.8L FF; ZGE25G/ZGE25W 2ZR-FAE 1.8L 4WD. Does not list ZGE21G in this revision.",
+    "locators": [
+      "p.354 model code/engine/drivetrain table",
+      "p.373 oil refill capacities and oil grades",
+      "p.350 SLLC and CVT fluid reference capacities",
+      "pp.351-352 tyre sizes, wheel widths and cold pressures"
+    ]
+  },
+  "findings": {
+    "configuration": "2012 Toyota Japan manual explicitly maps ZGE22W=3ZR-FAE 2.0 FF; ZGE20G/W=2ZR-FAE 1.8 FF; ZGE25G/W=2ZR-FAE 1.8 4WD. ZGE21G absent from 2012 table.",
+    "oil": "3.9L drain / 4.2L with filter; Toyota Genuine Motor Oil SN 0W-20, 5W-20, 5W-30, 10W-30.",
+    "coolant": "Toyota SLLC 5.5L for 2ZR-FAE and 3ZR-FAE.",
+    "cvt": "Toyota Genuine CVT Fluid TC or FE; 8.7L 3ZR-FAE FF, 8.1L 2ZR-FAE FF, 8.0L 2ZR-FAE 4WD.",
+    "tyres": "195/65R15 91S 15x6J 230kPa FF / 240kPa 4WD; 195/60R16 89H 16x6J 230kPa; 215/50R17 91V 17x7J 220kPa; spare T135/80D16 101M at 420kPa.",
+    "conflict": "Earlier 2010 manual gives lower 195/65R15 pressure (220 FF / 230 4WD) versus 2012 revision (230 / 240). Preserve revision scope; verify actual placard."
+  },
+  "unresolved": [
+    "No exact PCD, offset, centre bore or wheel bolt geometry from this manual.",
+    "Separate Maintenance Note required for service intervals; this owner manual does not establish oil-change cadence.",
+    "ZGE21G omitted from 2012 revision; earlier 2010 profile remains distinct."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  }
+}

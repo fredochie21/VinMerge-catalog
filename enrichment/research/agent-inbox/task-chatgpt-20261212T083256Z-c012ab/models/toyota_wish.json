@@ -106,6 +106,55 @@
         "toyota_wish_om_2010"
       ],
       "configuration_status": "OEM_OWNER_MANUAL_VERIFIED"
+    },
+    {
+      "profile_key": "TOYOTA_WISH_ZGE20_JP_2012_MANUAL",
+      "generation": "Second-generation AE20 Wish, 2012 manual scope",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2012-04 manual revision; exact build end date not asserted",
+      "chassis_model_codes": [
+        "ZGE22W",
+        "ZGE20G",
+        "ZGE20W",
+        "ZGE25G",
+        "ZGE25W"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "3ZR-FAE",
+          "displacement_cc": 1986,
+          "model_codes": [
+            "ZGE22W"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "2ZR-FAE",
+          "displacement_cc": 1797,
+          "model_codes": [
+            "ZGE20G",
+            "ZGE20W"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "2ZR-FAE",
+          "displacement_cc": 1797,
+          "model_codes": [
+            "ZGE25G",
+            "ZGE25W"
+          ],
+          "drive": "4WD"
+        }
+      ],
+      "transmission": "CVT; Toyota Genuine CVT Fluid TC or FE as stated in manual",
+      "configuration_status": "OEM_OWNER_MANUAL_VERIFIED",
+      "source_ids": [
+        "toyota_wish_om_2012"
+      ],
+      "applicability": "Only listed Japan codes and 2012 manual scope; ZGE21G is absent from this revision and remains attached only to earlier source-specific profile pending exact later applicability."
     }
   ],
   "slice_evidence": {
@@ -155,6 +204,38 @@
               "4WD"
             ]
           ]
+        },
+        {
+          "source_id": "toyota_wish_om_2012",
+          "locator": "p.354",
+          "market": "Japan",
+          "codes": [
+            [
+              "ZGE22W",
+              "3ZR-FAE",
+              "FF"
+            ],
+            [
+              "ZGE20G",
+              "2ZR-FAE",
+              "FF"
+            ],
+            [
+              "ZGE20W",
+              "2ZR-FAE",
+              "FF"
+            ],
+            [
+              "ZGE25G",
+              "2ZR-FAE",
+              "4WD"
+            ],
+            [
+              "ZGE25W",
+              "2ZR-FAE",
+              "4WD"
+            ]
+          ]
         }
       ],
       "unresolved": [
@@ -177,7 +258,13 @@
     },
     "aliases_cross_reference": {
       "status": "PARTIAL",
-      "claims": [],
+      "claims": [
+        {
+          "source_id": "toyota_wish_om_2012",
+          "locator": "p.354",
+          "correction": "2012 revision explicitly lists ZGE22W=3ZR-FAE 2.0 FF; ZGE20G/W=2ZR-FAE 1.8 FF; ZGE25G/W=2ZR-FAE 1.8 4WD. ZGE21G is absent from this revision; do not silently carry it into the 2012 applicability group."
+        }
+      ],
       "unresolved": [
         "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
       ]
@@ -233,6 +320,36 @@
           "source_url": "https://global.toyota/en/detail/306764",
           "source_title": "Toyota launches redesigned Wish (2009-04-02)",
           "scope": "Second-generation Japan Wish; Valvematic engine and Super CVT-i; exact engine codes not in retrieved excerpt"
+        },
+        {
+          "source_id": "toyota_wish_om_2012",
+          "source_url": "https://manual.toyota.jp/pdf/wish/wish_201204.pdf",
+          "source_title": "Toyota Wish Owner's Manual, April 2012 revision, Toyota Japan",
+          "locators": [
+            "p.354 model code/engine/drivetrain table",
+            "p.373 oil refill capacities and oil grades",
+            "p.350 SLLC and CVT fluid reference capacities",
+            "pp.351-352 tyre sizes, wheel widths and cold pressures"
+          ],
+          "applicability": "Japan second-generation Wish model codes listed on p.354: ZGE22W 3ZR-FAE 2.0L FF; ZGE20G/ZGE20W 2ZR-FAE 1.8L FF; ZGE25G/ZGE25W 2ZR-FAE 1.8L 4WD. Does not list ZGE21G in this revision.",
+          "confidence": "HIGH_FOR_LISTED_JAPAN_MODEL_CODES"
+        },
+        {
+          "source_id": "toyota_wish_om_2012",
+          "conflict": "Earlier 2010 owner-manual tyre table and 2012 revision differ for 195/65R15 pressure; preserve each source's production applicability and confirm vehicle placard.",
+          "older_source": "toyota_wish_om_2010",
+          "older_locator": "p.319",
+          "newer_source": "toyota_wish_om_2012",
+          "newer_locator": "p.352",
+          "older_pressure_kpa": {
+            "FF": 220,
+            "four_wd": 230
+          },
+          "newer_pressure_kpa": {
+            "FF": 230,
+            "four_wd": 240
+          },
+          "status": "SOURCE_REVISION_CONFLICT_PENDING_VEHICLE_LABEL"
         }
       ],
       "unresolved": [
@@ -343,10 +460,60 @@
             "4WD"
           ],
           "transmission": "CVT"
+        },
+        {
+          "profile_key": "TOYOTA_WISH_ZGE20_JP_2012_MANUAL",
+          "generation": "Second-generation AE20 Wish, 2012 manual scope",
+          "market_scope": [
+            "Japan"
+          ],
+          "production_period": "2012-04 manual revision; exact build end date not asserted",
+          "chassis_model_codes": [
+            "ZGE22W",
+            "ZGE20G",
+            "ZGE20W",
+            "ZGE25G",
+            "ZGE25W"
+          ],
+          "engine_options": [
+            {
+              "engine_code": "3ZR-FAE",
+              "displacement_cc": 1986,
+              "model_codes": [
+                "ZGE22W"
+              ],
+              "drive": "FF"
+            },
+            {
+              "engine_code": "2ZR-FAE",
+              "displacement_cc": 1797,
+              "model_codes": [
+                "ZGE20G",
+                "ZGE20W"
+              ],
+              "drive": "FF"
+            },
+            {
+              "engine_code": "2ZR-FAE",
+              "displacement_cc": 1797,
+              "model_codes": [
+                "ZGE25G",
+                "ZGE25W"
+              ],
+              "drive": "4WD"
+            }
+          ],
+          "transmission": "CVT; Toyota Genuine CVT Fluid TC or FE as stated in manual",
+          "configuration_status": "OEM_OWNER_MANUAL_VERIFIED",
+          "source_ids": [
+            "toyota_wish_om_2012"
+          ],
+          "applicability": "Only listed Japan codes and 2012 manual scope; ZGE21G is absent from this revision and remains attached only to earlier source-specific profile pending exact later applicability."
         }
       ],
       "unresolved": [
-        "Japan April 2010 owner manual scope; later revisions and export market profiles separate."
+        "Japan April 2010 owner manual scope; later revisions and export market profiles separate.",
+        "ZGE21G is present in the earlier 2010 manual profile but omitted from the 2012 manual model-code table; do not assume later specifications apply to that frame code without another source."
       ]
     },
     "maintenance_regional": {
@@ -388,13 +555,22 @@
           "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
           "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
           "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
+        },
+        {
+          "source_id": "toyota_wish_om_2012",
+          "locator": "p.247",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval": "At each regular inspection/maintenance",
+          "classification": "OEM_OWNER_MANUAL_TASK_NOT_FIXED_KM_ENGINE_OIL_INTERVAL"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
         "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
         "Owner manual directs periodic schedule to separate Maintenance Note; no engine oil replacement interval in this manual.",
-        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa."
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
+        "2012 owner manual refers scheduled maintenance to separate Maintenance Note; no model-specific engine-oil replacement interval is published in this manual."
       ]
     },
     "fluids_engine_trans": {
@@ -432,6 +608,32 @@
           "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
           "capacity_l": 0.8,
           "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_wish_om_2012",
+          "locator": "p.373",
+          "market": "Japan",
+          "engine": "2ZR-FAE / 3ZR-FAE",
+          "oil": "Toyota Genuine Motor Oil SN 0W-20, 5W-20, 5W-30, 10W-30 (API SN/RC, ILSAC GF-5)",
+          "capacity_l": {
+            "drain": 3.9,
+            "with_filter": 4.2
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_wish_om_2012",
+          "locator": "p.350",
+          "market": "Japan",
+          "transmission": "CVT",
+          "fluid": "Toyota Genuine CVT Fluid TC or FE",
+          "capacity_l": {
+            "3ZR-FAE_FF": 8.7,
+            "2ZR-FAE_FF": 8.1,
+            "2ZR-FAE_4WD": 8
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY",
+          "note": "Reference capacity only; replacement directed to Toyota dealer."
         }
       ],
       "unresolved": [
@@ -458,6 +660,21 @@
             "2ZR-FAE",
             "3ZR-FAE"
           ]
+        },
+        {
+          "source_id": "toyota_wish_om_2012",
+          "locator": "p.350",
+          "market": "Japan",
+          "fluid": "Toyota Genuine Super Long Life Coolant",
+          "freeze_protection": {
+            "concentration_30_percent_c": -12,
+            "concentration_50_percent_c": -35
+          },
+          "capacity_l": {
+            "2ZR-FAE": 5.5,
+            "3ZR-FAE": 5.5
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -607,6 +824,46 @@
           "centre_bore_mm": 54,
           "thread": "M12x1.5",
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_wish_om_2012",
+          "locator": "pp.351-352",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "195/65R15 91S",
+              "wheel_size": "15x6J",
+              "drive": "FF",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            },
+            {
+              "size": "195/65R15 91S",
+              "wheel_size": "15x6J",
+              "drive": "4WD",
+              "front_kpa": 240,
+              "rear_kpa": 240
+            },
+            {
+              "size": "195/60R16 89H",
+              "wheel_size": "16x6J",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            },
+            {
+              "size": "215/50R17 91V",
+              "wheel_size": "17x7J",
+              "front_kpa": 220,
+              "rear_kpa": 220
+            }
+          ],
+          "spare": {
+            "size": "T135/80D16 101M",
+            "wheel_size": "16x4T",
+            "pressure_kpa": 420
+          },
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA",
+          "note": "2012 manual differs from 2010 manual for 195/65R15 pressure; retain both source-scoped values and use actual vehicle placard."
         }
       ],
       "unresolved": [
@@ -668,7 +925,8 @@
     "toyota_wish_om_2010",
     "toyota_wish_zge20w_fitment",
     "gs_yuasa_wish_battery_fitment",
-    "toyota_kenya_service_check_2021"
+    "toyota_kenya_service_check_2021",
+    "toyota_wish_om_2012"
   ],
   "source_registry": {
     "wish": {
@@ -710,6 +968,17 @@
       "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
       "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
       "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "toyota_wish_om_2012": {
+      "url": "https://manual.toyota.jp/pdf/wish/wish_201204.pdf",
+      "title": "Toyota Wish Owner's Manual, April 2012 revision, Toyota Japan",
+      "scope": "Japan second-generation Wish model codes listed on p.354: ZGE22W 3ZR-FAE 2.0L FF; ZGE20G/ZGE20W 2ZR-FAE 1.8L FF; ZGE25G/ZGE25W 2ZR-FAE 1.8L 4WD. Does not list ZGE21G in this revision.",
+      "locators": [
+        "p.354 model code/engine/drivetrain table",
+        "p.373 oil refill capacities and oil grades",
+        "p.350 SLLC and CVT fluid reference capacities",
+        "pp.351-352 tyre sizes, wheel widths and cold pressures"
+      ]
     }
   },
   "unresolved_exceptions": [
