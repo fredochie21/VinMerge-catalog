@@ -4726,7 +4726,83 @@
       "field_path": "identifier_fields.transmission_codes",
       "classification": "descriptive",
       "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "provenance_status": "OEM_SERVICE_MANUAL_AND_OFFICIAL_CATALOGUE_CORROBORATED_VARIANT_SCOPED_MAPPING",
+      "resolution_status": "SOURCE_BACKED_VARIANT_SCOPED_MAPPING_MASTER_LABEL_NOT_UNIVERSAL",
+      "resolved_value": null,
+      "master_value_retained": true,
+      "master_rewrite_authorized": false,
+      "production_eligible": false,
+      "source_refs": [
+        "toyota_c_hr_service_manual_lineup_2016_2022",
+        "toyota_c_hr_2022_catalog",
+        "toyota_c_hr_service_manual_hybrid_p610",
+        "toyota_c_hr_service_manual_hybrid_p711",
+        "toyota_c_hr_uk_tech_specs_2021"
+      ],
+      "variant_scoped_transmission_codes": [
+        "EC6A",
+        "EC69",
+        "K114",
+        "K313",
+        "K313F",
+        "P610",
+        "P711"
+      ],
+      "variant_mappings": [
+        {
+          "model_code": "NGX10",
+          "engine": "8NR-FTS",
+          "drive": "2WD",
+          "type": "CVT",
+          "code": "K313"
+        },
+        {
+          "model_code": "NGX50",
+          "engine": "8NR-FTS",
+          "drive": "AWD",
+          "type": "CVT",
+          "code": "K313F"
+        },
+        {
+          "model_code": "NGX10",
+          "engine": "8NR-FTS",
+          "drive": "2WD",
+          "type": "6MT",
+          "code": "EC6A"
+        },
+        {
+          "model_code": "NGX10",
+          "engine": "8NR-FTS",
+          "drive": "2WD",
+          "type": "6MT",
+          "code": "EC69",
+          "market": "Europe ECO package"
+        },
+        {
+          "model_code": "ZGX10",
+          "engine": "3ZR-FAE",
+          "drive": "2WD",
+          "type": "CVT",
+          "code": "K114",
+          "market": "Russia"
+        },
+        {
+          "model_codes": [
+            "ZYX10",
+            "ZYX11"
+          ],
+          "engine": "2ZR-FXE",
+          "type": "eCVT",
+          "code": "P610"
+        },
+        {
+          "model_code": "MAXH10",
+          "engine": "M20A-FXS",
+          "type": "eCVT",
+          "code": "P711"
+        }
+      ],
+      "resolution_note": "The master-level label CVT is descriptive and not universal. Toyota sources establish C-HR CVT variants (K313 2WD, K313F AWD, K114 Russia), 6MT variants (EC6A/EC69), and hybrid eCVT variants (P610 1.8L, P711 2.0L). Preserve CVT as a descriptive alias only; map exact codes to market/chassis/engine profiles. No master rewrite authorized."
     },
     {
       "canonical_model_id": "TOYOTA_DYNA",
@@ -5492,6 +5568,36 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER/",
       "locator": "Land Cruiser 200 listings include CBA-UZJ200W and 3BA-URJ202W; 2020 model uses URJ202W 4.6L 1UR-FE.",
       "authority": "OEM_PRIMARY"
+    },
+    "toyota_c_hr_service_manual_lineup_2016_2022": {
+      "publisher": "Toyota service information mirror",
+      "authority": "OEM_SERVICE_DATA_MIRROR",
+      "url": "https://jdmfsm.info/Auto/Japan/Toyota/C-HR/AX10%20C-HR%20(2016-2023)/2016-2022%20C-HR%20NGX10%20NGX50%20ZGX10%20Service%20Manual%20General%20(N00257)/N00257/manual/ncf/contents/NM1000000011AMO.html",
+      "locator": "2016.10–2019.09 model-code/line-up tables; Europe/Russia/Australia/General Countries; NGX10/NGX50/ZGX10; EC6A/EC69/K313/K313F/K114."
+    },
+    "toyota_c_hr_2022_catalog": {
+      "publisher": "Toyota Motor Corporation (Japan)",
+      "authority": "OEM_PRIMARY",
+      "url": "https://toyota.jp/pages/contents/carlineup/archive/chr/2022-08/pdf/chr_main_s_202208.pdf#page=15",
+      "locator": "2022-08 catalogue, pp.103-104 vehicle type codes/engine/drivetrain/transmission; pp.97-98 tyre/wheel grade mapping."
+    },
+    "toyota_c_hr_service_manual_hybrid_p610": {
+      "publisher": "Toyota service information mirror",
+      "authority": "OEM_SERVICE_DATA_MIRROR",
+      "url": "https://jdmfsm.info/Auto/Japan/Toyota/C-HR/AX10%20C-HR%20(2016-2023)/2016-2022%20C-HR%20Hybrid%20MAXH10%20ZYX10%20ZYX11%20Service%20Manual%20General%20(N00258)/N00258/manual/repair/contents/RM10000000107PS.html",
+      "locator": "2ZR-FXE hybrid identification and P610 transaxle."
+    },
+    "toyota_c_hr_service_manual_hybrid_p711": {
+      "publisher": "Toyota service information mirror",
+      "authority": "OEM_SERVICE_DATA_MIRROR",
+      "url": "https://jdmfsm.info/Auto/Japan/Toyota/C-HR/AX10%20C-HR%20(2016-2023)/2016-2022%20C-HR%20Hybrid%20MAXH10%20ZYX10%20ZYX11%20Service%20Manual%20General%20(N00258)/N00258/manual/repair/contents/RM100000001K5L8.html",
+      "locator": "M20A-FXS/MAXH10 hybrid transaxle P711; Toyota Genuine ATF WS; capacity not stated in retrieved procedure."
+    },
+    "toyota_c_hr_uk_tech_specs_2021": {
+      "publisher": "Toyota (GB) official media",
+      "authority": "OEM_PRIMARY",
+      "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611335068210122MCHRTechSpec.pdf",
+      "locator": "2021 C-HR UK technical specification; M20A-FXS 1,987 cc 2.0 hybrid."
     }
   },
   "resolution_summary": {
@@ -5520,10 +5626,10 @@
     "duplicate_groups_literal_series_alias_provenance_pending": 3,
     "duplicate_groups_source_backed_corporate_rebrand_alias": 3,
     "duplicate_groups_partial_source_resolved": 1,
-    "descriptive_transmission_assignments_source_backed_resolved": 2,
-    "descriptive_transmission_assignments_variant_scoped": 1,
+    "descriptive_transmission_assignments_source_backed_resolved": 3,
+    "descriptive_transmission_assignments_variant_scoped": 2,
     "descriptive_transmission_assignments_exact_code_resolved": 1,
-    "descriptive_transmission_assignments_unresolved": 244,
+    "descriptive_transmission_assignments_unresolved": 243,
     "wmi_case_register_populated": 83,
     "wmi_case_register_expected": 83,
     "wmi_partial_prefixes_source_classified": 76,
