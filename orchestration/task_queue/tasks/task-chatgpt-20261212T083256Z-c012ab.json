@@ -53,7 +53,15 @@
       "manifest_stale_for_latest_addenda": true,
       "assignment_overlap_count": 0,
       "scope_audit": "All twelve current model package IDs match, all 14 slice keys; base comparison 30 commits, evidence prefix apart from initial task reservation creation. No production or shared-ledger writes observed.",
-      "notes": "Latest branch includes subsequent source-adjudication checkpoints. Preserve claim and review-only status; coordinator should require refreshed final manifest pinned to final evidence head, verify all source claims before any integration."
+      "notes": "Latest branch includes subsequent source-adjudication checkpoints. Preserve claim and review-only status; coordinator should require refreshed final manifest pinned to final evidence head, verify all source claims before any integration.",
+      "latest_observed_research_head": "46ff18e3b49a4bbc615193da4ad4d4411f59e391",
+      "commits_since_prior_queue_pin": 54,
+      "latest_observed_ci": {
+        "run_id": 48961180450,
+        "name": "VINMERGE Visual Ingestion CI",
+        "conclusion": "success"
+      },
+      "observation_scope": "All delta paths contained task-specific inbox. Manifest still pins 50bd734; final independent review and refreshed manifest required; no authoritative ingestion."
     }
   },
   "evidence_branch": "research/secondary-chatgpt-toyota12-20261212",
