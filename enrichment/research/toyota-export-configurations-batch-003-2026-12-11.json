@@ -2450,6 +2450,842 @@
       ],
       "notes": "VIN-scoped catalogue: AXVH70R-AEXDBQ, 2020-11 build, RHD, Australia, CVT, A25AF shorthand; Toyota official spec cross-checks A25A-FXS 2,487cc. Drivetrain not inferred.",
       "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_GUN156_1GDFTV_4WD_6AT_MULTI_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "Multiple: Australia, Philippines, South Africa/Africa",
+      "production_period": "2017.03 Toyota model-line documentation; exact AU GUN156R-STTHXQ EPC build window 2022-08 to 2023-07",
+      "model_codes": [
+        "GUN156R-STTLHQ",
+        "GUN156R-STTSHQ",
+        "GUN156R-STTMHQ",
+        "GUN156L-SDTMHM",
+        "GUN156R-SNTSHN",
+        "GUN156R-STTHXQ"
+      ],
+      "engine": {
+        "code": "1GD-FTV",
+        "displacement_cc": null,
+        "fuel": "diesel",
+        "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+        "displacement_claims": [
+          {
+            "value_cc": 2754,
+            "source": "toyota_gd_engine_specs_2015",
+            "scope": "Toyota global GD engine family, 2015"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_owner_manual_2016",
+            "scope": "Fortuner GUN156 1GD-FTV owner manual"
+          },
+          {
+            "value_cc": 2765,
+            "source": "toyota_fortuner_ph_2020_spec",
+            "scope": "Philippines 2020 Fortuner brochure"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_ph_2024_spec",
+            "scope": "Philippines 2024 Fortuner brochure"
+          }
+        ]
+      },
+      "drivetrain": "4WD",
+      "body": "SUV",
+      "transmission": "AC60F / 6AT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2024_spec",
+        "partsouq_fortuner_gun156_2022"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "GUN156R-STTLHQ",
+          "market_scope": "Australia",
+          "grade_class": "Low",
+          "steering_position": "RHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN156R-STTSHQ",
+          "market_scope": "Australia",
+          "grade_class": "Standard",
+          "steering_position": "RHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN156R-STTMHQ",
+          "market_scope": "Australia",
+          "grade_class": "Middle",
+          "steering_position": "RHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN156L-SDTMHM",
+          "market_scope": "Philippines",
+          "grade_class": "Middle",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN156R-SNTSHN",
+          "market_scope": "South Africa/Africa",
+          "grade_class": "Standard",
+          "steering_position": "RHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN156R-STTHXQ",
+          "market_scope": "Australia",
+          "grade_class": "Not decoded",
+          "steering_position": "RHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": "2022-08 to 2023-07"
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_GUN156_1GDFTV_4WD_6MT_MULTI_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "Australia; South Africa/Africa",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "GUN156R-STFLHQ",
+        "GUN156R-STFSHQ",
+        "GUN156R-STFMHQ",
+        "GUN156R-SNFSHN"
+      ],
+      "engine": {
+        "code": "1GD-FTV",
+        "displacement_cc": null,
+        "fuel": "diesel",
+        "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+        "displacement_claims": [
+          {
+            "value_cc": 2754,
+            "source": "toyota_gd_engine_specs_2015",
+            "scope": "Toyota global GD engine family, 2015"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_owner_manual_2016",
+            "scope": "Fortuner GUN156 1GD-FTV owner manual"
+          },
+          {
+            "value_cc": 2765,
+            "source": "toyota_fortuner_ph_2020_spec",
+            "scope": "Philippines 2020 Fortuner brochure"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_ph_2024_spec",
+            "scope": "Philippines 2024 Fortuner brochure"
+          }
+        ]
+      },
+      "drivetrain": "4WD",
+      "body": "SUV",
+      "transmission": "RC61F / 6MT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2024_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "GUN156R-STFLHQ",
+          "market_scope": "Australia",
+          "grade_class": "Low",
+          "steering_position": "RHD",
+          "transmission_code": "RC61F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN156R-STFSHQ",
+          "market_scope": "Australia",
+          "grade_class": "Standard",
+          "steering_position": "RHD",
+          "transmission_code": "RC61F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN156R-STFMHQ",
+          "market_scope": "Australia",
+          "grade_class": "Middle",
+          "steering_position": "RHD",
+          "transmission_code": "RC61F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN156R-SNFSHN",
+          "market_scope": "South Africa/Africa",
+          "grade_class": "Standard",
+          "steering_position": "RHD",
+          "transmission_code": "RC61F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_GUN166_1GDFTV_2WD_6AT_SA_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "South Africa/Africa",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "GUN166R-SNTSHN"
+      ],
+      "engine": {
+        "code": "1GD-FTV",
+        "displacement_cc": null,
+        "fuel": "diesel",
+        "displacement_resolution_status": "SOURCE_CONFLICT_UNRESOLVED",
+        "displacement_claims": [
+          {
+            "value_cc": 2754,
+            "source": "toyota_gd_engine_specs_2015",
+            "scope": "Toyota global GD engine family, 2015"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_owner_manual_2016",
+            "scope": "Fortuner GUN156 1GD-FTV owner manual"
+          },
+          {
+            "value_cc": 2765,
+            "source": "toyota_fortuner_ph_2020_spec",
+            "scope": "Philippines 2020 Fortuner brochure"
+          },
+          {
+            "value_cc": 2755,
+            "source": "toyota_fortuner_ph_2024_spec",
+            "scope": "Philippines 2024 Fortuner brochure"
+          }
+        ]
+      },
+      "drivetrain": "2WD",
+      "body": "SUV",
+      "transmission": "AC60E / 6AT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2024_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "GUN166R-SNTSHN",
+          "market_scope": "South Africa/Africa",
+          "grade_class": "Standard",
+          "steering_position": "RHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_GUN155_2GDFTV_4WD_6AT_GCC_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "GCC / Saudi Arabia",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "GUN155L-SDTLHV",
+        "GUN155L-STTLHV",
+        "GUN155L-SDTSHV",
+        "GUN155L-STTSHV",
+        "GUN155L-SDTHHV",
+        "GUN155L-STTHHV"
+      ],
+      "engine": {
+        "code": "2GD-FTV",
+        "displacement_cc": 2393,
+        "fuel": "diesel"
+      },
+      "drivetrain": "4WD",
+      "body": "SUV",
+      "transmission": "AC60F / 6AT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2024_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "GUN155L-SDTLHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN155L-STTLHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN155L-SDTSHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Standard",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN155L-STTSHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Standard",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN155L-SDTHHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "High",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN155L-STTHHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "High",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_GUN165_2GDFTV_2WD_6MT_MULTI_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "Philippines, GCC/Saudi Arabia, South Africa/Africa",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "GUN165L-SDFSHM",
+        "GUN165L-SDFLHV",
+        "GUN165L-STFLHV",
+        "GUN165R-SNFLHN"
+      ],
+      "engine": {
+        "code": "2GD-FTV",
+        "displacement_cc": 2393,
+        "fuel": "diesel"
+      },
+      "drivetrain": "2WD",
+      "body": "SUV",
+      "transmission": "RC60 / 6MT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2024_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "GUN165L-SDFSHM",
+          "market_scope": "Philippines",
+          "grade_class": "Standard",
+          "steering_position": "LHD",
+          "transmission_code": "RC60",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-SDFLHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "RC60",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-STFLHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "RC60",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165R-SNFLHN",
+          "market_scope": "South Africa/Africa",
+          "grade_class": "Low",
+          "steering_position": "RHD",
+          "transmission_code": "RC60",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_GUN165_2GDFTV_2WD_6AT_MULTI_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "Philippines, GCC/Saudi Arabia, South Africa/Africa",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "GUN165L-SDTSHM",
+        "GUN165L-SDTMHM",
+        "GUN165L-SDTLHV",
+        "GUN165L-STTLHV",
+        "GUN165L-SDTSHV",
+        "GUN165L-STTSHV",
+        "GUN165L-SDTHHV",
+        "GUN165L-STTHHV",
+        "GUN165R-SNTLHN"
+      ],
+      "engine": {
+        "code": "2GD-FTV",
+        "displacement_cc": 2393,
+        "fuel": "diesel"
+      },
+      "drivetrain": "2WD",
+      "body": "SUV",
+      "transmission": "AC60E / 6AT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2024_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "GUN165L-SDTSHM",
+          "market_scope": "Philippines",
+          "grade_class": "Standard",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-SDTMHM",
+          "market_scope": "Philippines",
+          "grade_class": "Middle",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-SDTLHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-STTLHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-SDTSHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Standard",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-STTSHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "Standard",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-SDTHHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "High",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165L-STTHHV",
+          "market_scope": "GCC/Saudi Arabia",
+          "grade_class": "High",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "GUN165R-SNTLHN",
+          "market_scope": "South Africa/Africa",
+          "grade_class": "Low",
+          "steering_position": "RHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_TGN156_2TRFE_4WD_5MT_GCC_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "GCC",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "TGN156L-SDMLKV",
+        "TGN156L-STMLKV"
+      ],
+      "engine": {
+        "code": "2TR-FE",
+        "displacement_cc": 2694,
+        "fuel": "petrol"
+      },
+      "drivetrain": "4WD",
+      "body": "SUV",
+      "transmission": "R151F / 5MT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2020_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "TGN156L-SDMLKV",
+          "market_scope": "GCC",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "R151F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN156L-STMLKV",
+          "market_scope": "GCC",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "R151F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_TGN156_2TRFE_4WD_6AT_MULTI_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "GCC, Egypt, General countries",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "TGN156L-SDTLKV",
+        "TGN156L-STTLKV",
+        "TGN156L-SZTLKZ",
+        "TGN156R-SDTSK",
+        "TGN156R-SDTMK"
+      ],
+      "engine": {
+        "code": "2TR-FE",
+        "displacement_cc": 2694,
+        "fuel": "petrol"
+      },
+      "drivetrain": "4WD",
+      "body": "SUV",
+      "transmission": "AC60F / 6AT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2020_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "TGN156L-SDTLKV",
+          "market_scope": "GCC",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN156L-STTLKV",
+          "market_scope": "GCC",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN156L-SZTLKZ",
+          "market_scope": "Egypt",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN156R-SDTSK",
+          "market_scope": "General countries",
+          "grade_class": "Standard",
+          "steering_position": "RHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN156R-SDTMK",
+          "market_scope": "General countries",
+          "grade_class": "Middle",
+          "steering_position": "RHD",
+          "transmission_code": "AC60F",
+          "drivetrain": "4WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_TGN166_2TRFE_2WD_5MT_GCC_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "GCC",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "TGN166L-SDMLKV",
+        "TGN166L-STMLKV"
+      ],
+      "engine": {
+        "code": "2TR-FE",
+        "displacement_cc": 2694,
+        "fuel": "petrol"
+      },
+      "drivetrain": "2WD",
+      "body": "SUV",
+      "transmission": "R151 / 5MT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2020_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "TGN166L-SDMLKV",
+          "market_scope": "GCC",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "R151",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN166L-STMLKV",
+          "market_scope": "GCC",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "R151",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_FORTUNER_TGN166_2TRFE_2WD_6AT_MULTI_001",
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "generation": "Fortuner AN160 / second-generation model family",
+      "market_scope": "Philippines, GCC, South Africa/Africa, Egypt, General countries",
+      "production_period": "2017.03 Toyota model-line documentation; exact build windows not stated",
+      "model_codes": [
+        "TGN166L-SDTSKM",
+        "TGN166L-SDTLKV",
+        "TGN166L-STTLKV",
+        "TGN166R-SNTSKN",
+        "TGN166L-SZTLKZ",
+        "TGN166R-SDTMK",
+        "TGN166R-SDTHK"
+      ],
+      "engine": {
+        "code": "2TR-FE",
+        "displacement_cc": 2694,
+        "fuel": "petrol"
+      },
+      "drivetrain": "2WD",
+      "body": "SUV",
+      "transmission": "AC60E / 6AT",
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_DRIVETRAIN_AND_TRANSMISSION_LINEUP",
+      "source_ids": [
+        "toyota_fortuner_model_code_lineup_2017",
+        "toyota_fortuner_ph_2020_spec"
+      ],
+      "notes": "Toyota service-manual grade letters are category/class codes, not official marketing grade names. Model-code variants remain separate records; the family grouping is for shared engine/drivetrain/transmission only. The 2022 AU GUN156R-STTHXQ record reports ATM 6F; AC60F is the Toyota manual's GUN156R 4WD 6AT family code, not a separately decoded suffix for STTHXQ.",
+      "model_code_variants": [
+        {
+          "model_code": "TGN166L-SDTSKM",
+          "market_scope": "Philippines",
+          "grade_class": "Standard",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN166L-SDTLKV",
+          "market_scope": "GCC",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN166L-STTLKV",
+          "market_scope": "GCC",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN166R-SNTSKN",
+          "market_scope": "South Africa/Africa",
+          "grade_class": "Standard",
+          "steering_position": "RHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN166L-SZTLKZ",
+          "market_scope": "Egypt",
+          "grade_class": "Low",
+          "steering_position": "LHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN166R-SDTMK",
+          "market_scope": "General countries",
+          "grade_class": "Middle",
+          "steering_position": "RHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        },
+        {
+          "model_code": "TGN166R-SDTHK",
+          "market_scope": "General countries",
+          "grade_class": "High",
+          "steering_position": "RHD",
+          "transmission_code": "AC60E",
+          "drivetrain": "2WD",
+          "code_source": "toyota_fortuner_model_code_lineup_2017",
+          "exact_code_production_period": null
+        }
+      ]
     }
   ],
   "sources": {
@@ -3062,7 +3898,112 @@
       "url": "https://github.com/fredochie21/VinMerge-catalog/blob/enrich/evidence-pilot-jdm-2026-12-06/enrichment/research/master-evidence-2026-12-06-015.json",
       "locator": "MASTER-EVIDENCE-2026-12-06-015 / IMAGE-IDENTITY-TOYOTA_CAMRY-015",
       "market_scope": "2025 XV80 image candidate"
-    }
+    },
+    "toyota_fortuner_model_code_lineup_2017": [
+      "Toyota Service Manual N00150 (public manual mirror)",
+      {
+        "url": "https://jdmfsm.info/Auto/Japan/Toyota/Hilux/AN120%20Hilux%20(2015-)/2017%20Fortuner%20Hilux%20SR5%20GGN155%20GGN165%20GUN155%20GUN156%20GUN165%20GUN166%20Service%20Manual%20General%20(N00150)/N00150/manual/ncf/contents/NM1000000013XUX.html",
+        "locator": "Model-code decoding and regional model-line tables: basic model codes, drive, engine, steering, body, plant, shift, grade and destination; exact model-code/engine/transmission mappings for Australia, Philippines, GCC, South Africa/Africa, Egypt and General countries.",
+        "authority": "OEM_SERVICE_MANUAL_MIRROR"
+      }
+    ],
+    "toyota_fortuner_owner_manual_2016": [
+      "Toyota Motor Corporation owner manual (public manual mirror)",
+      {
+        "url": "https://toyotamanuals.com.au/docs/fortuner-owners-manual-oct-16-aug-17/",
+        "locator": "Fortuner GUN156 / 1GD-FTV: engine specification; oil capacity/ACEA C2/viscosity; coolant capacity/type; ATF WS; manual transmission oil; transfer/differential capacities; brake fluid; tyre/wheel sizes and torque; battery specific-gravity diagnostic ranges.",
+        "authority": "OEM_OWNER_MANUAL_MIRROR"
+      }
+    ],
+    "toyota_fortuner_service_book_2020": [
+      "Toyota Australia Warranty and Service booklet (public manual mirror)",
+      {
+        "url": "https://toyotamanuals.com.au/docs/hilux-warranty-service-booklet-may-20-current/",
+        "locator": "Coverage statement explicitly includes Fortuner GUN156 / 1GD-FTV; normal 6-month/10,000-km schedule; 24-month/40,000-km brake fluid/fuel filter; 96-month/160,000-km coolant; non-commercial fuel storage additional fuel-filter interval.",
+        "authority": "OEM_SERVICE_BOOK_MIRROR"
+      }
+    ],
+    "toyota_fortuner_ph_2024_spec": [
+      "Toyota Motor Philippines",
+      {
+        "url": "https://content.toyota.com.ph/uploads/vehicles/29/001_29_1716877245663_000.pdf#page=2",
+        "locator": "2024 Fortuner variant table: GR-S/LTD/Q 2.8 1GD-FTV, V/G 2.4 2GD-FTV; 6AT/6MT, 4x4/4x2, variant-specific output/torque and tyre sizes.",
+        "authority": "OEM_PRIMARY"
+      }
+    ],
+    "toyota_fortuner_ph_2020_spec": [
+      "Toyota Motor Philippines",
+      {
+        "url": "https://content.toyota.com.ph/uploads/vehicles/8/001_8_1580863075348_000.pdf#page=2",
+        "locator": "2020 Fortuner technical table: 1GD-FTV 2.8 4x4 AT; 2GD-FTV 2.4 4x2 AT/MT; 2TR-FE 2.7 4x2 AT; engine displacement/output/torque, 6-speed transmissions and tyre options.",
+        "authority": "OEM_PRIMARY"
+      }
+    ],
+    "toyota_ph_fortuner_2020_launch": [
+      "Toyota Motor Philippines",
+      {
+        "url": "https://toyota.com.ph/news/new-fortuner",
+        "locator": "2020 local model update; 1GD-FTV LTD/Q output 204 PS/500 Nm; 2GD-FTV V/G output 150 PS/400 Nm; variant positioning.",
+        "authority": "OEM_PRIMARY"
+      }
+    ],
+    "partsouq_fortuner_gun156_2022": [
+      "PartSouq Toyota EPC catalogue mirror",
+      {
+        "url": "https://partsouq.com/en/catalog/toyota/vehicle/GENERAL/2022/FORTUNER-SUV/GUN156R-STTHXQ/category/1/vin/MR0BA3FS401134389",
+        "locator": "Exact model code GUN156R-STTHXQ; 1GD-FTV; RHD Australia destination; ATM 6F; production window 2022-08 to 2023-07. Transmission assembly code not printed in this vehicle record.",
+        "authority": "EPC_MIRROR"
+      }
+    ],
+    "toyota_epc_fortuner_oil_filter_2022": [
+      "ToyotaEPC public catalogue mirror",
+      {
+        "url": "https://toyotaepc.com/toyota/fortuner-suv/GR/oil-filter?model_dir=6713E0",
+        "locator": "Oil filter element 90915-20003, MAIN from 08/2022 replacing 90915-TB001; 1GD-FTV and 2GD-FTV GUN15#/GUN16# application scope.",
+        "authority": "EPC_MIRROR"
+      }
+    ],
+    "toyota_epc_fortuner_fuel_filter_2022": [
+      "ToyotaEPC public catalogue mirror",
+      {
+        "url": "https://toyotaepc.com/toyota/fortuner-suv/GR/fuel-filter?model_dir=6713E0",
+        "locator": "Fuel filter assembly 23300-0L101 and element 23390-0L070 from 08/2022; includes 1GD/2GD GUN15# Kenya application and distinct RHD Thailand/Saudi scopes.",
+        "authority": "EPC_MIRROR"
+      }
+    ],
+    "toyota_epc_fortuner_air_filter_2024": [
+      "ToyotaEPC public catalogue mirror",
+      {
+        "url": "https://toyotaepc.com/toyota/fortuner-suv/GR/air-cleaner?model_dir=6713G0",
+        "locator": "Air cleaner filter element 17801-0L040 from 08/2024; 2GD-FTV GUN155 Kenya and 1GD-FTV GUN156 RHD scopes; RHD is not equated with Kenya market.",
+        "authority": "EPC_MIRROR"
+      }
+    ],
+    "toyota_gambia_fortuner_2_4gd": [
+      "Toyota by CFAO Gambia (original JDM source batch record)",
+      {
+        "url": "https://www.toyota.gm/media/gamme/modeles/files/FP_967_Fortuner_2.4GD_CFAO_en_BD-1.pdf",
+        "locator": "2.4GD Fortuner distributor specification: 2,393 cc, 110 kW, 400 Nm, 4x4, 6-speed automatic and 265/65R17. Original PDF URL now redirects; extracted source record is preserved in MASTER-EVIDENCE-2026-12-06-052.",
+        "authority": "AUTHORIZED_DISTRIBUTOR_SPECIFICATION",
+        "retrieval_note": "Source-batch snapshot retained; original public PDF URL currently redirects."
+      }
+    ],
+    "mann_fortuner_2010_mexico": [
+      "MANN-FILTER 2024 application catalogue",
+      {
+        "url": "https://content21.blob.core.windows.net/web-hosting/clients/mann-hummel/estore/catalogs/2024/2024%20Mann%20Filter%20Catalog.pdf",
+        "locator": "2010 Mexico Toyota Fortuner 2TR-FE application candidate and MANN W7015 filter; supplier catalogue only, no Toyota OE cross-reference.",
+        "authority": "AFTERMARKET_APPLICATION_CATALOGUE"
+      }
+    ],
+    "commons_toyota_fortuner_legender_2025": [
+      "Wikimedia Commons / Ethan Llamas",
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_x_Attitude_Black_Mica.jpg",
+        "locator": "File description, exact GUN156 Legender 2.8 LTD 4x4 variant, capture date 26 October 2025, author, 3,222×2,148 px, CC BY-SA 4.0 license terms and SHA-1.",
+        "authority": "RIGHTS_METADATA_SOURCE"
+      }
+    ]
   },
   "limitations": [
     "A profile documents a manufacturer or catalogue configuration family, not every trim, build month, destination, steering position, gearbox or VIN-level application.",
@@ -3070,8 +4011,9 @@
     "No part fitment has been created from these vehicle configuration records.",
     "Toyota's 1997 Hilux heritage page contains a conflicting/misaligned LN147 engine table cell; the corrected LN147 value is retained with the conflicting source noted.",
     "Production eligibility remains false for every profile.",
-    "Batch 003 canonical scope includes all 38 Toyota models in the authoritative gap ledger. The five requested families have configuration profiles; the other 33 remain explicitly queued, preventing an incomplete manufacturer count from being mistaken for full Toyota coverage.",
-    "Ten additional Toyota canonical models now have evidence-only representative Japan profiles. These are partial generation/grade snapshots, not exhaustive export-market coverage or vehicle-level decoding. Alphard and Vellfire, and Noah and Voxy, remain separate canonical model identities."
+    "Batch 003 has 23 of 38 canonical Toyota models with evidence profiles after this Fortuner increment; 15 remain in the unprofiled queue. Profiles remain research-only and require independent review.",
+    "Ten additional Toyota canonical models now have evidence-only representative Japan profiles. These are partial generation/grade snapshots, not exhaustive export-market coverage or vehicle-level decoding. Alphard and Vellfire, and Noah and Voxy, remain separate canonical model identities.",
+    "Fortuner increment: 10 configuration-family profiles preserve 46 exact model-code variants across 1GD-FTV, 2GD-FTV and 2TR-FE; manufacturer-approved 1GD GUN156 maintenance data is scope-limited; 4 OEM EPC part numbers are recorded without fitment approval; one exact CC BY-SA 4.0 photograph is rights-reviewed but not mirrored."
   ],
   "canonical_models": [
     {
@@ -3138,7 +4080,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_FORTUNER",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "PROFILED_PENDING_REVIEW"
     },
     {
       "canonical_model_id": "TOYOTA_HARRIER",
@@ -3235,7 +4177,6 @@
     "TOYOTA_C_HR",
     "TOYOTA_DYNA",
     "TOYOTA_FJ_CRUISER",
-    "TOYOTA_FORTUNER",
     "TOYOTA_INNOVA",
     "TOYOTA_MARK_X",
     "TOYOTA_PREMIO",
@@ -4449,6 +5390,21 @@
       "status": "OEM_OWNER_MANUAL_REFERENCE",
       "production_eligible": false,
       "notes": "Toyota recommends cleaning about every 25,000 km for high-use or high-dust/traffic conditions; this is cleaning of the traction-battery cooling intake filter, not battery replacement."
+    },
+    {
+      "model_id": "TOYOTA_FORTUNER",
+      "profile_key": "TOYOTA_FORTUNER_GUN155_2GDFTV_4WD_6AT_GCC_001",
+      "category": "TYRE_SIZE_REFERENCE",
+      "engine": "2GD-FTV (high-confidence triangulation; Gambia brochure prints 2.4GD badge, not engine code)",
+      "tyre_size": "265/65R17",
+      "drivetrain": "4x4",
+      "transmission": "6-speed automatic",
+      "market_scope": "Gambia distributor specification",
+      "source_id": "toyota_gambia_fortuner_2_4gd",
+      "source_locator": "2.4GD 4x4 automatic specification; 265/65R17",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Distributor specification only; no tyre pressure, load/speed index, wheel width or exact full model-code suffix. Do not apply to all 2GD Fortuner variants."
     }
   ],
   "images": [
@@ -4555,8 +5511,28 @@
       "sha1": "c1458acdbfb839b05dc9da1857ed623a53c90895",
       "status": "PENDING_REVIEW",
       "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_FORTUNER",
+      "profile_key": "TOYOTA_FORTUNER_GUN156_1GDFTV_4WD_6AT_MULTI_001",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_x_Attitude_Black_Mica.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Toyota_Fortuner_GUN156_Legender_2.8_LTD_4x4_Platinum_White_Pearl_x_Attitude_Black_Mica.jpg",
+      "file_title": "Toyota Fortuner GUN156 Legender 2.8 LTD 4x4 Platinum White Pearl x Attitude Black Mica.jpg",
+      "creator": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Ethan Llamas, 'Toyota Fortuner GUN156 Legender 2.8 LTD 4x4 Platinum White Pearl x Attitude Black Mica.jpg', Wikimedia Commons.",
+      "commercial_use": "Permitted with attribution and share-alike; link the license, indicate modifications, and do not imply Toyota or photographer endorsement.",
+      "visual_match_status": "GUN156_LEGENDER_2_8_LTD_4X4_EXACT_VARIANT_MATCH",
+      "commercial_rights_status": "CC_BY_SA_4_0_TERMS_REVIEWED_ATTRIBUTION_SHAREALIKE_REQUIRED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "local_asset_copy": false,
+      "sha1": "eb60cce636a8726d24d3d16619df910470c5f354",
+      "sha256": null,
+      "notes": "Exact variant and license terms reviewed; local image copy not yet mirrored into repository."
     }
   ],
   "last_updated": "2026-12-12",
-  "last_updated_by": "research_batch_toyota_camry_2026_12_12"
+  "last_updated_by": "research_continuation"
 }
