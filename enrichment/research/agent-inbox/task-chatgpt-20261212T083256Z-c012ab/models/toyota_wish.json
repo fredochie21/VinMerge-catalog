@@ -335,7 +335,8 @@
         }
       ],
       "unresolved": [
-        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note.",
+        "2015 owner-manual data applies only to the second-generation Wish 2015-05–2017-11 configurations listed; retain separate ZNE/ANE and earlier ZGE manual evidence."
       ]
     },
     "regional_relevance": {
@@ -674,6 +675,14 @@
           "market": "Rwanda",
           "cadence": "Annual health/safety check; intermediate check annually/10,000 km normal or 5,000 km severe",
           "classification": "REGIONAL_DISTRIBUTOR_CHECK_CADENCE"
+        },
+        {
+          "source_id": "toyota_wish_om_2015",
+          "locator": "p.257",
+          "market": "Japan",
+          "task": "Tyre pressure inspection",
+          "interval": "monthly minimum; low-profile tyres every 2 weeks or before long trips",
+          "classification": "OEM_OWNER_MANUAL_TYRE_INSPECTION_NOT_PERIODIC_SERVICE"
         }
       ],
       "unresolved": [
@@ -682,7 +691,8 @@
         "Owner manual directs periodic schedule to separate Maintenance Note; no engine oil replacement interval in this manual.",
         "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
         "2012 owner manual refers scheduled maintenance to separate Maintenance Note; no model-specific engine-oil replacement interval is published in this manual.",
-        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table.",
+        "2015 manual's periodic maintenance schedule remains in separate Maintenance Note; no engine-oil interval extracted."
       ]
     },
     "fluids_engine_trans": {
@@ -746,6 +756,48 @@
           },
           "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY",
           "note": "Reference capacity only; replacement directed to Toyota dealer."
+        },
+        {
+          "source_id": "toyota_wish_om_2015",
+          "locator": "p.360",
+          "market": "Japan",
+          "engine": "2ZR-FAE / 3ZR-FAE",
+          "oil": "Toyota Genuine Castle Motor Oil SN 0W-20, 5W-20, 5W-30, 10W-30 (API SN/RC, ILSAC GF-5)",
+          "capacity_l": {
+            "drain": 3.9,
+            "with_filter": 4.2
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_wish_om_2015",
+          "locator": "p.362",
+          "market": "Japan",
+          "transmission": "CVT",
+          "fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": {
+            "threeZR_FAE_FF": 8.7,
+            "twoZR_FAE_FF": 7.5,
+            "twoZR_FAE_4WD": 7.9
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY",
+          "note": "Revision-specific reference capacities; 2012 manual used Toyota CVT Fluid TC and different 2ZR capacities. Do not merge across manual revisions."
+        },
+        {
+          "source_id": "toyota_wish_om_2015",
+          "locator": "p.362",
+          "market": "Japan",
+          "rear_differential_fluid": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": 0.5,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_wish_om_2015",
+          "locator": "p.362",
+          "market": "Japan",
+          "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.8,
+          "applicability": "4WD only"
         }
       ],
       "unresolved": [
@@ -785,6 +837,25 @@
           "capacity_l": {
             "2ZR-FAE": 5.5,
             "3ZR-FAE": 5.5
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        },
+        {
+          "source_id": "toyota_wish_om_2015",
+          "locator": "p.362",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "twoZR_FAE": 5.5,
+            "threeZR_FAE": 5.5
           },
           "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
@@ -1098,6 +1169,41 @@
             "alloy": 19
           },
           "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_wish_om_2015",
+          "locator": "p.363",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "195/65R15 91S",
+              "wheel_size": "15x6J",
+              "drive": "FF",
+              "front_pressure_kpa": 230,
+              "rear_pressure_kpa": null
+            },
+            {
+              "size": "195/65R15 91S",
+              "wheel_size": "15x6J",
+              "drive": "4WD",
+              "front_pressure_kpa": 240,
+              "rear_pressure_kpa": null
+            },
+            {
+              "size": "195/60R16 89H",
+              "wheel_size": "16x6J",
+              "front_pressure_kpa": 230,
+              "rear_pressure_kpa": 230
+            },
+            {
+              "size": "215/50R17 91V",
+              "wheel_size": "17x7J",
+              "front_pressure_kpa": 220,
+              "rear_pressure_kpa": 220
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA_PARTIAL",
+          "note": "The May 2015 extraction yields separate front pressures for 195/65R15 FF/4WD but does not expose a rear-pressure cell; rear values left null. The 2012 manual remains separately scoped and must not be silently carried forward."
         }
       ],
       "unresolved": [
@@ -1199,7 +1305,8 @@
     "toyotaepc_wish_ignition",
     "partsouq_wish_ignition",
     "commons_wish_ae20_2014",
-    "toyota_wish_factory_wheels_2012"
+    "toyota_wish_factory_wheels_2012",
+    "toyota_wish_om_2015"
   ],
   "source_registry": {
     "wish": {
@@ -1326,6 +1433,17 @@
     "toyota_wish_factory_wheels_2012": {
       "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_wish_169432.pdf",
       "title": "Toyota Japan factory tyre/wheel specification FAQ — Wish 2012-04"
+    },
+    "toyota_wish_om_2015": {
+      "url": "https://manual.toyota.jp/pdf/wish/wish_201505.pdf",
+      "title": "Toyota Wish Owner's Manual, May 2015 revision, Toyota Japan",
+      "scope": "Japan second-generation Wish 2015-05 to 2017-11; 2ZR-FAE 1.8L FF/4WD and 3ZR-FAE 2.0L FF where listed; not earlier ZNE/ANE or export-market variants.",
+      "locators": [
+        "p.360 engine oil refill capacity and grades",
+        "p.362 coolant, CVT fluid, rear differential and transfer capacities",
+        "p.363 tyre size, wheel width and cold pressure",
+        "p.364+ tyre pressure inspection and vehicle code applicability"
+      ]
     }
   },
   "unresolved_exceptions": [

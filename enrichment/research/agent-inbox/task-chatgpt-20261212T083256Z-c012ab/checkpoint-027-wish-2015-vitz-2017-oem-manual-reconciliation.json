@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_WISH_2015_AND_VITZ_2017_OEM_MANUAL_RECONCILIATION_027_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "988f7c339a23d0c3aeac5d04e38ee71dc537d944",
+  "sources": [
+    {
+      "source_id": "toyota_wish_om_2015",
+      "url": "https://manual.toyota.jp/pdf/wish/wish_201505.pdf",
+      "market": "Japan",
+      "revision": "2015-05",
+      "locators": [
+        "p.360",
+        "p.362",
+        "p.363"
+      ]
+    },
+    {
+      "source_id": "toyota_vitz_om_2017",
+      "url": "https://manual.toyota.jp/pdf/vitz/vitz_201709.pdf",
+      "market": "Japan",
+      "revision": "2017-09",
+      "locators": [
+        "pp.421-423",
+        "p.425",
+        "p.426",
+        "pp.428-430"
+      ]
+    }
+  ],
+  "findings": {
+    "wish": {
+      "oil_capacity_l": {
+        "drain": 3.9,
+        "with_filter": 4.2
+      },
+      "coolant_capacity_l": 5.5,
+      "cvf_fluid": "Toyota Genuine CVT Fluid FE",
+      "cvt_capacity_l": {
+        "threeZR_FAE_FF": 8.7,
+        "twoZR_FAE_FF": 7.5,
+        "twoZR_FAE_4WD": 7.9
+      },
+      "rear_diff_l": 0.5,
+      "transfer_l": 0.8,
+      "tyres": [
+        "195/65R15 91S on 15x6J; front pressure 230 kPa FF / 240 kPa 4WD, rear cells not extracted",
+        "195/60R16 89H on 16x6J at 230 kPa front/rear",
+        "215/50R17 91V on 17x7J at 220 kPa front/rear"
+      ],
+      "revision_conflict": "2012 manual listed CVT Fluid TC and 2ZR capacities 8.1/8.0 L; 2015 manual lists CVT Fluid FE and 7.5/7.9 L. Preserve by manual revision and exact vehicle build, no blanket substitution."
+    },
+    "vitz": {
+      "model_map": [
+        "KSP130/1KR-FE/FF",
+        "NSP130/1NR-FKE/FF",
+        "NSP135/1NR-FE/4WD",
+        "NCP131/1NZ-FE/FF"
+      ],
+      "oil_capacity_l": {
+        "1KR-FE": [
+          2.6,
+          2.8
+        ],
+        "1NR-FE": [
+          3.2,
+          3.4
+        ],
+        "1NZ-FE": [
+          3.4,
+          3.7
+        ],
+        "1NR-FKE": [
+          3.6,
+          3.8
+        ]
+      },
+      "coolant_l": {
+        "1KR-FE": 4.8,
+        "1NR-FE": 4.7,
+        "1NR-FKE": 4.9,
+        "1NZ-FE_AT": 5,
+        "1NZ-FE_MT": 4.8
+      },
+      "cvt_fluid": "Toyota Genuine CVT Fluid FE",
+      "cvt_capacity_l": {
+        "1KR-FE": 6.23,
+        "1NR-FE": 7.88,
+        "1NR-FKE": 6.42,
+        "1NZ-FE": 7.47
+      },
+      "manual_gear_oil": "Toyota Genuine MG Gear Oil Special II API GL-3 SAE 75W-90, 1.9 L",
+      "tyres": "Six Japan-market sizes with exact wheel width and front/rear pressure added to model package."
+    }
+  },
+  "limits": [
+    "Neither manual contains the model-specific periodic oil-change schedule; the separate Maintenance Note remains required.",
+    "Battery product group, CCA, chemistry and fitment remain governed by manufacturer application data and exact grade/stop-start equipment.",
+    "Wheel PCD, offset and centre bore are not supplied in these owner manuals; retain factory FAQ and EPC evidence separately.",
+    "Wish 2015 195/65R15 rear pressure cell was not extracted and remains null."
+  ],
+  "controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}

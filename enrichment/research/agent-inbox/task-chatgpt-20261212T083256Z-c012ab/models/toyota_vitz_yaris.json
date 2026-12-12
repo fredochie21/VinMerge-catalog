@@ -126,6 +126,48 @@
         "toyota_vitz_hybrid_ucar_2017"
       ],
       "configuration_status": "OEM_TOYOTA_SPECIFICATION_AND_UCAR_VERIFIED"
+    },
+    {
+      "profile_key": "TOYOTA_VITZ_XP130_JP_2017_2019_KSP130_NSP130_NSP135_NCP131",
+      "market": "Japan",
+      "production_period": "2017-09 manual revision through XP130 final production; exact build month/grade required",
+      "model_generation": "XP130 third generation facelift",
+      "model_codes": [
+        "KSP130",
+        "NSP130",
+        "NSP135",
+        "NCP131"
+      ],
+      "engine_drive_map": [
+        {
+          "model_code": "KSP130",
+          "engine": "1KR-FE",
+          "displacement_l": 1,
+          "drive": "FF"
+        },
+        {
+          "model_code": "NSP130",
+          "engine": "1NR-FKE",
+          "displacement_l": 1.3,
+          "drive": "FF"
+        },
+        {
+          "model_code": "NSP135",
+          "engine": "1NR-FE",
+          "displacement_l": 1.3,
+          "drive": "4WD"
+        },
+        {
+          "model_code": "NCP131",
+          "engine": "1NZ-FE",
+          "displacement_l": 1.5,
+          "drive": "FF"
+        }
+      ],
+      "transmission": "CVT or 5MT by grade; exact transmission model code not stated in the owner's manual table",
+      "source_id": "toyota_vitz_om_2017",
+      "locator": "p.430",
+      "status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE_MAP"
     }
   ],
   "slice_evidence": {
@@ -290,7 +332,8 @@
       "status": "PARTIAL",
       "claims": [],
       "unresolved": [
-        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note.",
+        "2017 manual explicitly covers KSP130/NSP130/NSP135/NCP131 petrol variants; NHP130 hybrid remains under separate hybrid specifications and battery evidence."
       ]
     },
     "regional_relevance": {
@@ -441,6 +484,40 @@
             "modules": 20,
             "capacity_ah": 6.5
           }
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "p.430",
+          "market": "Japan",
+          "model_codes": [
+            "KSP130",
+            "NSP130",
+            "NSP135",
+            "NCP131"
+          ],
+          "engine_drive_map": [
+            {
+              "model_code": "KSP130",
+              "engine": "1KR-FE",
+              "drive": "FF"
+            },
+            {
+              "model_code": "NSP130",
+              "engine": "1NR-FKE",
+              "drive": "FF"
+            },
+            {
+              "model_code": "NSP135",
+              "engine": "1NR-FE",
+              "drive": "4WD"
+            },
+            {
+              "model_code": "NCP131",
+              "engine": "1NZ-FE",
+              "drive": "FF"
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE_MAP"
         }
       ],
       "unresolved": [
@@ -528,6 +605,14 @@
           "market": "Rwanda",
           "cadence": "Annual health/safety check; intermediate check annually/10,000 km normal or 5,000 km severe",
           "classification": "REGIONAL_DISTRIBUTOR_CHECK_CADENCE"
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "p.309",
+          "market": "Japan",
+          "task": "Tyre pressure inspection",
+          "interval": "monthly minimum; low-profile tyres every 2 weeks or before long trips",
+          "classification": "OEM_OWNER_MANUAL_TYRE_INSPECTION_NOT_PERIODIC_SERVICE"
         }
       ],
       "unresolved": [
@@ -535,7 +620,8 @@
         "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
         "Engine oil replacement schedule is in separate Maintenance Note; not published in this manual.",
         "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
-        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table.",
+        "2017 manual's periodic maintenance schedule is separate; no engine-oil replacement interval extracted."
       ]
     },
     "fluids_engine_trans": {
@@ -590,6 +676,70 @@
           "rear_differential_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
           "capacity_l": 0.5,
           "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "pp.421-423",
+          "market": "Japan",
+          "oil": "Toyota Genuine Castle Motor Oil SN 0W-20 / 5W-30 for 1KR-FE, 1NR-FE, 1NZ-FE; 1NR-FKE 0W-16 / 0W-20 / 5W-30",
+          "capacity_l": {
+            "1KR-FE": {
+              "drain": 2.6,
+              "with_filter": 2.8
+            },
+            "1NR-FE": {
+              "drain": 3.2,
+              "with_filter": 3.4
+            },
+            "1NZ-FE": {
+              "drain": 3.4,
+              "with_filter": 3.7
+            },
+            "1NR-FKE": {
+              "drain": 3.6,
+              "with_filter": 3.8
+            }
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "p.425",
+          "market": "Japan",
+          "transmission": "CVT",
+          "fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": {
+            "1KR-FE": 6.23,
+            "1NR-FE": 7.88,
+            "1NR-FKE": 6.42,
+            "1NZ-FE": 7.47
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY",
+          "note": "Reference capacities; Toyota directs replacement to dealer."
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "p.426",
+          "market": "Japan",
+          "transmission": "Manual",
+          "fluid": "Toyota Genuine MG Gear Oil Special II API GL-3 SAE 75W-90",
+          "capacity_l": 1.9
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "p.426",
+          "market": "Japan",
+          "transfer_fluid": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": 0.45,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "p.426",
+          "market": "Japan",
+          "rear_differential_fluid": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": 0.5,
+          "applicability": "4WD only"
         }
       ],
       "unresolved": [
@@ -617,6 +767,28 @@
             "1NZ-FE_AT": 5,
             "1NZ-FE_MT": 4.8
           }
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "p.425",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "1KR-FE": 4.8,
+            "1NR-FE": 4.7,
+            "1NR-FKE": 4.9,
+            "1NZ-FE_AT": 5,
+            "1NZ-FE_MT": 4.8
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -995,6 +1167,51 @@
             "alloy": 19
           },
           "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_vitz_om_2017",
+          "locator": "pp.428-429",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "165/70R14 81S",
+              "wheel_size": "14x5J",
+              "front_kpa": 250,
+              "rear_kpa": 240
+            },
+            {
+              "size": "175/70R14 84S",
+              "wheel_size": "14x5J",
+              "front_kpa": 250,
+              "rear_kpa": 240
+            },
+            {
+              "size": "175/65R15 84H",
+              "wheel_size": "15x5.5J",
+              "front_kpa": 230,
+              "rear_kpa": 220
+            },
+            {
+              "size": "185/60R15 84H",
+              "wheel_size": "15x5.5J",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            },
+            {
+              "size": "195/50R16 84V",
+              "wheel_size": "16x6J",
+              "front_kpa": 220,
+              "rear_kpa": 200
+            },
+            {
+              "size": "205/45R17 84W",
+              "wheel_size": "17x7J",
+              "front_kpa": 220,
+              "rear_kpa": 220
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA",
+          "note": "Manual p.430 maps model codes to engines/drivetrain but does not map every tyre size to exact grade; use the corresponding Toyota factory tyre FAQ and door placard."
         }
       ],
       "unresolved": [
@@ -1084,7 +1301,8 @@
     "partsouq_wish_ignition",
     "toyota_vitz_factory_wheels_2012",
     "toyota_vitz_factory_wheels_2014",
-    "toyota_vitz_factory_wheels_2017"
+    "toyota_vitz_factory_wheels_2017",
+    "toyota_vitz_om_2017"
   ],
   "source_registry": {
     "vitz": {
@@ -1233,6 +1451,18 @@
     "toyota_vitz_factory_wheels_2017": {
       "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_vitz_0189680_2.pdf",
       "title": "Toyota Japan factory tyre/wheel FAQ — Vitz 2017-01"
+    },
+    "toyota_vitz_om_2017": {
+      "url": "https://manual.toyota.jp/pdf/vitz/vitz_201709.pdf",
+      "title": "Toyota Vitz Owner's Manual, September 2017 revision, Toyota Japan",
+      "scope": "Japan XP130 petrol variants KSP130 1KR-FE FF; NSP130 1NR-FKE FF; NSP135 1NR-FE 4WD; NCP131 1NZ-FE FF. Hybrid NHP130 is excluded from this petrol manual.",
+      "locators": [
+        "pp.421-423 engine oil grade and refill capacities",
+        "p.425 Toyota SLLC and CVT fluid capacities",
+        "pp.426-427 manual gearbox/transfer/differential fluids",
+        "pp.428-429 tyre sizes, wheels and pressures",
+        "p.430 model-code/engine/drivetrain table"
+      ]
     }
   },
   "unresolved_exceptions": [
