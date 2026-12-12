@@ -6218,6 +6218,642 @@
       }
     },
     {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "canonical_model_ids": [
+        "TOYOTA_CAMRY"
+      ],
+      "profile_key": "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+      "derived_record_ref": "sha256:cb1c84f2956dec1333d9332a3d272f6edb7bf3886276e331523a77e103d72b05",
+      "derived_record_sha256": "cb1c84f2956dec1333d9332a3d272f6edb7bf3886276e331523a77e103d72b05",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_CAMRY": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_CAMRY-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "カムリ",
+              "engine": "A25A\n（内燃機関）\n3NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 102,
+                "source_model_label": "カムリ",
+                "manufacturer_type_approval_code": "6AA-AXVH70",
+                "engine_code_as_reported": "A25A\n（内燃機関）\n3NM\n（電動機）",
+                "displacement_l": 2.487,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0013,0014",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Camry",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q500035",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Camry",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_CAMRY-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "CAMRY",
+              "engine": "2AR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 14,
+                "source_frame_as_reported": "AVV50",
+                "source_type_code": "DAA-AVV50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 2500,
+                "build_from": "2011-09",
+                "build_to": "2017-07",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "2AR-FXE"
+            ],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Camry Hybrid",
+              "engine": "A25A-FXS",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89454,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB180",
+                "type_as_reported": "XV7",
+                "variant": "AXVH71L-AEXDBW",
+                "version": null,
+                "vin_prefix": "JTNB2.HK.........",
+                "approval_date": "2020-10-12",
+                "selection_method": "prior_reviewed_swiss_approval"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XV50 / ninth-generation",
+        "market_scope": "Japan",
+        "production_period": "2011-09 to 2017-07",
+        "model_codes": [
+          "AVV50",
+          "DAA-AVV50-AEXNB(L)",
+          "DAA-AVV50-AEXNB(G)"
+        ],
+        "engine": {
+          "code": "2AR-FXE",
+          "displacement_cc": 2493,
+          "cylinders": 4,
+          "configuration": "Inline-4 petrol hybrid"
+        },
+        "transmission": {
+          "code": null,
+          "description": "Hybrid transaxle; exact code not established"
+        },
+        "drivetrain": null,
+        "body": "4-door sedan",
+        "source_ids": [
+          "toyota_camry_avv50_lineage",
+          "vic_camry_avv50_filters",
+          "toyota_camry_avv50_oil_filter_epc",
+          "toyota_camry_avv50_air_filter_epc"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "canonical_model_ids": [
+        "TOYOTA_CAMRY"
+      ],
+      "profile_key": "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+      "derived_record_ref": "sha256:329ceaa0d6e4c941a0a4ca2ab409c65f9357947b1a9306edc5df510c20619db8",
+      "derived_record_sha256": "329ceaa0d6e4c941a0a4ca2ab409c65f9357947b1a9306edc5df510c20619db8",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_CAMRY": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_CAMRY-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "カムリ",
+              "engine": "A25A\n（内燃機関）\n3NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 102,
+                "source_model_label": "カムリ",
+                "manufacturer_type_approval_code": "6AA-AXVH70",
+                "engine_code_as_reported": "A25A\n（内燃機関）\n3NM\n（電動機）",
+                "displacement_l": 2.487,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0013,0014",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Camry",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q500035",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Camry",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_CAMRY-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "CAMRY",
+              "engine": "2AR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 14,
+                "source_frame_as_reported": "AVV50",
+                "source_type_code": "DAA-AVV50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 2500,
+                "build_from": "2011-09",
+                "build_to": "2017-07",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Camry Hybrid",
+              "engine": "A25A-FXS",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89454,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB180",
+                "type_as_reported": "XV7",
+                "variant": "AXVH71L-AEXDBW",
+                "version": null,
+                "vin_prefix": "JTNB2.HK.........",
+                "approval_date": "2020-10-12",
+                "selection_method": "prior_reviewed_swiss_approval"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "A25A-FXS"
+            ],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XV70",
+        "market_scope": "Japan",
+        "production_period": "2017-07 to 2023-12; 2020-08 phase documented",
+        "model_codes": [
+          "AXVH70",
+          "6AA-AXVH70"
+        ],
+        "engine": {
+          "code": "A25A-FXS",
+          "displacement_cc": 2487,
+          "cylinders": 4
+        },
+        "transmission": {
+          "code": "P710",
+          "description": "e-CVT; P710 evidenced only in Europe AXVH70/71 service information"
+        },
+        "drivetrain": "2WD / FF",
+        "body": "4-door sedan",
+        "source_ids": [
+          "toyota_camry_2020_jp_owner_manual",
+          "toyota_camry_2020_jp_brochure",
+          "toyota_camry_2020_jp_ucar",
+          "toyota_camry_2022_jp_ucar",
+          "toyota_camry_p710_service_manual"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "canonical_model_ids": [
+        "TOYOTA_CAMRY"
+      ],
+      "profile_key": "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
+      "derived_record_ref": "sha256:3f09200af39d3a2611bc5152bb2941214350c18260a6cf15424d02950d1b4a74",
+      "derived_record_sha256": "3f09200af39d3a2611bc5152bb2941214350c18260a6cf15424d02950d1b4a74",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_CAMRY": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_CAMRY-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "カムリ",
+              "engine": "A25A\n（内燃機関）\n3NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 102,
+                "source_model_label": "カムリ",
+                "manufacturer_type_approval_code": "6AA-AXVH70",
+                "engine_code_as_reported": "A25A\n（内燃機関）\n3NM\n（電動機）",
+                "displacement_l": 2.487,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0013,0014",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Camry",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q500035",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Camry",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_CAMRY-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "CAMRY",
+              "engine": "2AR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 14,
+                "source_frame_as_reported": "AVV50",
+                "source_type_code": "DAA-AVV50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 2500,
+                "build_from": "2011-09",
+                "build_to": "2017-07",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Camry Hybrid",
+              "engine": "A25A-FXS",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89454,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB180",
+                "type_as_reported": "XV7",
+                "variant": "AXVH71L-AEXDBW",
+                "version": null,
+                "vin_prefix": "JTNB2.HK.........",
+                "approval_date": "2020-10-12",
+                "selection_method": "prior_reviewed_swiss_approval"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "A25A-FXS"
+            ],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XV70",
+        "market_scope": "Japan",
+        "production_period": "2017-07 to 2023-12; 2020-08 phase documented",
+        "model_codes": [
+          "AXVH75",
+          "6AA-AXVH75"
+        ],
+        "engine": {
+          "code": "A25A-FXS",
+          "displacement_cc": 2487,
+          "cylinders": 4
+        },
+        "transmission": {
+          "code": null,
+          "description": "e-CVT; exact transaxle code not asserted"
+        },
+        "drivetrain": "E-Four / electric 4WD",
+        "body": "4-door sedan",
+        "source_ids": [
+          "toyota_camry_2020_jp_owner_manual",
+          "toyota_camry_2020_jp_brochure",
+          "toyota_camry_2020_jp_ucar_efour",
+          "toyota_camry_2022_jp_ucar_efour"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "canonical_model_ids": [
+        "TOYOTA_CAMRY"
+      ],
+      "profile_key": "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001",
+      "derived_record_ref": "sha256:7788476683414677fb1f8060023c60c2740eb7e8e9baa47d5fd93f3d29a2b908",
+      "derived_record_sha256": "7788476683414677fb1f8060023c60c2740eb7e8e9baa47d5fd93f3d29a2b908",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_CAMRY": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_CAMRY-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "カムリ",
+              "engine": "A25A\n（内燃機関）\n3NM\n（電動機）",
+              "source_ids": [
+                "mlit-2022-mlit-gas"
+              ],
+              "claims": {
+                "source_sheet": "トヨタ",
+                "source_row_1_based": 102,
+                "source_model_label": "カムリ",
+                "manufacturer_type_approval_code": "6AA-AXVH70",
+                "engine_code_as_reported": "A25A\n（内燃機関）\n3NM\n（電動機）",
+                "displacement_l": 2.487,
+                "transmission_as_reported": "CVT\n(E)",
+                "type_classification": "0013,0014",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Camry",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q500035",
+                "wikidata_class": "car model series",
+                "wikidata_label": "Toyota Camry",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_CAMRY-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "CAMRY",
+              "engine": "2AR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 14,
+                "source_frame_as_reported": "AVV50",
+                "source_type_code": "DAA-AVV50",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 2500,
+                "build_from": "2011-09",
+                "build_to": "2017-07",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Camry Hybrid",
+              "engine": "A25A-FXS",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 89454,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1TB180",
+                "type_as_reported": "XV7",
+                "variant": "AXVH71L-AEXDBW",
+                "version": null,
+                "vin_prefix": "JTNB2.HK.........",
+                "approval_date": "2020-10-12",
+                "selection_method": "prior_reviewed_swiss_approval"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "A25A-FXS"
+            ],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "XV70",
+        "market_scope": "General catalogue / Australia destination / RHD",
+        "production_period": "2020-08 to 2021-02",
+        "model_codes": [
+          "AXVH70R-AEXDBQ",
+          "AXVH70R",
+          "AXVH70"
+        ],
+        "engine": {
+          "code": "A25A-FXS",
+          "catalogue_code_as_reported": "A25AF",
+          "displacement_cc": 2487,
+          "cylinders": 4
+        },
+        "transmission": {
+          "code": null,
+          "description": "CVT; exact transaxle code not stated"
+        },
+        "drivetrain": null,
+        "body": "4-door sedan",
+        "source_ids": [
+          "toyota_camry_rhd_partsouq_2020",
+          "toyota_camry_2020_jp_owner_manual",
+          "toyota_camry_2020_jp_brochure"
+        ]
+      }
+    },
+    {
       "manufacturer_batch_path": "enrichment/research/nissan-export-configurations-batch-004-2026-12-11.json",
       "canonical_model_id": "NISSAN_X_TRAIL",
       "canonical_model_ids": [
