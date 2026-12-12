@@ -160,7 +160,7 @@
       ]
     },
     "regional_relevance": {
-      "status": "PARTIAL",
+      "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
           "market": "Japan",
@@ -170,10 +170,19 @@
             "lineup2012",
             "coaster"
           ]
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km.",
+          "applicability": "Toyota Kenya dealer network inspection guidance; model-specific service requirements remain separate."
         }
       ],
       "unresolved": [
-        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred."
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+        "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda."
       ]
     },
     "provenance_confidence": {
@@ -356,11 +365,19 @@
           "market": "Kenya",
           "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
           "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
         }
       ],
       "unresolved": [
         "Do not generalize the 15,000 km/12 month oil+filter interval to all frame lengths, non-Japan markets or severe-duty schedules without matching maintenance note. Kenya dust/load/stop-start operation requires Toyota severe-condition schedule confirmation.",
-        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet."
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa."
       ]
     },
     "fluids_engine_trans": {
@@ -537,7 +554,8 @@
     "toyota_coaster_om_2024",
     "toyota_coaster_catalog_2024",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "toyota_kenya_service_check_2021"
   ],
   "source_registry": {
     "toyota75": {
@@ -594,6 +612,11 @@
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
       "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
       "scope": "Kenya local checklist recommends daily pre-operation checks and regular service every 6 months or 5,000 km. General regional service guidance, not model-specific OEM fluid interval."
+    },
+    "toyota_kenya_service_check_2021": {
+      "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
+      "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
+      "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
     }
   },
   "unresolved_exceptions": [

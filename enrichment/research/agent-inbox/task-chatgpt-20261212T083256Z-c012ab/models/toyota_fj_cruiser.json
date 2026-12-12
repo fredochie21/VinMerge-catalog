@@ -113,7 +113,7 @@
       ]
     },
     "regional_relevance": {
-      "status": "PARTIAL",
+      "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
           "market": "Japan",
@@ -122,10 +122,19 @@
             "fj",
             "fjlaunch"
           ]
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km.",
+          "applicability": "Toyota Kenya dealer network inspection guidance; model-specific service requirements remain separate."
         }
       ],
       "unresolved": [
-        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred."
+        "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
+        "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda."
       ]
     },
     "provenance_confidence": {
@@ -241,12 +250,20 @@
           "task": "Tyre rotation",
           "interval_km": 5000,
           "classification": "OEM_OWNER_MANUAL_MAINTENANCE_TASK_NOT_ENGINE_OIL_INTERVAL"
+        },
+        {
+          "source_id": "toyota_kenya_service_check_2021",
+          "market": "Kenya",
+          "cadence": "Annual health and safety check; intermediate inspection every year or 5,000km",
+          "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
+          "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km."
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
         "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
-        "Owner manual refers to separate Maintenance Note for periodic service; engine oil interval and severe-duty schedule not in this manual."
+        "Owner manual refers to separate Maintenance Note for periodic service; engine oil interval and severe-duty schedule not in this manual.",
+        "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa."
       ]
     },
     "fluids_engine_trans": {
@@ -411,7 +428,8 @@
     "toyota_fj_om_2010",
     "toyota_fj_u_car",
     "toyota_fj_gsj15w_fitment",
-    "gs_yuasa_fj_cruiser_battery_fitment"
+    "gs_yuasa_fj_cruiser_battery_fitment",
+    "toyota_kenya_service_check_2021"
   ],
   "source_registry": {
     "fj": {
@@ -453,6 +471,11 @@
       "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
       "title": "GS Yuasa official vehicle battery application database",
       "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
+    },
+    "toyota_kenya_service_check_2021": {
+      "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
+      "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
+      "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
     }
   },
   "unresolved_exceptions": [
