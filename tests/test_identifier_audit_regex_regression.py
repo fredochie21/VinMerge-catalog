@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-import validate_identifier_audit_snapshot as audit  # noqa: E402
+import validate_identifier_audit_snapshot as audit  # noqa: E402\nimport validate_audit_checkpoint as checkpoint  # noqa: E402
 
 
 class TransmissionRegexRegressionTests(unittest.TestCase):
@@ -37,6 +37,13 @@ class TransmissionRegexRegressionTests(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertIsNone(audit.GENERIC_TRANSMISSION.fullmatch(value))
 
+
+
+class AuditCheckpointSchemaRegressionTests(unittest.TestCase):
+    def test_wmi_validator_uses_accepted_master_field_name(self):
+        self.assertEqual(checkpoint.WMI_FIELD, "manufacturer_wmi_routing")
+        source = (ROOT / "scripts" / "generate_identifier_audit_register.py").read_text(encoding="utf-8")
+        self.assertIn('fields.get("manufacturer_wmi_routing", [])', source)
 
 if __name__ == "__main__":
     unittest.main()
