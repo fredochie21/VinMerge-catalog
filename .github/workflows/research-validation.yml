@@ -148,6 +148,18 @@ jobs:
           assert auris_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
           assert auris_package["production_eligible"] is False
           source_ids.update(auris_source_ids)
+          belta_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-belta-xp90-jp-variants-2026-12-12.json").read_text())
+          belta_source_ids = set(belta_package["source_register"])
+          assert belta_package["canonical_model_id"] == "TOYOTA_BELTA"
+          assert {x["engine_code"] for x in belta_package["configurations"]} == {"1KR-FE", "2SZ-FE", "2NZ-FE"}
+          assert {x["model_code"] for x in belta_package["configurations"]} == {"KSP92", "SCP92", "NCP96"}
+          assert belta_package["manufacturer_approved_maintenance"]["engine_oil"]["1KR-FE"]["oil_and_filter_l"] == 3.1
+          assert belta_package["manufacturer_approved_maintenance"]["coolant"]["1KR-FE"]["capacity_l"] == 4.8
+          assert belta_package["manufacturer_approved_maintenance"]["transmission_fluids"]["2WD_CVT"]["fluid_specification"] == "Toyota Genuine CVT Fluid TC"
+          assert belta_package["tyres_and_wheels"]["wheel_bolt_pattern"] == "4x100"
+          assert belta_package["photographic_asset"]["licenses"]
+          assert belta_package["production_eligible"] is False
+          source_ids.update(belta_source_ids)
           audit_register = json.loads((root / "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json").read_text())
           assert audit_register["resolution_summary"]["wmi_exception_rows"] == 83
           assert audit_register["resolution_summary"]["complete_wmi_resolved"] == 1
