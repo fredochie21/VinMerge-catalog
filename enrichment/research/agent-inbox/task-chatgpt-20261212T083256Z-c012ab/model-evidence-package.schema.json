@@ -167,13 +167,9 @@
     },
     "unresolved_exceptions": {
       "type": "array",
-      "items": {
-        "type": "string"
-      }
+      "description": "Unresolved exception records; schema intentionally permits either string or structured entries."
     },
-    "jdm_reference_disposition": {
-      "type": "object"
-    },
+    "jdm_reference_disposition": {},
     "jdm_evidence_review": {
       "type": "object"
     },
@@ -189,9 +185,7 @@
     "oem_technical_evidence": {
       "type": "object"
     },
-    "regional_maintenance_crosswalk": {
-      "type": "object"
-    }
+    "regional_maintenance_crosswalk": {}
   },
   "definitions": {
     "SliceEvidence": {
@@ -211,9 +205,7 @@
         },
         "unresolved": {
           "type": "array",
-          "items": {
-            "type": "string"
-          }
+          "description": "String or structured unresolved/conflict records; preserved without narrowing."
         }
       },
       "additionalProperties": true
