@@ -42,6 +42,39 @@
         "innova",
         "imv"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_INNOVA_CRYSTA_INDIA_2024_GUN142_2GD",
+      "generation": "Second-generation Innova Crysta India 2024/25 BS6 Phase 2",
+      "market_scope": [
+        "India"
+      ],
+      "production_period": "2024-08 manual revision onward",
+      "model_code_components": {
+        "basic_code": "GUN142",
+        "engine": "2GD-FTV",
+        "made_in_code": "X (India)",
+        "transmission_code": "M (5-speed manual)",
+        "destination_code": "X (India)",
+        "full_suffix": "unresolved"
+      },
+      "engine_code": "2GD-FTV",
+      "displacement_cc": 2393,
+      "power_ps": 150,
+      "torque_nm": 343,
+      "transmission": "5-speed manual",
+      "grades": [
+        "G",
+        "GX",
+        "GX+",
+        "VX",
+        "ZX"
+      ],
+      "source_ids": [
+        "toyota_innova_model_decoder_2024",
+        "toyota_bharat_innova_2024"
+      ],
+      "configuration_status": "OEM_MANUAL_MODEL_DECODER_AND_TOYOTA_BHARAT_SPEC_VERIFIED"
     }
   ],
   "slice_evidence": {
@@ -99,10 +132,48 @@
           "transmission": "5MT",
           "market": "Indonesia",
           "production_date": "2024-08"
+        },
+        {
+          "source_id": "toyota_innova_model_decoder_2024",
+          "locator": "p.10",
+          "codes": [
+            [
+              "TGN140",
+              "1TR-FE"
+            ],
+            [
+              "TGN141",
+              "2TR-FE"
+            ],
+            [
+              "GUN142",
+              "2GD-FTV"
+            ],
+            [
+              "GUN143",
+              "1GD-FTV"
+            ]
+          ],
+          "country_code": "X India",
+          "transmission_code": "M 5MT"
+        },
+        {
+          "source_id": "toyota_bharat_innova_2024",
+          "market": "India",
+          "basic_code": "GUN142",
+          "engine": "2GD-FTV",
+          "displacement_cc": 2393,
+          "grades": [
+            "G",
+            "GX",
+            "GX+",
+            "VX",
+            "ZX"
+          ]
         }
       ],
       "unresolved": [
-        "Other GUN143/ TGN140/TGN141 engine families are identified by Toyota manual decoder but exact per-grade chassis/market/date combinations still require EPC corroboration."
+        "Full type suffix has additional positions not decoded in retrieved page; India current Crysta is GUN142/2GD-FTV."
       ]
     },
     "oem_parts_context": {
@@ -277,10 +348,27 @@
           "steering": "RHD",
           "production_date": "2024-08",
           "status": "THIRD_PARTY_EPC_CORROBORATION"
+        },
+        {
+          "source_id": "toyota_bharat_innova_2024",
+          "market": "India",
+          "engine": "2GD-FTV",
+          "displacement_cc": 2393,
+          "power_ps": 150,
+          "torque_nm": 343,
+          "transmission": "5MT",
+          "grades": [
+            "G",
+            "GX",
+            "GX+",
+            "VX",
+            "ZX"
+          ],
+          "seats": "7/8; ZX 7"
         }
       ],
       "unresolved": [
-        "Do not infer the code suffix positions from incomplete VIN alone; use manufacturer plate and full model code. This 2024 Crysta decoder must not be retroactively applied to first-generation 2005 Innova profiles or later Zenix."
+        "Do not transfer older GUN143 1GD-FTV 2.8L or TGN140/TGN141 petrol data to current 2024 GUN142 diesel."
       ]
     },
     "maintenance_regional": {
@@ -324,41 +412,51 @@
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "Oil refill data are supplier estimates; transmission fluid type/capacity not verified.",
-        "Toyota Innova Crysta Aug 2024 manual located and code decoder verified; exact engine oil capacity/grade and transmission fluid capacity not recovered in accessible extracted text. Retain null; no supplier capacity promoted."
+        "2024 owner manual technical data table p.508 is referenced, but oil grade/capacity and transmission fluid table text could not be retrieved; no values inferred."
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls.",
-        "Exact coolant type/capacity not recovered from accessible Toyota manual extraction; retain null."
+        "2024 owner manual coolant capacity/specification table not extractable in this session."
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls.",
-        "No vehicle battery dimensions, chemistry, Ah or CCA recovered; retain null. Electronic-key battery is not the starter battery."
+        "No battery chemistry, size, Ah, CCA or polarity verified from the accessible 2024 manual text."
       ]
     },
     "tyres_wheels": {
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_INNOVA",
-          "ref": "TYRE-TOYOTA_INNOVA-052",
-          "source": "https://toyotamuar.com/wp-content/uploads/2024/06/Brochure-Innova.pdf",
-          "locator": "p.21 / Innova 2.0G AT and 2.0E AT / 1TR-FE",
-          "market": "Malaysia",
-          "size": "205/65R16",
-          "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+          "source_id": "toyota_bharat_innova_2024",
+          "market": "India",
+          "fitments": [
+            {
+              "grades": [
+                "G",
+                "GX",
+                "GX+"
+              ],
+              "size": "205/65 R16"
+            },
+            {
+              "grades": [
+                "VX",
+                "ZX"
+              ],
+              "size": "215/55 R17"
+            }
+          ],
+          "spare": "205/65 R16"
         }
       ],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Tyre pressures, wheel width, PCD, offset and centre bore not stated in retrieved spec sheet; owner manual pressure table remains unextracted."
       ]
     },
     "imagery_rights_cleared": {
@@ -392,7 +490,9 @@
     "toyota_innova_epc_2024",
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
-    "toyota_bharat_warranty"
+    "toyota_bharat_warranty",
+    "toyota_innova_model_decoder_2024",
+    "toyota_bharat_innova_2024"
   ],
   "source_registry": {
     "innova": {
@@ -429,6 +529,16 @@
       "url": "https://www.toyotabharat.com/q-service/warranty/",
       "title": "Toyota Bharat — Warranty and Free Maintenance Services",
       "scope": "India-only free-labour service visit programme; other models' second visit 10,000 km/1 year, third 20,000 km/2 years. Labour-only, not a full itemized maintenance schedule."
+    },
+    "toyota_innova_model_decoder_2024": {
+      "url": "https://ownersmanual-media.toyotabharat.com/innova-crysta-om-aug-2024-1.pdf#page=10",
+      "title": "Toyota Innova Crysta Owner Manual August 2024, model-code decoder p.10",
+      "scope": "Basic codes TGN140 1TR-FE, TGN141 2TR-FE, GUN142 2GD-FTV, GUN143 1GD-FTV; country, transmission and destination code maps."
+    },
+    "toyota_bharat_innova_2024": {
+      "url": "https://www.toyotabharat.com/showroom/innova-crysta/index.html",
+      "title": "Toyota Bharat official Innova Crysta 2024/25 grade specifications",
+      "scope": "G/GX/GX+/VX/ZX, 2.393L diesel, 150PS/343Nm, 5MT, tyre sizes by grade."
     }
   },
   "unresolved_exceptions": [
