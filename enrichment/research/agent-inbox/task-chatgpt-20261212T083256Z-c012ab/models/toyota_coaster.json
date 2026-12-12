@@ -491,10 +491,42 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "gs_yuasa_coaster_battery_fitment",
+          "market": "Japan",
+          "model_codes": [
+            "2KG-GDB60",
+            "2KG-GDB70",
+            "2KG-GDB80"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2023-03",
+          "standard": "105D31R x 2",
+          "cold": "105D31R x 2",
+          "product_spec_ref": "BATTERY-105D31R-GS-Y5-2024CAT",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_spec_ref": "BATTERY-105D31R-GS-Y5-2024CAT",
+          "capacity_ah_20hr": 84,
+          "capacity_ah_5hr": 68,
+          "cca_reported_a": 700,
+          "cca_confirmed": false,
+          "dimensions_mm": {
+            "length": 304,
+            "width": 171,
+            "case_height": 201,
+            "total_height": 222
+          },
+          "status": "PRODUCT_SPEC_CATALOGUE_REVISION_CONFLICT"
+        }
+      ],
       "unresolved": [
-        "Toyota Coaster 2024–2025 owner manual accessed; retrieved pages contain no battery case size, chemistry, Ah, CCA or polarity specification. Do not infer from battery voltage or alternator."
+        "Toyota Coaster 2024–2025 owner manual accessed; retrieved pages contain no battery case size, chemistry, Ah, CCA or polarity specification. Do not infer from battery voltage or alternator.",
+        "GS Yuasa Y5 105D31R/L catalogue lists 700A SAE CCA, while another GS Yuasa Y5 105D31L record in the crosswalk lists 655A SAE; do not publish a confirmed CCA until model/revision and test standard are reconciled. Confirm pair quantity, tray and wiring on vehicle."
       ]
     },
     "tyres_wheels": {
@@ -585,7 +617,9 @@
     "toyota_coaster_catalog_2024",
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
-    "toyota_kenya_service_check_2021"
+    "toyota_kenya_service_check_2021",
+    "gs_yuasa_coaster_battery_fitment",
+    "gs_yuasa_105d31r_product"
   ],
   "source_registry": {
     "toyota75": {
@@ -647,6 +681,16 @@
       "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
       "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
       "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "gs_yuasa_coaster_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%BA%EF%BD%B0%EF%BD%BD%EF%BE%80%EF%BD%B0",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan Coaster B60/B70/B80, 2KG-GDB60/GDB70/GDB80, 1GD-FTV, from 2023-03; standard and cold-climate battery 105D31R x2."
+    },
+    "gs_yuasa_105d31r_product": {
+      "url": "https://www.gs-yuasa.com/en/products/pdf/For_General_passenger_cars_and_Commercial_vehicles.pdf#page=5",
+      "title": "GS Yuasa Y5 battery product technical data, commercial vehicle range",
+      "scope": "Y5-105D31R/L product row; CCA reported as 700A SAE in this catalogue. Conflict with other GS Yuasa Y5 105D31L catalog record remains open."
     }
   },
   "unresolved_exceptions": [

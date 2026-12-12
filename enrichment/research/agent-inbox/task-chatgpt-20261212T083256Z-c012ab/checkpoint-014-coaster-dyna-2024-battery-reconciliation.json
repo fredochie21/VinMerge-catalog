@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_COASTER_DYNA_2024_BATTERY_APPLICATION_AND_PRODUCT_RECONCILIATION_014_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "fd791de96cef4cf4f50c06e64f54dc6ab275e313",
+  "sources": {
+    "coaster_gs_yuasa_application": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%BA%EF%BD%B0%EF%BD%BD%EF%BE%80%EF%BD%B0",
+      "scope": "2023-03 onward Japan 2KG-GDB60/GDB70/GDB80 1GD-FTV; 105D31R x2."
+    },
+    "coaster_gs_yuasa_product": {
+      "url": "https://www.gs-yuasa.com/en/products/pdf/For_General_passenger_cars_and_Commercial_vehicles.pdf#page=5",
+      "scope": "Y5 105D31R/L product specification row."
+    },
+    "dyna_furukawa_fitment": {
+      "url": "https://battery-search.oshiete-battery.com/search_list.php?maker=%E3%83%88%E3%83%A8%E3%82%BF",
+      "scope": "2024-06 Japan GDY231/GDY281 1GD-FTV and TRY230 1TR-FE spec A/B/C battery application."
+    },
+    "furukawa_battery_catalog": {
+      "url": "https://www.furukawadenchi.co.jp/products/car/pdf/car_carf.pdf#page=21",
+      "scope": "Altica and TTX truck battery product data."
+    }
+  },
+  "findings": {
+    "TOYOTA_COASTER": {
+      "battery_application": "GS Yuasa application table lists 2KG-GDB60/GDB70/GDB80 1GD-FTV from 2023-03 with 105D31R x2 standard and cold-climate. Battery quantity two is explicit.",
+      "product": "Y5 105D31R product row: 84Ah/20h, 68Ah/5h, dimensions 304x171x201mm case / 222mm total, 700A SAE CCA in one catalog. Another Y5 105D31L record in crosswalk lists 655A; CCA remains quarantined."
+    },
+    "TOYOTA_DYNA": {
+      "battery_application": "Furukawa application table lists 2DG/2PG-GDY231/GDY281 1GD-FTV (2024-06) spec A=105D31L x1; spec B=85D26L x2. For 3BF-TRY230 1TR-FE (2024-06), spec A=50D20L, B=55D23L, C=80D26L.",
+      "product_specs": "Furukawa catalogue: Altica 85D26L 55Ah/5h, 257x170x200/225mm; TTX-5L 85D26L 60Ah/5h same size; Altica 105D31L 64Ah/5h, 304x171x200/225mm; TTX-7L 105D31L 76Ah/5h same size; Altica 55D23L 52Ah/5h 230x169x200/225mm; Altica 80D26L 55Ah/5h 257x170x200/225mm. CCA not shown; 50D20L specs not found."
+    }
+  },
+  "conflicts": [
+    "GS Yuasa Y5 105D31R 700A SAE CCA vs another GS Yuasa Y5 105D31L 655A SAE CCA; not reconciled.",
+    "Furukawa JIS type codes do not uniquely identify Altica vs TTX product series; capacities differ for 85D26L and 105D31L.",
+    "TRY230 battery selection varies by manufacturer spec A/B/C; no single battery is safe to generalize."
+  ],
+  "unresolved": [
+    "No CCA for Furukawa 85D26L/105D31L/55D23L/80D26L in retrieved catalogue; 50D20L product details unavailable.",
+    "Confirm exact battery on vehicle label and tray, terminal layout, hold-down and wiring before ordering.",
+    "No battery chemistry/size for Dyna outside explicit Furukawa Japan 2024-06 rows."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false,
+    "fitment_approvals": 0,
+    "production_eligible": 0
+  }
+}

@@ -904,11 +904,118 @@
             "BATTERY-55D23L-GS-Y5"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "2DG-GDY231",
+            "2PG-GDY231"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2024-06",
+          "spec": "A",
+          "standard": "105D31L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "2WD 1-ton; battery fitted below passenger side cargo deck."
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "2DG-GDY231",
+            "2PG-GDY231"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2024-06",
+          "spec": "B",
+          "standard": "85D26L x2",
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "2WD 1-ton; dual battery layout."
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "2DG-GDY281",
+            "2PG-GDY281"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2024-06",
+          "spec": "A",
+          "standard": "105D31L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "4WD 1-ton; battery fitted below passenger side cargo deck."
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "2DG-GDY281",
+            "2PG-GDY281"
+          ],
+          "engine": "1GD-FTV 2.8L diesel",
+          "year_from": "2024-06",
+          "spec": "B",
+          "standard": "85D26L x2",
+          "status": "BATTERY_MANUFACTURER_APPLICATION",
+          "note": "4WD 1-ton; dual battery layout."
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "3BF-TRY230"
+          ],
+          "engine": "1TR-FE 2.0L petrol",
+          "year_from": "2024-06",
+          "spec": "A",
+          "standard": "50D20L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "3BF-TRY230"
+          ],
+          "engine": "1TR-FE 2.0L petrol",
+          "year_from": "2024-06",
+          "spec": "B",
+          "standard": "55D23L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "furukawa_dyna_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "3BF-TRY230"
+          ],
+          "engine": "1TR-FE 2.0L petrol",
+          "year_from": "2024-06",
+          "spec": "C",
+          "standard": "80D26L x1",
+          "status": "BATTERY_MANUFACTURER_APPLICATION"
+        },
+        {
+          "source_id": "battery-product-spec-crosswalk.json",
+          "product_spec_refs": [
+            "BATTERY-85D26L-FURUKAWA-ALTICA",
+            "BATTERY-85D26L-FURUKAWA-TTX5L",
+            "BATTERY-105D31L-FURUKAWA-ALTICA",
+            "BATTERY-105D31L-FURUKAWA-TTX7L",
+            "BATTERY-55D23L-FURUKAWA-ALTICA",
+            "BATTERY-80D26L-FURUKAWA-ALTICA"
+          ],
+          "status": "PRODUCT_CATALOGUE_SPECIFICATIONS",
+          "note": "JIS type alone does not identify product series. Keep series-specific Ah figures separate; CCA not published."
         }
       ],
       "unresolved": [
         "No exact battery case, chemistry, Ah, CCA or polarity found in retrieved 2024–2025 manual text.",
-        "No GS Yuasa application row found for current GDY231/GDY281 1GD-FTV or 2024 TRY230; do not transfer KDY231/older TRY230 battery types to new generation."
+        "No GS Yuasa application row found for current GDY231/GDY281 1GD-FTV or 2024 TRY230; do not transfer KDY231/older TRY230 battery types to new generation.",
+        "50D20L product Ah/dimensions/CCA not established from accessible Furukawa catalogue. Furukawa application table's spec A/B/C variants require actual vehicle option/build sheet; no single battery may be assigned to all TRY230.",
+        "Furukawa product series differs within the same JIS type: 85D26L Altica 55Ah/5h vs TTX-5L 60Ah/5h; 105D31L Altica 64Ah/5h vs TTX-7L 76Ah/5h. Exact series/CCA must be read from installed battery."
       ]
     },
     "tyres_wheels": {
@@ -1007,7 +1114,9 @@
     "toyota_kenya_vehicle_checklist",
     "dyna_2025_visual_reference",
     "gs_yuasa_dyna_battery_fitment",
-    "toyota_kenya_service_check_2021"
+    "toyota_kenya_service_check_2021",
+    "furukawa_dyna_battery_fitment",
+    "furukawa_truck_battery_catalog"
   ],
   "source_registry": {
     "dyna": {
@@ -1059,6 +1168,16 @@
       "url": "https://www.hiluxgr.toyotakenya.com/wp-content/uploads/2021/11/LC-300-BROCHURE-V3-27.11.21-min.pdf#page=13",
       "title": "Toyota Kenya local service guidance, Land Cruiser 300 brochure p.13",
       "scope": "Generic Toyota Kenya service guidance: annual health/safety check; intermediate check every year or 5,000km. Not a model-specific oil-change interval."
+    },
+    "furukawa_dyna_battery_fitment": {
+      "url": "https://battery-search.oshiete-battery.com/search_list.php?maker=%E3%83%88%E3%83%A8%E3%82%BF",
+      "title": "Furukawa Battery official vehicle application table",
+      "scope": "Japan Dyna 1-ton family; rows for 2DG/2PG-GDY231/GDY281 1GD-FTV from 2024-06 and 3BF-TRY230 1TR-FE from 2024-06; battery type depends on spec A/B/C."
+    },
+    "furukawa_truck_battery_catalog": {
+      "url": "https://www.furukawadenchi.co.jp/products/car/pdf/car_carf.pdf#page=21",
+      "title": "Furukawa Battery official automotive battery catalogue",
+      "scope": "Furukawa Altica and TTX truck battery specifications; JIS type, 5-hour capacity, dimensions and plate technology. CCA not stated in relevant tables."
     }
   },
   "unresolved_exceptions": [

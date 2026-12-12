@@ -14,7 +14,10 @@
     "gs_yuasa_hybrid_auxiliary": "https://gyb.gs-yuasa.com/products/car/eco-r-hybrid-v2/",
     "exide_mldin66": "https://www.exidecare.com/find-exide/products/exide-mileage/mldin66",
     "innova_crysta_battery_supplier": "https://www.batteryboss.in/car-batteries/toyota/toyota-innova-crysta-diesel",
-    "gs_yuasa_hj_series": "https://gyb.gs-yuasa.com/assets/data/catalog_car_2021.5.pdf#page=5 (GS Yuasa official HJ battery catalogue; exact HJ-55D23L-C product row)"
+    "gs_yuasa_hj_series": "https://gyb.gs-yuasa.com/assets/data/catalog_car_2021.5.pdf#page=5 (GS Yuasa official HJ battery catalogue; exact HJ-55D23L-C product row)",
+    "furukawa_dyna_fitment": "https://battery-search.oshiete-battery.com/search_list.php?maker=%E3%83%88%E3%83%A8%E3%82%BF",
+    "furukawa_truck_battery_catalog": "https://www.furukawadenchi.co.jp/products/car/pdf/car_carf.pdf#page=21",
+    "gs_yuasa_105d31r": "https://www.gs-yuasa.com/en/products/pdf/For_General_passenger_cars_and_Commercial_vehicles.pdf#page=5"
   },
   "product_specs": [
     {
@@ -394,6 +397,119 @@
       "terminal_type": "Protruding terminal (manufacturer catalogue)",
       "source": "gs_yuasa_hj_series",
       "applicability_note": "Exact manufacturer model HJ-55D23L-C. GS Yuasa catalogue associates this special-fitment battery with Toyota Crown and Auris; GS Yuasa vehicle application database lists 55D23L-C as standard fitment for Crown S200 GRS200/201/202/203 and GRS204. CCA and 20-hour capacity are not published in the retrieved HJ product table."
+    },
+    {
+      "id": "BATTERY-105D31R-GS-Y5-2024CAT",
+      "type_code": "105D31R",
+      "manufacturer": "GS Yuasa Y5 series",
+      "chemistry": "Lead-acid maintenance-free JIS truck battery",
+      "capacity_ah_20hr": 84,
+      "capacity_ah_5hr": 68,
+      "cca_a": null,
+      "cca_reported_a": 700,
+      "cca_standard": "SAE",
+      "dimensions_mm": {
+        "length": 304,
+        "width": 171,
+        "case_height": 201,
+        "total_height": 222
+      },
+      "source": "gs_yuasa_105d31r",
+      "applicability_note": "GS Yuasa Y5 catalog row for 105D31R/L. CCA 700A differs from another retrieved GS Yuasa Y5 105D31L record (655A); retain as a catalog-revision conflict until product generation and standard are reconciled."
+    },
+    {
+      "id": "BATTERY-85D26L-FURUKAWA-ALTICA",
+      "type_code": "85D26L",
+      "manufacturer": "Furukawa Altica",
+      "chemistry": "Calcium lead-acid",
+      "capacity_ah_5hr": 55,
+      "cca_a": null,
+      "dimensions_mm": {
+        "length": 257,
+        "width": 170,
+        "case_height": 200,
+        "total_height": 225
+      },
+      "source": "furukawa_truck_battery_catalog",
+      "applicability_note": "Generic Altica JIS size record; Furukawa TTX-5L (85D26L) is a separate product with 60Ah/5h. Vehicle fitment table does not identify product series."
+    },
+    {
+      "id": "BATTERY-85D26L-FURUKAWA-TTX5L",
+      "type_code": "85D26L",
+      "manufacturer": "Furukawa TTX-5L",
+      "chemistry": "Hybrid-plate lead-acid delivery/truck battery",
+      "capacity_ah_5hr": 60,
+      "cca_a": null,
+      "dimensions_mm": {
+        "length": 257,
+        "width": 170,
+        "case_height": 200,
+        "total_height": 225
+      },
+      "source": "furukawa_truck_battery_catalog",
+      "applicability_note": "Specific TTX-5L product; do not substitute its 60Ah rating for the generic 85D26L Altica product."
+    },
+    {
+      "id": "BATTERY-105D31L-FURUKAWA-ALTICA",
+      "type_code": "105D31L",
+      "manufacturer": "Furukawa Altica",
+      "chemistry": "Calcium lead-acid",
+      "capacity_ah_5hr": 64,
+      "cca_a": null,
+      "dimensions_mm": {
+        "length": 304,
+        "width": 171,
+        "case_height": 200,
+        "total_height": 225
+      },
+      "source": "furukawa_truck_battery_catalog",
+      "applicability_note": "Generic Altica JIS size record; Furukawa TTX-7L (105D31L) is a separate product with 76Ah/5h. Vehicle fitment table does not identify product series."
+    },
+    {
+      "id": "BATTERY-105D31L-FURUKAWA-TTX7L",
+      "type_code": "105D31L",
+      "manufacturer": "Furukawa TTX-7L",
+      "chemistry": "Hybrid-plate lead-acid delivery/truck battery",
+      "capacity_ah_5hr": 76,
+      "cca_a": null,
+      "dimensions_mm": {
+        "length": 304,
+        "width": 171,
+        "case_height": 200,
+        "total_height": 225
+      },
+      "source": "furukawa_truck_battery_catalog",
+      "applicability_note": "Specific TTX-7L product; do not substitute its 76Ah rating for the generic 105D31L Altica product."
+    },
+    {
+      "id": "BATTERY-55D23L-FURUKAWA-ALTICA",
+      "type_code": "55D23L",
+      "manufacturer": "Furukawa Altica",
+      "chemistry": "Calcium lead-acid",
+      "capacity_ah_5hr": 52,
+      "cca_a": null,
+      "dimensions_mm": {
+        "length": 230,
+        "width": 169,
+        "case_height": 200,
+        "total_height": 225
+      },
+      "source": "furukawa_truck_battery_catalog"
+    },
+    {
+      "id": "BATTERY-80D26L-FURUKAWA-ALTICA",
+      "type_code": "80D26L",
+      "manufacturer": "Furukawa Altica",
+      "chemistry": "Calcium lead-acid",
+      "capacity_ah_5hr": 55,
+      "cca_a": null,
+      "dimensions_mm": {
+        "length": 257,
+        "width": 170,
+        "case_height": 200,
+        "total_height": 225
+      },
+      "source": "furukawa_truck_battery_catalog"
     }
   ],
   "unresolved_codes": [
