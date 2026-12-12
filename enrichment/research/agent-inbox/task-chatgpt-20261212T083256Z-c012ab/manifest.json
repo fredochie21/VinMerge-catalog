@@ -20,7 +20,8 @@
     "fe99b7264ff2a88a5325210c7bef6f294e39d2a0",
     "3807008166ff9da5c686cf7e2ecb67f51d0fad3b",
     "9c84b559bec2ca2d41fbc9cea7f9d3df8a9ee817",
-    "b9fbb2d85935185700b119465ee6b12a41c9c2e5"
+    "b9fbb2d85935185700b119465ee6b12a41c9c2e5",
+    "d4e9c51cec5a6b7cd2f2f966fd4cb5fdf44191ac"
   ],
   "model_ids": [
     "TOYOTA_COASTER",
@@ -106,14 +107,17 @@
     "schema_meta_validation": "PASS — Draft 7 schema meta-validation for queue_schema.json and gap_ledger_schema.json.",
     "unit_tests": "PASS — tests/test_deterministic_validator.py, 7 tests passed in isolated reconstructed test workspace.",
     "validator_execution": "PARTIAL — validate_registry() and validate_task_files() executed with actual registry/task projections; full validate_ledger() Python routine and deterministic_validator.py main were not run against the complete 825-record file.",
-    "full_regression_suite": "NOT_RUN — full repository checkout/test suite unavailable; only deterministic-validator unit test module executed.",
+    "full_regression_suite": "NOT_RUN — dedicated branch is excluded from repository push CI filters and assignment policy prohibits PR creation; targeted JSON and source-integrity checks run.",
     "ci": {
       "visual_ingestion_run_id": 48957430085,
       "status": "SUCCESS",
       "scope": "Visual Ingestion CI only; unrelated to orchestration validation."
     },
     "orchestration_ci": "NOT_TRIGGERED — workflow push filters only kiro/multi-agent-orchestration-v1 and kiro/**; pull_request target main. Dedicated branch does not match, and PR prohibited; no shared CI config changed.",
-    "evidence_package_schema": "NOT_FOUND — no dedicated schema for task-scoped per-model evidence packages."
+    "evidence_package_schema": "NOT_FOUND — no dedicated schema for task-scoped per-model evidence packages.",
+    "task_scoped_json_integrity": "PASS — Toyota Dyna and Coaster packages parse; each retains all 14 assigned slice keys; every source_id resolves in its source_registry; production_eligible=false and fitment_approved=false remain unchanged.",
+    "dyna_2024_2025_manual_reconciliation": "PASS — official Toyota Japan owner manual and June 2025 catalogue transcribed into the Dyna package and checkpoint 009; exact 16 full type/gearbox pairs, engine oil grades/capacities, service intervals and ATF/MTF references recorded with market scope.",
+    "coaster_long_frame_tyre_reconciliation": "PASS — official Toyota Japan owner manual p.394 records tyre/wheel size, short/nursery/long/super-long bus cold pressures, 515 Nm wheel-nut torque and 5,000 km rotation; van pressure left null."
   },
   "research_disposition": {
     "configuration_profiles": 27,
@@ -144,7 +148,7 @@
   "merged": false,
   "latest_evidence_head_before_validation_commit": "08cc41520c854035db9769a549e6e160fd498350",
   "validation_report_path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/validation-report.json",
-  "latest_evidence_head_before_manifest_commit": "b9fbb2d85935185700b119465ee6b12a41c9c2e5",
+  "latest_evidence_head_before_manifest_commit": "d4e9c51cec5a6b7cd2f2f966fd4cb5fdf44191ac",
   "scope_controls": {
     "shared_ledgers_modified": false,
     "other_agent_assignments_modified": false,
