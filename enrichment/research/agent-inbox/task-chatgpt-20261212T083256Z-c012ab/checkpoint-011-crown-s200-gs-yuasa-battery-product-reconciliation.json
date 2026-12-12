@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_CROWN_S200_GS_YUASA_BATTERY_RECONCILIATION_011_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "scope_models": [
+    "TOYOTA_CROWN"
+  ],
+  "sources": {
+    "gs_yuasa_vehicle_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A",
+      "title": "GS Yuasa official vehicle application database",
+      "locator": "Toyota Crown S200 application rows"
+    },
+    "gs_yuasa_hj_series": {
+      "url": "https://gyb.gs-yuasa.com/assets/data/catalog_car_2021.5.pdf#page=5",
+      "title": "GS Yuasa official HJ battery catalogue, May 2021",
+      "locator": "p.5, HJ-55D23L-C product row"
+    }
+  },
+  "findings": {
+    "non_hybrid_s200": {
+      "codes": [
+        "GRS200",
+        "GRS201",
+        "GRS202",
+        "GRS203",
+        "GRS204"
+      ],
+      "standard_battery": "55D23L-C",
+      "cold_climate_battery": "80D26L",
+      "standard_product_ref": "BATTERY-HJ-55D23L-C-GS-YUASA",
+      "cold_product_ref": "BATTERY-80D26L-GS-Y5",
+      "note": "GS Yuasa fitment database explicitly lists the model codes, engines and standard/cold battery types. The standard and cold variants are distinct; do not substitute without confirming the vehicle's actual battery and tray/terminal layout."
+    },
+    "hybrid_s200": {
+      "code": "GWS204",
+      "engine": "2GR-FSE hybrid",
+      "standard_battery": "S65D26L",
+      "product_ref": "BATTERY-S65D26L-GS-YUASA-HV",
+      "cold_climate_battery": null,
+      "note": "GS Yuasa fitment database identifies S65D26L as the standard battery. No cold-climate variant is shown in the retrieved row."
+    },
+    "exact_hj_product": {
+      "manufacturer_product": "HJ-55D23L-C",
+      "type_code": "55D23L-C",
+      "capacity_ah_5hr": 48,
+      "capacity_ah_20hr": null,
+      "cca_a": null,
+      "dimensions_mm": {
+        "length": 232,
+        "width": 173,
+        "case_height": 202,
+        "total_height": 225
+      },
+      "weight_kg": 18.5,
+      "normal_charge_current_a": 4.8,
+      "terminal_type": "Protruding terminal",
+      "manufacturer_application_note": "Crown, Auris and other special-fitment vehicles",
+      "limitations": [
+        "No CCA or 20-hour capacity published in retrieved manufacturer table.",
+        "Do not substitute generic Y5-55D23L based on type-code similarity."
+      ]
+    }
+  },
+  "dispositions": {
+    "S200_non_hybrid_standard_and_cold_battery_application_verified": true,
+    "S200_hybrid_auxiliary_battery_application_verified": true,
+    "exact_HJ_55D23L_C_product_spec_mapped": true,
+    "cca_and_20hr_capacity_unresolved": true,
+    "no_battery_fitment_for_other_Crown_generations_inferred": true,
+    "fitment_approved": false,
+    "production_eligible": false
+  },
+  "scope_controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}
