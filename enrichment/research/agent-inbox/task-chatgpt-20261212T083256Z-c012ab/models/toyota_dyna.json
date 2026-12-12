@@ -1147,10 +1147,59 @@
             }
           ],
           "status": "OEM_CATALOGUE_CALCULATION_CONDITION_ONLY"
+        },
+        {
+          "source_id": "toyotaepc_dyna_wheel",
+          "market": "Japan",
+          "production": "2021-08 to 2026-01",
+          "model_codes": [
+            "GDY231",
+            "GDY281"
+          ],
+          "wheel_candidates": [
+            {
+              "part_number": "42611-25020",
+              "position": "front/spare",
+              "size": "15x5J",
+              "type": "B",
+              "variant": "GDY231..CBU T2/TS"
+            },
+            {
+              "part_number": "42611-25030",
+              "position": "front/rear",
+              "size": "15x5J",
+              "type": "C",
+              "variant": "GDY231/GDY281..T4"
+            },
+            {
+              "part_number": "42611-25041",
+              "position": "rear",
+              "size": "13x4J",
+              "type": "D",
+              "variant": "GDY231..T2/TS 1.5t"
+            },
+            {
+              "part_number": "42601-26310",
+              "position": "rear/spare",
+              "size": "13x4J",
+              "type": "A",
+              "variant": "GDY231/GDY281..T2/TS 1.25t; front tyre 175/75R15 and rear 165R13C"
+            },
+            {
+              "part_number": "42611-25110",
+              "position": "front/rear",
+              "size": "15x5J",
+              "type": "E",
+              "variant": "GDY231..IV3; LY230, 2022-02 to 2025-03"
+            }
+          ],
+          "status": "TOYOTA_EPC_WHEEL_PARTS_CATALOGUE",
+          "note": "The EPC exposes wheel dimensions/part numbers but not PCD, offset or hub bore. The model's dual rear-wheel and single rear-wheel variants must not be merged."
         }
       ],
       "unresolved": [
-        "Tyre sizes above are stated for particular fuel-consumption calculation vehicle configurations and are not a universal fitment list. No pressure, wheel dimensions, PCD, offset or centre bore verified. The Swiss XZU419L Dyna 200 4.0 candidate remains a separate unrelated 2-ton class and quarantined."
+        "Tyre sizes above are stated for particular fuel-consumption calculation vehicle configurations and are not a universal fitment list. No pressure, wheel dimensions, PCD, offset or centre bore verified. The Swiss XZU419L Dyna 200 4.0 candidate remains a separate unrelated 2-ton class and quarantined.",
+        "Dyna 2021-2026 EPC wheel diagram supplies 13x4J and 15x5J type-specific disc wheel candidates; PCD, offset, centre bore and tyre inflation pressure remain unavailable from the diagram. Verify door-jamb tyre placard and wheel stamping."
       ]
     },
     "imagery_rights_cleared": {
@@ -1216,7 +1265,9 @@
     "toyotaepc_dyna_ignition",
     "partsouq_dyna_ignition",
     "ngk_dyna_ignition",
-    "astemo_dyna_ignition"
+    "astemo_dyna_ignition",
+    "toyotaepc_dyna_wheel",
+    "toyota_dyna_2024_specs"
   ],
   "source_registry": {
     "dyna": {
@@ -1333,6 +1384,16 @@
       "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/Catalog_IGCOIL_application_2026.pdf#page=34",
       "title": "Astemo 2026 Ignition Coil Application Catalogue",
       "scope": "TRY220/TRY230 1TR-FE, 2003-08 onward, cross-reference 90919-02248; differs from PartSouq/NGK 90919-02260 and is quarantined as a supplier-catalogue conflict."
+    },
+    "toyotaepc_dyna_wheel": {
+      "url": "https://toyotaepc.com/toyota/dyna/GR/disc-wheel-wheel-cap?model_dir=731280",
+      "title": "ToyotaEPC — Dyna disc wheel and wheel cap diagram 4103",
+      "scope": "GDY231/GDY281 from 2021-08; type-specific front/rear/spare disc wheel sizes and OE wheel part numbers."
+    },
+    "toyota_dyna_2024_specs": {
+      "url": "https://www.toyota-shouyousya.com/lineup/pdf/dynacargo_1t_main_202406.pdf",
+      "title": "Toyota Dyna 1-ton 2024 official specifications",
+      "scope": "2024 Japan Dyna 1-ton single/double cab; 1GD-FTV/1TR-FE, GDY231/GDY281/TRY230, 6AT/5MT model variants and load/deck/drive configurations."
     }
   },
   "unresolved_exceptions": [
