@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-gemini-20261210T063739Z-ffe45f",
+  "input_evidence_commit": "ef62f9620d91f94ee04e082489a3519215d9285a",
+  "review_checkpoint": "coordinator-source-adjudication-001",
+  "review_status": "PARTIAL_INDEPENDENT_SOURCE_ADJUDICATION",
+  "production_eligible": false,
+  "fitment_eligible": false,
+  "reservation_retained": true,
+  "authoritative_completion_credit": 0,
+  "sources": {
+    "156": {
+      "url": "https://aftersales.fiat.com/eLumData/EN/83/116_156/83_116_156_604.31.326_EN_05_09.04_L_LG/83_116_156_604.31.326_EN_05_09.04_L_LG.pdf",
+      "document": "Alfa Romeo 156 English handbook 604.31.326 edition 09/2004",
+      "scope": "Listed variants only, not GTA or unlisted early variants"
+    },
+    "4c": {
+      "url": "https://aftersales.fiat.com/eLumData/EN/83/643_4C/83_643_4C_604.38.961_EN_01_03.16_L_LG/83_643_4C_604.38.961_EN_01_03.16_L_LG.pdf",
+      "document": "Alfa Romeo 4C official English owner handbook 604.38.961 edition 03/2016",
+      "scope": "1750 Turbo Petrol in this edition; do not generalize"
+    },
+    "giulia": {
+      "url": "https://aftersales.fiat.com/eLumData/EN/83/620_GIULIA/83_620_GIULIA_603.93.601_EN_01_11.19_L_LG%23AP_603.93.601_01_11.19/83_620_GIULIA_603.93.601_EN_01_11.19_L_LG%23AP_603.93.601_01_11.19.pdf",
+      "document": "Alfa Romeo Giulia English handbook 603.93.601 edition 11/2019",
+      "scope": "Listed 2.2 JTD configurations only"
+    }
+  },
+  "reviewed_records": [
+    {
+      "record_id": "VM-RES20-004",
+      "model_id": "ALFA_ROMEO_4C",
+      "disposition": "CORROBORATED_NARROW_SCOPE",
+      "source": "4c",
+      "source_locator": "printed pp.129–130 refuelling and lubricants",
+      "finding": "5.4 L sump alone and specified SAE 5W-40 ACEA C3 FIAT 9.55535-GH2; manual scope 1750 Turbo Petrol, edition 03/2016, not all markets/years."
+    },
+    {
+      "record_id": "VM-RES20-005",
+      "model_id": "ALFA_ROMEO_4C",
+      "disposition": "CORROBORATED_NARROW_SCOPE_CAPACITY_TYPE_QUALIFIED",
+      "source": "4c",
+      "source_locator": "printed pp.129–130",
+      "finding": "5.8 L sump plus filter; OEM table is refuelling specification, not evidence of a particular drain procedure. Use correct oil level check. Same oil approval as 004."
+    },
+    {
+      "record_id": "VM-RES20-006",
+      "model_id": "ALFA_ROMEO_4C",
+      "disposition": "PARTIAL_CORROBORATION_CORRECTION_REQUIRED",
+      "source": "4c",
+      "source_locator": "printed pp.129–130",
+      "finding": "1.45 L refers specifically to hydraulic gearbox actuator fluid Tutela CS Speed, FIAT 9.55550-SA1. Separate gearbox/differential capacity 1.88 L, SAE 75W-85 FIAT 9.55550-MZ3. Quarantine compound candidate's conflated approval; do not apply gearbox lubricant to actuator."
+    },
+    {
+      "record_id": "VM-RES20-007",
+      "model_id": "ALFA_ROMEO_GIULIA",
+      "disposition": "PARTIAL_SCOPE_NOT_APPROVAL_VERIFIED",
+      "source": "giulia",
+      "source_locator": "printed pp.293–294, 2.2 JTD table",
+      "finding": "2019 manual lists RWD sump 3.1 L plus 0.5 L filter, derived total 3.6 L; AWD listing differs. Original 136 hp 2018–2021 and FPW approval not established as a single exact configuration by this manual; do not publish derived total as exact drain quantity."
+    },
+    {
+      "record_id": "VM-RES20-008",
+      "model_id": "ALFA_ROMEO_GIULIA",
+      "disposition": "UNRESOLVED",
+      "source": "giulia",
+      "source_locator": "printed pp.293–294",
+      "finding": "Retrieved 2019 table did not substantiate the 136 hp manual gearbox 1.4 L/Fiat 9.55550-MZ7 claim. Require matching manual-transmission documentation."
+    },
+    {
+      "record_id": "VM-RES20-009",
+      "model_id": "ALFA_ROMEO_GIULIA",
+      "disposition": "QUARANTINE_VARIANT_AND_FILL_TYPE",
+      "source": "giulia",
+      "source_locator": "printed pp.293–294",
+      "finding": "9.2 L in retrieved table is labelled 190 hp 2.2 JTD RWD automatic transmission, not 136 hp. 9.1 L is 210 hp AWD. Refuelling table does not establish drain-and-refill volume. No promotion."
+    },
+    {
+      "record_id": "VM-RES20-018",
+      "model_id": "ALFA_ROMEO_156",
+      "disposition": "QUARANTINE_CONFLICT",
+      "source": "156",
+      "source_locator": "printed p.319 refilling, p.320 lubricants",
+      "finding": "2004 handbook lists 4.4 L oil sump and filter for 1.6/1.8 Twin Spark and 2.0 JTS (including Selespeed), not broad 4.5 L. Different lubricant recommendations for JTS versus Twin Spark. Earlier 2.0 Twin Spark remains separately unresolved."
+    },
+    {
+      "record_id": "VM-RES20-019",
+      "model_id": "ALFA_ROMEO_156",
+      "disposition": "UNRESOLVED",
+      "source": "156",
+      "source_locator": "printed p.319 refilling",
+      "finding": "Manual covers 2.5 V6 24V (5.9 L sump/filter); 3.2 GTA not present in table. Do not substitute 2.5 value or infer 3.2 value."
+    },
+    {
+      "record_id": "VM-RES20-020",
+      "model_id": "ALFA_ROMEO_156",
+      "disposition": "PARTIAL_CORROBORATION_CORRECTION_REQUIRED",
+      "source": "156",
+      "source_locator": "printed pp.319,321",
+      "finding": "2.0 L gearbox/differential for specific listed variants (1.6/1.8 Twin Spark, 2.0 JTS including Selespeed, JTD/JTD16V); 2.5 V6 manual separately 2.0 L using Matryx and JTD20V 3.1 L. Mechanical gearbox lubricants specified as 75W-80 EP API GL5 or high-temperature 75W-85 API GL4 per application, not blanket 75W-90. Selespeed hydraulic system 0.6 L and Q-System 3.8 L kept separate."
+    },
+    {
+      "record_id": "VM-RES20-021",
+      "model_id": "ALFA_ROMEO_156",
+      "disposition": "CORROBORATED_NARROW_SCOPE_REMAP_SLICE",
+      "source": "156",
+      "source_locator": "programmed maintenance section printed pp.248–251 and service reminder",
+      "finding": "OEM programmed maintenance every 20,000 km / 12,000 miles / one year, subject to scheduled operations and annual/harsh-use checks. This is general service schedule, not universal oil interval. Maintain under maintenance_regional, not extra slice."
+    }
+  ],
+  "pending_record_ids": [
+    "VM-RES20-001",
+    "VM-RES20-002",
+    "VM-RES20-003",
+    "VM-RES20-010",
+    "VM-RES20-011",
+    "VM-RES20-012",
+    "VM-RES20-013",
+    "VM-RES20-014",
+    "VM-RES20-015",
+    "VM-RES20-016",
+    "VM-RES20-017"
+  ],
+  "unresolved_original_model_ids": [
+    "ALFA_ROMEO_159",
+    "ALFA_ROMEO_166",
+    "ALFA_ROMEO_TONALE",
+    "ASHOK_LEYLAND_CAPTAIN",
+    "ASHOK_LEYLAND_ECOMET",
+    "ASHOK_LEYLAND_LYNX",
+    "ASHOK_LEYLAND_MITR",
+    "ASHOK_LEYLAND_OYSTER",
+    "ASHOK_LEYLAND_PARTNER",
+    "ASHOK_LEYLAND_VIKING"
+  ],
+  "counts": {
+    "original_records": 21,
+    "reviewed_records": 10,
+    "pending_records": 11,
+    "models_reviewed": 3,
+    "corroborated_narrow_scope": 3,
+    "partial_or_correction_required": 3,
+    "quarantined": 2,
+    "unresolved": 2
+  },
+  "notes": "Count disposition legend: narrow-scope corroboration = 004/005/021; partial = 006/007/020; quarantine = 009/018; unresolved = 008/019. Do not count source-only correction or partial review as verified slice. Original records and IDs unchanged."
+}
