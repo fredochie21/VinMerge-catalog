@@ -97,9 +97,9 @@
     "canonical_models": 825,
     "tracked_fields": 19,
     "field_slots": 15675,
-    "fields_with_external_source_evidence": 25,
-    "models_with_field_evidence": 3,
-    "direct_field_values_recorded": 56
+    "fields_with_external_source_evidence": 26,
+    "models_with_field_evidence": 4,
+    "direct_field_values_recorded": 57
   },
   "models": [
     {
@@ -38052,9 +38052,12 @@
       "model": "Renegade",
       "fields": {
         "vin_wmi": {
-          "status": "PENDING_REVIEW_SLICE_ONLY",
-          "source_refs": [],
-          "field_value_count": 0
+          "status": "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW",
+          "source_refs": [
+            "nhtsa_mid_stellantis_europe",
+            "nhtsa_fca_wmi_guide_my2020"
+          ],
+          "field_value_count": 1
         },
         "vin_vds": {
           "status": "PENDING_REVIEW_SLICE_ONLY",
@@ -84321,6 +84324,7 @@
   ],
   "notes": [
     "Field evidence status means source-backed values are recorded in the technical evidence overlay but remain pending cross-market review. The source refs are exact IDs in enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json. All other field slots retain their prior inherited-slice statuses.",
-    "2026-12-12 incremental enrichment: TOYOTA_4RUNNER_SURF now has direct source references for GRN215W frame, model-code, 1GR-FE engine, ATM 5F transmission, N210 production phase, secondary oil-capacity/tyre/wheel references, a generation-matched CC BY-SA image rights record, and two supplier/OE part-number cross-references. These remain pending market review; no maintenance interval, OEM fluid approval, battery specification or production fitment is asserted."
+    "2026-12-12 incremental enrichment: TOYOTA_4RUNNER_SURF now has direct source references for GRN215W frame, model-code, 1GR-FE engine, ATM 5F transmission, N210 production phase, secondary oil-capacity/tyre/wheel references, a generation-matched CC BY-SA image rights record, and two supplier/OE part-number cross-references. These remain pending market review; no maintenance interval, OEM fluid approval, battery specification or production fitment is asserted.",
+    "2026-12-12 identifier resolution: JEEP_RENEGADE WMI field now references NHTSA MID and FCA's NHTSA-hosted MY2020 VIN code guide. WMI resolved as ZAC (positions 1–3); original four-character ZACC audit value is retained as an exception observation. No other Jeep model is assigned ZAC by this evidence."
   ]
 }
