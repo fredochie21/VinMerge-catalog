@@ -251,5 +251,77 @@
       "Toyota 2023 irregularity notice identifies a discontinued Raize specification from 2019-11 to 2021-10; the affected exact grade/specification needs separate adjudication and must not be treated as a vehicle-wide defect."
     ]
   ],
-  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_RAIZE-001",
+        "batch": "003",
+        "market": "JP",
+        "frames": [
+          "A200A",
+          "A210A"
+        ],
+        "engine": "1KR-VET",
+        "transmission": "D-CVT",
+        "drivetrain": "FWD/4WD",
+        "scope": "Toyota 2019-11 launch; excludes 1.2 and hybrid."
+      },
+      {
+        "ref": "CAP-OIL-TOYOTA_RAIZE-028",
+        "batch": "028",
+        "market": "JP supplier",
+        "frame": "A210A",
+        "engine": "1KR-VET",
+        "period": "2021-11 to 2022-11",
+        "scope": "CAP-OIL 2024 p.19; supplier oil application only."
+      }
+    ],
+    "parts": [
+      {
+        "source_batch": "003",
+        "category": "Ignition coil",
+        "brand": "NGK",
+        "part_number": "U5496",
+        "oe_reference": null,
+        "frames": [
+          "A200A",
+          "A210A"
+        ],
+        "engine": "1KR-VET",
+        "from": "2019-10",
+        "status": "PENDING_REVIEW",
+        "fitment_approved": false
+      }
+    ],
+    "maintenance": [],
+    "tyres": [],
+    "imagery": [
+      {
+        "batch": "003",
+        "scope": "A200A Z 2WD photo candidate, CC BY-SA 4.0 metadata recorded; rights/visual validation pending."
+      }
+    ],
+    "quarantine": [
+      "NGK U5496 OE reference unresolved. Toyota 2023 notice identifies discontinued specification period 2019-11 to 2021-10; scope-specific adjudication required."
+    ]
+  },
+  "engine_oil_reference_candidates": [
+    {
+      "model": "TOYOTA_RAIZE",
+      "ref": "CAP-OIL-TOYOTA_RAIZE-028",
+      "source": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "p.19 / A210A / 1KR-VET / 2021-11 to 2022-11",
+      "oil_only_l": 2.9,
+      "oil_filter_l": 3.1,
+      "viscosity_tokens": [
+        "0W-20"
+      ],
+      "market": "Japan supplier catalogue",
+      "status": "PENDING_OEM_VERIFICATION"
+    }
+  ],
+  "tyre_wheel_reference_candidates": [],
+  "imagery_candidates": [],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
 }
