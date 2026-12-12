@@ -666,11 +666,91 @@
           "centre_bore_mm": 60,
           "thread": "M12x1.5",
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_markx_factory_wheels_2012",
+          "market": "Japan",
+          "production": "2012-08 revision onward",
+          "factory_fitments": [
+            {
+              "engine": "2.5L 4GR-FSE",
+              "grade": "250G/250G Four",
+              "size": "215/60R16 95H",
+              "wheel": "16x7J",
+              "offset_mm": 40
+            },
+            {
+              "engine": "3.5L 2GR-FSE",
+              "grade": "350S/Premium",
+              "size": "235/45R18 94W",
+              "wheel": "18x8J",
+              "offset_mm": 45
+            },
+            {
+              "engine": "3.5L 2GR-FSE",
+              "grade": "350S G's",
+              "size": "235/40R19 92Y",
+              "wheel": "19x8J",
+              "offset_mm": 40
+            }
+          ],
+          "pcd_mm": 114.3,
+          "stud_count": 5,
+          "centre_bore_mm": 60,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_markx_factory_wheels_2016",
+          "market": "Japan",
+          "production": "2016-11 revision onward",
+          "factory_fitments": [
+            {
+              "engine": "2.5L 4GR-FSE",
+              "grade": "250S/250RDS",
+              "size": "215/60R16 95H",
+              "wheel": "16x7J",
+              "offset_mm": 40
+            },
+            {
+              "engine": "2.5L 4GR-FSE",
+              "grade": "250RDS",
+              "size": "235/45R18 94W",
+              "wheel": "18x8J",
+              "offset_mm": 45
+            },
+            {
+              "engine": "3.5L 2GR-FSE",
+              "grade": "350RDS",
+              "size": "235/45R18 94W",
+              "wheel": "18x8J",
+              "offset_mm": 45
+            },
+            {
+              "engine": "3.5L 2GR-FSE",
+              "grade": "350RDS GR Sport",
+              "size": "235/40R19 92Y",
+              "wheel": "19x8J",
+              "offset_mm": 40
+            }
+          ],
+          "pcd_mm": 114.3,
+          "stud_count": 5,
+          "centre_bore_mm": 60,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
         }
       ],
       "unresolved": [
         "Wheel width, PCD, offset and centre bore not confirmed in this manual. Verify placard and actual grade.",
-        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment."
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly marked unverified by the source. Confirm grade, build month, factory wheel markings and EPC before fitment.",
+        "Mark X factory wheel packages vary by grade/engine: do not transfer 350S/350RDS 18/19-inch wheel data to 250G/250S 16-inch variants. Use placard for pressure."
       ]
     },
     "imagery_rights_cleared": {
@@ -723,7 +803,9 @@
     "toyotaepc_fj_ignition",
     "partsouq_innova_glowplug",
     "toyotaepc_innova_glowplug",
-    "partsouq_markx_ignition"
+    "partsouq_markx_ignition",
+    "toyota_markx_factory_wheels_2012",
+    "toyota_markx_factory_wheels_2016"
   ],
   "source_registry": {
     "markx1": {
@@ -835,6 +917,14 @@
       "url": "https://partsouq.com/catalogs/toyota/diagram/frame/grx1306067043/cl2ap/engine-fuel-tool-s8gssh/ignition-coil-spark-plug-glow-plug-d8guld/plain/",
       "title": "PartSouq — Toyota Mark X GRX130 ignition coil diagram",
       "scope": "Japan GRX130 4GR-FSE; 90919-02256, six coils, production 2009-10 to 2016-11; related GRX135 and GRX133 engine family listed in catalogue."
+    },
+    "toyota_markx_factory_wheels_2012": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_markx_174493.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Mark X 2012-08"
+    },
+    "toyota_markx_factory_wheels_2016": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_markx_189298_2.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Mark X 2016-11"
     }
   },
   "unresolved_exceptions": [
