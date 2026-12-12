@@ -202,7 +202,16 @@ jobs:
           assert camry_package["production_eligible"] is False
           assert {x["oem"] for x in camry_package["parts_cross_references"]} == {"04152-31090", "17801-38011", "90915-10009", "17801-77050"}
           assert camry_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
-          assert len(camry_package["semantic_adjudications"]) == 4
+          assert len(camry_package["semantic_adjudications"]) == 16
+          assert len(camry_package["maintenance_specifications"]) == 13
+          assert "6AA-AXVH70-AEXSB(L)" in camry_profiles["TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001"]["model_codes"]
+          assert "6AA-AXVH75-AEXDB" in camry_profiles["TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001"]["model_codes"]
+          cabin_filter = next(x for x in camry_package["maintenance_specifications"] if x["category"] == "CABIN_AIR_CONDITIONING_FILTER_REPLACEMENT_INTERVAL")
+          traction_filter = next(x for x in camry_package["maintenance_specifications"] if x["category"] == "HYBRID_TRACTION_BATTERY_COOLING_INTAKE_FILTER_CLEANING")
+          assert cabin_filter["specification"]["standard_interval_km"] == 15000 and cabin_filter["specification"]["severe_interval_km"] == 7500
+          assert traction_filter["specification"]["high_use_or_dusty_interval_km"] == 25000
+          assert camry_package["source_register"]["fedro_camry_approval_1tb180"]["url"].endswith("/1tb180.xlsb")
+          assert camry_package["photographic_asset"]["license"] == "CC BY-SA 4.0"
           source_ids.update(camry_source_ids)
           audit_register = json.loads((root / "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json").read_text())
           assert audit_register["resolution_summary"]["wmi_exception_rows"] == 83
