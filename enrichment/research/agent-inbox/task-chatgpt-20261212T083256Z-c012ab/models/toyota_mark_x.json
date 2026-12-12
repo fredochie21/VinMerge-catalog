@@ -312,5 +312,75 @@
       "The retrieved Toyota releases support generation/engine/grade families but do not expose exact GRX120/GRX130 type codes; do not promote these provisional chassis labels without EPC confirmation. 4WD and FR must remain distinct."
     ]
   ],
-  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_MARK_X-REG005",
+        "batch": "005",
+        "market": "JP",
+        "type_approval": "DBA-GRX130",
+        "engine": "4GR (as reported)",
+        "displacement_l": 2.499,
+        "transmission": "6AT",
+        "scope": "MLIT 2016 gas table Toyota row 144."
+      },
+      {
+        "ref": "VIC-TOYOTA_MARK_X-025",
+        "batch": "025",
+        "market": "JP catalogue",
+        "frame": "GRX120",
+        "type_code": "DBA-GRX120",
+        "engine": "4GR-FSE",
+        "displacement_cc": 2500,
+        "drivetrain": "2WD",
+        "period": "2004-11 to 2009-10",
+        "scope": "VIC 2019 p.88."
+      }
+    ],
+    "parts": [],
+    "maintenance": [],
+    "tyres": [
+      {
+        "ref": "TYRE-TOYOTA_MARK_X-052",
+        "batch": "052",
+        "market": "JP supplier",
+        "scope": "2014–2019 Mark X 250G GRX130 standard tyre size 215/60R16 95H; supplier source only."
+      }
+    ],
+    "imagery": [
+      {
+        "ref": "IMAGE-IDENTITY-TOYOTA_MARK_X-015",
+        "batch": "015",
+        "scope": "Wikidata/Commons label only."
+      }
+    ],
+    "quarantine": [
+      "GRX120 first generation and GRX130 second generation must remain separate. Exact grade/drive/tyre option must be VIN-verified."
+    ]
+  },
+  "engine_oil_reference_candidates": [],
+  "tyre_wheel_reference_candidates": [
+    {
+      "model": "TOYOTA_MARK_X",
+      "ref": "TYRE-TOYOTA_MARK_X-052",
+      "source": "https://tire.bridgestone.co.jp/search/car/3/316/3880/13001/15165/",
+      "locator": "2014–2019 Mark X 250G GRX130 standard size",
+      "market": "Japan",
+      "size": "215/60R16 95H",
+      "status": "PENDING_GRADE_AND_PLACARD_CHECK"
+    }
+  ],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_MARK_X",
+      "ref": "IMAGE-IDENTITY-TOYOTA_MARK_X-015",
+      "url": "https://commons.wikimedia.org/wiki/File:2009_Toyota_Mark-X_01.jpg",
+      "creator": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "resolution": "1600x900",
+      "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
 }

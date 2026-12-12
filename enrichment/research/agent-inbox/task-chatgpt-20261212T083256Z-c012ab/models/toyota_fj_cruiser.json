@@ -200,5 +200,74 @@
       "US FJ Cruiser FR and 6MT configurations are not applicable to the Japan GSJ15W profile. Overseas destination model codes and production end require separate sources."
     ]
   ],
-  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED"
+  "jdm_reference_disposition": "REFERENCE_ONLY_NOT_COPIED_NOT_APPROVED",
+  "jdm_evidence_review": {
+    "configuration": [
+      {
+        "ref": "JP-TOYOTA_FJ_CRUISER-REG005",
+        "batch": "005",
+        "market": "JP",
+        "type_approval": "CBA-GSJ15W",
+        "engine": "1GR (as reported)",
+        "displacement_l": 3.955,
+        "transmission": "5AT x2 (E/LTC)",
+        "scope": "MLIT 2016 gas table Toyota row 162."
+      },
+      {
+        "ref": "VIC-TOYOTA_FJ_CRUISER-025",
+        "batch": "025",
+        "market": "JP catalogue",
+        "frame": "GSJ15W",
+        "type_code": "CBA-GSJ15W",
+        "engine": "1GR-FE",
+        "displacement_cc": 4000,
+        "drivetrain": "4WD",
+        "period": "2010-12 to 2018-01",
+        "scope": "VIC 2019 p.53."
+      }
+    ],
+    "parts": [],
+    "maintenance": [],
+    "tyres": [
+      {
+        "ref": "TYRE-TOYOTA_FJ_CRUISER-052",
+        "batch": "052",
+        "market": "Canada",
+        "scope": "2008 all-season radial option P265/70R17; not transferable to Japan GSJ15W or all grades."
+      }
+    ],
+    "imagery": [
+      {
+        "ref": "IMAGE-TITLE-TOYOTA_FJ_CRUISER-062",
+        "batch": "062",
+        "scope": "Commons title-only image candidate; pixel/generation match not checked, license metadata not approved."
+      }
+    ],
+    "quarantine": [
+      "Canada 2008 tyre candidate is market/year scoped and not a Japan GSJ15W tyre recommendation."
+    ]
+  },
+  "engine_oil_reference_candidates": [],
+  "tyre_wheel_reference_candidates": [
+    {
+      "model": "TOYOTA_FJ_CRUISER",
+      "ref": "TYRE-TOYOTA_FJ_CRUISER-052",
+      "source": "https://media.toyota.ca/content/dam/media-toyota/general/specifications/08fjcrusier_spec_e.pdf",
+      "locator": "2008 FJ Cruiser all-season radial tyre option",
+      "market": "Canada",
+      "size": "P265/70R17",
+      "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+    }
+  ],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_FJ_CRUISER",
+      "ref": "IMAGE-TITLE-TOYOTA_FJ_CRUISER-062",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota-FJ-Cruiser.jpg",
+      "creator": "IFCAR",
+      "license": "Public domain claim; license URL absent",
+      "status": "NOT_CLEARED_FILE_REVISION_AND_PIXELS_UNCHECKED"
+    }
+  ],
+  "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied."
 }
