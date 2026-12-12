@@ -608,22 +608,39 @@
       "status": "GAP",
       "claims": [
         {
+          "model": "TOYOTA_DYNA",
+          "ref": "IMAGE-IDENTITY-TOYOTA_DYNA-015",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG",
+          "creator": "Tennen-Gas",
+          "license": "CC BY-SA 3.0 and GFDL 1.2+",
+          "resolution": "1280x740",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED",
           "disposition": "QUARANTINED_GENERATION_MISMATCH",
           "source": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG",
-          "creator": "Tennen-Gas",
           "date": "2008-01-27",
           "dimensions_px": [
             1280,
             740
           ],
           "generation": "Dyna U10 / third generation",
-          "license": "CC BY-SA 3.0 and GFDL 1.2+",
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
           "reason": "Not any assigned profile (2004 2KD family, 2011 2-ton, 2022/2024 GDY231/GDY281/TRY230). Do not use as a generic current Dyna image."
+        },
+        {
+          "model": "TOYOTA_DYNA",
+          "ref": "IMAGE-REFERENCE-TOYOTA_DYNA-GDY231-2025-CHUNICHI",
+          "source": "https://ameblo.jp/chunichimotors/entry-12890980495.html",
+          "source_image_url": "https://stat.ameba.jp/user_images/20250322/23/chunichimotors/83/1f/j/o1477110815557530238.jpg",
+          "model_code": "GDY231",
+          "date": "2025-03-22",
+          "generation": "Current GDY231 Dyna",
+          "visual_inspection": "PASS — front three-quarter view of a GDY231 flatbed truck; page title and image identify current model.",
+          "rights_status": "COPYRIGHT_UNVERIFIED_NO_REUSE",
+          "commercial_use": "Not cleared; no license statement found. Reference only; do not ingest or redistribute."
         }
       ],
       "unresolved": [
-        "Not any assigned profile (2004 2KD family, 2011 2-ton, 2022/2024 GDY231/GDY281/TRY230). Do not use as a generic current Dyna image."
+        "U10 Commons image is wrong generation; current GDY231 image is visual-reference only and has no reuse license. No commercially reusable exact-generation image found."
       ]
     }
   },
@@ -634,7 +651,8 @@
     "toyota_dyna_catalog_2025",
     "toyota_dyna_om_2022",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "dyna_2025_visual_reference"
   ],
   "source_registry": {
     "dyna": {
@@ -671,6 +689,11 @@
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
       "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
       "scope": "Kenya local checklist recommends daily pre-operation checks and regular service every 6 months or 5,000 km. General regional service guidance, not model-specific OEM fluid interval."
+    },
+    "dyna_2025_visual_reference": {
+      "url": "https://ameblo.jp/chunichimotors/entry-12890980495.html",
+      "title": "Chunichi Motors blog — GDY231 Toyota Dyna delivery, March 2025",
+      "scope": "Visual identification only; exact GDY231 model code in page title. No commercial reuse license found."
     }
   },
   "unresolved_exceptions": [
@@ -760,6 +783,18 @@
       "generation": "Dyna U10 / third generation",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "reason": "Not any assigned profile (2004 2KD family, 2011 2-ton, 2022/2024 GDY231/GDY281/TRY230). Do not use as a generic current Dyna image."
+    },
+    {
+      "model": "TOYOTA_DYNA",
+      "ref": "IMAGE-REFERENCE-TOYOTA_DYNA-GDY231-2025-CHUNICHI",
+      "source": "https://ameblo.jp/chunichimotors/entry-12890980495.html",
+      "source_image_url": "https://stat.ameba.jp/user_images/20250322/23/chunichimotors/83/1f/j/o1477110815557530238.jpg",
+      "model_code": "GDY231",
+      "date": "2025-03-22",
+      "generation": "Current GDY231 Dyna",
+      "visual_inspection": "PASS — front three-quarter view of a GDY231 flatbed truck; page title and image identify current model.",
+      "rights_status": "COPYRIGHT_UNVERIFIED_NO_REUSE",
+      "commercial_use": "Not cleared; no license statement found. Reference only; do not ingest or redistribute."
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
