@@ -1,14 +1,60 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "checkpoint": "VINMERGE_RESEARCH_DURABLE_EVIDENCE_2026-12-11",
   "status": "RESEARCH_ONLY_PROVENANCE_AND_SEMANTIC_REVIEW_OPEN",
-  "source_workflow_run_id": 48795238803,
-  "source_commit": "0762382079a927ab4d7de8d0878f410e2fa6a662",
+  "source_workflow_run_id": 48905557765,
+  "source_commit": "0f1dedbb7ee38536dade0879c1600a03c1f437eb",
   "source_branch": "research/audit-continuation-2026-12-11",
+  "manufacturer_coverage": {
+    "canonical_models": 825,
+    "manufacturers_in_gap_ledger": 85,
+    "manufacturer_batches": 51,
+    "manufacturers_with_partial_evidence": 51,
+    "manufacturers_remaining": 34,
+    "canonical_models_in_batches": 622,
+    "canonical_models_with_profiles": 288,
+    "profile_records": 318,
+    "canonical_models_in_batches_not_yet_profiled": 334,
+    "canonical_models_not_in_any_batch": 203,
+    "reserved_by_existing_agent_task": 20,
+    "remaining_models_not_reserved": 183
+  },
+  "technical_field_matrix": {
+    "canonical_models": 825,
+    "tracked_fields": 19,
+    "models_with_field_evidence": 6,
+    "evidence_slots_pending_review": 52,
+    "direct_field_values_pending_review": 121
+  },
+  "identifier_resolution_summary": {
+    "wmi_exception_rows": 83,
+    "complete_wmi_resolved": 1,
+    "partial_prefix_length_classified_but_exact_wmi_unresolved": 76,
+    "zacc_model_scope_unresolved": 6,
+    "production_master_modified": false,
+    "production_eligible": false
+  },
+  "verified_model_packages": [
+    {
+      "path": "enrichment/research/verified-model-packages/toyota-4runner-surf-grn215w-1grfe-2026-12-12.json",
+      "sha256": "2104d99dc7cf4d2a49c3781053c206bdc63de37a09c39d9b8c7ef6713d17740b",
+      "canonical_model_id": "TOYOTA_4RUNNER_SURF"
+    },
+    {
+      "path": "enrichment/research/verified-model-packages/toyota-auris-e180-jp-variants-2026-12-12.json",
+      "sha256": "75f48153ded0371b543b97b159777e68225005f08bb7ba6a837d05c29167a2c6",
+      "canonical_model_id": "TOYOTA_AURIS"
+    },
+    {
+      "path": "enrichment/research/verified-model-packages/toyota-belta-xp90-jp-variants-2026-12-12.json",
+      "sha256": "c2cfb6b6c07fe9e0bca75bee36bacd436bb35e8f4de12b22655a4d6067584e2f",
+      "canonical_model_id": "TOYOTA_BELTA"
+    }
+  ],
   "artifacts": {
     "identifier_exception_register": {
       "path": "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json",
-      "sha256": "129b504d1deb2fd24d9a570a3a4cf96b5078bbfe0f2aa05d1b4db5b3ecdb9e4f",
+      "sha256": "a48fa7f2303cf53e79d46387421f776227e68c2eda95a4126c606c80f57097ac",
       "counts": {
         "canonical_models": 825,
         "wmi_exceptions": 83,
@@ -16,33 +62,41 @@
         "namespace_misclassifications": 15,
         "descriptive_transmission_assignments": 246
       },
-      "status": "RESEARCH_CASE_ROWS_COMPLETE_PROVENANCE_INCOMPLETE"
+      "status": "RESEARCH_CASE_ROWS_COMPLETE_PARTIAL_SOURCE_RESOLUTION_PROVENANCE_INCOMPLETE",
+      "resolution_summary": {
+        "wmi_exception_rows": 83,
+        "complete_wmi_resolved": 1,
+        "partial_prefix_length_classified_but_exact_wmi_unresolved": 76,
+        "zacc_model_scope_unresolved": 6,
+        "production_master_modified": false,
+        "production_eligible": false
+      }
     },
     "jdm_manufacturer_claim_review_queue": {
       "path": "enrichment/research/reviews/jdm-manufacturer-claim-review-queue-2026-12-11.json",
-      "sha256": "a75844441619dd489d4cf2856b89016a70a2cc8010491fd80881767f7664b066",
-      "manufacturer_profile_records": 311,
-      "stable_profile_keys": 41,
+      "sha256": "0b79a985cdfa26119040645b6a9880cec15f14d949e84895c748bcd243a2460b",
+      "manufacturer_profile_records": 318,
+      "stable_profile_keys": 48,
       "missing_stable_profile_keys": 270,
-      "same_model_candidate_references": 1213
+      "same_model_candidate_references": 1244
     },
     "jdm_semantic_triage_register": {
       "path": "enrichment/research/reviews/jdm-semantic-triage-register-2026-12-11.json",
-      "sha256": "68834f3bf7656696017209612edadfcb4737569049a03773fb47fac80c76929a",
+      "sha256": "a8825c18b0a4d92a46f8181cf5c4cb2b5d40307f911eaae9824113a7b68d2df3",
       "summary": {
-        "manufacturer_profile_records": 311,
-        "profiles_with_original_stable_profile_key": 41,
+        "manufacturer_profile_records": 318,
+        "profiles_with_original_stable_profile_key": 48,
         "profiles_without_original_stable_profile_key": 270,
         "unkeyed_profiles_assigned_derived_sha256_references": 270,
-        "same_model_candidate_relationships_triaged": 1213,
+        "same_model_candidate_relationships_triaged": 1244,
         "classification_counts": {
           "ENGINE_AND_TRANSMISSION_OVERLAP": 3,
-          "ENGINE_OVERLAP_ONLY": 94,
-          "IMAGE_IDENTITY_REFERENCE_ONLY": 269,
+          "ENGINE_OVERLAP_ONLY": 99,
+          "IMAGE_IDENTITY_REFERENCE_ONLY": 276,
           "MODEL_ALIAS_REFERENCE_ONLY": 9,
           "MODEL_AND_ENGINE_CORROBORATION_CANDIDATE": 14,
           "MODEL_CODE_OVERLAP_ONLY": 2,
-          "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 818,
+          "NO_EXACT_TOKEN_OVERLAP_CONFIG_REVIEW": 837,
           "TRANSMISSION_TEXT_OVERLAP_ONLY": 4
         },
         "duplicate_approvals": 0,
@@ -53,14 +107,14 @@
     },
     "unprofiled_model_jdm_worklist": {
       "path": "enrichment/research/reviews/unprofiled-model-jdm-enrichment-worklist-2026-12-11.json",
-      "sha256": "abeed851a558540bc3e8b3e3945f87248c1c5b9c34486e533a7e59498a236057",
+      "sha256": "9504ed2e2379e18704ecef9880bf9d9e8e18f749b9216df949df671d1d8307a8",
       "summary": {
         "canonical_models": 825,
-        "batched_unprofiled_models": 337,
+        "batched_unprofiled_models": 334,
         "outside_batch_unreserved_models": 183,
-        "unreserved_models_in_worklist": 520,
+        "unreserved_models_in_worklist": 517,
         "gemini_reserved_models": 20,
-        "models_with_jdm_configuration_refs": 520,
+        "models_with_jdm_configuration_refs": 517,
         "jdm_fitment_evidence_records_total": 987,
         "jdm_maintenance_evidence_records_total": 880,
         "jdm_image_candidates_total": 812,
@@ -80,8 +134,9 @@
     "customer_facing_promotion": false
   },
   "limitations": [
-    "The identifier register is exhaustive for the accepted snapshot but case-level source citations remain absent; source_ref fields are null or empty.",
-    "The JDM queue records candidate relationships and source-linked claims; it does not approve duplicates, compatibility, fitment or automatic configuration merges.",
+    "Identifier exception rows remain preserved; one model-specific WMI is resolved, 76 two-character prefixes are classified as incomplete, six ZACC model assignments remain unresolved, and provenance for the remaining identifier groups is still open.",
+    "JDM semantic triage and model packages preserve exact market/configuration scopes; they do not approve duplicate merging, compatibility, production fitment or automatic configuration merges.",
+    "Supplier maintenance and part-number references remain review-only unless supported by manufacturer-authorized service or EPC evidence.",
     "All 20 Gemini-reserved model IDs remain reserved."
   ]
 }

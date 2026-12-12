@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "checkpoint": "VINMERGE_UNPROFILED_MODEL_JDM_WORKLIST_2026-12-11",
-  "status": "PARTIALLY_CONSUMED_INCREMENTAL_MODEL_PACKAGES_COMMITTED",
+  "status": "REFERENCE_ONLY_WORKLIST_READY_FOR_SOURCE_CLAIM_REVIEW",
   "summary": {
     "canonical_models": 825,
     "batched_unprofiled_models": 334,
@@ -57,6 +57,40 @@
         "AUDI_A1"
       ],
       "reservation_preserved": true
+    }
+  ],
+  "completed_model_packages": [
+    {
+      "canonical_model_id": "TOYOTA_4RUNNER_SURF",
+      "package_path": "enrichment/research/verified-model-packages/toyota-4runner-surf-grn215w-1grfe-2026-12-12.json",
+      "profile_key": "TOYOTA_4RUNNER_SURF_GRN215W_1GRFE_JP_001",
+      "status": "CONFIGURATION_PROFILE_COMMITTED_PENDING_INDEPENDENT_REVIEW",
+      "removed_from_unprofiled_queue": true,
+      "production_eligible": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_AURIS",
+      "package_path": "enrichment/research/verified-model-packages/toyota-auris-e180-jp-variants-2026-12-12.json",
+      "profile_keys": [
+        "TOYOTA_AURIS_ZRE186H_2ZRFAE_JP_001",
+        "TOYOTA_AURIS_ZWE186H_2ZRFXE_JP_001",
+        "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001"
+      ],
+      "status": "THREE_SEPARATE_PETROL_HYBRID_AND_TURBO_CONFIGURATIONS_COMMITTED",
+      "removed_from_unprofiled_queue": true,
+      "production_eligible": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_BELTA",
+      "package_path": "enrichment/research/verified-model-packages/toyota-belta-xp90-jp-variants-2026-12-12.json",
+      "profile_keys": [
+        "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+        "TOYOTA_BELTA_SCP92_2SZFE_JP_001",
+        "TOYOTA_BELTA_NCP96_2NZFE_JP_001"
+      ],
+      "status": "THREE_POWERTRAIN_CONFIGURATIONS_WITH_OEM_OWNER_MANUAL_SPECS_COMMITTED",
+      "removed_from_unprofiled_queue": true,
+      "production_eligible": false
     }
   ],
   "batched_unprofiled_models": [
@@ -20401,39 +20435,5 @@
     "JDM references are pointers to existing evidence-pilot source records; no payloads are copied or counted as completed.",
     "Review claims against exact market, production period, chassis/model code, engine, transmission, drivetrain, body and grade before creating or promoting manufacturer profiles.",
     "Do not automatically merge candidate configurations, create fitment, or change authoritative gap-ledger status."
-  ],
-  "completed_model_packages": [
-    {
-      "canonical_model_id": "TOYOTA_4RUNNER_SURF",
-      "package_path": "enrichment/research/verified-model-packages/toyota-4runner-surf-grn215w-1grfe-2026-12-12.json",
-      "profile_key": "TOYOTA_4RUNNER_SURF_GRN215W_1GRFE_JP_001",
-      "status": "CONFIGURATION_PROFILE_COMMITTED_PENDING_INDEPENDENT_REVIEW",
-      "removed_from_unprofiled_queue": true,
-      "production_eligible": false
-    },
-    {
-      "canonical_model_id": "TOYOTA_AURIS",
-      "package_path": "enrichment/research/verified-model-packages/toyota-auris-e180-jp-variants-2026-12-12.json",
-      "profile_keys": [
-        "TOYOTA_AURIS_ZRE186H_2ZRFAE_JP_001",
-        "TOYOTA_AURIS_ZWE186H_2ZRFXE_JP_001",
-        "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001"
-      ],
-      "status": "THREE_SEPARATE_PETROL_HYBRID_AND_TURBO_CONFIGURATIONS_COMMITTED",
-      "removed_from_unprofiled_queue": true,
-      "production_eligible": false
-    },
-    {
-      "canonical_model_id": "TOYOTA_BELTA",
-      "package_path": "enrichment/research/verified-model-packages/toyota-belta-xp90-jp-variants-2026-12-12.json",
-      "profile_keys": [
-        "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
-        "TOYOTA_BELTA_SCP92_2SZFE_JP_001",
-        "TOYOTA_BELTA_NCP96_2NZFE_JP_001"
-      ],
-      "status": "THREE_POWERTRAIN_CONFIGURATIONS_WITH_OEM_OWNER_MANUAL_SPECS_COMMITTED",
-      "removed_from_unprofiled_queue": true,
-      "production_eligible": false
-    }
   ]
 }

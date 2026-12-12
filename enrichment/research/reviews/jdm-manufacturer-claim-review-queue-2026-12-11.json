@@ -4619,6 +4619,1129 @@
       }
     },
     {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_4RUNNER_SURF",
+      "canonical_model_ids": [
+        "TOYOTA_4RUNNER_SURF"
+      ],
+      "profile_key": "TOYOTA_4RUNNER_SURF_GRN215W_1GRFE_JP_001",
+      "derived_record_ref": "sha256:ebdb1f155059980b1a25739e7e5e598fe78de8fc39e6c13eacecd7fd954782b4",
+      "derived_record_sha256": "ebdb1f155059980b1a25739e7e5e598fe78de8fc39e6c13eacecd7fd954782b4",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_4RUNNER_SURF": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "US-TOYOTA_4RUNNER_SURF-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "US",
+              "model": "4Runner 2WD",
+              "engine": null,
+              "source_ids": [
+                "epa-47411"
+              ],
+              "claims": {
+                "source_record_id": 47411,
+                "source_make": "Toyota",
+                "source_base_model": "4Runner",
+                "source_model_label": "4Runner 2WD",
+                "model_year": 2024,
+                "displacement_l": 4.0,
+                "cylinders": 6,
+                "transmission_as_reported": "Automatic (S5)",
+                "drivetrain_as_reported": "Rear-Wheel Drive",
+                "fuel_type": "Regular",
+                "vehicle_class_as_reported": "Standard Sport Utility Vehicle 2WD",
+                "match_method": "EXPLICIT_BASE_MODEL_ALIAS",
+                "notes": "US market model-year configuration only; no JDM, European, Kenya or exact VIN inference. No engine code reported; leave null; no component compatibility asserted."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_4RUNNER_SURF-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "HILUX SURF",
+              "engine": "1GR-FE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 73,
+                "source_frame_as_reported": "GRN215W",
+                "source_type_code": "CBA-GRN215W",
+                "drive_as_reported": "4WD",
+                "fuel_code_as_reported": "GL",
+                "nominal_displacement_cc": 4000,
+                "build_from": "2005-08",
+                "build_to": "2009-07",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "1GR-FE"
+            ],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_4RUNNER_SURF-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "HILUX SURF",
+              "engine": "1GRFE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 16,
+                "frame_code_as_reported": "GRN215W",
+                "engine_code_as_reported": "1GRFE",
+                "build_from": "2005-08",
+                "build_to": "2009-08",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-07-062",
+            "key": "IMAGE-TITLE-TOYOTA_4RUNNER_SURF-062",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "TOYOTA_4RUNNER_SURF",
+              "source_ids": [
+                "commons-toyota_4runner_surf-062"
+              ],
+              "claims": {
+                "file_title": "File:1991 Toyota 4Runner (VZN130R) SR5 Limited 5-door wagon (2008-10-31).jpg"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Fourth generation / N210",
+        "market_scope": "Japan-market (JDM)",
+        "production_period": "2005-08 to 2009-08",
+        "model_codes": [
+          "GRN215W",
+          "GRN215W-GKAXK",
+          "GRN215W-GKAGK"
+        ],
+        "engine": {
+          "code": "1GR-FE",
+          "displacement_cc": 3955,
+          "cylinders": 6,
+          "configuration": "V6 petrol"
+        },
+        "transmission": {
+          "code": "ATM 5F",
+          "description": "5-speed automatic"
+        },
+        "drivetrain": "Part-time 4WD",
+        "body": "5-door wagon",
+        "source_ids": [
+          "toyota_hilux_surf_lineage",
+          "partsouq_grn215w_epc",
+          "vic_2019_grn215w",
+          "highfil_grn215w"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_AURIS",
+      "canonical_model_ids": [
+        "TOYOTA_AURIS"
+      ],
+      "profile_key": "TOYOTA_AURIS_ZRE186H_2ZRFAE_JP_001",
+      "derived_record_ref": "sha256:c52f17510ad5424fc618c5aa7126a3724aab773c197fcb3e20f395ee54c3739b",
+      "derived_record_sha256": "c52f17510ad5424fc618c5aa7126a3724aab773c197fcb3e20f395ee54c3739b",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_AURIS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_AURIS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "オーリス",
+              "engine": "8NR",
+              "source_ids": [
+                "mlit-2016-2016-gas"
+              ],
+              "claims": {
+                "source_sheet": "Toyota",
+                "source_row_1_based": 104,
+                "source_model_label": "オーリス",
+                "manufacturer_type_approval_code": "DBA-NRE185H",
+                "engine_code_as_reported": "8NR",
+                "displacement_l": 1.196,
+                "transmission_as_reported": "CVT\n(E･LTC)",
+                "type_classification": "0001,0002",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_AURIS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "AURIS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 9,
+                "source_frame_as_reported": "ZWE186H",
+                "source_type_code": "DAA-ZWE186H",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-03",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_AURIS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Auris Hybrid",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 118229,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1XT193",
+                "type_as_reported": "HE15U",
+                "variant": "ZWE186?-DHX?BW",
+                "version": null,
+                "vin_prefix": "SB1MS3JE.........",
+                "approval_date": "2018-11-27",
+                "selection_method": "prior_reviewed_swiss_approval"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_AURIS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "AURIS",
+              "engine": "2ZRFAE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 11,
+                "frame_code_as_reported": "ZRE186H",
+                "engine_code_as_reported": "2ZRFAE",
+                "build_from": "2016-05",
+                "build_to": "2018-03",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-07-062",
+            "key": "IMAGE-TITLE-TOYOTA_AURIS-062",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "TOYOTA_AURIS",
+              "source_ids": [
+                "commons-toyota_auris-062"
+              ],
+              "claims": {
+                "file_title": "File:2006 Toyota Auris 01.jpg"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Second generation / E180",
+        "market_scope": "Japan",
+        "production_period": "2012-08 to 2018-05 (Japan EPC catalogue period)",
+        "model_codes": [
+          "ZRE186H",
+          "DBA-ZRE186H-BHFNP",
+          "DBA-ZRE186H-BHXNP"
+        ],
+        "engine": {
+          "code": "2ZR-FAE",
+          "displacement_cc": 1797,
+          "fuel": "petrol"
+        },
+        "drivetrain": "2WD representative grades",
+        "source_ids": [
+          "toyota_auris_lineage",
+          "toyota_auris_2016_specs",
+          "partsouq_auris_jp_epc",
+          "denso_auris_spark_plug_catalogue",
+          "partsfan_auris_jp_epc"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_AURIS",
+      "canonical_model_ids": [
+        "TOYOTA_AURIS"
+      ],
+      "profile_key": "TOYOTA_AURIS_ZWE186H_2ZRFXE_JP_001",
+      "derived_record_ref": "sha256:cb8949ac5363981707cb74849a680abbf8efd175e1a91c04115493fddd3466a5",
+      "derived_record_sha256": "cb8949ac5363981707cb74849a680abbf8efd175e1a91c04115493fddd3466a5",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_AURIS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_AURIS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "オーリス",
+              "engine": "8NR",
+              "source_ids": [
+                "mlit-2016-2016-gas"
+              ],
+              "claims": {
+                "source_sheet": "Toyota",
+                "source_row_1_based": 104,
+                "source_model_label": "オーリス",
+                "manufacturer_type_approval_code": "DBA-NRE185H",
+                "engine_code_as_reported": "8NR",
+                "displacement_l": 1.196,
+                "transmission_as_reported": "CVT\n(E･LTC)",
+                "type_classification": "0001,0002",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_AURIS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "AURIS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 9,
+                "source_frame_as_reported": "ZWE186H",
+                "source_type_code": "DAA-ZWE186H",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-03",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "2ZR-FXE"
+            ],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_AURIS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Auris Hybrid",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 118229,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1XT193",
+                "type_as_reported": "HE15U",
+                "variant": "ZWE186?-DHX?BW",
+                "version": null,
+                "vin_prefix": "SB1MS3JE.........",
+                "approval_date": "2018-11-27",
+                "selection_method": "prior_reviewed_swiss_approval"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "2ZR-FXE"
+            ],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_AURIS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "AURIS",
+              "engine": "2ZRFAE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 11,
+                "frame_code_as_reported": "ZRE186H",
+                "engine_code_as_reported": "2ZRFAE",
+                "build_from": "2016-05",
+                "build_to": "2018-03",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-07-062",
+            "key": "IMAGE-TITLE-TOYOTA_AURIS-062",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "TOYOTA_AURIS",
+              "source_ids": [
+                "commons-toyota_auris-062"
+              ],
+              "claims": {
+                "file_title": "File:2006 Toyota Auris 01.jpg"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Second generation / E180",
+        "market_scope": "Japan",
+        "production_period": "2016-04 to 2018-05 (Toyota official technical spec and Japan EPC catalogue period)",
+        "model_codes": [
+          "ZWE186H",
+          "DAA-ZWE186H-BHXNB",
+          "DAA-ZWE186H-BHXNB-V"
+        ],
+        "engine": {
+          "code": "2ZR-FXE",
+          "displacement_cc": 1797,
+          "fuel": "petrol-electric hybrid"
+        },
+        "transmission": {
+          "description": "Electronically controlled continuously variable transmission (hybrid e-CVT); exact unit code not established"
+        },
+        "drivetrain": "Front-wheel drive",
+        "source_ids": [
+          "toyota_auris_2016_specs",
+          "partsouq_auris_jp_epc",
+          "denso_auris_spark_plug_catalogue",
+          "commons_auris_hybrid_2016"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_BELTA",
+      "canonical_model_ids": [
+        "TOYOTA_BELTA"
+      ],
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "derived_record_ref": "sha256:70f9cf0d4afa4bdad20b9b0dabb325f8b0526c1d24b8b3eaeefc138204859052",
+      "derived_record_sha256": "70f9cf0d4afa4bdad20b9b0dabb325f8b0526c1d24b8b3eaeefc138204859052",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_BELTA": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_BELTA-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Belta",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q2299889",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Belta",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "JP-TOYOTA_BELTA-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "Belta X 1.0",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "oem-toyota_belta"
+              ],
+              "claims": {
+                "nominal_displacement_l": 1.0,
+                "drive": "FWD",
+                "transmission": "CVT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "1KR-FE"
+            ],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_BELTA-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "BELTA",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 11,
+                "source_frame_as_reported": "KSP92",
+                "source_type_code": "DBA-KSP92",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "GL",
+                "nominal_displacement_cc": 1000,
+                "build_from": "2005-11",
+                "build_to": "2012-06",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [
+              "1KR-FE"
+            ],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_BELTA-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "BELTA",
+              "engine": "1KRFE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 18,
+                "frame_code_as_reported": "KSP92",
+                "engine_code_as_reported": "1KRFE",
+                "build_from": "2005-11",
+                "build_to": "2012-06",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "First generation / XP90",
+        "market_scope": "Japan",
+        "production_period": "2005-11 to 2012-06",
+        "model_codes": [
+          "KSP92",
+          "DBA-KSP92-BEXNK"
+        ],
+        "engine": {
+          "code": "1KR-FE",
+          "displacement_cc": 996,
+          "cylinders": 3
+        },
+        "transmission": {
+          "description": "Super CVT-i"
+        },
+        "drivetrain": "2WD / front-wheel drive",
+        "body": "4-door sedan",
+        "source_ids": [
+          "toyota_belta_lineage",
+          "toyota_belta_owner_manual_2011",
+          "denso_belta_spark_plug"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_BELTA",
+      "canonical_model_ids": [
+        "TOYOTA_BELTA"
+      ],
+      "profile_key": "TOYOTA_BELTA_SCP92_2SZFE_JP_001",
+      "derived_record_ref": "sha256:01672535197c9c48b3efe6ac046a636d7561f54ba784f044289e615fd4d10ad7",
+      "derived_record_sha256": "01672535197c9c48b3efe6ac046a636d7561f54ba784f044289e615fd4d10ad7",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_BELTA": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_BELTA-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Belta",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q2299889",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Belta",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "JP-TOYOTA_BELTA-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "Belta X 1.0",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "oem-toyota_belta"
+              ],
+              "claims": {
+                "nominal_displacement_l": 1.0,
+                "drive": "FWD",
+                "transmission": "CVT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_BELTA-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "BELTA",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 11,
+                "source_frame_as_reported": "KSP92",
+                "source_type_code": "DBA-KSP92",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "GL",
+                "nominal_displacement_cc": 1000,
+                "build_from": "2005-11",
+                "build_to": "2012-06",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_BELTA-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "BELTA",
+              "engine": "1KRFE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 18,
+                "frame_code_as_reported": "KSP92",
+                "engine_code_as_reported": "1KRFE",
+                "build_from": "2005-11",
+                "build_to": "2012-06",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "First generation / XP90",
+        "market_scope": "Japan",
+        "production_period": "2005-11 to 2012-06",
+        "model_codes": [
+          "SCP92",
+          "DBA-SCP92-BEXNK",
+          "DBA-SCP92-BEXEK"
+        ],
+        "engine": {
+          "code": "2SZ-FE",
+          "displacement_cc": 1296,
+          "cylinders": 4
+        },
+        "transmission": {
+          "description": "Super CVT-i"
+        },
+        "drivetrain": "2WD / front-wheel drive",
+        "body": "4-door sedan",
+        "source_ids": [
+          "toyota_belta_lineage",
+          "toyota_belta_owner_manual_2011"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_BELTA",
+      "canonical_model_ids": [
+        "TOYOTA_BELTA"
+      ],
+      "profile_key": "TOYOTA_BELTA_NCP96_2NZFE_JP_001",
+      "derived_record_ref": "sha256:1aed57bea4f55530dc171b2119a72aaea7a4e5a653e0e7be0af3e8ead2cf800e",
+      "derived_record_sha256": "1aed57bea4f55530dc171b2119a72aaea7a4e5a653e0e7be0af3e8ead2cf800e",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_BELTA": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-015",
+            "key": "IMAGE-IDENTITY-TOYOTA_BELTA-015",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "Toyota Belta",
+              "engine": null,
+              "source_ids": [
+                "wikidata",
+                "commons"
+              ],
+              "claims": {
+                "wikidata_item": "https://www.wikidata.org/entity/Q2299889",
+                "wikidata_class": "car model",
+                "wikidata_label": "Toyota Belta",
+                "notes": "Association from community metadata only; no independent visual or generation validation."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-016",
+            "key": "JP-TOYOTA_BELTA-OEM016",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "Belta X 1.0",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "oem-toyota_belta"
+              ],
+              "claims": {
+                "nominal_displacement_l": 1.0,
+                "drive": "FWD",
+                "transmission": "CVT"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_BELTA-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "BELTA",
+              "engine": "1KR-FE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 11,
+                "source_frame_as_reported": "KSP92",
+                "source_type_code": "DBA-KSP92",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "GL",
+                "nominal_displacement_cc": 1000,
+                "build_from": "2005-11",
+                "build_to": "2012-06",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_BELTA-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "BELTA",
+              "engine": "1KRFE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 18,
+                "frame_code_as_reported": "KSP92",
+                "engine_code_as_reported": "1KRFE",
+                "build_from": "2005-11",
+                "build_to": "2012-06",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 4,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "First generation / XP90",
+        "market_scope": "Japan",
+        "production_period": "2005-11 to 2012-06",
+        "model_codes": [
+          "NCP96"
+        ],
+        "engine": {
+          "code": "2NZ-FE",
+          "displacement_cc": 1296,
+          "cylinders": 4
+        },
+        "transmission": {
+          "description": "4-speed automatic / Super ECT"
+        },
+        "drivetrain": "4WD",
+        "body": "4-door sedan",
+        "source_ids": [
+          "toyota_belta_lineage",
+          "toyota_belta_owner_manual_2011"
+        ]
+      }
+    },
+    {
+      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+      "canonical_model_id": "TOYOTA_AURIS",
+      "canonical_model_ids": [
+        "TOYOTA_AURIS"
+      ],
+      "profile_key": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "derived_record_ref": "sha256:478da0a64cf463a12d2c6fe34bc99d5d260b5e7f5c60f28e45094e2f15a1af21",
+      "derived_record_sha256": "478da0a64cf463a12d2c6fe34bc99d5d260b5e7f5c60f28e45094e2f15a1af21",
+      "stable_source_profile_key_present": true,
+      "candidate_jdm_profile_refs_by_model": {
+        "TOYOTA_AURIS": [
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-005",
+            "key": "JP-TOYOTA_AURIS-REG005",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP",
+              "model": "オーリス",
+              "engine": "8NR",
+              "source_ids": [
+                "mlit-2016-2016-gas"
+              ],
+              "claims": {
+                "source_sheet": "Toyota",
+                "source_row_1_based": 104,
+                "source_model_label": "オーリス",
+                "manufacturer_type_approval_code": "DBA-NRE185H",
+                "engine_code_as_reported": "8NR",
+                "displacement_l": 1.196,
+                "transmission_as_reported": "CVT\n(E･LTC)",
+                "type_classification": "0001,0002",
+                "notes": "Only this regulatory configuration is evidenced; engine code may be abbreviated or include electric motor code. No chassis-prefix, exact trim or parts interchange inference."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-025",
+            "key": "VIC-TOYOTA_AURIS-025",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_CATALOGUE_OR_EXPLICIT_EXPORT_LABEL",
+              "model": "AURIS",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "vic-2019"
+              ],
+              "claims": {
+                "pdf_page": 9,
+                "source_frame_as_reported": "ZWE186H",
+                "source_type_code": "DAA-ZWE186H",
+                "drive_as_reported": "2WD",
+                "fuel_code_as_reported": "HBDG",
+                "nominal_displacement_cc": 1800,
+                "build_from": "2017-09",
+                "build_to": "2018-03",
+                "source_catalogue_cutoff": "2019",
+                "notes": "Open-ended source dates, if any, are limited to the catalogue snapshot, not current production."
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-027",
+            "key": "FEDRO-TYRE-TOYOTA_AURIS-027",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "CH",
+              "model": "Auris Hybrid",
+              "engine": "2ZR-FXE",
+              "source_ids": [
+                "fedro-tas-tyres"
+              ],
+              "claims": {
+                "source_row_1_based": 118229,
+                "source_make": "TOYOTA",
+                "swiss_approval_number": "1XT193",
+                "type_as_reported": "HE15U",
+                "variant": "ZWE186?-DHX?BW",
+                "version": null,
+                "vin_prefix": "SB1MS3JE.........",
+                "approval_date": "2018-11-27",
+                "selection_method": "prior_reviewed_swiss_approval"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-06-028",
+            "key": "CAP-OIL-TOYOTA_AURIS-028",
+            "scope": "DOCUMENTED_CONFIGURATION",
+            "source_fact_status": "DOCUMENTED",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "JP_SUPPLIER_CATALOGUE",
+              "model": "AURIS",
+              "engine": "2ZRFAE",
+              "source_ids": [
+                "cap-oil-2024"
+              ],
+              "claims": {
+                "pdf_page": 11,
+                "frame_code_as_reported": "ZRE186H",
+                "engine_code_as_reported": "2ZRFAE",
+                "build_from": "2016-05",
+                "build_to": "2018-03",
+                "source_cutoff": "2024-03"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          },
+          {
+            "batch": "MASTER-EVIDENCE-2026-12-07-062",
+            "key": "IMAGE-TITLE-TOYOTA_AURIS-062",
+            "scope": "IMAGE_IDENTITY_ONLY",
+            "source_fact_status": "SOURCE_ASSOCIATION_ONLY",
+            "publication_status": "PENDING_REVIEW",
+            "profile_claims": {
+              "market": "UNSPECIFIED",
+              "model": "TOYOTA_AURIS",
+              "source_ids": [
+                "commons-toyota_auris-062"
+              ],
+              "claims": {
+                "file_title": "File:2006 Toyota Auris 01.jpg"
+              }
+            },
+            "exact_shared_model_codes": [],
+            "exact_shared_engine_codes": [],
+            "exact_shared_transmission_text": []
+          }
+        ]
+      },
+      "candidate_jdm_profile_ref_count": 5,
+      "candidate_match_status": "MODEL_LEVEL_CANDIDATES_REQUIRING_CONFIGURATION_REVIEW",
+      "configuration_claims_present": {
+        "generation": "Second generation / E180",
+        "market_scope": "Japan",
+        "production_period": "2015-04 to 2018-03",
+        "model_codes": [
+          "NRE185H",
+          "DBA-NRE185H"
+        ],
+        "engine": {
+          "code": "8NR-FTS",
+          "displacement_cc": 1196,
+          "configuration": "1.2-litre direct-injection turbo petrol"
+        },
+        "transmission": {
+          "description": "CVT"
+        },
+        "drivetrain": "2WD / front-wheel drive",
+        "body": "5-door hatchback",
+        "source_ids": [
+          "toyota_auris_turbo_press_release",
+          "toyota_auris_turbo_120t_spec",
+          "toyota_auris_turbo_manual_2015",
+          "denso_auris_spark_plug_catalogue"
+        ]
+      }
+    },
+    {
       "manufacturer_batch_path": "enrichment/research/nissan-export-configurations-batch-004-2026-12-11.json",
       "canonical_model_id": "NISSAN_X_TRAIL",
       "canonical_model_ids": [
