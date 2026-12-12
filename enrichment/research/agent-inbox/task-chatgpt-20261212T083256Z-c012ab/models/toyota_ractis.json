@@ -10,43 +10,6 @@
   "fitment_approved": false,
   "configuration_profiles": [
     {
-      "profile_key": "TOYOTA_RACTIS_NCP120_1NZFE_JP_2010",
-      "generation": "Second generation XP120",
-      "market_scope": [
-        "Japan"
-      ],
-      "production_period": "launched 2010-11-22",
-      "engine_code": "1NZ-FE",
-      "engine_displacement_cc": 1496,
-      "drivetrain_options": [
-        "FWD",
-        "4WD"
-      ],
-      "transmission_type": "Super CVT-i",
-      "configuration_status": "OEM_LAUNCH_GRADE_FAMILY",
-      "confidence": "HIGH",
-      "source_ids": [
-        "ractis"
-      ]
-    },
-    {
-      "profile_key": "TOYOTA_RACTIS_NCP120_1NRFE_JP_2010",
-      "generation": "Second generation XP120",
-      "market_scope": [
-        "Japan"
-      ],
-      "production_period": "launched 2010-11-22",
-      "engine_code": "1NR-FE",
-      "engine_displacement_cc": 1329,
-      "drivetrain": "FWD",
-      "transmission_type": "Super CVT-i",
-      "configuration_status": "OEM_LAUNCH_GRADE_FAMILY",
-      "confidence": "HIGH",
-      "source_ids": [
-        "ractis"
-      ]
-    },
-    {
       "profile_key": "TOYOTA_RACTIS_XP120_JP_2010_2011_NCP120_NSP120_NCP125",
       "generation": "Second-generation XP120 Ractis",
       "market_scope": [
@@ -146,10 +109,16 @@
       ]
     },
     "aliases_cross_reference": {
-      "status": "PARTIAL",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "market": "Japan",
+          "correction": "NSP120=1NR-FE 1.3 FF; NCP120=1NZ-FE 1.5 FF; NCP125=1NZ-FE 1.5 4WD."
+        }
+      ],
       "unresolved": [
-        "Market-name and badge relationships must be generation/date/market scoped; see model-specific note."
+        "Do not alias NSP120 and NCP120; separate engine and frame namespaces."
       ]
     },
     "regional_relevance": {
@@ -168,17 +137,24 @@
       ]
     },
     "provenance_confidence": {
-      "status": "RECORDED",
+      "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
           "source_id": "ractis",
           "source_url": "https://global.toyota/en/detail/325494",
           "source_title": "TMC launches redesigned Ractis (2010-11-22)",
           "scope": "Second-generation Japan: 1NR-FE 1.3L FWD; 1NZ-FE 1.5L FWD/4WD; Super CVT-i"
+        },
+        {
+          "source_id": "toyota_ractis_om_2010",
+          "locator": "p.353",
+          "conflict_resolution": "1NR-FE maps to NSP120, not NCP120; NCP120 is 1NZ-FE FF and NCP125 is 1NZ-FE 4WD.",
+          "quarantined_profile_key": "TOYOTA_RACTIS_NCP120_1NRFE_JP_2010",
+          "replacement_profile_key": "TOYOTA_RACTIS_XP120_JP_2010_2011_NCP120_NSP120_NCP125"
         }
       ],
       "unresolved": [
-        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+        "Verify model type suffix and build month from chassis plate/EPC for individual vehicles."
       ]
     },
     "specs_configuration": {
@@ -632,5 +608,54 @@
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
-  "fitment_candidates": []
+  "fitment_candidates": [],
+  "quarantined_configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_RACTIS_NCP120_1NRFE_JP_2010",
+      "generation": "Second generation XP120",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "launched 2010-11-22",
+      "engine_code": "1NR-FE",
+      "engine_displacement_cc": 1329,
+      "drivetrain": "FWD",
+      "transmission_type": "Super CVT-i",
+      "configuration_status": "OEM_LAUNCH_GRADE_FAMILY",
+      "confidence": "HIGH",
+      "source_ids": [
+        "ractis"
+      ],
+      "disposition": "QUARANTINED_NAMESPACE_MISCLASSIFICATION",
+      "quarantine_reason": "Toyota Japan 2010 owner manual p.353 maps 1NR-FE 1.3L to NSP120, not NCP120. NCP120 is 1NZ-FE 1.5L FF; NCP125 is 1NZ-FE 4WD.",
+      "resolution_source_ids": [
+        "toyota_ractis_om_2010",
+        "toyota_ractis_u_car_2010"
+      ]
+    }
+  ],
+  "superseded_configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_RACTIS_NCP120_1NZFE_JP_2010",
+      "generation": "Second generation XP120",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "launched 2010-11-22",
+      "engine_code": "1NZ-FE",
+      "engine_displacement_cc": 1496,
+      "drivetrain_options": [
+        "FWD",
+        "4WD"
+      ],
+      "transmission_type": "Super CVT-i",
+      "configuration_status": "OEM_LAUNCH_GRADE_FAMILY",
+      "confidence": "HIGH",
+      "source_ids": [
+        "ractis"
+      ],
+      "disposition": "SUPERSEDED_BY_CONSOLIDATED_OEM_PROFILE",
+      "superseded_by": "TOYOTA_RACTIS_XP120_JP_2010_2011_NCP120_NSP120_NCP125"
+    }
+  ]
 }
