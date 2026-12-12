@@ -39,6 +39,63 @@
       "source_ids": [
         "vitz"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_VITZ_XP130_JP_2010_2014_KSP130_NSP130_NSP135_NCP131",
+      "generation": "Third-generation XP130 Vitz petrol, Japan",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2010-12 to 2014-03; May 2012 manual",
+      "chassis_model_codes": [
+        "KSP130",
+        "NSP130",
+        "NSP135",
+        "NCP131"
+      ],
+      "engine_options": [
+        {
+          "engine_code": "1KR-FE",
+          "displacement_cc": 996,
+          "model_codes": [
+            "KSP130"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "1NR-FE",
+          "displacement_cc": 1329,
+          "model_codes": [
+            "NSP130"
+          ],
+          "drive": "FF"
+        },
+        {
+          "engine_code": "1NR-FE",
+          "displacement_cc": 1329,
+          "model_codes": [
+            "NSP135"
+          ],
+          "drive": "4WD"
+        },
+        {
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "model_codes": [
+            "NCP131"
+          ],
+          "drive": "FF"
+        }
+      ],
+      "transmission_options": [
+        "Super CVT-i",
+        "5MT on selected NCP131 RS grades"
+      ],
+      "source_ids": [
+        "toyota_vitz_om_2012",
+        "toyota_vitz_u_car_2012"
+      ],
+      "configuration_status": "OEM_OWNER_MANUAL_AND_TOYOTA_UCAR_VERIFIED"
     }
   ],
   "slice_evidence": {
@@ -297,7 +354,9 @@
     "vitz",
     "vitz2",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "toyota_vitz_om_2012",
+    "toyota_vitz_u_car_2012"
   ],
   "source_registry": {
     "vitz": {
@@ -329,6 +388,16 @@
       "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/search/vehicle_type/result?car=%E3%83%B4%E3%82%A3%E3%83%83%E3%83%84&cc=&maker=%E3%83%88%E3%83%A8%E3%82%BF&product=2&type=1",
       "title": "NGK official Vitz ignition coil application search",
       "scope": "NHP130 hybrid, 1NZ-FXE, 2017-01 to 2020-03, NGK U5586 stock 49691, Toyota OE 90919-02265, 4 required."
+    },
+    "toyota_vitz_om_2012": {
+      "url": "https://manual.toyota.jp/pdf/vitz/vitz_201205.pdf",
+      "title": "Toyota Vitz Owner Manual May 2012, Toyota Japan",
+      "scope": "Japan XP130 KSP130 1KR-FE FF, NSP130/135 1NR-FE FF/4WD, NCP131 1NZ-FE FF; oil, coolant, CVT/MT, tyres."
+    },
+    "toyota_vitz_u_car_2012": {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-VITZ/201012/10067120/",
+      "title": "Toyota Japan official Vitz 2010-2012 catalogue",
+      "scope": "NSP130 1NR-FE FF Super CVT-i; paired with Toyota KSP130 and NCP131 grade records."
     }
   },
   "unresolved_exceptions": [
