@@ -1,6 +1,6 @@
 {
   "task_id": "task-gemini-20261210T063739Z-ffe45f",
-  "status": "queued",
+  "status": "in_progress",
   "agent_id": "gemini",
   "model_ids": [
     "ALFA_ROMEO_147",
@@ -28,7 +28,7 @@
     "fluids_engine_trans"
   ],
   "created_at": "2026-12-10T06:37:39Z",
-  "claimed_at": null,
+  "claimed_at": "2026-12-12T09:04:52Z",
   "checkpoint_at": null,
   "completed_at": null,
   "retry_count": 0,
@@ -37,7 +37,14 @@
   "checkpoint": null,
   "evidence_branch": null,
   "evidence_commit": null,
-  "review_required": false,
+  "review_required": true,
   "failure_reason": null,
-  "output_artifact": null
+  "output_artifact": null,
+  "dispatch_status": "BROWSER_PROMPT_SUBMITTED_GENERATION_OBSERVED",
+  "dispatch_observation": {
+    "at": "2026-12-12T09:04:52Z",
+    "scope": "Existing 20-model reserved fluids_engine_trans batch, not new models",
+    "conversation": "https://gemini.google.com/app/e18167a0fa9422ff",
+    "evidence": "Prompt submitted in existing connected conversation; Stop response and Gemini is typing observed. No evidence artifact received or independently verified."
+  }
 }
