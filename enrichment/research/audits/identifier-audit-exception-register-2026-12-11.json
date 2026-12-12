@@ -2118,8 +2118,21 @@
         "TOYOTA_LAND_CRUISER",
         "TOYOTA_RUSH"
       ],
-      "source_refs": [],
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_refs": [
+        "toyota_rush_model_lineage_2006",
+        "toyota_rush_ucar_catalog",
+        "toyota_land_cruiser_200_lineage",
+        "toyota_land_cruiser_200_ucar_catalog"
+      ],
+      "provenance_status": "TOYOTA_OEM_FULL_MODEL_TYPES_CORROBORATE_SUBSTRING_COLLISION",
+      "resolution_status": "SOURCE_BACKED_PARTIAL_STRING_COLLISION_CLASSIFIED",
+      "adjudicated_namespace": "full_model_type_code_required_non_unique_substring",
+      "shared_exact_model_type_codes": [],
+      "duplicate_identity_confirmed": false,
+      "canonical_identity_resolution": "KEEP_TOYOTA_RUSH_AND_TOYOTA_LAND_CRUISER_DISTINCT; STORE_FULL_MODEL_TYPE_CODES_ONLY",
+      "exact_identifier_value_provenance_status": "J200_SHORT_FORM_IS_NOT_A_UNIQUE_MODEL_TYPE; FULL_OEM_MODEL_TYPES_DIFFER",
+      "resolution_note": "Toyota's official Rush lineage and catalogue identify Rush model types CBA-J200E/ABA-J200E and CBA-J210E/ABA-J210E. Toyota's official Land Cruiser 200 lineage/catalogue identify CBA-UZJ200W and 3BA-URJ202W. The shared substring J200 is not a common full chassis/model type and does not establish a shared platform or duplicate vehicle identity. Treat J200 as an ambiguous substring only; retain Rush and Land Cruiser as separate canonical models and require full OEM model types for identity.",
+      "production_eligible": false
     },
     {
       "namespace": "chassis_frame_codes",
@@ -5455,6 +5468,30 @@
       "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/FJ%20Cruiser/XJ10%20FJ%20Cruiser%20(2006-2022)/2011-2016%20FJ%20Cruiser%20GSJ15%20Service%20Manual%20General%20(RM07D9E)/rm07d9e/ncf/pdf/nm07d1e/m_mo_0022.pdf#page=2",
       "locator": "New model outline: RA61F 6MT and A750F 5AT; both paired with 1GR-FE 4WD and different transfer cases.",
       "authority": "OEM_SERVICE_MANUAL_MIRROR"
+    },
+    "toyota_rush_model_lineage_2006": {
+      "publisher": "Toyota Motor Corporation Global",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012600/index.html",
+      "locator": "Rush 1st generation, released 17 January 2006: model types CBA-J210E-GMPF/CBA-J210E-GMGF/CBA-J200E-GQPF; model numbers J200E/J210E; 3SZ-VE 1,495 cc; 5MT only on 4WD, otherwise 4AT.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_rush_ucar_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RUSH/",
+      "locator": "Rush catalogue lists CBA-J200E/ABA-J200E FR 4AT and CBA-J210E/ABA-J210E full-time 4WD with 4AT or 5MT.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_land_cruiser_200_lineage": {
+      "publisher": "Toyota Motor Corporation Global",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60013330/index.html",
+      "locator": "Land Cruiser (200), released 18 September 2007: model type CBA-UZJ200W-GNAAK; model number UZJ200W; 2UZ-FE 4.7L V8.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_land_cruiser_200_ucar_catalog": {
+      "publisher": "Toyota Japan certified used-car catalogue",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER/",
+      "locator": "Land Cruiser 200 listings include CBA-UZJ200W and 3BA-URJ202W; 2020 model uses URJ202W 4.6L 1UR-FE.",
+      "authority": "OEM_PRIMARY"
     }
   },
   "resolution_summary": {
@@ -5471,13 +5508,13 @@
     "namespace_unresolved_classification": 0,
     "duplicate_identifier_groups_total": 78,
     "duplicate_groups_reclassified_as_generation_series": 11,
-    "duplicate_groups_source_backed_reclassified": 11,
-    "duplicate_groups_pending_provenance": 60,
+    "duplicate_groups_source_backed_reclassified": 12,
+    "duplicate_groups_pending_provenance": 59,
     "duplicate_groups_canonical_nameplate_alias_classified": 8,
     "duplicate_groups_with_exact_identifier_source": 3,
     "duplicate_groups_with_exact_identifier_source_pending": 5,
-    "duplicate_groups_classified_or_reclassified": 23,
-    "duplicate_groups_unadjudicated": 55,
+    "duplicate_groups_classified_or_reclassified": 24,
+    "duplicate_groups_unadjudicated": 54,
     "duplicate_groups_source_backed_alias_relationship": 11,
     "duplicate_groups_shared_generation_series_across_distinct_nameplates": 3,
     "duplicate_groups_literal_series_alias_provenance_pending": 3,
@@ -5494,6 +5531,7 @@
     "wmi_zac_model_scope_unresolved": 6,
     "wmi_exact_assignments_resolved": 1,
     "wmi_exact_assignments_unresolved": 82,
-    "wmi_provenance_source_refs_populated": 83
+    "wmi_provenance_source_refs_populated": 83,
+    "duplicate_groups_source_backed_substring_collisions": 1
   }
 }
