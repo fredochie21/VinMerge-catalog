@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_DYNA_2024_2025_CURRENT_OEM_SERVICE_DATA_009_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "scope_models": [
+    "TOYOTA_DYNA"
+  ],
+  "sources": {
+    "toyota_dyna_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25670_1_2405.pdf",
+      "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, production June 2024–December 2025, official Toyota Japan",
+      "locators": [
+        "p.4 model-type list",
+        "pp.14-5–14-7 engine oil",
+        "pp.14-8–14-10 manual/automatic transmission fluid"
+      ]
+    },
+    "toyota_dyna_catalog_2025": {
+      "url": "https://toyota.jp/pages/contents/request/webcatalog/dynacargo_1t/dynacargo_1t_main_202506.pdf",
+      "title": "Toyota Dyna Cargo 1.0–1.75 ton official catalogue, June 2025",
+      "locators": [
+        "p.32 single-cab specifications, vehicle type and transmission rows",
+        "engine output/torque table"
+      ]
+    }
+  },
+  "findings": {
+    "current_manual_scope": "Japan Dyna Cargo 1.0-ton family; manual applies 2024-06 through 2025-12. Covered basic model types GDY231/GDY231M/GDY281/GDY281M with 1GD-FTV and TRY230 with 1TR-FE. Does not cover the separate 2.0-ton Dyna/Dutro series or export-market specifications.",
+    "catalogue_type_transmission_map": [
+      {
+        "full_model_type": "GDY231-TLTGC",
+        "engine": "1GD-FTV",
+        "transmission": "6AT AC60E"
+      },
+      {
+        "full_model_type": "GDY231-TLMGC",
+        "engine": "1GD-FTV",
+        "transmission": "5MT R451"
+      },
+      {
+        "full_model_type": "GDY231-TGTGC",
+        "engine": "1GD-FTV",
+        "transmission": "6AT AC60E"
+      },
+      {
+        "full_model_type": "GDY231-TGMGC",
+        "engine": "1GD-FTV",
+        "transmission": "5MT R451"
+      },
+      {
+        "full_model_type": "GDY231-TQTKC",
+        "engine": "1GD-FTV",
+        "transmission": "6AT AC60E"
+      },
+      {
+        "full_model_type": "GDY231-TQMKC",
+        "engine": "1GD-FTV",
+        "transmission": "5MT R451"
+      },
+      {
+        "full_model_type": "GDY281-TLTGC",
+        "engine": "1GD-FTV",
+        "transmission": "6AT AC60F"
+      },
+      {
+        "full_model_type": "GDY281-TLMGC",
+        "engine": "1GD-FTV",
+        "transmission": "5MT R351F"
+      },
+      {
+        "full_model_type": "GDY281-TGTGC",
+        "engine": "1GD-FTV",
+        "transmission": "6AT AC60F"
+      },
+      {
+        "full_model_type": "GDY281-TGMGC",
+        "engine": "1GD-FTV",
+        "transmission": "5MT R351F"
+      },
+      {
+        "full_model_type": "GDY281-TQTGC",
+        "engine": "1GD-FTV",
+        "transmission": "6AT AC60F"
+      },
+      {
+        "full_model_type": "GDY281-TQMGC",
+        "engine": "1GD-FTV",
+        "transmission": "5MT R351F"
+      },
+      {
+        "full_model_type": "TRY230-TLTEK",
+        "engine": "1TR-FE",
+        "transmission": "6AT AC60E"
+      },
+      {
+        "full_model_type": "TRY230-TLMEK",
+        "engine": "1TR-FE",
+        "transmission": "5MT R452"
+      },
+      {
+        "full_model_type": "TRY230-TGTEK",
+        "engine": "1TR-FE",
+        "transmission": "6AT AC60E"
+      },
+      {
+        "full_model_type": "TRY230-TGMEK",
+        "engine": "1TR-FE",
+        "transmission": "5MT R452"
+      }
+    ],
+    "engine_specs": [
+      {
+        "engine": "1GD-FTV",
+        "displacement_l": 2.754,
+        "maximum_power_kw": 106,
+        "maximum_power_ps": 144,
+        "maximum_torque_nm": 300,
+        "maximum_torque_rpm": "1,200–3,200"
+      },
+      {
+        "engine": "1TR-FE",
+        "displacement_l": 1.998,
+        "maximum_power_kw": 97,
+        "maximum_power_ps": 132,
+        "maximum_torque_nm": 179,
+        "maximum_torque_rpm": 4000
+      }
+    ],
+    "maintenance": [
+      {
+        "engine": "1GD-FTV",
+        "normal": "1 year or 20,000 km",
+        "severe": "6 months or 10,000 km"
+      },
+      {
+        "engine": "1TR-FE",
+        "normal": "1 year or 15,000 km",
+        "severe": "not stated in the retrieved manual table"
+      }
+    ],
+    "fluids": [
+      {
+        "engine": "1GD-FTV",
+        "recommended": "Toyota Genuine Motor Oil C5 0W-20, ACEA C5",
+        "alternatives": [
+          "Toyota Genuine Motor Oil DL-1 0W-30, JASO DL-1",
+          "Toyota Genuine Motor Oil DL-1 5W-30, JASO DL-1"
+        ],
+        "capacity_l": {
+          "oil_pan": 6.5,
+          "filter": 0.4,
+          "total_with_filter": 6.9
+        }
+      },
+      {
+        "engine": "1TR-FE",
+        "recommended": "Toyota Genuine Motor Oil SP 0W-20, API SP/RC, ILSAC GF-6A",
+        "alternative": "Toyota Genuine Motor Oil SN 5W-30, API SN/RC, ILSAC GF-6A",
+        "capacity_l": {
+          "oil_pan": 4.9,
+          "filter": 0.4,
+          "total_with_filter": 5.3
+        }
+      },
+      {
+        "transmission": "6AT AC60E/AC60F",
+        "fluid": "Toyota Genuine Auto Fluid Type WS",
+        "capacity_l": {
+          "1GD-FTV": 9.7,
+          "1TR-FE": 8.7
+        },
+        "change_interval": "2 years or 40,000 km"
+      },
+      {
+        "transmission": "5MT R451/R452",
+        "fluid": "Toyota Genuine MG Gear Oil Special II, API GL-3 SAE 75W-90",
+        "reference_capacity_l": 2.4,
+        "change_interval": "2 years or 40,000 km"
+      },
+      {
+        "transmission": "5MT R351F",
+        "fluid": "Toyota Genuine MG Gear Oil Special II, API GL-3 SAE 75W-90",
+        "reference_capacity_l": 2.2,
+        "change_interval": "2 years or 40,000 km"
+      }
+    ]
+  },
+  "dispositions": {
+    "current_2024_2025_oil_and_transmission_data_added": true,
+    "2022_historical_data_retained_and_not_transferred": true,
+    "coolant_specification_and_capacity_unresolved": true,
+    "current_battery_fitment_unresolved": true,
+    "exact_tyre_pressure_and_wheel_dimensions_unresolved": true,
+    "oe_replacement_part_numbers_unresolved": true,
+    "no_automatic_fitment_or_production_eligibility": true,
+    "production_eligible": false,
+    "fitment_approved": false
+  },
+  "scope_controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}
