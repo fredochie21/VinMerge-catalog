@@ -638,11 +638,35 @@
           "status": "OEM_OWNER_MANUAL_CONFIGURATION_SCOPED",
           "rotation_interval_km": 5000,
           "note": "The manual table does not provide a distinct cold-pressure value in the van row; retain null for van. Tyre size and wheel size are transcribed from the common merged cells in the table. Do not infer PCD, offset or centre bore."
+        },
+        {
+          "source_id": "cars_japan_coaster_2024_wheel_geometry",
+          "market": "Japan",
+          "production": "2024-01 to 2026-01",
+          "model_codes": [
+            "2KG-GDB60-ZRTEY",
+            "2KG-GDB70-ZXTEY",
+            "2KG-GDB70-ZXTNY",
+            "2KG-GDB80-ZXTNY",
+            "2KG-GDB60V-ZRTNY",
+            "2KG-GDB70V-ZRTNY"
+          ],
+          "fitment": {
+            "tire": "215/70R17.5",
+            "wheel": "17.5x6J",
+            "offset_mm": 120,
+            "pcd_mm": 203.2,
+            "stud_count": 5,
+            "centre_bore_mm": null
+          },
+          "status": "SECONDARY_CATALOGUE_REFERENCE_PENDING_VEHICLE_LABEL",
+          "note": "Cars Japan 2024 spec table; Toyota owner manual and EPC show 17.5x6.00 wheel. Hub bore not published. Long/standard/super-long variants retain separate tyre pressure and frame applicability."
         }
       ],
       "unresolved": [
         "Manual specifies that pressure must be confirmed on the vehicle placard; values are for the named short-frame bus group only. PCD, offset and centre bore not specified in retrieved manual. Do not apply to long/super-long frame, nursery bus or van.",
-        "The 2024–2025 manual's p.394 table provides 500/300 kPa for short-frame buses excluding nursery buses and 600/325 kPa for nursery, long-frame and super-long-frame buses. The van row has no separately stated pressure in the table; leave null and confirm the placard. PCD, offset and centre bore remain unverified."
+        "The 2024–2025 manual's p.394 table provides 500/300 kPa for short-frame buses excluding nursery buses and 600/325 kPa for nursery, long-frame and super-long-frame buses. The van row has no separately stated pressure in the table; leave null and confirm the placard. PCD, offset and centre bore remain unverified.",
+        "2024 Cars Japan listing gives 215/70R17.5 for current GDB60/70/80; checkpoint-010 long-frame 225/70R17.5 candidate belongs to a different/earlier configuration or remains conflicting. Keep both scoped by exact model code and build date; confirm placard."
       ]
     },
     "imagery_rights_cleared": {
@@ -704,7 +728,8 @@
     "toyota_rwanda_vehicle_checklist",
     "toyota_rwanda_service_brochure",
     "toyotaepc_coaster_fuel_filter",
-    "partsouq_coaster_fuel_filter"
+    "partsouq_coaster_fuel_filter",
+    "cars_japan_coaster_2024_wheel_geometry"
   ],
   "source_registry": {
     "toyota75": {
@@ -821,6 +846,11 @@
       "url": "https://partsouq.com/catalogs/toyota/diagram/vin/jtgacab80s6002368/ci1sx/engine-fuel-tool-s6pcgx/fuel-filter-d6pjwh/plain/",
       "title": "PartSouq — Toyota Coaster 2025 fuel filter diagram",
       "scope": "2025 Coaster GDB60/GDB70; lists element 23390-51080 and other fuel-filter components; not a confirmed replacement of 23300-V4010."
+    },
+    "cars_japan_coaster_2024_wheel_geometry": {
+      "url": "https://cars-japan.net/wheel/yea00100242024.html",
+      "title": "Cars Japan — Coaster 2024 factory wheel specification table",
+      "scope": "2024-01 to 2026-01 Japan 2KG-GDB60/GDB70/GDB80 bus and van variants; secondary catalog-derived wheel geometry, not Toyota factory FAQ."
     }
   },
   "unresolved_exceptions": [
