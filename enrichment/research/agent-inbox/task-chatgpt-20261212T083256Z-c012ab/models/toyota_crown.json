@@ -242,10 +242,23 @@
           "oil_filter_l": 5,
           "market": "Japan supplier catalogue",
           "status": "PENDING_OEM_VERIFICATION"
+        },
+        {
+          "source_id": "toyota_kenya_service_package",
+          "market": "Kenya",
+          "recommendation": "Service every 5,000 km according to country maintenance plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_CADENCE_NOT_OIL_CHANGE_INTERVAL"
+        },
+        {
+          "source_id": "toyota_kenya_vehicle_checklist",
+          "market": "Kenya",
+          "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
         }
       ],
       "unresolved": [
-        "Supplier oil refill references only; no OEM service interval validated."
+        "Supplier oil refill references only; no OEM service interval validated.",
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet."
       ]
     },
     "fluids_engine_trans": {
@@ -313,13 +326,25 @@
     }
   },
   "source_ids": [
-    "crown"
+    "crown",
+    "toyota_kenya_service_package",
+    "toyota_kenya_vehicle_checklist"
   ],
   "source_registry": {
     "crown": {
       "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011641/index.html",
       "title": "Toyota 75 Years — Crown Royal/Crown Athlete (2008)",
       "scope": "Representative 13th-generation Japan grades: GRS200 4GR-FSE 2.5L; GRS202 3GR-FSE 3.0L; GRS203 3GR-FSE 4WD"
+    },
+    "toyota_kenya_service_package": {
+      "url": "https://toyotacfao.com/ke/en/toyota-package",
+      "title": "Toyota Kenya / CFAO Mobility Kenya — Toyota Services Packages",
+      "scope": "Kenya distributor service package page; recommends service every 5,000 km according to country maintenance plan. This is a network service cadence, not a model-specific engine-oil replacement interval."
+    },
+    "toyota_kenya_vehicle_checklist": {
+      "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
+      "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
+      "scope": "Kenya local checklist recommends daily pre-operation checks and regular service every 6 months or 5,000 km. General regional service guidance, not model-specific OEM fluid interval."
     }
   },
   "unresolved_exceptions": [

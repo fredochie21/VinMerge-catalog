@@ -420,10 +420,23 @@
           "interval_km": 15000,
           "severe_interval_km": 7500,
           "status": "OEM_OWNER_MANUAL_HISTORICAL_2022"
+        },
+        {
+          "source_id": "toyota_kenya_service_package",
+          "market": "Kenya",
+          "recommendation": "Service every 5,000 km according to country maintenance plan",
+          "classification": "REGIONAL_DISTRIBUTOR_SERVICE_CADENCE_NOT_OIL_CHANGE_INTERVAL"
+        },
+        {
+          "source_id": "toyota_kenya_vehicle_checklist",
+          "market": "Kenya",
+          "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
+          "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
         }
       ],
       "unresolved": [
-        "2022 manual interval must not be treated as 2024–2025 schedule. Regional Kenyan severe conditions need local validation; severe condition interval in Japan manual is a manufacturer-defined schedule, not an East Africa recommendation."
+        "2022 manual interval must not be treated as 2024–2025 schedule. Regional Kenyan severe conditions need local validation; severe condition interval in Japan manual is a manufacturer-defined schedule, not an East Africa recommendation.",
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet."
       ]
     },
     "fluids_engine_trans": {
@@ -619,7 +632,9 @@
     "dyna2004",
     "toyota_dyna_om_2024",
     "toyota_dyna_catalog_2025",
-    "toyota_dyna_om_2022"
+    "toyota_dyna_om_2022",
+    "toyota_kenya_service_package",
+    "toyota_kenya_vehicle_checklist"
   ],
   "source_registry": {
     "dyna": {
@@ -646,6 +661,16 @@
       "url": "https://manual.toyota.jp/pdf/dynacargo/DYNA_OM_JP_M25621_2_2206.pdf",
       "title": "Toyota Dyna Cargo 1.0-ton Owner's Manual, June 2022 revision, official Toyota Japan",
       "scope": "Japan 1.0-ton GDY231/GDY281 diesel 1GD-FTV and TRY230 petrol 1TR-FE. Historical 2022 scope only; not transferred to 2024–2025 model-year specs."
+    },
+    "toyota_kenya_service_package": {
+      "url": "https://toyotacfao.com/ke/en/toyota-package",
+      "title": "Toyota Kenya / CFAO Mobility Kenya — Toyota Services Packages",
+      "scope": "Kenya distributor service package page; recommends service every 5,000 km according to country maintenance plan. This is a network service cadence, not a model-specific engine-oil replacement interval."
+    },
+    "toyota_kenya_vehicle_checklist": {
+      "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
+      "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
+      "scope": "Kenya local checklist recommends daily pre-operation checks and regular service every 6 months or 5,000 km. General regional service guidance, not model-specific OEM fluid interval."
     }
   },
   "unresolved_exceptions": [
