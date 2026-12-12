@@ -256,10 +256,26 @@
       ]
     },
     "imagery_rights_cleared": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "disposition": "CONDITIONAL_METADATA_REVIEW_PIXELS_PENDING",
+          "source": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Premio_(T260)_1.5F_sedan_(2016-01-07)_01.jpg",
+          "creator": "EurovisionNim",
+          "date": "2016-01-07",
+          "dimensions_px": [
+            4210,
+            2041
+          ],
+          "generation": "Second-generation T260, NZT260 1.5F",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "commercial_use": "Permitted with attribution and share-alike for adaptations.",
+          "reason": "Metadata identifies NZT260 chassis and 2008 1.5F, matching the existing T260 profile. Original pixels not retrieved."
+        }
+      ],
       "unresolved": [
-        "No image rights cleared; visual match, generation, source revision and license compliance not checked."
+        "Conditional licensing metadata only; no production use until full-resolution pixel review and attribution workflow are completed."
       ]
     }
   },
@@ -344,7 +360,25 @@
     }
   ],
   "tyre_wheel_reference_candidates": [],
-  "imagery_candidates": [],
+  "imagery_candidates": [
+    {
+      "model": "TOYOTA_PREMIO",
+      "ref": "IMAGE-IDENTITY-TOYOTA_PREMIO-COMMONS-2026",
+      "disposition": "CONDITIONAL_METADATA_REVIEW_PIXELS_PENDING",
+      "source": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Premio_(T260)_1.5F_sedan_(2016-01-07)_01.jpg",
+      "creator": "EurovisionNim",
+      "date": "2016-01-07",
+      "dimensions_px": [
+        4210,
+        2041
+      ],
+      "generation": "Second-generation T260, NZT260 1.5F",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "Permitted with attribution and share-alike for adaptations.",
+      "reason": "Metadata identifies NZT260 chassis and 2008 1.5F, matching the existing T260 profile. Original pixels not retrieved."
+    }
+  ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
   "fitment_candidates": [
     {
