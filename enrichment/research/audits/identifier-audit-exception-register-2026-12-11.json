@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "checkpoint": "VINMERGE_IDENTIFIER_AUDIT_2026-12-11",
-  "status": "RESEARCH_CASE_ROWS_COMPLETE_PARTIAL_SOURCE_RESOLUTION_PROVENANCE_INCOMPLETE",
+  "status": "PARTIALLY_RESOLVED_RESEARCH_ONLY",
   "production_eligible": false,
   "snapshot": {
     "path": "catalog/VINMERGE_East_Africa_MASTER_CATALOG_825_CUMULATIVE_AI_IMAGE_PUBLIC_ENRICHMENT_2026-09-15.json",
@@ -1911,136 +1911,439 @@
       "canonical_model_id": "TOYOTA_BELTA",
       "current_field_path": "identifier_fields.manufacturer_model_codes",
       "value": "XP90",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_belta_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "First-generation Belta",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_belta_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_belta_lineage",
+          "locator": "Official Toyota lineage: first-generation Belta released 2005-11-28; model types SCP92, KSP92 and NCP96.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E100",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_7th_gen_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Seventh-generation Corolla",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_7th_gen_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_7th_gen_lineage",
+          "locator": "Official Toyota lineage: seventh-generation Corolla released 1991-06-12; model types AE101 and AE100.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E110",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_8th_gen_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Eighth-generation Corolla",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_8th_gen_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_8th_gen_lineage",
+          "locator": "Official Toyota lineage: eighth-generation Corolla released 1995-05-15; model types AE114, AE110 and EE111.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E120",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_9th_gen_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Ninth-generation Corolla",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_9th_gen_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_9th_gen_lineage",
+          "locator": "Official Toyota lineage: ninth-generation Corolla released 2000-08-28; model types NZE120, NZE121 and ZZE122.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E140",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_10th_gen_axio_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Tenth-generation Corolla/Axio/Fielder family",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_10th_gen_axio_lineage",
+        "toyota_corolla_10th_gen_fielder_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_10th_gen_axio_lineage",
+          "locator": "Official Toyota lineage: tenth-generation Corolla Axio released 2006-10-10; model types NZE141 and ZRE142.",
+          "authority": "OEM_PRIMARY"
+        },
+        {
+          "source_ref": "toyota_corolla_10th_gen_fielder_lineage",
+          "locator": "Official Toyota lineage: second-generation Corolla Fielder released 2006-10-10; model types NZE141G and ZRE142G.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E150",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_10th_gen_axio_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Tenth-generation Corolla/Axio/Fielder family",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_10th_gen_axio_lineage",
+        "toyota_corolla_10th_gen_fielder_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_10th_gen_axio_lineage",
+          "locator": "Official Toyota lineage: tenth-generation Corolla Axio released 2006-10-10; model types NZE141 and ZRE142.",
+          "authority": "OEM_PRIMARY"
+        },
+        {
+          "source_ref": "toyota_corolla_10th_gen_fielder_lineage",
+          "locator": "Official Toyota lineage: second-generation Corolla Fielder released 2006-10-10; model types NZE141G and ZRE142G.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E170",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_11th_gen_axio_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Eleventh-generation Corolla/Axio/Fielder family",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_11th_gen_axio_lineage",
+        "toyota_corolla_11th_gen_fielder_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_11th_gen_axio_lineage",
+          "locator": "Official Toyota lineage: Corolla Axio 2012 model; model types NZE161, NZE164 and NRE160.",
+          "authority": "OEM_PRIMARY"
+        },
+        {
+          "source_ref": "toyota_corolla_11th_gen_fielder_lineage",
+          "locator": "Official Toyota lineage: third-generation Corolla Fielder released 2012-05-11; model types ZRE162G, NZE161G and NZE164G.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E180",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_auris_2nd_gen_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Second-generation Auris / Corolla hatchback family",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_auris_2nd_gen_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_auris_2nd_gen_lineage",
+          "locator": "Official Toyota lineage: second-generation Auris released 2012-08-20; model types ZRE186H and NZE181H.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E210",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_12th_gen_launch",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Twelfth-generation Corolla",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_12th_gen_launch"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_12th_gen_launch",
+          "locator": "Official 2019-09-17 release of redesigned Corolla Sedan and Corolla Touring in Japan.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E90",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_6th_gen_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Sixth-generation Corolla",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_6th_gen_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_6th_gen_lineage",
+          "locator": "Official Toyota lineage: sixth-generation Corolla released 1987-05-15; model types AE92, AE91 and EE90.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA_AXIO",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E140",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_10th_gen_axio_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Tenth-generation Corolla Axio",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_10th_gen_axio_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_10th_gen_axio_lineage",
+          "locator": "Official Toyota lineage: tenth-generation Corolla Axio released 2006-10-10; model types NZE141 and ZRE142.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_COROLLA_AXIO",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "E160",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_corolla_11th_gen_axio_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Eleventh-generation Corolla Axio",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_corolla_11th_gen_axio_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_corolla_11th_gen_axio_lineage",
+          "locator": "Official Toyota lineage: Corolla Axio 2012 model; model types NZE161, NZE164 and NRE160.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_SIENTA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "XP170",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_sienta_2nd_gen_launch",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Second-generation Sienta",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_sienta_2nd_gen_launch"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_sienta_2nd_gen_launch",
+          "locator": "Official Toyota launch of second-generation Sienta on 2015-07-09; XP170 family.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_SIENTA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "XP210",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_sienta_3rd_gen_launch",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "Third-generation Sienta",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_sienta_3rd_gen_launch"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_sienta_3rd_gen_launch",
+          "locator": "Official Toyota launch of redesigned third-generation Sienta on 2022-08-23; XP210 family.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     },
     {
       "canonical_model_id": "TOYOTA_SIENTA",
       "current_field_path": "identifier_fields.chassis_frame_codes",
       "value": "XP80",
-      "expected_field_path": null,
+      "expected_field_path": "vinmerge_vehicle_profiles.generation",
       "classification": "CONFIRMED_NAMESPACE_MISCLASSIFICATION_TARGET_REVIEW_REQUIRED",
-      "source_ref": null,
-      "provenance_status": "SOURCE_REFERENCE_REQUIRED"
+      "source_ref": "toyota_sienta_1st_gen_lineage",
+      "provenance_status": "OEM_LINEAGE_AND_MODEL_TYPE_CORROBORATED_SERIES_ALIAS_RETAINED_AS_METADATA",
+      "resolved_namespace": "MODEL_GENERATION_SERIES",
+      "generation_label": "First-generation Sienta",
+      "recommended_profile_attribute": "generation",
+      "target_field_approval": "PENDING_SCHEMA_OWNER_CONFIRMATION",
+      "namespace_resolution_status": "SOURCE_BACKED_NAMESPACE_RECLASSIFICATION",
+      "resolution_status": "NAMESPACE_CLASSIFIED_SOURCE_BACKED_TARGET_FIELD_PENDING_SCHEMA_APPROVAL",
+      "source_refs": [
+        "toyota_sienta_1st_gen_lineage"
+      ],
+      "resolution_evidence": [
+        {
+          "source_ref": "toyota_sienta_1st_gen_lineage",
+          "locator": "Official Toyota lineage: first-generation Sienta released 2003-09-29; model types NCP81G and NCP85G.",
+          "authority": "OEM_PRIMARY"
+        }
+      ],
+      "resolution_note": "Toyota's official vehicle-lineage record confirms the corresponding model generation and representative model-type identifiers. This E/XP value is a generation/series designation, not a VIN-level chassis/frame identifier or manufacturer model code. Recommend retaining it as vehicle-profile generation metadata; do not move or normalize the production master until the schema owner approves the target mapping.",
+      "series_alias_source_status": "GENERATION_FAMILY_CONFIRMED_BY_OEM_LINEAGE; SERIES_ALIAS_ITSELF_NOT_A_VIN_IDENTIFIER",
+      "production_eligible": false
     }
   ],
   "descriptive_transmission_assignments": [
@@ -4049,6 +4352,90 @@
         "Jeep Renegade model-specific code scope",
         "fourth VIN character is outside WMI"
       ]
+    },
+    "toyota_corolla_6th_gen_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60003780/index.html",
+      "locator": "Official Toyota lineage: sixth-generation Corolla released 1987-05-15; model types AE92, AE91 and EE90.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_corolla_7th_gen_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60003908/index.html",
+      "locator": "Official Toyota lineage: seventh-generation Corolla released 1991-06-12; model types AE101 and AE100.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_corolla_8th_gen_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004075/index.html",
+      "locator": "Official Toyota lineage: eighth-generation Corolla released 1995-05-15; model types AE114, AE110 and EE111.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_corolla_9th_gen_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004185A/index.html",
+      "locator": "Official Toyota lineage: ninth-generation Corolla released 2000-08-28; model types NZE120, NZE121 and ZZE122.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_corolla_10th_gen_axio_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004229/index.html",
+      "locator": "Official Toyota lineage: tenth-generation Corolla Axio released 2006-10-10; model types NZE141 and ZRE142.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_corolla_10th_gen_fielder_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004263/index.html",
+      "locator": "Official Toyota lineage: second-generation Corolla Fielder released 2006-10-10; model types NZE141G and ZRE142G.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_corolla_11th_gen_axio_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60017608/index.html",
+      "locator": "Official Toyota lineage: Corolla Axio 2012 model; model types NZE161, NZE164 and NRE160.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_corolla_11th_gen_fielder_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60017618/index.html",
+      "locator": "Official Toyota lineage: third-generation Corolla Fielder released 2012-05-11; model types ZRE162G, NZE161G and NZE164G.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_corolla_12th_gen_launch": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/29375766.html",
+      "locator": "Official 2019-09-17 release of redesigned Corolla Sedan and Corolla Touring in Japan.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_auris_2nd_gen_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60017710/index.html",
+      "locator": "Official Toyota lineage: second-generation Auris released 2012-08-20; model types ZRE186H and NZE181H.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_sienta_1st_gen_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60006788/index.html",
+      "locator": "Official Toyota lineage: first-generation Sienta released 2003-09-29; model types NCP81G and NCP85G.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_sienta_2nd_gen_launch": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/23811859.html",
+      "locator": "Official Toyota launch of second-generation Sienta on 2015-07-09; XP170 family.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_sienta_3rd_gen_launch": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/37542220.html",
+      "locator": "Official Toyota launch of redesigned third-generation Sienta on 2022-08-23; XP210 family.",
+      "authority": "OEM_PRIMARY"
+    },
+    "toyota_belta_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012570/index.html",
+      "locator": "Official Toyota lineage: first-generation Belta released 2005-11-28; model types SCP92, KSP92 and NCP96.",
+      "authority": "OEM_PRIMARY"
     }
   },
   "resolution_summary": {
@@ -4057,6 +4444,11 @@
     "partial_prefix_length_classified_but_exact_wmi_unresolved": 76,
     "zacc_model_scope_unresolved": 6,
     "production_master_modified": false,
-    "production_eligible": false
+    "production_eligible": false,
+    "namespace_exception_rows": 15,
+    "namespace_reclassified_to_generation_series": 15,
+    "namespace_source_backed": 15,
+    "namespace_target_field_pending_schema_approval": 15,
+    "namespace_unresolved_classification": 0
   }
 }
