@@ -4499,28 +4499,14 @@
       "classification": "descriptive",
       "source_ref": "toyota_fj_cruiser_model_spec_manual",
       "provenance_status": "OEM_PRESS_RELEASE_AND_FACTORY_MANUAL_CORROBORATED",
+      "resolution_status": "SOURCE_BACKED_DRIVETRAIN_VARIANT_SCOPED_MAPPING",
+      "resolved_value": null,
+      "resolution_note": "Toyota's 2014 press release states the 4x2 FJ Cruiser uses a five-speed automatic and the 4x4 offers five-speed automatic or six-speed manual. Toyota's factory model specification identifies A750E for 1GR-FE 2WD and A750F for 1GR-FE 4WD. Retain both codes as drivetrain-scoped variants; do not collapse 5AT to a single code.",
       "source_refs": [
         "toyota_fj_cruiser_2014_pressroom",
         "toyota_fj_cruiser_model_spec_manual",
         "toyota_fj_cruiser_2014_service_manual"
       ],
-      "resolution_status": "SOURCE_BACKED_DRIVETRAIN_VARIANT_SCOPED_MAPPING",
-      "resolved_value": null,
-      "resolved_code_candidates": [
-        "A750E",
-        "A750F"
-      ],
-      "variant_mapping": [
-        {
-          "drivetrain": "2WD",
-          "transmission_code": "A750E"
-        },
-        {
-          "drivetrain": "4WD",
-          "transmission_code": "A750F"
-        }
-      ],
-      "resolution_note": "Toyota's 2014 press release states the 4x2 FJ Cruiser uses a five-speed automatic and the 4x4 offers five-speed automatic or six-speed manual. Toyota's factory model specification identifies A750E for 1GR-FE 2WD and A750F for 1GR-FE 4WD. Retain both codes as drivetrain-scoped variants; do not collapse 5AT to a single code.",
       "production_eligible": false
     },
     {
@@ -4530,24 +4516,15 @@
       "classification": "descriptive",
       "source_ref": "toyota_fj_cruiser_model_spec_manual",
       "provenance_status": "OEM_PRESS_RELEASE_AND_FACTORY_MANUAL_CORROBORATED",
+      "resolution_status": "SOURCE_BACKED_EXACT_TRANSMISSION_CODE_MAPPING",
+      "resolved_value": "RA61F",
+      "resolution_note": "Toyota's 2014 press release identifies six-speed manual only on the 4x4 FJ Cruiser. Toyota's factory model specification and service manuals identify the corresponding manual transmission as RA61F. Exact code mapping is resolved for the documented 1GR-FE FJ Cruiser 4WD configuration.",
       "source_refs": [
         "toyota_fj_cruiser_2014_pressroom",
         "toyota_fj_cruiser_model_spec_manual",
         "toyota_fj_cruiser_2014_service_manual",
         "toyota_fj_cruiser_2011_2016_service_manual"
       ],
-      "resolution_status": "SOURCE_BACKED_EXACT_TRANSMISSION_CODE_MAPPING",
-      "resolved_value": "RA61F",
-      "resolved_code_candidates": [
-        "RA61F"
-      ],
-      "variant_mapping": [
-        {
-          "drivetrain": "4WD",
-          "transmission_code": "RA61F"
-        }
-      ],
-      "resolution_note": "Toyota's 2014 press release identifies six-speed manual only on the 4x4 FJ Cruiser. Toyota's factory model specification and service manuals identify the corresponding manual transmission as RA61F. Exact code mapping is resolved for the documented 1GR-FE FJ Cruiser 4WD configuration.",
       "production_eligible": false
     },
     {
