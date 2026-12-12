@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_FJ_SUCCEED_RAIZE_FINAL_PRODUCTION_MANUAL_RECONCILIATION_028_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "cba63b006ee41111d610598972b4ce90f8b1887c",
+  "sources": [
+    {
+      "source_id": "toyota_fj_om_2017",
+      "url": "https://manual.toyota.jp/pdf/fjcruiser/fjcruiser_201701.pdf",
+      "title": "Toyota FJ Cruiser Owner's Manual, January 2017 revision, Toyota Japan",
+      "scope": "Japan GSJ15W 1GR-FE 4.0L part-time 4WD; 2017-01 to 2018-01 final production.",
+      "locators": [
+        "p.292 oil",
+        "p.294 coolant/transmission/differential/transfer",
+        "p.296 tyres/wheels",
+        "p.297 model code"
+      ]
+    },
+    {
+      "source_id": "toyota_succeed_om_2018",
+      "url": "https://manual.toyota.jp/pdf/succeed/succeed_201811.pdf",
+      "title": "Toyota Succeed Owner's Manual, November 2018 revision, Toyota Japan",
+      "scope": "Japan NCP160V/NCP165V 1NZ-FE 1.5L FF/4WD; 2018-11 to 2020-05.",
+      "locators": [
+        "p.308 oil",
+        "p.310 coolant/CVT/differential/transfer",
+        "p.312 tyre/wheel/load pressure",
+        "p.313 model code"
+      ]
+    },
+    {
+      "source_id": "toyota_raize_om_2021",
+      "url": "https://manual.toyota.jp/pdf/raize/raize_202103.pdf",
+      "title": "Toyota Raize Owner's Manual, March 2021 revision, Toyota Japan",
+      "scope": "Japan first-generation A200A/A210A 1KR-VET petrol FF/4WD; 2020-03 manual revision.",
+      "locators": [
+        "p.499 oil",
+        "p.501 coolant/CVT/differential/transfer",
+        "p.502 tyre/wheel/pressure",
+        "p.503 model code"
+      ]
+    }
+  ],
+  "findings": {
+    "fj_cruiser": {
+      "engine": "GSJ15W / 1GR-FE 4.0L / 4WD",
+      "oil_l": {
+        "drain": 5.7,
+        "with_filter": 6.1
+      },
+      "coolant_l": 9.8,
+      "atf": "Toyota Auto Fluid WS 10.7 L",
+      "diff_l": {
+        "front": 1.55,
+        "rear_standard": 2.5,
+        "rear_diff_lock": 2.45
+      },
+      "transfer_l": 1.02,
+      "tyres": [
+        {
+          "size": "265/70R17 115S",
+          "wheel": "17x7.5J",
+          "pressure_kpa": 220
+        },
+        {
+          "size": "245/60R20 107H",
+          "wheel": "20x7J",
+          "pressure_kpa": 220
+        }
+      ]
+    },
+    "succeed": {
+      "model_codes": [
+        "NCP160V/1NZ-FE/FF",
+        "NCP165V/1NZ-FE/4WD"
+      ],
+      "oil_l": {
+        "drain": 3.4,
+        "with_filter": 3.7
+      },
+      "coolant_l": 5,
+      "cvt": "Toyota CVT Fluid FE 7.47 L FF / 7.88 L 4WD",
+      "transfer_l": 0.45,
+      "rear_diff_l": 1.73,
+      "tyre": "155/80R14 88/86N LT on 14x5J; load-specific pressure values recorded in package."
+    },
+    "raize": {
+      "model_codes": [
+        "A200A/1KR-VET/FF",
+        "A210A/1KR-VET/4WD"
+      ],
+      "oil_l": {
+        "drain": 2.9,
+        "with_filter": 3.1
+      },
+      "coolant_l": 4.7,
+      "cvt": "Toyota CVT Fluid FE 6.0 L",
+      "transfer_l": 0.3,
+      "rear_diff_l": 0.36,
+      "tyres": [
+        {
+          "size": "195/65R16 92H",
+          "wheel": "16x6J",
+          "pressure_kpa": 240
+        },
+        {
+          "size": "195/60R17 90H",
+          "wheel": "17x6J",
+          "pressure_kpa": 240
+        }
+      ]
+    }
+  },
+  "limits": [
+    "These owner manuals provide reference refill capacities and specified fluids, not separate periodic oil-change schedules.",
+    "FJ 2017 and Succeed 2018 values are Japan-market only; do not generalize to export models.",
+    "Succeed rear differential 1.7 L in the earlier manual and 1.73 L in the 2018 manual are retained by source precision.",
+    "Raize 2021 data apply only A200A/A210A 1KR-VET; not A201A/A202A hybrid and not the 2024-2025 updated model family.",
+    "No battery group, CCA or chemistry inferred from these owner manuals."
+  ],
+  "controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}

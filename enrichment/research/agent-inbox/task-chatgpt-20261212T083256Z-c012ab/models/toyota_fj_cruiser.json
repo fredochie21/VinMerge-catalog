@@ -283,6 +283,15 @@
           "drive": "part-time 4WD",
           "transmission": "5AT",
           "production_period": "2014-08 to 2016-07"
+        },
+        {
+          "source_id": "toyota_fj_om_2017",
+          "locator": "p.297",
+          "market": "Japan",
+          "model_code": "GSJ15W",
+          "engine": "1GR-FE 4.0L petrol",
+          "drive": "4WD",
+          "status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE"
         }
       ],
       "unresolved": [
@@ -451,6 +460,45 @@
           "market": "Japan",
           "transfer_fluid": "Toyota Genuine Transfer Gear Oil LF SAE 75W",
           "capacity_l": 1.02
+        },
+        {
+          "source_id": "toyota_fj_om_2017",
+          "locator": "p.292",
+          "market": "Japan",
+          "engine": "1GR-FE",
+          "oil": "Toyota Genuine Castle Motor Oil API SN/RC, ILSAC GF-5; SAE 0W-20 preferred, 5W-20/5W-30/10W-30 also listed",
+          "capacity_l": {
+            "drain": 5.7,
+            "with_filter": 6.1
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_fj_om_2017",
+          "locator": "p.294",
+          "market": "Japan",
+          "transmission": "5AT",
+          "fluid": "Toyota Genuine Auto Fluid WS",
+          "capacity_l": 10.7,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        },
+        {
+          "source_id": "toyota_fj_om_2017",
+          "locator": "p.294",
+          "market": "Japan",
+          "differential_fluid": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": {
+            "front": 1.55,
+            "rear_standard": 2.5,
+            "rear_diff_lock": 2.45
+          }
+        },
+        {
+          "source_id": "toyota_fj_om_2017",
+          "locator": "p.294",
+          "market": "Japan",
+          "transfer_fluid": "Toyota Genuine Transfer Gear Oil LF SAE 75W",
+          "capacity_l": 1.02
         }
       ],
       "unresolved": [
@@ -483,6 +531,22 @@
             "concentration_30_percent_c": -12,
             "concentration_50_percent_c": -35
           },
+          "capacity_l": 9.8,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        },
+        {
+          "source_id": "toyota_fj_om_2017",
+          "locator": "p.294",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
           "capacity_l": 9.8,
           "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
@@ -620,6 +684,26 @@
             "alloy": 19
           },
           "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_fj_om_2017",
+          "locator": "p.296",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "265/70R17 115S",
+              "wheel_size": "17x7.5J",
+              "front_kpa": 220,
+              "rear_kpa": 220
+            },
+            {
+              "size": "245/60R20 107H",
+              "wheel_size": "20x7J",
+              "front_kpa": 220,
+              "rear_kpa": 220
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA"
         }
       ],
       "unresolved": [
@@ -677,7 +761,8 @@
     "partsouq_markx_ignition",
     "toyota_fj_factory_wheels_2010",
     "toyota_fj_factory_wheels_2011",
-    "toyota_fj_factory_wheels_2012"
+    "toyota_fj_factory_wheels_2012",
+    "toyota_fj_om_2017"
   ],
   "source_registry": {
     "fj": {
@@ -806,6 +891,17 @@
     "toyota_fj_factory_wheels_2012": {
       "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_fjcruiser_173032.pdf",
       "title": "Toyota Japan factory tyre/wheel FAQ — FJ Cruiser 2012-07"
+    },
+    "toyota_fj_om_2017": {
+      "url": "https://manual.toyota.jp/pdf/fjcruiser/fjcruiser_201701.pdf",
+      "title": "Toyota FJ Cruiser Owner's Manual, January 2017 revision, Toyota Japan",
+      "scope": "Japan GSJ15W 1GR-FE 4.0L part-time 4WD; 2017-01 to 2018-01 final production.",
+      "locators": [
+        "p.292 oil",
+        "p.294 coolant/transmission/differential/transfer",
+        "p.296 tyres/wheels",
+        "p.297 model code"
+      ]
     }
   },
   "unresolved_exceptions": [

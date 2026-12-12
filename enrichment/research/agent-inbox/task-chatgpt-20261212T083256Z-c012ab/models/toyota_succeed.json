@@ -335,6 +335,24 @@
             "4WD"
           ],
           "transmission": "Super CVT-i"
+        },
+        {
+          "source_id": "toyota_succeed_om_2018",
+          "locator": "p.313",
+          "market": "Japan",
+          "model_codes": [
+            {
+              "code": "NCP160V",
+              "engine": "1NZ-FE 1.5L",
+              "drive": "FF"
+            },
+            {
+              "code": "NCP165V",
+              "engine": "1NZ-FE 1.5L",
+              "drive": "4WD"
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE"
         }
       ],
       "unresolved": [
@@ -469,6 +487,47 @@
           "rear_differential_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
           "capacity_l": 1.7,
           "applicability": "4WD"
+        },
+        {
+          "source_id": "toyota_succeed_om_2018",
+          "locator": "p.308",
+          "market": "Japan",
+          "engine": "1NZ-FE",
+          "oil": "Toyota Genuine Castle Motor Oil SN 0W-20 or SN 5W-30 (API SN/RC, ILSAC GF-5)",
+          "capacity_l": {
+            "drain": 3.4,
+            "with_filter": 3.7
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_succeed_om_2018",
+          "locator": "p.310",
+          "market": "Japan",
+          "transmission": "CVT",
+          "fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": {
+            "FF": 7.47,
+            "4WD": 7.88
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        },
+        {
+          "source_id": "toyota_succeed_om_2018",
+          "locator": "p.310",
+          "market": "Japan",
+          "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.45,
+          "applicability": "4WD only"
+        },
+        {
+          "source_id": "toyota_succeed_om_2018",
+          "locator": "p.310",
+          "market": "Japan",
+          "rear_differential_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 1.73,
+          "applicability": "4WD only",
+          "note": "2016 manual package recorded 1.7 L at one-decimal precision; 2018 manual gives 1.73 L. Preserve source precision."
         }
       ],
       "unresolved": [
@@ -491,6 +550,22 @@
             -35
           ],
           "capacity_l": 5
+        },
+        {
+          "source_id": "toyota_succeed_om_2018",
+          "locator": "p.310",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": 5,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -723,6 +798,33 @@
             "steel": 14
           },
           "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_succeed_om_2018",
+          "locator": "p.312",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "155/80R14 88/86N LT",
+              "wheel_size": "14x5J",
+              "pressure_kpa": {
+                "FF": {
+                  "front_unloaded": 220,
+                  "front_loaded": 240,
+                  "rear_unloaded": 220,
+                  "rear_loaded": 290
+                },
+                "4WD": {
+                  "front_unloaded": 220,
+                  "front_loaded": 240,
+                  "rear_unloaded": 230,
+                  "rear_loaded": 290
+                }
+              }
+            }
+          ],
+          "loaded_condition": "100 kg or more cargo or 4 or more occupants",
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA"
         }
       ],
       "unresolved": [
@@ -821,7 +923,8 @@
     "succeed_ncp160_2016_visual_reference",
     "toyota_succeed_factory_wheels_2010",
     "toyota_succeed_factory_wheels_2014",
-    "commons_succeed_ncp160_tx_2014"
+    "commons_succeed_ncp160_tx_2014",
+    "toyota_succeed_om_2018"
   ],
   "source_registry": {
     "succeed": {
@@ -956,6 +1059,17 @@
       "url": "https://commons.wikimedia.org/wiki/File:TOYOTA_SUCCEED_NCP160_TX_2014_JPN_01.jpg",
       "title": "Wikimedia Commons — 2014 Toyota Succeed NCP160 TX photograph",
       "scope": "Second-generation NCP160 TX 2014 Japan."
+    },
+    "toyota_succeed_om_2018": {
+      "url": "https://manual.toyota.jp/pdf/succeed/succeed_201811.pdf",
+      "title": "Toyota Succeed Owner's Manual, November 2018 revision, Toyota Japan",
+      "scope": "Japan NCP160V/NCP165V 1NZ-FE 1.5L FF/4WD; 2018-11 to 2020-05.",
+      "locators": [
+        "p.308 oil",
+        "p.310 coolant/CVT/differential/transfer",
+        "p.312 tyre/wheel/load pressure",
+        "p.313 model code"
+      ]
     }
   },
   "unresolved_exceptions": [

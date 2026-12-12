@@ -380,6 +380,24 @@
             "Hybrid transmission",
             "D-CVT"
           ]
+        },
+        {
+          "source_id": "toyota_raize_om_2021",
+          "locator": "p.503",
+          "market": "Japan",
+          "model_codes": [
+            {
+              "code": "A200A",
+              "engine": "1KR-VET",
+              "drive": "FF"
+            },
+            {
+              "code": "A210A",
+              "engine": "1KR-VET",
+              "drive": "4WD"
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE"
         }
       ],
       "unresolved": [
@@ -530,6 +548,43 @@
           "rear_differential": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
           "capacity_l": 0.36,
           "applicability": "A210A 4WD"
+        },
+        {
+          "source_id": "toyota_raize_om_2021",
+          "locator": "p.499",
+          "market": "Japan",
+          "engine": "1KR-VET",
+          "oil": "Toyota Genuine Motor Oil SN PLUS 0W-20 (API SN PLUS/RC, ILSAC GF-5)",
+          "capacity_l": {
+            "drain": 2.9,
+            "with_filter": 3.1
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_raize_om_2021",
+          "locator": "p.501",
+          "market": "Japan",
+          "transmission": "CVT",
+          "fluid": "Toyota Genuine CVT Fluid FE",
+          "capacity_l": 6,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        },
+        {
+          "source_id": "toyota_raize_om_2021",
+          "locator": "p.501",
+          "market": "Japan",
+          "transfer_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.3,
+          "applicability": "A210A 4WD only"
+        },
+        {
+          "source_id": "toyota_raize_om_2021",
+          "locator": "p.501",
+          "market": "Japan",
+          "rear_differential_fluid": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.36,
+          "applicability": "A210A 4WD only"
         }
       ],
       "unresolved": [
@@ -557,6 +612,22 @@
             "WA-VEX_engine": 4.1,
             "WA-VEX_power_control_unit": 2.1
           }
+        },
+        {
+          "source_id": "toyota_raize_om_2021",
+          "locator": "p.501",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": 4.7,
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -809,6 +880,31 @@
           },
           "pressure_check_interval": "Toyota recommends monthly gauge check",
           "status": "OEM_OWNER_MANUAL_TYRE_PRESSURE"
+        },
+        {
+          "source_id": "toyota_raize_om_2021",
+          "locator": "p.502",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "195/65R16 92H",
+              "wheel_size": "16x6J",
+              "front_kpa": 240,
+              "rear_kpa": 240
+            },
+            {
+              "size": "195/60R17 90H",
+              "wheel_size": "17x6J",
+              "front_kpa": 240,
+              "rear_kpa": 240
+            }
+          ],
+          "spare": {
+            "size": "T135/80D16 101M",
+            "wheel_size": "16x4T",
+            "pressure_kpa": 420
+          },
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA"
         }
       ],
       "unresolved": [
@@ -893,7 +989,8 @@
     "gs_yuasa_raize_fitment",
     "gs_yuasa_m42_product",
     "toyota_raize_2020_owner_manual",
-    "toyota_raize_factory_tyre_wheel_faq"
+    "toyota_raize_factory_tyre_wheel_faq",
+    "toyota_raize_om_2021"
   ],
   "source_registry": {
     "raize": {
@@ -1030,6 +1127,17 @@
       "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_raize_0194173.pdf",
       "title": "Toyota Japan — Raize factory tyre and wheel size FAQ",
       "scope": "2019-11-05 onward Raize; grade-specific factory tyre/wheel, PCD, inset, hub bore and stud hole count."
+    },
+    "toyota_raize_om_2021": {
+      "url": "https://manual.toyota.jp/pdf/raize/raize_202103.pdf",
+      "title": "Toyota Raize Owner's Manual, March 2021 revision, Toyota Japan",
+      "scope": "Japan first-generation A200A/A210A 1KR-VET petrol FF/4WD; 2020-03 manual revision.",
+      "locators": [
+        "p.499 oil",
+        "p.501 coolant/CVT/differential/transfer",
+        "p.502 tyre/wheel/pressure",
+        "p.503 model code"
+      ]
     }
   },
   "unresolved_exceptions": [
