@@ -14,7 +14,10 @@
     "b10f37d03aec58a45b1da883e69b8795e0c3775c",
     "bd03f46a02ed71d56636f357d02294cbea28dfe5",
     "7f42c62468fef1d454b730375ef65673cd1c9159",
-    "50bd73409f6c85e956fd02e193e0b4e703016146"
+    "50bd73409f6c85e956fd02e193e0b4e703016146",
+    "722539864e213f48a1d0db7063b9da53f386043b",
+    "2aeb0b216d6493ca85ce3545bbc179cd9e1bb826",
+    "fe99b7264ff2a88a5325210c7bef6f294e39d2a0"
   ],
   "model_ids": [
     "TOYOTA_COASTER",
@@ -88,7 +91,8 @@
     "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-005-oem-powertrain-maintenance-reconciliation.json",
     "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-006-image-identity-and-license-review.json",
     "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-007-ignition-coil-oe-cross-reference-reconciliation.json",
-    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-008-coverage-and-validation.json"
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-008-coverage-and-validation.json",
+    "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-009-dyna-2024-2025-current-oem-service-data.json"
   ],
   "validation": {
     "ledger_schema_equivalent_checks": "PASS — 825 records, 825 unique IDs, 14 known slice keys per record, all status enums valid, no verified slices with empty evidence_refs, no conflicts without notes.",
@@ -118,12 +122,13 @@
     "image_metadata_license_reviews": 10,
     "image_quarantined": 2,
     "coaster_oil_schedule_verified_scope": "Japan short-frame 1GD-FTV only",
-    "dyna_oil_schedules_verified_scope": "Japan 2022 1-ton 1GD-FTV and 1TR-FE only",
+    "dyna_oil_schedules_verified_scope": "Japan 2024–2025 Dyna Cargo 1.0t current manual (1GD-FTV and 1TR-FE); 2022 manual retained as historical evidence only. Not transferred to 2.0t or export-market vehicles.",
     "coolant_datasets": 2,
     "tyre_pressure_datasets": 1,
     "oe_part_cross_reference_candidates": 3,
     "fitment_approvals": 0,
-    "production_eligible": 0
+    "production_eligible": 0,
+    "dyna_current_2024_2025_full_model_type_gearbox_map": 16
   },
   "status": "PARTIAL_RESEARCH_HANDOFF_PENDING_INDEPENDENT_REVIEW",
   "coordinator_task_state_untouched": true,
@@ -134,7 +139,7 @@
   "merged": false,
   "latest_evidence_head_before_validation_commit": "08cc41520c854035db9769a549e6e160fd498350",
   "validation_report_path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/validation-report.json",
-  "latest_evidence_head_before_manifest_commit": "50bd73409f6c85e956fd02e193e0b4e703016146",
+  "latest_evidence_head_before_manifest_commit": "fe99b7264ff2a88a5325210c7bef6f294e39d2a0",
   "scope_controls": {
     "shared_ledgers_modified": false,
     "other_agent_assignments_modified": false,
