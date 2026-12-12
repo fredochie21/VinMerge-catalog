@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_COASTER_LONG_FRAME_TYRE_RECONCILIATION_010_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "scope_models": [
+    "TOYOTA_COASTER"
+  ],
+  "sources": {
+    "toyota_coaster_om_2024": {
+      "url": "https://manual.toyota.jp/pdf/coaster/COASTER_OM_JP_M36772_1_2401.pdf",
+      "title": "Toyota Coaster Owner's Manual, production January 2024–December 2025, official Toyota Japan",
+      "locators": [
+        "p.394 tyre/wheel size and cold pressure table",
+        "p.295 tyre rotation guidance"
+      ]
+    }
+  },
+  "findings": {
+    "tyre_size": "215/70R17.5 118/116N LT",
+    "wheel_size": "17.5x6.00",
+    "cold_pressure_kpa": {
+      "short_frame_bus_excluding_nursery": {
+        "front": 500,
+        "rear": 300
+      },
+      "nursery_bus": {
+        "front": 600,
+        "rear": 325
+      },
+      "long_frame_bus": {
+        "front": 600,
+        "rear": 325
+      },
+      "super_long_frame_bus": {
+        "front": 600,
+        "rear": 325
+      },
+      "van": null
+    },
+    "wheel_nut_torque_nm": 515,
+    "tyre_rotation_interval_km": 5000,
+    "applicability": "Japan 2024–2025 diesel Coaster family covered by the manual. The van row has no separately stated pressure value in the extracted table; keep null and confirm the vehicle placard.",
+    "caveats": [
+      "Manual pressure values are vehicle-configuration-specific; placard takes precedence.",
+      "No PCD, offset or centre bore verified.",
+      "Do not transfer to non-Japan Coaster variants or LPG BZB40."
+    ]
+  },
+  "dispositions": {
+    "long_frame_pressure_verified": true,
+    "super_long_frame_pressure_verified": true,
+    "nursery_bus_pressure_verified": true,
+    "van_pressure_unresolved": true,
+    "fitment_approved": false,
+    "production_eligible": false
+  },
+  "scope_controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}
