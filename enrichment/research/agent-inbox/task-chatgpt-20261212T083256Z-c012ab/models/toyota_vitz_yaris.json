@@ -876,11 +876,131 @@
           "pcd": "4H-100",
           "centre_bore_mm": 54,
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_vitz_factory_wheels_2012",
+          "market": "Japan",
+          "production": "2012-05 revision",
+          "factory_fitments": [
+            {
+              "grade": "F/Jewela",
+              "size": "165/70R14 81S",
+              "wheel": "14x5J",
+              "offset_mm": 39
+            },
+            {
+              "grade": "U",
+              "size": "175/65R15 84H",
+              "wheel": "15x5.5J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "RS",
+              "size": "195/50R16 84V",
+              "wheel": "16x6J",
+              "offset_mm": 51
+            },
+            {
+              "grade": "RS G's",
+              "size": "205/45R17 84W",
+              "wheel": "17x7J",
+              "offset_mm": 50
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 4,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_vitz_factory_wheels_2014",
+          "market": "Japan",
+          "production": "2014-04 revision",
+          "factory_fitments": [
+            {
+              "grade": "F/Jewela 1.0L 2WD",
+              "size": "165/70R14 81S",
+              "wheel": "14x5J",
+              "offset_mm": 39
+            },
+            {
+              "grade": "F/Jewela 1.3L 2WD",
+              "size": "175/70R14 84S",
+              "wheel": "14x5J",
+              "offset_mm": 39
+            },
+            {
+              "grade": "F/Jewela 1.3L 4WD",
+              "size": "175/65R15 84H",
+              "wheel": "15x5.5J",
+              "offset_mm": 45
+            },
+            {
+              "grade": "RS",
+              "size": "195/50R16 84V",
+              "wheel": "16x6J",
+              "offset_mm": 51
+            },
+            {
+              "grade": "RS G's",
+              "size": "205/45R17 84W",
+              "wheel": "17x7J",
+              "offset_mm": 50
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 4,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_vitz_factory_wheels_2017",
+          "market": "Japan",
+          "production": "2017-01/09 revision",
+          "factory_fitments": [
+            {
+              "size": "175/70R14 84S",
+              "wheel": "14x5J",
+              "offset_mm": 39
+            },
+            {
+              "size": "185/60R15 84H",
+              "wheel": "15x5.5J",
+              "offset_mm": 45
+            },
+            {
+              "size": "195/50R16 84V",
+              "wheel": "16x6J",
+              "offset_mm": 51
+            },
+            {
+              "size": "205/45R17 84W",
+              "wheel": "17x7J",
+              "offset_mm": 50
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 4,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
         }
       ],
       "unresolved": [
         "PCD, offset and centre bore not in manual; check vehicle grade and placard.",
-        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment."
+        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment.",
+        "Factory wheel data are Japan-market grade/engine specific; use actual door placard for inflation pressure. 2017 Vitz Hybrid and GR Sport grades have separate packages."
       ]
     },
     "imagery_rights_cleared": {
@@ -938,7 +1058,10 @@
     "toyotaepc_vitz_ignition",
     "partsouq_vitz_ignition",
     "toyotaepc_wish_ignition",
-    "partsouq_wish_ignition"
+    "partsouq_wish_ignition",
+    "toyota_vitz_factory_wheels_2012",
+    "toyota_vitz_factory_wheels_2014",
+    "toyota_vitz_factory_wheels_2017"
   ],
   "source_registry": {
     "vitz": {
@@ -1075,6 +1198,18 @@
       "url": "https://partsouq.com/catalogs/toyota/diagram/frame/zge200005920/cjn4x/engine-fuel-tool-s7kj41/ignition-coil-spark-plug-glow-plug-d7kkrl/plain/",
       "title": "PartSouq — Wish ZGE20G ignition coil diagram",
       "scope": "Japan 2009 ZGE20G 2ZR-FAE; coil 90919-02252 replaced by 90919-02258."
+    },
+    "toyota_vitz_factory_wheels_2012": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_vitz_173478.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Vitz 2012-05"
+    },
+    "toyota_vitz_factory_wheels_2014": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_vitz_184415.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Vitz 2014-04"
+    },
+    "toyota_vitz_factory_wheels_2017": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_vitz_0189680_2.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Vitz 2017-01"
     }
   },
   "unresolved_exceptions": [
