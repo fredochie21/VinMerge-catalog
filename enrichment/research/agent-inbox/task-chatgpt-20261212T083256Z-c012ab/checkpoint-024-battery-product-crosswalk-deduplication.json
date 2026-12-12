@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "BATTERY_CROSSWALK_DUPLICATE_ID_RECONCILIATION_024_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "f5a1184e80e23b453ccad63719f9dd0941cb87ed",
+  "duplicate_id": "BATTERY-N55-GS-ASTRA-ISS",
+  "duplicate_count": 2,
+  "disposition": "CONSOLIDATED_TO_SINGLE_CANONICAL_PRODUCT_SPEC_WITH_DIMENSION_CONFLICT_PRESERVED",
+  "observations": [
+    {
+      "id": "BATTERY-N55-GS-ASTRA-ISS",
+      "type_code": "N-55",
+      "manufacturer": "GS Astra ISS",
+      "chemistry": "Lead-acid ISS battery; exact plate chemistry not specified",
+      "capacity_ah": 42,
+      "cca_a": 370,
+      "dimensions_mm": {
+        "length": 238,
+        "width": 129,
+        "case_height": 202,
+        "total_height": 227
+      },
+      "source": "gs_astra_iss"
+    },
+    {
+      "id": "BATTERY-N55-GS-ASTRA-ISS",
+      "type_code": "N55",
+      "manufacturer": "GS Astra ISS",
+      "chemistry": "Lead-acid ISS maintenance-free; exact plate technology not stated",
+      "capacity_ah_20hr": 42,
+      "cca_a": 370,
+      "dimensions_mm": {
+        "length": 238,
+        "width": 129,
+        "case_height": 203,
+        "total_height": 227
+      },
+      "source": "gs_astra_iss"
+    }
+  ],
+  "merged_record": {
+    "id": "BATTERY-N55-GS-ASTRA-ISS",
+    "type_code": "N-55",
+    "type_code_aliases": [
+      "N55"
+    ],
+    "manufacturer": "GS Astra ISS",
+    "chemistry": "Lead-acid ISS maintenance-free; exact plate technology not stated in manufacturer source",
+    "capacity_ah_20hr": 42,
+    "cca_a": 370,
+    "dimensions_mm": {
+      "length": 238,
+      "width": 129,
+      "case_height": null,
+      "total_height": 227
+    },
+    "reported_case_height_mm": [
+      202,
+      203
+    ],
+    "source": "gs_astra_iss",
+    "source_observations": [
+      {
+        "capacity_ah": 42,
+        "cca_a": 370,
+        "dimensions_mm": {
+          "length": 238,
+          "width": 129,
+          "case_height": 202,
+          "total_height": 227
+        }
+      },
+      {
+        "capacity_ah_20hr": 42,
+        "cca_a": 370,
+        "dimensions_mm": {
+          "length": 238,
+          "width": 129,
+          "case_height": 203,
+          "total_height": 227
+        }
+      }
+    ],
+    "applicability_note": "Duplicate product records consolidated. The two source observations differ by 1mm case height and use N-55/N55 type spelling; retain case_height null pending original manufacturer datasheet confirmation."
+  },
+  "validation": {
+    "before_product_specs": 33,
+    "after_product_specs": 32,
+    "unique_ids_after": 32,
+    "all_model_product_refs_remain_resolvable": true
+  },
+  "unresolved": [
+    "Manufacturer source discrepancy of 1mm case height (202 vs 203mm) remains open; case height intentionally null in canonical record. Do not treat 202/203 as interchangeable without physical tray check."
+  ],
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}
