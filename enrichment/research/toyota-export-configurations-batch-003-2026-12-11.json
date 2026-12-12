@@ -3288,6 +3288,115 @@
           "exact_code_production_period": null
         }
       ]
+    },
+    {
+      "profile_key": "TOYOTA_RUSH_J200E_3SZVE_FR_4AT_JP_001",
+      "canonical_model_id": "TOYOTA_RUSH",
+      "generation": "First generation / J200 series",
+      "market_scope": "Japan domestic market",
+      "production_period": "2006-01 to 2016-03",
+      "model_codes": [
+        "CBA-J200E",
+        "ABA-J200E",
+        "CBA-J200E-GQPF"
+      ],
+      "engine": {
+        "code": "3SZ-VE",
+        "displacement_cc": 1495,
+        "fuel": "petrol",
+        "output_kw": 80,
+        "output_ps": 109,
+        "output_rpm": 6000
+      },
+      "drivetrain": "FR / rear-wheel drive",
+      "body": "5-door compact SUV",
+      "transmission": "4AT",
+      "configuration_status": "OEM_MODEL_TYPE_AND_POWERTRAIN_CONFIRMED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_rush_model_lineage_2006",
+        "toyota_rush_ucar_catalog",
+        "toyota_rush_owner_manual_2010"
+      ],
+      "model_code_variants": [
+        "CBA-J200E-GQPF",
+        "ABA-J200E"
+      ],
+      "notes": "Japan-market J200E is FR and 4AT. Toyota owner manual lists J200E with 3SZ-VE; Toyota U-Car catalogue lists CBA/ABA J200E with 4AT."
+    },
+    {
+      "profile_key": "TOYOTA_RUSH_J210E_3SZVE_4WD_4AT_JP_001",
+      "canonical_model_id": "TOYOTA_RUSH",
+      "generation": "First generation / J200 series",
+      "market_scope": "Japan domestic market",
+      "production_period": "2006-01 to 2016-03",
+      "model_codes": [
+        "CBA-J210E",
+        "ABA-J210E",
+        "CBA-J210E-GMGF"
+      ],
+      "engine": {
+        "code": "3SZ-VE",
+        "displacement_cc": 1495,
+        "fuel": "petrol",
+        "output_kw": 80,
+        "output_ps": 109,
+        "output_rpm": 6000
+      },
+      "drivetrain": "Full-time 4WD",
+      "body": "5-door compact SUV",
+      "transmission": "4AT",
+      "configuration_status": "OEM_MODEL_TYPE_AND_POWERTRAIN_CONFIRMED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_rush_model_lineage_2006",
+        "toyota_rush_ucar_catalog",
+        "toyota_rush_owner_manual_2010"
+      ],
+      "model_code_variants": [
+        "CBA-J210E-GMGF",
+        "CBA-J210E-GMPF",
+        "ABA-J210E",
+        "ABA-J210E"
+      ],
+      "notes": "Japan-market J210E full-time 4WD is offered with 4AT. Exact gearbox assembly code not stated in the retrieved Toyota sources."
+    },
+    {
+      "profile_key": "TOYOTA_RUSH_J210E_3SZVE_4WD_5MT_JP_001",
+      "canonical_model_id": "TOYOTA_RUSH",
+      "generation": "First generation / J200 series",
+      "market_scope": "Japan domestic market",
+      "production_period": "2006-01 to 2016-03",
+      "model_codes": [
+        "CBA-J210E",
+        "ABA-J210E",
+        "CBA-J210E-GMPF"
+      ],
+      "engine": {
+        "code": "3SZ-VE",
+        "displacement_cc": 1495,
+        "fuel": "petrol",
+        "output_kw": 80,
+        "output_ps": 109,
+        "output_rpm": 6000
+      },
+      "drivetrain": "Full-time 4WD",
+      "body": "5-door compact SUV",
+      "transmission": "5MT",
+      "configuration_status": "OEM_MODEL_TYPE_AND_POWERTRAIN_CONFIRMED",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_rush_model_lineage_2006",
+        "toyota_rush_ucar_catalog",
+        "toyota_rush_owner_manual_2010"
+      ],
+      "model_code_variants": [
+        "CBA-J210E-GMGF",
+        "CBA-J210E-GMPF",
+        "ABA-J210E",
+        "ABA-J210E"
+      ],
+      "notes": "Toyota Global lineage explicitly limits 5MT to the 4WD Rush; Toyota U-Car catalogue lists J210E 5MT grades. Exact gearbox assembly code remains unverified."
     }
   ],
   "sources": {
@@ -4005,6 +4114,70 @@
         "locator": "File description, exact GUN156 Legender 2.8 LTD 4x4 variant, capture date 26 October 2025, author, 3,222×2,148 px, CC BY-SA 4.0 license terms and SHA-1.",
         "authority": "RIGHTS_METADATA_SOURCE"
       }
+    ],
+    "toyota_rush_model_lineage_2006": [
+      "Toyota Motor Corporation Global",
+      {
+        "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012600/index.html",
+        "locator": "Rush 1st generation, released 17 January 2006; CBA-J200E/J210E; 3SZ-VE 1,495 cc, 80 kW/109 PS; 5MT only on 4WD and 4AT also available.",
+        "authority": "OEM_PRIMARY"
+      }
+    ],
+    "toyota_rush_ucar_catalog": [
+      "Toyota Japan certified used-car catalogue",
+      {
+        "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RUSH/",
+        "locator": "CBA/ABA J200E FR 4AT and J210E full-time 4WD with 4AT or 5MT; production periods by model year.",
+        "authority": "OEM_PRIMARY"
+      }
+    ],
+    "toyota_rush_owner_manual_2010": [
+      "Toyota Motor Corporation Japan",
+      {
+        "url": "https://toyota.jp/pages/contents/ownersmanual/pdf/rush/rush_201007.pdf#page=423",
+        "locator": "Owner manual pp.417-421: fluids/capacities, engine oil, coolant, ATF, transfer/differential oil, brake fluid, tyres/wheels and vehicle type/engine/drivetrain table.",
+        "authority": "OEM_PRIMARY"
+      }
+    ],
+    "denso_rush_spark_plug_catalog": [
+      "DENSO Corporation",
+      {
+        "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/catalog/pdf/catalog_4_japan.pdf#page=37",
+        "locator": "Japan car catalogue: RUSH 1500, J200E/J210E, 3SZ-VE, SXU22PR9, Toyota OE 90048-51188-000, quantity 4; 2006.1-2010.4 and 2010.4 onward.",
+        "authority": "OEM_SUPPLIER_PRIMARY"
+      }
+    ],
+    "commons_toyota_rush_2009": [
+      "Wikimedia Commons",
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Toyota_Rush.jpg",
+        "locator": "File page states author TTTNIS, own work dated 8 March 2009, 2951×1557, public-domain release by copyright holder.",
+        "authority": "RIGHTS_SOURCE_PRIMARY"
+      }
+    ],
+    "commons_toyota_rush_j210e_2006": [
+      "Wikimedia Commons",
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Toyota_Rush_001.jpg",
+        "locator": "File page identifies Toyota Rush X (J210E, 2006/1-2008/1), author Tennen-Gas, CC BY-SA 3.0 and GFDL.",
+        "authority": "RIGHTS_SOURCE_PRIMARY"
+      }
+    ],
+    "toyota_land_cruiser_200_lineage": [
+      "Toyota Motor Corporation Global",
+      {
+        "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60013330/index.html",
+        "locator": "Land Cruiser (200), released 18 September 2007; model type CBA-UZJ200W-GNAAK; model number UZJ200W.",
+        "authority": "OEM_PRIMARY"
+      }
+    ],
+    "toyota_land_cruiser_200_ucar_catalog": [
+      "Toyota Japan certified used-car catalogue",
+      {
+        "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER/",
+        "locator": "Land Cruiser 200 listings include CBA-UZJ200W and 3BA-URJ202W.",
+        "authority": "OEM_PRIMARY"
+      }
     ]
   },
   "limitations": [
@@ -4013,9 +4186,10 @@
     "No part fitment has been created from these vehicle configuration records.",
     "Toyota's 1997 Hilux heritage page contains a conflicting/misaligned LN147 engine table cell; the corrected LN147 value is retained with the conflicting source noted.",
     "Production eligibility remains false for every profile.",
-    "Batch 003 has 23 of 38 canonical Toyota models with evidence profiles after this Fortuner increment; 15 remain in the unprofiled queue. Profiles remain research-only and require independent review.",
+    "Batch 003 has 24 of 38 canonical Toyota models with evidence profiles after the Fortuner and Rush increments; 14 remain in the unprofiled queue. Profiles remain research-only and require independent review.",
     "Ten additional Toyota canonical models now have evidence-only representative Japan profiles. These are partial generation/grade snapshots, not exhaustive export-market coverage or vehicle-level decoding. Alphard and Vellfire, and Noah and Voxy, remain separate canonical model identities.",
-    "Fortuner increment: 10 configuration-family profiles preserve 46 exact model-code variants across 1GD-FTV, 2GD-FTV and 2TR-FE; manufacturer-approved 1GD GUN156 maintenance data is scope-limited; 4 OEM EPC part numbers are recorded without fitment approval; one exact CC BY-SA 4.0 photograph is rights-reviewed but not mirrored."
+    "Fortuner increment: 10 configuration-family profiles preserve 46 exact model-code variants across 1GD-FTV, 2GD-FTV and 2TR-FE; manufacturer-approved 1GD GUN156 maintenance data is scope-limited; 4 OEM EPC part numbers are recorded without fitment approval; one exact CC BY-SA 4.0 photograph is rights-reviewed but not mirrored.",
+    "Rush increment: 3 first-generation J200E/J210E configuration profiles cover FR/4AT, 4WD/4AT and 4WD/5MT. Toyota Japan owner-manual fluid, tyre and wheel specifications are recorded; exact gearbox unit codes, scheduled intervals and battery group/CCA remain unverified. One DENSO-listed Toyota OE spark plug number and two rights-reviewed Commons photos are recorded; no fitment is approved."
   ],
   "canonical_models": [
     {
@@ -4146,7 +4320,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_RUSH",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "PROFILED_PENDING_REVIEW"
     },
     {
       "canonical_model_id": "TOYOTA_SIENTA",
@@ -4185,7 +4359,6 @@
     "TOYOTA_PRIUS",
     "TOYOTA_RACTIS",
     "TOYOTA_RAIZE",
-    "TOYOTA_RUSH",
     "TOYOTA_SUCCEED",
     "TOYOTA_VITZ_YARIS",
     "TOYOTA_WISH"
@@ -5407,6 +5580,156 @@
       "status": "PENDING_REVIEW",
       "production_eligible": false,
       "notes": "Distributor specification only; no tyre pressure, load/speed index, wheel width or exact full model-code suffix. Do not apply to all 2GD Fortuner variants."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "ENGINE_OIL_CAPACITY_REFERENCE",
+      "engine": "3SZ-VE",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.2,
+      "grade": "Toyota Genuine Motor Oil SM 0W-20",
+      "alternatives": [
+        "Toyota Genuine Motor Oil SM 5W-30",
+        "Toyota Genuine Motor Oil SL 5W-20"
+      ],
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.419; oil capacity and specified grades.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "AUTOMATIC_TRANSMISSION_FLUID_REFERENCE",
+      "engine": "3SZ-VE",
+      "fluid": "Toyota Genuine Auto Fluid Type T-IV",
+      "reference_capacity_l": 4.6,
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.418; automatic transmission fluid T-IV.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "MANUAL_TRANSMISSION_GEAR_OIL_REFERENCE",
+      "engine": "3SZ-VE",
+      "fluid": "Toyota Genuine MG Gear Oil Special II",
+      "api": "GL-3",
+      "viscosity": "SAE 75W-90",
+      "reference_capacity_l": {
+        "FR": 1.2,
+        "full_time_4WD": 2.2
+      },
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.418; combined manual transmission and transfer oil quantities; FR manual applicability not established for Japan lineup.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "TRANSFER_CASE_OIL_REFERENCE",
+      "engine": "3SZ-VE",
+      "applicability": "4WD",
+      "reference_capacity_l": 1.6,
+      "fluid": "Toyota Genuine MG Gear Oil Special II",
+      "api": "GL-3",
+      "viscosity": "SAE 75W-90",
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.418; transfer oil for 4WD.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "DIFFERENTIAL_OIL_REFERENCE",
+      "engine": "3SZ-VE",
+      "front_l": 0.45,
+      "rear_l": 1.8,
+      "fluid": "Toyota Genuine Hypoid Gear Oil LSD",
+      "api": "GL-5",
+      "viscosity": "SAE 85W-90",
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.419; front/rear differential oil.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "engine": "3SZ-VE",
+      "fluid": "Toyota Genuine Super Long Life Coolant",
+      "capacity_l": {
+        "MT": 5.5,
+        "AT": 5.8
+      },
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.418; MT/AT coolant reference quantities.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "BRAKE_CLUTCH_FLUID_REFERENCE",
+      "engine": "3SZ-VE",
+      "fluid": "Toyota Genuine Brake Fluid 2500H",
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.419; brake and clutch fluid.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "TYRE_WHEEL_SPECIFICATION",
+      "engine": "3SZ-VE",
+      "tyre": "215/65R16 98S",
+      "wheel": "16×6J",
+      "pcd": "114.3×5",
+      "offset_mm": 50,
+      "cold_pressure_kpa": 220,
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual pp.420-421; tyre and wheel specifications.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "FUEL_TANK_CAPACITY_REFERENCE",
+      "engine": "3SZ-VE",
+      "capacity_l": 50,
+      "fuel": "unleaded regular gasoline",
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.420; fuel capacity and type.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "category": "WASHER_RESERVOIR_CAPACITY_REFERENCE",
+      "engine": "3SZ-VE",
+      "capacity_l": 2,
+      "source_id": "toyota_rush_owner_manual_2010",
+      "source_locator": "Owner manual p.420; washer reservoir.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Toyota Japan 2010 owner's manual; shared 3SZ-VE model-family reference. Apply only after exact chassis/transmission/market scope is confirmed."
     }
   ],
   "images": [
@@ -5533,6 +5856,38 @@
       "sha1": "eb60cce636a8726d24d3d16619df910470c5f354",
       "sha256": null,
       "notes": "Exact variant and license terms reviewed; local image copy not yet mirrored into repository."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": null,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Rush.jpg",
+      "file_title": "Toyota Rush.jpg",
+      "creator": "TTTNIS",
+      "license": "Public domain dedication by copyright holder",
+      "license_url": null,
+      "commercial_use": "Permitted; source page states worldwide public-domain release",
+      "visual_match_status": "FIRST_GENERATION_RUSH_MODEL_FAMILY; EXACT_GRADE_AND_DRIVETRAIN_NOT_IDENTIFIED",
+      "commercial_rights_status": "PUBLIC_DOMAIN_AUTHOR_DEDICATION_RECORDED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "local_asset_copy": false,
+      "notes": "Existing JDM image candidate IMAGE-TITLE-TOYOTA_RUSH-062. File page reports own work dated 8 March 2009, 2951×1557, 629KB."
+    },
+    {
+      "model_id": "TOYOTA_RUSH",
+      "profile_key": "TOYOTA_RUSH_J210E_3SZVE_4WD_4AT_JP_001",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Rush_001.jpg",
+      "file_title": "Toyota Rush 001.jpg",
+      "creator": "Tennen-Gas",
+      "license": "CC BY-SA 3.0 / GFDL 1.2 or later",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commercial_use": "Permitted subject to attribution and share-alike terms",
+      "visual_match_status": "EXACT_J210E_2006-01_TO_2008-01; GRADE_NOT_ESTABLISHED",
+      "commercial_rights_status": "LICENSE_TERMS_RECORDED_ATTRIBUTION_SHAREALIKE_REQUIRED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "local_asset_copy": false,
+      "notes": "Commons file page identifies Toyota Rush X (J210E, 2006/1-2008/1), author Tennen-Gas, uploaded 22 August 2007."
     }
   ],
   "last_updated": "2026-12-12",
