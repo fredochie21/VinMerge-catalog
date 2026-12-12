@@ -1,6 +1,6 @@
 {
   "task_id": "task-chatgpt-20261212T100731Z-a3c91e",
-  "status": "in_progress",
+  "status": "awaiting_review",
   "agent_id": "chatgpt",
   "model_ids": [
     "HONDA_ACTY",
@@ -12,14 +12,30 @@
   ],
   "created_at": "2026-12-12T10:07:31Z",
   "claimed_at": "2026-12-12T10:07:31Z",
-  "checkpoint_at": null,
+  "checkpoint_at": "2026-12-12T10:12:26.418Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
   "cooldown_until": null,
-  "checkpoint": null,
+  "checkpoint": {
+    "completed_model_ids": [],
+    "partial_evidence": {
+      "candidate_models": 3,
+      "configuration_profiles": 9,
+      "field_values": 110,
+      "distinct_field_names": 16,
+      "oem_sources": 3,
+      "local_deterministic_queue_validation": "passed",
+      "checkpoint_validation": "passed",
+      "offline_tests_passed": 14,
+      "immutable_readback": "5/5 files match",
+      "independent_review_pending": true,
+      "authoritative_completion_credit": 0,
+      "production_eligible": false
+    }
+  },
   "evidence_branch": "research/coordinator-honda-config3-20261212",
-  "evidence_commit": null,
+  "evidence_commit": "6a0f0c8bbf49193be6806013eec82a10491ed73a",
   "review_required": true,
   "failure_reason": null,
   "output_artifact": "enrichment/research/agent-inbox/task-chatgpt-20261212T100731Z-a3c91e/manifest.json",
