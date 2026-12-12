@@ -357,24 +357,57 @@
       ]
     },
     "fluids_coolant": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_crown_om_2010",
+          "locator": "p.415",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "2GR_FSE": 9.2,
+            "3GR_FSE": 9.4,
+            "4GR_FSE": 9.4
+          }
+        }
+      ],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Reference capacities only; Japan S200 non-hybrid."
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
-      "claims": [],
-      "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
-      ]
-    },
-    "tyres_wheels": {
       "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Manual instructs checking electrolyte level/specific gravity but gives no battery size, chemistry, Ah, CCA or polarity."
+      ]
+    },
+    "tyres_wheels": {
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_crown_om_2010",
+          "locator": "pp.309 and 417",
+          "cold_pressure_kpa": {
+            "215/60R16 95H": 250,
+            "215/55R17 93V": 230,
+            "225/45R18 91W": 230
+          },
+          "spare": {
+            "size": "T155/70D17 110M",
+            "pressure_kpa": 420
+          }
+        }
+      ],
+      "unresolved": [
+        "Rim dimensions, PCD, offset and centre bore not stated; check placard."
       ]
     },
     "imagery_rights_cleared": {
