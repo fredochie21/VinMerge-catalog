@@ -365,11 +365,73 @@
           "applicability": "NCP120 1.5L 2WD CVT only; S grade alternate 16x5.5J+45; NCP125 4WD not confirmed",
           "battery_type_code": "Q55",
           "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "gs_yuasa_ractis_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NCP120"
+          ],
+          "engine": "1NZ-FE 1.5L FF",
+          "year": "2010-2011",
+          "standard": "Q55",
+          "cold": "Q55",
+          "product_spec_refs": [
+            "BATTERY-Q55-GS-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_ractis_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NCP125"
+          ],
+          "engine": "1NZ-FE 1.5L 4WD",
+          "year": "2010-2011",
+          "standard": "Q55",
+          "cold": "Q55",
+          "product_spec_refs": [
+            "BATTERY-Q55-GS-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_ractis_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NSP120"
+          ],
+          "engine": "1NR-FE 1.3L FF",
+          "year": "2010-2012",
+          "standard": "46B24L",
+          "cold": "46B24L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_ractis_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NSP120"
+          ],
+          "engine": "1NR-FKE 1.3L FF",
+          "year": "2014",
+          "standard": "Q55",
+          "cold": "S-85",
+          "product_spec_refs": [
+            "BATTERY-Q55-GS-YUASA",
+            "BATTERY-S85-GS-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         }
       ],
       "unresolved": [
         "Manual gives jump-start guidance but no starter battery chemistry, case size, Ah, CCA or polarity.",
-        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified."
+        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue."
       ]
     },
     "tyres_wheels": {
@@ -466,7 +528,8 @@
     "toyota_kenya_vehicle_checklist",
     "toyota_ractis_om_2010",
     "toyota_ractis_u_car_2010",
-    "toyota_ractis_ncp120"
+    "toyota_ractis_ncp120",
+    "gs_yuasa_ractis_battery_fitment"
   ],
   "source_registry": {
     "ractis": {
@@ -498,6 +561,11 @@
       "url": "https://fitment.tokyo/en/cars/toyota/ractis/ncp120",
       "title": "FITMENT LAB Japan original wheel/battery reference data",
       "scope": "NCP120 1.5L 2WD CVT only; S grade alternate 16x5.5J+45; NCP125 4WD not confirmed; source explicitly labels values as unverified reference data, not OEM fitment approval."
+    },
+    "gs_yuasa_ractis_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
     }
   },
   "unresolved_exceptions": [

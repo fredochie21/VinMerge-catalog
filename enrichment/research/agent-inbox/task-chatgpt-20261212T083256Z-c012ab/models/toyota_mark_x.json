@@ -461,11 +461,57 @@
           "applicability": "GRX130 2.5L 2WD only; other grades/engines may use alternate wheels",
           "battery_type_code": "46B24L (cold-climate 65D23L)",
           "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "gs_yuasa_mark_x_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "GRX130"
+          ],
+          "engine": "4GR-FSE 2.5L FR",
+          "standard": "46B24L or 55D23L by grade",
+          "cold": "65D23L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA",
+            "BATTERY-65D23L-TW-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_mark_x_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "GRX135"
+          ],
+          "engine": "4GR-FSE 2.5L 4WD",
+          "standard": "46B24L",
+          "cold": "65D23L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA",
+            "BATTERY-65D23L-TW-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_mark_x_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "GRX133"
+          ],
+          "engine": "2GR-FSE 3.5L FR",
+          "standard": "55D23L",
+          "cold": "80D26L",
+          "product_spec_refs": [
+            "BATTERY-55D23L-GS-Y5",
+            "BATTERY-80D26L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         }
       ],
       "unresolved": [
         "Owner manual has jump-start/battery maintenance instructions but no starter battery case size, chemistry, Ah, CCA or polarity.",
-        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified."
+        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue."
       ]
     },
     "tyres_wheels": {
@@ -546,7 +592,8 @@
     "toyota_kenya_vehicle_checklist",
     "toyota_markx_om_2012",
     "toyota_markx_u_car",
-    "toyota_markx_grx130"
+    "toyota_markx_grx130",
+    "gs_yuasa_mark_x_battery_fitment"
   ],
   "source_registry": {
     "markx1": {
@@ -583,6 +630,11 @@
       "url": "https://fitment.tokyo/en/cars/toyota/mark-x/grx130",
       "title": "FITMENT LAB Japan original wheel/battery reference data",
       "scope": "GRX130 2.5L 2WD only; other grades/engines may use alternate wheels; source explicitly labels values as unverified reference data, not OEM fitment approval."
+    },
+    "gs_yuasa_mark_x_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
     }
   },
   "unresolved_exceptions": [

@@ -390,11 +390,42 @@
           "applicability": "GRS200 2.5L FR grades only",
           "battery_type_code": "55D23L",
           "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "gs_yuasa_crown_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "GRS200",
+            "GRS201",
+            "GRS202",
+            "GRS203",
+            "GRS204"
+          ],
+          "engine": "4GR-FSE/3GR-FSE/2GR-FSE",
+          "standard": "55D23L-C",
+          "cold": "80D26L",
+          "product_spec_refs": [
+            "BATTERY-80D26L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_crown_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "GWS204"
+          ],
+          "engine": "2GR-FSE hybrid",
+          "standard": "S65D26L",
+          "cold": null,
+          "product_spec_refs": [],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         }
       ],
       "unresolved": [
         "Manual instructs checking electrolyte level/specific gravity but gives no battery size, chemistry, Ah, CCA or polarity.",
-        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified."
+        "JIS battery type code only; chemistry, case dimensions, Ah, CCA and polarity remain unverified.",
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month and actual battery label. 55D23L-C has no matching product spec in retrieved catalogue."
       ]
     },
     "tyres_wheels": {
@@ -461,7 +492,8 @@
     "toyota_kenya_vehicle_checklist",
     "toyota_crown_om_2010",
     "toyota_crown_u_car_2010",
-    "toyota_crown_grs200"
+    "toyota_crown_grs200",
+    "gs_yuasa_crown_battery_fitment"
   ],
   "source_registry": {
     "crown": {
@@ -493,6 +525,11 @@
       "url": "https://fitment.tokyo/en/cars/toyota/crown-royal/grs200",
       "title": "FITMENT LAB Japan original wheel/battery reference data",
       "scope": "GRS200 2.5L FR grades only; source explicitly labels values as unverified reference data, not OEM fitment approval."
+    },
+    "gs_yuasa_crown_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
     }
   },
   "unresolved_exceptions": [
