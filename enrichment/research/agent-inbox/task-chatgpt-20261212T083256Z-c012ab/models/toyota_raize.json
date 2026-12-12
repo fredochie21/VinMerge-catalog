@@ -494,11 +494,72 @@
           "applicability": "A210A 1KR-VET 4WD only; 16-inch X/G and 17-inch Z grade.",
           "battery_type_code": "M42 (N55 on some Z variants)",
           "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "gs_yuasa_raize_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "A200A"
+          ],
+          "engine": "1KR-VET 1.0L FF",
+          "year": "2019-11",
+          "standard": "M42",
+          "cold": "M42",
+          "product_spec_refs": [
+            "BATTERY-M42-GS-YUASA-EFB"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_raize_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "A210A"
+          ],
+          "engine": "1KR-VET 1.0L 4WD",
+          "year": "2019-11 onward",
+          "standard": "M42",
+          "cold": "M42",
+          "product_spec_refs": [
+            "BATTERY-M42-GS-YUASA-EFB"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_raize_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "A201A"
+          ],
+          "engine": "WA-VE 1.2L FF",
+          "year": "2021-11 onward",
+          "standard": "M42",
+          "cold": "M42",
+          "product_spec_refs": [
+            "BATTERY-M42-GS-YUASA-EFB"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_raize_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "A202A"
+          ],
+          "engine": "WA-VEX 1.2L hybrid FF",
+          "year": "2021-11 onward",
+          "standard": "LN0",
+          "cold": "LN0",
+          "product_spec_refs": [
+            "BATTERY-LN0-GS-YUASA-Y6"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         }
       ],
       "unresolved": [
         "Manual provides battery type codes only; chemistry, exact dimensions, Ah, CCA and terminal polarity not specified. Do not infer those from JIS code without a manufacturer battery catalogue.",
-        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified."
+        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified.",
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement."
       ]
     },
     "tyres_wheels": {
@@ -601,7 +662,8 @@
     "toyota_kenya_vehicle_checklist",
     "toyota_raize_om_2024",
     "toyota_raize_catalog_2025",
-    "toyota_raize_a210a_fitment"
+    "toyota_raize_a210a_fitment",
+    "gs_yuasa_raize_battery_fitment"
   ],
   "source_registry": {
     "raize": {
@@ -653,6 +715,11 @@
       "url": "https://fitment.tokyo/en/cars/toyota/raize/a210a",
       "title": "FITMENT LAB Japan original wheel/battery reference data",
       "scope": "A210A 1KR-VET 4WD only; 16-inch X/G and 17-inch Z grade.; source labels values as unverified reference data, not OEM fitment approval."
+    },
+    "gs_yuasa_raize_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
     }
   },
   "unresolved_exceptions": [

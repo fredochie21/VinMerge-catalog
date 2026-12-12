@@ -443,11 +443,93 @@
           "applicability": "ZGE20W 1.8L 2WD",
           "battery_type_code": "55D23L (46B24L on some variants)",
           "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "gs_yuasa_wish_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZGE20G",
+            "ZGE20W"
+          ],
+          "engine": "2ZR-FAE 1.8L FF",
+          "year": "2009-04",
+          "standard": "34B19L",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-34B19L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_wish_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZGE20G",
+            "ZGE20W"
+          ],
+          "engine": "2ZR-FAE 1.8L FF",
+          "year": "2010-04",
+          "standard": "55D23L-C",
+          "cold": "55D23L-C",
+          "product_spec_refs": [],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_wish_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZGE20W"
+          ],
+          "engine": "2ZR-FAE 1.8S FF",
+          "year": "2010-04",
+          "standard": "Q55",
+          "cold": "Q55",
+          "product_spec_refs": [
+            "BATTERY-Q55-GS-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_wish_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZGE21G",
+            "ZGE22W"
+          ],
+          "engine": "3ZR-FAE 2.0L FF",
+          "year": "2010-04",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_wish_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "ZGE25G",
+            "ZGE25W"
+          ],
+          "engine": "2ZR-FAE 1.8L 4WD",
+          "year": "2010-04",
+          "standard": "34B19L or 46B24L by grade",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-34B19L-TW-YUASA",
+            "BATTERY-46B24L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         }
       ],
       "unresolved": [
         "Manual battery care section covers electrolyte/specific gravity but no starter battery case, chemistry, Ah, CCA or polarity.",
-        "Battery type code only; chemistry, dimensions, Ah, CCA and polarity unverified."
+        "Battery type code only; chemistry, dimensions, Ah, CCA and polarity unverified.",
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement."
       ]
     },
     "tyres_wheels": {
@@ -555,7 +637,8 @@
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
     "toyota_wish_om_2010",
-    "toyota_wish_zge20w_fitment"
+    "toyota_wish_zge20w_fitment",
+    "gs_yuasa_wish_battery_fitment"
   ],
   "source_registry": {
     "wish": {
@@ -587,6 +670,11 @@
       "url": "https://fitment.tokyo/en/cars/toyota/wish/zge20w",
       "title": "FITMENT LAB Toyota Wish ZGE20W wheel and battery reference",
       "scope": "ZGE20W 1.8L 2WD CVT grades only; original wheel and battery values are secondary unverified references."
+    },
+    "gs_yuasa_wish_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
     }
   },
   "unresolved_exceptions": [

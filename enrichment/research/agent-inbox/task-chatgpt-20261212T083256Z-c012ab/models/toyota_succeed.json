@@ -352,11 +352,75 @@
           "applicability": "NCP160V 1NZ-FE 2WD only; NCP165V 4WD not confirmed.",
           "battery_type_code": "46B24L (Q55 on some variants)",
           "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "gs_yuasa_succeed_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NCP160V",
+            "NCP165V"
+          ],
+          "engine": "1NZ-FE 1.5L FF/4WD",
+          "year": "2014-09",
+          "standard": "46B24L",
+          "cold": "55D23L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA",
+            "BATTERY-55D23L-GS-Y5"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_succeed_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NCP160V",
+            "NCP165V"
+          ],
+          "engine": "1NZ-FE 1.5L FF/4WD ISS grades",
+          "year": "2016-08 onward",
+          "standard": "Q55",
+          "cold": "Q55",
+          "product_spec_refs": [
+            "BATTERY-Q55-GS-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_succeed_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NHP160V"
+          ],
+          "engine": "1NZ-FXE hybrid",
+          "year": "2018-11 onward",
+          "standard": "LN0",
+          "cold": "LN0",
+          "product_spec_refs": [
+            "BATTERY-LN0-GS-YUASA-Y6"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_succeed_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NCP51V"
+          ],
+          "engine": "1NZ-FE 1.5L FF older Succeed",
+          "year": "2002-07",
+          "standard": "34B19R",
+          "cold": "46B24R",
+          "product_spec_refs": [
+            "BATTERY-34B19L-TW-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         }
       ],
       "unresolved": [
         "Owner manual does not state starter battery chemistry, case size, Ah, CCA or polarity.",
-        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified."
+        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified.",
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement."
       ]
     },
     "tyres_wheels": {
@@ -433,7 +497,8 @@
     "toyota_kenya_vehicle_checklist",
     "toyota_succeed_om_2016",
     "toyota_succeed_catalog_2015",
-    "toyota_succeed_ncp160v_fitment"
+    "toyota_succeed_ncp160v_fitment",
+    "gs_yuasa_succeed_battery_fitment"
   ],
   "source_registry": {
     "succeed": {
@@ -475,6 +540,11 @@
       "url": "https://fitment.tokyo/en/cars/toyota/succeed/ncp160v",
       "title": "FITMENT LAB Japan original wheel/battery reference data",
       "scope": "NCP160V 1NZ-FE 2WD only; NCP165V 4WD not confirmed.; source labels values as unverified reference data, not OEM fitment approval."
+    },
+    "gs_yuasa_succeed_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
     }
   },
   "unresolved_exceptions": [

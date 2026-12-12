@@ -512,10 +512,59 @@
           "applicability": "NHP130 12V auxiliary battery",
           "battery_type_code": "LN0",
           "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        },
+        {
+          "source_id": "gs_yuasa_vitz_yaris_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "KSP130",
+            "NSP130",
+            "NSP135",
+            "NCP131"
+          ],
+          "engine": "1KR-FE/1NR-FE/1NZ-FE petrol",
+          "year": "2010-12",
+          "standard": "46B24L",
+          "cold": "46B24L",
+          "product_spec_refs": [
+            "BATTERY-46B24L-TW-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vitz_yaris_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NSP130"
+          ],
+          "engine": "1NR-FE Smart Stop grade",
+          "year": "2011-01 onward",
+          "standard": "S-85",
+          "cold": "S-85",
+          "product_spec_refs": [
+            "BATTERY-S85-GS-YUASA"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "gs_yuasa_vitz_yaris_battery_fitment",
+          "market": "Japan",
+          "codes": [
+            "NHP130"
+          ],
+          "engine": "1NZ-FXE hybrid",
+          "year": "2017-01 onward",
+          "standard": "LN0",
+          "cold": "LN0",
+          "product_spec_refs": [
+            "BATTERY-LN0-GS-YUASA-Y6"
+          ],
+          "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         }
       ],
       "unresolved": [
-        "12V auxiliary battery chemistry, dimensions, Ah, CCA and polarity remain unverified. Do not confuse traction battery with 12V auxiliary battery."
+        "12V auxiliary battery chemistry, dimensions, Ah, CCA and polarity remain unverified. Do not confuse traction battery with 12V auxiliary battery.",
+        "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement."
       ]
     },
     "tyres_wheels": {
@@ -631,7 +680,8 @@
     "toyota_vitz_nhp130_fitment",
     "toyota_vitz_nsp130_fitment",
     "toyota_vitz_hybrid_spec_2017",
-    "toyota_vitz_hybrid_ucar_2017"
+    "toyota_vitz_hybrid_ucar_2017",
+    "gs_yuasa_vitz_yaris_battery_fitment"
   ],
   "source_registry": {
     "vitz": {
@@ -693,6 +743,11 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-VITZ/201701/10108195/",
       "title": "Toyota Japan official Vitz Hybrid F 2017 catalogue",
       "scope": "DAA-NHP130, 1NZ-FXE 1496cc, 74PS, FF e-CVT, 175/70R14."
+    },
+    "gs_yuasa_vitz_yaris_battery_fitment": {
+      "url": "https://gyb.gs-yuasa.com/fit/car/search/vehicle",
+      "title": "GS Yuasa official vehicle battery application database",
+      "scope": "Japan model-code, engine, year, grade and standard/cold-climate battery fitment."
     }
   },
   "unresolved_exceptions": [
