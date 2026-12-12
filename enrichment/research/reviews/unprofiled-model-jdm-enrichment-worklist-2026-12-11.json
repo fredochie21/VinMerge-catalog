@@ -4,11 +4,11 @@
   "status": "REFERENCE_ONLY_WORKLIST_READY_FOR_SOURCE_CLAIM_REVIEW",
   "summary": {
     "canonical_models": 825,
-    "batched_unprofiled_models": 331,
+    "batched_unprofiled_models": 330,
     "outside_batch_unreserved_models": 183,
-    "unreserved_models_in_worklist": 514,
+    "unreserved_models_in_worklist": 513,
     "gemini_reserved_models": 20,
-    "models_with_jdm_configuration_refs": 514,
+    "models_with_jdm_configuration_refs": 513,
     "jdm_fitment_evidence_records_total": 987,
     "jdm_maintenance_evidence_records_total": 880,
     "jdm_image_candidates_total": 812,
@@ -121,6 +121,20 @@
       "configuration_profiles": 10,
       "exact_model_code_variants": 46,
       "status": "TEN_CONFIGURATION_FAMILIES_AND_46_EXACT_MODEL_CODES_COMMITTED_PENDING_INDEPENDENT_REVIEW",
+      "removed_from_unprofiled_queue": true,
+      "production_eligible": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_RUSH",
+      "package_path": "enrichment/research/verified-model-packages/toyota-rush-j200e-j210e-jp-variants-2026-12-12.json",
+      "profile_keys": [
+        "TOYOTA_RUSH_J200E_3SZVE_FR_4AT_JP_001",
+        "TOYOTA_RUSH_J210E_3SZVE_4WD_4AT_JP_001",
+        "TOYOTA_RUSH_J210E_3SZVE_4WD_5MT_JP_001"
+      ],
+      "configuration_profiles": 3,
+      "exact_model_code_variants": 6,
+      "status": "THREE_J200E_J210E_CONFIGURATIONS_WITH_OEM_MAINTENANCE_AND_RIGHTS_REVIEW_COMMITTED",
       "removed_from_unprofiled_queue": true,
       "production_eligible": false
     }
@@ -560,44 +574,6 @@
       "authoritative_completion_credit": false,
       "production_eligible": false,
       "research_sequence": 11
-    },
-    {
-      "canonical_model_id": "TOYOTA_RUSH",
-      "make": "TOYOTA",
-      "work_class": "BATCHED_UNPROFILED",
-      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
-      "manufacturer_batch_order": 0,
-      "jdm_documented_configuration_count": 3,
-      "jdm_fitment_evidence_count": 2,
-      "jdm_maintenance_evidence_count": 1,
-      "jdm_image_candidate_count": 1,
-      "jdm_evidence_profile_refs": [
-        {
-          "key": "CAP-TOYOTA_RUSH-051",
-          "batch": "MASTER-EVIDENCE-2026-12-06-051",
-          "scope": "DOCUMENTED_CONFIGURATION"
-        },
-        {
-          "key": "IMAGE-TITLE-TOYOTA_RUSH-062",
-          "batch": "MASTER-EVIDENCE-2026-12-07-062",
-          "scope": "IMAGE_IDENTITY_ONLY"
-        },
-        {
-          "key": "JP-TOYOTA_RUSH-REG005",
-          "batch": "MASTER-EVIDENCE-2026-12-06-005",
-          "scope": "DOCUMENTED_CONFIGURATION"
-        },
-        {
-          "key": "VIC-TOYOTA_RUSH-025",
-          "batch": "MASTER-EVIDENCE-2026-12-06-025",
-          "scope": "DOCUMENTED_CONFIGURATION"
-        }
-      ],
-      "jdm_release_status": "NOT_APPROVED",
-      "source_payload_copied": false,
-      "authoritative_completion_credit": false,
-      "production_eligible": false,
-      "research_sequence": 12
     },
     {
       "canonical_model_id": "TOYOTA_SUCCEED",
