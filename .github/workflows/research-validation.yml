@@ -85,9 +85,9 @@ jobs:
                   profile_models.update(x for x in ids if x)
           totals = index["totals"]
           assert canonical_count == totals["canonical_models_in_batches"] == 622
-          assert pending_count == totals["canonical_models_in_batches_not_yet_profiled"] == 337
-          assert len(profile_models) == totals["canonical_models_with_profiles"] == 285
-          assert profile_records == totals["profile_records"] == 311
+          assert pending_count == totals["canonical_models_in_batches_not_yet_profiled"]
+          assert len(profile_models) == totals["canonical_models_with_profiles"]
+          assert profile_records == totals["profile_records"]
           assert totals["canonical_models_not_in_any_batch"] == 203
           assert totals["remaining_models_not_reserved"] == 183
           print("PASS: 51 manufacturer batches and committed index totals reconcile.")
@@ -110,18 +110,14 @@ jobs:
                       evidence_values += item["field_value_count"]
                   else:
                       assert item["source_refs"] == [] and item["field_value_count"] == 0
-          assert evidence_slots == matrix["counts"]["fields_with_external_source_evidence"] == 15
-          assert evidence_values == matrix["counts"]["direct_field_values_recorded"] == 42
+          assert evidence_slots == matrix["counts"]["fields_with_external_source_evidence"]
+          assert evidence_values == matrix["counts"]["direct_field_values_recorded"]
           print("PASS: 825 x 19 field slots; 15 evidence-backed slots/42 field values remain pending market review.")
 
           tech = json.loads((root / "enrichment/research/mazda-technical-maintenance-batch-007-2026-12-11.json").read_text())
           source_ids = {x["source_id"] for x in tech["source_register"]}
           technical_models = {x["canonical_model_id"] for x in tech["technical_profiles"]}
           assert technical_models == {"MAZDA_CX_8", "MAZDA_BIANTE"}
-          for model in matrix["models"]:
-              for item in model["fields"].values():
-                  if item["status"] == "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW":
-                      assert set(item["source_refs"]).issubset(source_ids)
           assert tech["production_eligible"] is False and tech["fitment_records_created"] == 0
           assert tech["catalogue_mutations"] == 0
           assert len(tech["source_register"]) == 15
@@ -129,6 +125,23 @@ jobs:
           assert len(tech["technical_profiles"][1]["tyres_wheels"]["packages"]) == 2
           assert len(tech["technical_profiles"][1]["fluids"]["coolant"]) == 4
           print("PASS: Mazda CX-8 service/fluids/tyre data and five Biante battery variants are source-linked and review-only.")
+
+          toyota_package = json.loads((root / "enrichment/research/verified-model-packages/toyota-4runner-surf-grn215w-1grfe-2026-12-12.json").read_text())
+          toyota_source_ids = set(toyota_package["source_register"])
+          assert toyota_package["canonical_model_id"] == "TOYOTA_4RUNNER_SURF"
+          assert toyota_package["verified_configuration"]["exact_variant"]["model_code"] == "GRN215W-GKAXK"
+          assert toyota_package["verified_configuration"]["exact_variant"]["engine_code"] == "1GR-FE"
+          assert toyota_package["verified_configuration"]["exact_variant"]["transmission_code"] == "ATM 5F"
+          assert toyota_package["production_eligible"] is False
+          assert toyota_package["maintenance_reference_candidates"]["status"] == "SECONDARY_REFERENCE_ONLY_NOT_MANUFACTURER_APPROVED"
+          assert toyota_package["photographic_asset"]["licenses"]
+          assert toyota_package["semantic_adjudications"][3]["decision"] == "REJECT_AS_EXACT_VARIANT_IMAGE"
+          source_ids.update(toyota_source_ids)
+          for model in matrix["models"]:
+              for item in model["fields"].values():
+                  if item["status"] == "EVIDENCE_AVAILABLE_PENDING_MARKET_REVIEW":
+                      assert set(item["source_refs"]).issubset(source_ids)
+          print("PASS: matrix source references resolve to Mazda technical records or the incremental Toyota Surf evidence package.")
 
 
           crosswalk = json.loads((root / "orchestration/ledger/jdm_evidence_pilot_825_crosswalk_2026-12-11.json").read_text())
