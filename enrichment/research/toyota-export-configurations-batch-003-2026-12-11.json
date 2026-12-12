@@ -6,7 +6,7 @@
     "canonical_model_count": 825,
     "main_commit": "978db851999e289414340107c7391fdaff506925",
     "branch": "research/audit-continuation-2026-12-11",
-    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion.\n2026-12-12: Added distinct Japan-market Auris E180 ZRE186H / 2ZR-FAE petrol and ZWE186H / 2ZR-FXE hybrid profiles. Added supplier filter/OE references, secondary oil-capacity reference, Swiss type-approval tyre/wheel evidence and exact model-type CC BY-SA photo. No configuration merging or production promotion."
+    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion.\n2026-12-12: Added distinct Japan-market Auris E180 ZRE186H / 2ZR-FAE petrol and ZWE186H / 2ZR-FXE hybrid profiles. Added supplier filter/OE references, secondary oil-capacity reference, Swiss type-approval tyre/wheel evidence and exact model-type CC BY-SA photo. No configuration merging or production promotion.\n2026-12-12: Added three distinct Japan-market Belta XP90 powertrain profiles (KSP92/1KR-FE 2WD, SCP92/2SZ-FE 2WD, NCP96/2NZ-FE 4WD), Toyota owner-manual fluid capacities/specifications and tyre/wheel options, plus supplier OE filter/spark-plug references and a licensed XP90 photo. Service intervals and battery specification remain unestablished; no production promotion."
   },
   "scope": [
     "TOYOTA_HILUX",
@@ -17,7 +17,7 @@
   ],
   "production_eligible": false,
   "publication_status": "PENDING_REVIEW",
-  "fitment_records": 4,
+  "fitment_records": 7,
   "profiles": [
     {
       "profile_key": "TOYOTA_HILUX_LN147_001",
@@ -2011,6 +2011,100 @@
       ],
       "notes": "Toyota's April 2016 specification identifies DAA-ZWE186H with 2ZR-FXE, 1,797 cc, FWD and electrically controlled CVT. Exact model type DAA-ZWE186H-BHXNB-V is shown in the licensed photograph. Supplier fitment period is narrower (2017-09 to 2018-03).",
       "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "canonical_model_id": "TOYOTA_BELTA",
+      "generation": "First generation / XP90",
+      "market_scope": "Japan",
+      "production_period": "2005-11 to 2012-06",
+      "model_codes": [
+        "KSP92",
+        "DBA-KSP92-BEXNK"
+      ],
+      "grade": "1.0 X",
+      "body": "4-door sedan",
+      "engine": {
+        "code": "1KR-FE",
+        "displacement_cc": 996,
+        "cylinders": 3
+      },
+      "drivetrain": "2WD / front-wheel drive",
+      "transmission": {
+        "description": "Super CVT-i"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota_belta_lineage",
+        "toyota_belta_owner_manual_2011",
+        "denso_belta_spark_plug"
+      ],
+      "notes": "Toyota owner manual confirms KSP92 / 1KR-FE / 2WD; Toyota lineage gives 996 cc and CVT family. No exact CVT unit code established.",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_BELTA_SCP92_2SZFE_JP_001",
+      "canonical_model_id": "TOYOTA_BELTA",
+      "generation": "First generation / XP90",
+      "market_scope": "Japan",
+      "production_period": "2005-11 to 2012-06",
+      "model_codes": [
+        "SCP92",
+        "DBA-SCP92-BEXNK",
+        "DBA-SCP92-BEXEK"
+      ],
+      "grade": [
+        "1.3 X",
+        "1.3 G"
+      ],
+      "body": "4-door sedan",
+      "engine": {
+        "code": "2SZ-FE",
+        "displacement_cc": 1296,
+        "cylinders": 4
+      },
+      "drivetrain": "2WD / front-wheel drive",
+      "transmission": {
+        "description": "Super CVT-i"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota_belta_lineage",
+        "toyota_belta_owner_manual_2011"
+      ],
+      "notes": "Distinct 1.3-litre 2WD branch; not merged with KSP92 1KR-FE.",
+      "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_BELTA_NCP96_2NZFE_JP_001",
+      "canonical_model_id": "TOYOTA_BELTA",
+      "generation": "First generation / XP90",
+      "market_scope": "Japan",
+      "production_period": "2005-11 to 2012-06",
+      "model_codes": [
+        "NCP96"
+      ],
+      "grade": [
+        "1.3 X",
+        "1.3 G"
+      ],
+      "body": "4-door sedan",
+      "engine": {
+        "code": "2NZ-FE",
+        "displacement_cc": 1296,
+        "cylinders": 4
+      },
+      "drivetrain": "4WD",
+      "transmission": {
+        "description": "4-speed automatic / Super ECT"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota_belta_lineage",
+        "toyota_belta_owner_manual_2011"
+      ],
+      "notes": "Distinct 4WD 1.3-litre branch. Transmission unit code not established.",
+      "production_eligible": false
     }
   ],
   "sources": {
@@ -2328,6 +2422,41 @@
       "publisher": "PartsFan Toyota Japan EPC catalogue mirror",
       "url": "https://partsfan.com/toyota/jp/65da0059cc2dd6a793f681ba9aa13710/",
       "locator": "Japan Auris ZRE186H-BHFNP RS manual: MTM 6F; ZRE186H-BHXNP CVT; ZWE186H-BHXNB CVT."
+    },
+    "toyota_belta_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012570/index.html",
+      "locator": "Japan launch 2005-11-28; KSP92 / 1KR-FE / 996cc / 2WD; SCP92 / 2SZ-FE; NCP96 / 2NZ-FE / 4WD."
+    },
+    "toyota_belta_owner_manual_2011": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/belta/belta_201105.pdf",
+      "locator": "Pages 367, 369–372 and 373; three engine/drive variants; manufacturer maintenance capacities and specifications; tyre/wheel options."
+    },
+    "cap_oil_belta": {
+      "publisher": "CAP Style Co., Ltd.",
+      "url": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "PDF page 18; KSP92 / 1KR-FE / 2005-11 to 2012-06; secondary oil capacity reference."
+    },
+    "vic_belta": {
+      "publisher": "Eiken Industries Co., Ltd. (VIC)",
+      "url": "https://keyparts.jp/wp-content/uploads/2019/05/VIC_2019_CATALOG.pdf",
+      "locator": "PDF page 11; KSP92 / 1KR-FE; O-117 / 04152-40060 oil filter; A-196 / 17801-23030 air filter."
+    },
+    "runmart_belta_filters": {
+      "publisher": "Runmart Japanese filter catalogue",
+      "url": "https://www.runmart.co.jp/pdf/microofmatch.pdf",
+      "locator": "PDF page 47; KSP92 / 1KR-FE / 2005-11 to 2012-06; OE filter numbers 04152-40060 and 17801-23030."
+    },
+    "denso_belta_spark_plug": {
+      "publisher": "DENSO",
+      "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/catalog/pdf/catalog_4_japan.pdf",
+      "locator": "PDF page 30; Belta 1000 / KSP92 / 1KR-FE; SK20HR11; genuine part number 90919-01191; quantity 3."
+    },
+    "commons_belta_xp90": {
+      "publisher": "Wikimedia Commons / Mytho88",
+      "url": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Belta_01.jpg",
+      "locator": "First-generation XP90 photo, author, date and CC BY-SA 3.0 / CC BY-SA 2.5 / GFDL license."
     }
   },
   "limitations": [
@@ -2362,7 +2491,7 @@
     },
     {
       "canonical_model_id": "TOYOTA_BELTA",
-      "status": "NOT_YET_RESEARCHED"
+      "status": "PROFILED_PENDING_REVIEW"
     },
     {
       "canonical_model_id": "TOYOTA_CAMRY",
@@ -2494,7 +2623,6 @@
     }
   ],
   "not_yet_researched": [
-    "TOYOTA_BELTA",
     "TOYOTA_CAMRY",
     "TOYOTA_COASTER",
     "TOYOTA_CROWN",
@@ -2594,6 +2722,65 @@
       "production_eligible": false,
       "commercial_data_reuse_status": "NOT_ASSESSED",
       "notes": "Supplier application cross-reference only; verify Toyota EPC diagram, supersession, exact build/VIN and rights."
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "frame_codes": [
+        "KSP92"
+      ],
+      "engine": "1KR-FE",
+      "category": "Oil filter",
+      "brand": "VIC",
+      "manufacturer_part_number": "O-117",
+      "oe_reference": "04152-40060",
+      "from_month": "2005-11",
+      "to_month": "2012-06",
+      "source_id": "vic_belta",
+      "source_locator": "PDF page 11; DBA-KSP92 / 1KR-FE; corroborated by Runmart page 47",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier-to-OE reference only; verify Toyota EPC diagram and supersession."
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "frame_codes": [
+        "KSP92"
+      ],
+      "engine": "1KR-FE",
+      "category": "Air filter",
+      "brand": "VIC",
+      "manufacturer_part_number": "A-196",
+      "oe_reference": "17801-23030",
+      "from_month": "2005-11",
+      "to_month": "2012-06",
+      "source_id": "vic_belta",
+      "source_locator": "PDF page 11; DBA-KSP92 / 1KR-FE; corroborated by Runmart page 47",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "Supplier-to-OE reference only; verify Toyota EPC diagram and supersession."
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "frame_codes": [
+        "KSP92"
+      ],
+      "engine": "1KR-FE",
+      "category": "Spark plug",
+      "brand": "DENSO",
+      "manufacturer_part_number": "SK20HR11",
+      "oe_reference": "90919-01191",
+      "quantity": 3,
+      "source_id": "denso_belta_spark_plug",
+      "source_locator": "DENSO Japan catalogue PDF page 30; KSP92 / 1KR-FE",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "DENSO catalogue cross-reference; verify Toyota EPC supersession and plug specification before fitment publication."
     }
   ],
   "maintenance": [
@@ -2646,6 +2833,214 @@
       "status": "PENDING_REVIEW",
       "production_eligible": false,
       "notes": "Swiss regulatory approval only; not a universal Auris fitment. Confirm exact approval and tyre placard."
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual pages 369-370; 1KR-FE",
+      "market": "JP",
+      "frame_codes": [
+        "KSP92"
+      ],
+      "engine": "1KR-FE",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.1,
+      "oil_specification": "Toyota Motor Oil SM 0W-20 recommended; SM 5W-30; SM 10W-30",
+      "api_ilsac": [
+        "API SM/EC",
+        "API SL/EC",
+        "ILSAC GF-4"
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_SCP92_2SZFE_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual pages 369-370; 2SZ-FE",
+      "market": "JP",
+      "frame_codes": [
+        "SCP92"
+      ],
+      "engine": "2SZ-FE",
+      "oil_only_l": 2.9,
+      "oil_and_filter_l": 3.2,
+      "oil_specification": "Toyota Motor Oil SL 5W-20 or SL 10W-30",
+      "api_ilsac": [
+        "API SL/EC"
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_NCP96_2NZFE_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual pages 369-370; 2NZ-FE",
+      "market": "JP",
+      "frame_codes": [
+        "NCP96"
+      ],
+      "engine": "2NZ-FE",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.7,
+      "oil_specification": "Toyota Motor Oil SL 5W-20 or SL 10W-30",
+      "api_ilsac": [
+        "API SL/EC"
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual page 369; 1KR-FE",
+      "market": "JP",
+      "engine": "1KR-FE",
+      "coolant_capacity_l": 4.8,
+      "coolant_specification": "Toyota Super Long Life Coolant",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_SCP92_2SZFE_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual page 369; 2SZ-FE",
+      "market": "JP",
+      "engine": "2SZ-FE",
+      "coolant_capacity_l": 5.4,
+      "coolant_specification": "Toyota Super Long Life Coolant",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_NCP96_2NZFE_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual page 369; 2NZ-FE",
+      "market": "JP",
+      "engine": "2NZ-FE",
+      "coolant_capacity_l": 4.8,
+      "coolant_specification": "Toyota Super Long Life Coolant",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "category": "TRANSMISSION_FLUID_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual page 369; 2WD",
+      "market": "JP",
+      "drivetrain": "2WD",
+      "capacity_l": 6.3,
+      "fluid_specification": "Toyota Genuine CVT Fluid TC",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_NCP96_2NZFE_JP_001",
+      "category": "TRANSMISSION_FLUID_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual page 369; 4WD",
+      "market": "JP",
+      "drivetrain": "4WD",
+      "capacity_l": 5.6,
+      "fluid_specification": "Toyota Genuine ATF Type T-IV",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_NCP96_2NZFE_JP_001",
+      "category": "DIFFERENTIAL_TRANSFER_FLUIDS",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual page 369; 4WD",
+      "market": "JP",
+      "drivetrain": "4WD",
+      "transfer_case_capacity_l": 0.45,
+      "rear_differential_capacity_l": 0.5,
+      "fluid_specification": "Toyota Hypoid Gear Oil SX; API GL-5; SAE 85W-90",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "category": "BRAKE_FLUID_SPEC_REFERENCE",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual page 369",
+      "market": "JP",
+      "fluid_specification": "Toyota Genuine Brake Fluid 2500H",
+      "capacity_l": null,
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "category": "TYRE_WHEEL_APPROVAL",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual pages 371-372; standard tyre/wheel table",
+      "market": "JP",
+      "drive": "2WD",
+      "tyre_wheel_options": [
+        {
+          "tyre": "165/70R14 81S",
+          "wheel": "14x5J",
+          "pcd": "4x100",
+          "offset_mm": 39,
+          "cold_pressure_kpa": 230
+        },
+        {
+          "tyre": "185/60R15 84H",
+          "wheel": "15x5.5J",
+          "pcd": "4x100",
+          "offset_mm": 45,
+          "cold_pressure_kpa": 220
+        }
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "Option-to-grade mapping must be verified against the exact vehicle placard; Toyota warns against swapping the two sizes."
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_NCP96_2NZFE_JP_001",
+      "category": "TYRE_WHEEL_APPROVAL",
+      "source_id": "toyota_belta_owner_manual_2011",
+      "source_locator": "Owner manual pages 371-372; 4WD cold pressure table",
+      "market": "JP",
+      "drive": "4WD",
+      "tyre_wheel_options": [
+        {
+          "tyre": "165/70R14 81S",
+          "wheel": "14x5J",
+          "pcd": "4x100",
+          "offset_mm": 39,
+          "cold_pressure_kpa": 220
+        },
+        {
+          "tyre": "185/60R15 84H",
+          "wheel": "15x5.5J",
+          "pcd": "4x100",
+          "offset_mm": 45,
+          "cold_pressure_kpa": 220
+        }
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
     }
   ],
   "images": [
@@ -2684,6 +3079,24 @@
       "production_eligible": false,
       "local_asset_copy": false,
       "notes": "Exact 2016 Japan DAA-ZWE186H-BHXNB-V hybrid model-type photo; local asset acquisition/hash still pending."
+    },
+    {
+      "model_id": "TOYOTA_BELTA",
+      "profile_key": "TOYOTA_BELTA_KSP92_1KRFE_JP_001",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Belta_01.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2005_Toyota_Belta_01.jpg",
+      "file_title": "2005 Toyota Belta 01.jpg",
+      "creator": "Mytho88",
+      "license": "CC BY-SA 3.0 / CC BY-SA 2.5 / GFDL 1.2 or later",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Mytho88, '2005 Toyota Belta 01.jpg', Wikimedia Commons",
+      "commercial_use": "Permitted subject to attribution and share-alike requirements",
+      "visual_match_status": "FIRST_GENERATION_XP90_MATCH",
+      "commercial_rights_status": "LICENSE_TERMS_RECORDED_ATTRIBUTION_SHAREALIKE_REQUIRED",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "local_asset_copy": false,
+      "notes": "Exact first-generation model family photograph; exact frame/grade not visible. Do not imply Toyota endorsement."
     }
   ]
 }
