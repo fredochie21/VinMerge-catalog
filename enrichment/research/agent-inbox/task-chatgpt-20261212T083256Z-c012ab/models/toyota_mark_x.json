@@ -378,6 +378,29 @@
           "drivetrain": "2WD",
           "period": "2004-11 to 2009-10",
           "scope": "VIC 2019 p.88."
+        },
+        {
+          "source_id": "toyota_markx_om_2014",
+          "locator": "p.431",
+          "market": "Japan",
+          "model_codes": [
+            {
+              "code": "GRX130",
+              "engine": "4GR-FSE 2.5L",
+              "drive": "FR"
+            },
+            {
+              "code": "GRX135",
+              "engine": "4GR-FSE 2.5L",
+              "drive": "4WD"
+            },
+            {
+              "code": "GRX133",
+              "engine": "2GR-FSE 3.5L",
+              "drive": "FR"
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE_MAP"
         }
       ],
       "unresolved": [
@@ -465,7 +488,8 @@
         "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for OEM oil interval; confirm the exact imported vehicle's severe-duty maintenance booklet.",
         "Engine oil schedule is in separate Maintenance Note; manual does not give oil change interval.",
         "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
-        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table."
+        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow exact market-specific Maintenance Note and severe-use table.",
+        "2014-09 Mark X manual covers GRX130/133/135 through 2016-10. The later 2016-11–2019-12 manual PDF was not accessible through the source reader; do not assume all values unchanged for that later build."
       ]
     },
     "fluids_engine_trans": {
@@ -511,6 +535,47 @@
             "2GR_FSE": 1.35,
             "4GR_FSE": 1.15
           }
+        },
+        {
+          "source_id": "toyota_markx_om_2014",
+          "locator": "p.425",
+          "market": "Japan",
+          "engine": "4GR-FSE / 2GR-FSE",
+          "oil_by_drive": {
+            "FR": "Toyota Castle Motor Oil SN 0W-20 API SN/RC ILSAC GF-5",
+            "four_wd": "Toyota Castle Motor Oil SN 5W-20, SN 5W-30 or SN 10W-30"
+          },
+          "capacity_l": {
+            "FR": {
+              "drain": 5.9,
+              "with_filter": 6.3
+            },
+            "four_wd": {
+              "drain": 6,
+              "with_filter": 6.4
+            }
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_markx_om_2014",
+          "locator": "p.429",
+          "market": "Japan",
+          "transmission_fluid": "Toyota Genuine Auto Fluid WS",
+          "capacity_l": {
+            "FR_2GR_FSE": 7.9,
+            "four_wd_4GR_FSE": 9.4
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY",
+          "note": "2012 manual source retains the earlier FR 4GR-FSE 7.5 L value; 2014 extraction does not expose a separate FR 4GR row. Keep prior exact FR value source-scoped."
+        },
+        {
+          "source_id": "toyota_markx_om_2014",
+          "locator": "p.429",
+          "market": "Japan",
+          "front_differential": "Toyota Genuine Hypoid Gear Oil SX API GL-5 SAE 85W-90",
+          "capacity_l": 0.7,
+          "applicability": "4WD only"
         }
       ],
       "unresolved": [
@@ -536,6 +601,25 @@
             "2GR-FSE": 9.2,
             "4GR-FSE": 9.4
           }
+        },
+        {
+          "source_id": "toyota_markx_om_2014",
+          "locator": "p.429",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "twoGR_FSE": 9.2,
+            "fourGR_FSE": 9.4
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -745,6 +829,38 @@
             "alloy": 19
           },
           "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_markx_om_2014",
+          "locator": "p.431",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "215/60R16 95H",
+              "wheel_size": "16x7J",
+              "front_kpa": 250,
+              "rear_kpa": null
+            },
+            {
+              "size": "235/45R18 94W",
+              "wheel_size": "18x8J",
+              "front_kpa": 240,
+              "rear_kpa": null
+            },
+            {
+              "size": "235/40R19 92Y",
+              "wheel_size": "19x8J",
+              "front_kpa": 240,
+              "rear_kpa": null
+            }
+          ],
+          "spare": {
+            "size": "T155/70D17 110M",
+            "wheel_size": "17x4T",
+            "pressure_kpa": 420
+          },
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA_PARTIAL",
+          "note": "The extracted table provides a single cold-pressure value per size; rear pressure remains null pending original table-cell verification."
         }
       ],
       "unresolved": [
@@ -828,7 +944,8 @@
     "toyotaepc_innova_glowplug",
     "partsouq_markx_ignition",
     "toyota_markx_factory_wheels_2012",
-    "toyota_markx_factory_wheels_2016"
+    "toyota_markx_factory_wheels_2016",
+    "toyota_markx_om_2014"
   ],
   "source_registry": {
     "markx1": {
@@ -948,6 +1065,16 @@
     "toyota_markx_factory_wheels_2016": {
       "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_markx_189298_2.pdf",
       "title": "Toyota Japan factory tyre/wheel FAQ — Mark X 2016-11"
+    },
+    "toyota_markx_om_2014": {
+      "url": "https://manual.toyota.jp/pdf/markx/markx_201409.pdf",
+      "title": "Toyota Mark X Owner's Manual, September 2014 revision, Toyota Japan",
+      "scope": "Japan X130 GRX130 4GR-FSE 2.5L FR; GRX135 4GR-FSE 2.5L 4WD; GRX133 2GR-FSE 3.5L FR. Production 2014-09 to 2016-10.",
+      "locators": [
+        "p.425 engine oil grade/refill capacity",
+        "p.429 coolant and ATF WS reference capacities",
+        "p.431 tyre/wheel/pressure and model-code map"
+      ]
     }
   },
   "unresolved_exceptions": [

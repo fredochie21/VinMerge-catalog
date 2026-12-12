@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_CROWN_S200_FINAL_AND_MARK_X_X130_OEM_MANUAL_RECONCILIATION_029_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "8f887bbdfbd06110af90defe8712462b9ad55872",
+  "sources": [
+    {
+      "source_id": "toyota_crown_om_2012",
+      "url": "https://manual.toyota.jp/pdf/crown/crown_201206.pdf",
+      "title": "Toyota Crown Owner's Manual, June 2012 revision, Toyota Japan",
+      "scope": "Final S200 non-hybrid GRS200/201/202/203/204, 2012-06 to 2012-11",
+      "locators": [
+        "pp.412-414",
+        "pp.416-417",
+        "p.419"
+      ]
+    },
+    {
+      "source_id": "toyota_markx_om_2014",
+      "url": "https://manual.toyota.jp/pdf/markx/markx_201409.pdf",
+      "title": "Toyota Mark X Owner's Manual, September 2014 revision, Toyota Japan",
+      "scope": "X130 GRX130/135/133, 2014-09 to 2016-10",
+      "locators": [
+        "p.425",
+        "p.429",
+        "p.431"
+      ]
+    }
+  ],
+  "findings": {
+    "crown_s200": {
+      "model_codes": [
+        "GRS200/4GR-FSE 2.5 FR",
+        "GRS201/4GR-FSE 2.5 4WD",
+        "GRS202/3GR-FSE 3.0 FR",
+        "GRS203/3GR-FSE 3.0 4WD",
+        "GRS204/2GR-FSE 3.5 FR"
+      ],
+      "oil_l": {
+        "FR": {
+          "drain": 5.9,
+          "filter": 6.3
+        },
+        "4WD": {
+          "drain": 6,
+          "filter": 6.4
+        }
+      },
+      "coolant_l": {
+        "4GR-FSE": 9.4,
+        "3GR-FSE": 9.4,
+        "2GR-FSE": 9.2
+      },
+      "atf_ws_l": {
+        "FR_2GR": 7.9,
+        "FR_3GR": 8,
+        "FR_4GR": 7.5,
+        "4WD_3GR": 9.8,
+        "4WD_4GR": 9.4
+      },
+      "diff_l": {
+        "FR_2GR": 1.35,
+        "FR_3GR": 1.15,
+        "FR_4GR": 1.15,
+        "4WD_front": 0.7,
+        "4WD_rear": 1.15
+      },
+      "tyres": [
+        "215/60R16 95H at 250 kPa",
+        "215/55R17 93V at 230 kPa",
+        "225/45R18 91W at 230 kPa"
+      ]
+    },
+    "mark_x_x130": {
+      "model_codes": [
+        "GRX130/4GR-FSE 2.5 FR",
+        "GRX135/4GR-FSE 2.5 4WD",
+        "GRX133/2GR-FSE 3.5 FR"
+      ],
+      "oil_l": {
+        "FR": {
+          "drain": 5.9,
+          "filter": 6.3
+        },
+        "4WD": {
+          "drain": 6,
+          "filter": 6.4
+        }
+      },
+      "coolant_l": {
+        "4GR-FSE": 9.4,
+        "2GR-FSE": 9.2
+      },
+      "tyres": [
+        "215/60R16 95H, 16x7J, 250 kPa front",
+        "235/45R18 94W, 18x8J, 240 kPa front",
+        "235/40R19 92Y, 19x8J, 240 kPa front"
+      ]
+    }
+  },
+  "limits": [
+    "The Crown source is the 2012-06 final S200 non-hybrid manual, not the December 2012 S210 manual; the latter is excluded from S200 evidence.",
+    "Mark X 2014 manual applies through 2016-10; 2016-11–2019-12 manual file was inaccessible to this source reader, so later build specs remain separately unresolved.",
+    "Mark X 2014 tyre pressure extraction exposes one value per tyre size; rear cells left null.",
+    "Owner manuals provide reference fluid capacities, not full periodic maintenance schedules; separate maintenance notes required."
+  ],
+  "controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}

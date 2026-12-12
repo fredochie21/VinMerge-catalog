@@ -111,8 +111,39 @@
       },
       "source_ids": [
         "toyota_crown_om_2010",
-        "toyota_crown_u_car_2010"
-      ]
+        "toyota_crown_u_car_2010",
+        "toyota_crown_om_2012"
+      ],
+      "claims": {
+        "final_2012_model_code_map": [
+          {
+            "code": "GRS200",
+            "engine": "4GR-FSE 2.5L",
+            "drive": "FR"
+          },
+          {
+            "code": "GRS201",
+            "engine": "4GR-FSE 2.5L",
+            "drive": "4WD"
+          },
+          {
+            "code": "GRS202",
+            "engine": "3GR-FSE 3.0L",
+            "drive": "FR"
+          },
+          {
+            "code": "GRS203",
+            "engine": "3GR-FSE 3.0L",
+            "drive": "4WD"
+          },
+          {
+            "code": "GRS204",
+            "engine": "2GR-FSE 3.5L",
+            "drive": "FR"
+          }
+        ]
+      },
+      "status": "OEM_OWNER_MANUAL_MODEL_CODE_MAP_EXTENDED_TO_FINAL_S200_BUILD"
     }
   ],
   "slice_evidence": {
@@ -323,6 +354,39 @@
           "engine": "A25A-FXS",
           "period": "2018-06 to 2022-07",
           "scope": "Joyfull Mag Power V1/V2 Crown Hybrid heading; oil application only."
+        },
+        {
+          "source_id": "toyota_crown_om_2012",
+          "locator": "p.419",
+          "market": "Japan",
+          "model_codes": [
+            {
+              "code": "GRS200",
+              "engine": "4GR-FSE 2.5L",
+              "drive": "FR"
+            },
+            {
+              "code": "GRS201",
+              "engine": "4GR-FSE 2.5L",
+              "drive": "4WD"
+            },
+            {
+              "code": "GRS202",
+              "engine": "3GR-FSE 3.0L",
+              "drive": "FR"
+            },
+            {
+              "code": "GRS203",
+              "engine": "3GR-FSE 3.0L",
+              "drive": "4WD"
+            },
+            {
+              "code": "GRS204",
+              "engine": "2GR-FSE 3.5L",
+              "drive": "FR"
+            }
+          ],
+          "status": "OEM_OWNER_MANUAL_MODEL_CODE_ENGINE_DRIVE_MAP"
         }
       ],
       "unresolved": [
@@ -408,7 +472,8 @@
         "Supplier oil refill references only; no OEM service interval validated.",
         "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
         "No equivalent current distributor schedule independently verified for Uganda, Tanzania or Rwanda; do not generalize Kenya guidance across East Africa.",
-        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow the exact market-specific Maintenance Note and severe-use table."
+        "Regional distributor cadence is a network inspection/service cadence, not an automatic engine-oil replacement interval; follow the exact market-specific Maintenance Note and severe-use table.",
+        "2012-06 manual covers final S200 non-hybrid production; separate periodic maintenance schedule/maintenance notebook not included in owner's manual."
       ]
     },
     "fluids_engine_trans": {
@@ -452,6 +517,55 @@
             "four_wd_front": 0.7,
             "four_wd_rear": 1.15
           }
+        },
+        {
+          "source_id": "toyota_crown_om_2012",
+          "locator": "p.412",
+          "market": "Japan",
+          "engine": "4GR-FSE / 3GR-FSE / 2GR-FSE",
+          "oil_by_drive": {
+            "FR": "Toyota Genuine Motor Oil SM 0W-20 (API SM, EC/ILSAC GF-4), SM 5W-30, SM 10W-30",
+            "four_wd": "Toyota Genuine Motor Oil SL 5W-20, SL 10W-30"
+          },
+          "capacity_l": {
+            "FR": {
+              "drain": 5.9,
+              "with_filter": 6.3
+            },
+            "four_wd": {
+              "drain": 6,
+              "with_filter": 6.4
+            }
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_REFILL"
+        },
+        {
+          "source_id": "toyota_crown_om_2012",
+          "locator": "p.414",
+          "market": "Japan",
+          "transmission_fluid": "Toyota Genuine Auto Fluid WS",
+          "capacity_l": {
+            "FR_2GR_FSE": 7.9,
+            "FR_3GR_FSE": 8,
+            "FR_4GR_FSE": 7.5,
+            "four_wd_3GR_FSE": 9.8,
+            "four_wd_4GR_FSE": 9.4
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
+        },
+        {
+          "source_id": "toyota_crown_om_2012",
+          "locator": "p.414",
+          "market": "Japan",
+          "differential_fluid": "Toyota Genuine Differential Gear Oil LT API GL-5 SAE 75W-85",
+          "capacity_l": {
+            "FR_2GR_FSE": 1.35,
+            "FR_3GR_FSE": 1.15,
+            "FR_4GR_FSE": 1.15,
+            "four_wd_front": 0.7,
+            "four_wd_rear": 1.15
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -478,6 +592,26 @@
             "3GR_FSE": 9.4,
             "4GR_FSE": 9.4
           }
+        },
+        {
+          "source_id": "toyota_crown_om_2012",
+          "locator": "p.414",
+          "market": "Japan",
+          "coolant": "Toyota Genuine Super Long Life Coolant",
+          "concentration_percent": [
+            30,
+            50
+          ],
+          "freeze_protection_c": [
+            -12,
+            -35
+          ],
+          "capacity_l": {
+            "fourGR_FSE": 9.4,
+            "threeGR_FSE": 9.4,
+            "twoGR_FSE": 9.2
+          },
+          "status": "OEM_OWNER_MANUAL_REFERENCE_CAPACITY"
         }
       ],
       "unresolved": [
@@ -588,6 +722,34 @@
           "centre_bore_mm": 60,
           "status": "SECONDARY_CATALOGUE_REFERENCE_PENDING_VEHICLE_LABEL",
           "note": "FITMENT LAB notes grade/year variants; verify wheel markings and tyre placard on exact GRS200 before use."
+        },
+        {
+          "source_id": "toyota_crown_om_2012",
+          "locator": "p.417",
+          "market": "Japan",
+          "fitments": [
+            {
+              "size": "215/60R16 95H",
+              "front_kpa": 250,
+              "rear_kpa": 250
+            },
+            {
+              "size": "215/55R17 93V",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            },
+            {
+              "size": "225/45R18 91W",
+              "front_kpa": 230,
+              "rear_kpa": 230
+            }
+          ],
+          "spare": {
+            "size": "T155/70D17 110M",
+            "pressure_kpa": 420
+          },
+          "status": "OEM_OWNER_MANUAL_TYRE_DATA",
+          "note": "Pressure table is by tyre size; grade-to-size mapping requires the factory tyre label."
         }
       ],
       "unresolved": [
@@ -639,7 +801,8 @@
     "toyota_rwanda_service_brochure",
     "toyotaepc_crown_ignition",
     "japancars_crown_ignition",
-    "fitmentlab_crown_grs200_factory_wheels"
+    "fitmentlab_crown_grs200_factory_wheels",
+    "toyota_crown_om_2012"
   ],
   "source_registry": {
     "crown": {
@@ -736,6 +899,16 @@
       "url": "https://fitment.tokyo/en/cars/toyota/crown-royal/grs200",
       "title": "FITMENT LAB — Crown Royal GRS200 original tyre and wheel dimensions",
       "scope": "Japan GRS200 4GR-FSE 2008-02 to 2012-12; secondary catalog-derived reference, not Toyota factory FAQ."
+    },
+    "toyota_crown_om_2012": {
+      "url": "https://manual.toyota.jp/pdf/crown/crown_201206.pdf",
+      "title": "Toyota Crown Owner's Manual, June 2012 revision, Toyota Japan",
+      "scope": "Japan S200 non-hybrid final production: GRS200/201 4GR-FSE 2.5L FR/4WD; GRS202/203 3GR-FSE 3.0L FR/4WD; GRS204 2GR-FSE 3.5L FR. Production 2012-06 to 2012-11.",
+      "locators": [
+        "pp.412-414 oil/coolant/ATF/differential reference capacities",
+        "pp.416-417 tyre size/pressure",
+        "p.419 exact model code/engine/drivetrain map"
+      ]
     }
   },
   "unresolved_exceptions": [
