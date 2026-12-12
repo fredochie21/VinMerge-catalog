@@ -16,18 +16,18 @@
   "research_coverage_snapshot": {
     "manufacturer_batches": 51,
     "models_in_batches": 622,
-    "models_with_configuration_profiles": 290,
-    "configuration_profile_records": 327,
-    "unprofiled_batched_models": 332,
+    "models_with_configuration_profiles": 291,
+    "configuration_profile_records": 337,
+    "unprofiled_batched_models": 331,
     "models_outside_batches": 203,
     "outside_batch_models_unreserved": 183,
     "gemini_reserved_models": 20,
     "gemini_task_id": "task-gemini-20261210T063739Z-ffe45f",
     "gemini_task_status": "queued",
     "gemini_output_artifact": null,
-    "unreserved_models_remaining": 515,
-    "model_packages_committed": 5,
-    "model_configurations_added": 13
+    "unreserved_models_remaining": 514,
+    "model_packages_committed": 7,
+    "model_configurations_added": 23
   },
   "jdm_evidence_pilot": {
     "branch": "enrich/evidence-pilot-jdm-2026-12-06",
@@ -188,12 +188,12 @@
     "production_gate": "BLOCKED_AS_REQUIRED"
   },
   "next_actions": [
-    "Continue the remaining 333 batched and 183 unreserved outside-batch models using existing JDM evidence; preserve all 20 Gemini reservations and retire a model from the worklist only after source-backed profiles are committed.",
+    "Continue the remaining 331 batched and 183 unreserved outside-batch models (514 unreserved total) using existing JDM evidence; preserve all 20 Gemini reservations and retire a model from the worklist only after source-backed profiles are committed.",
     "Resolve the 76 incomplete two-character WMI prefixes from full VIN/manufacturer/market evidence; obtain model-specific support for the six remaining ZACC cases; do not assign WMI from a partial prefix.",
     "Adjudicate the 78 duplicate chassis/frame groups, 15 namespace exceptions and 246 descriptive transmission assignments against original manufacturer/EPC/regulatory sources; retain exact case provenance and do not merge automatically.",
-    "Review the 987 fitment records for exact vehicle applicability, OEM supersession, rights and commercial data reuse; eight Toyota supplier/OE part candidates remain review-only.",
-    "Review the 880 maintenance records for OEM manual/service-note support, exact engine/transmission/market applicability and actual service intervals; battery specifications remain incomplete where only battery type is stated.",
-    "Review the 812 image candidates for exact variant match, commercial-use rights, attribution/share-alike obligations, file hash and asset ingestion approval.",
+    "Review the 987 fitment records for exact vehicle applicability, OEM supersession, rights and commercial data reuse; eight original Toyota supplier/OE candidates plus four Fortuner EPC part-number applications remain review-only and unapproved.",
+    "Review the 880 maintenance records for OEM manual/service-note support, exact engine/transmission/market applicability and actual service intervals; Fortuner now has Toyota-approved 1GD GUN156/Australia data, but 2GD/2TR and Kenya schedules remain open.",
+    "Review the 812 image candidates for exact variant match, commercial-use rights, attribution/share-alike obligations, file hash and asset ingestion approval; the Fortuner GUN156 Legender CC BY-SA 4.0 candidate has rights metadata reviewed but is not mirrored.",
     "Continue populating the 825×19 technical field matrix with independently validated source claims; keep pending-market-review distinct from OEM-approved and production-eligible.",
     "Keep PR #19 open and draft; recompare with upstream main before controlled file-level integration and preserve Phase 2 and Parts Product Master contracts."
   ],
@@ -209,9 +209,9 @@
     "canonical_models": 825,
     "tracked_fields": 19,
     "total_field_slots": 15675,
-    "models_with_field_evidence": 9,
-    "fields_with_external_source_evidence": 95,
-    "direct_field_values_recorded": 229,
+    "models_with_field_evidence": 10,
+    "fields_with_external_source_evidence": 110,
+    "direct_field_values_recorded": 324,
     "evidence_models": [
       "JEEP_RENEGADE",
       "MAZDA_BIANTE",
@@ -221,7 +221,8 @@
       "TOYOTA_BELTA",
       "TOYOTA_CAMRY",
       "TOYOTA_PASSO",
-      "TOYOTA_SIENTA"
+      "TOYOTA_SIENTA",
+      "TOYOTA_FORTUNER"
     ],
     "status": "RESEARCH_MATRIX_INCREMENTALLY_POPULATED_PENDING_MARKET_REVIEW",
     "jdm_crosswalk_refs_mapped_into_matrix": 0,
@@ -434,6 +435,34 @@
       ],
       "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW",
       "semantic_adjudications": 16
+    },
+    {
+      "canonical_model_id": "TOYOTA_SIENTA",
+      "path": "enrichment/research/verified-model-packages/toyota-sienta-170-jp-variants-2026-12-12.json",
+      "configuration_profiles": 3,
+      "notable_evidence": [
+        "NSP170G / 2NR-FKE",
+        "NCP175G / 1NZ-FE",
+        "NHP170G / 1NZ-FXE",
+        "Toyota owner-manual maintenance claims with oil-capacity conflict retained",
+        "CC BY-SA 4.0 image rights recorded"
+      ],
+      "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "path": "enrichment/research/verified-model-packages/toyota-fortuner-an150-an160-regional-variants-2026-12-12.json",
+      "configuration_profiles": 10,
+      "notable_evidence": [
+        "46 exact model-code variants across GUN155/GUN156/GUN165/GUN166/TGN156/TGN166",
+        "1GD-FTV / 2GD-FTV / 2TR-FE",
+        "AC60F / AC60E / RC60 / RC61F / R151F / R151 transmission codes",
+        "Toyota GUN156 1GD-FTV owner-manual capacities and Australian service schedule; not generalized to other variants",
+        "Four Toyota EPC part numbers with Kenya-scoped applications; all fitment approvals false",
+        "GUN156 Legender 2.8 LTD 4x4 photograph CC BY-SA 4.0 rights reviewed; local mirror pending",
+        "1GD displacement conflict 2,754 / 2,755 / 2,765 cc preserved"
+      ],
+      "status": "RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW"
     }
   ],
   "identifier_resolution": {
