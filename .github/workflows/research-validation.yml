@@ -158,7 +158,7 @@ jobs:
           assert {x["model_code"] for x in belta_package["configurations"]} == {"KSP92", "SCP92", "NCP96"}
           assert belta_package["manufacturer_approved_maintenance"]["engine_oil"]["1KR-FE"]["oil_and_filter_l"] == 3.1
           assert belta_package["manufacturer_approved_maintenance"]["coolant"]["1KR-FE"]["capacity_l"] == 4.8
-          assert belta_package["manufacturer_approved_maintenance"]["transmission_fluids"]["2WD_CVT"]["fluid_specification"] == "Toyota Genuine CVT Fluid TC"
+          assert belta_package["manufacturer_approved_maintenance"]["transmission_fluids"]["2WD_CVT"]["specification"] == "Toyota Genuine CVT Fluid TC"
           assert belta_package["tyres_and_wheels"]["wheel_bolt_pattern"] == "4x100"
           assert belta_package["photographic_asset"]["licenses"]
           assert belta_package["production_eligible"] is False
