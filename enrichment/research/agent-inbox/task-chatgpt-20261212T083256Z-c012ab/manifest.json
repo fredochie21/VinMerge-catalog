@@ -9,7 +9,9 @@
     "bda93cc85db6c4e22200f872f884eafebaac42ee",
     "f1b3ae1d785d837295b9fe816cac9595a5187b02",
     "96f015e0f9866fb209e0f73cdd4ece86866de1e7",
-    "a989f41a7c64160c71546720ddb30ae5a521219d"
+    "a989f41a7c64160c71546720ddb30ae5a521219d",
+    "b0db3918120a12efad800407e7505a4b6ee826a1",
+    "9d9d79bce2208967739b563ebb58e107a940c6a3"
   ],
   "model_ids": [
     "TOYOTA_COASTER",
@@ -81,14 +83,50 @@
     "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/checkpoint-003-technical-slice-candidates.json"
   ],
   "validation": {
-    "json_parse": "PASS — all three checkpoint JSON files parsed after commit restoration",
-    "canonical_model_ids": "PASS — all 12 task IDs exist in the 825-model gap ledger",
-    "slice_coverage": "PASS — all 14 assigned slices represented per model",
-    "duplicate_model_ids": "PASS — 12 unique IDs",
-    "assignment_overlap": "PASS — no active queue task overlaps the 12 model IDs and 14 slices",
-    "schema": "PARTIAL — task queue record checked against queue_schema required fields/types; no evidence-package schema exists in repository",
-    "deterministic_validator": "NOT_RUN — workflow is hard-pinned to research/audit-continuation-2026-12-11 and does not validate this isolated branch",
-    "ci": "NOT_RUN_ON_TARGET_BRANCH — no applicable target-branch CI workflow; Visual Ingestion CI runs are unrelated"
+    "json_parse": {
+      "status": "PASS",
+      "files": 16,
+      "details": "Three checkpoint files, twelve per-model packages, and manifest parsed as JSON."
+    },
+    "canonical_ids": {
+      "status": "PASS",
+      "models": 12,
+      "ledger_size": 825,
+      "details": "All twelve assigned canonical_model_id values were found in the existing 825-model gap ledger."
+    },
+    "slice_coverage": {
+      "status": "PASS",
+      "assigned_slices": 14,
+      "details": "Each of the twelve per-model files contains all fourteen reserved slice keys."
+    },
+    "duplicate_detection": {
+      "status": "PASS",
+      "duplicate_model_ids": 0,
+      "duplicate_profile_keys": 0
+    },
+    "task_queue_schema": {
+      "status": "PASS_MANUAL_REQUIRED_FIELDS_AND_TYPES",
+      "details": "Task record checked against queue_schema.json required fields, primitive types, task_id regex and status enum."
+    },
+    "assignment_guard_scope": {
+      "status": "PASS_SCOPE_RECONCILIATION",
+      "queue_task_files": 2,
+      "active_overlaps": 0,
+      "protected_model_conflicts": 0,
+      "details": "Compared all active task records; no shared model/slice overlap. Reserved model IDs are present in canonical ledger."
+    },
+    "deterministic_validator": {
+      "status": "NOT_RUN",
+      "details": "Repository deterministic_validator.py and pytest/unittest suite were not executed in a repository checkout. The research-validation workflow is pinned to research/audit-continuation-2026-12-11 and checks out that branch, not this isolated assignment branch."
+    },
+    "target_branch_ci": {
+      "status": "NOT_RUN",
+      "details": "No applicable target-branch CI workflow exists for this isolated branch. An unrelated Visual Ingestion CI run was observed and not treated as validation."
+    },
+    "evidence_package_schema": {
+      "status": "NO_SCHEMA_FOUND",
+      "details": "No dedicated JSON Schema for task-scoped model evidence packages exists in the repository tree; output package fields were structurally checked only."
+    }
   },
   "research_disposition": {
     "models_with_configuration_candidates": 11,
@@ -112,5 +150,7 @@
   "other_assignments_modified": false,
   "production_modified": false,
   "pr_created": false,
-  "merged": false
+  "merged": false,
+  "latest_evidence_head_before_validation_commit": "9d9d79bce2208967739b563ebb58e107a940c6a3",
+  "validation_report_path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/validation-report.json"
 }
