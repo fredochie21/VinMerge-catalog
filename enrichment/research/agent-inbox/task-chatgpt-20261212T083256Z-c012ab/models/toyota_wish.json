@@ -436,10 +436,18 @@
       ]
     },
     "battery_spec": {
-      "status": "GAP",
-      "claims": [],
+      "status": "EVIDENCE_PENDING_REVIEW",
+      "claims": [
+        {
+          "source_id": "toyota_wish_zge20w_fitment",
+          "applicability": "ZGE20W 1.8L 2WD",
+          "battery_type_code": "55D23L (46B24L on some variants)",
+          "status": "SECONDARY_BATTERY_CATALOGUE_REFERENCE_ONLY"
+        }
+      ],
       "unresolved": [
-        "Manual battery care section covers electrolyte/specific gravity but no starter battery case, chemistry, Ah, CCA or polarity."
+        "Manual battery care section covers electrolyte/specific gravity but no starter battery case, chemistry, Ah, CCA or polarity.",
+        "Battery type code only; chemistry, dimensions, Ah, CCA and polarity unverified."
       ]
     },
     "tyres_wheels": {
@@ -477,10 +485,22 @@
             "size": "T135/80D16 101M",
             "pressure_kpa": 420
           }
+        },
+        {
+          "source_id": "toyota_wish_zge20w_fitment",
+          "applicability": "ZGE20W 1.8L 2WD CVT grades",
+          "tyre_size": "195/60R16",
+          "original_wheel": "16x6J",
+          "offset_mm": 45,
+          "pcd": "5H-100",
+          "centre_bore_mm": 54,
+          "thread": "M12x1.5",
+          "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
         }
       ],
       "unresolved": [
-        "Rim dimensions, PCD, offset and centre bore not in manual; confirm door placard for exact grade."
+        "Rim dimensions, PCD, offset and centre bore not in manual; confirm door placard for exact grade.",
+        "Wheel geometry is secondary Fitment Lab reference data and is explicitly unverified; other ZGE20/ZGE25 grades require separate checks."
       ]
     },
     "imagery_rights_cleared": {
@@ -534,7 +554,8 @@
     "wish2",
     "toyota_kenya_service_package",
     "toyota_kenya_vehicle_checklist",
-    "toyota_wish_om_2010"
+    "toyota_wish_om_2010",
+    "toyota_wish_zge20w_fitment"
   ],
   "source_registry": {
     "wish": {
@@ -561,6 +582,11 @@
       "url": "https://manual.toyota.jp/pdf/wish/wish_201004.pdf",
       "title": "Toyota Wish Owner Manual April 2010, Toyota Japan",
       "scope": "Japan ZGE20G/W 2ZR-FAE FF, ZGE25G/W 2ZR-FAE 4WD, ZGE21G/ZGE22W 3ZR-FAE FF; fluids and tyre specifications."
+    },
+    "toyota_wish_zge20w_fitment": {
+      "url": "https://fitment.tokyo/en/cars/toyota/wish/zge20w",
+      "title": "FITMENT LAB Toyota Wish ZGE20W wheel and battery reference",
+      "scope": "ZGE20W 1.8L 2WD CVT grades only; original wheel and battery values are secondary unverified references."
     }
   },
   "unresolved_exceptions": [
