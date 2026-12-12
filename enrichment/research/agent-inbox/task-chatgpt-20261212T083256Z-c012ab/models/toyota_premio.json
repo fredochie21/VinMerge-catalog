@@ -201,7 +201,7 @@
       ]
     },
     "regional_relevance": {
-      "status": "EVIDENCE_PENDING_REVIEW",
+      "status": "PARTIAL",
       "claims": [
         {
           "market": "Japan",
@@ -217,11 +217,23 @@
           "classification": "REGIONAL_DISTRIBUTOR_INSPECTION_GUIDANCE_NOT_OEM_MAINTENANCE_INTERVAL",
           "note": "Does not override model/market-specific Toyota maintenance schedule or authorize engine-oil replacement at 5,000km.",
           "applicability": "Toyota Kenya dealer network inspection guidance; model-specific service requirements remain separate."
+        },
+        {
+          "crosswalk": "regional-maintenance-crosswalk.json",
+          "market_scope": [
+            "Kenya",
+            "Tanzania",
+            "Rwanda",
+            "Uganda"
+          ],
+          "classification": "REGIONAL_DISTRIBUTOR_GUIDANCE_SEPARATE_FROM_OEM_INTERVALS",
+          "summary": "Kenya inspection guidance documented; Tanzania/Rwanda service channels confirmed but intervals unpublished; Uganda interval not verified."
         }
       ],
       "unresolved": [
         "Kenya/East Africa installed-population ranking not established by this evidence set. Export-market fitment and local fleet prevalence not inferred.",
-        "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda."
+        "Kenya-specific inspection cadence only. No country-specific Toyota distributor maintenance schedule or severe-duty interval verified for Uganda, Tanzania or Rwanda.",
+        "See regional-maintenance-crosswalk.json for source-level market findings; no cross-country service interval extrapolated."
       ]
     },
     "provenance_confidence": {
@@ -911,5 +923,6 @@
       ],
       "status": "EPC_SUPERSESSION_AND_SUPPLIER_CROSS_REFERENCE_CONFLICT_REVIEW"
     }
-  ]
+  ],
+  "regional_maintenance_crosswalk": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/regional-maintenance-crosswalk.json"
 }
