@@ -4,11 +4,11 @@
   "status": "REFERENCE_ONLY_WORKLIST_READY_FOR_SOURCE_CLAIM_REVIEW",
   "summary": {
     "canonical_models": 825,
-    "batched_unprofiled_models": 332,
+    "batched_unprofiled_models": 331,
     "outside_batch_unreserved_models": 183,
-    "unreserved_models_in_worklist": 515,
+    "unreserved_models_in_worklist": 514,
     "gemini_reserved_models": 20,
-    "models_with_jdm_configuration_refs": 515,
+    "models_with_jdm_configuration_refs": 514,
     "jdm_fitment_evidence_records_total": 987,
     "jdm_maintenance_evidence_records_total": 880,
     "jdm_image_candidates_total": 812,
@@ -102,6 +102,27 @@
       "status": "TWO_DRIVETRAIN_VARIANTS_WITH_OEM_OWNER_MANUAL_SPECS_COMMITTED",
       "removed_from_unprofiled_queue": true,
       "production_eligible": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "package_path": "enrichment/research/verified-model-packages/toyota-fortuner-an150-an160-regional-variants-2026-12-12.json",
+      "profile_keys": [
+        "TOYOTA_FORTUNER_GUN156_1GDFTV_4WD_6AT_MULTI_001",
+        "TOYOTA_FORTUNER_GUN156_1GDFTV_4WD_6MT_MULTI_001",
+        "TOYOTA_FORTUNER_GUN166_1GDFTV_2WD_6AT_SA_001",
+        "TOYOTA_FORTUNER_GUN155_2GDFTV_4WD_6AT_GCC_001",
+        "TOYOTA_FORTUNER_GUN165_2GDFTV_2WD_6MT_MULTI_001",
+        "TOYOTA_FORTUNER_GUN165_2GDFTV_2WD_6AT_MULTI_001",
+        "TOYOTA_FORTUNER_TGN156_2TRFE_4WD_5MT_GCC_001",
+        "TOYOTA_FORTUNER_TGN156_2TRFE_4WD_6AT_MULTI_001",
+        "TOYOTA_FORTUNER_TGN166_2TRFE_2WD_5MT_GCC_001",
+        "TOYOTA_FORTUNER_TGN166_2TRFE_2WD_6AT_MULTI_001"
+      ],
+      "configuration_profiles": 10,
+      "exact_model_code_variants": 46,
+      "status": "TEN_CONFIGURATION_FAMILIES_AND_46_EXACT_MODEL_CODES_COMMITTED_PENDING_INDEPENDENT_REVIEW",
+      "removed_from_unprofiled_queue": true,
+      "production_eligible": false
     }
   ],
   "supplemental_model_enrichment_packages": [
@@ -114,6 +135,19 @@
         "TOYOTA_SIENTA_NHP170G_1NZFXE_JP_001"
       ],
       "status": "SUPPLEMENTAL_VARIANT_ENRICHMENT_FOR_EXISTING_NCP80_PROFILE",
+      "removed_from_unprofiled_queue": false,
+      "production_eligible": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "package_path": "enrichment/research/verified-model-packages/toyota-camry-xv50-xv70-jp-regional-variants-2026-12-12.json",
+      "profile_keys": [
+        "TOYOTA_CAMRY_AXVH70_A25AFXS_JP_001",
+        "TOYOTA_CAMRY_AXVH75_A25AFXS_JP_001",
+        "TOYOTA_CAMRY_AVV50_2ARFXE_JP_001",
+        "TOYOTA_CAMRY_AXVH70R_A25AFXS_AU_RHD_001"
+      ],
+      "status": "SUPPLEMENTAL_GENERATION_AND_MARKET_VARIANT_ENRICHMENT_FOR_EXISTING_PROFILE",
       "removed_from_unprofiled_queue": false,
       "production_eligible": false
     }
@@ -313,44 +347,6 @@
       "authoritative_completion_credit": false,
       "production_eligible": false,
       "research_sequence": 5
-    },
-    {
-      "canonical_model_id": "TOYOTA_FORTUNER",
-      "make": "TOYOTA",
-      "work_class": "BATCHED_UNPROFILED",
-      "manufacturer_batch_path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
-      "manufacturer_batch_order": 0,
-      "jdm_documented_configuration_count": 3,
-      "jdm_fitment_evidence_count": 1,
-      "jdm_maintenance_evidence_count": 1,
-      "jdm_image_candidate_count": 1,
-      "jdm_evidence_profile_refs": [
-        {
-          "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
-          "batch": "MASTER-EVIDENCE-2026-12-06-015",
-          "scope": "IMAGE_IDENTITY_ONLY"
-        },
-        {
-          "key": "MANN-NA-TOYOTA_FORTUNER-039",
-          "batch": "MASTER-EVIDENCE-2026-12-06-039",
-          "scope": "DOCUMENTED_CONFIGURATION"
-        },
-        {
-          "key": "PH-TOYOTA_FORTUNER-OEM016",
-          "batch": "MASTER-EVIDENCE-2026-12-06-016",
-          "scope": "DOCUMENTED_CONFIGURATION"
-        },
-        {
-          "key": "TYRE-TOYOTA_FORTUNER-052",
-          "batch": "MASTER-EVIDENCE-2026-12-06-052",
-          "scope": "DOCUMENTED_CONFIGURATION"
-        }
-      ],
-      "jdm_release_status": "NOT_APPROVED",
-      "source_payload_copied": false,
-      "authoritative_completion_credit": false,
-      "production_eligible": false,
-      "research_sequence": 6
     },
     {
       "canonical_model_id": "TOYOTA_INNOVA",
