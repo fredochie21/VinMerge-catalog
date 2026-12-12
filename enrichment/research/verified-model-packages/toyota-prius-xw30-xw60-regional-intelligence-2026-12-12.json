@@ -18,7 +18,7 @@
   "summary": {
     "configuration_profiles": 9,
     "model_code_variant_groups": 9,
-    "unique_full_model_type_codes": 9,
+    "unique_full_model_type_codes": 8,
     "engine_codes": [
       "2ZR-FXE",
       "M20A-FXS"
@@ -74,7 +74,8 @@
         "toyota_prius_2014_owner_manual",
         "toyota_prius_epc_xw30_oil_filter",
         "toyota_prius_epc_xw30_air_filter",
-        "cap-oil-2024"
+        "cap-oil-2024",
+        "nhtsa_toyota_prius_2010_model_label"
       ]
     },
     {
@@ -100,7 +101,8 @@
         "toyota_prius_2015_owner_manual",
         "toyota_prius_2016_service_manual_p610",
         "vic-2019",
-        "fedro-tas-tyres"
+        "fedro-tas-tyres",
+        "toyota_prius_toyota_tech_eu_zvw50_code"
       ]
     },
     {
@@ -334,7 +336,6 @@
       "chassis_code": "ZVW51",
       "model_codes": [
         "DAA-ZVW51",
-        "ZVW51L-AHXGBW",
         "6AA-ZVW51"
       ],
       "market_scope": [
@@ -1244,7 +1245,8 @@
       }
     ],
     "source_ids": [
-      "nhtsa_wmi_three_character_requirement"
+      "nhtsa_wmi_three_character_requirement",
+      "nhtsa_toyota_prius_2010_model_label"
     ],
     "resolution_note": "49 CFR 565.15(a) requires the WMI section to occupy VIN positions 1–3. The existing two-character prefixes 4T and JT are not complete WMIs; a full VIN or exact manufacturer-assigned third character is required. No WMI value inferred."
   },
@@ -1464,6 +1466,18 @@
       "authority": "REGULATORY_PRIMARY",
       "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/xhtml/CFR-2025-title49-vol6-part565.html",
       "locator": "49 CFR 565.15(a): WMI occupies VIN positions 1–3; two-character prefixes are not complete WMIs."
+    },
+    "nhtsa_toyota_prius_2010_model_label": {
+      "publisher": "National Highway Traffic Safety Administration",
+      "authority": "GOVERNMENT_PRIMARY_MANUFACTURER_LABEL",
+      "url": "https://nrd-static.nhtsa.dot.gov/reports/vehdb/v00000/v06700/v06763R001.pdf#page=36",
+      "locator": "2010 Toyota Prius manufacturer label: model code ZVW30L-AHXEBA; transaxle P410; Japan manufacture."
+    },
+    "toyota_prius_toyota_tech_eu_zvw50_code": {
+      "publisher": "Toyota Motor Europe",
+      "authority": "OEM_PRIMARY_INSTALLATION_INSTRUCTIONS",
+      "url": "https://www.toyota-tech.eu/aimuploads/b0e49c76-3f35-4d5f-b158-00b9d9f033c1/Prius_LHD_Illuminated_Scuff_plates_PT942_47160_AIM_003_687_1.pdf#page=15",
+      "locator": "Toyota Europe installation instructions identify 2015/11 Prius vehicle code ZVW50L-AHXEBW."
     }
   },
   "unresolved": [
@@ -1472,9 +1486,9 @@
     "XW50 oil-filter supplier number 90915-10003 is superseded by 90915-10009 from 2017-09; VIN/build-date confirmation required.",
     "XW50 17801-21060 supplier cross-reference is supported by VIC; independent XW50 Toyota EPC air-cleaner page not retrieved.",
     "XW60 PHEV traction battery capacity not included.",
-    "No full VIN supplied; two-character WMI prefixes remain incomplete and unassigned.",
     "Photo rights verified but local image bytes not ingested/hashed.",
-    "No fitment approvals or commercial data reuse approvals."
+    "No fitment approvals or commercial data reuse approvals.",
+    "Two-character 4T/JT prefixes remain classified as incomplete WMI prefixes under 49 CFR 565.15(a); exact third character requires a full VIN or manufacturer-assigned WMI."
   ],
   "safeguards": {
     "original_master_825_unchanged": true,
