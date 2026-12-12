@@ -29,6 +29,34 @@
         "fj",
         "fjlaunch"
       ]
+    },
+    {
+      "profile_key": "TOYOTA_FJ_CRUISER_GSJ15W_JP_2010_2018_1GRFE",
+      "generation": "Japan GSJ15W first generation",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2010-12 to 2018-01",
+      "chassis_model_codes": [
+        "CBA-GSJ15W"
+      ],
+      "engine_code": "1GR-FE",
+      "engine_displacement_cc": 3955,
+      "drivetrain": "Part-time 4WD",
+      "transmission": "5AT",
+      "grades": [
+        "Base",
+        "Color Package",
+        "Off-road Package",
+        "Black Color Package",
+        "Red Color Package",
+        "Final Edition"
+      ],
+      "configuration_status": "OEM_MANUAL_AND_TOYOTA_CATALOGUE_VERIFIED",
+      "source_ids": [
+        "toyota_fj_om_2010",
+        "toyota_fj_u_car"
+      ]
     }
   ],
   "slice_evidence": {
@@ -40,12 +68,27 @@
       ]
     },
     "model_variant_identity": {
-      "status": "PARTIAL_CONFIGURATION_CANDIDATES",
-      "claims": [],
+      "status": "PARTIAL_OEM_VERIFIED",
+      "claims": [
+        {
+          "source_id": "toyota_fj_om_2010",
+          "locator": "p.274",
+          "market": "Japan",
+          "model_code": "GSJ15W",
+          "engine": "1GR-FE",
+          "displacement_l": 4,
+          "drive": "4WD"
+        },
+        {
+          "source_id": "toyota_fj_u_car",
+          "market": "Japan",
+          "model_code": "CBA-GSJ15W",
+          "transmission": "5AT",
+          "seats": 5
+        }
+      ],
       "unresolved": [
-        [
-          "US FJ Cruiser FR and 6MT configurations are not applicable to the Japan GSJ15W profile. Overseas destination model codes and production end require separate sources."
-        ]
+        "US/export market manual and 6MT variants are outside this Japan GSJ15W profile."
       ]
     },
     "oem_parts_context": {
@@ -150,10 +193,30 @@
           "drivetrain": "4WD",
           "period": "2010-12 to 2018-01",
           "scope": "VIC 2019 p.53."
+        },
+        {
+          "source_id": "toyota_fj_om_2010",
+          "locator": "p.274",
+          "model_code": "GSJ15W",
+          "engine": "1GR-FE",
+          "drive": "4WD"
+        },
+        {
+          "source_id": "toyota_fj_u_car",
+          "model_code": "CBA-GSJ15W",
+          "transmission": "5AT",
+          "grades": [
+            "Base",
+            "Color Package",
+            "Off-road Package",
+            "Black Color Package",
+            "Red Color Package",
+            "Final Edition"
+          ]
         }
       ],
       "unresolved": [
-        "Canada 2008 tyre candidate is market/year scoped and not a Japan GSJ15W tyre recommendation."
+        "Only Japan GSJ15W; US/other export engine/transmission variants require separate profile."
       ]
     },
     "maintenance_regional": {
@@ -243,7 +306,9 @@
     "fj",
     "fjlaunch",
     "toyota_kenya_service_package",
-    "toyota_kenya_vehicle_checklist"
+    "toyota_kenya_vehicle_checklist",
+    "toyota_fj_om_2010",
+    "toyota_fj_u_car"
   ],
   "source_registry": {
     "fj": {
@@ -265,6 +330,16 @@
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
       "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
       "scope": "Kenya local checklist recommends daily pre-operation checks and regular service every 6 months or 5,000 km. General regional service guidance, not model-specific OEM fluid interval."
+    },
+    "toyota_fj_om_2010": {
+      "url": "https://manual.toyota.jp/pdf/fjcruiser/fjcruiser_201011.pdf",
+      "title": "Toyota FJ Cruiser Owner Manual November 2010, Toyota Japan",
+      "scope": "Japan GSJ15W 1GR-FE 4.0L part-time 4WD; fluid and tyre specifications."
+    },
+    "toyota_fj_u_car": {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-FJ_CRUISER/",
+      "title": "Toyota Japan official FJ Cruiser model catalogue",
+      "scope": "CBA-GSJ15W 3955cc 1GR-FE, part-time 4WD, 5AT, 5 seats, 2010-2018 grades."
     }
   },
   "unresolved_exceptions": [
