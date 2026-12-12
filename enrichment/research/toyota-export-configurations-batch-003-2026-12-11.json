@@ -6,7 +6,7 @@
     "canonical_model_count": 825,
     "main_commit": "978db851999e289414340107c7391fdaff506925",
     "branch": "research/audit-continuation-2026-12-11",
-    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion.\n2026-12-12: Added distinct Japan-market Auris E180 ZRE186H / 2ZR-FAE petrol and ZWE186H / 2ZR-FXE hybrid profiles. Added supplier filter/OE references, secondary oil-capacity reference, Swiss type-approval tyre/wheel evidence and exact model-type CC BY-SA photo. No configuration merging or production promotion.\n2026-12-12: Added three distinct Japan-market Belta XP90 powertrain profiles (KSP92/1KR-FE 2WD, SCP92/2SZ-FE 2WD, NCP96/2NZ-FE 4WD), Toyota owner-manual fluid capacities/specifications and tyre/wheel options, plus supplier OE filter/spark-plug references and a licensed XP90 photo. Service intervals and battery specification remain unestablished; no production promotion."
+    "notes": "\nAdditional export-market evidence added 2026-12-11: Land Cruiser 200 Series and Hiace H200 destination-specific model-code configurations. Existing LN147 corrected 5L configuration and source conflict retained unchanged.\n2026-12-12: Added source-correlated Japan-market GRN215W / 1GR-FE / ATM 5F Hilux Surf configuration. Two aftermarket filter OE-reference candidates and secondary maintenance/tyre data remain pending review; Commons N210 photograph has commercial-use license metadata recorded with attribution/share-alike obligations. No production promotion.\n2026-12-12: Added distinct Japan-market Auris E180 ZRE186H / 2ZR-FAE petrol and ZWE186H / 2ZR-FXE hybrid profiles. Added supplier filter/OE references, secondary oil-capacity reference, Swiss type-approval tyre/wheel evidence and exact model-type CC BY-SA photo. No configuration merging or production promotion.\n2026-12-12: Added three distinct Japan-market Belta XP90 powertrain profiles (KSP92/1KR-FE 2WD, SCP92/2SZ-FE 2WD, NCP96/2NZ-FE 4WD), Toyota owner-manual fluid capacities/specifications and tyre/wheel options, plus supplier OE filter/spark-plug references and a licensed XP90 photo. Service intervals and battery specification remain unestablished; no production promotion.\n2026-12-12: Semantic review of MLIT candidate JP-TOYOTA_AURIS-REG005 identified a third distinct E180 Japan variant, NRE185H / 8NR-FTS turbo. Added Toyota launch/spec/owner-manual evidence for engine oil, coolant/intercooler, CVT fluid, brake fluid and tyre/wheel options. No merge with ZRE186H petrol or ZWE186H hybrid."
   },
   "scope": [
     "TOYOTA_HILUX",
@@ -2105,6 +2105,41 @@
       ],
       "notes": "Distinct 4WD 1.3-litre branch. Transmission unit code not established.",
       "production_eligible": false
+    },
+    {
+      "profile_key": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "canonical_model_id": "TOYOTA_AURIS",
+      "generation": "Second generation / E180",
+      "market_scope": "Japan",
+      "production_period": "2015-04 to 2018-03",
+      "model_codes": [
+        "NRE185H",
+        "DBA-NRE185H"
+      ],
+      "grade": [
+        "120T",
+        "120T RS Package"
+      ],
+      "body": "5-door hatchback",
+      "engine": {
+        "code": "8NR-FTS",
+        "displacement_cc": 1196,
+        "configuration": "1.2-litre direct-injection turbo petrol"
+      },
+      "drivetrain": "2WD / front-wheel drive",
+      "transmission": {
+        "description": "CVT"
+      },
+      "configuration_status": "DOCUMENTED_CONFIGURATION",
+      "confidence": "HIGH_FOR_MODEL_CODE_ENGINE_AND_MARKET",
+      "source_ids": [
+        "toyota_auris_turbo_press_release",
+        "toyota_auris_turbo_120t_spec",
+        "toyota_auris_turbo_manual_2015",
+        "denso_auris_spark_plug_catalogue"
+      ],
+      "notes": "MLIT 2016 record's abbreviated engine code 8NR is resolved to Toyota's full 8NR-FTS by the official Toyota launch release and model specification. This is a distinct configuration from ZRE186H 2ZR-FAE and ZWE186H 2ZR-FXE.",
+      "production_eligible": false
     }
   ],
   "sources": {
@@ -2457,6 +2492,21 @@
       "publisher": "Wikimedia Commons / Mytho88",
       "url": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Belta_01.jpg",
       "locator": "First-generation XP90 photo, author, date and CC BY-SA 3.0 / CC BY-SA 2.5 / GFDL license."
+    },
+    "toyota_auris_turbo_press_release": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/toyota/22797864.html",
+      "locator": "2015-04-06 Japan launch; 120T grade; 1.2-litre direct-injection turbo engine 8NR-FTS."
+    },
+    "toyota_auris_turbo_120t_spec": {
+      "publisher": "Toyota Japan",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-AURIS/201604/10103376/",
+      "locator": "2016-04 Auris 120T RS Package; DBA-NRE185H; 8NR-FTS; 1,196 cc; intercooled turbo; 5-door."
+    },
+    "toyota_auris_turbo_manual_2015": {
+      "publisher": "Toyota Japan",
+      "url": "https://manual.toyota.jp/pdf/auris/auris_201503.pdf",
+      "locator": "Pages 383–391; 8NR-FTS oil 3.7/4.0 L, Toyota ECO TURBO 0W-20, coolant 6.4 L + intercooler 2.1 L, CVT Fluid FE 7.47 L, brake fluid 2500H-A, tyre/wheel options."
     }
   },
   "limitations": [
@@ -3041,6 +3091,99 @@
       ],
       "status": "OEM_OWNER_MANUAL_REFERENCE",
       "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_AURIS",
+      "profile_key": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Owner manual pages 384–386; 8NR-FTS",
+      "market": "JP",
+      "frame_codes": [
+        "NRE185H"
+      ],
+      "engine": "8NR-FTS",
+      "oil_only_l": 3.7,
+      "oil_and_filter_l": 4,
+      "oil_specification": "Toyota Genuine Castle Motor Oil ECO TURBO 0W-20 (factory fill); Toyota SN 0W-20 / 5W-20 / 5W-30",
+      "quality_specifications": [
+        "API SN/RC",
+        "ILSAC GF-5"
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_AURIS",
+      "profile_key": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Owner manual page 388; 8NR-FTS",
+      "market": "JP",
+      "engine": "8NR-FTS",
+      "engine_coolant_l": 6.4,
+      "intercooler_coolant_l": 2.1,
+      "coolant_specification": "Toyota Genuine Super Long Life Coolant",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_AURIS",
+      "profile_key": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "TRANSMISSION_FLUID_REFERENCE",
+      "source_id": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Owner manual page 388; FF",
+      "market": "JP",
+      "drivetrain": "FF",
+      "transmission": "CVT",
+      "capacity_l": 7.47,
+      "fluid_specification": "Toyota Genuine CVT Fluid FE",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_AURIS",
+      "profile_key": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "BRAKE_FLUID_SPEC_REFERENCE",
+      "source_id": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Owner manual page 390",
+      "market": "JP",
+      "fluid_specification": "Toyota Genuine Brake Fluid 2500H-A",
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false
+    },
+    {
+      "model_id": "TOYOTA_AURIS",
+      "profile_key": "TOYOTA_AURIS_NRE185H_8NRFTS_JP_001",
+      "category": "TYRE_WHEEL_APPROVAL",
+      "source_id": "toyota_auris_turbo_manual_2015",
+      "source_locator": "Owner manual page 391; standard tyre/wheel table",
+      "market": "JP",
+      "tyre_wheel_options": [
+        {
+          "tyre": "195/65R15 91H",
+          "wheel": "15x6J",
+          "cold_pressure_kpa": 240
+        },
+        {
+          "tyre": "195/65R15 91S",
+          "wheel": "15x6J",
+          "cold_pressure_kpa": 240
+        },
+        {
+          "tyre": "205/55R16 91V",
+          "wheel": "16x6.5J",
+          "cold_pressure_kpa": 230
+        },
+        {
+          "tyre": "225/45R17 91W",
+          "wheel": "17x7J",
+          "cold_pressure_kpa": 230
+        }
+      ],
+      "status": "OEM_OWNER_MANUAL_REFERENCE",
+      "production_eligible": false,
+      "notes": "Exact grade-to-wheel mapping and wheel PCD/offset are not supplied by this summary table; use the exact vehicle placard."
     }
   ],
   "images": [
