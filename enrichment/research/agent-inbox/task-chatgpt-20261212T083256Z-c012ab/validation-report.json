@@ -1,75 +1,89 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "repository": "fredochie21/VinMerge-catalog",
   "branch": "research/secondary-chatgpt-toyota12-20261212",
-  "validated_head": "50bd73409f6c85e956fd02e193e0b4e703016146",
+  "validated_head": "4a3575994cea101a3f9cc8315cb8b3d1f63f8673",
+  "matrix_path": "enrichment/research/agent-inbox/task-chatgpt-20261212T083256Z-c012ab/final-coverage-matrix.json",
   "coverage": {
     "models": 12,
+    "configuration_profiles": 39,
     "slices_per_model": 14,
     "model_slice_combinations": 168,
-    "per_slice_coverage": {
-      "vin_identity": 12,
-      "model_variant_identity": 12,
-      "oem_parts_context": 12,
-      "vin_history_context": 12,
-      "aliases_cross_reference": 12,
-      "regional_relevance": 12,
-      "provenance_confidence": 12,
-      "specs_configuration": 12,
-      "maintenance_regional": 12,
-      "fluids_engine_trans": 12,
-      "fluids_coolant": 12,
-      "battery_spec": 12,
-      "tyres_wheels": 12,
-      "imagery_rights_cleared": 12
-    },
-    "classification": {
+    "slice_classification": {
       "verified": 0,
-      "partial_or_pending": 125,
-      "quarantined_or_not_validated": 20,
-      "unresolved_gap": 23
+      "partial": 130,
+      "conflicting": 0,
+      "unresolved": 38
     },
-    "notes": "Structural presence of 168 slice objects is not technical completion. No entire slice has been promoted to fully verified."
-  },
-  "research_counts": {
-    "configuration_profiles": 27,
-    "part_candidates": 4,
-    "supplier_oil_candidates": 7,
-    "tyre_wheel_candidates": 5,
-    "image_candidates": 12,
-    "models_with_oem_primary_source_reconciliation": 3,
-    "coaster_oem_japan_profile": "GDB60/GDB70/GDB80/GDB60V/GDB70V 1GD-FTV FR; 2024–25 grade codes",
-    "dyna_oem_japan_profiles": "2022 1.0t historical specs; 2024–25 model type and engine mapping",
-    "innova_oem_model_code_decoder": "TGN140/TGN141/GUN142/GUN143; transmission/factory/destination codes",
-    "coaster_oil_schedule": "15,000 km / 12 months; short-frame only",
-    "dyna_2022_oil_schedules": "1GD-FTV 20,000 km/12mo; severe 10,000 km/6mo; 1TR-FE 15,000 km/12mo",
-    "dyna_2022_transmission_fluid": "ATF WS 9.7L diesel/8.7L petrol; manual GL-3 75W-90 2.4/2.2L; 2yr/40,000km",
-    "coolant_datasets": 2,
-    "tyre_pressure_datasets": 1,
-    "oe_part_cross_reference_candidates": 3,
+    "evidence_claim_classification": {
+      "verified": 219,
+      "partial": 447,
+      "conflicting": 0,
+      "quarantined": 4
+    },
+    "unresolved_issue_notes": 311,
+    "source_id_references": 319,
+    "fitment_candidates": 40,
     "fitment_approved": 0,
-    "production_eligible": 0
-  },
-  "validation": {
-    "ledger_schema_equivalent_checks": "PASS — 825 records, 825 unique IDs, 14 known slice keys per record, all status enums valid, no verified slices with empty evidence_refs, no conflicts without notes.",
-    "queue_schema": "PASS — actual task record required fields, regex, status enum and arrays checked.",
-    "assignment_guard": "PASS — exact assignment_guard.py function run on exact two active task scopes and a projection of the 32 relevant canonical ledger records; no overlap, unknown model/slice or protected reservation conflict.",
-    "registry": "PASS — 10 agent IDs unique; registry invariant checks pass.",
-    "schema_meta_validation": "PASS — Draft 7 schema meta-validation for queue_schema.json and gap_ledger_schema.json.",
-    "unit_tests": "PASS — tests/test_deterministic_validator.py, 7 tests passed in isolated reconstructed test workspace.",
-    "validator_execution": "PARTIAL — validate_registry() and validate_task_files() executed with actual registry/task projections; full validate_ledger() Python routine and deterministic_validator.py main were not run against the complete 825-record file.",
-    "full_regression_suite": "NOT_RUN — full repository checkout/test suite unavailable; only deterministic-validator unit test module executed.",
-    "ci": {
-      "visual_ingestion_run_id": 48957430085,
-      "status": "SUCCESS",
-      "scope": "Visual Ingestion CI only; unrelated to orchestration validation."
+    "production_eligible": 0,
+    "image_candidates": 24,
+    "image_metadata_pages_reviewed": 11,
+    "original_image_pixel_inspections": 1,
+    "image_licence_classes": {
+      "cc0_or_public_domain": 6,
+      "cc_by_sa": 15,
+      "unlicensed_or_unconfirmed": 3
     },
-    "orchestration_ci": "NOT_TRIGGERED — workflow push filters only kiro/multi-agent-orchestration-v1 and kiro/**; pull_request target main. Dedicated branch does not match, and PR prohibited; no shared CI config changed.",
-    "evidence_package_schema": "NOT_FOUND — no dedicated schema for task-scoped per-model evidence packages."
+    "quarantined_image_candidates": 8,
+    "battery_product_specs": 33
+  },
+  "source_and_schema_validation": {
+    "package_schema": "PASS_MANUAL_SCHEMA_CONTRACT_CHECK",
+    "packages_checked": 12,
+    "required_fields_present": true,
+    "all_14_slice_objects_well_formed": true,
+    "no_unexpected_slice_keys": true,
+    "unresolved_arrays_are_strings": true,
+    "duplicate_profile_keys": 0,
+    "source_registry_references": "PASS — all 319 model-level source IDs and claim-level source_id/secondary_source_id references resolve in per-model source_registry entries.",
+    "caveat": "The JSON Schema Draft-07 contract was checked structurally in-tool; a Draft-07 validator runtime was not executed against all packages."
+  },
+  "assignment_guard": {
+    "status": "PASS_SCOPE_RECONCILIATION",
+    "method": "Current queue and ledger rechecked against assignment_guard.py rules in-tool; no repository Python shell execution.",
+    "task_records": 2,
+    "ledger_records": 825,
+    "unknown_model_or_slice_references": 0,
+    "active_scope_overlaps": 0,
+    "protected_reservation_conflicts": 0,
+    "shared_ledgers_modified": false,
+    "task_queue_modified": false
+  },
+  "repository_validation": {
+    "deterministic_validator": "NOT_RUN_ON_CURRENT_BRANCH — full deterministic_validator.py and validate_ledger() require an authenticated isolated checkout or permitted runner. A private-repository clone was not available in the execution environment.",
+    "prior_partial_validator": "Checkpoint 008 records validate_registry() and validate_task_files() partial execution using actual registry/task projections; full 825-record validate_ledger() was not run.",
+    "unit_tests": "7 tests passed in tests/test_deterministic_validator.py in the earlier isolated reconstructed workspace (checkpoint 008); not rerun after the later evidence commits.",
+    "full_regression_suite": "NOT_RUN — no authenticated isolated checkout/terminal runner available; dedicated branch excluded by repository push filters and PR creation is prohibited.",
+    "ci": "Visual Ingestion CI run 48957430085 previously succeeded, but is unrelated to catalogue/orchestration validation and is not treated as a passing test for this branch.",
+    "orchestration_ci": "NOT_TRIGGERED — branch does not match the workflow's kiro/multi-agent push filters; no shared CI configuration changed."
+  },
+  "technical_dispositions": {
+    "oem_manual_evidence": "All 12 models have at least one model-specific OEM manual or OEM catalogue reference; Innova's accessible evidence is primarily model-code/battery applicability, with maintenance and powertrain specification tables still unavailable.",
+    "resolved_reconciliations": [
+      "Coaster 1GD-FTV assembly versus N04C fuel-filter element applicability",
+      "Dyna 1TR-FE 90919-02248/02260 supersession relationship",
+      "Premio 1NZ-FE 90919-02248/02260 OE date split and NGK U5166 supplier interchange",
+      "Coaster GS Yuasa 105D31R historical 700A versus current March 2026 655A catalogue revision",
+      "Wish 2010/2012/2015 tyre-pressure differences scoped to distinct manual production revisions"
+    ],
+    "regional_maintenance": "Kenya and Uganda 5,000km distributor guidance is kept separate from JDM OEM intervals; Tanzania and Rwanda service channels are documented without inventing an interval.",
+    "image_review": "One original image pixel-inspected (FJ Cruiser public-domain file); ten additional Commons file pages have metadata reviewed. CC BY-SA attribution/share-alike conditions retained. Coaster candidate is LHD and unsuitable as a Kenya RHD-facing hero; Dyna has no cleared image candidate.",
+    "fitment": "40 part candidates retained for independent VIN-specific review; zero fitments approved."
   },
   "scope_controls": {
     "shared_ledgers_modified": false,
-    "other_agent_assignments_modified": false,
+    "other_assignments_modified": false,
     "task_queue_modified": false,
     "canonical_master_modified": false,
     "production_modified": false,
@@ -79,15 +93,14 @@
     "merged": false
   },
   "remaining_work": [
-    "Obtain exact current-year Dyna 2024–2025 maintenance schedule, engine oil capacities/specifications, coolant and ATF/manual gearbox fluid data; do not transfer 2022 specs.",
-    "Obtain Coaster exact severe-duty schedule and verify non-short-frame maintenance applicability; battery case/chemistry/Ah/CCA remain unknown.",
-    "Extract Innova Crysta scheduled maintenance table and exact engine oil/coolant/ATF/battery/tyre data from manual pages 364, 412 and 508 onward; accessible text extraction did not expose these tables.",
-    "Obtain model-specific battery dimensions, chemistry, Ah, CCA and polarity for all 12 models from OEM manuals or exact EPC fitment.",
-    "Obtain complete tyre size, pressure, wheel width/diameter, PCD, offset and centre bore per grade; only 5 candidate references and one Coaster short-frame pressure row exist.",
-    "Resolve Crown, FJ Cruiser, Mark X, Ractis, Succeed, Vitz and Wish engine/fluid/maintenance specs from exact model-year OEM manuals; current oil candidates are supplier data only.",
-    "Verify remaining OE parts and supersessions for all 12 models; only 3 ignition-coil families have cross-reference evidence and none is fitment approved.",
-    "Complete pixel-level review of seven conditional image candidates; Coaster and Dyna image candidates remain quarantined; ensure attribution/share-alike workflow before commercial use.",
-    "Run the full deterministic validator and complete repository regression suite in a true isolated checkout or a permitted orchestration CI runner."
-  ],
-  "note": "Do not interpret 168 structural slice objects as 168 technically completed slices. No model is production eligible; all fitment approval flags remain false."
+    "Innova Crysta: obtain readable OEM manual pages for scheduled maintenance, engine oil, coolant, ATF, tyre pressures and full battery application; the accessible 2024 PDF text extraction did not expose the needed pages.",
+    "Dyna 2024-2025: visually verify the OEM coolant mixture/interval pages; complete rear tyre size, pressure and wheel geometry by full model type; dealer VIN-specific confirmation remains for the current 1TR-FE coil.",
+    "Coaster: verify van tyre pressure and physical battery label/terminal layout; the 15,000km/12-month oil schedule is short-frame only.",
+    "Battery: complete chemistry, dimensions, Ah, CCA and polarity by exact model/grade for all applications; Dyna Furukawa CCA and several vehicle-specific applications remain unavailable.",
+    "Tyres/wheels: finish exact grade mapping and PCD, offset and centre-bore coverage across all profiles; retain null where OEM evidence is absent.",
+    "OE parts: obtain dealer VIN-specific EPC verification for the 40 candidates; no candidate is approved for production fitment.",
+    "Images: download and inspect the remaining original files; 11 file pages have metadata review but only one original file had pixel-level inspection. Obtain a Kenya RHD Coaster image and a reusable Dyna image.",
+    "Maintenance: retrieve the separate model-specific Maintenance Notes for the remaining Japan-market vehicles; Kenya/Uganda 5,000km recommendations remain distributor guidance, not OEM oil intervals.",
+    "Run the full deterministic validator and complete regression suite in an authenticated isolated checkout or permitted CI runner."
+  ]
 }
