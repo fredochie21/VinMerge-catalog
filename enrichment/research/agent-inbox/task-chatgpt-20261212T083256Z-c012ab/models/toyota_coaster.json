@@ -502,21 +502,39 @@
       "claims": [
         {
           "source_id": "toyota_coaster_om_2024",
-          "locator": "p.395, tyre/wheel size and cold pressure table",
+          "locator": "p.394, tyre/wheel size and cold-pressure table; p.295, tyre rotation guidance",
           "market": "Japan",
-          "applicability": "Short-frame bus, excluding nursery bus and van",
+          "applicability": "Japan 2024-2025 diesel Coaster family; pressure values are body/grade scoped and must be checked against the vehicle placard.",
           "tyre_size": "215/70R17.5 118/116N LT",
           "wheel_size": "17.5x6.00",
           "cold_pressure_kpa": {
-            "front": 500,
-            "rear": 300
+            "short_frame_bus_excluding_nursery": {
+              "front": 500,
+              "rear": 300
+            },
+            "nursery_bus": {
+              "front": 600,
+              "rear": 325
+            },
+            "long_frame_bus": {
+              "front": 600,
+              "rear": 325
+            },
+            "super_long_frame_bus": {
+              "front": 600,
+              "rear": 325
+            },
+            "van": null
           },
           "wheel_nut_torque_nm": 515,
-          "status": "OEM_OWNER_MANUAL_CONFIGURATION_SCOPED"
+          "status": "OEM_OWNER_MANUAL_CONFIGURATION_SCOPED",
+          "rotation_interval_km": 5000,
+          "note": "The manual table does not provide a distinct cold-pressure value in the van row; retain null for van. Tyre size and wheel size are transcribed from the common merged cells in the table. Do not infer PCD, offset or centre bore."
         }
       ],
       "unresolved": [
-        "Manual specifies that pressure must be confirmed on the vehicle placard; values are for the named short-frame bus group only. PCD, offset and centre bore not specified in retrieved manual. Do not apply to long/super-long frame, nursery bus or van."
+        "Manual specifies that pressure must be confirmed on the vehicle placard; values are for the named short-frame bus group only. PCD, offset and centre bore not specified in retrieved manual. Do not apply to long/super-long frame, nursery bus or van.",
+        "The 2024–2025 manual's p.394 table provides 500/300 kPa for short-frame buses excluding nursery buses and 600/325 kPa for nursery, long-frame and super-long-frame buses. The van row has no separately stated pressure in the table; leave null and confirm the placard. PCD, offset and centre bore remain unverified."
       ]
     },
     "imagery_rights_cleared": {
