@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_GENERATION_MATCHED_IMAGE_AND_LICENSE_RECONCILIATION_018_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "699563535280cfe7764f5832c4868964fc4dd548",
+  "models_updated": [
+    "TOYOTA_INNOVA",
+    "TOYOTA_WISH",
+    "TOYOTA_SUCCEED",
+    "TOYOTA_RACTIS"
+  ],
+  "findings": {
+    "TOYOTA_INNOVA": {
+      "accepted_candidate": "Toyota Innova Crysta 2.4 Z front-right",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg",
+      "creator": "Premnath Kudva",
+      "date": "2016-05-13",
+      "original_dimensions_px": [
+        2623,
+        1711
+      ],
+      "license": "CC BY-SA 4.0",
+      "disposition": "Correct Crysta generation and commercial reuse permitted with attribution/share-alike; preview inspected, original file integrity outstanding.",
+      "rejected": "First-generation Innova photo is not a Crysta image; retain only for 2005 first-gen profiles."
+    },
+    "TOYOTA_WISH": {
+      "accepted_candidate": "Toyota Wish 2.0Z ZGE22W front",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_WISH_2.0Z_(ZGE22W)_front.JPG",
+      "creator": "Tokumeigakarinoaoshima",
+      "date": "2014-09-04",
+      "dimensions_px": [
+        2500,
+        1838
+      ],
+      "license": "CC0 1.0",
+      "disposition": "Correct AE20 second generation and exact ZGE22W grade; preview inspected; original file checksum outstanding.",
+      "rejected": "Existing AE10 images are first generation only and not suitable for AE20 profile."
+    },
+    "TOYOTA_SUCCEED": {
+      "accepted_candidate": "2016 Succeed NCP160V",
+      "source": "https://www.afriditrading.com/car-detail/AA15445",
+      "disposition": "Exact second-generation NCP160V visual reference only; no license statement, no reuse."
+    },
+    "TOYOTA_RACTIS": {
+      "accepted_candidate": "Toyota_Ractis_1102.JPG",
+      "disposition": "XP120 is correct for assigned second-generation profile; first-generation XP100 candidate quarantined."
+    }
+  },
+  "commercial_clearance": {
+    "CC0_candidates": [
+      "Toyota Wish AE20 ZGE22W"
+    ],
+    "CC_BY_SA_candidates": [
+      "Toyota Innova Crysta 2.4 Z"
+    ],
+    "no_reuse": [
+      "Toyota Succeed NCP160V visual reference",
+      "Toyota Dyna GDY231 2025 dealership photo"
+    ],
+    "pending_original_pixel_integrity": [
+      "Innova Crysta",
+      "Wish AE20",
+      "Coaster GDB70L",
+      "Ractis XP120",
+      "Mark X X130",
+      "Vitz XP130",
+      "Premio T260"
+    ]
+  },
+  "safety": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}

@@ -634,7 +634,7 @@
         {
           "model": "TOYOTA_INNOVA",
           "ref": "IMAGE-IDENTITY-TOYOTA_INNOVA-COMMONS-2026",
-          "disposition": "CONDITIONAL_METADATA_REVIEW_PIXELS_PENDING",
+          "disposition": "VALID_FOR_FIRST_GENERATION_ONLY_NOT_CRYSTA",
           "source": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_(first_generation)_(front),_Kajang.jpg",
           "creator": "Two hundred percent",
           "date": "2007-06-09",
@@ -646,13 +646,34 @@
           "license": "CC BY-SA 2.5",
           "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
           "commercial_use": "Permitted with attribution and share-alike for adaptations.",
-          "reason": "Page metadata verifies first-generation label, creator, resolution and license. Original image bytes could not be retrieved for pixel inspection. Does not depict 2020+ Crysta or Zenix.",
+          "reason": "This is first-generation pre-Crysta Innova; retained only for the 2005 first-generation profiles, not the 2024 Crysta profile.",
           "visual_inspection": "PASS — image preview inspected; visual identity matches stated generation/model code.",
-          "visual_inspection_scope": "Preview/thumbnail only; original full-resolution pixels and checksum not retrieved."
+          "visual_inspection_scope": "Preview/thumbnail only; original full-resolution pixels and checksum not retrieved.",
+          "status": "QUARANTINED_FOR_CRYSTA_PROFILE"
+        },
+        {
+          "model": "TOYOTA_INNOVA",
+          "ref": "IMAGE-IDENTITY-TOYOTA_INNOVA-CRYSTA-2016-01",
+          "source": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg",
+          "creator": "Premnath Kudva",
+          "date": "2016-05-13",
+          "dimensions_px": [
+            2623,
+            1711
+          ],
+          "generation": "First-generation AN140 Innova Crysta, 2016 2.4 Z",
+          "market": "India",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "commercial_use": "Permitted with attribution, license link and change notice; adaptations must be shared under same or compatible license.",
+          "visual_inspection": "PASS — image-search preview inspected; white 2016 Crysta front-right exterior, matching the assigned Crysta generation.",
+          "visual_inspection_scope": "Preview pixels inspected; original full-resolution file not downloaded or checksum-verified.",
+          "disposition": "CONDITIONAL_COMMERCIAL_USE_WITH_ATTRIBUTION_SHAREALIKE"
         }
       ],
       "unresolved": [
-        "Preview inspection and license metadata are not full-resolution asset clearance. Verify original file pixels/checksum and apply required attribution/share-alike before production use."
+        "Preview inspection and license metadata are not full-resolution asset clearance. Verify original file pixels/checksum and apply required attribution/share-alike before production use.",
+        "Crysta image has verified CC BY-SA 4.0 metadata and preview match; full-resolution checksum and attribution implementation remain outstanding."
       ]
     }
   },
@@ -680,7 +701,8 @@
     "toyotaepc_fj_ignition",
     "partsouq_innova_glowplug",
     "toyotaepc_innova_glowplug",
-    "partsouq_markx_ignition"
+    "partsouq_markx_ignition",
+    "commons_innova_crysta_2016"
   ],
   "source_registry": {
     "innova": {
@@ -802,6 +824,11 @@
       "url": "https://partsouq.com/catalogs/toyota/diagram/frame/grx1306067043/cl2ap/engine-fuel-tool-s8gssh/ignition-coil-spark-plug-glow-plug-d8guld/plain/",
       "title": "PartSouq — Toyota Mark X GRX130 ignition coil diagram",
       "scope": "Japan GRX130 4GR-FSE; 90919-02256, six coils, production 2009-10 to 2016-11; related GRX135 and GRX133 engine family listed in catalogue."
+    },
+    "commons_innova_crysta_2016": {
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg",
+      "title": "Wikimedia Commons — 2016 Toyota Innova Crysta 2.4 Z front-right photograph",
+      "scope": "India, first-generation AN140 Innova Crysta, 2016 2.4 Z; 2GD-FTV model family."
     }
   },
   "unresolved_exceptions": [
@@ -867,7 +894,7 @@
     {
       "model": "TOYOTA_INNOVA",
       "ref": "IMAGE-IDENTITY-TOYOTA_INNOVA-COMMONS-2026",
-      "disposition": "CONDITIONAL_METADATA_REVIEW_PIXELS_PENDING",
+      "disposition": "VALID_FOR_FIRST_GENERATION_ONLY_NOT_CRYSTA",
       "source": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_(first_generation)_(front),_Kajang.jpg",
       "creator": "Two hundred percent",
       "date": "2007-06-09",
@@ -879,9 +906,29 @@
       "license": "CC BY-SA 2.5",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
       "commercial_use": "Permitted with attribution and share-alike for adaptations.",
-      "reason": "Page metadata verifies first-generation label, creator, resolution and license. Original image bytes could not be retrieved for pixel inspection. Does not depict 2020+ Crysta or Zenix.",
+      "reason": "This is first-generation pre-Crysta Innova; retained only for the 2005 first-generation profiles, not the 2024 Crysta profile.",
       "visual_inspection": "PASS — image preview inspected; visual identity matches stated generation/model code.",
-      "visual_inspection_scope": "Preview/thumbnail only; original full-resolution pixels and checksum not retrieved."
+      "visual_inspection_scope": "Preview/thumbnail only; original full-resolution pixels and checksum not retrieved.",
+      "status": "QUARANTINED_FOR_CRYSTA_PROFILE"
+    },
+    {
+      "model": "TOYOTA_INNOVA",
+      "ref": "IMAGE-IDENTITY-TOYOTA_INNOVA-CRYSTA-2016-01",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg",
+      "creator": "Premnath Kudva",
+      "date": "2016-05-13",
+      "dimensions_px": [
+        2623,
+        1711
+      ],
+      "generation": "First-generation AN140 Innova Crysta, 2016 2.4 Z",
+      "market": "India",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "Permitted with attribution, license link and change notice; adaptations must be shared under same or compatible license.",
+      "visual_inspection": "PASS — image-search preview inspected; white 2016 Crysta front-right exterior, matching the assigned Crysta generation.",
+      "visual_inspection_scope": "Preview pixels inspected; original full-resolution file not downloaded or checksum-verified.",
+      "disposition": "CONDITIONAL_COMMERCIAL_USE_WITH_ATTRIBUTION_SHAREALIKE"
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",

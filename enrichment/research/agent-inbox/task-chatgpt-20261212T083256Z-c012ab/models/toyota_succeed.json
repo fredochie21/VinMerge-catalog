@@ -675,23 +675,42 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
+          "model": "TOYOTA_SUCCEED",
+          "ref": "IMAGE-IDENTITY-TOYOTA_SUCCEED-015",
+          "url": "https://commons.wikimedia.org/wiki/File:Toyota_Succeed_Van_UL.jpg",
+          "creator": "TTTNIS",
+          "license": "CC0 1.0",
+          "resolution": "3041x1626",
+          "status": "NOT_CLEARED_PIXELS_AND_GENERATION_UNCHECKED",
           "disposition": "CONDITIONAL_METADATA_REVIEW_PIXELS_PENDING",
           "source": "https://commons.wikimedia.org/wiki/File:Toyota_Succeed_Van_UL.jpg",
-          "creator": "TTTNIS",
           "date": "2011-08-03",
           "dimensions_px": [
             3041,
             1626
           ],
           "generation": "First-generation Succeed (2002 commercial van family)",
-          "license": "CC0 1.0",
           "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
           "commercial_use": "Permitted including commercial use; attribution not required.",
           "reason": "Commons metadata identifies Toyota Succeed (2002); matches current first-generation profile. Original pixels not retrieved."
+        },
+        {
+          "model": "TOYOTA_SUCCEED",
+          "ref": "IMAGE-REFERENCE-TOYOTA_SUCCEED-NCP160V-2016-AFRIDI",
+          "source": "https://www.afriditrading.com/car-detail/AA15445",
+          "source_image_url": "https://erp.afriditrading.com/storage/auction-stock-images/NCP160-0054717/23580014_01a.jpg",
+          "model_code": "NCP160V",
+          "generation": "Second-generation Succeed NCP160V",
+          "market": "Japan export stock",
+          "visual_inspection": "PASS — image-search preview inspected; NCP160 Succeed front three-quarter with Succeed body/badges.",
+          "rights_status": "COPYRIGHT_UNVERIFIED_NO_REUSE",
+          "commercial_use": "Not cleared; visual reference only. Do not ingest or redistribute.",
+          "disposition": "VISUAL_REFERENCE_ONLY_NO_REUSE"
         }
       ],
       "unresolved": [
-        "Metadata/license reviewed; full-resolution pixel inspection remains outstanding before production use."
+        "Metadata/license reviewed; full-resolution pixel inspection remains outstanding before production use.",
+        "NCP160V second-generation image is a visual reference only; no commercial-use license identified. Existing CC0 image is first-generation only."
       ]
     }
   },
@@ -718,7 +737,8 @@
     "toyotaepc_vitz_ignition",
     "partsouq_vitz_ignition",
     "toyotaepc_wish_ignition",
-    "partsouq_wish_ignition"
+    "partsouq_wish_ignition",
+    "succeed_ncp160_2016_visual_reference"
   ],
   "source_registry": {
     "succeed": {
@@ -835,6 +855,11 @@
       "url": "https://partsouq.com/catalogs/toyota/diagram/frame/zge200005920/cjn4x/engine-fuel-tool-s7kj41/ignition-coil-spark-plug-glow-plug-d7kkrl/plain/",
       "title": "PartSouq — Wish ZGE20G ignition coil diagram",
       "scope": "Japan 2009 ZGE20G 2ZR-FAE; coil 90919-02252 replaced by 90919-02258."
+    },
+    "succeed_ncp160_2016_visual_reference": {
+      "url": "https://www.afriditrading.com/car-detail/AA15445",
+      "title": "Afridi Trading Japan — 2016 Toyota Succeed NCP160V visual reference",
+      "scope": "2016 Succeed TX NCP160V, exact second-generation model code; copyright/license statement not found."
     }
   },
   "unresolved_exceptions": [
@@ -931,6 +956,19 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commercial_use": "Permitted including commercial use; attribution not required.",
       "reason": "Commons metadata identifies Toyota Succeed (2002); matches current first-generation profile. Original pixels not retrieved."
+    },
+    {
+      "model": "TOYOTA_SUCCEED",
+      "ref": "IMAGE-REFERENCE-TOYOTA_SUCCEED-NCP160V-2016-AFRIDI",
+      "source": "https://www.afriditrading.com/car-detail/AA15445",
+      "source_image_url": "https://erp.afriditrading.com/storage/auction-stock-images/NCP160-0054717/23580014_01a.jpg",
+      "model_code": "NCP160V",
+      "generation": "Second-generation Succeed NCP160V",
+      "market": "Japan export stock",
+      "visual_inspection": "PASS — image-search preview inspected; NCP160 Succeed front three-quarter with Succeed body/badges.",
+      "rights_status": "COPYRIGHT_UNVERIFIED_NO_REUSE",
+      "commercial_use": "Not cleared; visual reference only. Do not ingest or redistribute.",
+      "disposition": "VISUAL_REFERENCE_ONLY_NO_REUSE"
     }
   ],
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
