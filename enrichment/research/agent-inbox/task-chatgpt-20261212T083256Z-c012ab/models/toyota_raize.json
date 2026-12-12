@@ -506,7 +506,8 @@
           "standard": "M42",
           "cold": "M42",
           "product_spec_refs": [
-            "BATTERY-M42-GS-YUASA-EFB"
+            "BATTERY-M42-GS-YUASA-EFB",
+            "BATTERY-M42-GS-ASTRA-ISS"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         },
@@ -521,7 +522,8 @@
           "standard": "M42",
           "cold": "M42",
           "product_spec_refs": [
-            "BATTERY-M42-GS-YUASA-EFB"
+            "BATTERY-M42-GS-YUASA-EFB",
+            "BATTERY-M42-GS-ASTRA-ISS"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         },
@@ -536,7 +538,8 @@
           "standard": "M42",
           "cold": "M42",
           "product_spec_refs": [
-            "BATTERY-M42-GS-YUASA-EFB"
+            "BATTERY-M42-GS-YUASA-EFB",
+            "BATTERY-M42-GS-ASTRA-ISS"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
         },
@@ -554,12 +557,21 @@
             "BATTERY-LN0-GS-YUASA-Y6"
           ],
           "status": "OEM_BATTERY_MANUFACTURER_VEHICLE_APPLICATION"
+        },
+        {
+          "source_id": "toyota_raize_om_2024",
+          "locator": "p.607",
+          "market": "Japan",
+          "applicability": "A201A/A210A petrol grades equipped with electric parking brake",
+          "battery_type_code": "N-55",
+          "product_spec_refs": [
+            "BATTERY-N55-GS-ASTRA-ISS"
+          ],
+          "status": "OEM_OWNER_MANUAL_BATTERY_TYPE"
         }
       ],
       "unresolved": [
-        "Manual provides battery type codes only; chemistry, exact dimensions, Ah, CCA and terminal polarity not specified. Do not infer those from JIS code without a manufacturer battery catalogue.",
-        "JIS battery type code only; chemistry, dimensions, Ah, CCA and polarity remain unverified.",
-        "GS Yuasa application rows are Japan-market data; verify exact grade, build month, start-stop equipment and actual battery label before replacement."
+        "Manufacturer product data provide dimensions/capacity/CCA for product variants, but M42/N55 codes are available from multiple product lines with different ratings. Confirm installed brand/part number, grade, EPB and charging strategy. Battery polarity and exact installed product remain unverified."
       ]
     },
     "tyres_wheels": {
