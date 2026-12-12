@@ -664,11 +664,71 @@
           "centre_bore_mm": 54,
           "thread": "M12x1.5",
           "status": "SECONDARY_REFERENCE_PENDING_OEM_CONFIRMATION"
+        },
+        {
+          "source_id": "toyota_succeed_factory_wheels_2010",
+          "market": "Japan",
+          "production": "2010-06 model range",
+          "factory_fitments": [
+            {
+              "body": "Van",
+              "size": "165R13LT-6PR",
+              "wheel": "13x5J",
+              "offset_mm": 39
+            },
+            {
+              "body": "Wagon TX",
+              "size": "175/65R14 82S",
+              "wheel": "14x5.5J",
+              "offset_mm": 45
+            },
+            {
+              "body": "Van UL",
+              "size": "165/80R13 83S",
+              "wheel": "13x5J",
+              "offset_mm": 39
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 4,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14,
+            "alloy": 19
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
+        },
+        {
+          "source_id": "toyota_succeed_factory_wheels_2014",
+          "market": "Japan",
+          "production": "2014-08 model range onward",
+          "factory_fitments": [
+            {
+              "grade": "TX",
+              "size": "155/80R14 88/86N LT",
+              "wheel": "14x5J black steel",
+              "offset_mm": 39
+            },
+            {
+              "grade": "UL-X/UL",
+              "size": "155/80R14 88/86N LT",
+              "wheel": "14x5J silver steel",
+              "offset_mm": 39
+            }
+          ],
+          "pcd_mm": 100,
+          "stud_count": 4,
+          "centre_bore_mm": 54,
+          "hub_bolt_hole_mm": {
+            "steel": 14
+          },
+          "status": "TOYOTA_FACTORY_SPECIFICATION"
         }
       ],
       "unresolved": [
         "Manual does not list PCD, offset or centre bore; confirm exact wheel/hub and vehicle placard.",
-        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment."
+        "Wheel geometry is secondary Fitment Lab reference data and explicitly unverified. Confirm grade, year, actual rim marking and EPC before fitment.",
+        "Succeed 2014+ van tyre data is load-range LT and grade-specific; no inflation pressure in factory wheel FAQ. Use vehicle door placard and axle-load rating."
       ]
     },
     "imagery_rights_cleared": {
@@ -738,7 +798,9 @@
     "partsouq_vitz_ignition",
     "toyotaepc_wish_ignition",
     "partsouq_wish_ignition",
-    "succeed_ncp160_2016_visual_reference"
+    "succeed_ncp160_2016_visual_reference",
+    "toyota_succeed_factory_wheels_2010",
+    "toyota_succeed_factory_wheels_2014"
   ],
   "source_registry": {
     "succeed": {
@@ -860,6 +922,14 @@
       "url": "https://www.afriditrading.com/car-detail/AA15445",
       "title": "Afridi Trading Japan — 2016 Toyota Succeed NCP160V visual reference",
       "scope": "2016 Succeed TX NCP160V, exact second-generation model code; copyright/license statement not found."
+    },
+    "toyota_succeed_factory_wheels_2010": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_succeedvan_142771.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Succeed 2010-06"
+    },
+    "toyota_succeed_factory_wheels_2014": {
+      "url": "https://toyota.jp/pages/contents/faq/2.0/pdf/228/common_tire_succeed_184963.pdf",
+      "title": "Toyota Japan factory tyre/wheel FAQ — Succeed 2014-08"
     }
   },
   "unresolved_exceptions": [
