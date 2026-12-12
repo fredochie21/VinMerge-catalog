@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_IGNITION_COIL_OE_CROSS_REFERENCE_RECONCILIATION_007_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "7f42c62468fef1d454b730375ef65673cd1c9159",
+  "findings": {
+    "TOYOTA_PREMIO": {
+      "supplier": "NGK U5166 / stock 48542",
+      "engine": "1NZ-FE",
+      "frame": "NZT260",
+      "oe_timeline": [
+        {
+          "part": "90919-02248",
+          "from": "2007-05",
+          "to": "2010-10"
+        },
+        {
+          "part": "90919-02260",
+          "from": "2010-10",
+          "replaces": "90919-02248"
+        }
+      ],
+      "source_conflict": "NGK list states OE 90919-02260 for 2007-06 to 2014-08; Toyota EPC-derived catalog lists original 90919-02248 through 2010-10 then 02260. Retain split timeline and quarantine pre-2010 supplier interchange."
+    },
+    "TOYOTA_RAIZE": {
+      "supplier": "NGK U5496",
+      "engine": "1KR-VET",
+      "frames": [
+        "A200A",
+        "A210A"
+      ],
+      "oe": "90919-02281",
+      "period_from": "2019-10",
+      "quantity": 3,
+      "disposition": "NGK manufacturer application and EPC-derived Toyota parts diagram agree on application family and OE reference; VIN/grade check remains."
+    },
+    "TOYOTA_VITZ_YARIS": {
+      "supplier": "NGK U5586 / stock 49691",
+      "engine": "1NZ-FXE",
+      "frame": "NHP130",
+      "oe": "90919-02265",
+      "period": "2017-01 to 2020-03",
+      "quantity": 4,
+      "disposition": "NGK manufacturer application and EPC-derived Toyota parts diagram agree."
+    }
+  },
+  "scope": {
+    "fitment_approved": false,
+    "production_eligible": false,
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "production_modified": false,
+    "task_queue_modified": false,
+    "ci_modified": false
+  }
+}

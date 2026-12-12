@@ -62,20 +62,25 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "source_batch": "002",
           "category": "Ignition coil",
-          "frame": "NHP130",
+          "supplier_brand": "NGK",
+          "supplier_part_number": "U5586",
+          "stock_number": "49691",
           "engine": "1NZ-FXE",
-          "brand": "NGK",
-          "part_number": "U5586",
-          "oe_reference": "90919-02265",
+          "frame": "NHP130",
+          "market": "Japan",
           "period": "2017-01 to 2020-03",
-          "status": "PENDING_REVIEW",
-          "fitment_approved": false
+          "quantity_required": 4,
+          "oe_reference": "90919-02265",
+          "source_ids": [
+            "toyota_vitz_epc",
+            "ngk_vitz_coil"
+          ],
+          "status": "CROSS_REFERENCE_CORROBORATED_PENDING_VIN_EPC"
         }
       ],
       "unresolved": [
-        "Supplier part/part-number candidate only; no fitment approval or supersession check."
+        "Cross-reference supported by EPC-derived catalogue and NGK manufacturer application list; exact vehicle grade/production/VIN and current supersession status must be checked before sale. No fitment approved."
       ]
     },
     "vin_history_context": {
@@ -122,6 +127,14 @@
           "source_url": "https://global.toyota/en/detail/1871313",
           "source_title": "Toyota Vitz minor change (2002-12-25)",
           "scope": "Second-generation? Japan Vitz 1.3L 2SZ-FE and Super CVT grades; do not generalize to all model years"
+        },
+        {
+          "claim": "ignition coil OE cross-reference",
+          "source_ids": [
+            "toyota_vitz_epc",
+            "ngk_vitz_coil"
+          ],
+          "confidence": "HIGH_FOR_CATALOGUE_REFERENCE_NOT_VEHICLE_FITMENT"
         }
       ],
       "unresolved": [
@@ -306,6 +319,16 @@
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
       "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
       "scope": "Kenya local checklist recommends daily pre-operation checks and service every 6 months or 5,000 km. General regional service guidance."
+    },
+    "toyota_vitz_epc": {
+      "url": "https://toyotaepc.com/toyota/vitz/JP/ignition-coil-spark-plug-glow-plug",
+      "title": "Toyota EPC-derived Vitz Japan ignition system parts diagram",
+      "scope": "NHP130 1NZ-FXE hybrid from 01/2017; Toyota coil 90919-02265."
+    },
+    "ngk_vitz_coil": {
+      "url": "https://www.ngk-sparkplugs.jp/ngk/ignition_coil/search/vehicle_type/result?car=%E3%83%B4%E3%82%A3%E3%83%83%E3%83%84&cc=&maker=%E3%83%88%E3%83%A8%E3%82%BF&product=2&type=1",
+      "title": "NGK official Vitz ignition coil application search",
+      "scope": "NHP130 hybrid, 1NZ-FXE, 2017-01 to 2020-03, NGK U5586 stock 49691, Toyota OE 90919-02265, 4 required."
     }
   },
   "unresolved_exceptions": [
@@ -400,16 +423,21 @@
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
   "fitment_candidates": [
     {
-      "source_batch": "002",
       "category": "Ignition coil",
-      "frame": "NHP130",
+      "supplier_brand": "NGK",
+      "supplier_part_number": "U5586",
+      "stock_number": "49691",
       "engine": "1NZ-FXE",
-      "brand": "NGK",
-      "part_number": "U5586",
-      "oe_reference": "90919-02265",
+      "frame": "NHP130",
+      "market": "Japan",
       "period": "2017-01 to 2020-03",
-      "status": "PENDING_REVIEW",
-      "fitment_approved": false
+      "quantity_required": 4,
+      "oe_reference": "90919-02265",
+      "source_ids": [
+        "toyota_vitz_epc",
+        "ngk_vitz_coil"
+      ],
+      "status": "CROSS_REFERENCE_CORROBORATED_PENDING_VIN_EPC"
     }
   ]
 }

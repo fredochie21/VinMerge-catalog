@@ -71,23 +71,27 @@
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "source_batch": "003",
           "category": "Ignition coil",
-          "brand": "NGK",
-          "part_number": "U5496",
-          "oe_reference": null,
+          "supplier_brand": "NGK",
+          "supplier_part_number": "U5496",
+          "engine": "1KR-VET",
           "frames": [
             "A200A",
             "A210A"
           ],
-          "engine": "1KR-VET",
-          "from": "2019-10",
-          "status": "PENDING_REVIEW",
-          "fitment_approved": false
+          "market": "Japan",
+          "period_from": "2019-10",
+          "quantity_required": 3,
+          "oe_reference": "90919-02281",
+          "source_ids": [
+            "toyota_raize_epc",
+            "ngk_raize_coil"
+          ],
+          "status": "CROSS_REFERENCE_CORROBORATED_PENDING_VIN_EPC"
         }
       ],
       "unresolved": [
-        "Supplier part/part-number candidate only; no fitment approval or supersession check."
+        "Cross-reference supported by EPC-derived catalogue and NGK manufacturer application list; exact vehicle grade/production/VIN and current supersession status must be checked before sale. No fitment approved."
       ]
     },
     "vin_history_context": {
@@ -141,6 +145,14 @@
           "source_url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAIZE/202111/10140655/",
           "source_title": "Toyota Certified Used — Raize 2021 G specifications",
           "scope": "3BA-A210A, 1KR-VET 996 cc, full-time 4WD, CVT; grade-specific"
+        },
+        {
+          "claim": "ignition coil OE cross-reference",
+          "source_ids": [
+            "toyota_raize_epc",
+            "ngk_raize_coil"
+          ],
+          "confidence": "HIGH_FOR_CATALOGUE_REFERENCE_NOT_VEHICLE_FITMENT"
         }
       ],
       "unresolved": [
@@ -349,6 +361,16 @@
       "url": "https://www.toyotakenya.ke/en/news/toyota-kenya/vehicle-checklist",
       "title": "Toyota Kenya — Vehicle Checklist, 8 February 2023",
       "scope": "Kenya local checklist recommends daily pre-operation checks and service every 6 months or 5,000 km. General regional service guidance."
+    },
+    "toyota_raize_epc": {
+      "url": "https://toyotaepc.com/toyota/raize/JP/ignition-coil-spark-plug-glow-plug",
+      "title": "Toyota EPC-derived Raize Japan ignition system parts diagram",
+      "scope": "A200/A210 1KR-VET from 10/2019; Toyota coil 90919-02281, quantity 3."
+    },
+    "ngk_raize_coil": {
+      "url": "https://www.ngk-sparkplugs.jp/image/upload/NR25-006.pdf#page=4",
+      "title": "NGK official NR25-006 application list, page 4",
+      "scope": "Toyota Raize A200A/A210A, 1KR-VET turbo, 2019-10 onward, NGK U5496, 3 required."
     }
   },
   "unresolved_exceptions": [
@@ -449,19 +471,23 @@
   "source_traceability_note": "JDM refs resolve through checkpoint-002 source batch paths; technical locators are recorded in checkpoint-003. Source payloads not copied.",
   "fitment_candidates": [
     {
-      "source_batch": "003",
       "category": "Ignition coil",
-      "brand": "NGK",
-      "part_number": "U5496",
-      "oe_reference": null,
+      "supplier_brand": "NGK",
+      "supplier_part_number": "U5496",
+      "engine": "1KR-VET",
       "frames": [
         "A200A",
         "A210A"
       ],
-      "engine": "1KR-VET",
-      "from": "2019-10",
-      "status": "PENDING_REVIEW",
-      "fitment_approved": false
+      "market": "Japan",
+      "period_from": "2019-10",
+      "quantity_required": 3,
+      "oe_reference": "90919-02281",
+      "source_ids": [
+        "toyota_raize_epc",
+        "ngk_raize_coil"
+      ],
+      "status": "CROSS_REFERENCE_CORROBORATED_PENDING_VIN_EPC"
     }
   ]
 }
