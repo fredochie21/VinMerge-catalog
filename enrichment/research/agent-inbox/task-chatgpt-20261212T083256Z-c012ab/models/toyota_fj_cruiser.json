@@ -233,11 +233,20 @@
           "market": "Kenya",
           "recommendation": "Daily pre-operation checks; service every 6 months or 5,000 km",
           "classification": "REGIONAL_DISTRIBUTOR_GENERAL_MAINTENANCE_GUIDANCE"
+        },
+        {
+          "source_id": "toyota_fj_om_2010",
+          "locator": "p.199",
+          "market": "Japan",
+          "task": "Tyre rotation",
+          "interval_km": 5000,
+          "classification": "OEM_OWNER_MANUAL_MAINTENANCE_TASK_NOT_ENGINE_OIL_INTERVAL"
         }
       ],
       "unresolved": [
         "Supplier oil refill references only; no OEM service interval validated.",
-        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet."
+        "Toyota Kenya sources do not publish model/engine-specific oil, filter, coolant or transmission-fluid replacement intervals. Do not substitute the 5,000 km service cadence for the OEM oil-change interval. Confirm each imported vehicle's exact severe-duty maintenance booklet.",
+        "Owner manual refers to separate Maintenance Note for periodic service; engine oil interval and severe-duty schedule not in this manual."
       ]
     },
     "fluids_engine_trans": {
@@ -302,27 +311,37 @@
       ]
     },
     "battery_spec": {
-      "status": "QUARANTINED_NOT_VALIDATED",
+      "status": "GAP",
       "claims": [],
       "unresolved": [
-        "No exact model-code/market/grade-matched source locator was validated for this slice; retain nulls."
+        "Owner manual has jump-start and battery-care instructions but no starter battery chemistry, case size, Ah, CCA or polarity."
       ]
     },
     "tyres_wheels": {
       "status": "EVIDENCE_PENDING_REVIEW",
       "claims": [
         {
-          "model": "TOYOTA_FJ_CRUISER",
-          "ref": "TYRE-TOYOTA_FJ_CRUISER-052",
-          "source": "https://media.toyota.ca/content/dam/media-toyota/general/specifications/08fjcrusier_spec_e.pdf",
-          "locator": "2008 FJ Cruiser all-season radial tyre option",
-          "market": "Canada",
-          "size": "P265/70R17",
-          "status": "PENDING_PLACARD_AND_VARIANT_CHECK"
+          "source_id": "toyota_fj_om_2010",
+          "locator": "pp.271-272",
+          "market": "Japan",
+          "cold_pressure_kpa": 220,
+          "fitments": [
+            {
+              "size": "265/70R17 115S",
+              "front_kpa": 220,
+              "rear_kpa": 220
+            },
+            {
+              "size": "245/60R20 107H",
+              "front_kpa": 220,
+              "rear_kpa": 220
+            }
+          ],
+          "spare": "245/60R20 107H emergency spare on relevant wheel package"
         }
       ],
       "unresolved": [
-        "No pressure or substitution approval; market/grade/placard verification remains required."
+        "Manual directs confirmation on driver-side tyre placard. Rim dimensions, PCD, offset and centre bore not stated."
       ]
     },
     "imagery_rights_cleared": {
