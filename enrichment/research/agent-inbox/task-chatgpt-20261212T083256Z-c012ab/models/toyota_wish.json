@@ -419,11 +419,30 @@
             "FF": 230,
             "four_wd": 240
           },
-          "status": "SOURCE_REVISION_CONFLICT_PENDING_VEHICLE_LABEL"
+          "status": "SOURCE_REVISION_SCOPE_DIFFERENCE_RECONCILED_PLACARD_REQUIRED",
+          "resolution": "2010, 2012 and 2015 Toyota Wish owner manuals are separate production-period revisions, not contradictory specifications for the same build. 2010 manual lists 195/65R15 at 220 kPa FF / 230 kPa 4WD; 2012 manual lists 230/240 kPa; 2015 manual confirms front 230/240 kPa but rear cell was not extracted. Use vehicle build date and door placard for final application.",
+          "source_revisions": [
+            {
+              "source_id": "toyota_wish_om_2010",
+              "period": "2010-06 to 2012-04",
+              "locator": "p.319"
+            },
+            {
+              "source_id": "toyota_wish_om_2012",
+              "period": "2012-04 to 2015-04",
+              "locator": "p.352"
+            },
+            {
+              "source_id": "toyota_wish_om_2015",
+              "period": "2015-05 to 2017-11",
+              "locator": "p.363"
+            }
+          ]
         }
       ],
       "unresolved": [
-        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators."
+        "Field-level page/table locators need source-document extraction; release-level URLs are retained as locators.",
+        "The 2015 manual front-pressure values align with the 2012 revision; rear pressure for 195/65R15 remains null until the original table cell or vehicle placard is inspected."
       ]
     },
     "specs_configuration": {

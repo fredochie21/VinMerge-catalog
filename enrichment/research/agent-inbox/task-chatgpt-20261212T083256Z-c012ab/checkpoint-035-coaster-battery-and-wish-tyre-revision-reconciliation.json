@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "checkpoint_id": "TOYOTA_COASTER_BATTERY_REVISION_AND_WISH_TYRE_REVISION_RECONCILIATION_035_2026-12-12",
+  "branch": "research/secondary-chatgpt-toyota12-20261212",
+  "base_head": "397f7efaf636e193967912b316d71be0f4c9d6ff",
+  "resolutions": {
+    "coaster_battery": "The 700A figure is a historical manufacturer catalogue revision, not a live conflict; current 2026 Y5 105D31R specification is 655A SAE.",
+    "wish_tyres": "2010, 2012 and 2015 owner-manual pressures are revision-scoped by production period. They are not conflicting values for one vehicle. Build date and actual door placard remain necessary."
+  },
+  "remaining": [
+    "Original 2015 Wish 195/65R15 rear pressure cell not extracted; leave null until page image/placard verified.",
+    "Current 105D31R physical label, terminal layout and paired-battery installation still require vehicle inspection."
+  ],
+  "controls": {
+    "shared_ledgers_modified": false,
+    "other_assignments_modified": false,
+    "task_queue_modified": false,
+    "canonical_master_modified": false,
+    "production_modified": false,
+    "main_modified": false,
+    "ci_configuration_modified": false,
+    "pr_created": false,
+    "merged": false
+  }
+}
