@@ -7,7 +7,7 @@
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
   "latest_checkpoint_commit": "866db10baf041030467f5f9c17aedbfe2680cecc",
-  "generated_at": "2026-12-13T16:55:00Z",
+  "generated_at": "2026-12-13T10:48:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 101,
-    "part_number_reference_records": 111,
-    "fitment_candidate_records": 103,
+    "component_product_records": 102,
+    "part_number_reference_records": 113,
+    "fitment_candidate_records": 104,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -149,8 +149,8 @@
       "identifiers": [
         "WBAFE82080LJ52269"
       ],
-      "component_records": 6,
-      "fitment_candidates": 6,
+      "component_records": 7,
+      "fitment_candidates": 7,
       "verified_fitments": 0,
       "image_assets": 0,
       "identity": "FE82 / E70 X5 4.8i / N62N type-code supported; exact full VIN data card and production build pending"
@@ -1307,6 +1307,29 @@
       "oem_reference": "41161-4BT0A",
       "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
       "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X5_E70_LEFT_AIR_FILTER_13717548897",
+      "component_name": "Left air filter element",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "OEM",
+          "value": "13 71 7 548 897",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "AFTERMARKET",
+          "issuer": "MANN-FILTER",
+          "value": "C 3090",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "BMW X5 E70 4.8i / N62B48B configuration; left side; exact VIN/FE82 production check pending",
+      "source": "MANN-FILTER C 3090 application catalogue and 2024–2026 OE cross-reference list",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
     }
