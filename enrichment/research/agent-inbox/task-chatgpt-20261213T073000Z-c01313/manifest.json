@@ -6,8 +6,8 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "60d9540340457aad0b4a0b4056607acd13b52985",
-  "generated_at": "2026-12-13T07:58:00Z",
+  "latest_checkpoint_commit": "e31ee6a11d892ac80dab1cf7baab367a5818080c",
+  "generated_at": "2026-12-13T08:20:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 4,
-    "part_number_reference_records": 5,
-    "fitment_candidate_records": 5,
+    "component_product_records": 7,
+    "part_number_reference_records": 10,
+    "fitment_candidate_records": 8,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -127,22 +127,22 @@
       "identifiers": [
         "ZE2-1219160"
       ],
-      "component_records": 0,
-      "fitment_candidates": 0,
+      "component_records": 1,
+      "fitment_candidates": 1,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "ZE2 hybrid family; exact IMA/transaxle details pending"
+      "identity": "ZE2 / LDA-MF6 candidate; oil-filter candidate; exact grade and IMA configuration pending"
     },
     {
       "canonical_model_id": "NISSAN_X_TRAIL",
       "identifiers": [
         "NT32-510858"
       ],
-      "component_records": 0,
-      "fitment_candidates": 0,
+      "component_records": 2,
+      "fitment_candidates": 2,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "NT32 / MR20DD candidate; exact grade/drivetrain/CVT pending"
+      "identity": "NT32 / MR20DD candidate; oil filter and spark plug candidates; exact grade/drivetrain/CVT pending"
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER",
@@ -215,6 +215,47 @@
       "source": "Toyota EPC-derived PartSouq FJA300 diagram",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_OIL_FILTER_1520865F0A",
+      "component_name": "Engine oil filter assembly",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        "15208-65F0A",
+        "AY100-NS004",
+        "52009-AK012"
+      ],
+      "fitment_candidate": "NT32 / MR20DD",
+      "source": "PartSouq Nissan EPC-derived T32 diagram and HKS NT32 application chart",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_SPARK_PLUG_224011VA1C",
+      "component_name": "Spark plug",
+      "category_code": "IGNITION",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        "22401-1VA1C"
+      ],
+      "fitment_candidate": "NT32 / MR20DD",
+      "source": "Fitment Lab NT32 maintenance cross-reference",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_INSIGHT_ZE2_OIL_FILTER_15400RTA004",
+      "component_name": "Engine oil filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        "15400-RTA-004"
+      ],
+      "fitment_candidate": "ZE2 / LDA-MF6",
+      "source": "Fitment Lab ZE2 maintenance cross-reference",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
@@ -226,7 +267,10 @@
     "Nissan NT32 CVT code and 2WD/4WD applicability unresolved.",
     "Toyota FJA300 exact model code, destination market, grade, steering side and transmission assembly unresolved.",
     "No supersession chain independently verified.",
-    "No commercially cleared component photographs acquired; licensing and attribution evidence required."
+    "No commercially cleared component photographs acquired; licensing and attribution evidence required.",
+    "Nissan NT32 oil-filter references 15208-65F0A and AY100-NS004 are not reconciled as identical/superseding numbers; HKS 52009-AK012 remains a pending alternative.",
+    "Nissan NT32 spark plug 22401-1VA1C is a secondary-source candidate with a broad 108-variant application range; exact frame/grade validation remains open.",
+    "Honda ZE2 oil filter 15400-RTA-004 is a secondary-source candidate; Honda EPC and exact grade validation remain open."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -252,6 +296,17 @@
     "part-number-references/REF-1567452010-TOYOTA-OEM.json",
     "part-fitments/FIT-FJA300-9091510010-CANDIDATE.json",
     "part-fitments/FIT-FJA300-9040419015-CANDIDATE.json",
-    "part-fitments/FIT-FJA300-1567452010-CANDIDATE.json"
+    "part-fitments/FIT-FJA300-1567452010-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_OIL_FILTER_1520865F0A.json",
+    "parts-products/NISSAN_XTRAIL_NT32_SPARK_PLUG_224011VA1C.json",
+    "parts-products/HONDA_INSIGHT_ZE2_OIL_FILTER_15400RTA004.json",
+    "part-number-references/REF-NISSAN-1520865F0A-OEM.json",
+    "part-number-references/REF-NISSAN-AY100NS004-OEM-CANDIDATE.json",
+    "part-number-references/REF-HKS-52009AK012-ALTERNATIVE.json",
+    "part-number-references/REF-NISSAN-224011VA1C-OEM-CANDIDATE.json",
+    "part-number-references/REF-HONDA-15400RTA004-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-1520865F0A-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-224011VA1C-CANDIDATE.json",
+    "part-fitments/FIT-HONDA-ZE2-15400RTA004-CANDIDATE.json"
   ]
 }
