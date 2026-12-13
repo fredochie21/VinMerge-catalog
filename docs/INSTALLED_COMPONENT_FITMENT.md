@@ -20,3 +20,15 @@ Nissan Serena MR20: distinguish generations, hybrid architecture, exact gearbox 
 assembly identification, connectors, controller, drivetrain and OEM fluid procedure.
 MR20 alone does not select a transmission; do not assert a specific Serena gearbox
 code or interchange until credible configuration-specific evidence exists.
+
+## Evidence handoff
+Use `python scripts/component_evidence_handoff.py --out /tmp/dds-component-intake.json`.
+The intake exporter validates canonical membership, exact component and assembly numbers,
+manufacturer, hybrid state, scoped service procedure/capacity basis and trustworthy source types.
+Each complete claim is emitted only as pending DDS admin intake; independent review is mandatory.
+The all-model overlay now counts evidence records without treating them as verified coverage.
+The Nissan C26 public manufacturer service-data lead is retained in research because the exact
+installed component code and assembly are missing. It is explicitly not a fluid recommendation
+for the founder's Serena. ZF service information 50145 EN (03.2023) likewise differentiates
+transmission and pan variants; investigate an exact assembly before generating a DDS intake.
+Source: https://aftermarket.zf.com/app/controller/ti/download/Binary/5a709c41-c80e-11ed-a2f4-00505690da53.pdf#page=2

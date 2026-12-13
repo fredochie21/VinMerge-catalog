@@ -3,39 +3,387 @@
   "title": "VinMerge component identity and interchange evidence",
   "type": "object",
   "additionalProperties": false,
-  "required": ["canonical_model_id", "component_category", "configuration_scope", "engine_code", "transmission_code", "assembly_number", "hybrid", "relationship", "status", "evidence"],
+  "required": [
+    "canonical_model_id",
+    "component_category",
+    "configuration_scope",
+    "engine_code",
+    "transmission_code",
+    "assembly_number",
+    "hybrid",
+    "relationship",
+    "status",
+    "evidence"
+  ],
   "properties": {
-    "canonical_model_id": {"type":"string","minLength":1},
-    "component_category":{"enum":["engine","gearbox","transfer_case","differential","ecu","other"]},
-    "configuration_scope":{"enum":["factory","donor","installed_observation"]},
-    "engine_code":{"type":["string","null"],"minLength":1},
-    "transmission_code":{"type":["string","null"],"minLength":1},
-    "assembly_number":{"type":["string","null"],"minLength":1},
-    "hybrid":{"enum":["hybrid","non_hybrid","unknown"]},
-    "relationship":{"enum":["identity_only","direct_replacement","conditional","conversion_candidate","incompatible","unknown"]},
-    "replacement_assembly_number":{"type":["string","null"],"minLength":1},
-    "constraints":{"type":"object","properties":{
-      "market":{"type":"string"},"production_range":{"type":"string"},"drivetrain":{"type":"string"},
-      "controller":{"type":"string"},"connectors":{"type":"string"},"mounts":{"type":"string"},
-      "ratio":{"type":"string"},"hybrid_architecture":{"type":"string"},"installation_requirements":{"type":"string"}
-    },"additionalProperties":false},
-    "maintenance":{"type":"object","properties":{"fluid_specification":{"type":"string"},"capacity":{"type":"string"},"procedure_reference":{"type":"string"}},"additionalProperties":false},
-    "status":{"enum":["gap","pending_review","verified","rejected"]},
-    "evidence":{"type":"array","items":{"type":"object","required":["source_reference","claim","source_type"],"additionalProperties":false,"properties":{
-      "source_reference":{"type":"string","minLength":1},"claim":{"type":"string","minLength":1},
-      "source_type":{"enum":["manufacturer","manufacturer_parts_catalogue","manufacturer_service_manual","reviewed_technical_source","component_label"]}
-    }}},
-    "reviewed_by":{"type":"string","minLength":1}
+    "canonical_model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "component_category": {
+      "enum": [
+        "engine",
+        "gearbox",
+        "transfer_case",
+        "differential",
+        "ecu",
+        "other"
+      ]
+    },
+    "configuration_scope": {
+      "enum": [
+        "factory",
+        "donor",
+        "installed_observation"
+      ]
+    },
+    "engine_code": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "transmission_code": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "assembly_number": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "hybrid": {
+      "enum": [
+        "hybrid",
+        "non_hybrid",
+        "unknown"
+      ]
+    },
+    "relationship": {
+      "enum": [
+        "identity_only",
+        "direct_replacement",
+        "conditional",
+        "conversion_candidate",
+        "incompatible",
+        "unknown"
+      ]
+    },
+    "replacement_assembly_number": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "constraints": {
+      "type": "object",
+      "properties": {
+        "market": {
+          "type": "string"
+        },
+        "production_range": {
+          "type": "string"
+        },
+        "drivetrain": {
+          "type": "string"
+        },
+        "controller": {
+          "type": "string"
+        },
+        "connectors": {
+          "type": "string"
+        },
+        "mounts": {
+          "type": "string"
+        },
+        "ratio": {
+          "type": "string"
+        },
+        "hybrid_architecture": {
+          "type": "string"
+        },
+        "installation_requirements": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "maintenance": {
+      "type": "object",
+      "properties": {
+        "fluid_specification": {
+          "type": "string"
+        },
+        "capacity": {
+          "type": "string"
+        },
+        "procedure_reference": {
+          "type": "string"
+        },
+        "capacity_basis": {
+          "enum": [
+            "dry_fill",
+            "drain_refill",
+            "service_fill",
+            "procedure_level_check"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "status": {
+      "enum": [
+        "gap",
+        "pending_review",
+        "verified",
+        "rejected"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_reference",
+          "claim",
+          "source_type"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source_reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_type": {
+            "enum": [
+              "manufacturer",
+              "manufacturer_parts_catalogue",
+              "manufacturer_service_manual",
+              "reviewed_technical_source",
+              "component_label"
+            ]
+          }
+        }
+      }
+    },
+    "reviewed_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "manufacturer": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "replacement_manufacturer": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "replacement_component_code": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "replacement_hybrid": {
+      "enum": [
+        "hybrid",
+        "non_hybrid",
+        "unknown"
+      ]
+    }
   },
-  "allOf":[
-    {"if":{"properties":{"status":{"const":"verified"}}},"then":{
-      "required":["reviewed_by","constraints"],
-      "properties":{"configuration_scope":{"enum":["factory","donor"]},"assembly_number":{"type":"string","minLength":1},"hybrid":{"enum":["hybrid","non_hybrid"]},"evidence":{"minItems":1,"contains":{"properties":{"source_type":{"enum":["manufacturer","manufacturer_parts_catalogue","manufacturer_service_manual","reviewed_technical_source"]}}}},"relationship":{"not":{"const":"unknown"}},"constraints":{"minProperties":1}}
-    }},
-    {"if":{"properties":{"relationship":{"const":"direct_replacement"},"status":{"const":"verified"}}},"then":{
-      "required":["replacement_assembly_number","constraints"],
-      "properties":{"replacement_assembly_number":{"type":"string","minLength":1},"constraints":{"required":["drivetrain","controller","connectors","mounts","ratio","hybrid_architecture"]}}
-    }},
-    {"if":{"required":["maintenance"],"properties":{"status":{"const":"verified"}}},"then":{"properties":{"maintenance":{"required":["fluid_specification","capacity","procedure_reference"]}}}}
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reviewed_by",
+          "constraints",
+          "manufacturer"
+        ],
+        "properties": {
+          "configuration_scope": {
+            "enum": [
+              "factory",
+              "donor"
+            ]
+          },
+          "assembly_number": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hybrid": {
+            "enum": [
+              "hybrid",
+              "non_hybrid"
+            ]
+          },
+          "evidence": {
+            "minItems": 1,
+            "contains": {
+              "properties": {
+                "source_type": {
+                  "enum": [
+                    "manufacturer",
+                    "manufacturer_parts_catalogue",
+                    "manufacturer_service_manual",
+                    "reviewed_technical_source"
+                  ]
+                }
+              }
+            }
+          },
+          "relationship": {
+            "not": {
+              "const": "unknown"
+            }
+          },
+          "constraints": {
+            "minProperties": 1,
+            "required": [
+              "market",
+              "production_range",
+              "drivetrain",
+              "hybrid_architecture"
+            ]
+          },
+          "manufacturer": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "relationship": {
+            "const": "direct_replacement"
+          },
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "replacement_assembly_number",
+          "constraints",
+          "replacement_manufacturer",
+          "replacement_component_code",
+          "replacement_hybrid"
+        ],
+        "properties": {
+          "replacement_assembly_number": {
+            "type": "string",
+            "minLength": 1
+          },
+          "constraints": {
+            "required": [
+              "drivetrain",
+              "controller",
+              "connectors",
+              "mounts",
+              "ratio",
+              "hybrid_architecture"
+            ]
+          },
+          "replacement_hybrid": {
+            "enum": [
+              "hybrid",
+              "non_hybrid"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "maintenance"
+        ],
+        "properties": {
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "maintenance": {
+            "required": [
+              "fluid_specification",
+              "capacity",
+              "procedure_reference",
+              "capacity_basis"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          },
+          "component_category": {
+            "const": "engine"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "engine_code": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          },
+          "component_category": {
+            "const": "gearbox"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "transmission_code": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
   ]
 }
