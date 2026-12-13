@@ -42,19 +42,29 @@
     {
       "input_identifier": "WBAFE82080LJ52269",
       "identifier_type": "VIN",
-      "canonical_model_id": "BMW_7_SERIES",
+      "canonical_model_id": "BMW_X5",
       "make": "BMW",
-      "model": "7 Series",
-      "generation_candidate": null,
-      "identity_status": "CANDIDATE_ONLY_EXACT_DECODE_REQUIRED",
-      "engine_candidate": null,
-      "transmission": "UNRESOLVED",
-      "notes": "A historical vehicle register contains a BMW 728 chassis prefix WBAFE820, but it does not identify this supplied full VIN. Do not infer year, engine, generation or trim from that partial match.",
+      "model": "X5",
+      "generation_candidate": "E70",
+      "identity_status": "MODEL_TYPE_SUPPORTED_EXACT_VIN_BUILD_PENDING",
+      "engine_candidate": "N62N / N62B48B 4.8L V8 candidate",
+      "transmission": "Automatic; exact gearbox code pending",
+      "notes": "BMW parts-catalogue lookup for supplied FE82 type code identifies X5 4.8i E70 with N62N. BMW UK parts catalogue lists FE82 E70 X5 4.8i production 2006-05 to 2010-01. The supplied full VIN has not been independently decoded in BMW AIR/ETK; retain exact build date, engine serial, market and gearbox as pending.",
       "evidence": [
         {
-          "url": "https://govdocs.sinarproject.org/documents/state-governments/johor/government-of-johore-gazette/jgn025y2008.pdf",
-          "source": "Johor Gazette listing BMW 728 with WBAFE820 partial chassis",
-          "status": "WEAK_PARTIAL_MATCH"
+          "url": "https://shop.bmw.co.uk/product/genuine-oil-filter-element-11-42-7-542-021",
+          "source": "BMW UK genuine oil-filter product application table; explicitly lists X5 E70 4.8i N62N FE82",
+          "status": "BMW_MANUFACTURER_CATALOGUE_TYPE_CODE"
+        },
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/vehicle?c=BMW&cid=&q=WBAFE82020LJ52249",
+          "source": "PartSouq BMW catalogue for adjacent FE82 VIN; lists X5 4.8i E70 N62N FE82",
+          "status": "EPC_DERIVED_ADJACENT_VIN_NOT_EXACT"
+        },
+        {
+          "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/hu823x_mann-filter.html",
+          "source": "MANN-FILTER HU823x lists X5 E70 4.8i / N62B48B, 11/2006–06/2010",
+          "status": "AFTERMARKET_MANUFACTURER_APPLICATION"
         }
       ]
     },
@@ -65,10 +75,10 @@
       "make": "MERCEDES_BENZ",
       "model": "C-Class",
       "generation_candidate": "W204",
-      "identity_status": "MODEL_FAMILY_SUPPORTED_VARIANT_PENDING",
+      "identity_status": "MODEL_TYPE_SUPPORTED_VARIANT_PENDING",
       "engine_candidate": "204.252 application candidate; exact engine unresolved",
       "transmission": "UNRESOLVED",
-      "notes": "The 204 series is C-Class. Secondary application data associates 204.252 with C-Class estate applications; exact body and powertrain must be resolved against Mercedes EPC/VIN data.",
+      "notes": "Type 204.252 is a W204 C-Class derivative. Existing MANN application candidate requires exact EPC confirmation of body, engine and gearbox; do not infer 204.252 engine from the type number alone.",
       "evidence": [
         {
           "url": "https://en.cebia.com/detailArticle/mercedes-benz-vin-decoder",
@@ -89,20 +99,20 @@
       "make": "MERCEDES_BENZ",
       "model": "GLE / earlier M-Class",
       "generation_candidate": "W166",
-      "identity_status": "MODEL_VARIANT_SUPPORTED_EXACT_VIN_PENDING",
-      "engine_candidate": "166.075 / M157 DE 55 LA candidate",
-      "transmission": "7G-Tronic family candidate; exact code unresolved",
-      "notes": "Secondary application data maps model code 166.075 to GLE 63 AMG S 4MATIC with M157. Do not promote this to exact VIN applicability until Mercedes EPC/VIN decode confirms the type code.",
+      "identity_status": "MODEL_TYPE_CODE_CONFIRMED_FULL_VIN_BUILD_PENDING",
+      "engine_candidate": "M157.982 5.5L V8 biturbo (166.075 type-code application)",
+      "transmission": "722.9 / 7G-Tronic family; exact transmission number pending",
+      "notes": "Mercedes-Benz historical model designation document maps type 166.075 to AMG GLE 63 S 4MATIC, engine 157.982, transmission 722.9. This supports the AMG variant at type-code level; exact VIN build, engine serial and transmission number remain to be decoded before assigning VIN-exact components.",
       "evidence": [
         {
-          "url": "https://imcar.com.ua/en/ml-gle/w166/",
-          "source": "W166 ML/GLE application listing for 166.075",
-          "status": "SECONDARY_VARIANT_REFERENCE"
+          "url": "https://dam.oneweb.mercedes-benz.com/api/public/content/18ceb756-310e-4a47-ad2c-6156e6d6676a-modeldesignationhistoricaldocument__83ba4b97-7201-4346-91e5-561ba73a3ba0.pdf?v=bcb2b63e#page=2",
+          "source": "Mercedes-Benz historical model designation document, type 166.075 / M157.982 / 722.9",
+          "status": "MANUFACTURER_MODEL_DESIGNATION"
         },
         {
-          "url": "https://en.cebia.com/detailArticle/mercedes-benz-vin-decoder",
-          "source": "Mercedes 166 series mapping to GLE / earlier M-Class",
-          "status": "SECONDARY_MODEL_SERIES_REFERENCE"
+          "url": "https://www.lastvin.com/vin/a8NMV2orjOkKEQln9",
+          "source": "LastVIN record for adjacent WDC1660752A855193 AMG GLE 63 S 4MATIC",
+          "status": "SECONDARY_NEARBY_VIN_NOT_EXACT"
         }
       ]
     },
@@ -113,20 +123,20 @@
       "make": "MERCEDES_BENZ",
       "model": "C-Class",
       "generation_candidate": "W203",
-      "identity_status": "IDENTIFIER_PREFIX_CONFLICT_REQUIRES_OEM_CHECK",
+      "identity_status": "TYPE_CODE_SUPPORTED_FULL_VIN_PENDING",
       "engine_candidate": "203.046 / M271 Kompressor candidate",
       "transmission": "UNRESOLVED",
-      "notes": "The 203.046 type code is listed for C180 Kompressor W203, but supplied WDC prefix differs from the expected WDD passenger-car VIN pattern. Treat as a possible identifier transcription/namespace conflict; no fitment until the full VIN is checked.",
+      "notes": "Type code 203.046 is independently recorded on WDC-prefixed Mercedes C180 Kompressor W203 VINs, including Japanese-market examples with M271 and 5-speed automatic. The WDC prefix therefore is not itself proof of a transcription error. Exact supplied full VIN and engine/gearbox remain unverified; no exact fitment.",
       "evidence": [
         {
-          "url": "https://imcar.com.ua/en/c-class/w203/",
-          "source": "W203 application listing for 203.046 C180 Kompressor",
-          "status": "SECONDARY_VARIANT_REFERENCE"
+          "url": "https://www.lastvin.com/vin/r1M9Wdwr94jXAqgNv",
+          "source": "LastVIN record for WDC2030462R241396, C180 Kompressor type 203.046, M271, Japan",
+          "status": "SECONDARY_EXACT_TYPE_AND_WMI_PATTERN"
         },
         {
-          "url": "https://en.cebia.com/detailArticle/mercedes-benz-vin-decoder",
-          "source": "Mercedes WMI/model-series decoding guidance",
-          "status": "SECONDARY_IDENTIFIER_REFERENCE"
+          "url": "https://www.lastvin.com/vin/KB3ag2WemRQQdR79V",
+          "source": "LastVIN record for WDC2030462R217132, C180 Kompressor type 203.046, M271, Japan",
+          "status": "SECONDARY_EXACT_TYPE_AND_WMI_PATTERN"
         }
       ]
     },
@@ -161,10 +171,10 @@
       "make": "HONDA",
       "model": "Fit Shuttle",
       "generation_candidate": "GG7 / 2011-2015",
-      "identity_status": "CHASSIS_FAMILY_SUPPORTED_POWERTRAIN_CANDIDATE",
+      "identity_status": "EXACT_FRAME_RANGE_CONFIRMED_MODEL_VARIANT_PENDING",
       "engine_candidate": "L15A 1.5L petrol candidate",
       "transmission": "CVT candidate",
-      "notes": "GG7 identifies the non-hybrid Fit Shuttle family. Secondary application references identify DBA-GG7, L15A 1,496 cc, 2WD/CVT. Confirm exact grade and EPC part applications by frame number.",
+      "notes": "The exact serial GG7-3008589 lies within the official Japanese MLIT recall range DBA-GG7 Honda Fit Shuttle GG7-3006716 to GG7-3009388 (2012-01-06 to 2012-06-08). This independently confirms Honda Fit Shuttle as manufacturer/model for this frame. Grade, L15A suffix and CVT remain EPC-pending.",
       "evidence": [
         {
           "url": "https://fitment.tokyo/en/cars/honda/fit-shuttle/gg7",
@@ -175,6 +185,11 @@
           "url": "https://www.advicsaftermarket.co.jp/pdf/ROTOR210331.pdf#page=106",
           "source": "ADVICS Fit Shuttle GG7 application row",
           "status": "AFTERMARKET_APPLICATION"
+        },
+        {
+          "url": "https://www.mlit.go.jp/common/001118350.pdf#page=2",
+          "source": "Japan MLIT official recall table: Honda DBA-GG7 Fit Shuttle chassis range GG7-3006716–3009388",
+          "status": "OEM_GOVERNMENT_RECALL_RECORD_EXACT_FRAME_RANGE"
         }
       ]
     },
