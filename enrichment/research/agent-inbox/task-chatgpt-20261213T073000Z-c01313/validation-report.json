@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T14:08:00Z",
+  "generated_at": "2026-12-13T14:25:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -240,6 +240,17 @@
       "status": "PASS_SOURCE_METADATA_ONLY",
       "records": 4,
       "notes": "Four Commons sources have explicit CC BY-SA terms and attribution metadata; binaries, derivatives and checksums not yet acquired, so image coverage remains zero."
+    },
+    {
+      "name": "Honda Fit Shuttle GG7 component batch",
+      "status": "PENDING_SCHEMA_VALIDATION",
+      "records": 11,
+      "breakdown": {
+        "product": 3,
+        "part_number_reference": 4,
+        "fitment": 4
+      },
+      "notes": "Three draft product records (air filter and two RHD wiper blades), four pending references and four pending fitments including a shared Honda oil-filter product fitment."
     }
   ],
   "not_run": [
@@ -248,11 +259,11 @@
     "Image binary download, WebP conversion, image checksum generation and ZIP packaging (source metadata committed; binary acquisition unavailable in current execution environment)."
   ],
   "result_summary": {
-    "product_records": 73,
-    "part_number_references": 78,
-    "fitment_candidates": 74,
+    "product_records": 76,
+    "part_number_references": 82,
+    "fitment_candidates": 78,
     "verified_fitments": 0,
-    "commercially_cleared_component_images": 0,
+    "commercially_cleared_images": 0,
     "model_specific_component_coverage": 9,
     "unresolved_vehicle_identity_escalations": 11
   },
