@@ -2971,9 +2971,10 @@
     {
       "id": "FRAME-HONDA-GP2-011",
       "identifier": "GP2-3121143",
-      "disposition": "HYBRID_POWERTRAIN_FAMILY_CONFIRMED_GRADE_AND_ASSEMBLIES_BLOCKED",
+      "disposition": "EXACT_FRAME_RANGE_CONFIRMED_HYBRID_GRADE_AND_ASSEMBLIES_BLOCKED",
       "findings": [
-        "Honda official factbook supports GP2/LDA-MF6/MF6 IMA 10kW/100V; do not transfer GG7 petrol or assume ZE2 assemblies interchangeable."
+        "Honda official factbook supports GP2/LDA-MF6/MF6 IMA 10kW/100V; do not transfer GG7 petrol or assume ZE2 assemblies interchangeable.",
+        "Japan MLIT official recall notice includes exact GP2-3121143 within DBA-GP2 Fit Shuttle range GP2-3100001–GP2-3123972 (2012-06-14 to 2012-12-28); frame-family identity is now manufacturer/government-range confirmed, while grade and hybrid assemblies remain pending."
       ],
       "access_gate": [
         "Honda GP2 EPC battery/IPU, inverter, motor serial, transaxle and grade."
@@ -3016,6 +3017,12 @@
       "url": "https://en.nbd.ltd/trader/info/NBDDIY325021610",
       "source": "NBD trade-data listing",
       "limitation": "VJA300-4057096 with V35A is not the supplied FJA300 prefix; secondary trade record only."
+    },
+    {
+      "identifier": "Honda_GP2_exact_frame_range",
+      "url": "https://www.mlit.go.jp/common/001159011.pdf#page=3",
+      "source": "Japan MLIT official recall table for DBA-GP2 Fit Shuttle",
+      "limitation": "Confirms frame family/range, not exact grade, battery/IPU, motor serial or transaxle."
     }
   ],
   "current_head_ci": {
@@ -3056,5 +3063,5 @@
     "protected_merge": false,
     "pr24_assets_duplicated": false
   },
-  "result": "AUDIT_COMPLETE_WITH_ACCESS_DEPENDENT_OEM_EPC_GATES"
+  "result": "AUDIT_COMPLETE_WITH_ACCESS_DEPENDENT_OEM_EPC_GATES; GP2 FRAME RANGE CONFIRMED"
 }
