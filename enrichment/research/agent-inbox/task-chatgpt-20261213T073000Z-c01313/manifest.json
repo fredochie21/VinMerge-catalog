@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "worker": "chatgpt-secondary-model-component-population",
+  "repository": "fredochie21/VinMerge-catalog",
+  "branch": "research/secondary-gpt-model-components-20261213",
+  "base_branch": "main",
+  "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
+  "latest_checkpoint_commit": "f62f8a394c5460465b8ebcfa261279ee628189c9",
+  "generated_at": "2026-12-13T07:45:00Z",
+  "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
+  "production_eligible": false,
+  "reservation": {
+    "canonical_model_ids": [
+      "BMW_X1",
+      "BMW_7_SERIES",
+      "MERCEDES_BENZ_C_CLASS",
+      "MERCEDES_BENZ_GLE",
+      "LAND_ROVER_DISCOVERY",
+      "HONDA_FIT_SHUTTLE",
+      "HONDA_INSIGHT",
+      "NISSAN_X_TRAIL",
+      "TOYOTA_LAND_CRUISER"
+    ],
+    "supplied_identifiers": [
+      "WBAVL32020VN78595",
+      "WBAFE82080LJ52269",
+      "WDD2042522F157989",
+      "WDC1660752A848050",
+      "WDC2030462R214232",
+      "SALRA2AKXHA011263",
+      "GG7-3008589",
+      "ZE2-1219160",
+      "NT32-510858",
+      "FJA300-4057096",
+      "GP2-3121143"
+    ],
+    "existing_reservations_preserved": [
+      "task-gemini-20261210T063739Z-ffe45f",
+      "task-gemini-20261212T151348Z-c862e3",
+      "task-chatgpt-20261212T083256Z-c012ab",
+      "task-chatgpt-20261212T100731Z-a3c91e"
+    ],
+    "overlap_note": "No canonical model ID in this assignment overlaps the existing Gemini, Toyota-12 or Honda-3 queue reservations. Nissan X-Trail appears as a candidate in the JDM image preflight manifest; that worker reported zero images researched and no quota claimed. This checkpoint excludes Nissan X-Trail image acquisition pending coordinator release/reallocation."
+  },
+  "totals": {
+    "canonical_models_reserved": 9,
+    "vehicle_identifiers": 11,
+    "component_product_records": 1,
+    "part_number_reference_records": 2,
+    "fitment_candidate_records": 2,
+    "verified_fitments": 0,
+    "commercially_cleared_component_images": 0,
+    "technical_escalations": 11
+  },
+  "model_counts": [
+    {
+      "canonical_model_id": "BMW_X1",
+      "identifiers": [
+        "WBAVL32020VN78595"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "E84 family candidate; exact engine/gearbox pending"
+    },
+    {
+      "canonical_model_id": "BMW_7_SERIES",
+      "identifiers": [
+        "WBAFE82080LJ52269"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "candidate only; exact model/year/generation pending"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "identifiers": [
+        "WDD2042522F157989",
+        "WDC2030462R214232"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "W204 family candidate; W203 identifier has WMI/VDS conflict"
+    },
+    {
+      "canonical_model_id": "MERCEDES_BENZ_GLE",
+      "identifiers": [
+        "WDC1660752A848050"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "W166 / type 166.075 candidate; exact VIN confirmation pending"
+    },
+    {
+      "canonical_model_id": "LAND_ROVER_DISCOVERY",
+      "identifiers": [
+        "SALRA2AKXHA011263"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "Discovery family candidate; exact platform/engine/gearbox pending"
+    },
+    {
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "identifiers": [
+        "GG7-3008589",
+        "GP2-3121143"
+      ],
+      "component_records": 1,
+      "fitment_candidates": 2,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "GG7 petrol and GP2 hybrid remain separate configurations"
+    },
+    {
+      "canonical_model_id": "HONDA_INSIGHT",
+      "identifiers": [
+        "ZE2-1219160"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "ZE2 hybrid family; exact IMA/transaxle details pending"
+    },
+    {
+      "canonical_model_id": "NISSAN_X_TRAIL",
+      "identifiers": [
+        "NT32-510858"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "NT32 / MR20DD candidate; exact grade/drivetrain/CVT pending"
+    },
+    {
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "identifiers": [
+        "FJA300-4057096"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "FJA300 / F33A-FTV candidate; exact market/grade/transmission code pending"
+    }
+  ],
+  "component_records": [
+    {
+      "canonical_part_id": "HONDA_FRONT_BRAKE_DISC_ROTOR_45251SCC900",
+      "component_name": "Front brake disc rotor",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "OEM",
+          "value": "45251-SCC-900",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "AFTERMARKET",
+          "issuer": "ADVICS",
+          "value": "C6F123J",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidates": [
+        "GG7",
+        "GP2"
+      ],
+      "source": "ADVICS application table page 105 / PDF page 106",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    }
+  ],
+  "evidence_gaps": [
+    "Exact full VIN decoding remains open for all six VIN entries; candidate family mappings must not be promoted to exact variant fitment.",
+    "BMW WBAFE820 model/year/generation is unresolved; partial historical chassis prefix is insufficient.",
+    "WDC203046 WMI/VDS pairing requires Mercedes VIN integrity and EPC review.",
+    "Land Rover SALRA2AKXHA engine/platform/production date unresolved.",
+    "Honda ZE2 and GP2 hybrid battery, inverter, motor and transaxle subassemblies require exact frame-specific Honda EPC/manual evidence.",
+    "Nissan NT32 CVT code and 2WD/4WD applicability unresolved.",
+    "Toyota FJA300 exact model code, destination market, grade, steering side and transmission assembly unresolved.",
+    "No supersession chain independently verified.",
+    "No commercially cleared component photographs acquired; licensing and attribution evidence required."
+  ],
+  "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
+  "integration_instructions": [
+    "Review model-identity-intake.json and technical-escalation-gemini.json before using any variant-specific data.",
+    "Import the DRAFT product and PENDING_REVIEW references/fitments only into a research/staging catalogue; do not promote to production or dealer inventory.",
+    "Confirm Honda EPC fitment and dimensions for 45251-SCC-900 against GG7 and GP2 before marking either fitment VERIFIED.",
+    "Do not add stock, price, quantity, availability, dealer identity or quotation facts from this research package.",
+    "Keep Nissan X-Trail image acquisition excluded until the earlier candidate allocation is explicitly released or reallocated."
+  ],
+  "files": [
+    "model-identity-intake.json",
+    "technical-escalation-gemini.json",
+    "parts-products/HONDA_FRONT_BRAKE_DISC_ROTOR_45251SCC900.json",
+    "part-number-references/REF-HONDA-45251SCC900-OEM.json",
+    "part-number-references/REF-ADVICS-C6F123J.json",
+    "part-fitments/FIT-HONDA-FIT-SHUTTLE-GG7-FRONT-ROTOR-CANDIDATE.json",
+    "part-fitments/FIT-HONDA-FIT-SHUTTLE-GP2-FRONT-ROTOR-CANDIDATE.json"
+  ]
+}
