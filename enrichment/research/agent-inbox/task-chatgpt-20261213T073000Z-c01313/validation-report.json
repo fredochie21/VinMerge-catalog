@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T10:53:00Z",
-  "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "generated_at": "2026-12-13T12:00:00Z",
+  "validation_status": "PASS",
   "checks": [
     {
       "name": "JSON parsing",
@@ -441,6 +441,56 @@
       },
       "errors": 0,
       "method": "Previous 320-record pass retained; eight incremental records across two batches individually validated against the repository schemas with duplicate-ID and referential-integrity checks."
+    },
+    {
+      "name": "Seven-component source-backed product batch plus cross-reference and fitment records",
+      "status": "PASS",
+      "records": 32,
+      "breakdown": {
+        "product": 7,
+        "part_number_reference": 18,
+        "fitment": 7
+      },
+      "method": "All 32 newly created JSON records fetched from branch and checked for required fields, schema version, allowed top-level properties, enums, identifier normalization, manufacturer provenance, fitment constraints, canonical part links and unique IDs. All seven products remain DRAFT; all seven fitments and all 18 references remain PENDING_REVIEW.",
+      "evidence_urls": [
+        "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu514x_mann-filter.html",
+        "https://www.mann-filter.com/en/catalog/search-results/product.html/cuk3461/1_mann-filter.html",
+        "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c3397_mann-filter.html",
+        "https://www.mann-filter.com/en/catalog/search-results/product.html/cuk26028-2_mann-filter.html",
+        "https://www.brempobarts.com/asiapacific/en/catalogue/pad/P50102N",
+        "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cu25038_mann-filter.html",
+        "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cuk25038_mann-filter.html"
+      ],
+      "notes": "Exact VIN-specific option/build gates remain open. No fitment was promoted to VERIFIED."
+    },
+    {
+      "name": "BMW X1 MANN catalogue cross-check and identity discrepancy review",
+      "status": "PASS",
+      "records": 9,
+      "breakdown": {
+        "existing_products_updated": 3,
+        "existing_fitments_updated": 3,
+        "new_part_number_references": 3
+      },
+      "method": "Updated existing BMW X1 oil/air/cabin candidate records with MANN manufacturer catalogue evidence and created three unverified aftermarket leads. MANN lists E84 18i N46B20A for HU815/2x and C1361; CU8430 lists N46 B20 CC/CD/B20 later production. Conflicts with PartsNavigator N46B20B candidate were preserved and no exact VIN fitment promoted.",
+      "evidence_urls": [
+        "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu815/2x_mann-filter.html",
+        "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c1361_mann-filter.html",
+        "https://www.mann-filter.com/ph-en/catalog/search-results/product.html/cu8430_mann-filter.html"
+      ]
+    },
+    {
+      "name": "Cumulative task-scoped structural and duplicate validation",
+      "status": "PASS",
+      "records": 360,
+      "breakdown": {
+        "product": 111,
+        "part_number_reference": 135,
+        "fitment": 113,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "method": "Previous 328-record validation retained; 32 new files individually checked. Total counts include one archived product, two archived references and one rejected fitment. Six existing BMW X1 records were updated without creating duplicate products or fitments. Active counts: 110 products, 133 references, 112 pending fitments; zero verified fitments."
     }
   ],
   "not_run": [
@@ -449,9 +499,9 @@
     "Image binary download, WebP conversion, image checksum generation and ZIP packaging (source metadata committed; binary acquisition unavailable in current execution environment)."
   ],
   "result_summary": {
-    "product_records": 101,
-    "part_number_references": 111,
-    "fitment_candidates": 103,
+    "product_records": 110,
+    "part_number_references": 133,
+    "fitment_candidates": 112,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "model_specific_component_coverage": 9,
