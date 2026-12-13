@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T14:35:00Z",
+  "generated_at": "2026-12-13T15:00:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -276,6 +276,30 @@
       },
       "errors": 0,
       "notes": "Cumulative validated set: previous 211-record PASS plus six BMW X5 products, seven references, six fitments, three Honda GG7 products, four references and four fitments, with four modified archived/rejected audit records revalidated. Active counts are 76 products, 82 references and 78 fitment candidates; archived/rejected records remain included in the total."
+    },
+    {
+      "name": "Nissan NT32 versus HNT32 hybrid architecture",
+      "status": "PASS_MODEL_TYPE_DISTINCTION",
+      "records": 1,
+      "notes": "Nissan Japan official 2018 model/price sheet separates DBA-NT32 non-hybrid from DAA-HNT32 hybrid; HNT32 adds RM31 motor to MR20DD. Exact NT32 build/grade pending."
+    },
+    {
+      "name": "Honda ZE2 / GP2 IMA architecture",
+      "status": "PASS_MODEL_ARCHITECTURE",
+      "records": 2,
+      "notes": "Honda official Insight and Fit Shuttle specifications confirm ZE2 LDA-MF6/MF6 IMA and GP2 LDA-MF6/MF6 IMA, 10kW/100V on Fit Shuttle. Distinct fitment families retained; battery/IPU/transaxle interchange not assumed."
+    },
+    {
+      "name": "Mercedes W204 C230/C250 regional type",
+      "status": "PASS_MODEL_TYPE_ENGINE_FAMILY",
+      "records": 1,
+      "notes": "Mercedes W204 model guide and training material map 204.252 to C230/C250 regional sales designation with M272.921 2.5L V6; exact VIN data card/market badge pending."
+    },
+    {
+      "name": "Gemini BMW N55/N47 incompatible candidate quarantine",
+      "status": "PASS_NO_LINKED_RECORDS",
+      "records": 2,
+      "notes": "PR #23 diff contains no N55/N47 product or fitment records. Explicit escalation notes quarantine VM-B1-002 N55 for FE82 X5 4.8i/N62N and VM-B1-006 N47 for owner-reported X1 sDrive18i petrol; neither is linked to supplied VIN."
     }
   ],
   "not_run": [
