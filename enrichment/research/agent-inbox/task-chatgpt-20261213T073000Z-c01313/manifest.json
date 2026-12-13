@@ -6,8 +6,8 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "5a5a548803bc5aa7ba4930de298df63fdd3f219c",
-  "generated_at": "2026-12-13T09:25:00Z",
+  "latest_checkpoint_commit": "fb2a87d8310503df7590b3ee7b4e0cccf6c69984",
+  "generated_at": "2026-12-13T10:00:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 18,
-    "part_number_reference_records": 23,
-    "fitment_candidate_records": 19,
+    "component_product_records": 33,
+    "part_number_reference_records": 38,
+    "fitment_candidate_records": 34,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -104,11 +104,11 @@
       "identifiers": [
         "SALRA2AKXHA011263"
       ],
-      "component_records": 0,
-      "fitment_candidates": 0,
+      "component_records": 15,
+      "fitment_candidates": 15,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "Discovery family candidate; exact platform/engine/gearbox pending"
+      "identity": "Discovery 5 / L462 2017+ candidate; VIN engine/grade and serial cutoffs pending"
     },
     {
       "canonical_model_id": "HONDA_FIT_SHUTTLE",
@@ -385,6 +385,171 @@
       "source": "MANN-FILTER HU6008/1z application catalogue",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_2L_LR073669",
+      "component_name": "Oil filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "LR073669",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_3SC_LR011279",
+      "component_name": "Oil filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "LR011279",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_3TD_LR013148",
+      "component_name": "Oil filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "LR013148",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_AIR_FILTER_LR011593",
+      "component_name": "Air filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "LR011593",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FUEL_FILTER_2TD_LR103234",
+      "component_name": "Fuel filter",
+      "category_code": "FUEL",
+      "record_status": "DRAFT",
+      "oem_reference": "LR103234",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FUEL_FILTER_3TD_LR041978",
+      "component_name": "Fuel filter",
+      "category_code": "FUEL",
+      "record_status": "DRAFT",
+      "oem_reference": "LR041978",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_SPARK_PLUG_2TP_LR091617",
+      "component_name": "Spark plug",
+      "category_code": "IGNITION",
+      "record_status": "DRAFT",
+      "oem_reference": "LR091617",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_SPARK_PLUG_3SC_LR050998",
+      "component_name": "Spark plug",
+      "category_code": "IGNITION",
+      "record_status": "DRAFT",
+      "oem_reference": "LR050998",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_REAR_BRAKE_PAD_LR108260",
+      "component_name": "Rear brake pad set",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "LR108260",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FRONT_BRAKE_DISC_LR038934",
+      "component_name": "Front brake disc",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "LR038934",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_REAR_BRAKE_DISC_LR033302",
+      "component_name": "Rear brake disc",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "LR033302",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_BRAKE_PAD_WEAR_SENSOR_LR045959",
+      "component_name": "Brake pad wear sensor",
+      "category_code": "ELECTRICAL",
+      "record_status": "DRAFT",
+      "oem_reference": "LR045959",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FRONT_ABS_SENSOR_LR081610",
+      "component_name": "Front ABS wheel-speed sensor",
+      "category_code": "ELECTRICAL",
+      "record_status": "DRAFT",
+      "oem_reference": "LR081610",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_REAR_ABS_SENSOR_LR081609",
+      "component_name": "Rear ABS wheel-speed sensor",
+      "category_code": "ELECTRICAL",
+      "record_status": "DRAFT",
+      "oem_reference": "LR081609",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_WHEEL_BEARING_LR122585",
+      "component_name": "Wheel bearing",
+      "category_code": "SUSPENSION",
+      "record_status": "DRAFT",
+      "oem_reference": "LR122585",
+      "fitment_candidate": "Discovery 5 / L462 2017+; engine/serial-specific constraints recorded separately",
+      "source": "Land Rover Trade Parts Competitive Parts Catalogue April 2021, pages 42-44",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
@@ -403,7 +568,8 @@
     "BMW X1 E84 sDrive18i/N46B20B batch is based on PartsNavigator application data; exact supplied VIN build/grade and BMW EPC confirmation remain outstanding.",
     "BMW WBAFE820 full VIN is not confirmed as E38 728i; the E38/M52B28 oil-filter candidate is not linked to that VIN.",
     "Mercedes W204 204.252/M272.921 oil-filter application is supported by MANN, but exact supplied VIN build and market remain pending.",
-    "Mercedes W166 GLE 63 AMG S/M157.982 MANN HU6008/1 z application is supported, but exact VIN/engine number and OE reference remain pending."
+    "Mercedes W166 GLE 63 AMG S/M157.982 MANN HU6008/1 z application is supported, but exact VIN/engine number and OE reference remain pending.",
+    "Discovery 5 batch contains 15 Land Rover Trade Parts candidates. Exact target engine, market, grade, brake package and current supersessions remain unresolved. The supplied VIN suffix HA011263 may fall within the catalogue's HA999999 serial cutoffs for selected brakes, but the serial convention must be confirmed in Land Rover EPC."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -475,6 +641,51 @@
     "part-number-references/REF-MANN-HU60081Z-ALTERNATIVE.json",
     "part-fitments/FIT-BMW-7-E38-728I-OIL-FILTER-CANDIDATE.json",
     "part-fitments/FIT-MERCEDES-W204-204252-OIL-FILTER-CANDIDATE.json",
-    "part-fitments/FIT-MERCEDES-W166-GLE63S-OIL-FILTER-CANDIDATE.json"
+    "part-fitments/FIT-MERCEDES-W166-GLE63S-OIL-FILTER-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_2L_LR073669.json",
+    "part-number-references/REF-LR-LR073669-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR073669-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_3SC_LR011279.json",
+    "part-number-references/REF-LR-LR011279-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR011279-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_3TD_LR013148.json",
+    "part-number-references/REF-LR-LR013148-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR013148-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_AIR_FILTER_LR011593.json",
+    "part-number-references/REF-LR-LR011593-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR011593-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_FUEL_FILTER_2TD_LR103234.json",
+    "part-number-references/REF-LR-LR103234-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR103234-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_FUEL_FILTER_3TD_LR041978.json",
+    "part-number-references/REF-LR-LR041978-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR041978-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_SPARK_PLUG_2TP_LR091617.json",
+    "part-number-references/REF-LR-LR091617-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR091617-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_SPARK_PLUG_3SC_LR050998.json",
+    "part-number-references/REF-LR-LR050998-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR050998-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_REAR_BRAKE_PAD_LR108260.json",
+    "part-number-references/REF-LR-LR108260-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR108260-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_FRONT_BRAKE_DISC_LR038934.json",
+    "part-number-references/REF-LR-LR038934-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR038934-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_REAR_BRAKE_DISC_LR033302.json",
+    "part-number-references/REF-LR-LR033302-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR033302-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_BRAKE_PAD_WEAR_SENSOR_LR045959.json",
+    "part-number-references/REF-LR-LR045959-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR045959-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_FRONT_ABS_SENSOR_LR081610.json",
+    "part-number-references/REF-LR-LR081610-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR081610-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_REAR_ABS_SENSOR_LR081609.json",
+    "part-number-references/REF-LR-LR081609-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR081609-CANDIDATE.json",
+    "parts-products/LAND_ROVER_DISCOVERY5_L462_WHEEL_BEARING_LR122585.json",
+    "part-number-references/REF-LR-LR122585-OEM-CANDIDATE.json",
+    "part-fitments/FIT-DISCOVERY5-LR122585-CANDIDATE.json"
   ]
 }
