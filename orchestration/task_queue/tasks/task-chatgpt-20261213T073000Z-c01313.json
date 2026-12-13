@@ -21,7 +21,7 @@
   ],
   "created_at": "2026-12-13T07:30:00Z",
   "claimed_at": "2026-12-13T07:30:00Z",
-  "checkpoint_at": "2026-12-13T16:55:00Z",
+  "checkpoint_at": "2026-12-13T10:48:00Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
@@ -30,37 +30,21 @@
     "completed_model_ids": [],
     "next_model_index": 0,
     "partial_evidence": {
-      "component_product_records": 101,
-      "part_number_reference_records": 111,
-      "fitment_candidates": 103,
+      "component_product_records": 102,
+      "part_number_reference_records": 113,
+      "fitment_candidates": 104,
       "verified_fitments": 0,
       "commercially_cleared_images": 0,
       "identity_intake_records": 11,
       "gemini_escalation_records": 11,
-      "schema_checks": "320/320 PASS (102 product incl. 1 archived, 113 references incl. 2 archived, 104 fitments incl. 1 rejected, 1 queue task; zero errors)",
+      "schema_checks": "324/324 PASS (103 product incl. 1 archived, 115 references incl. 2 archived, 105 fitments incl. 1 rejected, 1 queue task; zero errors)",
       "canonical_model_index_membership": "9/9 PASS",
       "lfs_master_payload_retrieved": true,
-      "github_actions_latest": {
-        "visual_ingestion": {
-          "run_id": 49099415043,
-          "status": "success",
-          "head_sha": "866db10baf041030467f5f9c17aedbfe2680cecc"
-        },
-        "phase2": {
-          "run_id": 49099415048,
-          "status": "success",
-          "head_sha": "866db10baf041030467f5f9c17aedbfe2680cecc"
-        },
-        "orchestration": {
-          "run_id": 49099414950,
-          "status": "success",
-          "head_sha": "866db10baf041030467f5f9c17aedbfe2680cecc"
-        }
-      },
+      "github_actions_latest": {},
       "previous_full_ci_checkpoint": "3/3 workflows PASS at commit 4a8ec53b8e340a81537fbe8b94f1c17328dce78d",
       "pull_request": 23,
-      "evidence_head_before_checkpoint_update": "866db10baf041030467f5f9c17aedbfe2680cecc",
-      "status_note": "Nissan NT32 brake expansion adds 10 conditional caliper/seal/baffle candidates on top of 10 air-filter/pad/shoe/hardware candidates. All restricted to 2014 two-row MR20DD 4WD RHD EPC slice; exact target build/seat count pending. Active totals 101 products, 111 references, 103 pending fitments; zero verified.",
+      "evidence_head_before_checkpoint_update": "f2a032e1c4892f8534e53690fb8fdd89f65071d8",
+      "status_note": "Added BMW X5 E70 4.8i/N62B48B left-side air-filter component: BMW OE 13 71 7 548 897 and MANN-FILTER C 3090 independently cross-referenced by MANN manufacturer catalogue. Configuration-level only; exact supplied VIN production date/FE82-specific ETK check remains open. Active totals 102 products, 113 references, 104 pending fitments; zero verified.",
       "identity_reconciliation": {
         "BMW_X5": "WBAFE82080LJ52269; FE82/E70/4.8i/N62N type-code supported; full VIN data card pending",
         "HONDA_FIT_SHUTTLE": "GG7-3008589 exact Honda Fit Shuttle serial range confirmed by MLIT",
@@ -72,11 +56,25 @@
         "fitment": "FIT-BMW-7-E38-728I-OIL-FILTER-CANDIDATE rejected; excluded from sample VIN linkage"
       },
       "image_sources_license_screened": 4,
-      "image_binaries_ingested": 0
+      "image_binaries_ingested": 0,
+      "latest_incremental_batch": {
+        "component_product_records": 1,
+        "part_number_reference_records": 2,
+        "fitment_candidates": 1,
+        "verified_fitments": 0,
+        "canonical_part_id": "BMW_X5_E70_LEFT_AIR_FILTER_13717548897",
+        "reference_ids": [
+          "REF-BMW-X5-13717548897-OEM",
+          "REF-MANN-C3090-BMW-X5-E70-LEFT"
+        ],
+        "fitment_id": "FIT-BMW-X5-E70-N62B48B-LEFT_AIR_FILTER_13717548897",
+        "validation": "JSON/schema required fields, enums, identifier normalization, date-time fields and referential integrity checked; duplicate canonical part ID/reference ID/fitment ID absent."
+      },
+      "completed_model_ids": []
     }
   },
   "evidence_branch": "research/secondary-gpt-model-components-20261213",
-  "evidence_commit": "866db10baf041030467f5f9c17aedbfe2680cecc",
+  "evidence_commit": "f2a032e1c4892f8534e53690fb8fdd89f65071d8",
   "review_required": true,
   "failure_reason": null,
   "output_artifact": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/manifest.json",
