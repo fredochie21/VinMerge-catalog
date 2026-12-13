@@ -6,8 +6,8 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "e31ee6a11d892ac80dab1cf7baab367a5818080c",
-  "generated_at": "2026-12-13T08:20:00Z",
+  "latest_checkpoint_commit": "3dafa9fb3ba373a5f0467bf22c78ab746a299a10",
+  "generated_at": "2026-12-13T08:50:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 7,
-    "part_number_reference_records": 10,
-    "fitment_candidate_records": 8,
+    "component_product_records": 15,
+    "part_number_reference_records": 18,
+    "fitment_candidate_records": 16,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -59,11 +59,11 @@
       "identifiers": [
         "WBAVL32020VN78595"
       ],
-      "component_records": 0,
-      "fitment_candidates": 0,
+      "component_records": 8,
+      "fitment_candidates": 8,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "E84 family candidate; exact engine/gearbox pending"
+      "identity": "E84 sDrive18i / N46B20B application candidate; exact supplied VIN build/market/grade not confirmed"
     },
     {
       "canonical_model_id": "BMW_7_SERIES",
@@ -256,6 +256,94 @@
       "source": "Fitment Lab ZE2 maintenance cross-reference",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X1_E84_OIL_FILTER_11427508969",
+      "component_name": "Oil filter element",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "11427508969",
+      "fitment_candidate": "E84 / N46B20B",
+      "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X1_E84_AIR_FILTER_13717532754",
+      "component_name": "Air filter element",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "13717532754",
+      "fitment_candidate": "E84 / N46B20B",
+      "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X1_E84_CABIN_FILTER_64319313519",
+      "component_name": "Cabin air filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "64319313519",
+      "fitment_candidate": "E84 / N46B20B",
+      "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X1_E84_FUEL_FILTER_16117373514",
+      "component_name": "Fuel filter, in-tank",
+      "category_code": "FUEL",
+      "record_status": "DRAFT",
+      "oem_reference": "16117373514",
+      "fitment_candidate": "E84 / N46B20B",
+      "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X1_E84_FRONT_BRAKE_DISC_34116792219",
+      "component_name": "Front brake disc",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "34116792219",
+      "fitment_candidate": "E84 / N46B20B",
+      "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X1_E84_REAR_BRAKE_DISC_34216864900",
+      "component_name": "Rear brake disc",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "34216864900",
+      "fitment_candidate": "E84 / N46B20B",
+      "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X1_E84_SPARK_PLUG_12122158252",
+      "component_name": "Spark plug",
+      "category_code": "IGNITION",
+      "record_status": "DRAFT",
+      "oem_reference": "12122158252",
+      "fitment_candidate": "E84 / N46B20B",
+      "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_X1_E84_FRONT_BRAKE_PAD_34116780711",
+      "component_name": "Front brake pad set",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "34116780711",
+      "fitment_candidate": "E84 / N46B20B",
+      "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
@@ -270,7 +358,8 @@
     "No commercially cleared component photographs acquired; licensing and attribution evidence required.",
     "Nissan NT32 oil-filter references 15208-65F0A and AY100-NS004 are not reconciled as identical/superseding numbers; HKS 52009-AK012 remains a pending alternative.",
     "Nissan NT32 spark plug 22401-1VA1C is a secondary-source candidate with a broad 108-variant application range; exact frame/grade validation remains open.",
-    "Honda ZE2 oil filter 15400-RTA-004 is a secondary-source candidate; Honda EPC and exact grade validation remain open."
+    "Honda ZE2 oil filter 15400-RTA-004 is a secondary-source candidate; Honda EPC and exact grade validation remain open.",
+    "BMW X1 parts batch is an E84 sDrive18i/N46B20B application candidate from PartsNavigator; exact supplied VIN build/grade and BMW EPC confirmation remain outstanding."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -307,6 +396,30 @@
     "part-number-references/REF-HONDA-15400RTA004-OEM-CANDIDATE.json",
     "part-fitments/FIT-NISSAN-NT32-1520865F0A-CANDIDATE.json",
     "part-fitments/FIT-NISSAN-NT32-224011VA1C-CANDIDATE.json",
-    "part-fitments/FIT-HONDA-ZE2-15400RTA004-CANDIDATE.json"
+    "part-fitments/FIT-HONDA-ZE2-15400RTA004-CANDIDATE.json",
+    "parts-products/BMW_X1_E84_OIL_FILTER_11427508969.json",
+    "part-number-references/REF-BMW-11427508969-OEM-CANDIDATE.json",
+    "part-fitments/FIT-BMW-X1-E84-FILTER-11427508969-11427508969.json",
+    "parts-products/BMW_X1_E84_AIR_FILTER_13717532754.json",
+    "part-number-references/REF-BMW-13717532754-OEM-CANDIDATE.json",
+    "part-fitments/FIT-BMW-X1-E84-FILTER-13717532754-13717532754.json",
+    "parts-products/BMW_X1_E84_CABIN_FILTER_64319313519.json",
+    "part-number-references/REF-BMW-64319313519-OEM-CANDIDATE.json",
+    "part-fitments/FIT-BMW-X1-E84-FILTER-64319313519-64319313519.json",
+    "parts-products/BMW_X1_E84_FUEL_FILTER_16117373514.json",
+    "part-number-references/REF-BMW-16117373514-OEM-CANDIDATE.json",
+    "part-fitments/FIT-BMW-X1-E84-FILTER-16117373514-16117373514.json",
+    "parts-products/BMW_X1_E84_FRONT_BRAKE_DISC_34116792219.json",
+    "part-number-references/REF-BMW-34116792219-OEM-CANDIDATE.json",
+    "part-fitments/FIT-BMW-X1-E84-DISC-34116792219-34116792219.json",
+    "parts-products/BMW_X1_E84_REAR_BRAKE_DISC_34216864900.json",
+    "part-number-references/REF-BMW-34216864900-OEM-CANDIDATE.json",
+    "part-fitments/FIT-BMW-X1-E84-DISC-34216864900-34216864900.json",
+    "parts-products/BMW_X1_E84_SPARK_PLUG_12122158252.json",
+    "part-number-references/REF-BMW-12122158252-OEM-CANDIDATE.json",
+    "part-fitments/FIT-BMW-X1-E84-PLUG-12122158252-12122158252.json",
+    "parts-products/BMW_X1_E84_FRONT_BRAKE_PAD_34116780711.json",
+    "part-number-references/REF-BMW-34116780711-OEM-CANDIDATE.json",
+    "part-fitments/FIT-BMW-X1-E84-PAD-34116780711-34116780711.json"
   ]
 }
