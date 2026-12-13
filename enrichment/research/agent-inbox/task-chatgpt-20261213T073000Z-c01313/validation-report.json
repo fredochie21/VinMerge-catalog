@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T11:10:00Z",
+  "generated_at": "2026-12-13T14:00:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -12,23 +12,26 @@
     {
       "name": "VinMerge product schema",
       "status": "PASS",
-      "records": 68,
+      "records": 74,
       "schema": "schema/vinmerge-parts-product.schema.json",
-      "method": "Deterministic local structural check of required fields, types, enum/const constraints, nested properties, additionalProperties and provenance minimum."
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, nested properties, additionalProperties and provenance minimum.",
+      "notes": "73 active DRAFT product records plus one archived BMW E38 audit record."
     },
     {
       "name": "VinMerge part-number-reference schema",
       "status": "PASS",
-      "records": 73,
+      "records": 80,
       "schema": "schema/vinmerge-part-number-reference.schema.json",
-      "method": "Deterministic local structural check of required fields, types, enum/const constraints, normalized identifier pattern, issuer conditional and nested evidence."
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, normalized identifier pattern, issuer conditional and nested evidence.",
+      "notes": "78 pending active references plus two archived BMW E38 references."
     },
     {
       "name": "VinMerge part-fitment schema",
       "status": "PASS",
-      "records": 69,
+      "records": 75,
       "schema": "schema/vinmerge-part-fitment.schema.json",
-      "method": "Deterministic local structural check of required fields, types, enum/const constraints, fitment/status vocabularies, nested evidence and verified-only conditional."
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, fitment/status vocabularies, nested evidence and verified-only conditional.",
+      "notes": "74 pending candidates plus one rejected BMW E38 fitment retained for audit."
     },
     {
       "name": "Orchestration queue schema",
@@ -195,18 +198,37 @@
         "queue_task": 1
       },
       "errors": 0
+    },
+    {
+      "name": "Coordinator continuation identity reconciliation",
+      "status": "PASS_WITH_OPEN_EXACT_VIN_GATES",
+      "records": 4,
+      "notes": "BMW FE82 routed to BMW_X5; E38 product and references archived and E38 fitment rejected. Honda GG7-3008589 confirmed by official MLIT frame range. Mercedes WDC203046 pattern and 166.075 type designation reconciled; exact supplied VIN data cards remain pending."
+    },
+    {
+      "name": "BMW X5 FE82 component batch",
+      "status": "PENDING_SCHEMA_VALIDATION",
+      "records": 6,
+      "notes": "Six draft product records, seven part-number references including one MANN alternative, and six pending fitment records; exact full VIN and option codes pending."
+    },
+    {
+      "name": "CC-licensed image source rights screening",
+      "status": "PASS_SOURCE_LICENSES_ONLY",
+      "records": 4,
+      "notes": "Four generic representative Commons assets have explicit CC BY-SA licences and attribution recorded. No image binaries downloaded or processed; no image coverage claimed."
     }
   ],
   "not_run": [
     "Local pytest/unit tests were not run; GitHub Actions executed the repository validation and unit-test workflows. DDS PHP/Laravel tests were not run because no DDS files changed.",
-    "Image decoding, WebP optimization, checksum and licence audit — no images ingested."
+    "Image decoding, WebP optimization, checksum and licence audit — no images ingested.",
+    "Image binary download, WebP conversion, image checksum generation and ZIP packaging (source metadata committed; binary acquisition unavailable in current execution environment)."
   ],
   "result_summary": {
-    "product_records": 68,
-    "part_number_references": 73,
-    "fitment_candidates": 69,
+    "product_records": 73,
+    "part_number_references": 78,
+    "fitment_candidates": 74,
     "verified_fitments": 0,
-    "commercially_cleared_images": 0,
+    "commercially_cleared_component_images": 0,
     "model_specific_component_coverage": 9,
     "unresolved_vehicle_identity_escalations": 11
   },
