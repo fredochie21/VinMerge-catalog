@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "generated_at": "2026-12-13T07:36:00Z",
+  "intended_reviewer": "Gemini — independent OEM/EPC technical adjudication",
+  "status": "OPEN_RESEARCH_HANDOFF",
+  "production_eligible": false,
+  "instructions": "Resolve only from manufacturer/OEM EPC, workshop manual, homologation or directly attributable technical documentation. Return exact source URL, document title, page/table, market, production date, engine code, transmission code, and exact applicability. Do not infer interchangeability from shared model names or visual similarity. Keep unresolved items open rather than guessing.",
+  "escalations": [
+    {
+      "id": "VIN-BMW-X1-001",
+      "priority": "HIGH",
+      "identifier": "WBAVL32020VN78595",
+      "canonical_model_id": "BMW_X1",
+      "questions": [
+        "Confirm full VIN decode and BMW type code/production date.",
+        "Confirm E84 body, grade, engine code and gearbox code; determine whether N46B20B applies to this full VIN.",
+        "Retrieve EPC group numbers and exact OEM references for engine, transmission, brake, suspension and electrical components."
+      ],
+      "blocking_fields": [
+        "exact_engine_code",
+        "gearbox_code",
+        "production_date",
+        "type_code",
+        "market",
+        "OEM_part_numbers"
+      ]
+    },
+    {
+      "id": "VIN-BMW-7SERIES-002",
+      "priority": "CRITICAL",
+      "identifier": "WBAFE82080LJ52269",
+      "canonical_model_id": "BMW_7_SERIES",
+      "questions": [
+        "Decode the full VIN; determine whether FE82 is an E23/E32/E38 or other 7-Series type and establish model year.",
+        "Resolve the apparent WBAFE820/728 partial-prefix match against BMW build data; do not use the historical register as proof.",
+        "Confirm engine and transmission before any component population."
+      ],
+      "blocking_fields": [
+        "generation",
+        "type_code",
+        "engine_code",
+        "gearbox_code",
+        "model_year",
+        "market"
+      ]
+    },
+    {
+      "id": "VIN-MB-W204-003",
+      "priority": "HIGH",
+      "identifier": "WDD2042522F157989",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "questions": [
+        "Resolve Mercedes type code 204.252, body variant and exact engine/gearbox from VIN/EPC.",
+        "Confirm whether the VIN is a saloon, estate or other body derivative and identify production phase.",
+        "Return OE part numbers and supersessions for front/rear brakes, suspension and engine service components."
+      ],
+      "blocking_fields": [
+        "model_variant",
+        "body_code",
+        "engine_code",
+        "gearbox_code",
+        "OE_numbers",
+        "supersessions"
+      ]
+    },
+    {
+      "id": "VIN-MB-W166-004",
+      "priority": "CRITICAL",
+      "identifier": "WDC1660752A848050",
+      "canonical_model_id": "MERCEDES_BENZ_GLE",
+      "questions": [
+        "Confirm full VIN maps to type 166.075 and not a neighbouring W166 variant.",
+        "Verify M157 DE 55 LA engine subcode, 4MATIC configuration and exact 7G-Tronic gearbox variant.",
+        "Determine AMG-specific brake, cooling, drivetrain, suspension and electronic module differences versus non-AMG W166."
+      ],
+      "blocking_fields": [
+        "exact_type_code",
+        "engine_subcode",
+        "gearbox_variant",
+        "AMG_specific_parts",
+        "4MATIC_driveline"
+      ]
+    },
+    {
+      "id": "VIN-MB-W203-005",
+      "priority": "CRITICAL",
+      "identifier": "WDC2030462R214232",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "questions": [
+        "Investigate WDC WMI paired with 203.046; determine if the supplied VIN contains a transcription error or an unusual market/body code.",
+        "Confirm whether type 203.046 C180 Kompressor and M271 engine actually apply to this full VIN.",
+        "Do not assign W203 components until WMI/VDS conflict is resolved."
+      ],
+      "blocking_fields": [
+        "WMI_VDS_consistency",
+        "exact_type_code",
+        "engine_code",
+        "VIN_integrity"
+      ]
+    },
+    {
+      "id": "VIN-LR-DISCOVERY-006",
+      "priority": "HIGH",
+      "identifier": "SALRA2AKXHA011263",
+      "canonical_model_id": "LAND_ROVER_DISCOVERY",
+      "questions": [
+        "Decode exact model year and confirm Discovery generation (L462) versus other Discovery platform.",
+        "Resolve engine family (Ingenium 2.0 versus 3.0 TD6/SDV6) and transmission code from VIN/EPC.",
+        "Identify air suspension, brake, transfer case, differential and electronic module variants."
+      ],
+      "blocking_fields": [
+        "model_year",
+        "platform",
+        "engine_code",
+        "gearbox_code",
+        "suspension_variant",
+        "driveline"
+      ]
+    },
+    {
+      "id": "FRAME-HONDA-GG7-007",
+      "priority": "MEDIUM",
+      "identifier": "GG7-3008589",
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "questions": [
+        "Confirm frame serial build date, grade and L15A subvariant in Honda EPC.",
+        "Check CVT code and exact brake rotor/pad OE references; ADVICS table candidate 45251-SCC-900 / C6F123J requires Honda EPC corroboration.",
+        "Confirm body, suspension, steering and electrical grade-specific differences."
+      ],
+      "blocking_fields": [
+        "production_date",
+        "grade",
+        "engine_suffix",
+        "transmission_code",
+        "OE_part_numbers"
+      ]
+    },
+    {
+      "id": "FRAME-HONDA-ZE2-008",
+      "priority": "HIGH",
+      "identifier": "ZE2-1219160",
+      "canonical_model_id": "HONDA_INSIGHT",
+      "questions": [
+        "Confirm ZE2 production date, grade and IMA system variant by frame number.",
+        "Identify exact LDA engine suffix, CVT/transaxle code, IPU battery pack and battery chemistry/module assembly.",
+        "Resolve inverter, DC-DC converter, IMA motor and hybrid control module distinctions; no generic hybrid interchange."
+      ],
+      "blocking_fields": [
+        "engine_suffix",
+        "transaxle_code",
+        "traction_battery_assembly",
+        "IMA_motor",
+        "inverter",
+        "hybrid_ECU"
+      ]
+    },
+    {
+      "id": "FRAME-NISSAN-NT32-009",
+      "priority": "HIGH",
+      "identifier": "NT32-510858",
+      "canonical_model_id": "NISSAN_X_TRAIL",
+      "questions": [
+        "Confirm exact NT32 build date and grade using Nissan FAST/EPC or JDM chassis index.",
+        "Confirm MR20DD subvariant, 4WD transfer/propeller shaft configuration and CVT model/code.",
+        "Resolve 2WD versus 4WD component differences across brakes, suspension, drivetrain and cooling."
+      ],
+      "blocking_fields": [
+        "production_date",
+        "grade",
+        "engine_suffix",
+        "CVT_code",
+        "4WD_configuration"
+      ]
+    },
+    {
+      "id": "FRAME-TOYOTA-FJA300-010",
+      "priority": "CRITICAL",
+      "identifier": "FJA300-4057096",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "questions": [
+        "Resolve full FJA300 frame in Toyota EPC to model code, destination, RHD/LHD, grade and production month.",
+        "Confirm F33A-FTV subvariant and 10-speed transmission code/assembly.",
+        "Resolve 5-seat/7-seat body, KDSS/AVS/air suspension, brake package, differential/transfer case and market-specific electronics."
+      ],
+      "blocking_fields": [
+        "full_model_code",
+        "destination_market",
+        "engine_suffix",
+        "transmission_code",
+        "suspension_package",
+        "brake_package",
+        "differential_codes"
+      ]
+    },
+    {
+      "id": "FRAME-HONDA-GP2-011",
+      "priority": "HIGH",
+      "identifier": "GP2-3121143",
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "questions": [
+        "Confirm exact GP2 serial production date, grade and LDA-MF6 engine subcode.",
+        "Confirm IMA battery pack, DC-DC converter, motor, inverter and CVT assembly applicability.",
+        "Keep GP2 hybrid parts isolated from GG7 petrol Fit Shuttle; do not transfer non-hybrid component fitment without direct EPC evidence."
+      ],
+      "blocking_fields": [
+        "production_date",
+        "grade",
+        "LDA_suffix",
+        "IMA_battery",
+        "motor_inverter",
+        "transaxle_code"
+      ]
+    }
+  ],
+  "general_gates": [
+    "All OEM numbers and supersessions must be sourced from an exact market/grade/VIN EPC illustration or OEM parts bulletin.",
+    "Aftermarket cross-references must be independently corroborated by the manufacturer's own catalogue and must retain the exact application range.",
+    "Fitment status remains PENDING_REVIEW until independent source review; no part-number similarity, model-name match or image match may promote it.",
+    "Hybrid and EV parts require exact battery, motor, inverter, voltage class and control-module distinctions.",
+    "Image assets require source permission/licence and attribution metadata before ingestion."
+  ]
+}
