@@ -10,7 +10,7 @@
     "canonical_model_ids": 9,
     "model_families_supported": 7,
     "exact_vin_or_frame_variant_resolutions": 0,
-    "component_records": 0,
+    "component_records": 7,
     "verified_fitments": 0
   },
   "identity_policy": "A matching model family does not establish exact engine, gearbox, grade, market, body or component fitment. Candidate evidence is retained without promoting unsupported configuration details.",
@@ -274,5 +274,122 @@
         }
       ]
     }
-  ]
+  ],
+  "canonical_master_crosscheck": {
+    "artifact": "GitHub Actions artifact vinmerge-current-lfs-master from run 49081979762",
+    "artifact_sha256": "50aaa7b563ca0ce66d8ac513573b26bf5f9785d5c6fdcaeb50db7cc19a86c1e2",
+    "master_payload_bytes": 6266755,
+    "source": "VINMERGE_CURRENT_LFS_MASTER.json",
+    "findings": [
+      {
+        "canonical_model_id": "BMW_X1",
+        "registered_chassis_codes": [
+          "E84",
+          "F48",
+          "U11"
+        ],
+        "target_candidate": "E84"
+      },
+      {
+        "canonical_model_id": "BMW_7_SERIES",
+        "registered_chassis_codes": [
+          "E32",
+          "E38",
+          "E65",
+          "F01",
+          "G11"
+        ],
+        "target_generation": "UNRESOLVED"
+      },
+      {
+        "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+        "registered_chassis_codes": [
+          "W202",
+          "W203",
+          "W204",
+          "W205",
+          "W206"
+        ],
+        "registered_wmi": [
+          "WDB",
+          "WDD",
+          "W1K",
+          "W1N",
+          "WDF",
+          "WD3"
+        ],
+        "note": "WDC203046 supplied WMI does not match the C-Class registry WMI list; escalated."
+      },
+      {
+        "canonical_model_id": "MERCEDES_BENZ_GLE",
+        "registered_chassis_codes": [
+          "W166",
+          "V167"
+        ]
+      },
+      {
+        "canonical_model_id": "LAND_ROVER_DISCOVERY",
+        "registered_chassis_codes": [
+          "L319",
+          "L462",
+          "L550"
+        ],
+        "registered_wmi": [
+          "SAL",
+          "SAD"
+        ]
+      },
+      {
+        "canonical_model_id": "HONDA_FIT_SHUTTLE",
+        "registered_chassis_codes": [],
+        "note": "Current canonical master has no Fit Shuttle chassis/engine codes; GG7 and GP2 remain research candidates."
+      },
+      {
+        "canonical_model_id": "HONDA_INSIGHT",
+        "registered_chassis_codes": [
+          "ZE1",
+          "ZE2",
+          "ZE3",
+          "ZE4"
+        ],
+        "registered_engine_codes": [
+          "ECA",
+          "LDA",
+          "LEB"
+        ]
+      },
+      {
+        "canonical_model_id": "NISSAN_X_TRAIL",
+        "registered_chassis_codes": [
+          "T30",
+          "T31",
+          "T32",
+          "T33"
+        ],
+        "registered_engine_codes": [
+          "QR20DE",
+          "SR20VET",
+          "MR20DE",
+          "M9R",
+          "QR25DE",
+          "MR20DD",
+          "MR20DD Hybrid",
+          "KR15DDT e-POWER"
+        ]
+      },
+      {
+        "canonical_model_id": "TOYOTA_LAND_CRUISER",
+        "registered_chassis_codes": [
+          "J70",
+          "J80",
+          "J100",
+          "J200",
+          "J300"
+        ],
+        "note": "FJA300 is not separately listed in current canonical chassis-code set; retain as subfamily candidate pending Toyota EPC validation."
+      }
+    ],
+    "exact_supplied_identifiers_found_in_master": 0,
+    "interpretation": "Master cross-check confirms canonical model-family routing only. It does not decode the supplied full VINs or frame serials, and does not establish exact variant fitment."
+  }
 }
