@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T16:15:00Z",
+  "generated_at": "2026-12-13T16:45:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -359,6 +359,30 @@
       },
       "errors": 0,
       "notes": "Cumulative validated set: 260 previous records plus 30 Nissan NT32 candidate records. Includes one archived product, two archived references and one rejected fitment retained for audit. Active counts 91 products, 101 references and 93 pending fitment candidates."
+    },
+    {
+      "name": "Nissan NT32 brake caliper and hardware schema validation",
+      "status": "PASS",
+      "records": 30,
+      "breakdown": {
+        "product": 10,
+        "part_number_reference": 10,
+        "fitment": 10
+      },
+      "method": "Committed product, reference and fitment records fetched and validated against current repository JSON Schemas; zero structural errors."
+    },
+    {
+      "name": "Full current task-scoped structural schema validation",
+      "status": "PASS",
+      "records": 320,
+      "breakdown": {
+        "product": 102,
+        "part_number_reference": 113,
+        "fitment": 104,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "notes": "Cumulative validated set: 290 previous records plus 30 Nissan NT32 brake records. Includes one archived product, two archived references and one rejected fitment retained for audit. Active counts 101 products, 111 references and 103 pending fitment candidates."
     }
   ],
   "not_run": [
@@ -367,9 +391,9 @@
     "Image binary download, WebP conversion, image checksum generation and ZIP packaging (source metadata committed; binary acquisition unavailable in current execution environment)."
   ],
   "result_summary": {
-    "product_records": 91,
-    "part_number_references": 101,
-    "fitment_candidates": 93,
+    "product_records": 101,
+    "part_number_references": 111,
+    "fitment_candidates": 103,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "model_specific_component_coverage": 9,
