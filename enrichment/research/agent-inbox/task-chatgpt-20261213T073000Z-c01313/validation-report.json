@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T14:00:00Z",
+  "generated_at": "2026-12-13T14:08:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -216,6 +216,30 @@
       "status": "PASS_SOURCE_LICENSES_ONLY",
       "records": 4,
       "notes": "Four generic representative Commons assets have explicit CC BY-SA licences and attribution recorded. No image binaries downloaded or processed; no image coverage claimed."
+    },
+    {
+      "name": "Incremental BMW X5 FE82 schema validation",
+      "status": "PASS",
+      "records": 20,
+      "breakdown": {
+        "product": 6,
+        "part_number_reference": 7,
+        "fitment": 6,
+        "queue_task": 1
+      },
+      "method": "Fetched committed records and validated against current repository product, part-number-reference, part-fitment and queue JSON Schemas; zero structural errors."
+    },
+    {
+      "name": "Coordinator identity correction audit",
+      "status": "PASS_WITH_OPEN_EXACT_VIN_GATES",
+      "records": 4,
+      "notes": "BMW X5 FE82 type-code routing corrected; BMW E38 product and two references archived, E38 fitment rejected; Honda GG7-3008589 confirmed by official MLIT serial range; Mercedes WDC203046 type/WMI and W166 166.075 model code reconciled while exact VIN build cards remain pending."
+    },
+    {
+      "name": "Image-source rights metadata audit",
+      "status": "PASS_SOURCE_METADATA_ONLY",
+      "records": 4,
+      "notes": "Four Commons sources have explicit CC BY-SA terms and attribution metadata; binaries, derivatives and checksums not yet acquired, so image coverage remains zero."
     }
   ],
   "not_run": [
