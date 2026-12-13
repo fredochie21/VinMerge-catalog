@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T10:48:00Z",
+  "generated_at": "2026-12-13T10:53:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -412,6 +412,35 @@
       },
       "errors": 0,
       "method": "Prior 320-record structural validation retained; four new product/reference/fitment JSON records validated individually against the same repository schemas and checked for duplicate identifiers and referential integrity."
+    },
+    {
+      "name": "Incremental Mercedes W204 M272.921 air-filter batch",
+      "status": "PASS",
+      "records": 4,
+      "breakdown": {
+        "product": 1,
+        "part_number_reference": 2,
+        "fitment": 1
+      },
+      "method": "Four new records checked against product, part-number-reference and part-fitment schema requirements, enums, nested evidence, normalized identifiers, and cross-record IDs; duplicate IDs absent.",
+      "evidence_urls": [
+        "https://azfilter.jp/catalogue/catalogue/629433",
+        "https://act.mercedes-benz-clubs.com/wp-content/uploads/sites/105/2019/06/Technical-Model-Chassis-Engine-Guide-1946-2018.pdf#page=52"
+      ],
+      "notes": "AZUMI A31058SET lists C230/C250 W204 M272.921 applications and OE cross-reference A2730940404. Exact supplied VIN data card remains pending."
+    },
+    {
+      "name": "Updated cumulative task-scoped structural validation",
+      "status": "PASS",
+      "records": 328,
+      "breakdown": {
+        "product": 104,
+        "part_number_reference": 117,
+        "fitment": 106,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "method": "Previous 320-record pass retained; eight incremental records across two batches individually validated against the repository schemas with duplicate-ID and referential-integrity checks."
     }
   ],
   "not_run": [
