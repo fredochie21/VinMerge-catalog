@@ -7,7 +7,7 @@
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
   "latest_checkpoint_commit": "ba5ce0df369b5faae340c21fc5b7875207b10ef9",
-  "generated_at": "2026-12-13T15:00:00Z",
+  "generated_at": "2026-12-13T15:20:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 76,
-    "part_number_reference_records": 82,
-    "fitment_candidate_records": 78,
+    "component_product_records": 81,
+    "part_number_reference_records": 91,
+    "fitment_candidate_records": 83,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -105,11 +105,11 @@
         "GG7-3008589",
         "GP2-3121143"
       ],
-      "component_records": 4,
-      "fitment_candidates": 6,
+      "component_records": 9,
+      "fitment_candidates": 11,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "GG7-3008589 confirmed Honda Fit Shuttle by MLIT frame range; GG7 petrol L15A distinct from GP2 hybrid LDA-MF6 + MF6 IMA; exact grade/build pending"
+      "identity": "GG7-3008589 confirmed Honda Fit Shuttle by MLIT; GG7 L15A petrol and GP2 LDA-MF6/MF6 IMA hybrid are kept separate; exact grades/builds pending"
     },
     {
       "canonical_model_id": "HONDA_INSIGHT",
@@ -1034,6 +1034,61 @@
       "source": "HKS / Sakura / JIKIU application catalogues",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_SPARK_PLUG_DENSO_SKJ20DRM13",
+      "component_name": "Spark plug (set of four)",
+      "category_code": "IGNITION",
+      "record_status": "DRAFT",
+      "oem_reference": "12290-RB1-004",
+      "fitment_candidate": "Honda Fit Shuttle GG7 / L15A application candidate",
+      "source": "DENSO spark-plug / Astemo ignition-coil manufacturer application catalogues",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_IGNITION_COIL_ASTEMO_U09005",
+      "component_name": "Ignition coil (four-cylinder set)",
+      "category_code": "ELECTRICAL",
+      "record_status": "DRAFT",
+      "oem_reference": "30520-RB0-003",
+      "fitment_candidate": "Honda Fit Shuttle GG7 / L15A application candidate",
+      "source": "DENSO spark-plug / Astemo ignition-coil manufacturer application catalogues",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GP2_SPARK_PLUG_DENSO_VFKH20",
+      "component_name": "Spark plug (set of eight)",
+      "category_code": "IGNITION",
+      "record_status": "DRAFT",
+      "oem_reference": "VFKH20",
+      "fitment_candidate": "Honda Fit Shuttle GP2 / LDA-MF6 application candidate",
+      "source": "DENSO spark-plug / Astemo ignition-coil manufacturer application catalogues",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GP2_IGNITION_COIL_FRONT_ASTEMO_U09010",
+      "component_name": "Front ignition coil (hybrid, set of four)",
+      "category_code": "ELECTRICAL",
+      "record_status": "DRAFT",
+      "oem_reference": "30520-RBJ-003",
+      "fitment_candidate": "Honda Fit Shuttle GP2 / LDA-MF6 application candidate",
+      "source": "DENSO spark-plug / Astemo ignition-coil manufacturer application catalogues",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GP2_IGNITION_COIL_REAR_ASTEMO_U09009",
+      "component_name": "Rear ignition coil (hybrid, set of four)",
+      "category_code": "ELECTRICAL",
+      "record_status": "DRAFT",
+      "oem_reference": "30521-RBJ-003",
+      "fitment_candidate": "Honda Fit Shuttle GP2 / LDA-MF6 application candidate",
+      "source": "DENSO spark-plug / Astemo ignition-coil manufacturer application catalogues",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
@@ -1064,7 +1119,8 @@
     "Honda Fit Shuttle GG7 now has an oil-filter fitment candidate, engine air-filter candidate (OE 17220-RB0-000 / Sakura A-16810), and separate RHD driver/passenger JIKIU wiper-blade candidates. All remain pending Honda EPC and exact frame/grade confirmation.",
     "Nissan NT32-510858 is distinguished from DAA-HNT32 hybrid by Nissan Japan's official model/price sheet; no RM31 hybrid component should be linked to NT32.",
     "Honda ZE2 and GP2 share LDA-MF6/MF6 IMA family architecture but remain separate vehicle/assembly fitment families; exact battery/IPU/inverter/transaxle interchange is not assumed.",
-    "Mercedes W204 type 204.252 is listed as C230/C250 regional sales designation with M272.921 2.5L V6; exact supplied VIN market badge and gearbox remain pending."
+    "Mercedes W204 type 204.252 is listed as C230/C250 regional sales designation with M272.921 2.5L V6; exact supplied VIN market badge and gearbox remain pending.",
+    "Honda Fit Shuttle ignition batch adds GG7 L15A DENSO SKJ20DR-M13 spark plug / OE 12290-RB1-004 and Astemo U09005 coil; GP2 hybrid remains separate with DENSO VFKH20 x8 and Astemo U09010 front / U09009 rear coils. All pending exact serial/grade EPC confirmation."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -1316,6 +1372,25 @@
     "part-fitments/FIT-HONDA-GG7-AIR_FILTER_17220RB0000.json",
     "part-fitments/FIT-HONDA-GG7-WIPER_BLADE_DRIVER_WC126N.json",
     "part-fitments/FIT-HONDA-GG7-WIPER_BLADE_PASSENGER_WC114N.json",
-    "part-fitments/FIT-HONDA-GG7-OIL-FILTER-15400RTA004.json"
+    "part-fitments/FIT-HONDA-GG7-OIL-FILTER-15400RTA004.json",
+    "parts-products/HONDA_FIT_SHUTTLE_GG7_SPARK_PLUG_DENSO_SKJ20DRM13.json",
+    "parts-products/HONDA_FIT_SHUTTLE_GG7_IGNITION_COIL_ASTEMO_U09005.json",
+    "parts-products/HONDA_FIT_SHUTTLE_GP2_SPARK_PLUG_DENSO_VFKH20.json",
+    "parts-products/HONDA_FIT_SHUTTLE_GP2_IGNITION_COIL_FRONT_ASTEMO_U09010.json",
+    "parts-products/HONDA_FIT_SHUTTLE_GP2_IGNITION_COIL_REAR_ASTEMO_U09009.json",
+    "part-number-references/REF-HONDA-GG7-12290RB1004-OEM.json",
+    "part-number-references/REF-HONDA-GG7-SKJ20DRM13-AFTERMARKET.json",
+    "part-number-references/REF-HONDA-GG7-30520RB0003-OEM.json",
+    "part-number-references/REF-HONDA-GG7-U09005COIL-AFTERMARKET.json",
+    "part-number-references/REF-HONDA-GP2-VFKH20-AFTERMARKET.json",
+    "part-number-references/REF-HONDA-GP2-30520RBJ003-OEM.json",
+    "part-number-references/REF-HONDA-GP2-U09010COIL-AFTERMARKET.json",
+    "part-number-references/REF-HONDA-GP2-30521RBJ003-OEM.json",
+    "part-number-references/REF-HONDA-GP2-U09009COIL-AFTERMARKET.json",
+    "part-fitments/FIT-HONDA-GG7-SPARK_PLUG_DENSO_SKJ20DRM13.json",
+    "part-fitments/FIT-HONDA-GG7-IGNITION_COIL_ASTEMO_U09005.json",
+    "part-fitments/FIT-HONDA-GP2-SPARK_PLUG_DENSO_VFKH20.json",
+    "part-fitments/FIT-HONDA-GP2-IGNITION_COIL_FRONT_ASTEMO_U09010.json",
+    "part-fitments/FIT-HONDA-GP2-IGNITION_COIL_REAR_ASTEMO_U09009.json"
   ]
 }
