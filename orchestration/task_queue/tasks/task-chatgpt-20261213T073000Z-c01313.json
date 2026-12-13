@@ -21,7 +21,7 @@
   ],
   "created_at": "2026-12-13T07:30:00Z",
   "claimed_at": "2026-12-13T07:30:00Z",
-  "checkpoint_at": "2026-12-13T10:53:00Z",
+  "checkpoint_at": "2026-12-13T12:00:00Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
@@ -30,26 +30,27 @@
     "completed_model_ids": [],
     "next_model_index": 0,
     "partial_evidence": {
-      "component_product_records": 103,
-      "part_number_reference_records": 115,
-      "fitment_candidates": 105,
+      "component_product_records": 110,
+      "part_number_reference_records": 133,
+      "fitment_candidates": 112,
       "verified_fitments": 0,
       "commercially_cleared_images": 0,
       "identity_intake_records": 11,
       "gemini_escalation_records": 11,
-      "schema_checks": "328/328 PASS (104 product incl. 1 archived, 117 references incl. 2 archived, 106 fitments incl. 1 rejected, 1 queue task; zero errors)",
+      "schema_checks": "360/360 PASS (111 product incl. 1 archived, 135 references incl. 2 archived, 113 fitments incl. 1 rejected, 1 queue task; zero errors)",
       "canonical_model_index_membership": "9/9 PASS",
       "lfs_master_payload_retrieved": true,
       "github_actions_latest": {},
       "previous_full_ci_checkpoint": "3/3 workflows PASS at commit 4a8ec53b8e340a81537fbe8b94f1c17328dce78d",
       "pull_request": 23,
-      "evidence_head_before_checkpoint_update": "4fcbf81ebb835a704318eed717b40102a482a110",
-      "status_note": "Added two evidence-backed configuration-level filter components: BMW X5 E70 4.8i/N62B48B left air filter (BMW OE 13717548897 / MANN C3090) and Mercedes W204 204.252/M272.921 air filter (Mercedes OE A2730940404 / AZUMI A31058SET). Exact supplied VIN build checks remain open. Active totals 103 products, 115 references, 105 pending fitments; zero verified.",
+      "evidence_head_before_checkpoint_update": "269337708bc4a9c273b935c2c968b2fef7e58931",
+      "status_note": "Added seven source-backed component products: W203 C180 Kompressor oil filter and RHD cabin filter; W166 GLE63 S air filter, P21 activated-carbon cabin filter and conditional Brembo front pads; FJA300 particulate and activated-carbon cabin filters. Added 18 part-number references (including Toyota and Mercedes OE cross-references) and seven configuration fitment candidates. Also reconciled three BMW X1 MANN catalogue leads against N46B20B candidate, documenting N46B20A / CC-CD discrepancies without promoting fitment. Totals 110 active products, 133 active references, 112 pending fitment candidates, zero verified exact-VIN fitments.",
       "identity_reconciliation": {
-        "BMW_X5": "WBAFE82080LJ52269; FE82/E70/4.8i/N62N type-code supported; full VIN data card pending",
-        "HONDA_FIT_SHUTTLE": "GG7-3008589 exact Honda Fit Shuttle serial range confirmed by MLIT",
-        "MERCEDES_C_CLASS": "WDC203046/type 203.046 pattern supported by secondary full VIN records; exact supplied VIN pending",
-        "MERCEDES_GLE": "166.075 maps to AMG GLE 63 S 4MATIC/M157.982/722.9 per Mercedes-Benz type document"
+        "BMW_X1": "E84 sDrive18i remains candidate. PartsNavigator says N46B20B; MANN HU815/2x/C1361 show N46B20A and CU8430 later N46 B20 CC/CD/B20. Exact VIN engine suffix/build pending.",
+        "BMW_X5": "WBAFE82080LJ52269 FE82/E70 X5 4.8i/N62N supported at type-code level; exact VIN production date/engine serial/gearbox pending.",
+        "MERCEDES_BENZ_C_CLASS": "W204 204.252/M272.921 and W203 203.046 C180 Kompressor/M271.946 supported by catalogues; exact VIN data cards and WDC prefix integrity pending. W203 RHD cabin filter requires steering/climate option confirmation.",
+        "MERCEDES_BENZ_GLE": "166.075 / GLE63 S 4MATIC / M157.982 supported at type-code level; air filter C3397, P21 cabin filter CUK26028-2, and Brembo P50102N brake candidate added; exact VIN, P21 and brake options pending.",
+        "TOYOTA_LAND_CRUISER": "FJA300 / F33A-FTV / 3.3 Twin Turbo 4WD application confirmed by MANN; CU25038 and CUK25038 plus Toyota OE cross-references added; exact frame/grade/market/production pending."
       },
       "quarantined_records": {
         "product": "BMW_7SERIES_E38_OIL_FILTER_11427512300 archived",
@@ -58,17 +59,20 @@
       "image_sources_license_screened": 4,
       "image_binaries_ingested": 0,
       "latest_incremental_batch": {
-        "component_product_records": 1,
-        "part_number_reference_records": 2,
-        "fitment_candidates": 1,
+        "component_product_records": 7,
+        "part_number_reference_records": 18,
+        "fitment_candidates": 7,
         "verified_fitments": 0,
-        "canonical_part_id": "MERCEDES_W204_204252_AIR_FILTER_A2730940404",
-        "reference_ids": [
-          "REF-MERCEDES-W204-A2730940404-OEM",
-          "REF-AZUMI-A31058SET-MERCEDES-W204"
+        "canonical_part_ids": [
+          "MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+          "MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1",
+          "MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+          "MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+          "MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+          "TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038",
+          "TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038"
         ],
-        "fitment_id": "FIT-MERCEDES-W204-204252-M272921-AIR_FILTER_A2730940404",
-        "validation": "Schema structure, enums, normalized identifiers, provenance and duplicate IDs pass."
+        "validation": "32 newly created product/reference/fitment files passed structural schema checks, enum/normalization checks, and duplicate/referential-integrity review; seven new products remain DRAFT and seven fitments PENDING_REVIEW."
       },
       "completed_model_ids": [],
       "incremental_batches": [
@@ -97,12 +101,40 @@
           ],
           "fitment_id": "FIT-MERCEDES-W204-204252-M272921-AIR_FILTER_A2730940404",
           "validation": "Schema structure, enums, normalized identifiers, provenance and duplicate IDs pass."
+        },
+        {
+          "component_product_records": 7,
+          "part_number_reference_records": 15,
+          "fitment_candidates": 7,
+          "verified_fitments": 0,
+          "canonical_part_ids": [
+            "MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+            "MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1",
+            "MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+            "MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+            "MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+            "TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038",
+            "TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038"
+          ],
+          "validation": "Seven source-backed component products, seven aftermarket references, eight OEM cross-references, and seven conditional/model-level fitments created. All remain draft/pending review; no exact VIN approval."
+        },
+        {
+          "component_product_records": 0,
+          "part_number_reference_records": 3,
+          "fitment_candidates": 0,
+          "verified_fitments": 0,
+          "canonical_part_ids": [
+            "BMW_X1_E84_OIL_FILTER_11427508969",
+            "BMW_X1_E84_AIR_FILTER_13717532754",
+            "BMW_X1_E84_CABIN_FILTER_64319313519"
+          ],
+          "validation": "Added three MANN catalogue candidate references and updated three existing BMW X1 product plus three fitment records to document N46B20A / N46 B20 CC-CD versus PartsNavigator N46B20B discrepancy; all kept pending and unverified."
         }
       ]
     }
   },
   "evidence_branch": "research/secondary-gpt-model-components-20261213",
-  "evidence_commit": "4fcbf81ebb835a704318eed717b40102a482a110",
+  "evidence_commit": "269337708bc4a9c273b935c2c968b2fef7e58931",
   "review_required": true,
   "failure_reason": null,
   "output_artifact": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/manifest.json",
