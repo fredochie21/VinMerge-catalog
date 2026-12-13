@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T08:50:00Z",
+  "generated_at": "2026-12-13T09:00:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -114,20 +114,34 @@
     {
       "name": "Complete task-scoped structural schema validation",
       "status": "PASS",
-      "records": 26,
+      "records": 50,
       "breakdown": {
-        "product": 7,
-        "part_number_reference": 10,
-        "fitment": 8,
+        "product": 15,
+        "part_number_reference": 18,
+        "fitment": 16,
         "queue_task": 1
       },
-      "method": "Parsed all PR-added JSON records from the GitHub PR file patches and checked repository schema required fields, types, const/enum, pattern, nested evidence, additionalProperties and conditional rules. Zero validation errors."
+      "method": "Parsed all PR-added JSON records from the GitHub PR file patches and checked repository schema required fields, types, const/enum, pattern, nested evidence, additionalProperties and conditional rules. Zero validation errors.",
+      "notes": "All 50 PR-added catalogue and queue JSON records parsed and passed structural validation; zero errors."
     },
     {
       "name": "Expanded BMW X1 E84 component batch",
-      "status": "PENDING_LATEST_SCHEMA_RUN",
+      "status": "PASS",
       "records": 24,
-      "notes": "Eight draft component identities, eight pending OEM references and eight pending E84/N46B20B fitment candidates. Exact full VIN applicability remains unresolved."
+      "notes": "Eight draft component identities, eight pending OEM references and eight pending E84/N46B20B fitment candidates; all passed repository schema structural checks."
+    },
+    {
+      "name": "Latest full task-scoped schema validation",
+      "status": "PASS",
+      "commit": "730416b58e0615748cb26eac3d12acc245cff9d8",
+      "records": 50,
+      "breakdown": {
+        "product": 15,
+        "part_number_reference": 18,
+        "fitment": 16,
+        "queue_task": 1
+      },
+      "errors": 0
     }
   ],
   "not_run": [
