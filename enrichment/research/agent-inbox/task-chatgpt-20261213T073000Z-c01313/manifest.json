@@ -6,9 +6,9 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "8d0254dbf4ec3e6140ddb4343c1627efc647ebc2",
-  "generated_at": "2026-12-13T12:00:00Z",
-  "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
+  "latest_checkpoint_commit": "181f6a4447582c10f043974e00a28adb1e4aaa42",
+  "generated_at": "2026-12-13T11:11:00Z",
+  "status": "CLOSURE_AUDIT_COMPLETE_AWAITING_OEM_EPC_REVIEW",
   "production_eligible": false,
   "reservation": {
     "canonical_model_ids": [
@@ -1567,7 +1567,11 @@
     "W203 203.046 C180 Kompressor / M271.946 filter candidates HU514 x and RHD CUK3461/1 are supported by MANN catalogue; exact supplied VIN data card, RHD steering and THERMATIC/air-conditioning option must be confirmed.",
     "W166 CUK26028-2 cabin-filter fitment requires SA P21; Brembo P50102N requires AMG Sports Package, Teves brakes and non-carbon-ceramic discs. Exact VIN option codes remain unresolved.",
     "Toyota FJA300 cabin filter MANN CU25038 (OE 87139-60030) and activated-carbon CUK25038 (OE 87139-50110 / 87139-30110) are distinct manufacturer catalogue products; do not treat media variants as interchangeable.",
-    "BMW X1 MANN aftermarket application leads are not verified for the sample VIN: N46B20A vs PartsNavigator N46B20B mismatch and CU8430 later production range remain open."
+    "BMW X1 MANN aftermarket application leads are not verified for the sample VIN: N46B20A vs PartsNavigator N46B20B mismatch and CU8430 later production range remain open.",
+    "Closure audit 2026-12-13: all 112 active fitment candidates were parsed; all remain PENDING_REVIEW and zero are exact-VIN verified.",
+    "W166 supplied VIN WDC1660752A848050 has a contradictory secondary exporter listing (CBA-166074) against the 166.075 model designation; require Mercedes EPC/data card adjudication.",
+    "Toyota FJA300-4057096 has a same-suffix VJA300-4057096 secondary trade-data result with a different engine family; require frame-plate confirmation and exact Toyota EPC lookup.",
+    "Kenya Gazette row 1220/19 pairs GG7-3008589 with a Nissan Note/E11 description, conflicting with the official MLIT DBA-GG7 Honda Fit Shuttle recall range; retain the source conflict without changing the MLIT-supported identity."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -1941,6 +1945,7 @@
     "part-number-references/REF-MANN-C3090-BMW-X5-E70-LEFT.json",
     "part-number-references/REF-MERCEDES-W204-A2730940404-OEM.json",
     "parts-products/BMW_X5_E70_LEFT_AIR_FILTER_13717548897.json",
-    "parts-products/MERCEDES_W204_204252_AIR_FILTER_A2730940404.json"
+    "parts-products/MERCEDES_W204_204252_AIR_FILTER_A2730940404.json",
+    "closure-audit-20261213.json"
   ]
 }
