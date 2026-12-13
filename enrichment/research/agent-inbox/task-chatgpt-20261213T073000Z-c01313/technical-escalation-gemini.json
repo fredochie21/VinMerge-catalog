@@ -15,7 +15,8 @@
       "questions": [
         "Confirm full VIN decode and BMW type code/production date.",
         "Confirm E84 body, grade, engine code and gearbox code; determine whether N46B20B applies to this full VIN.",
-        "Retrieve EPC group numbers and exact OEM references for engine, transmission, brake, suspension and electrical components."
+        "Retrieve EPC group numbers and exact OEM references for engine, transmission, brake, suspension and electrical components.",
+        "Quarantine Gemini VM-B1-006 N47 diesel filter lead: it conflicts with owner-reported sDrive18i petrol. Existing N46B20B remains a secondary candidate only; exact VIN/engine code must be resolved."
       ],
       "blocking_fields": [
         "exact_engine_code",
@@ -23,7 +24,9 @@
         "production_date",
         "type_code",
         "market",
-        "OEM_part_numbers"
+        "OEM_part_numbers",
+        "engine_fuel_type",
+        "N47_candidate_quarantine"
       ]
     },
     {
@@ -34,14 +37,16 @@
       "questions": [
         "Confirm exact full VIN decode and production date in BMW AIR/ETK; current BMW manufacturer catalogue identifies type FE82 as X5 E70 4.8i / N62N.",
         "Confirm engine serial, market and automatic gearbox code for this exact VIN.",
-        "Retrieve exact ETK oil-filter element, air filters, spark plugs, brakes, suspension and electrical groups."
+        "Retrieve exact ETK oil-filter element, air filters, spark plugs, brakes, suspension and electrical groups.",
+        "Quarantine Gemini VM-B1-002 N55 filter lead: it conflicts with the FE82 / E70 / 4.8i / N62N type-code evidence."
       ],
       "blocking_fields": [
         "exact_build_date",
         "engine_serial",
         "gearbox_code",
         "market",
-        "VIN_exact_OE_numbers"
+        "VIN_exact_OE_numbers",
+        "N55_candidate_quarantine"
       ]
     },
     {
@@ -50,17 +55,15 @@
       "identifier": "WDD2042522F157989",
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
       "questions": [
-        "Resolve Mercedes type code 204.252, body variant and exact engine/gearbox from VIN/EPC.",
-        "Confirm whether the VIN is a saloon, estate or other body derivative and identify production phase.",
-        "Return OE part numbers and supersessions for front/rear brakes, suspension and engine service components."
+        "Mercedes W204 model guide lists type 204.252 as C230/C250 regional sales designation with M272.921 2.5L V6 (not the M271 1.8L CGI).",
+        "Confirm exact VIN market badge, production date, engine serial and transmission code from Mercedes EPC/data card before assigning variant-specific components."
       ],
       "blocking_fields": [
-        "model_variant",
-        "body_code",
-        "engine_code",
-        "gearbox_code",
-        "OE_numbers",
-        "supersessions"
+        "market_badge",
+        "production_date",
+        "engine_serial",
+        "transmission_code",
+        "OE_supersessions"
       ]
     },
     {
@@ -141,17 +144,17 @@
       "identifier": "ZE2-1219160",
       "canonical_model_id": "HONDA_INSIGHT",
       "questions": [
-        "Confirm ZE2 production date, grade and IMA system variant by frame number.",
-        "Identify exact LDA engine suffix, CVT/transaxle code, IPU battery pack and battery chemistry/module assembly.",
-        "Resolve inverter, DC-DC converter, IMA motor and hybrid control module distinctions; no generic hybrid interchange."
+        "Honda official press/spec sources confirm DAA-ZE2 / LDA-MF6 1.339L / MF6 motor / CVT IMA architecture.",
+        "Confirm exact grade, battery/IPU pack, inverter, motor serial, CVT code and part numbers in Honda EPC.",
+        "Do not assume ZE2 and GP2 battery/IPU/motor assemblies are interchangeable merely because both use LDA-MF6/MF6 IMA family."
       ],
       "blocking_fields": [
-        "engine_suffix",
-        "transaxle_code",
-        "traction_battery_assembly",
-        "IMA_motor",
+        "grade",
+        "IMA_battery_IPU",
         "inverter",
-        "hybrid_ECU"
+        "motor_serial",
+        "transaxle_code",
+        "EPC_interchange"
       ]
     },
     {
@@ -160,14 +163,15 @@
       "identifier": "NT32-510858",
       "canonical_model_id": "NISSAN_X_TRAIL",
       "questions": [
-        "Confirm exact NT32 build date and grade using Nissan FAST/EPC or JDM chassis index.",
-        "Confirm MR20DD subvariant, 4WD transfer/propeller shaft configuration and CVT model/code.",
-        "Resolve 2WD versus 4WD component differences across brakes, suspension, drivetrain and cooling."
+        "Nissan Japan 2018 official price/spec sheet distinguishes DBA-NT32 non-hybrid from DAA-HNT32 hybrid; HNT32 hybrid adds RM31 motor to MR20DD and uses Xtronic CVT.",
+        "Supplied frame prefix is NT32, not HNT32; keep RM31 motor, battery, inverter and hybrid control parts out of this sample unless full VIN/EPC proves HNT32.",
+        "Confirm NT32 exact production month, grade, market, drivetrain, MR20DD engine serial and CVT code in Nissan FAST/EPC."
       ],
       "blocking_fields": [
         "production_date",
         "grade",
-        "engine_suffix",
+        "market",
+        "engine_serial",
         "CVT_code",
         "4WD_configuration"
       ]
@@ -198,16 +202,16 @@
       "identifier": "GP2-3121143",
       "canonical_model_id": "HONDA_FIT_SHUTTLE",
       "questions": [
-        "Confirm exact GP2 serial production date, grade and LDA-MF6 engine subcode.",
-        "Confirm IMA battery pack, DC-DC converter, motor, inverter and CVT assembly applicability.",
-        "Keep GP2 hybrid parts isolated from GG7 petrol Fit Shuttle; do not transfer non-hybrid component fitment without direct EPC evidence."
+        "Honda official Fit Shuttle factbook confirms GP2 hybrid uses LDA-MF6 1.339L engine and MF6 motor, 10kW / 100V; GG7 is separate L15A petrol.",
+        "Confirm GP2 battery/IPU, inverter, motor and CVT exact assembly by serial/grade EPC.",
+        "Do not transfer GG7 non-hybrid component fitments or assume full ZE2 hybrid assembly interchange."
       ],
       "blocking_fields": [
         "production_date",
         "grade",
-        "LDA_suffix",
-        "IMA_battery",
-        "motor_inverter",
+        "IMA_battery_IPU",
+        "inverter",
+        "motor_serial",
         "transaxle_code"
       ]
     }
