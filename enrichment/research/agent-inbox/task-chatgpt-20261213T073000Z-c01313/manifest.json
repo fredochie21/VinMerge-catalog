@@ -6,8 +6,8 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "4fcbf81ebb835a704318eed717b40102a482a110",
-  "generated_at": "2026-12-13T10:53:00Z",
+  "latest_checkpoint_commit": "269337708bc4a9c273b935c2c968b2fef7e58931",
+  "generated_at": "2026-12-13T12:00:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 103,
-    "part_number_reference_records": 115,
-    "fitment_candidate_records": 105,
+    "component_product_records": 110,
+    "part_number_reference_records": 133,
+    "fitment_candidate_records": 112,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -63,7 +63,7 @@
       "fitment_candidates": 13,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "E84 sDrive18i / N46B20B application candidate; exact supplied VIN build/market/grade and gearbox remain unconfirmed"
+      "identity": "E84 sDrive18i candidate; PartsNavigator indicates N46B20B, while MANN catalogue E84 18i entries show N46B20A (oil/air) and N46 B20 CC/CD/B20 (cabin) for later dates. Do not assume these engine suffixes or catalogue ranges interchangeable; exact VIN engine code/production date/market and BMW EPC remain unresolved."
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
@@ -71,22 +71,22 @@
         "WDD2042522F157989",
         "WDC2030462R214232"
       ],
-      "component_records": 2,
-      "fitment_candidates": 2,
+      "component_records": 4,
+      "fitment_candidates": 4,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "W204 type 204.252 maps C230/C250 regional badge / M272.921 2.5L V6; W203 WDC203046 type pattern supported; exact VIN data cards pending"
+      "identity": "W204 type 204.252 / M272.921 plus W203 type 203.046 C180 Kompressor / M271.946. WDC203046 VIN type family is evidenced; exact supplied VIN data card, WMI integrity, steering/climate options pending."
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_GLE",
       "identifiers": [
         "WDC1660752A848050"
       ],
-      "component_records": 1,
-      "fitment_candidates": 1,
+      "component_records": 4,
+      "fitment_candidates": 4,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "166.075 type code maps to AMG GLE 63 S 4MATIC / M157.982 / 722.9 per Mercedes-Benz model designation; exact VIN build pending"
+      "identity": "166.075 maps GLE 63 S 4MATIC / M157.982. MANN C3397 air filter and CUK26028-2 cabin filter (SA P21 conditional); Brembo P50102N front pad (Teves/AMG Sports Package/non-carbon-ceramic conditional). Exact VIN build/options pending."
     },
     {
       "canonical_model_id": "LAND_ROVER_DISCOVERY",
@@ -138,11 +138,11 @@
       "identifiers": [
         "FJA300-4057096"
       ],
-      "component_records": 3,
-      "fitment_candidates": 3,
+      "component_records": 5,
+      "fitment_candidates": 5,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "FJA300 / F33A-FTV oil-filter system candidates; exact market/grade/transmission code pending"
+      "identity": "FJA300 3.3 Twin Turbo 4WD / F33A-FTV confirmed in MANN cabin-filter catalogue from 02/2022. Exact frame suffix, grade, destination market and production date pending."
     },
     {
       "canonical_model_id": "BMW_X5",
@@ -1355,25 +1355,199 @@
       "source": "AZUMI A31058SET product and application catalogue",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+      "component_name": "Engine oil filter element",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "AFTERMARKET",
+          "value": "HU 514 x",
+          "issuer": "MANN-FILTER",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "W203 203.046 C180 Kompressor / M271.946; 06/2002–12/2007",
+      "source": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu514x_mann-filter.html",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1",
+      "component_name": "Right-hand-drive activated-carbon cabin filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "AFTERMARKET",
+          "value": "CUK 3461/1",
+          "issuer": "MANN-FILTER",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "W203 C180 Kompressor / M271.946; RHD; THERMATIC/climate configuration conditional",
+      "source": "https://www.mann-filter.com/en/catalog/search-results/product.html/cuk3461/1_mann-filter.html",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+      "component_name": "Engine air filter element (required quantity 2)",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "AFTERMARKET",
+          "value": "C 3397",
+          "issuer": "MANN-FILTER",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "W166 GLE 63 AMG S / 166.075 / M157.982; 04/2015–10/2018",
+      "source": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c3397_mann-filter.html",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+      "component_name": "Activated-carbon cabin filter set",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "AFTERMARKET",
+          "value": "CUK 26 028-2",
+          "issuer": "MANN-FILTER",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "W166 GLE 63 AMG S / 166.075 / M157.982; optional SA P21",
+      "source": "https://www.mann-filter.com/en/catalog/search-results/product.html/cuk26028-2_mann-filter.html",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+      "component_name": "Front brake pad set, Prime Ceramic",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "AFTERMARKET",
+          "value": "P50102N",
+          "issuer": "Brembo",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "OEM",
+          "value": "0004200405",
+          "issuer": "Mercedes-Benz",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "OEM",
+          "value": "0064203620",
+          "issuer": "Mercedes-Benz",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "OEM",
+          "value": "0074200920",
+          "issuer": "Mercedes-Benz",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "OEM",
+          "value": "0074207920",
+          "issuer": "Mercedes-Benz",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "OEM",
+          "value": "0084200020",
+          "issuer": "Mercedes-Benz",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "W166 GLE AMG 63 S 4MATIC / 166.075; Teves; AMG Sports Package; not carbon ceramic",
+      "source": "https://www.bremboparts.com/asiapacific/en/catalogue/pad/P50102N",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038",
+      "component_name": "Particulate cabin air filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "AFTERMARKET",
+          "value": "CU 25 038",
+          "issuer": "MANN-FILTER",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "OEM",
+          "value": "87139-60030",
+          "issuer": "Toyota",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "FJA300 3.3 Twin Turbo 4WD / F33A-FTV; 02/2022 onward",
+      "source": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cu25038_mann-filter.html",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038",
+      "component_name": "Activated-carbon cabin air filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "AFTERMARKET",
+          "value": "CUK 25 038",
+          "issuer": "MANN-FILTER",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "OEM",
+          "value": "87139-50110",
+          "issuer": "Toyota",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "OEM",
+          "value": "87139-30110",
+          "issuer": "Toyota",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "FJA300 3.3 Twin Turbo 4WD / F33A-FTV; 02/2022 onward",
+      "source": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cuk25038_mann-filter.html",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
     "Exact full VIN decoding remains open for all six VIN entries; candidate family mappings must not be promoted to exact variant fitment.",
-    "BMW WBAFE820 model/year/generation is unresolved; partial historical chassis prefix is insufficient.",
-    "WDC203046 WMI/VDS pairing requires Mercedes VIN integrity and EPC review.",
+    "BMW WBAFE82080LJ52269 is supported at type-code level as FE82 / X5 E70 4.8i / N62N; exact VIN production date, engine serial, market and gearbox remain open.",
+    "WDC203046 / type 203.046 is independently documented for Japanese-market W203 C180 Kompressor / M271.946; exact supplied VIN WMI/VDS integrity and data card remain open.",
     "Land Rover SALRA2AKXHA engine/platform/production date unresolved.",
     "Honda ZE2 and GP2 hybrid battery, inverter, motor and transaxle subassemblies require exact frame-specific Honda EPC/manual evidence.",
     "Nissan NT32 CVT code and 2WD/4WD applicability unresolved.",
-    "Toyota FJA300 exact model code, destination market, grade, steering side and transmission assembly unresolved.",
+    "Toyota FJA300 / 3.3 Twin Turbo 4WD / F33A-FTV is supported by MANN manufacturer application catalogue; exact frame model code, destination, grade, steering side and production date remain open.",
     "No supersession chain independently verified.",
     "No commercially cleared component photographs acquired; licensing and attribution evidence required.",
     "Nissan NT32 oil-filter references 15208-65F0A and AY100-NS004 are not reconciled as identical/superseding numbers; HKS 52009-AK012 remains a pending alternative.",
     "Nissan NT32 spark plug 22401-1VA1C is a secondary-source candidate with a broad 108-variant application range; exact frame/grade validation remains open.",
     "Honda ZE2 oil filter 15400-RTA-004 is a secondary-source candidate; Honda EPC and exact grade validation remain open.",
-    "BMW X1 E84 sDrive18i/N46B20B batch is based on PartsNavigator application data; exact supplied VIN build/grade and BMW EPC confirmation remain outstanding.",
+    "BMW X1 E84 sDrive18i candidates from PartsNavigator indicate N46B20B; MANN HU815/2x and C1361 list E84 18i N46B20A, while CU8430 lists later N46 B20 CC/CD/B20. These aftermarket catalogue leads are recorded as unverified candidates; exact WBAVL32020VN78595 engine suffix and production date must be resolved before linking.",
     "BMW WBAFE820 full VIN is not confirmed as E38 728i; the E38/M52B28 oil-filter candidate is not linked to that VIN.",
     "Mercedes W204 204.252/M272.921 oil-filter application is supported by MANN, but exact supplied VIN build and market remain pending.",
-    "Mercedes W166 GLE 63 AMG S/M157.982 MANN HU6008/1 z application is supported, but exact VIN/engine number and OE reference remain pending.",
+    "Mercedes W166 166.075 / GLE 63 S / M157.982 has manufacturer catalogue evidence for HU6008/1 z oil filter, C3397 engine air filters (pair), CUK26028-2 cabin filter conditional on SA P21, and Brembo P50102N front pads conditional on Teves/AMG Sports Package/non-carbon-ceramic discs. Exact VIN build and equipment codes remain open.",
     "Discovery 5 batch contains 15 Land Rover Trade Parts candidates. Exact target engine, market, grade, brake package and current supersessions remain unresolved. The supplied VIN suffix HA011263 may fall within the catalogue's HA999999 serial cutoffs for selected brakes, but the serial convention must be confirmed in Land Rover EPC.",
     "Discovery 5 now has 45 candidate components spanning filtration, fuel/injection, turbocharging, cooling, braking, suspension, electrical and timing systems. Exact engine variant, turbo arrangement, market, grade, serial cutoffs and supersessions remain unresolved.",
     "BMW X1 additional brake wear-sensor and transmission-filter candidates need axle/length, brake package and automatic gearbox code confirmation.",
@@ -1389,7 +1563,11 @@
     "Honda Fit Shuttle ignition batch adds GG7 L15A DENSO SKJ20DR-M13 spark plug / OE 12290-RB1-004 and Astemo U09005 coil; GP2 hybrid remains separate with DENSO VFKH20 x8 and Astemo U09010 front / U09009 rear coils. All pending exact serial/grade EPC confirmation.",
     "Honda Fit Shuttle now has GG7-specific spark plug (DENSO SKJ20DR-M13 / OE 12290-RB1-004) and ignition coil (Astemo U09005 / OE 30520-RB0-003), plus separate GP2 hybrid spark plug (DENSO VFKH20 x8) and front/rear ignition coils (Astemo U09010/U09009). All pending exact frame grade/EPC confirmation.",
     "Nissan X-Trail NT32 component batch adds four distinct engine-air-filter OEM candidates and six front/rear brake/parking-brake/hardware candidates from PartSouq 07.2014 T32 MR20DD General/Asia RHD 4WD CVT two-row EPC slice. Exact target NT32-510858 seat count, grade, production date and serial-specific selection are not confirmed; all records remain UNCERTAIN/PENDING_REVIEW and must not be shown as interchangeable.",
-    "Nissan NT32 brake-system expansion adds four front caliper variants (RH/LH 4BA0A/4BA0C), rear calipers RH/LH, front/rear caliper seal kits and front RH/LH baffle plates. All conditional on 2014 two-row MR20DD 4WD RHD EPC slice; exact NT32-510858 brake package and production serial must be confirmed."
+    "Nissan NT32 brake-system expansion adds four front caliper variants (RH/LH 4BA0A/4BA0C), rear calipers RH/LH, front/rear caliper seal kits and front RH/LH baffle plates. All conditional on 2014 two-row MR20DD 4WD RHD EPC slice; exact NT32-510858 brake package and production serial must be confirmed.",
+    "W203 203.046 C180 Kompressor / M271.946 filter candidates HU514 x and RHD CUK3461/1 are supported by MANN catalogue; exact supplied VIN data card, RHD steering and THERMATIC/air-conditioning option must be confirmed.",
+    "W166 CUK26028-2 cabin-filter fitment requires SA P21; Brembo P50102N requires AMG Sports Package, Teves brakes and non-carbon-ceramic discs. Exact VIN option codes remain unresolved.",
+    "Toyota FJA300 cabin filter MANN CU25038 (OE 87139-60030) and activated-carbon CUK25038 (OE 87139-50110 / 87139-30110) are distinct manufacturer catalogue products; do not treat media variants as interchangeable.",
+    "BMW X1 MANN aftermarket application leads are not verified for the sample VIN: N46B20A vs PartsNavigator N46B20B mismatch and CU8430 later production range remain open."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -1723,6 +1901,38 @@
     "part-fitments/FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_RH_411514BT0A-CANDIDATE.json",
     "parts-products/NISSAN_XTRAIL_NT32_FRONT_BAFFLE_PLATE_LH_411614BT0A.json",
     "part-number-references/REF-NISSAN-411614BT0A-OEM-CANDIDATE.json",
-    "part-fitments/FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_LH_411614BT0A-CANDIDATE.json"
+    "part-fitments/FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_LH_411614BT0A-CANDIDATE.json",
+    "parts-products/MERCEDES_W203_C180K_OIL_FILTER_HU514X.json",
+    "parts-products/MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1.json",
+    "parts-products/MERCEDES_W166_GLE63S_AIR_FILTER_C3397.json",
+    "parts-products/MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2.json",
+    "parts-products/MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N.json",
+    "parts-products/TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038.json",
+    "parts-products/TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038.json",
+    "part-number-references/REF-MERCEDES_W203_C180K_OIL_FILTER_HU514X-HU514X.json",
+    "part-number-references/REF-MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1-CUK34611.json",
+    "part-number-references/REF-MERCEDES_W166_GLE63S_AIR_FILTER_C3397-C3397.json",
+    "part-number-references/REF-MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2-CUK260282.json",
+    "part-number-references/REF-MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N-P50102.json",
+    "part-number-references/REF-TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038-CU25038.json",
+    "part-number-references/REF-TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038-CUK25038.json",
+    "part-number-references/REF-TOYOTA-8713960030-CU25038.json",
+    "part-number-references/REF-TOYOTA-8713950110-CUK25038.json",
+    "part-number-references/REF-TOYOTA-8713930110-CUK25038.json",
+    "part-number-references/REF-MERCEDES-0004200405-BREMBO-P50102N.json",
+    "part-number-references/REF-MERCEDES-0064203620-BREMBO-P50102N.json",
+    "part-number-references/REF-MERCEDES-0074200920-BREMBO-P50102N.json",
+    "part-number-references/REF-MERCEDES-0074207920-BREMBO-P50102N.json",
+    "part-number-references/REF-MERCEDES-0084200020-BREMBO-P50102N.json",
+    "part-number-references/REF-MANN-HU8152X-BMW-X1-E84-18I.json",
+    "part-number-references/REF-MANN-C1361-BMW-X1-E84-18I.json",
+    "part-number-references/REF-MANN-CU8430-BMW-X1-E84-18I.json",
+    "part-fitments/FIT-MERCEDES_W203_C180K_OIL_FILTER_HU514X.json",
+    "part-fitments/FIT-MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1.json",
+    "part-fitments/FIT-MERCEDES_W166_GLE63S_AIR_FILTER_C3397.json",
+    "part-fitments/FIT-MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2.json",
+    "part-fitments/FIT-MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N.json",
+    "part-fitments/FIT-TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038.json",
+    "part-fitments/FIT-TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038.json"
   ]
 }
