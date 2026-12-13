@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T07:34:00Z",
+  "generated_at": "2026-12-13T11:20:00Z",
   "repository": "fredochie21/VinMerge-catalog",
   "branch": "research/secondary-gpt-model-components-20261213",
   "production_eligible": false,
@@ -102,7 +102,7 @@
       "identity_status": "MODEL_TYPE_CODE_CONFIRMED_FULL_VIN_BUILD_PENDING",
       "engine_candidate": "M157.982 5.5L V8 biturbo (166.075 type-code application)",
       "transmission": "722.9 / 7G-Tronic family; exact transmission number pending",
-      "notes": "Mercedes-Benz historical model designation document maps type 166.075 to AMG GLE 63 S 4MATIC, engine 157.982, transmission 722.9. This supports the AMG variant at type-code level; exact VIN build, engine serial and transmission number remain to be decoded before assigning VIN-exact components.",
+      "notes": "Mercedes-Benz historical model designation document maps type 166.075 to AMG GLE 63 S 4MATIC, engine 157.982, transmission 722.9. This supports the AMG variant at type-code level; exact VIN build, engine serial and transmission number remain to be decoded before assigning VIN-exact components. A secondary exporter listing prints this exact chassis string but labels the vehicle CBA-166074; Mercedes-Benz historical designation documentation distinguishes 166.074 AMG GLE63 from 166.075 AMG GLE63 4MATIC S-model while listing both with M157.982 and 722.9. Treat the seller label as an unresolved S-model designation discrepancy, not evidence of a different engine family; exact OEM data card still controls.",
       "evidence": [
         {
           "url": "https://dam.oneweb.mercedes-benz.com/api/public/content/18ceb756-310e-4a47-ad2c-6156e6d6676a-modeldesignationhistoricaldocument__83ba4b97-7201-4346-91e5-561ba73a3ba0.pdf?v=bcb2b63e#page=2",
@@ -113,6 +113,11 @@
           "url": "https://www.lastvin.com/vin/a8NMV2orjOkKEQln9",
           "source": "LastVIN record for adjacent WDC1660752A855193 AMG GLE 63 S 4MATIC",
           "status": "SECONDARY_NEARBY_VIN_NOT_EXACT"
+        },
+        {
+          "url": "https://sp.beforward.jp/mercedes-benz/gle-class/cd081007/id/15033409/",
+          "source": "BE FORWARD listing with exact chassis text but CBA-166074 seller designation; seller disclaims verification",
+          "status": "SECONDARY_CONFLICT_EXACT_CHASSIS_TEXT"
         }
       ]
     },
@@ -126,7 +131,7 @@
       "identity_status": "TYPE_CODE_SUPPORTED_FULL_VIN_PENDING",
       "engine_candidate": "203.046 / M271 Kompressor candidate",
       "transmission": "UNRESOLVED",
-      "notes": "Type code 203.046 is independently recorded on WDC-prefixed Mercedes C180 Kompressor W203 VINs, including Japanese-market examples with M271 and 5-speed automatic. The WDC prefix therefore is not itself proof of a transcription error. Exact supplied full VIN and engine/gearbox remain unverified; no exact fitment.",
+      "notes": "Type code 203.046 is independently recorded on WDC-prefixed Mercedes C180 Kompressor W203 VINs, including Japanese-market examples with M271 and 5-speed automatic. The WDC prefix therefore is not itself proof of a transcription error. Exact supplied full VIN and engine/gearbox remain unverified; no exact fitment. Japan National Tax Agency auction record for a separate WDC2030462R****** C180 Kompressor documents type GH-203046, engine 271, 1.79L petrol, RHD, 5-speed automatic and FR; this corroborates the supplied prefix/type family but not the exact VIN suffix.",
       "evidence": [
         {
           "url": "https://www.lastvin.com/vin/r1M9Wdwr94jXAqgNv",
@@ -137,6 +142,11 @@
           "url": "https://www.lastvin.com/vin/KB3ag2WemRQQdR79V",
           "source": "LastVIN record for WDC2030462R217132, C180 Kompressor type 203.046, M271, Japan",
           "status": "SECONDARY_EXACT_TYPE_AND_WMI_PATTERN"
+        },
+        {
+          "url": "https://www.koubai.nta.go.jp/auctionx/public/hp0307.php?baikyaku_no=2030001&koubai_kind=5&koubai_nendo=2026&koubai_no=05&kyoku_no=07001",
+          "source": "Japan National Tax Agency official auction record for WDC2030462R****** C180 Kompressor, engine type 271",
+          "status": "GOVERNMENT_SECONDARY_VEHICLE_RECORD_PREFIX_ONLY"
         }
       ]
     },
@@ -174,7 +184,7 @@
       "identity_status": "EXACT_FRAME_RANGE_CONFIRMED_MODEL_VARIANT_PENDING",
       "engine_candidate": "L15A 1.5L petrol candidate",
       "transmission": "CVT candidate",
-      "notes": "The exact serial GG7-3008589 lies within the official Japanese MLIT recall range DBA-GG7 Honda Fit Shuttle GG7-3006716 to GG7-3009388 (2012-01-06 to 2012-06-08). This independently confirms Honda Fit Shuttle as manufacturer/model for this frame. Grade, L15A suffix and CVT remain EPC-pending.",
+      "notes": "The exact serial GG7-3008589 lies within the official Japanese MLIT recall range DBA-GG7 Honda Fit Shuttle GG7-3006716 to GG7-3009388 (2012-01-06 to 2012-06-08). This independently confirms Honda Fit Shuttle as manufacturer/model for this frame. Grade, L15A suffix and CVT remain EPC-pending. Kenya Gazette customs row 1220/19 separately pairs GG7-3008589 with a Nissan Note/E11 goods description, conflicting with the official MLIT DBA-GG7 Honda Fit Shuttle frame range. Retain as an import-record discrepancy; manufacturer recall range remains the stronger identity evidence.",
       "evidence": [
         {
           "url": "https://fitment.tokyo/en/cars/honda/fit-shuttle/gg7",
@@ -190,6 +200,11 @@
           "url": "https://www.mlit.go.jp/common/001118350.pdf#page=2",
           "source": "Japan MLIT official recall table: Honda DBA-GG7 Fit Shuttle chassis range GG7-3006716–3009388",
           "status": "OEM_GOVERNMENT_RECALL_RECORD_EXACT_FRAME_RANGE"
+        },
+        {
+          "url": "https://s3-eu-west-1.amazonaws.com/s3.sourceafrica.net/documents/119681/GAZETTE-NOTICE.pdf#page=52",
+          "source": "Kenya Gazette 16-Aug-2019 customs list row 1220/19; GG7-3008589 paired with Nissan Note/E11 description",
+          "status": "GOVERNMENT_IMPORT_RECORD_CONFLICT"
         }
       ]
     },
@@ -256,7 +271,7 @@
       "identity_status": "CHASSIS_FAMILY_AND_ENGINE_SUPPORTED_VARIANT_PENDING",
       "engine_candidate": "F33A-FTV 3.3L V6 diesel",
       "transmission": "10-speed automatic candidate",
-      "notes": "FJA300 is the Land Cruiser 300 diesel chassis family. Toyota EPC-derived lookup identifies F33A-FTV and 10-speed automatic on FJA300; exact grade, destination market, drive configuration and transmission assembly code still require the exact frame lookup.",
+      "notes": "FJA300 is the Land Cruiser 300 diesel chassis family. Toyota EPC-derived lookup identifies F33A-FTV and 10-speed automatic on FJA300; exact grade, destination market, drive configuration and transmission assembly code still require the exact frame lookup. Secondary trade data separately reports VJA300-4057096 with V35A (same numeric suffix, different frame prefix). This is not evidence that the supplied FJA300 frame is VJA300; retain as a prefix conflict requiring frame-plate confirmation.",
       "evidence": [
         {
           "url": "https://toyotaepc.com/toyota/land-cruiser/generation/300",
@@ -267,6 +282,11 @@
           "url": "https://www.toyodiy.com/parts/q?vin=JTMAAABJ804013293",
           "source": "ToyoDIY Toyota EPC lookup for FJA300 / F33A-FTV / 10-speed AT",
           "status": "EPC_DERIVED_REFERENCE"
+        },
+        {
+          "url": "https://en.nbd.ltd/trader/info/NBDDIY325021610",
+          "source": "NBD trade data listing for VJA300-4057096 / V35A, not the supplied FJA300 prefix",
+          "status": "SECONDARY_PREFIX_CONFLICT_NOT_EXACT_FRAME"
         }
       ]
     },
@@ -277,10 +297,10 @@
       "make": "HONDA",
       "model": "Fit Shuttle Hybrid",
       "generation_candidate": "GP2 / 2011-2015",
-      "identity_status": "CHASSIS_FAMILY_AND_HYBRID_ARCHITECTURE_CONFIRMED_GRADE_PENDING",
+      "identity_status": "EXACT_FRAME_RANGE_CONFIRMED_HYBRID_GRADE_PENDING",
       "engine_candidate": "LDA-MF6 1.339L petrol engine + MF6 IMA motor",
       "transmission": "CVT/AT family; exact code unresolved",
-      "notes": "Honda official Fit Shuttle factbook separates GP2 hybrid from GG7 L15A petrol. GP2 uses LDA-MF6 1.339L engine and MF6 thin AC synchronous brushless motor, rated 10kW / 100V, with CVT. Do not transfer GG7 non-hybrid parts or assume all ZE2 IMA assemblies interchange; confirm battery/IPU and transaxle by GP2 EPC.",
+      "notes": "Honda official Fit Shuttle factbook separates GP2 hybrid from GG7 L15A petrol. GP2 uses LDA-MF6 1.339L engine and MF6 thin AC synchronous brushless motor, rated 10kW / 100V, with CVT. Do not transfer GG7 non-hybrid parts or assume all ZE2 IMA assemblies interchange; confirm battery/IPU and transaxle by GP2 EPC. Japan MLIT official recall notice additionally lists DBA-GP2 Fit Shuttle frame range GP2-3100001 to GP2-3123972 (2012-06-14 to 2012-12-28), which contains exact supplied frame GP2-3121143. This confirms the supplied frame as the GP2 Fit Shuttle hybrid family; grade, battery/IPU, motor serial and transaxle remain EPC-pending.",
       "evidence": [
         {
           "url": "https://www.honda.co.jp/factbook/auto/fitshuttle/201106/20110616_fitshuttle.pdf#page=13",
@@ -291,6 +311,11 @@
           "url": "https://www.honda.co.jp/rescue-auto/pdf/fitshuttle.pdf#page=4",
           "source": "Honda official Fit Shuttle Hybrid rescue manual; GP2 hybrid chassis family",
           "status": "OEM_CHASSIS_FAMILY"
+        },
+        {
+          "url": "https://www.mlit.go.jp/common/001159011.pdf#page=3",
+          "source": "Japan MLIT official recall table; Honda DBA-GP2 Fit Shuttle frame range GP2-3100001–GP2-3123972",
+          "status": "OEM_GOVERNMENT_RECALL_RECORD_EXACT_FRAME_RANGE"
         }
       ]
     }
