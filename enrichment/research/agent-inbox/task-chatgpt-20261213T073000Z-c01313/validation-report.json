@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T11:11:00Z",
+  "generated_at": "2026-12-13T11:20:00Z",
   "validation_status": "PASS",
   "checks": [
     {
@@ -506,6 +506,24 @@
       "notes": "This is an evidence/closure audit, not a schema revalidation or technical fitment approval. No fitments promoted; 110 products, 133 references, 112 pending candidates and 0 verified fitments unchanged.",
       "report_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/closure-audit-20261213.json",
       "report_commit": "181f6a4447582c10f043974e00a28adb1e4aaa42"
+    },
+    {
+      "name": "Follow-up OEM identity intake correction — Honda GP2 frame range and source conflict reconciliation",
+      "status": "PASS",
+      "records": 11,
+      "breakdown": {
+        "identity_records_updated": 4,
+        "exact_frame_range_confirmed": 1,
+        "source_conflicts_recorded": 3
+      },
+      "errors": 0,
+      "method": "Updated the existing 11-record identity intake with the official Japan MLIT GP2 frame range containing GP2-3121143; appended NTA W203 corroboration and recorded W166, Toyota-prefix and GG7 customs-source conflicts without overriding stronger manufacturer evidence.",
+      "evidence_urls": [
+        "https://www.mlit.go.jp/common/001159011.pdf#page=3",
+        "https://www.koubai.nta.go.jp/auctionx/public/hp0307.php?baikyaku_no=2030001&koubai_kind=5&koubai_nendo=2026&koubai_no=05&kyoku_no=07001",
+        "https://dam.oneweb.mercedes-benz.com/api/public/content/18ceb756-310e-4a47-ad2c-6156e6d6676a-modeldesignationhistoricaldocument__83ba4b97-7201-4346-91e5-561ba73a3ba0.pdf?v=bcb2b63e#page=2"
+      ],
+      "notes": "Only existing identity records were amended; no component or fitment counts changed and no fitment was promoted."
     }
   ],
   "not_run": [
