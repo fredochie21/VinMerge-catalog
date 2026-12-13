@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T07:47:00Z",
+  "generated_at": "2026-12-13T07:58:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -12,21 +12,21 @@
     {
       "name": "VinMerge product schema",
       "status": "PASS",
-      "records": 1,
+      "records": 4,
       "schema": "schema/vinmerge-parts-product.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, nested properties, additionalProperties and provenance minimum."
     },
     {
       "name": "VinMerge part-number-reference schema",
       "status": "PASS",
-      "records": 2,
+      "records": 5,
       "schema": "schema/vinmerge-part-number-reference.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, normalized identifier pattern, issuer conditional and nested evidence."
     },
     {
       "name": "VinMerge part-fitment schema",
       "status": "PASS",
-      "records": 2,
+      "records": 5,
       "schema": "schema/vinmerge-part-fitment.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, fitment/status vocabularies, nested evidence and verified-only conditional."
     },
@@ -49,6 +49,13 @@
       "status": "PASS_WITH_IMAGE_SCOPE_EXCEPTION",
       "records": 9,
       "method": "No overlap with existing Gemini-20, Toyota-12 or Honda-3 queue tasks. Nissan X-Trail appears in a blocked JDM image candidate manifest (zero assets researched, no quota claimed); image acquisition excluded pending coordinator release/reallocation."
+    },
+    {
+      "name": "Expanded Toyota FJA300 catalogue candidate batch",
+      "status": "PASS",
+      "records": 3,
+      "source": "Toyota EPC-derived PartSouq/ToyotaEPC FJA300 F33AFTV oil-filter diagram",
+      "notes": "Three draft component products, three pending OE references and three pending fitment candidates; exact frame/grade/market confirmation remains outstanding."
     }
   ],
   "not_run": [
@@ -58,12 +65,12 @@
     "Image decoding, WebP optimization, checksum and licence audit — no images ingested."
   ],
   "result_summary": {
-    "product_records": 1,
-    "part_number_references": 2,
-    "fitment_candidates": 2,
+    "product_records": 4,
+    "part_number_references": 5,
+    "fitment_candidates": 5,
     "verified_fitments": 0,
     "commercially_cleared_images": 0,
-    "model_specific_component_coverage": 1,
+    "model_specific_component_coverage": 2,
     "unresolved_vehicle_identity_escalations": 11
   },
   "safety": "No main/master LFS file, shared gap ledger, DDS repository, production, inventory, dealer pricing, stock availability, customer data or CI configuration was modified."
