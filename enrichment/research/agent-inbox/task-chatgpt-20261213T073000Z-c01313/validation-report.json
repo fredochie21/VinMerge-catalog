@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T15:20:00Z",
+  "generated_at": "2026-12-13T15:30:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -311,6 +311,30 @@
         "fitment": 5
       },
       "notes": "Manufacturer catalogue-backed GG7 L15A spark plug and ignition coil; GP2 LDA-MF6 hybrid spark plugs and separate front/rear coils. Pending exact serial/grade EPC confirmation."
+    },
+    {
+      "name": "Honda Fit Shuttle GG7 / GP2 ignition schema validation",
+      "status": "PASS",
+      "records": 19,
+      "breakdown": {
+        "product": 5,
+        "part_number_reference": 9,
+        "fitment": 5
+      },
+      "method": "Committed product, reference and fitment records fetched and checked against current repository JSON Schemas; zero structural errors."
+    },
+    {
+      "name": "Full current task-scoped structural schema validation",
+      "status": "PASS",
+      "records": 260,
+      "breakdown": {
+        "product": 82,
+        "part_number_reference": 93,
+        "fitment": 84,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "notes": "Cumulative validated set: 241 previous records plus 19 Honda ignition records. Includes one archived product, two archived references and one rejected fitment retained for audit. Active counts 81 products, 91 references and 83 pending fitment candidates."
     }
   ],
   "not_run": [
