@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T09:25:00Z",
+  "generated_at": "2026-12-13T10:00:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -12,21 +12,21 @@
     {
       "name": "VinMerge product schema",
       "status": "PASS",
-      "records": 18,
+      "records": 33,
       "schema": "schema/vinmerge-parts-product.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, nested properties, additionalProperties and provenance minimum."
     },
     {
       "name": "VinMerge part-number-reference schema",
       "status": "PASS",
-      "records": 23,
+      "records": 38,
       "schema": "schema/vinmerge-part-number-reference.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, normalized identifier pattern, issuer conditional and nested evidence."
     },
     {
       "name": "VinMerge part-fitment schema",
       "status": "PASS",
-      "records": 19,
+      "records": 34,
       "schema": "schema/vinmerge-part-fitment.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, fitment/status vocabularies, nested evidence and verified-only conditional."
     },
@@ -114,11 +114,11 @@
     {
       "name": "Complete task-scoped structural schema validation",
       "status": "PASS",
-      "records": 61,
+      "records": 106,
       "breakdown": {
-        "product": 18,
-        "part_number_reference": 23,
-        "fitment": 19,
+        "product": 33,
+        "part_number_reference": 38,
+        "fitment": 34,
         "queue_task": 1
       },
       "method": "Parsed all PR-added JSON records from the GitHub PR file patches and checked repository schema required fields, types, const/enum, pattern, nested evidence, additionalProperties and conditional rules. Zero validation errors.",
@@ -148,11 +148,24 @@
       "name": "Full 61-record structural schema validation",
       "status": "PASS",
       "commit": "5a5a548803bc5aa7ba4930de298df63fdd3f219c",
-      "records": 61,
+      "records": 106,
       "breakdown": {
-        "product": 18,
-        "part_number_reference": 23,
-        "fitment": 19,
+        "product": 33,
+        "part_number_reference": 38,
+        "fitment": 34,
+        "queue_task": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "Full 106-record structural schema validation",
+      "status": "PASS",
+      "commit": "fb2a87d8310503df7590b3ee7b4e0cccf6c69984",
+      "records": 106,
+      "breakdown": {
+        "product": 33,
+        "part_number_reference": 38,
+        "fitment": 34,
         "queue_task": 1
       },
       "errors": 0
@@ -163,12 +176,12 @@
     "Image decoding, WebP optimization, checksum and licence audit — no images ingested."
   ],
   "result_summary": {
-    "product_records": 18,
-    "part_number_references": 23,
-    "fitment_candidates": 19,
+    "product_records": 33,
+    "part_number_references": 38,
+    "fitment_candidates": 34,
     "verified_fitments": 0,
     "commercially_cleared_images": 0,
-    "model_specific_component_coverage": 8,
+    "model_specific_component_coverage": 9,
     "unresolved_vehicle_identity_escalations": 11
   },
   "safety": "No main/master LFS file, shared gap ledger, DDS repository, production, inventory, dealer pricing, stock availability, customer data or CI configuration was modified."
