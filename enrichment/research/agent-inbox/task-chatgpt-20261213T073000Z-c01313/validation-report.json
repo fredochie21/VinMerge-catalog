@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "generated_at": "2026-12-13T07:47:00Z",
+  "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": [
+    {
+      "name": "JSON parsing",
+      "status": "PASS",
+      "scope": "Identity intake, Gemini escalation manifest, queue reservation, component product, two part-number references, two fitment candidates and research manifest parsed as JSON."
+    },
+    {
+      "name": "VinMerge product schema",
+      "status": "PASS",
+      "records": 1,
+      "schema": "schema/vinmerge-parts-product.schema.json",
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, nested properties, additionalProperties and provenance minimum."
+    },
+    {
+      "name": "VinMerge part-number-reference schema",
+      "status": "PASS",
+      "records": 2,
+      "schema": "schema/vinmerge-part-number-reference.schema.json",
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, normalized identifier pattern, issuer conditional and nested evidence."
+    },
+    {
+      "name": "VinMerge part-fitment schema",
+      "status": "PASS",
+      "records": 2,
+      "schema": "schema/vinmerge-part-fitment.schema.json",
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, fitment/status vocabularies, nested evidence and verified-only conditional."
+    },
+    {
+      "name": "Orchestration queue schema",
+      "status": "PASS",
+      "records": 1,
+      "schema": "orchestration/task_queue/queue_schema.json",
+      "method": "Deterministic local structural check of required task fields, task status, agent, model IDs, slices and checkpoint."
+    },
+    {
+      "name": "Canonical model index membership",
+      "status": "PASS",
+      "records": 9,
+      "source": "DDS config/vinmerge_master_model_index.php",
+      "method": "All nine reserved canonical IDs found in the derived model index."
+    },
+    {
+      "name": "Reservation overlap audit",
+      "status": "PASS_WITH_IMAGE_SCOPE_EXCEPTION",
+      "records": 9,
+      "method": "No overlap with existing Gemini-20, Toyota-12 or Honda-3 queue tasks. Nissan X-Trail appears in a blocked JDM image candidate manifest (zero assets researched, no quota claimed); image acquisition excluded pending coordinator release/reallocation."
+    }
+  ],
+  "not_run": [
+    "VinMerge repository pytest/unit test suite — not executed in this connector-only session.",
+    "GitHub Actions CI — not yet observed for this branch.",
+    "DDS PHP/Laravel integration tests — not run; this PR changes no DDS files.",
+    "Image decoding, WebP optimization, checksum and licence audit — no images ingested."
+  ],
+  "result_summary": {
+    "product_records": 1,
+    "part_number_references": 2,
+    "fitment_candidates": 2,
+    "verified_fitments": 0,
+    "commercially_cleared_images": 0,
+    "model_specific_component_coverage": 1,
+    "unresolved_vehicle_identity_escalations": 11
+  },
+  "safety": "No main/master LFS file, shared gap ledger, DDS repository, production, inventory, dealer pricing, stock availability, customer data or CI configuration was modified."
+}
