@@ -7,7 +7,7 @@
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
   "latest_checkpoint_commit": "ba5ce0df369b5faae340c21fc5b7875207b10ef9",
-  "generated_at": "2026-12-13T15:50:00Z",
+  "generated_at": "2026-12-13T16:15:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 81,
-    "part_number_reference_records": 91,
-    "fitment_candidate_records": 83,
+    "component_product_records": 91,
+    "part_number_reference_records": 101,
+    "fitment_candidate_records": 93,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -127,11 +127,11 @@
       "identifiers": [
         "NT32-510858"
       ],
-      "component_records": 2,
-      "fitment_candidates": 2,
+      "component_records": 12,
+      "fitment_candidates": 12,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "NT32 is distinct from DAA-HNT32 hybrid; supplied NT32 frame is non-hybrid model-type candidate (MR20DD), exact grade/build pending"
+      "identity": "NT32 non-hybrid / MR20DD / 4WD candidate; 10 conditional PartSouq air-filter and brake candidates limited to 2014 two-row RHD EPC slice; exact grade/seat/build pending"
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER",
@@ -1089,6 +1089,116 @@
       "source": "DENSO spark-plug / Astemo ignition-coil manufacturer application catalogues",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_AIR_FILTER_165464BA1A",
+      "component_name": "Engine air-cleaner element 16546-4BA1A",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "16546-4BA1A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_AIR_FILTER_165464BA1B",
+      "component_name": "Engine air-cleaner element 16546-4BA1B",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "16546-4BA1B",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_AIR_FILTER_165464BC2A",
+      "component_name": "Engine air-cleaner element 16546-4BC2A",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "16546-4BC2A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_AIR_FILTER_165464BD0C",
+      "component_name": "Engine air-cleaner element 16546-4BD0C",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "16546-4BD0C",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_BRAKE_PAD_D10604BA0A",
+      "component_name": "Front disc brake pad kit D1060-4BA0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "D1060-4BA0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_D40604BA0B",
+      "component_name": "Rear disc brake pad kit D4060-4BA0B",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "D4060-4BA0B",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_D40604BA0C",
+      "component_name": "Rear disc brake pad kit D4060-4BA0C",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "D4060-4BA0C",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_PARKING_BRAKE_SHOE_D40604BA1A",
+      "component_name": "Rear parking-brake shoe set D4060-4BA1A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "D4060-4BA1A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_BRAKE_PAD_HARDWARE_D10804BA0A",
+      "component_name": "Front brake pad hardware kit D1080-4BA0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "D1080-4BA0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_HARDWARE_D40804BA0A",
+      "component_name": "Rear brake pad hardware kit D4080-4BA0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "D4080-4BA0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014–2015 conditional two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
@@ -1121,7 +1231,8 @@
     "Honda ZE2 and GP2 share LDA-MF6/MF6 IMA family architecture but remain separate vehicle/assembly fitment families; exact battery/IPU/inverter/transaxle interchange is not assumed.",
     "Mercedes W204 type 204.252 is listed as C230/C250 regional sales designation with M272.921 2.5L V6; exact supplied VIN market badge and gearbox remain pending.",
     "Honda Fit Shuttle ignition batch adds GG7 L15A DENSO SKJ20DR-M13 spark plug / OE 12290-RB1-004 and Astemo U09005 coil; GP2 hybrid remains separate with DENSO VFKH20 x8 and Astemo U09010 front / U09009 rear coils. All pending exact serial/grade EPC confirmation.",
-    "Honda Fit Shuttle now has GG7-specific spark plug (DENSO SKJ20DR-M13 / OE 12290-RB1-004) and ignition coil (Astemo U09005 / OE 30520-RB0-003), plus separate GP2 hybrid spark plug (DENSO VFKH20 x8) and front/rear ignition coils (Astemo U09010/U09009). All pending exact frame grade/EPC confirmation."
+    "Honda Fit Shuttle now has GG7-specific spark plug (DENSO SKJ20DR-M13 / OE 12290-RB1-004) and ignition coil (Astemo U09005 / OE 30520-RB0-003), plus separate GP2 hybrid spark plug (DENSO VFKH20 x8) and front/rear ignition coils (Astemo U09010/U09009). All pending exact frame grade/EPC confirmation.",
+    "Nissan X-Trail NT32 component batch adds four distinct engine-air-filter OEM candidates and six front/rear brake/parking-brake/hardware candidates from PartSouq 07.2014 T32 MR20DD General/Asia RHD 4WD CVT two-row EPC slice. Exact target NT32-510858 seat count, grade, production date and serial-specific selection are not confirmed; all records remain UNCERTAIN/PENDING_REVIEW and must not be shown as interchangeable."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -1395,6 +1506,36 @@
     "validation-report.json",
     "part-fitments/FIT-BMW-X1-E84-PAD-SENSOR-34356792562.json",
     "part-fitments/FIT-BMW-X1-E84-PAD-SENSOR-34356792565.json",
-    "part-number-references/REF-MANN-HU823X-BMW-X5-E70.json"
+    "part-number-references/REF-MANN-HU823X-BMW-X5-E70.json",
+    "parts-products/NISSAN_XTRAIL_NT32_AIR_FILTER_165464BA1A.json",
+    "part-number-references/REF-NISSAN-165464BA1A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-AIR_FILTER_165464BA1A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_AIR_FILTER_165464BA1B.json",
+    "part-number-references/REF-NISSAN-165464BA1B-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-AIR_FILTER_165464BA1B-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_AIR_FILTER_165464BC2A.json",
+    "part-number-references/REF-NISSAN-165464BC2A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-AIR_FILTER_165464BC2A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_AIR_FILTER_165464BD0C.json",
+    "part-number-references/REF-NISSAN-165464BD0C-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-AIR_FILTER_165464BD0C-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_BRAKE_PAD_D10604BA0A.json",
+    "part-number-references/REF-NISSAN-D10604BA0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_BRAKE_PAD_D10604BA0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_D40604BA0B.json",
+    "part-number-references/REF-NISSAN-D40604BA0B-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-REAR_BRAKE_PAD_D40604BA0B-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_D40604BA0C.json",
+    "part-number-references/REF-NISSAN-D40604BA0C-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-REAR_BRAKE_PAD_D40604BA0C-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_PARKING_BRAKE_SHOE_D40604BA1A.json",
+    "part-number-references/REF-NISSAN-D40604BA1A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-PARKING_BRAKE_SHOE_D40604BA1A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_BRAKE_PAD_HARDWARE_D10804BA0A.json",
+    "part-number-references/REF-NISSAN-D10804BA0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_BRAKE_PAD_HARDWARE_D10804BA0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_HARDWARE_D40804BA0A.json",
+    "part-number-references/REF-NISSAN-D40804BA0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-REAR_BRAKE_PAD_HARDWARE_D40804BA0A-CANDIDATE.json"
   ]
 }
