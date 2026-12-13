@@ -6,21 +6,21 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "760396fd05e517c3dc28b60f90163689d7cbbe25",
-  "generated_at": "2026-12-13T11:10:00Z",
+  "latest_checkpoint_commit": "ba5ce0df369b5faae340c21fc5b7875207b10ef9",
+  "generated_at": "2026-12-13T13:20:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
     "canonical_model_ids": [
       "BMW_X1",
-      "BMW_7_SERIES",
       "MERCEDES_BENZ_C_CLASS",
       "MERCEDES_BENZ_GLE",
       "LAND_ROVER_DISCOVERY",
       "HONDA_FIT_SHUTTLE",
       "HONDA_INSIGHT",
       "NISSAN_X_TRAIL",
-      "TOYOTA_LAND_CRUISER"
+      "TOYOTA_LAND_CRUISER",
+      "BMW_X5"
     ],
     "supplied_identifiers": [
       "WBAVL32020VN78595",
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 68,
+    "component_product_records": 67,
     "part_number_reference_records": 73,
-    "fitment_candidate_records": 69,
+    "fitment_candidate_records": 68,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -66,17 +66,6 @@
       "identity": "E84 sDrive18i / N46B20B application candidate; exact supplied VIN build/market/grade and gearbox remain unconfirmed"
     },
     {
-      "canonical_model_id": "BMW_7_SERIES",
-      "identifiers": [
-        "WBAFE82080LJ52269"
-      ],
-      "component_records": 1,
-      "fitment_candidates": 1,
-      "verified_fitments": 0,
-      "image_assets": 0,
-      "identity": "E38 728i / M52B28 oil-filter candidate; supplied VIN not yet confirmed as E38"
-    },
-    {
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
       "identifiers": [
         "WDD2042522F157989",
@@ -86,7 +75,7 @@
       "fitment_candidates": 1,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "W204 type 204.252 / M272.921 candidate; W203 VIN remains WMI/VDS conflict"
+      "identity": "W204 204.252 candidate and W203 203.046 candidate retained separately; WDC203.046 pattern independently documented; exact VIN decodes pending"
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_GLE",
@@ -97,7 +86,7 @@
       "fitment_candidates": 1,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "W166 GLE 63 AMG S / M157.982 oil-filter candidate; exact VIN/engine number pending"
+      "identity": "166.075 type code maps to AMG GLE 63 S 4MATIC / M157.982 / 722.9 per Mercedes-Benz model designation; exact VIN build pending"
     },
     {
       "canonical_model_id": "LAND_ROVER_DISCOVERY",
@@ -120,7 +109,7 @@
       "fitment_candidates": 2,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "GG7 petrol and GP2 hybrid remain separate configurations"
+      "identity": "GG7-3008589 confirmed Honda DBA-GG7 Fit Shuttle by MLIT recall frame range; GP2 remains separate Fit Shuttle Hybrid family; grade/engine/CVT pending"
     },
     {
       "canonical_model_id": "HONDA_INSIGHT",
@@ -154,6 +143,17 @@
       "verified_fitments": 0,
       "image_assets": 0,
       "identity": "FJA300 / F33A-FTV oil-filter system candidates; exact market/grade/transmission code pending"
+    },
+    {
+      "canonical_model_id": "BMW_X5",
+      "identifiers": [
+        "WBAFE82080LJ52269"
+      ],
+      "component_records": 0,
+      "fitment_candidates": 0,
+      "verified_fitments": 0,
+      "image_assets": 0,
+      "identity": "FE82 / E70 X5 4.8i / N62N type-code supported; exact full VIN data card and production build pending"
     }
   ],
   "component_records": [
@@ -956,7 +956,10 @@
     "Mercedes W166 GLE 63 AMG S/M157.982 MANN HU6008/1 z application is supported, but exact VIN/engine number and OE reference remain pending.",
     "Discovery 5 batch contains 15 Land Rover Trade Parts candidates. Exact target engine, market, grade, brake package and current supersessions remain unresolved. The supplied VIN suffix HA011263 may fall within the catalogue's HA999999 serial cutoffs for selected brakes, but the serial convention must be confirmed in Land Rover EPC.",
     "Discovery 5 now has 45 candidate components spanning filtration, fuel/injection, turbocharging, cooling, braking, suspension, electrical and timing systems. Exact engine variant, turbo arrangement, market, grade, serial cutoffs and supersessions remain unresolved.",
-    "BMW X1 additional brake wear-sensor and transmission-filter candidates need axle/length, brake package and automatic gearbox code confirmation."
+    "BMW X1 additional brake wear-sensor and transmission-filter candidates need axle/length, brake package and automatic gearbox code confirmation.",
+    "BMW E38 728i oil-filter product archived and its sample fitment rejected after coordinator correction; WBAFE82080LJ52269 routed to BMW_X5 FE82/E70 4.8i/N62N type-code family.",
+    "Honda GG7-3008589 exact frame serial falls within official MLIT DBA-GG7 Honda Fit Shuttle recall range; exact grade/engine/CVT and part EPC applications remain pending.",
+    "Mercedes WDC203046/203.046 pattern is evidenced by other full VIN records; exact supplied VIN still requires Mercedes data-card decode. Mercedes 166.075 type maps to AMG GLE 63 S 4MATIC/M157.982/722.9; exact VIN data card pending."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
