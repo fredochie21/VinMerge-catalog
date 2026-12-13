@@ -7,7 +7,7 @@
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
   "latest_checkpoint_commit": "d511988362f3280e5dba552af95e03cde5f4ae24",
-  "generated_at": "2026-12-13T16:25:00Z",
+  "generated_at": "2026-12-13T16:45:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 91,
-    "part_number_reference_records": 101,
-    "fitment_candidate_records": 93,
+    "component_product_records": 101,
+    "part_number_reference_records": 111,
+    "fitment_candidate_records": 103,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -127,11 +127,11 @@
       "identifiers": [
         "NT32-510858"
       ],
-      "component_records": 12,
-      "fitment_candidates": 12,
+      "component_records": 22,
+      "fitment_candidates": 22,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "NT32 non-hybrid / MR20DD / 4WD candidate; 10 conditional PartSouq air-filter and brake candidates limited to 2014 two-row RHD EPC slice; exact grade/seat/build pending"
+      "identity": "NT32 non-hybrid / MR20DD / 4WD candidate; 20 conditional PartSouq air-filter/brake candidates restricted to 2014 two-row RHD EPC slice; exact grade/seat/build pending"
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER",
@@ -1199,6 +1199,116 @@
       "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 catalogue",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_RH_410014BA0A",
+      "component_name": "Front brake caliper assembly, RH, variant 41001-4BA0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "41001-4BA0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_RH_410014BA0C",
+      "component_name": "Front brake caliper assembly, RH, variant 41001-4BA0C",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "41001-4BA0C",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_LH_410114BA0A",
+      "component_name": "Front brake caliper assembly, LH, variant 41011-4BA0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "41011-4BA0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_LH_410114BA0C",
+      "component_name": "Front brake caliper assembly, LH, variant 41011-4BA0C",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "41011-4BA0C",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_CALIPER_RH_440014BA0A",
+      "component_name": "Rear brake caliper assembly, RH, 44001-4BA0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "44001-4BA0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_CALIPER_LH_440114BA0A",
+      "component_name": "Rear brake caliper assembly, LH, 44011-4BA0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "44011-4BA0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_SEAL_KIT_D1120JE22A",
+      "component_name": "Front disc-brake caliper seal kit D1120-JE22A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "D1120-JE22A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_CALIPER_SEAL_KIT_D41204BA0A",
+      "component_name": "Rear disc-brake caliper seal kit D4120-4BA0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "D4120-4BA0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_BAFFLE_PLATE_RH_411514BT0A",
+      "component_name": "Front brake baffle plate, RH 41151-4BT0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "41151-4BT0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_BAFFLE_PLATE_LH_411614BT0A",
+      "component_name": "Front brake baffle plate, LH 41161-4BT0A",
+      "category_code": "BRAKE",
+      "record_status": "DRAFT",
+      "oem_reference": "41161-4BT0A",
+      "fitment_candidate": "NT32 / MR20DD / 4WD / RHD / 2014 two-row EPC candidate",
+      "source": "PartSouq Nissan EPC T32 MR20DD 4WD RHD 07.2014 brake group",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
@@ -1232,7 +1342,8 @@
     "Mercedes W204 type 204.252 is listed as C230/C250 regional sales designation with M272.921 2.5L V6; exact supplied VIN market badge and gearbox remain pending.",
     "Honda Fit Shuttle ignition batch adds GG7 L15A DENSO SKJ20DR-M13 spark plug / OE 12290-RB1-004 and Astemo U09005 coil; GP2 hybrid remains separate with DENSO VFKH20 x8 and Astemo U09010 front / U09009 rear coils. All pending exact serial/grade EPC confirmation.",
     "Honda Fit Shuttle now has GG7-specific spark plug (DENSO SKJ20DR-M13 / OE 12290-RB1-004) and ignition coil (Astemo U09005 / OE 30520-RB0-003), plus separate GP2 hybrid spark plug (DENSO VFKH20 x8) and front/rear ignition coils (Astemo U09010/U09009). All pending exact frame grade/EPC confirmation.",
-    "Nissan X-Trail NT32 component batch adds four distinct engine-air-filter OEM candidates and six front/rear brake/parking-brake/hardware candidates from PartSouq 07.2014 T32 MR20DD General/Asia RHD 4WD CVT two-row EPC slice. Exact target NT32-510858 seat count, grade, production date and serial-specific selection are not confirmed; all records remain UNCERTAIN/PENDING_REVIEW and must not be shown as interchangeable."
+    "Nissan X-Trail NT32 component batch adds four distinct engine-air-filter OEM candidates and six front/rear brake/parking-brake/hardware candidates from PartSouq 07.2014 T32 MR20DD General/Asia RHD 4WD CVT two-row EPC slice. Exact target NT32-510858 seat count, grade, production date and serial-specific selection are not confirmed; all records remain UNCERTAIN/PENDING_REVIEW and must not be shown as interchangeable.",
+    "Nissan NT32 brake-system expansion adds four front caliper variants (RH/LH 4BA0A/4BA0C), rear calipers RH/LH, front/rear caliper seal kits and front RH/LH baffle plates. All conditional on 2014 two-row MR20DD 4WD RHD EPC slice; exact NT32-510858 brake package and production serial must be confirmed."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -1536,6 +1647,36 @@
     "part-fitments/FIT-NISSAN-NT32-FRONT_BRAKE_PAD_HARDWARE_D10804BA0A-CANDIDATE.json",
     "parts-products/NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_HARDWARE_D40804BA0A.json",
     "part-number-references/REF-NISSAN-D40804BA0A-OEM-CANDIDATE.json",
-    "part-fitments/FIT-NISSAN-NT32-REAR_BRAKE_PAD_HARDWARE_D40804BA0A-CANDIDATE.json"
+    "part-fitments/FIT-NISSAN-NT32-REAR_BRAKE_PAD_HARDWARE_D40804BA0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_CALIPER_RH_410014BA0A.json",
+    "part-number-references/REF-NISSAN-410014BA0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_RH_410014BA0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_CALIPER_RH_410014BA0C.json",
+    "part-number-references/REF-NISSAN-410014BA0C-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_RH_410014BA0C-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_CALIPER_LH_410114BA0A.json",
+    "part-number-references/REF-NISSAN-410114BA0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_LH_410114BA0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_CALIPER_LH_410114BA0C.json",
+    "part-number-references/REF-NISSAN-410114BA0C-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_LH_410114BA0C-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_REAR_CALIPER_RH_440014BA0A.json",
+    "part-number-references/REF-NISSAN-440014BA0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-REAR_CALIPER_RH_440014BA0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_REAR_CALIPER_LH_440114BA0A.json",
+    "part-number-references/REF-NISSAN-440114BA0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-REAR_CALIPER_LH_440114BA0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_CALIPER_SEAL_KIT_D1120JE22A.json",
+    "part-number-references/REF-NISSAN-D1120JE22A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_SEAL_KIT_D1120JE22A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_REAR_CALIPER_SEAL_KIT_D41204BA0A.json",
+    "part-number-references/REF-NISSAN-D41204BA0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-REAR_CALIPER_SEAL_KIT_D41204BA0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_BAFFLE_PLATE_RH_411514BT0A.json",
+    "part-number-references/REF-NISSAN-411514BT0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_RH_411514BT0A-CANDIDATE.json",
+    "parts-products/NISSAN_XTRAIL_NT32_FRONT_BAFFLE_PLATE_LH_411614BT0A.json",
+    "part-number-references/REF-NISSAN-411614BT0A-OEM-CANDIDATE.json",
+    "part-fitments/FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_LH_411614BT0A-CANDIDATE.json"
   ]
 }
