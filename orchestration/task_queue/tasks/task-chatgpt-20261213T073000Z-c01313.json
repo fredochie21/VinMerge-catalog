@@ -1,0 +1,72 @@
+{
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "status": "in_progress",
+  "agent_id": "chatgpt",
+  "model_ids": [
+    "BMW_X1",
+    "BMW_7_SERIES",
+    "MERCEDES_BENZ_C_CLASS",
+    "MERCEDES_BENZ_GLE",
+    "LAND_ROVER_DISCOVERY",
+    "HONDA_FIT_SHUTTLE",
+    "HONDA_INSIGHT",
+    "NISSAN_X_TRAIL",
+    "TOYOTA_LAND_CRUISER"
+  ],
+  "slices": [
+    "component_catalogue",
+    "component_fitment_evidence",
+    "component_image_research",
+    "technical_escalations"
+  ],
+  "created_at": "2026-12-13T07:30:00Z",
+  "claimed_at": "2026-12-13T07:30:00Z",
+  "checkpoint_at": null,
+  "completed_at": null,
+  "retry_count": 0,
+  "max_retries": 3,
+  "cooldown_until": null,
+  "checkpoint": {
+    "completed_model_ids": [],
+    "next_model_index": 0,
+    "partial_evidence": {
+      "supplied_identifiers": [
+        "WBAVL32020VN78595",
+        "WBAFE82080LJ52269",
+        "WDD2042522F157989",
+        "WDC1660752A848050",
+        "WDC2030462R214232",
+        "SALRA2AKXHA011263",
+        "GG7-3008589",
+        "ZE2-1219160",
+        "NT32-510858",
+        "FJA300-4057096",
+        "GP2-3121143"
+      ],
+      "canonical_model_ids_reserved": [
+        "BMW_X1",
+        "BMW_7_SERIES",
+        "MERCEDES_BENZ_C_CLASS",
+        "MERCEDES_BENZ_GLE",
+        "LAND_ROVER_DISCOVERY",
+        "HONDA_FIT_SHUTTLE",
+        "HONDA_INSIGHT",
+        "NISSAN_X_TRAIL",
+        "TOYOTA_LAND_CRUISER"
+      ],
+      "reservation_basis": "Canonical model IDs checked against current 825-model gap ledger; no active task reservation found for these IDs. Existing Gemini, Toyota-12 and Honda-3 reservations retained unchanged.",
+      "identity_validation": "Model family and exact variant are separate gates; ambiguous VIN/engine/transmission assignments remain escalated.",
+      "image_scope_note": "Nissan X-Trail appears as a candidate in the prior JDM image preflight manifest; that worker reported 0 researched image records and no quota claimed. Do not duplicate its image acquisition until coordinator confirms release/reallocation.",
+      "initial_component_candidate_count": 0,
+      "initial_verified_fitment_count": 0,
+      "production_eligible": false
+    }
+  },
+  "evidence_branch": "research/secondary-gpt-model-components-20261213",
+  "evidence_commit": null,
+  "review_required": true,
+  "failure_reason": null,
+  "output_artifact": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/manifest.json",
+  "scope_policy": "Exclusive reservation for model-specific component catalogue research on the nine canonical model IDs. Keep individual chassis/VINs and powertrain variants distinct. Do not modify the authoritative LFS master, shared gap ledger, DDS, production, CI or another worker's task. Component candidates remain draft/pending review until independent OEM or manufacturer corroboration. No stock, pricing or availability data.",
+  "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737"
+}
