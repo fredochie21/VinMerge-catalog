@@ -6,8 +6,8 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "f2a032e1c4892f8534e53690fb8fdd89f65071d8",
-  "generated_at": "2026-12-13T10:49:00Z",
+  "latest_checkpoint_commit": "4fcbf81ebb835a704318eed717b40102a482a110",
+  "generated_at": "2026-12-13T10:53:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 102,
-    "part_number_reference_records": 113,
-    "fitment_candidate_records": 104,
+    "component_product_records": 103,
+    "part_number_reference_records": 115,
+    "fitment_candidate_records": 105,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -71,8 +71,8 @@
         "WDD2042522F157989",
         "WDC2030462R214232"
       ],
-      "component_records": 1,
-      "fitment_candidates": 1,
+      "component_records": 2,
+      "fitment_candidates": 2,
       "verified_fitments": 0,
       "image_assets": 0,
       "identity": "W204 type 204.252 maps C230/C250 regional badge / M272.921 2.5L V6; W203 WDC203046 type pattern supported; exact VIN data cards pending"
@@ -1330,6 +1330,29 @@
       ],
       "fitment_candidate": "BMW X5 E70 4.8i / N62B48B configuration; left side; exact VIN/FE82 production check pending",
       "source": "MANN-FILTER C 3090 application catalogue and 2024–2026 OE cross-reference list",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "MERCEDES_W204_204252_AIR_FILTER_A2730940404",
+      "component_name": "Engine air filter set",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        {
+          "type": "OEM",
+          "value": "A 273 094 04 04",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "type": "AFTERMARKET",
+          "issuer": "AZUMI",
+          "value": "A31058SET",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "fitment_candidate": "W204 204.252 / M272.921 configuration; exact supplied VIN build pending",
+      "source": "AZUMI A31058SET product and application catalogue",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
     }
