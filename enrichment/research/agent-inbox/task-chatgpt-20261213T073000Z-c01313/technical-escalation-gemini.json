@@ -30,19 +30,18 @@
       "id": "VIN-BMW-7SERIES-002",
       "priority": "CRITICAL",
       "identifier": "WBAFE82080LJ52269",
-      "canonical_model_id": "BMW_7_SERIES",
+      "canonical_model_id": "BMW_X5",
       "questions": [
-        "Decode the full VIN; determine whether FE82 is an E23/E32/E38 or other 7-Series type and establish model year.",
-        "Resolve the apparent WBAFE820/728 partial-prefix match against BMW build data; do not use the historical register as proof.",
-        "Confirm engine and transmission before any component population."
+        "Confirm exact full VIN decode and production date in BMW AIR/ETK; current BMW manufacturer catalogue identifies type FE82 as X5 E70 4.8i / N62N.",
+        "Confirm engine serial, market and automatic gearbox code for this exact VIN.",
+        "Retrieve exact ETK oil-filter element, air filters, spark plugs, brakes, suspension and electrical groups."
       ],
       "blocking_fields": [
-        "generation",
-        "type_code",
-        "engine_code",
+        "exact_build_date",
+        "engine_serial",
         "gearbox_code",
-        "model_year",
-        "market"
+        "market",
+        "VIN_exact_OE_numbers"
       ]
     },
     {
@@ -70,16 +69,15 @@
       "identifier": "WDC1660752A848050",
       "canonical_model_id": "MERCEDES_BENZ_GLE",
       "questions": [
-        "Confirm full VIN maps to type 166.075 and not a neighbouring W166 variant.",
-        "Verify M157 DE 55 LA engine subcode, 4MATIC configuration and exact 7G-Tronic gearbox variant.",
-        "Determine AMG-specific brake, cooling, drivetrain, suspension and electronic module differences versus non-AMG W166."
+        "Mercedes-Benz model designation reference maps 166.075 to AMG GLE 63 S 4MATIC / M157.982 / 722.9. Confirm exact supplied VIN data card, engine serial, transmission number and build date.",
+        "Determine VIN-specific AMG brake, cooling, driveline and suspension package from EPC."
       ],
       "blocking_fields": [
-        "exact_type_code",
-        "engine_subcode",
-        "gearbox_variant",
-        "AMG_specific_parts",
-        "4MATIC_driveline"
+        "exact_VIN_data_card",
+        "engine_serial",
+        "transmission_number",
+        "production_date",
+        "AMG_component_EPC"
       ]
     },
     {
@@ -88,15 +86,16 @@
       "identifier": "WDC2030462R214232",
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
       "questions": [
-        "Investigate WDC WMI paired with 203.046; determine if the supplied VIN contains a transcription error or an unusual market/body code.",
-        "Confirm whether type 203.046 C180 Kompressor and M271 engine actually apply to this full VIN.",
-        "Do not assign W203 components until WMI/VDS conflict is resolved."
+        "WDC-prefixed VINs with type 203.046 are independently documented for Japanese-market C180 Kompressor W203; do not treat WDC as a standalone invalid-WMI conclusion.",
+        "Decode this exact full VIN through Mercedes EPC/data card; confirm M271 engine serial, market, production date and transmission.",
+        "Only then map exact engine service parts and brake/suspension variants."
       ],
       "blocking_fields": [
-        "WMI_VDS_consistency",
-        "exact_type_code",
-        "engine_code",
-        "VIN_integrity"
+        "exact_full_VIN_decode",
+        "engine_serial",
+        "market",
+        "production_date",
+        "transmission_code"
       ]
     },
     {
@@ -124,16 +123,16 @@
       "identifier": "GG7-3008589",
       "canonical_model_id": "HONDA_FIT_SHUTTLE",
       "questions": [
-        "Confirm frame serial build date, grade and L15A subvariant in Honda EPC.",
-        "Check CVT code and exact brake rotor/pad OE references; ADVICS table candidate 45251-SCC-900 / C6F123J requires Honda EPC corroboration.",
-        "Confirm body, suspension, steering and electrical grade-specific differences."
+        "Honda Fit Shuttle GG7 manufacturer/model is now confirmed by official MLIT recall serial range GG7-3006716–3009388, which includes GG7-3008589.",
+        "Confirm exact grade, L15A engine suffix, CVT code and OEM component part numbers in Honda EPC.",
+        "Corroborate ADVICS front rotor 45251-SCC-900 against Honda EPC dimensions/application before retaining fitment."
       ],
       "blocking_fields": [
-        "production_date",
         "grade",
         "engine_suffix",
         "transmission_code",
-        "OE_part_numbers"
+        "Honda_EPC_part_numbers",
+        "brake_rotor_dimensions"
       ]
     },
     {
