@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T08:26:00Z",
+  "generated_at": "2026-12-13T08:50:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -12,21 +12,21 @@
     {
       "name": "VinMerge product schema",
       "status": "PASS",
-      "records": 7,
+      "records": 15,
       "schema": "schema/vinmerge-parts-product.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, nested properties, additionalProperties and provenance minimum."
     },
     {
       "name": "VinMerge part-number-reference schema",
       "status": "PASS",
-      "records": 10,
+      "records": 18,
       "schema": "schema/vinmerge-part-number-reference.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, normalized identifier pattern, issuer conditional and nested evidence."
     },
     {
       "name": "VinMerge part-fitment schema",
       "status": "PASS",
-      "records": 8,
+      "records": 16,
       "schema": "schema/vinmerge-part-fitment.schema.json",
       "method": "Deterministic local structural check of required fields, types, enum/const constraints, fitment/status vocabularies, nested evidence and verified-only conditional."
     },
@@ -122,6 +122,12 @@
         "queue_task": 1
       },
       "method": "Parsed all PR-added JSON records from the GitHub PR file patches and checked repository schema required fields, types, const/enum, pattern, nested evidence, additionalProperties and conditional rules. Zero validation errors."
+    },
+    {
+      "name": "Expanded BMW X1 E84 component batch",
+      "status": "PENDING_LATEST_SCHEMA_RUN",
+      "records": 24,
+      "notes": "Eight draft component identities, eight pending OEM references and eight pending E84/N46B20B fitment candidates. Exact full VIN applicability remains unresolved."
     }
   ],
   "not_run": [
@@ -129,12 +135,12 @@
     "Image decoding, WebP optimization, checksum and licence audit — no images ingested."
   ],
   "result_summary": {
-    "product_records": 7,
-    "part_number_references": 10,
-    "fitment_candidates": 8,
+    "product_records": 15,
+    "part_number_references": 18,
+    "fitment_candidates": 16,
     "verified_fitments": 0,
     "commercially_cleared_images": 0,
-    "model_specific_component_coverage": 4,
+    "model_specific_component_coverage": 5,
     "unresolved_vehicle_identity_escalations": 11
   },
   "safety": "No main/master LFS file, shared gap ledger, DDS repository, production, inventory, dealer pricing, stock availability, customer data or CI configuration was modified."
