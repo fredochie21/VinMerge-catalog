@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T16:45:00Z",
+  "generated_at": "2026-12-13T10:48:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -383,6 +383,35 @@
       },
       "errors": 0,
       "notes": "Cumulative validated set: 290 previous records plus 30 Nissan NT32 brake records. Includes one archived product, two archived references and one rejected fitment retained for audit. Active counts 101 products, 111 references and 103 pending fitment candidates."
+    },
+    {
+      "name": "Incremental BMW X5 E70 left air-filter component batch",
+      "status": "PASS",
+      "records": 4,
+      "breakdown": {
+        "product": 1,
+        "part_number_reference": 2,
+        "fitment": 1
+      },
+      "method": "Validated all four newly committed JSON records against repository schema required fields, allowed enums, normalized part identifiers, nested evidence and referential integrity; duplicate canonical part ID, reference IDs and fitment ID absent.",
+      "evidence_urls": [
+        "https://www.mann-filter.com/za-en/catalogue/search-results/product.html/c3090_mann-filter.html",
+        "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-cross-reference-list-2024-26-interactive.pdf#page=60"
+      ],
+      "notes": "MANN catalogue identifies C 3090 as the left-side air filter for BMW X5 E70 4.8i/N62B48B and cross-references BMW OE 13 71 7 548 897. Fitment remains configuration-level/pending review; no exact VIN approval."
+    },
+    {
+      "name": "Updated cumulative task-scoped structural validation",
+      "status": "PASS",
+      "records": 324,
+      "breakdown": {
+        "product": 103,
+        "part_number_reference": 115,
+        "fitment": 105,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "method": "Prior 320-record structural validation retained; four new product/reference/fitment JSON records validated individually against the same repository schemas and checked for duplicate identifiers and referential integrity."
     }
   ],
   "not_run": [
