@@ -25,7 +25,7 @@
       "identity_status": "MODEL_FAMILY_SUPPORTED_VARIANT_PENDING",
       "engine_candidate": "N46B20B / 2.0 petrol candidate only",
       "transmission": "UNRESOLVED",
-      "notes": "A Japan export listing reports a vehicle with the same WBAVL320 prefix as a 2012 BMW X1 sDrive18i, 1,990 cc petrol; a recycler listing associates WBAVL320 with N46B20B. Neither source proves this full VIN's precise type code or engine.",
+      "notes": "A Japan export listing reports a vehicle with the same WBAVL320 prefix as a 2012 BMW X1 sDrive18i, 1,990 cc petrol; a recycler listing associates WBAVL320 with N46B20B. Neither source proves this full VIN's precise type code or engine. Gemini batch VM-B1-006 N47 diesel filter is incompatible with the owner-reported sDrive18i petrol configuration and must not be linked to this VIN. Existing N46B20B remains a secondary candidate only; exact VIN build/engine code must be confirmed.",
       "evidence": [
         {
           "url": "https://www.nsjapanauto.com/stock/bmw-x1-sdrive-18i-x-line-nsj-46852",
@@ -49,7 +49,7 @@
       "identity_status": "MODEL_TYPE_SUPPORTED_EXACT_VIN_BUILD_PENDING",
       "engine_candidate": "N62N / N62B48B 4.8L V8 candidate",
       "transmission": "Automatic; exact gearbox code pending",
-      "notes": "BMW parts-catalogue lookup for supplied FE82 type code identifies X5 4.8i E70 with N62N. BMW UK parts catalogue lists FE82 E70 X5 4.8i production 2006-05 to 2010-01. The supplied full VIN has not been independently decoded in BMW AIR/ETK; retain exact build date, engine serial, market and gearbox as pending.",
+      "notes": "BMW parts-catalogue lookup for supplied FE82 type code identifies X5 4.8i E70 with N62N. BMW UK parts catalogue lists FE82 E70 X5 4.8i production 2006-05 to 2010-01. The supplied full VIN has not been independently decoded in BMW AIR/ETK; retain exact build date, engine serial, market and gearbox as pending. Gemini batch VM-B1-002 N55 oil-filter candidate conflicts with this FE82 / E70 / 4.8i / N62N model-type evidence and must not be linked to this VIN.",
       "evidence": [
         {
           "url": "https://shop.bmw.co.uk/product/genuine-oil-filter-element-11-42-7-542-021",
@@ -75,20 +75,20 @@
       "make": "MERCEDES_BENZ",
       "model": "C-Class",
       "generation_candidate": "W204",
-      "identity_status": "MODEL_TYPE_SUPPORTED_VARIANT_PENDING",
-      "engine_candidate": "204.252 application candidate; exact engine unresolved",
-      "transmission": "UNRESOLVED",
-      "notes": "Type 204.252 is a W204 C-Class derivative. Existing MANN application candidate requires exact EPC confirmation of body, engine and gearbox; do not infer 204.252 engine from the type number alone.",
+      "identity_status": "MODEL_TYPE_AND_ENGINE_FAMILY_SUPPORTED_FULL_VIN_BUILD_PENDING",
+      "engine_candidate": "M272.921 2.5L V6 candidate; type 204.252 is C230/C250 regional sales designation",
+      "transmission": "UNRESOLVED; exact transmission code requires Mercedes data card",
+      "notes": "Mercedes W204 technical model guide lists 204.052/204.252 as C230/C250 with M272.921 2.5L V6 (2007–2009). The C230/C250 badge varies by market; 204.252 does not indicate the M271 1.8L C250 CGI. Exact supplied VIN production date, market, engine serial and gearbox remain pending Mercedes EPC/data card.",
       "evidence": [
         {
-          "url": "https://en.cebia.com/detailArticle/mercedes-benz-vin-decoder",
-          "source": "Cebia Mercedes VIN structure reference",
-          "status": "SECONDARY_MODEL_SERIES_REFERENCE"
+          "url": "https://act.mercedes-benz-clubs.com/wp-content/uploads/sites/105/2019/06/Technical-Model-Chassis-Engine-Guide-1946-2018.pdf#page=52",
+          "source": "Mercedes-Benz technical model/chassis/engine guide; W204 204.052/204.252 C230/C250 M272.921",
+          "status": "MODEL_TYPE_ENGINE_REFERENCE"
         },
         {
-          "url": "https://bap-automotive.com/product?id=68e0e9764577c0760a7772fc",
-          "source": "BAP C-Class W204 application table",
-          "status": "SECONDARY_APPLICATION"
+          "url": "https://device.report/m/a13d07dc3f85f0ded73bb1724f1b9a3b2f43b10f423618269bd8949f408fcfc0",
+          "source": "Mercedes-Benz W204 initial training module; C230 M272.921",
+          "status": "OEM_TRAINING_DOCUMENT"
         }
       ]
     },
@@ -200,15 +200,25 @@
       "make": "HONDA",
       "model": "Insight",
       "generation_candidate": "ZE2",
-      "identity_status": "CHASSIS_FAMILY_SUPPORTED_HYBRID_DISTINCTION_PENDING",
-      "engine_candidate": "1.3L IMA family; exact engine code unresolved",
-      "transmission": "CVT family candidate; exact code unresolved",
-      "notes": "Honda's hybrid battery recycling manual explicitly identifies DAA-ZE2/ZE3 Insight and explains ZE2 frame-number structure. Exact grade, battery variant and transaxle require Honda EPC/manual cross-check.",
+      "identity_status": "CHASSIS_FAMILY_AND_IMA_ARCHITECTURE_CONFIRMED_GRADE_PENDING",
+      "engine_candidate": "LDA-MF6 1.339L inline-4 Atkinson-cycle family; IMA motor MF6",
+      "transmission": "Honda Multimatic S CVT family; exact transaxle code pending",
+      "notes": "Honda official ZE2 press information identifies DAA-ZE2 with LDA-MF6 1.339L engine, FF and CVT. Honda official specifications list MF6 electric motor and thin AC synchronous brushless machine. The IMA motor is integrated inline between engine and CVT (Honda 2010 Insight press kit). Keep ZE2-specific battery/IPU/inverter/control components distinct from GP2 Fit Shuttle hybrid until EPC interchange evidence exists.",
       "evidence": [
         {
-          "url": "https://www.honda.co.jp/auto-recycle/pdf/ima_insight.pdf#page=22",
-          "source": "Honda official IMA Insight ZE2/ZE3 battery recycling manual",
-          "status": "OEM_SOURCE"
+          "url": "https://www.honda.co.jp/factbook/auto/INSIGHT/200902/20.html",
+          "source": "Honda official Insight ZE2 2009 press information; DAA-ZE2, LDA-MF6 1.339L, FF/CVT",
+          "status": "OEM_MODEL_POWERTRAIN"
+        },
+        {
+          "url": "https://www.honda.co.jp/auto-archive/insight/2013/webcatalog/spec/pdf/insight-spec-list.pdf#page=1",
+          "source": "Honda official 2013 Insight specifications; LDA-MF6, MF6 motor, 100V",
+          "status": "OEM_ENGINE_AND_MOTOR_SPEC"
+        },
+        {
+          "url": "https://hondanews.com/en-US/releases/release-fd1b8bd458e649c7c63308004c34bbd2-2010-honda-insight-overview",
+          "source": "Honda 2010 Insight press kit; IMA motor location between engine and CVT",
+          "status": "OEM_ARCHITECTURE_DESCRIPTION"
         }
       ]
     },
@@ -219,20 +229,20 @@
       "make": "NISSAN",
       "model": "X-Trail",
       "generation_candidate": "NT32 / T32",
-      "identity_status": "CHASSIS_FAMILY_AND_ENGINE_SUPPORTED_VARIANT_PENDING",
-      "engine_candidate": "MR20DD 2.0L candidate",
-      "transmission": "CVT candidate; exact code unresolved",
-      "notes": "NT32 is listed as a 2013-2022 X-Trail chassis with MR20DD in a source that points to Nissan Japan specifications. Confirm exact production phase, grade, drivetrain and transmission code.",
+      "identity_status": "MODEL_TYPE_CONFIRMED_NON_HYBRID_FULL_BUILD_PENDING",
+      "engine_candidate": "MR20DD 2.0L petrol (NT32); hybrid HNT32 is separate DAA-HNT32 / MR20DD+RM31",
+      "transmission": "Xtronic CVT family; exact transmission code pending",
+      "notes": "Nissan Japan's 2018 model/price specification explicitly separates DBA-NT32 (non-hybrid 4WD) from DAA-HNT32 (hybrid 4WD). The hybrid HNT32 adds RM31 electric motor to MR20DD and uses Xtronic CVT. Supplied frame begins NT32, not HNT32; do not apply HNT32 hybrid battery, inverter or motor parts. Exact build month/grade and serial EPC lookup still pending.",
       "evidence": [
         {
-          "url": "https://www.carfactbook.com/vehicles/nissan/x-trail/specifications/engine-code",
-          "source": "CarFactBook NT32/MR20DD table citing Nissan Japan 2017 specifications",
-          "status": "SECONDARY_WITH_OEM_REFERENCE"
+          "url": "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/x-trail/1803/pdf/T32_20180401.pdf#page=1",
+          "source": "Nissan Japan 2018 official X-Trail price/spec sheet; DBA-NT32 vs DAA-HNT32 and MR20DD+RM31 hybrid footnote",
+          "status": "OEM_MODEL_TYPE_AND_POWERTRAIN_DISTINCTION"
         },
         {
-          "url": "https://jdmhistory.co.uk/specs/nissan/nt32",
-          "source": "JDM History NT32 frame serial ranges",
-          "status": "SECONDARY_CHASSIS_RANGE"
+          "url": "https://www2.nissan.co.jp/SP/X-TRAIL/SPECIFICATIONS/index.html",
+          "source": "Nissan Japan official X-Trail specification page; hybrid grades list MR20DD+RM31 and Xtronic CVT",
+          "status": "OEM_HYBRID_POWERTRAIN"
         }
       ]
     },
@@ -267,25 +277,20 @@
       "make": "HONDA",
       "model": "Fit Shuttle Hybrid",
       "generation_candidate": "GP2 / 2011-2015",
-      "identity_status": "CHASSIS_FAMILY_AND_HYBRID_DISTINCTION_SUPPORTED_VARIANT_PENDING",
-      "engine_candidate": "LDA-MF6 1.3L hybrid candidate",
+      "identity_status": "CHASSIS_FAMILY_AND_HYBRID_ARCHITECTURE_CONFIRMED_GRADE_PENDING",
+      "engine_candidate": "LDA-MF6 1.339L petrol engine + MF6 IMA motor",
       "transmission": "CVT/AT family; exact code unresolved",
-      "notes": "Honda's official rescue manual states GP2 identifies Fit Shuttle Hybrid. A Japanese vehicle record with the same GP2-3120*** serial family reports LDA-MF6, 1,330 cc, 2WD and AT. Confirm exact serial and EPC grade.",
+      "notes": "Honda official Fit Shuttle factbook separates GP2 hybrid from GG7 L15A petrol. GP2 uses LDA-MF6 1.339L engine and MF6 thin AC synchronous brushless motor, rated 10kW / 100V, with CVT. Do not transfer GG7 non-hybrid parts or assume all ZE2 IMA assemblies interchange; confirm battery/IPU and transaxle by GP2 EPC.",
       "evidence": [
         {
+          "url": "https://www.honda.co.jp/factbook/auto/fitshuttle/201106/20110616_fitshuttle.pdf#page=13",
+          "source": "Honda official Fit Shuttle June 2011 factbook; GP2 LDA-MF6 engine and MF6 motor, 10kW, 100V",
+          "status": "OEM_HYBRID_POWERTRAIN_SPEC"
+        },
+        {
           "url": "https://www.honda.co.jp/rescue-auto/pdf/fitshuttle.pdf#page=4",
-          "source": "Honda official Fit Shuttle Hybrid rescue manual",
-          "status": "OEM_SOURCE"
-        },
-        {
-          "url": "https://76r45r77zc2xydeg599z.s3-ap-northeast-1.amazonaws.com/webresource/pdf/2018/194717.pdf",
-          "source": "Vehicle record for GP2-3120***, LDA-MF6, 1.3L hybrid",
-          "status": "SECONDARY_SIMILAR_SERIAL"
-        },
-        {
-          "url": "https://fitment.tokyo/en/cars/honda/gp2/gp2",
-          "source": "Fitment Lab GP2 configuration listing",
-          "status": "SECONDARY_CONFIGURATION"
+          "source": "Honda official Fit Shuttle Hybrid rescue manual; GP2 hybrid chassis family",
+          "status": "OEM_CHASSIS_FAMILY"
         }
       ]
     }
