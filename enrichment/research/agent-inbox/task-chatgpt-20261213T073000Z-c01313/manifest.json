@@ -6,8 +6,8 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "f62f8a394c5460465b8ebcfa261279ee628189c9",
-  "generated_at": "2026-12-13T07:45:00Z",
+  "latest_checkpoint_commit": "60d9540340457aad0b4a0b4056607acd13b52985",
+  "generated_at": "2026-12-13T07:58:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 1,
-    "part_number_reference_records": 2,
-    "fitment_candidate_records": 2,
+    "component_product_records": 4,
+    "part_number_reference_records": 5,
+    "fitment_candidate_records": 5,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -149,11 +149,11 @@
       "identifiers": [
         "FJA300-4057096"
       ],
-      "component_records": 0,
-      "fitment_candidates": 0,
+      "component_records": 3,
+      "fitment_candidates": 3,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "FJA300 / F33A-FTV candidate; exact market/grade/transmission code pending"
+      "identity": "FJA300 / F33A-FTV candidate; oil-filter sub-assembly, union and receiver candidates; exact market/grade/transmission code pending"
     }
   ],
   "component_records": [
@@ -180,6 +180,39 @@
         "GP2"
       ],
       "source": "ADVICS application table page 105 / PDF page 106",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "TOYOTA_LC300_OIL_FILTER_SUB_ASSY_9091510010",
+      "component_name": "Engine oil filter sub-assembly",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "90915-10010",
+      "fitment_candidate": "FJA300 / F33AFTV",
+      "source": "Toyota EPC-derived PartSouq FJA300 diagram",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "TOYOTA_LC300_OIL_FILTER_UNION_9040419015",
+      "component_name": "Oil filter union",
+      "category_code": "ENGINE",
+      "record_status": "DRAFT",
+      "oem_reference": "90404-19015",
+      "fitment_candidate": "FJA300 / F33AFTV",
+      "source": "Toyota EPC-derived ToyotaEPC FJA300 diagram",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "TOYOTA_LC300_OIL_FILTER_RECEIVER_1567452010",
+      "component_name": "Oil filter receiver",
+      "category_code": "ENGINE",
+      "record_status": "DRAFT",
+      "oem_reference": "15674-52010",
+      "fitment_candidate": "FJA300 / F33AFTV",
+      "source": "Toyota EPC-derived PartSouq FJA300 diagram",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
     }
@@ -210,6 +243,15 @@
     "part-number-references/REF-HONDA-45251SCC900-OEM.json",
     "part-number-references/REF-ADVICS-C6F123J.json",
     "part-fitments/FIT-HONDA-FIT-SHUTTLE-GG7-FRONT-ROTOR-CANDIDATE.json",
-    "part-fitments/FIT-HONDA-FIT-SHUTTLE-GP2-FRONT-ROTOR-CANDIDATE.json"
+    "part-fitments/FIT-HONDA-FIT-SHUTTLE-GP2-FRONT-ROTOR-CANDIDATE.json",
+    "parts-products/TOYOTA_LC300_OIL_FILTER_SUB_ASSY_9091510010.json",
+    "parts-products/TOYOTA_LC300_OIL_FILTER_UNION_9040419015.json",
+    "parts-products/TOYOTA_LC300_OIL_FILTER_RECEIVER_1567452010.json",
+    "part-number-references/REF-9091510010-TOYOTA-OEM.json",
+    "part-number-references/REF-9040419015-TOYOTA-OEM.json",
+    "part-number-references/REF-1567452010-TOYOTA-OEM.json",
+    "part-fitments/FIT-FJA300-9091510010-CANDIDATE.json",
+    "part-fitments/FIT-FJA300-9040419015-CANDIDATE.json",
+    "part-fitments/FIT-FJA300-1567452010-CANDIDATE.json"
   ]
 }
