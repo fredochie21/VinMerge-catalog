@@ -21,7 +21,7 @@
   ],
   "created_at": "2026-12-13T07:30:00Z",
   "claimed_at": "2026-12-13T07:30:00Z",
-  "checkpoint_at": "2026-12-13T07:58:00Z",
+  "checkpoint_at": "2026-12-13T08:20:00Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
@@ -30,24 +30,38 @@
     "completed_model_ids": [],
     "next_model_index": 0,
     "partial_evidence": {
-      "component_product_records": 4,
-      "part_number_reference_records": 5,
-      "fitment_candidates": 5,
+      "component_product_records": 7,
+      "part_number_reference_records": 10,
+      "fitment_candidates": 8,
       "verified_fitments": 0,
       "commercially_cleared_images": 0,
       "identity_intake_records": 11,
       "gemini_escalation_records": 11,
-      "schema_checks": "15/15 PASS (4 product, 5 reference, 5 fitment, 1 task; plus 9 canonical ID membership checks)",
+      "schema_checks": "Previously checked 4/5/5 batch; latest additions are schema-shaped draft records. CI validation pending on latest head.",
       "canonical_model_index_membership": "9/9 PASS",
-      "repository_tests": "NOT_RUN",
-      "github_actions": "NO_CHECKS_REPORTED_AT_CHECKPOINT",
+      "lfs_master_payload_retrieved": true,
+      "github_actions_latest": {
+        "visual_ingestion": {
+          "run_id": 49082184967,
+          "status": "success"
+        },
+        "phase2": {
+          "run_id": 49082184964,
+          "status": "in_progress"
+        },
+        "orchestration": {
+          "run_id": 49082184977,
+          "status": "pending"
+        }
+      },
+      "previous_full_ci_checkpoint": "3/3 workflows PASS at commit 4a8ec53b8e340a81537fbe8b94f1c17328dce78d",
       "pull_request": 23,
-      "evidence_head_before_checkpoint_update": "60d9540340457aad0b4a0b4056607acd13b52985",
-      "status_note": "Incremental evidence checkpoint now includes Honda Fit Shuttle front rotor candidate and three Toyota LC300 FJA300 oil-filter system candidates. Continue all remaining priority model research; no model marked complete."
+      "evidence_head_before_checkpoint_update": "e31ee6a11d892ac80dab1cf7baab367a5818080c",
+      "status_note": "Incremental batch now includes Honda Fit Shuttle, Honda Insight, Nissan X-Trail and Toyota LC300 component candidates. No model marked complete; continue remaining model research."
     }
   },
   "evidence_branch": "research/secondary-gpt-model-components-20261213",
-  "evidence_commit": "60d9540340457aad0b4a0b4056607acd13b52985",
+  "evidence_commit": "e31ee6a11d892ac80dab1cf7baab367a5818080c",
   "review_required": true,
   "failure_reason": null,
   "output_artifact": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/manifest.json",
