@@ -21,7 +21,7 @@
   ],
   "created_at": "2026-12-13T07:30:00Z",
   "claimed_at": "2026-12-13T07:30:00Z",
-  "checkpoint_at": "2026-12-13T13:20:00Z",
+  "checkpoint_at": "2026-12-13T14:00:00Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
@@ -30,9 +30,9 @@
     "completed_model_ids": [],
     "next_model_index": 0,
     "partial_evidence": {
-      "component_product_records": 68,
-      "part_number_reference_records": 73,
-      "fitment_candidates": 69,
+      "component_product_records": 73,
+      "part_number_reference_records": 78,
+      "fitment_candidates": 74,
       "verified_fitments": 0,
       "commercially_cleared_images": 0,
       "identity_intake_records": 11,
@@ -57,7 +57,7 @@
       "previous_full_ci_checkpoint": "3/3 workflows PASS at commit 4a8ec53b8e340a81537fbe8b94f1c17328dce78d",
       "pull_request": 23,
       "evidence_head_before_checkpoint_update": "e31ee6a11d892ac80dab1cf7baab367a5818080c",
-      "status_note": "Identity corrections applied per coordinator comment. BMW X5 replaces incorrect BMW 7 Series reservation; E38 sample component/fitment quarantined. GG7 exact serial range confirms Honda Fit Shuttle. Mercedes WDC203046 and W166 type-code evidence reconciled but full VIN-specific data cards pending.",
+      "status_note": "Coordinator continuation applied. BMW X5 FE82 now has six additional draft component records; E38 sample archived/rejected. Honda GG7-3008589 confirmed by official MLIT serial range. Four CC BY-SA representative image sources recorded, but binaries remain unacquired. No exact VIN fitments verified.",
       "identity_reconciliation": {
         "BMW_X5": "WBAFE82080LJ52269; FE82/E70/4.8i/N62N type-code supported; full VIN data card pending",
         "HONDA_FIT_SHUTTLE": "GG7-3008589 exact Honda Fit Shuttle serial range confirmed by MLIT",
@@ -67,7 +67,9 @@
       "quarantined_records": {
         "product": "BMW_7SERIES_E38_OIL_FILTER_11427512300 archived",
         "fitment": "FIT-BMW-7-E38-728I-OIL-FILTER-CANDIDATE rejected; excluded from sample VIN linkage"
-      }
+      },
+      "image_sources_license_screened": 4,
+      "image_binaries_ingested": 0
     }
   },
   "evidence_branch": "research/secondary-gpt-model-components-20261213",
