@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "generated_at": "2026-12-13T15:00:00Z",
+  "generated_at": "2026-12-13T15:20:00Z",
   "validation_status": "PASS_WITH_SCOPE_LIMITATIONS",
   "checks": [
     {
@@ -300,6 +300,17 @@
       "status": "PASS_NO_LINKED_RECORDS",
       "records": 2,
       "notes": "PR #23 diff contains no N55/N47 product or fitment records. Explicit escalation notes quarantine VM-B1-002 N55 for FE82 X5 4.8i/N62N and VM-B1-006 N47 for owner-reported X1 sDrive18i petrol; neither is linked to supplied VIN."
+    },
+    {
+      "name": "Honda Fit Shuttle GG7 / GP2 ignition component batch",
+      "status": "PENDING_SCHEMA_VALIDATION",
+      "records": 19,
+      "breakdown": {
+        "product": 5,
+        "part_number_reference": 9,
+        "fitment": 5
+      },
+      "notes": "Manufacturer catalogue-backed GG7 L15A spark plug and ignition coil; GP2 LDA-MF6 hybrid spark plugs and separate front/rear coils. Pending exact serial/grade EPC confirmation."
     }
   ],
   "not_run": [
@@ -308,11 +319,11 @@
     "Image binary download, WebP conversion, image checksum generation and ZIP packaging (source metadata committed; binary acquisition unavailable in current execution environment)."
   ],
   "result_summary": {
-    "product_records": 76,
-    "part_number_references": 82,
-    "fitment_candidates": 78,
+    "product_records": 81,
+    "part_number_references": 91,
+    "fitment_candidates": 83,
     "verified_fitments": 0,
-    "commercially_cleared_images": 0,
+    "commercially_cleared_component_images": 0,
     "model_specific_component_coverage": 9,
     "unresolved_vehicle_identity_escalations": 11
   },
