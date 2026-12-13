@@ -6,8 +6,8 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "730416b58e0615748cb26eac3d12acc245cff9d8",
-  "generated_at": "2026-12-13T09:00:00Z",
+  "latest_checkpoint_commit": "5a5a548803bc5aa7ba4930de298df63fdd3f219c",
+  "generated_at": "2026-12-13T09:25:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 15,
-    "part_number_reference_records": 18,
-    "fitment_candidate_records": 16,
+    "component_product_records": 18,
+    "part_number_reference_records": 23,
+    "fitment_candidate_records": 19,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -70,11 +70,11 @@
       "identifiers": [
         "WBAFE82080LJ52269"
       ],
-      "component_records": 0,
-      "fitment_candidates": 0,
+      "component_records": 1,
+      "fitment_candidates": 1,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "candidate only; exact model/year/generation pending"
+      "identity": "E38 728i / M52B28 oil-filter candidate; supplied VIN not yet confirmed as E38"
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
@@ -82,22 +82,22 @@
         "WDD2042522F157989",
         "WDC2030462R214232"
       ],
-      "component_records": 0,
-      "fitment_candidates": 0,
+      "component_records": 1,
+      "fitment_candidates": 1,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "W204 family candidate; W203 identifier has WMI/VDS conflict"
+      "identity": "W204 type 204.252 / M272.921 candidate; W203 VIN remains WMI/VDS conflict"
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_GLE",
       "identifiers": [
         "WDC1660752A848050"
       ],
-      "component_records": 0,
-      "fitment_candidates": 0,
+      "component_records": 1,
+      "fitment_candidates": 1,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "W166 / type 166.075 candidate; exact VIN confirmation pending"
+      "identity": "W166 GLE 63 AMG S / M157.982 oil-filter candidate; exact VIN/engine number pending"
     },
     {
       "canonical_model_id": "LAND_ROVER_DISCOVERY",
@@ -131,7 +131,7 @@
       "fitment_candidates": 1,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "ZE2 / LDA-MF6 candidate; oil-filter candidate; exact grade and IMA configuration pending"
+      "identity": "ZE2 / LDA-MF6 oil-filter candidate; exact grade and IMA configuration pending"
     },
     {
       "canonical_model_id": "NISSAN_X_TRAIL",
@@ -142,7 +142,7 @@
       "fitment_candidates": 2,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "NT32 / MR20DD candidate; oil filter and spark plug candidates; exact grade/drivetrain/CVT pending"
+      "identity": "NT32 / MR20DD oil-filter and spark-plug candidates; exact grade/drivetrain/CVT pending"
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER",
@@ -153,7 +153,7 @@
       "fitment_candidates": 3,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "FJA300 / F33A-FTV candidate; oil-filter sub-assembly, union and receiver candidates; exact market/grade/transmission code pending"
+      "identity": "FJA300 / F33A-FTV oil-filter system candidates; exact market/grade/transmission code pending"
     }
   ],
   "component_records": [
@@ -344,6 +344,47 @@
       "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "BMW_7SERIES_E38_OIL_FILTER_11427512300",
+      "component_name": "Engine oil filter element",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        "11-42-7-512-300",
+        "HU 925/4 x"
+      ],
+      "fitment_candidate": "E38 728i / M52B28 or M52B28TU",
+      "source": "Mecatechnic genuine BMW listing and MANN-FILTER HU925/4x application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "MERCEDES_CCLASS_W204_OIL_FILTER_1121800009",
+      "component_name": "Engine oil filter element",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        "A 112 180 00 09",
+        "HU 718/5 x"
+      ],
+      "fitment_candidate": "W204 C230 type 204.252 / M272.921",
+      "source": "MANN-FILTER HU718/5x application and OE reference catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "MERCEDES_GLE_W166_OIL_FILTER_HU6008_1Z",
+      "component_name": "Engine oil filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "part_numbers": [
+        "HU 6008/1 z"
+      ],
+      "fitment_candidate": "W166 GLE 63 AMG S / M157.982",
+      "source": "MANN-FILTER HU6008/1z application catalogue",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
@@ -359,7 +400,10 @@
     "Nissan NT32 oil-filter references 15208-65F0A and AY100-NS004 are not reconciled as identical/superseding numbers; HKS 52009-AK012 remains a pending alternative.",
     "Nissan NT32 spark plug 22401-1VA1C is a secondary-source candidate with a broad 108-variant application range; exact frame/grade validation remains open.",
     "Honda ZE2 oil filter 15400-RTA-004 is a secondary-source candidate; Honda EPC and exact grade validation remain open.",
-    "BMW X1 E84 sDrive18i/N46B20B batch is based on PartsNavigator application data; exact supplied VIN build/grade and BMW EPC confirmation remain outstanding."
+    "BMW X1 E84 sDrive18i/N46B20B batch is based on PartsNavigator application data; exact supplied VIN build/grade and BMW EPC confirmation remain outstanding.",
+    "BMW WBAFE820 full VIN is not confirmed as E38 728i; the E38/M52B28 oil-filter candidate is not linked to that VIN.",
+    "Mercedes W204 204.252/M272.921 oil-filter application is supported by MANN, but exact supplied VIN build and market remain pending.",
+    "Mercedes W166 GLE 63 AMG S/M157.982 MANN HU6008/1 z application is supported, but exact VIN/engine number and OE reference remain pending."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -420,6 +464,17 @@
     "part-fitments/FIT-BMW-X1-E84-FRONT-DISC-34116792219.json",
     "part-fitments/FIT-BMW-X1-E84-REAR-DISC-34216864900.json",
     "part-fitments/FIT-BMW-X1-E84-SPARK-PLUG-12122158252.json",
-    "part-fitments/FIT-BMW-X1-E84-FRONT-PAD-34116780711.json"
+    "part-fitments/FIT-BMW-X1-E84-FRONT-PAD-34116780711.json",
+    "parts-products/BMW_7SERIES_E38_OIL_FILTER_11427512300.json",
+    "parts-products/MERCEDES_CCLASS_W204_OIL_FILTER_1121800009.json",
+    "parts-products/MERCEDES_GLE_W166_OIL_FILTER_HU6008_1Z.json",
+    "part-number-references/REF-BMW-11427512300-OEM-CANDIDATE.json",
+    "part-number-references/REF-MANN-HU9254X-ALTERNATIVE.json",
+    "part-number-references/REF-MERCEDES-A1121800009-OEM-CANDIDATE.json",
+    "part-number-references/REF-MANN-HU7185X-ALTERNATIVE.json",
+    "part-number-references/REF-MANN-HU60081Z-ALTERNATIVE.json",
+    "part-fitments/FIT-BMW-7-E38-728I-OIL-FILTER-CANDIDATE.json",
+    "part-fitments/FIT-MERCEDES-W204-204252-OIL-FILTER-CANDIDATE.json",
+    "part-fitments/FIT-MERCEDES-W166-GLE63S-OIL-FILTER-CANDIDATE.json"
   ]
 }
