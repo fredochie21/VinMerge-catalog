@@ -1,0 +1,250 @@
+{
+  "batch_id": "OPEL-EXPORT-CONFIGURATIONS-BATCH-040-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "OPEL_ASTRA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "OPEL_COMBO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "OPEL_CORSA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "OPEL_CROSSLAND",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "OPEL_GRANDLAND",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "OPEL_INSIGNIA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "OPEL_MOKKA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "OPEL_MOVANO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "OPEL_VECTRA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "OPEL_VIVARO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "OPEL_ZAFIRA",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "OPEL_CORSA",
+      "generation": "F / 6th generation",
+      "market": "Europe 2022–2024",
+      "engine_options": [
+        {
+          "family": "1.2 petrol",
+          "displacement_cc": 1199,
+          "fuel": "petrol",
+          "transmission": "5MT"
+        },
+        {
+          "family": "1.2 Turbo 100",
+          "displacement_cc": 1199,
+          "fuel": "petrol_turbo",
+          "transmissions": [
+            "6MT",
+            "AT8"
+          ]
+        },
+        {
+          "family": "1.2 Turbo 130",
+          "displacement_cc": 1199,
+          "fuel": "petrol_turbo",
+          "transmission": "AT8"
+        },
+        {
+          "family": "1.5 Diesel 100",
+          "displacement_cc": 1499,
+          "fuel": "diesel",
+          "transmission": "6MT"
+        },
+        {
+          "family": "Corsa Electric",
+          "battery_kwh": 50,
+          "motor_power_kw": 100,
+          "fuel": "BEV"
+        }
+      ],
+      "source_ids": [
+        "opel_corsa_2022_specs",
+        "opel_corsa_electric_2021"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Stellantis official Corsa technical sheet lists 1,199 cc 1.2 petrol with 5/6MT/8AT and 1,499 cc 1.5 diesel with 6MT; Corsa Electric is a separate 50 kWh/100 kW BEV."
+    },
+    {
+      "model_id": "OPEL_ASTRA",
+      "generation": "L / 6th generation",
+      "market": "Europe 2022–2024",
+      "engine_options": [
+        {
+          "family": "1.2 Turbo",
+          "displacement_cc": 1199,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "1.5 Diesel",
+          "displacement_cc": 1498,
+          "fuel": "diesel"
+        },
+        {
+          "family": "1.6 Plug-in Hybrid",
+          "displacement_cc": 1598,
+          "fuel": "plug_in_hybrid"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "8AT",
+        "e-EAT8"
+      ],
+      "drive": "FWD in cited range",
+      "source_ids": [
+        "opel_astra_2022_technical_data"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Official Opel technical data distinguishes 1.2 Turbo petrol, 1.5 diesel and 1.6 plug-in hybrid. Gearbox and output pairing must be resolved from the grade/market table."
+    },
+    {
+      "model_id": "OPEL_GRANDLAND",
+      "generation": "2nd generation / 2024",
+      "market": "Europe",
+      "engine_options": [
+        {
+          "family": "1.2 Turbo Hybrid 48V",
+          "displacement_cc": 1199,
+          "fuel": "mild_hybrid_petrol"
+        },
+        {
+          "family": "1.5 Diesel",
+          "displacement_cc": 1499,
+          "fuel": "diesel"
+        },
+        {
+          "family": "1.6 Plug-in Hybrid",
+          "displacement_cc": 1598,
+          "fuel": "plug_in_hybrid"
+        }
+      ],
+      "transmissions": [
+        "e-DCT6",
+        "EAT8"
+      ],
+      "drive_options": [
+        "FWD",
+        "AWD on selected PHEV grades"
+      ],
+      "source_ids": [
+        "opel_grandland_2024_specs",
+        "opel_grandland_phev_2022"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Opel material separates 48V 1.2L hybrid, 1.5 diesel and 1.6 PHEV; PHEV AWD is grade-specific. Do not transfer 1.6 PHEV or AWD attributes to standard petrol/diesel models."
+    },
+    {
+      "model_id": "OPEL_VIVARO",
+      "generation": "K0 / 3rd generation",
+      "market": "Europe 2024",
+      "engine_options": [
+        {
+          "family": "1.5 Diesel",
+          "displacement_cc": 1499,
+          "fuel": "diesel",
+          "transmission": "6MT"
+        },
+        {
+          "family": "2.0 Diesel",
+          "displacement_cc": 1997,
+          "fuel": "diesel",
+          "transmissions": [
+            "6MT",
+            "EAT8"
+          ]
+        }
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "opel_vivaro_2024_specs"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Official Stellantis technical guide documents 1,499 cc and 1,997 cc diesel engines with 6MT/EAT8. Body length and payload variants remain separate."
+    }
+  ],
+  "source_register": {
+    "opel_corsa_2022_specs": {
+      "publisher": "Opel / Stellantis Media",
+      "url": "https://nocache.media.stellantis.com/uploads/it/news/listinipcopel0920221-63233507466e4.pdf#page=22",
+      "locator": "Corsa 1.2 petrol 1,199 cc; 1.5 diesel 1,499 cc; 5MT/6MT/8AT"
+    },
+    "opel_corsa_electric_2021": {
+      "publisher": "Vauxhall / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uk-en/vauxhall/press/vauxhall-introduces-updated-prices-and-specifications-for-2021-corsa-and-corsa-e",
+      "locator": "Corsa-e 50 kWh battery and 100 kW electric motor"
+    },
+    "opel_astra_2022_technical_data": {
+      "publisher": "Opel / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/de/attachment/5232/Opel_Astra_2022_Technische_Daten.pdf#page=1",
+      "locator": "Astra L 1.2 Turbo petrol, 1.5 diesel, 1.6 plug-in hybrid; manual/automatic gearbox variants"
+    },
+    "opel_grandland_2024_specs": {
+      "publisher": "Opel / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/opel/press/the-new-opel-grandland-prices-and-technical-data",
+      "locator": "Grandland 1.2 48V hybrid, 1.5 diesel, 1.6 plug-in hybrid; FWD/AWD grades"
+    },
+    "opel_grandland_phev_2022": {
+      "publisher": "Opel / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/opel/press/new-opel-grandland-plug-in-hybrid-with-300-hp-and-all-wheel-drive",
+      "locator": "Grandland 1.6 turbo petrol PHEV, 300 hp, AWD"
+    },
+    "opel_vivaro_2024_specs": {
+      "publisher": "Opel / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/uk/attachment/5205/opelvivaropriceandspecguide-65f8777a9e011.pdf#page=8",
+      "locator": "Vivaro 1.5 Diesel 1,499 cc and 2.0 Diesel 1,997 cc; 6MT/EAT8"
+    }
+  },
+  "not_yet_researched": [
+    "OPEL_COMBO",
+    "OPEL_CROSSLAND",
+    "OPEL_INSIGNIA",
+    "OPEL_MOKKA",
+    "OPEL_MOVANO",
+    "OPEL_VECTRA",
+    "OPEL_ZAFIRA"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Opel Batch 040 includes four partially researched canonical models; seven remain queued.",
+    "Opel and Vauxhall are regional brand identities in Stellantis markets; the canonical namespace is retained as Opel and not merged with Vauxhall records without explicit alias evidence.",
+    "Corsa Electric and ICE Corsa are distinct powertrain variants; battery/motor fields are not engine codes.",
+    "Astra, Grandland and Vivaro generation/market variants are separated by engine, transmission and drivetrain.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

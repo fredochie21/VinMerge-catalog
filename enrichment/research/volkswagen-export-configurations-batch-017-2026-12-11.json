@@ -1,0 +1,335 @@
+{
+  "batch_id": "VOLKSWAGEN-EXPORT-CONFIGURATIONS-BATCH-017-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "VOLKSWAGEN_AMAROK",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_CADDY",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_CRAFTER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_GOLF",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_JETTA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_PASSAT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_POLO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_SHARAN",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_TIGUAN",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_TOUAREG",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_TOURAN",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_TRANSPORTER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_TRANSPORTER_T6",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_T_CROSS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "VOLKSWAGEN_T_ROC",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "VOLKSWAGEN_GOLF",
+      "generation": "Golf VII / factory code AU",
+      "market": "European market, 2013–2020",
+      "factory_code": "AU",
+      "engine_options": [
+        {
+          "family": "1.0 TSI",
+          "displacement_cc": 999,
+          "production_period": "2015–2019"
+        },
+        {
+          "family": "1.2 TSI",
+          "displacement_cc": 1197,
+          "production_period": "2013–2016"
+        },
+        {
+          "family": "1.4 TSI",
+          "displacement_cc": 1395,
+          "production_period": "2013–2016"
+        },
+        {
+          "family": "1.5 TSI Evo ACT",
+          "displacement_cc": 1498,
+          "production_period": "2017–2019"
+        },
+        {
+          "family": "1.6 TDI",
+          "displacement_cc": 1598,
+          "production_period": "2013–2019"
+        },
+        {
+          "family": "2.0 TDI",
+          "displacement_cc": 1968,
+          "production_period": "2013–2019"
+        },
+        {
+          "family": "2.0 TSI Golf R",
+          "displacement_cc": 1984,
+          "production_period": "2014–2019"
+        }
+      ],
+      "drivetrain_options": [
+        "FWD",
+        "4MOTION on specified R/Alltrack variants"
+      ],
+      "transmissions": [
+        "5MT",
+        "6MT",
+        "DSG"
+      ],
+      "source_ids": [
+        "vw_golf7_vehicle_data",
+        "vw_golf7_engine_versions",
+        "vw_golf7_powertrain"
+      ],
+      "status": "DOCUMENTED_GENERATION_POWERTRAIN",
+      "notes": "Volkswagen official archive provides factory code AU, production periods and engine capacities. The 4MOTION system is limited to specific variants such as Golf R/Alltrack; do not assign AWD to all Golf VII."
+    },
+    {
+      "model_id": "VOLKSWAGEN_POLO",
+      "generation": "Polo V / factory code 6R",
+      "market": "European market, 2009–2017",
+      "factory_code": "6R",
+      "engine_options": [
+        {
+          "family": "1.0 MPI/TSI",
+          "displacement_cc": 999,
+          "production_period": "2014–2017"
+        },
+        {
+          "family": "1.2 MPI/TSI",
+          "displacement_cc": 1198,
+          "production_period": "2009–2017"
+        },
+        {
+          "family": "1.4 MPI/TSI",
+          "displacement_cc": 1390,
+          "production_period": "2009–2017"
+        },
+        {
+          "family": "1.4 TDI",
+          "displacement_cc": 1422,
+          "production_period": "2014–2017"
+        },
+        {
+          "family": "1.6 TDI",
+          "displacement_cc": 1598,
+          "production_period": "2009–2014"
+        }
+      ],
+      "drivetrain": "FWD",
+      "transmissions": [
+        "5MT",
+        "6MT",
+        "7-speed DSG"
+      ],
+      "source_ids": [
+        "vw_polo5_vehicle_data",
+        "vw_polo5_engine_versions"
+      ],
+      "status": "DOCUMENTED_GENERATION_POWERTRAIN",
+      "notes": "Official Volkswagen archive documents factory code 6R, engine family and production ranges. Regional India/Africa/Latin America Polo variants may have different engines and codes; this is the European profile."
+    },
+    {
+      "model_id": "VOLKSWAGEN_TIGUAN",
+      "generation": "2nd generation / factory code AD1",
+      "market": "Europe / Tiguan Allspace 2021 technical data",
+      "factory_code": "AD1",
+      "engine_options": [
+        {
+          "family": "2.0 TDI SCR",
+          "displacement_cc": 1968,
+          "drive": "FWD",
+          "transmission": "6MT or 7DSG"
+        },
+        {
+          "family": "2.0 TDI SCR",
+          "displacement_cc": 1968,
+          "drive": "4MOTION",
+          "transmission": "7DSG"
+        },
+        {
+          "family": "2.0 TSI",
+          "displacement_cc": 1984,
+          "drive": "4MOTION",
+          "transmission": "7DSG"
+        }
+      ],
+      "source_ids": [
+        "vw_tiguan_allspace_2021_tech",
+        "vw_tiguan_top_engines_2016"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION_FAMILY",
+      "notes": "Volkswagen official technical data gives 2.0 TDI 1,968 cc and 6MT/7DSG, with 4MOTION explicitly stated for AWD variants. 2016 release documents 2.0 TSI and 2.0 TDI biturbo top engines with 4MOTION and DSG."
+    },
+    {
+      "model_id": "VOLKSWAGEN_T_ROC",
+      "generation": "T-Roc / factory code A11",
+      "market": "European launch, 2017",
+      "factory_code": "A11",
+      "engine_options": [
+        {
+          "family": "1.0 TSI",
+          "displacement_cc": 999,
+          "drive": "FWD",
+          "transmission": "6MT"
+        },
+        {
+          "family": "1.5 TSI",
+          "displacement_cc": 1498,
+          "drive": "FWD or 4MOTION",
+          "transmission": "6MT or 7DSG"
+        },
+        {
+          "family": "2.0 TSI",
+          "displacement_cc": 1984,
+          "drive": "4MOTION",
+          "transmission": "7DSG"
+        },
+        {
+          "family": "1.6 TDI",
+          "displacement_cc": 1598,
+          "drive": "FWD",
+          "transmission": "6MT"
+        },
+        {
+          "family": "2.0 TDI",
+          "displacement_cc": 1968,
+          "drive": "FWD or 4MOTION",
+          "transmission": "6MT or 7DSG"
+        }
+      ],
+      "source_ids": [
+        "vw_troc_powertrain_2017"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Volkswagen's launch powertrain matrix explicitly separates FWD/4MOTION and gearbox choices by engine. Market/grade availability must be confirmed for each destination."
+    },
+    {
+      "model_id": "VOLKSWAGEN_TIGUAN",
+      "generation": "Tiguan Allspace / 2nd generation long-wheelbase",
+      "market": "Europe, 2021",
+      "factory_code": "AD1 long-wheelbase",
+      "engine_options": [
+        {
+          "family": "2.0 TDI SCR",
+          "displacement_cc": 1968,
+          "drive": "FWD or 4MOTION",
+          "transmission": "6MT or 7DSG"
+        }
+      ],
+      "source_ids": [
+        "vw_tiguan_allspace_2021_tech"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Allspace is retained as a separate body/generation configuration from the standard-wheelbase Tiguan; the cited technical data shows 1,968 cc 2.0 TDI with multiple gearbox and drive configurations."
+    }
+  ],
+  "source_register": {
+    "vw_golf7_vehicle_data": {
+      "publisher": "Volkswagen Newsroom",
+      "url": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-7-profile-20039",
+      "locator": "Golf VII factory code AU; engine variants and production periods; FWD and selected 4MOTION variants"
+    },
+    "vw_golf7_engine_versions": {
+      "publisher": "Volkswagen Newsroom",
+      "url": "https://www.volkswagen-newsroom.com/en/engine-versions-golf-7-profile-20040",
+      "locator": "Golf VII engine capacities from 999 cc to 1,984 cc and production intervals"
+    },
+    "vw_golf7_powertrain": {
+      "publisher": "Volkswagen Newsroom",
+      "url": "https://www.volkswagen-newsroom.com/en/the-new-golf-das-auto-international-driving-presentation-2797/the-new-golf-powertrain-structure-engines-and-gearboxes-2835",
+      "locator": "EA211 TSI and EA288 TDI engine families; 5/6-speed manual and DSG combinations"
+    },
+    "vw_polo5_vehicle_data": {
+      "publisher": "Volkswagen Newsroom",
+      "url": "https://www.volkswagen-newsroom.com/en/vehicle-data-polo-5-profile-20046",
+      "locator": "Polo V factory code 6R; model variants, years and FWD layout"
+    },
+    "vw_polo5_engine_versions": {
+      "publisher": "Volkswagen Newsroom",
+      "url": "https://www.volkswagen-newsroom.com/en/engine-versions-polo-5-profile-20047",
+      "locator": "Polo V engine capacities and production years"
+    },
+    "vw_tiguan_allspace_2021_tech": {
+      "publisher": "Volkswagen Newsroom",
+      "url": "https://www.volkswagen-newsroom.com/en/the-new-tiguan-allspace-test-drives-7543/technical-data-7556",
+      "locator": "2.0 TDI SCR 1,968 cc; FWD/4MOTION; 6-speed/7-speed DSG"
+    },
+    "vw_tiguan_top_engines_2016": {
+      "publisher": "Volkswagen Newsroom",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/high-torque-efficient-and-innovative-new-top-engines-can-be-ordered-for-the-tiguan-now-1705",
+      "locator": "2016 Tiguan 2.0 TSI 220 PS and 2.0 TDI biturbo 240 PS; both 4MOTION and 7-speed DSG"
+    },
+    "vw_troc_powertrain_2017": {
+      "publisher": "Volkswagen Newsroom",
+      "url": "https://www.volkswagen-newsroom.com/en/the-t-roc-2692/six-efficient-turbo-engines-front-and-all-wheel-drive-2744",
+      "locator": "T-Roc 1.0/1.5/2.0 TSI and 1.6/2.0 TDI powertrain matrix with FWD/4MOTION and 6MT/7DSG"
+    }
+  },
+  "not_yet_researched": [
+    "VOLKSWAGEN_AMAROK",
+    "VOLKSWAGEN_CADDY",
+    "VOLKSWAGEN_CRAFTER",
+    "VOLKSWAGEN_JETTA",
+    "VOLKSWAGEN_PASSAT",
+    "VOLKSWAGEN_SHARAN",
+    "VOLKSWAGEN_TOUAREG",
+    "VOLKSWAGEN_TOURAN",
+    "VOLKSWAGEN_TRANSPORTER",
+    "VOLKSWAGEN_TRANSPORTER_T6",
+    "VOLKSWAGEN_T_CROSS"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Volkswagen Batch 017 is a European-market evidence sweep; it is not a universal engine map for African-market imports.",
+    "Factory codes AU/6R/AD1/A11 are generation identifiers, not engine codes.",
+    "Golf VII, Tiguan and T-Roc engine families and drivetrain/transmission combinations are grade- and production-period-specific.",
+    "Amarok, Caddy, Crafter, Passat, Transporter and Touareg remain queued for separate commercial/destination evidence.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

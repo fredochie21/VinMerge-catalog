@@ -1,0 +1,234 @@
+{
+  "batch_id": "LAND-ROVER-EXPORT-CONFIGURATIONS-BATCH-019-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "LAND_ROVER_DEFENDER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LAND_ROVER_DISCOVERY",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LAND_ROVER_DISCOVERY_SPORT",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LAND_ROVER_FREELANDER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LAND_ROVER_RANGE_ROVER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LAND_ROVER_RANGE_ROVER_EVOQUE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "LAND_ROVER_RANGE_ROVER_SPORT",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "LAND_ROVER_RANGE_ROVER_VELAR",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "LAND_ROVER_DISCOVERY_SPORT",
+      "generation": "L550 / 1st generation launch",
+      "market": "North America, 2015 model year",
+      "model_codes": [
+        "L550"
+      ],
+      "engine_options": [
+        {
+          "family": "2.0L turbocharged petrol",
+          "displacement_cc": 1997,
+          "fuel": "petrol_turbo"
+        }
+      ],
+      "transmission": "9-speed automatic",
+      "drive": "standard AWD",
+      "source_ids": [
+        "lr_discovery_sport_2015_launch"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Land Rover's 2015 launch release explicitly states 2.0L turbocharged petrol, 9-speed automatic and standard all-wheel drive. Later Ingenium diesel/petrol and MHEV/PHEV variants are separate model-year records."
+    },
+    {
+      "model_id": "LAND_ROVER_RANGE_ROVER_SPORT",
+      "generation": "L494 / 2nd generation",
+      "market": "North America / China launch",
+      "model_codes": [
+        "L494"
+      ],
+      "engine_options": [
+        {
+          "family": "3.0L supercharged V6 petrol",
+          "displacement_cc": 2995,
+          "fuel": "petrol_supercharged"
+        },
+        {
+          "family": "3.0L Td6 turbocharged V6 diesel",
+          "displacement_cc": 2993,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "8-speed automatic"
+      ],
+      "drive": "4WD",
+      "source_ids": [
+        "lr_rangerover_sport_2013_launch",
+        "lr_rangerover_tdv6_2015"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Official Land Rover sources identify 3.0L supercharged V6 petrol and 3.0L Td6 V6 diesel, with 8-speed automatic on cited launch models. Exact engine codes and destination-specific output variants are not asserted."
+    },
+    {
+      "model_id": "LAND_ROVER_RANGE_ROVER_VELAR",
+      "generation": "L560 / 1st generation",
+      "market": "Italy/Europe 2018-2019",
+      "model_codes": [
+        "L560"
+      ],
+      "engine_options": [
+        {
+          "family": "Ingenium 2.0 petrol",
+          "displacement_cc": 1997,
+          "fuel": "petrol_turbo",
+          "output_ps": [
+            250,
+            300
+          ]
+        },
+        {
+          "family": "Ingenium 2.0 diesel",
+          "displacement_cc": null,
+          "fuel": "diesel",
+          "output_ps": [
+            180,
+            240
+          ]
+        },
+        {
+          "family": "3.0 V6 petrol",
+          "displacement_cc": 2995,
+          "fuel": "petrol_supercharged"
+        }
+      ],
+      "transmission": "8-speed automatic",
+      "drive": "AWD on cited V6/240 diesel/300 petrol grades",
+      "source_ids": [
+        "lr_velar_2018_engine_update"
+      ],
+      "status": "PARTIAL_DOCUMENTED_CONFIGURATION",
+      "notes": "Land Rover's 2018 update confirms 2.0 Ingenium petrol 250/300 PS, 2.0 diesel 240 PS and 3.0 V6; the same release states options and specifications vary by market. Exact diesel displacement and code remain open."
+    },
+    {
+      "model_id": "LAND_ROVER_RANGE_ROVER",
+      "generation": "L405 / 4th generation launch",
+      "market": "North America 2016 model year",
+      "model_codes": [
+        "L405"
+      ],
+      "engine_options": [
+        {
+          "family": "3.0L supercharged V6 petrol",
+          "displacement_cc": 2995,
+          "fuel": "petrol_supercharged"
+        },
+        {
+          "family": "3.0L Td6 turbocharged V6 diesel",
+          "displacement_cc": 2993,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "8-speed automatic",
+      "drive": "4WD",
+      "source_ids": [
+        "lr_range_rover_td6_2015"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Official Land Rover release confirms the 3.0L Td6 diesel and supercharged V6 petrol; destination/trim-specific transmission and chassis suffixes require a full technical data sheet."
+    },
+    {
+      "model_id": "LAND_ROVER_DEFENDER",
+      "generation": "L663 / new Defender",
+      "market": "Global launch / 2023 family",
+      "model_codes": [
+        "L663"
+      ],
+      "body_variants": [
+        "90",
+        "110",
+        "130"
+      ],
+      "powertrain_families": [
+        "turbocharged petrol mild-hybrid",
+        "turbocharged diesel mild-hybrid",
+        "V8 petrol"
+      ],
+      "drive": "permanent 4WD",
+      "source_ids": [
+        "lr_defender_global_family"
+      ],
+      "status": "IDENTITY_AND_POWERTRAIN_FAMILY_ONLY",
+      "notes": "Official Land Rover sources confirm 90/110/130 body styles and petrol/diesel mild-hybrid/V8 families. Exact engine codes, displacement, gearbox and destination availability remain unassigned."
+    }
+  ],
+  "source_register": {
+    "lr_discovery_sport_2015_launch": {
+      "publisher": "Land Rover Media",
+      "url": "https://media.landrover.com/en-us/news/2015/04/land-rover-debuts-new-models-2015-new-york-international-auto-show",
+      "locator": "2015 Discovery Sport 2.0L turbocharged petrol, 9-speed automatic, standard AWD"
+    },
+    "lr_rangerover_sport_2013_launch": {
+      "publisher": "Land Rover Media",
+      "url": "https://media.landrover.com/zh-cn/news/2013/11/yuejiedongneng-dangxianburang",
+      "locator": "Range Rover Sport L494 3.0L supercharged V6 petrol, 8-speed ZF automatic"
+    },
+    "lr_rangerover_tdv6_2015": {
+      "publisher": "Land Rover Media",
+      "url": "https://media.landrover.com/en-us/news/2015/04/land-rover-debuts-new-models-2015-new-york-international-auto-show",
+      "locator": "2016 Range Rover and Range Rover Sport Td6 3.0L turbocharged V6 diesel"
+    },
+    "lr_velar_2018_engine_update": {
+      "publisher": "Land Rover Media",
+      "url": "https://media.landrover.com/it-it/news/2018/05/nuovi-motori-e-le-ultime-tecnologie-di-sicurezza-la-superpremiata-range-rover-velar",
+      "locator": "Velar 2018-2019: Ingenium 2.0 petrol 250/300 PS, 2.0 diesel 240 PS, V6 options; market-dependent availability"
+    },
+    "lr_range_rover_td6_2015": {
+      "publisher": "Land Rover Media",
+      "url": "https://media.landrover.com/en-us/news/2015/04/land-rover-debuts-new-models-2015-new-york-international-auto-show",
+      "locator": "2016 Range Rover Td6 3.0L diesel V6 and petrol V6 variants"
+    },
+    "lr_defender_global_family": {
+      "publisher": "Land Rover Media",
+      "url": "https://media.landrover.com/news/2023/09/defender-brand-creates-tiktok-account-collaboration-british-music-pioneer-kano",
+      "locator": "Defender 90/110/130 body styles; petrol and diesel mild-hybrid engine families; global range"
+    }
+  },
+  "not_yet_researched": [
+    "LAND_ROVER_DISCOVERY",
+    "LAND_ROVER_FREELANDER",
+    "LAND_ROVER_RANGE_ROVER_EVOQUE"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Land Rover Batch 019 contains five partially researched canonical models; three remain queued.",
+    "JLR Ingenium and legacy Ford/PSA/Jaguar-derived engines must remain separated by engine family and production date.",
+    "Land Rover commercial badges (D180, D240, P250, Td6, SDV6) are not themselves engine codes.",
+    "Market-dependent powertrain availability is explicitly recorded; do not extrapolate US launch specifications to Kenya or GCC imports.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "artifact_path": "enrichment/research/agent-inbox/task-gemini-20261210T063739Z-ffe45f/gemini-res20-fluids-checkpoint-001-2026-12-12.json",
+  "task_id": "task-gemini-20261210T063739Z-ffe45f",
+  "received_at": "2026-12-12T09:10:26.383Z",
+  "status": "RECEIVED_PENDING_INDEPENDENT_SOURCE_REVIEW",
+  "production_eligible": false,
+  "structural_validation": {
+    "records": 17,
+    "uniqueIds": 17,
+    "distinctEvidenceModels": 9,
+    "modelStatuses": {
+      "evidence_found": 9,
+      "unresolved": 11
+    },
+    "modelRows": 20,
+    "unreserved": [],
+    "omitted": [],
+    "duplicateSummaryIds": 0,
+    "productionEligible": 0,
+    "claimedCount": {
+      "reserved_models_total": 20,
+      "models_evidence_found": 9,
+      "models_partial": 0,
+      "models_unresolved": 11,
+      "reconciled_model_sum": 9,
+      "atomic_records_total": 17,
+      "production_eligible_true_count": 0,
+      "production_eligible_false_count": 17
+    },
+    "compoundValues": [
+      "VM-RES20-014",
+      "VM-RES20-016",
+      "VM-RES20-017"
+    ],
+    "verificationStatuses": {
+      "EVIDENCE_FOUND_UNVERIFIED_SECONDARY": 17
+    }
+  },
+  "findings": [
+    "All 20 reserved IDs represented; 9 have candidate evidence and 11 unresolved. Original count_reconciliation.reconciled_model_sum incorrectly reports 9; correct sum 20.",
+    "All 17 records are secondary evidence; zero independently verified facts. Three compound value objects require splitting into atomic records only after independent validation; preserve original record IDs and payload.",
+    "The next direct Gemini instruction targets only 11 unresolved IDs and demands OEM sources; no other task scope reassigned.",
+    "No manufacturer profile, field matrix, fitment, canonical identifier or production data updated."
+  ]
+}

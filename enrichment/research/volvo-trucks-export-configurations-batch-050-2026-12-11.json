@@ -1,0 +1,321 @@
+{
+  "batch_id": "VOLVO-TRUCKS-EXPORT-CONFIGURATIONS-BATCH-050-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "VOLVO_TRUCKS_FE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLVO_TRUCKS_FH",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLVO_TRUCKS_FL",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLVO_TRUCKS_FM",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "VOLVO_TRUCKS_FMX",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "VOLVO_TRUCKS_FH",
+      "market": "Global 2022–2026",
+      "engine_options": [
+        {
+          "code": "D13K",
+          "displacement_cc": 12800,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            420,
+            460,
+            500,
+            540
+          ]
+        },
+        {
+          "code": "G13C",
+          "displacement_cc": 12800,
+          "fuel": "gas_CNG_LNG",
+          "grade_power_hp": [
+            420,
+            460,
+            500
+          ]
+        }
+      ],
+      "transmission": "I-Shift 12-speed automated",
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4",
+        "8x4"
+      ],
+      "source_ids": [
+        "volvo_fh_2022_specs",
+        "volvo_truck_engines_2026"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Volvo official FH technical data lists D13K 12.8L and G13C 13L gas engine families, I-Shift 12-speed and axle configurations. New 2026 D13 platform is a separate engine generation; exact code suffix and emission standard are required."
+    },
+    {
+      "model_id": "VOLVO_TRUCKS_FM",
+      "market": "Global 2022–2026",
+      "engine_options": [
+        {
+          "code": "D11K",
+          "displacement_cc": 10800,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            330,
+            380,
+            430,
+            460
+          ]
+        },
+        {
+          "code": "D13K",
+          "displacement_cc": 12800,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            420,
+            460,
+            500,
+            540
+          ]
+        },
+        {
+          "code": "G13C",
+          "displacement_cc": 12800,
+          "fuel": "gas_CNG_LNG"
+        }
+      ],
+      "transmissions": [
+        "I-Shift 12-speed",
+        "Powertronic 6-speed"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4",
+        "8x4"
+      ],
+      "source_ids": [
+        "volvo_fmx_product_guide",
+        "volvo_fm_global_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Volvo official product guide lists D11K 10.8L and D13K 12.8L with I-Shift and Powertronic; engine output and axle configuration depend on grade/application."
+    },
+    {
+      "model_id": "VOLVO_TRUCKS_FMX",
+      "market": "Global 2022–2026",
+      "engine_options": [
+        {
+          "code": "D11K",
+          "displacement_cc": 10800,
+          "fuel": "diesel"
+        },
+        {
+          "code": "D13K",
+          "displacement_cc": 12800,
+          "fuel": "diesel"
+        }
+      ],
+      "electric_variants": [
+        {
+          "type": "BEV",
+          "continuous_power_kw": 490,
+          "battery_capacity_kwh_range": [
+            180,
+            540
+          ],
+          "transmission": "2-speed electric transmission"
+        }
+      ],
+      "transmissions": [
+        "I-Shift 12-speed",
+        "Powertronic 6-speed"
+      ],
+      "drive_options": [
+        "4x2",
+        "4x4",
+        "6x4",
+        "6x6",
+        "8x4"
+      ],
+      "source_ids": [
+        "volvo_fmx_product_guide",
+        "volvo_fmx_electric_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Volvo official FMX product guide confirms D11K/D13K engines and I-Shift/Powertronic. FMX Electric is a separate BEV powertrain with 490 kW continuous output and 180–540 kWh battery range; do not assign diesel engine fields to it."
+    },
+    {
+      "model_id": "VOLVO_TRUCKS_FL",
+      "market": "Global 2022–2025",
+      "engine_options": [
+        {
+          "code": "D5K",
+          "displacement_cc": 5132,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            210,
+            240
+          ]
+        },
+        {
+          "code": "D8K",
+          "displacement_cc": 7698,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            250,
+            280,
+            320
+          ]
+        }
+      ],
+      "electric_variants": [
+        {
+          "type": "BEV",
+          "motor_power_kw": 180,
+          "battery_capacity_kwh": null,
+          "transmission": "2-speed electric transmission"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "6-speed Powertronic"
+      ],
+      "drive_options": [
+        "4x2",
+        "4x4"
+      ],
+      "source_ids": [
+        "volvo_fl_product_guide",
+        "volvo_fl_electric_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Volvo official FL guide lists D5K 5.1L and D8K 7.7L engines and 6MT/Powertronic gearbox options. FL Electric is a separate BEV configuration with 180 kW motor; exact battery capacity varies by pack and remains null."
+    },
+    {
+      "model_id": "VOLVO_TRUCKS_FE",
+      "market": "Global 2022–2025",
+      "engine_options": [
+        {
+          "code": "D8K",
+          "displacement_cc": 7698,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            250,
+            280,
+            320,
+            350
+          ]
+        },
+        {
+          "code": "G9K",
+          "displacement_cc": 9000,
+          "fuel": "CNG",
+          "grade_power_hp": [
+            320
+          ]
+        }
+      ],
+      "electric_variants": [
+        {
+          "type": "BEV",
+          "motor_power_kw": 225,
+          "battery_capacity_kwh_range": [
+            280,
+            375
+          ],
+          "transmission": "2-speed electric gearbox"
+        }
+      ],
+      "transmissions": [
+        "I-Shift 12-speed",
+        "Allison automatic"
+      ],
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4"
+      ],
+      "source_ids": [
+        "volvo_fe_product_guide",
+        "volvo_fe_electric_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Volvo official FE guide lists D8K 7.7L diesel and G9K 9.0L gas, I-Shift and Allison automatic. FE Electric has 225 kW continuous output and 280–375 kWh battery capacity; keep BEV variant separate."
+    }
+  ],
+  "source_register": {
+    "volvo_fh_2022_specs": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/trucks/brochure-gallery/VTC-FH-brochure-en-EN.pdf#page=29",
+      "locator": "FH D13K420/460/500/540, G13C gas; I-Shift 12-speed; axle configuration matrix"
+    },
+    "volvo_truck_engines_2026": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/may/volvo-trucks--all-new-combustion-engine-platform--superior-fuel-.html",
+      "locator": "2026 D13 380–560 hp, G13C 420–500 hp; FH/FM/FMX/FH Aero market rollout"
+    },
+    "volvo_fmx_product_guide": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/trucks/brochure-gallery/Volvo-trucks-volvo-fmx-product-guide-brochure.pdf.coredownload.pdf#page=27",
+      "locator": "FMX D11K 10.8L and D13K 12.8L; I-Shift 12-speed and Powertronic 6-speed; axle matrix"
+    },
+    "volvo_fm_global_specs": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/en-en/trucks/models/volvo-fm.html",
+      "locator": "FM D11/D13 engine options and I-Shift/Powertronic"
+    },
+    "volvo_fmx_electric_specs": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/trucks/brochure-gallery/VTC-FMX-brochure-en-EN.pdf#page=33",
+      "locator": "FMX Electric 490 kW continuous; 180–540 kWh battery; diesel D11K/D13K options"
+    },
+    "volvo_fl_product_guide": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/trucks/brochure-gallery/VTC-FL-brochure-iPaper-EN.pdf#page=25",
+      "locator": "FL D5K210/240 5.1L, D8K250/280 7.7L; manual and Powertronic gearboxes"
+    },
+    "volvo_fl_electric_specs": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/en-en/transport-solutions/public-services-utilities.html",
+      "locator": "FL Electric 180 kW; 4x2/4x4 drive"
+    },
+    "volvo_fe_product_guide": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/trucks/brochure-gallery/volvo-trucks-volvo-fe-product-guide.pdf#page=35",
+      "locator": "FE D8K 7.7L, G9K CNG 320 hp; I-Shift 12-speed and manual/Allison automatic"
+    },
+    "volvo_fe_electric_specs": {
+      "publisher": "Volvo Trucks",
+      "url": "https://www.volvotrucks.com/en-en/trucks/electric/volvo-fe-electric.html",
+      "locator": "FE Electric 225 kW, 280–375 kWh, 2 electric motors and 2-speed gearbox"
+    }
+  },
+  "not_yet_researched": [],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Volvo Trucks Batch 050 covers all five canonical Volvo Trucks model families; five evidence profiles are partial and pending review.",
+    "VOLVO_TRUCKS remains separate from VOLVO_CARS and the unresolved VOLVO namespace in the gap ledger.",
+    "D5K/D8K/D11K/D13K and G9K/G13C are engine families; exact engine suffix, emission level and output are build-specific.",
+    "Electric FL/FE/FMX configurations are separate BEV variants with motor/battery/transmission fields; do not assign diesel engine identifiers.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "task_id": "task-gemini-20261212T151348Z-c862e3",
+  "status": "awaiting_review",
+  "agent_id": "gemini",
+  "model_ids": [
+    "UD_TRUCKS_CRONER",
+    "FORCE_MOTORS_URBANIA"
+  ],
+  "slices": [
+    "fluids_engine_trans"
+  ],
+  "created_at": "2026-12-12T15:13:48Z",
+  "claimed_at": "2026-12-12T15:13:48Z",
+  "checkpoint_at": "2026-12-12T15:20:26.933Z",
+  "completed_at": null,
+  "retry_count": 0,
+  "max_retries": 3,
+  "cooldown_until": null,
+  "checkpoint": {
+    "completed_model_ids": [],
+    "partial_evidence": {
+      "checkpoint_id": "GEMINI-EA-CV-006",
+      "unresolved_records": 5,
+      "numeric_candidate_facts": 0,
+      "verified_production_records": 0,
+      "failed_or_incomplete_sources": 3,
+      "research_pass_closed": true,
+      "independent_review_required": true,
+      "source_blocker": "Public PDF search snippets and manufacturer brochure did not expose configuration-specific fluid fill tables; direct full PDF extraction and OEM service documentation required."
+    }
+  },
+  "evidence_branch": "automation/gemini-commercial-20261212",
+  "evidence_commit": "20a6a0da88895f979ab524afec90504c5d59a647",
+  "review_required": true,
+  "failure_reason": null,
+  "output_artifact": "automation/gemini-commercial/browser-checkpoints/GEMINI-EA-CV-006.json",
+  "dispatch_status": "CLOSED_BROWSER_HANDOFF_AWAITING_REVIEW",
+  "scope_note": "New disjoint scope: existing commercial checkpoint 005 has no exact fluid refill data for both models. Force Urbania canonical ID is FORCE_MOTORS_URBANIA; retain prior alias FORCE_URBANIA only as provenance. No repeated existing findings, no other six reserved Ashok Leyland IDs. Do not dispatch CLI concurrently. Research-only evidence; preserve raw results before independent verification.",
+  "dispatch_observation": {
+    "surface": "Existing Gemini web conversation (direct prompt submitted, observed response)",
+    "checkpoint": "GEMINI-EA-CV-006",
+    "no_cli_duplicate": true
+  }
+}

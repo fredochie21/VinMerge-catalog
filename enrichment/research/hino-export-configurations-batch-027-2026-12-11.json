@@ -1,0 +1,165 @@
+{
+  "batch_id": "HINO-EXPORT-CONFIGURATIONS-BATCH-027-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "HINO_300_DUTRO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HINO_500_RANGER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HINO_700_PROFIA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "HINO_AK",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HINO_BUS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HINO_LIESSE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "HINO_RK",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "HINO_300_DUTRO",
+      "market": "Japan 2024 and Colombia export",
+      "engine_options": [
+        {
+          "code": "N04C-WD",
+          "displacement_cc": 4009,
+          "fuel": "diesel"
+        },
+        {
+          "code": "N04C-VU",
+          "displacement_cc": 4009,
+          "fuel": "diesel"
+        },
+        {
+          "code": "N04C-WE",
+          "displacement_cc": 4009,
+          "fuel": "diesel"
+        }
+      ],
+      "drive_options": [
+        "2WD",
+        "4WD"
+      ],
+      "transmissions": [
+        "5MT",
+        "6MT",
+        "6AT"
+      ],
+      "source_ids": [
+        "hino_dutro_2024_specs",
+        "hino_dutro_colombia_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Hino official 2024 environmental spec confirms N04C-WD/VU/WE 4.009L, 2WD/4WD and 5/6MT/6AT combinations. The Colombia export brochure confirms N04C-UV 4,009 cc, 4x2 and 6MT. Exact chassis code and grade must be resolved by VIN."
+    },
+    {
+      "model_id": "HINO_500_RANGER",
+      "market": "Indonesia export",
+      "engine_options": [
+        {
+          "code": "J08E-WM",
+          "displacement_cc": 7684,
+          "fuel": "diesel"
+        }
+      ],
+      "drive": "4x2",
+      "transmission": "6MT",
+      "source_ids": [
+        "hino_ranger_indonesia_specs",
+        "hino_j08e_engine_specs"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Hino Jakarta official distributor technical sheet identifies Ranger FG240JP with J08E-WM 7.684L, 4x2 and 6MT. Hino Japan engine technical page confirms J08E 7.684L; destination-specific output differs."
+    },
+    {
+      "model_id": "HINO_700_PROFIA",
+      "market": "South Africa/Indonesia export",
+      "engine_options": [
+        {
+          "code": "E13C",
+          "displacement_cc": 12913,
+          "fuel": "diesel"
+        }
+      ],
+      "drive": "6x4 representative",
+      "transmissions": [
+        "ZF 16-speed AMT",
+        "16-speed manual"
+      ],
+      "source_ids": [
+        "hino_profia_indonesia_specs",
+        "hino_700_south_africa_specs"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Hino Jakarta official distributor data identifies E13C-TT 12.913L and 6x4; Hino 700 export leaflet confirms E13C 12.913L and 16-speed ZF AMT. Exact chassis/axle/body combinations remain separate."
+    }
+  ],
+  "source_register": {
+    "hino_dutro_2024_specs": {
+      "publisher": "Hino Motors",
+      "url": "https://www.hino.co.jp/products/purchase/cleansafety/pdf/24PDutro_cargo_2406.pdf#page=1",
+      "locator": "Dutro 2KG-XZ/2DG-XZ/2SG-XK with N04C-WD/VU/WE 4.009L; 2WD/4WD; 5/6MT/6AT"
+    },
+    "hino_dutro_colombia_specs": {
+      "publisher": "Hino Colombia",
+      "url": "https://www.hino.com.co/hino/site/docs/20200922/20200922234244/dutro_turbo_min.pdf#page=5",
+      "locator": "Dutro N04C-UV 4,009 cc; 4x2; 6MT"
+    },
+    "hino_ranger_indonesia_specs": {
+      "publisher": "Hino Jakarta (authorized distributor)",
+      "url": "https://www.hinojakarta.co.id/hino-ranger/",
+      "locator": "Ranger FG240JP, J08E-WM 7,684 cc, 4x2, 6-speed manual"
+    },
+    "hino_j08e_engine_specs": {
+      "publisher": "Hino Motors",
+      "url": "https://www.hino.co.jp/products/diesel_engines/",
+      "locator": "J08E engine technical specification: 7.684L, inline 6, 112×130 mm"
+    },
+    "hino_profia_indonesia_specs": {
+      "publisher": "Hino Jakarta (authorized distributor)",
+      "url": "https://www.hinojakarta.co.id/hino-profia/",
+      "locator": "Profia E13C-TT 12,913 cc, ZF 16-speed AMT, representative 6x4 chassis"
+    },
+    "hino_700_south_africa_specs": {
+      "publisher": "Hino South Africa dealer technical leaflet",
+      "url": "https://dev-images.fluyota.co.za/dev-hino-flume-media-container/attachments/clhkd391u2if57ady7aw9jwx9-hino0-700-leaflet-specs-hr.pdf#page=2",
+      "locator": "Hino 700 E13C 12,913 cc; 16-speed ZF AMT; model/body variants"
+    }
+  },
+  "not_yet_researched": [
+    "HINO_AK",
+    "HINO_BUS",
+    "HINO_LIESSE",
+    "HINO_RK"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Hino Batch 027 contains three partially researched canonical models; four remain queued.",
+    "Hino 300/Dutro, 500/Ranger and 700/Profia are separate duty classes and engine families.",
+    "Hino engine model codes (N04C, J08E, E13C) are distinct from chassis/model series codes.",
+    "The 500 and 700 source data includes an authorized distributor source; independent Hino primary-source confirmation is still required before full verification.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

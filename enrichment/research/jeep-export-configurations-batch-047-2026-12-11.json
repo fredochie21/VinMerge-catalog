@@ -1,0 +1,282 @@
+{
+  "batch_id": "JEEP-EXPORT-CONFIGURATIONS-BATCH-047-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "JEEP_CHEROKEE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "JEEP_COMMANDER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "JEEP_COMPASS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JEEP_GLADIATOR",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JEEP_GRAND_CHEROKEE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JEEP_RENEGADE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "JEEP_WRANGLER",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "JEEP_COMPASS",
+      "generation": "MP / 2nd generation",
+      "market": "Europe/Africa/Middle East export",
+      "engine_options": [
+        {
+          "family": "1.4 MultiAir2 Turbo",
+          "displacement_cc": 1368,
+          "fuel": "petrol_turbo",
+          "transmissions": [
+            "6MT",
+            "9AT"
+          ],
+          "drive_options": [
+            "FWD",
+            "4WD"
+          ]
+        },
+        {
+          "family": "1.6 MultiJet II",
+          "displacement_cc": 1598,
+          "fuel": "diesel",
+          "transmission": "6MT",
+          "drive": "FWD"
+        },
+        {
+          "family": "2.0 MultiJet II",
+          "displacement_cc": 1956,
+          "fuel": "diesel",
+          "transmissions": [
+            "6MT",
+            "9AT"
+          ],
+          "drive": "4WD"
+        },
+        {
+          "family": "2.4 Tigershark",
+          "displacement_cc": 2360,
+          "fuel": "petrol",
+          "transmission": "9AT",
+          "drive": "4WD"
+        }
+      ],
+      "source_ids": [
+        "jeep_compass_2017_technical_specs",
+        "jeep_compass_export_2017"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Stellantis official 2017 technical data distinguishes 1.4 MultiAir2 1,368 cc, 1.6 MultiJet 1,598 cc, 2.0 MultiJet 1,956 cc and 2.4 Tigershark 2,360 cc; gearbox/drive pairings are market and grade-specific."
+    },
+    {
+      "model_id": "JEEP_RENEGADE",
+      "generation": "BU / 1st generation",
+      "market": "Europe/Africa/Middle East export",
+      "engine_options": [
+        {
+          "family": "1.4 MultiAir2 Turbo",
+          "displacement_cc": 1368,
+          "fuel": "petrol_turbo"
+        },
+        {
+          "family": "1.6 MultiJet II",
+          "displacement_cc": 1598,
+          "fuel": "diesel"
+        },
+        {
+          "family": "2.4 MultiAir2 Tigershark",
+          "displacement_cc": 2360,
+          "fuel": "petrol"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "9AT"
+      ],
+      "drive_options": [
+        "FWD",
+        "4WD"
+      ],
+      "source_ids": [
+        "jeep_renegade_2014_technical_sheet",
+        "jeep_renegade_global_2024"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Renegade technical sheet confirms 1.4 MultiAir2 1,368 cc and 2.4 Tigershark 2,360 cc, with Tigershark offered in Africa/Middle East; later 1.6 diesel and 1.3 GSE T4 grades are separate."
+    },
+    {
+      "model_id": "JEEP_GRAND_CHEROKEE",
+      "generation": "WK2 / MY2018–2019",
+      "market": "Europe/Global",
+      "engine_options": [
+        {
+          "family": "3.0 V6 MultiJet diesel",
+          "displacement_cc": 2987,
+          "fuel": "diesel"
+        },
+        {
+          "family": "3.6 V6 Pentastar",
+          "displacement_cc": 3604,
+          "fuel": "petrol"
+        },
+        {
+          "family": "5.7 V8 HEMI",
+          "displacement_cc": 5654,
+          "fuel": "petrol"
+        },
+        {
+          "family": "6.4 V8 HEMI",
+          "displacement_cc": 6417,
+          "fuel": "petrol"
+        }
+      ],
+      "transmission": "8AT",
+      "drive": "4WD",
+      "source_ids": [
+        "jeep_grand_cherokee_2018_eu_specs",
+        "jeep_grand_cherokee_2019_range"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Jeep/Stellantis MY18 table lists 2,987 cc 3.0 diesel, 3,604 cc 3.6 petrol, 5,654 cc 5.7 V8 and 6,417 cc 6.4 V8; 8AT and Quadra-Trac/Quadra-Drive 4WD."
+    },
+    {
+      "model_id": "JEEP_WRANGLER",
+      "generation": "JL / 4th generation",
+      "market": "Europe/Middle East/Africa",
+      "engine_options": [
+        {
+          "family": "2.2 MultiJet II turbo diesel",
+          "displacement_cc": null,
+          "fuel": "diesel",
+          "transmission": "8AT"
+        },
+        {
+          "family": "2.0 turbo petrol",
+          "displacement_cc": null,
+          "fuel": "petrol_turbo",
+          "transmission": "8AT"
+        },
+        {
+          "family": "3.6 Pentastar V6 petrol",
+          "displacement_cc": 3604,
+          "fuel": "petrol",
+          "transmission": "8AT"
+        }
+      ],
+      "drive": "4WD",
+      "source_ids": [
+        "jeep_wrangler_jl_powertrains"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Official Jeep launch release confirms 2.2L MultiJet II, 2.0L turbo petrol and 3.6L Pentastar V6; all launch engine options use 8AT and 4WD. Exact displacement for 2.2/2.0 is not stated in the retrieved release."
+    },
+    {
+      "model_id": "JEEP_GLADIATOR",
+      "generation": "JT / 1st generation",
+      "market": "Europe/Middle East/US",
+      "engine_options": [
+        {
+          "family": "3.6 Pentastar V6 petrol",
+          "displacement_cc": 3604,
+          "fuel": "petrol",
+          "transmissions": [
+            "6MT",
+            "8AT"
+          ]
+        },
+        {
+          "family": "3.0 MultiJet/EcoDiesel V6",
+          "displacement_cc": 2987,
+          "fuel": "diesel",
+          "transmission": "8AT"
+        }
+      ],
+      "drive": "4WD",
+      "source_ids": [
+        "jeep_gladiator_2020_global",
+        "jeep_gladiator_eu_diesel"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Jeep launch materials confirm 3.6L Pentastar V6 with 6MT/8AT and 3.0L MultiJet V6 diesel with 8AT; Gladiator 4x4 transfer case and axles are part of the vehicle architecture."
+    }
+  ],
+  "source_register": {
+    "jeep_compass_2017_technical_specs": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/em/2017/JEEP/Schede_tecniche/170606_Jeep_Tech_Specs_All_New_Compass.pdf#page=1",
+      "locator": "Compass 1.4 MultiAir2 1,368 cc, 1.6 MultiJet 1,598 cc, 2.0 MultiJet 1,956 cc; MTX/ATX and FWD/AWD"
+    },
+    "jeep_compass_export_2017": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/jeep/press/jeep-compass-all-new-compact-suv-delivering-unsurpassed-4x4-capability-world-class-driving-dynamics-and-a-distinctive-authentic-jeep-design",
+      "locator": "Compass 2.4 Tigershark 2,360 cc in Africa/Middle East/Russia; 9AT"
+    },
+    "jeep_renegade_2014_technical_sheet": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/em/2014/schede_tecniche/Technical_Sheet_Jeep_Renegade_ENG.pdf#page=2",
+      "locator": "Renegade 1.4 MultiAir2 1,368 cc; 2.4 Tigershark 2,360 cc for Africa/Middle East"
+    },
+    "jeep_renegade_global_2024": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/jeep/renegade",
+      "locator": "2024 Renegade 1.0 GSE T3, 1.3 GSE T4, 1.6 diesel, e-Hybrid and 4xe technical sheets"
+    },
+    "jeep_grand_cherokee_2018_eu_specs": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/nl/NL/2018/Jeep/Prijslijsten/20180101_Grand_Cherokee_MY18_PRIJSLIJST_Spread.pdf#page=9",
+      "locator": "Grand Cherokee 3.0 MultiJet 2,987 cc, 3.6 Pentastar 3,604 cc, 5.7 HEMI 5,654 cc, 6.4 HEMI 6,417 cc; 8AT/4WD"
+    },
+    "jeep_grand_cherokee_2019_range": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/em/2019/JEEP/Schede-Tecniche/Cherokee/190528_Jeep_Grand-Cherokee-Range_ENG.pdf#page=7",
+      "locator": "Grand Cherokee MY19 5.7L V8 HEMI 5,654 cc, 8AT, Quadra-Trac/Quadra-Drive 4WD"
+    },
+    "jeep_wrangler_jl_powertrains": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/jeep/press/all-new-jeep-wrangler-1",
+      "locator": "Wrangler JL 2.2L MultiJet II, 2.0L turbo petrol, 3.6L Pentastar V6; 8AT; 4WD"
+    },
+    "jeep_gladiator_2020_global": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/jeep/press/all-new-2020-jeep-gladiator-the-most-capable-jeep-truck-ever",
+      "locator": "Gladiator 3.6L Pentastar V6, 6MT/8AT; 3.0L EcoDiesel V6 8AT"
+    },
+    "jeep_gladiator_eu_diesel": {
+      "publisher": "Jeep / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/jeep/press/new-jeep-gladiator-the-innovative-pickup-blending-tradition-and-future",
+      "locator": "Gladiator 3.0L MultiJet V6 diesel, 264 hp/600 Nm, 8AT"
+    }
+  },
+  "not_yet_researched": [
+    "JEEP_CHEROKEE",
+    "JEEP_COMMANDER"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Jeep Batch 047 includes five partially researched canonical models; Cherokee and Commander remain queued.",
+    "Jeep Compass and Renegade powertrain combinations vary by market; the 2.4 Tigershark is explicitly limited to Africa/Middle East/Russia in the cited Renegade sheet.",
+    "Grand Cherokee WK2 and later WL are separate generations; do not merge their engines or transmission configurations.",
+    "Wrangler 2.2/2.0 engine capacities remain null where the official launch release only gives nominal liters.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

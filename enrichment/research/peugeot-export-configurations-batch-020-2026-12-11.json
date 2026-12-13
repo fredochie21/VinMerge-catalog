@@ -1,0 +1,384 @@
+{
+  "batch_id": "PEUGEOT-EXPORT-CONFIGURATIONS-BATCH-020-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "PEUGEOT_106",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_2008",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_206",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_207",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_208",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_3008",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_301",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_306",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_307",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_308",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_4007",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_4008",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_406",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_407",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_5008",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_508",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_BOXER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_EXPERT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_LANDTREK",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "PEUGEOT_PARTNER",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "PEUGEOT_208",
+      "generation": "A9 / 2nd generation",
+      "market": "United Kingdom/European export, 2023",
+      "model_codes": [
+        "A9"
+      ],
+      "engine_options": [
+        {
+          "family": "1.2 PureTech 75",
+          "displacement_cc": 1199,
+          "fuel": "petrol",
+          "transmission": "5MT"
+        },
+        {
+          "family": "1.2 PureTech 100",
+          "displacement_cc": 1199,
+          "fuel": "petrol",
+          "transmissions": [
+            "6MT",
+            "EAT8"
+          ]
+        },
+        {
+          "family": "1.2 PureTech 130",
+          "displacement_cc": 1199,
+          "fuel": "petrol",
+          "transmission": "EAT8"
+        },
+        {
+          "family": "1.5 BlueHDi 100",
+          "displacement_cc": 1499,
+          "fuel": "diesel",
+          "transmission": "6MT"
+        }
+      ],
+      "source_ids": [
+        "peugeot_208_2023_specs",
+        "peugeot_208_global_launch"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Official UK technical specification provides engine capacities and gearbox pairings. Do not apply the 1.5 BlueHDi 100/6MT pairing to later hybrid-only or electric e-208 versions."
+    },
+    {
+      "model_id": "PEUGEOT_308",
+      "generation": "T9 / 2nd generation and P5 / 3rd generation",
+      "market": "UK/European export",
+      "model_codes": [
+        "T9",
+        "P5"
+      ],
+      "engine_options": [
+        {
+          "family": "1.2 PureTech 130",
+          "displacement_cc": 1199,
+          "fuel": "petrol"
+        },
+        {
+          "family": "1.5 BlueHDi 130",
+          "displacement_cc": 1499,
+          "fuel": "diesel"
+        },
+        {
+          "family": "1.6 THP/PureTech",
+          "displacement_cc": 1598,
+          "fuel": "petrol"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "EAT8",
+        "e-DSC6 hybrid"
+      ],
+      "source_ids": [
+        "peugeot_308_2023_specs",
+        "peugeot_308_2025_specs",
+        "peugeot_308_2024_hybrid"
+      ],
+      "status": "DOCUMENTED_GENERATION_POWERTRAIN",
+      "notes": "Official Stellantis sheets distinguish T9-era and P5-era powertrains; 2025 308 hybrid has a 1.2L petrol engine plus 48V motor and e-DSC6. Do not conflate plug-in hybrid and 48V mild-hybrid."
+    },
+    {
+      "model_id": "PEUGEOT_3008",
+      "generation": "P84 / 2nd generation",
+      "market": "UK/European export, 2019–2023",
+      "model_codes": [
+        "P84"
+      ],
+      "engine_options": [
+        {
+          "family": "1.2 PureTech 130",
+          "displacement_cc": 1199,
+          "fuel": "petrol"
+        },
+        {
+          "family": "1.6 PureTech 180",
+          "displacement_cc": 1598,
+          "fuel": "petrol"
+        },
+        {
+          "family": "1.5 BlueHDi 130",
+          "displacement_cc": 1499,
+          "fuel": "diesel"
+        },
+        {
+          "family": "2.0 BlueHDi 180",
+          "displacement_cc": 1997,
+          "fuel": "diesel"
+        },
+        {
+          "family": "HYBRID 225",
+          "displacement_cc": null,
+          "fuel": "plug_in_hybrid"
+        },
+        {
+          "family": "HYBRID4 300",
+          "displacement_cc": null,
+          "fuel": "plug_in_hybrid"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "EAT8"
+      ],
+      "drive_options": [
+        "FWD",
+        "4WD on HYBRID4 300 only"
+      ],
+      "source_ids": [
+        "peugeot_3008_2019_specs",
+        "peugeot_3008_hybrid_2023"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Official 3008 specification confirms 4WD is reserved for HYBRID4 300 in the cited range. Do not assign AWD to standard petrol/diesel versions."
+    },
+    {
+      "model_id": "PEUGEOT_5008",
+      "generation": "P87 / 2nd generation",
+      "market": "UK/European export",
+      "model_codes": [
+        "P87"
+      ],
+      "engine_options": [
+        {
+          "family": "1.2 PureTech 130",
+          "displacement_cc": 1199,
+          "fuel": "petrol"
+        },
+        {
+          "family": "1.5 BlueHDi 130",
+          "displacement_cc": 1499,
+          "fuel": "diesel"
+        },
+        {
+          "family": "2.0 BlueHDi 180",
+          "displacement_cc": 1997,
+          "fuel": "diesel"
+        },
+        {
+          "family": "HYBRID 136 48V",
+          "displacement_cc": 1199,
+          "fuel": "mild_hybrid_petrol"
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "EAT8",
+        "e-DSC6"
+      ],
+      "drive": "FWD in cited standard variants",
+      "source_ids": [
+        "peugeot_5008_2023_specs",
+        "peugeot_5008_hybrid_2023"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Official 5008 specification provides 1.2/1.5 engine variants and 8AT; 48V hybrid uses 1.2 PureTech and e-DSC6. Distinguish standard 5008 from the 3008 HYBRID4 drivetrain."
+    },
+    {
+      "model_id": "PEUGEOT_2008",
+      "generation": "A94 / 1st generation",
+      "market": "UK/European export",
+      "model_codes": [
+        "A94"
+      ],
+      "engine_options": [
+        {
+          "family": "1.2 PureTech",
+          "displacement_cc": 1199,
+          "fuel": "petrol"
+        },
+        {
+          "family": "1.5 BlueHDi",
+          "displacement_cc": 1499,
+          "fuel": "diesel"
+        },
+        {
+          "family": "1.6 BlueHDi",
+          "displacement_cc": 1560,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "5MT",
+        "6MT",
+        "EAT6"
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "peugeot_2008_2019_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Regional brochure confirms the 1.2 petrol and 1.5/1.6 diesel families; exact grade/transmission combinations and later-generation 2008 variants require separate records."
+    }
+  ],
+  "source_register": {
+    "peugeot_208_2023_specs": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/uk/model-pricelist/peugeot208pricespecapr23-6455a592410b8.pdf#page=29",
+      "locator": "208 1.2 PureTech 75/100/130, 1.5 BlueHDi 100; 1,199/1,499 cc; 5MT/6MT/EAT8"
+    },
+    "peugeot_208_global_launch": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uk-en/peugeot/press/electrifying-arrival-world-premiere-for-all-new-peugeot-208-and-e-208-at-geneva-motor-show",
+      "locator": "All-new 208 petrol 1.2 PureTech and diesel 1.5 BlueHDi powertrain options"
+    },
+    "peugeot_308_2023_specs": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/uk/attachment/pricespecguidepeugeot308dec23-65b2bdf3b4cef.pdf#page=31",
+      "locator": "308/308 SW 1.2 PureTech 130 and 1.5 BlueHDi 130; EAT8"
+    },
+    "peugeot_308_2025_specs": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/em/attachment/308hatchback_technicalcharacteristics_august2025-68ad6aab1b73e.pdf#page=1",
+      "locator": "2025 308 powertrain technical characteristics, engine capacities and electrified variants"
+    },
+    "peugeot_308_2024_hybrid": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uk-en/peugeot/press/peugeot-announces-new-hybrid-powertrains-for-its-popular-308-and-408-models",
+      "locator": "308 HYBRID 136 1.2L petrol plus 48V motor and 6-speed e-DSC6"
+    },
+    "peugeot_3008_2019_specs": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uk-en/peugeot/press/peugeot-confirms-new-3008-suv-and-new-5008-suv-prices-and-specifications-as-order-books-open",
+      "locator": "3008 1.2/1.6 PureTech, 1.5/2.0 BlueHDi, HYBRID 225 and HYBRID4 300; 4WD only HYBRID4"
+    },
+    "peugeot_3008_hybrid_2023": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/peugeot/press/peugeot-3008-5008-hybrid-peugeot-introduce-its-new-48v-hybrid-technology",
+      "locator": "48V HYBRID 136 1.2L PureTech 1,199 cc and e-DCS6"
+    },
+    "peugeot_5008_2023_specs": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/uk/model-pricelist/peugeot5008priceandspecjun23-648b15d080366.pdf#page=12",
+      "locator": "5008 1.2 PureTech 1,199 cc and 1.5 BlueHDi 1,499 cc with EAT8"
+    },
+    "peugeot_5008_hybrid_2023": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uk-en/peugeot/press/peugeot-launches-new-hybrid-powertrain-for-3008-and-5008-models",
+      "locator": "5008 HYBRID 136 48V 1.2L petrol and electrified 6-speed dual-clutch e-DSC6"
+    },
+    "peugeot_2008_2019_specs": {
+      "publisher": "Peugeot / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uk-en/peugeot/press/new-peugeot-2008-suv-and-e-2008",
+      "locator": "2008 A94 export engine families and market-specific specifications"
+    }
+  },
+  "not_yet_researched": [
+    "PEUGEOT_106",
+    "PEUGEOT_206",
+    "PEUGEOT_207",
+    "PEUGEOT_301",
+    "PEUGEOT_306",
+    "PEUGEOT_307",
+    "PEUGEOT_4007",
+    "PEUGEOT_4008",
+    "PEUGEOT_406",
+    "PEUGEOT_407",
+    "PEUGEOT_508",
+    "PEUGEOT_BOXER",
+    "PEUGEOT_EXPERT",
+    "PEUGEOT_LANDTREK",
+    "PEUGEOT_PARTNER"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Peugeot Batch 020 includes five partially researched canonical model families; fifteen remain queued.",
+    "The engine-family names PureTech and BlueHDi are commercial/technical families, not unique engine codes; store exact engine codes only after primary engine identification.",
+    "3008 HYBRID4 is the only 4WD variant in the cited 2019 UK range; do not assign 4WD to all 3008s.",
+    "Peugeot 208/308 48V mild hybrids are distinct from e-208 BEV and plug-in hybrid powertrains.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

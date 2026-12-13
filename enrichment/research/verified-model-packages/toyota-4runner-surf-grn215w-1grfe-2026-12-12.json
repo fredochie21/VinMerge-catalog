@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "VINMERGE-TOYOTA-4RUNNER-SURF-GRN215W-1GRFE-JP-2026-12-12",
+  "canonical_model_id": "TOYOTA_4RUNNER_SURF",
+  "package_status": "SOURCE_CORROBORATED_CONFIGURATION_WITH_RESTRICTED_MAINTENANCE_AND_PARTS_CANDIDATES",
+  "integration_status": "RESEARCH_ONLY_INCREMENTAL_CANDIDATE",
+  "production_eligible": false,
+  "research_date": "2026-12-12",
+  "baseline_master_unchanged": true,
+  "verified_configuration": {
+    "marketed_name": "Toyota Hilux Surf",
+    "generation": "Fourth generation (N210)",
+    "market_scope": "Japan-market configuration (JDM)",
+    "model_codes": [
+      "GRN215W",
+      "GRN215W-GKAXK",
+      "GRN215W-GKAGK"
+    ],
+    "exact_variant": {
+      "model_code": "GRN215W-GKAXK",
+      "grade": "SSR-X TYPE",
+      "body": "5-door",
+      "drive": "Part-time 4WD",
+      "transmission_code": "ATM 5F",
+      "transmission_description": "5-speed automatic",
+      "engine_code": "1GR-FE",
+      "engine_displacement_cc": 3955,
+      "engine_configuration": "V6 petrol",
+      "production_from": "2005-08",
+      "production_to": "2009-08"
+    },
+    "family_scope": {
+      "engine_change_point": "1GR-FE 4.0-litre V6 introduced to Hilux Surf in July 2005",
+      "production_end": "2009-08",
+      "other_engine_families_excluded": [
+        "3RZ-FE",
+        "2TR-FE",
+        "5VZ-FE",
+        "1KD-FTV"
+      ],
+      "notes": "This package resolves only the GRN215W / 1GR-FE 4WD automatic branch. It does not collapse other N210 model-code, engine, drivetrain or transmission variants into this configuration."
+    },
+    "source_reconciliation": {
+      "production_period_resolution": "Toyota lineage places the 1GR-FE change in July 2005 and discontinuation in August 2009; the Japan EPC record for GRN215W-GKAXK gives 2005-08 through 2009-08. Supplier catalogues give 2005-08 through 2009-07; retained as supplier application window, not used to shorten the EPC vehicle production period.",
+      "transmission_resolution": "Japan EPC explicitly reports ATM 5F; independent GRN215W model specification reports 5AT. No gearbox assembly code beyond ATM 5F is inferred.",
+      "model_code_resolution": "GRN215W is the chassis/frame family; GRN215W-GKAXK is the exact EPC model code for SSR-X TYPE. GRN215W-GKAGK is retained as a second EPC-listed code without assigning it the SSR-X grade absent a separately inspected record."
+    }
+  },
+  "maintenance_reference_candidates": {
+    "status": "SECONDARY_REFERENCE_ONLY_NOT_MANUFACTURER_APPROVED",
+    "engine_oil_capacity": {
+      "engine_code": "1GR-FE",
+      "oil_only_l": 4.9,
+      "oil_and_filter_l": 5.2,
+      "source": "fitment_tokyo_grn215w",
+      "limitation": "Secondary application-data site; not an OEM owner/service manual. Do not use as a manufacturer-approved service fill or release value until Toyota manual confirmation."
+    },
+    "service_intervals": "NOT_ESTABLISHED",
+    "engine_oil_grade_or_specification": "NOT_ESTABLISHED",
+    "transmission_fluid_specification_or_capacity": "NOT_ESTABLISHED",
+    "differential_or_transfer_case_fluid_specification_or_capacity": "NOT_ESTABLISHED",
+    "coolant_specification_or_capacity": "NOT_ESTABLISHED",
+    "brake_fluid_specification_or_interval": "NOT_ESTABLISHED",
+    "battery_specification": "NOT_ESTABLISHED",
+    "tyre_reference": {
+      "size": "265/70R16",
+      "source": "fitment_tokyo_grn215w",
+      "limitation": "Secondary reference; grade/market/placard applicability must be confirmed against the vehicle tyre placard or Toyota documentation."
+    },
+    "wheel_reference": {
+      "pcd": "6H-139.7",
+      "centre_bore_mm": 106,
+      "thread": "M12x1.5",
+      "limitation": "Secondary reference only. Wheel width, offset and OEM wheel part number are not established. A generic 103 N·m torque statement is expressly excluded as model-specific approval."
+    }
+  },
+  "oem_part_number_cross_references": [
+    {
+      "category": "Oil filter",
+      "supplier_brand": "VIC",
+      "supplier_part_number": "C-114",
+      "oe_reference": "90915-20004",
+      "application": "Hilux Surf GRN215W / 1GR-FE",
+      "source": "vic_2019",
+      "independent_corroboration": "highfil_catalogue",
+      "status": "TWO_SOURCE_APPLICATION_CROSS_REFERENCE_PENDING_TOYOTA_EPC_PARTS_DIAGRAM_AND_SUPERSESSION_CHECK",
+      "fitment_approved": false
+    },
+    {
+      "category": "Air filter",
+      "supplier_brand": "VIC",
+      "supplier_part_number": "A-1011",
+      "oe_reference": "17801-31090",
+      "application": "Hilux Surf GRN215W / 1GR-FE",
+      "source": "vic_2019",
+      "independent_corroboration": "highfil_catalogue",
+      "status": "TWO_SOURCE_APPLICATION_CROSS_REFERENCE_PENDING_TOYOTA_EPC_PARTS_DIAGRAM_AND_SUPERSESSION_CHECK",
+      "fitment_approved": false
+    }
+  ],
+  "photographic_asset": {
+    "status": "GENERATION_MATCH_AND_PUBLIC_LICENSE_TERMS_VERIFIED_ASSET_NOT_MIRRORED",
+    "file_title": "2005 Toyota Hi-Lux-Surf 01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Hi-Lux-Surf_01.jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/2005_Toyota_Hi-Lux-Surf_01.jpg",
+    "creator": "Mytho88",
+    "description": "Photograph of fourth-generation Toyota Hi-Lux Surf, identified on the Commons page as fourth generation (2005–); 1,700 × 950 pixels.",
+    "licenses": [
+      "CC BY-SA 3.0",
+      "CC BY-SA 2.5",
+      "GFDL 1.2 or later"
+    ],
+    "commercial_use": "Permitted subject to the selected license's attribution and share-alike requirements; do not imply Toyota endorsement.",
+    "attribution": "Mytho88, '2005 Toyota Hi-Lux-Surf 01.jpg', Wikimedia Commons",
+    "license_page_reviewed": true,
+    "generation_match_reviewed": true,
+    "local_asset_copy": false,
+    "sha256": null
+  },
+  "source_register": {
+    "toyota_hilux_surf_lineage": {
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011561/index.html",
+      "locator": "Fourth-generation Hilux Surf history; engine lineup; 1GR-FE 4.0-litre V6 introduced July 2005; production discontinued August 2009.",
+      "authority": "OEM_PRIMARY"
+    },
+    "partsouq_grn215w_epc": {
+      "publisher": "PartSouq Toyota EPC catalogue mirror",
+      "url": "https://partsouq.com/en/catalog/toyota/vehicle/JP/2005/HILUX-SURF/GRN215W-GKAXK/catalog/671170/category/1",
+      "locator": "Japan, 2005 Hilux Surf GRN215W-GKAXK; 1GRFE; ATM 5F; SSR-X TYPE; 5-door; production 2005-08 to 2009-08.",
+      "authority": "EPC_MIRROR"
+    },
+    "vic_2019": {
+      "publisher": "Eiken Industries Co., Ltd. (VIC)",
+      "url": "https://keyparts.jp/wp-content/uploads/2019/05/VIC_2019_CATALOG.pdf",
+      "locator": "PDF page 73; HILUX SURF; CBA-GRN215W; 4WD; 1GR-FE; 4000 cc; oil filter C-114 / OE 90915-20004; air filter A-1011 / OE 17801-31090; application dates 2005-08 to 2009-07.",
+      "authority": "AFTERMARKET_APPLICATION_CATALOGUE"
+    },
+    "highfil_catalogue": {
+      "publisher": "Highfil",
+      "url": "https://www.highfil.com/UpLoadFile/IntroductionFolder/highfil/7238ef5e64894d40b80b6feb4ee39966.pdf",
+      "locator": "PDF page 83; Toyota Hilux Surf CBA-GRN215W 4WD, 1GR-FE, 4000 cc; C-114 / 90915-20004 and A-1011 / 17801-31090.",
+      "authority": "INDEPENDENT_AFTERMARKET_CATALOGUE"
+    },
+    "fitment_tokyo_grn215w": {
+      "publisher": "FITMENT LAB",
+      "url": "https://fitment.tokyo/en/cars/toyota/hilux-surf/grn215w/maintenance",
+      "locator": "GRN215W maintenance reference; 1GR-FE oil capacities; tyre size; wheel PCD, centre bore and thread. Secondary reference, not Toyota-approved.",
+      "authority": "SECONDARY_APPLICATION_REFERENCE"
+    },
+    "commons_toyota_hilux_surf_2005": {
+      "publisher": "Wikimedia Commons / author Mytho88",
+      "url": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Hi-Lux-Surf_01.jpg",
+      "locator": "File description, author, 4th-generation vehicle description, file history and CC BY-SA/GFDL license statements.",
+      "authority": "RIGHTS_METADATA_SOURCE"
+    }
+  },
+  "semantic_adjudications": [
+    {
+      "candidate_profile": "CAP-OIL-TOYOTA_4RUNNER_SURF-028",
+      "decision": "COMPLEMENTARY_CONFIGURATION_EVIDENCE",
+      "reason": "Same 1GR-FE / GRN215W family and overlapping JDM period; supplier application dates end 2009-08. Not treated as a duplicate profile because source scopes and record purposes differ."
+    },
+    {
+      "candidate_profile": "VIC-TOYOTA_4RUNNER_SURF-025",
+      "decision": "COMPLEMENTARY_CONFIGURATION_AND_PARTS_APPLICATION_EVIDENCE",
+      "reason": "Exact GRN215W / 1GR-FE / 4WD application and two filter cross-references; supplier date range ends 2009-07, one month shorter than EPC production range."
+    },
+    {
+      "candidate_profile": "US-TOYOTA_4RUNNER_SURF-REG005",
+      "decision": "REGIONAL_CONFIGURATION_DIFFERENCE_KEEP_SEPARATE",
+      "reason": "US EPA 2024 4Runner 2WD is a different market and model-year configuration. No engine code in source; no mapping to the JDM GRN215W 1GR-FE profile."
+    },
+    {
+      "candidate_profile": "IMAGE-TITLE-TOYOTA_4RUNNER_SURF-062",
+      "decision": "REJECT_AS_EXACT_VARIANT_IMAGE",
+      "reason": "The file depicts a 1991 VZN130R (N120/N130 generation), not the 2005–2009 N210 GRN215W generation. Keep its rights metadata in the source record but do not reuse it for this profile."
+    }
+  ],
+  "field_completion": {
+    "populated_fields": [
+      "chassis_frame_identifiers",
+      "manufacturer_model_codes",
+      "engine_codes",
+      "transmission_codes",
+      "production_phase_identifiers",
+      "engine_oil_spec",
+      "tyre_spec",
+      "wheel_spec",
+      "vehicle_imagery_rights",
+      "oem_parts_evidence"
+    ],
+    "not_established_fields": [
+      "maintenance_intervals",
+      "transmission_fluid_spec",
+      "differential_transfer_fluids",
+      "coolant_spec",
+      "brake_fluid_spec",
+      "battery_spec",
+      "vin_wmi",
+      "vin_vds",
+      "vin_position_rules"
+    ],
+    "evidence_state": "DIRECT_CONFIGURATION_FIELDS_CORROBORATED; MAINTENANCE_AND_PARTS_REMAIN_REVIEW_ONLY",
+    "values_are_vehicle_identity_not_automatic_fitment": true
+  },
+  "provenance_policy": [
+    "No evidence payload is silently promoted to Toyota-approved service data.",
+    "No supplier part-number cross-reference is treated as approved fitment or supersession without EPC diagram-level confirmation.",
+    "No engine, transmission, drivetrain or market variant is merged solely because the canonical model name matches.",
+    "The original 825-model master and production validation gate remain unchanged."
+  ]
+}

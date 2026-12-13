@@ -20,6 +20,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
+# Also support direct CLI and importlib-based demo execution.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from assignment_guard import assert_disjoint_assignments
+
 QUEUE_DIR = Path(__file__).parent / "tasks"
 ARCHIVE_DIR = Path(__file__).parent / "archive"
 REGISTRY_FILE = Path(__file__).parent.parent / "agent_registry" / "agents.json"
@@ -118,6 +123,7 @@ def create_task(
     if path.exists():
         raise FileExistsError(f"Task file already exists: {path}")
 
+    assert_disjoint_assignments([*list_tasks(), task])
     _save_json(path, task)
     print(f"[queue_manager] Created task {task_id} for agent={agent_id}, {len(model_ids)} models, slices={slices}")
     return task
@@ -130,6 +136,7 @@ def claim_task(task_id: str, agent_id: str) -> dict:
         raise FileNotFoundError(f"Task not found: {task_id}")
 
     task = _load_json(path)
+    assert_disjoint_assignments(list_tasks())
 
     if task["status"] == "claimed" and task["agent_id"] == agent_id:
         return task  # idempotent
@@ -183,6 +190,7 @@ def resume_task(task_id: str, agent_id: str) -> dict:
     task = _load_json(path)
     if task["agent_id"] != agent_id:
         raise RuntimeError(f"Agent mismatch")
+    assert_disjoint_assignments(list_tasks())
     if task["status"] != "checkpoint":
         raise RuntimeError(
             f"Task {task_id!r} is not checkpointed (status={task['status']!r})"
@@ -289,15 +297,19 @@ def list_tasks(status_filter: Optional[str] = None) -> list[dict]:
             t = _load_json(p)
             if status_filter is None or t.get("status") == status_filter:
                 tasks.append(t)
-        except Exception:
-            pass
+        except Exception as exc:
+            raise RuntimeError(f"Cannot safely read task queue file {p.name}: {exc}") from exc
     return tasks
 
 
 def next_assignable(agent_id: str) -> Optional[dict]:
     """Return the next queued task for this agent that is past its cooldown."""
     now = datetime.now(timezone.utc)
-    for t in list_tasks(status_filter="queued"):
+    tasks = list_tasks()
+    assert_disjoint_assignments(tasks)
+    for t in tasks:
+        if t.get("status") != "queued":
+            continue
         if t["agent_id"] != agent_id:
             continue
         cu = t.get("cooldown_until")

@@ -1,0 +1,1506 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "VINMERGE-TOYOTA-PRIUS-XW30-XW60-REGIONAL-INTELLIGENCE-2026-12-12",
+  "canonical_model_id": "TOYOTA_PRIUS",
+  "manufacturer": "TOYOTA",
+  "model": "Prius",
+  "generation_scope": [
+    "XW30",
+    "XW50",
+    "XW60"
+  ],
+  "research_date": "2026-12-12",
+  "package_status": "SOURCE_BACKED_ENRICHMENT_PENDING_INDEPENDENT_REVIEW",
+  "integration_status": "DDS_MAPPING_STAGED_NOT_APPROVED",
+  "production_eligible": false,
+  "fitment_approved": false,
+  "original_825_model_master_modified": false,
+  "summary": {
+    "configuration_profiles": 9,
+    "model_code_variant_groups": 9,
+    "unique_full_model_type_codes": 8,
+    "engine_codes": [
+      "2ZR-FXE",
+      "M20A-FXS"
+    ],
+    "motor_codes": [
+      "3JM",
+      "1NM",
+      "1MM",
+      "1VM",
+      "1WM"
+    ],
+    "transmission_codes": [
+      "P410",
+      "P610",
+      "PA10",
+      "PB10",
+      "Q810",
+      "PB12"
+    ],
+    "maintenance_specifications": 20,
+    "oem_part_number_references": 12,
+    "jdm_configuration_profiles_reviewed": 4,
+    "jdm_fitment_records_reviewed": 2,
+    "jdm_maintenance_records_reviewed": 2,
+    "jdm_image_candidates_reviewed": 1,
+    "rights_reviewed_photographic_assets": 1,
+    "wmi_partial_prefixes_source_classified": 2,
+    "fitment_approvals": 0,
+    "configuration_merges": 0,
+    "production_eligible": false
+  },
+  "configuration_profiles": [
+    {
+      "profile_key": "TOYOTA_PRIUS_ZVW30_2ZRFXE_3JM_P410",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "ZVW30",
+      "generation": "XW30 / third generation",
+      "market_scope": [
+        "Japan",
+        "United States"
+      ],
+      "production_period": "2009-04 to 2015-12",
+      "engine_code": "2ZR-FXE",
+      "engine_displacement_cc": 1797,
+      "motor_code": "3JM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "P410",
+      "configuration_status": "OEM_SOURCE_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_2010_service_manual_p410",
+        "toyota_prius_2014_owner_manual",
+        "toyota_prius_epc_xw30_oil_filter",
+        "toyota_prius_epc_xw30_air_filter",
+        "cap-oil-2024",
+        "nhtsa_toyota_prius_2010_model_label"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PRIUS_ZVW50_2ZRFXE_1NM_P610",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "ZVW50",
+      "generation": "XW50 / fourth generation",
+      "market_scope": [
+        "Japan",
+        "Europe",
+        "Switzerland"
+      ],
+      "production_period": "2015-11 to 2018-12",
+      "engine_code": "2ZR-FXE",
+      "engine_displacement_cc": 1797,
+      "motor_code": "1NM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "P610",
+      "configuration_status": "OEM_SOURCE_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_2016_service_manual_p610",
+        "vic-2019",
+        "fedro-tas-tyres",
+        "toyota_prius_toyota_tech_eu_zvw50_code"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PRIUS_ZVW51_2ZRFXE_1NM_P610",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "ZVW51",
+      "generation": "XW50 / fourth generation facelift",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2015-12 to 2023-01; 6AA type from 2020-07",
+      "engine_code": "2ZR-FXE",
+      "engine_displacement_cc": 1797,
+      "motor_code": "1NM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "P610",
+      "configuration_status": "OEM_SOURCE_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_flat_rate_manual_p610",
+        "mlit-2022-mlit-gas"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PRIUS_ZVW55_2ZRFXE_1NM1MM_P610_AWD",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "ZVW55",
+      "generation": "XW50 / fourth generation E-Four",
+      "market_scope": [
+        "Japan",
+        "Australia"
+      ],
+      "production_period": "2015-12 to 2022-12; Australia approval 2018-01 to 2022-12",
+      "engine_code": "2ZR-FXE",
+      "engine_displacement_cc": 1797,
+      "motor_codes": [
+        "1NM",
+        "1MM"
+      ],
+      "drivetrain": "AWD / E-Four",
+      "transmission_type": "e-CVT",
+      "transmission_code": "P610",
+      "configuration_status": "GOVERNMENT_TYPE_APPROVAL_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_flat_rate_manual_p610",
+        "toyota_prius_australia_zvw55_approval"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PRIUS_MXWH60_M20AFXS_1VM_PB10",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "MXWH60",
+      "generation": "XW60 / fifth generation HEV",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2022-12 onward",
+      "engine_code": "M20A-FXS",
+      "engine_displacement_cc": 1986,
+      "motor_code": "1VM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "PB10",
+      "configuration_status": "OEM_CATALOGUE_AND_SERVICE_DATA_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_xw60_2023_transaxle_matrix",
+        "toyota_prius_2026_owner_manual_hev"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PRIUS_MXWH65_M20AFXS_1VM1WM_PB10Q810_AWD",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "MXWH65",
+      "generation": "XW60 / fifth generation HEV E-Four",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2022-12 onward",
+      "engine_code": "M20A-FXS",
+      "engine_displacement_cc": 1986,
+      "motor_codes": [
+        "1VM",
+        "1WM"
+      ],
+      "drivetrain": "E-Four AWD",
+      "transmission_type": "e-CVT",
+      "transmission_codes": [
+        "PB10",
+        "Q810"
+      ],
+      "configuration_status": "OEM_CATALOGUE_AND_SERVICE_DATA_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_xw60_2023_transaxle_matrix",
+        "toyota_prius_2026_owner_manual_hev"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PRIUS_ZVW60_2ZRFXE_1VM_PA10",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "ZVW60",
+      "generation": "XW60 / fifth generation 1.8 HEV",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2022-12 onward",
+      "engine_code": "2ZR-FXE",
+      "engine_displacement_cc": 1797,
+      "motor_code": "1VM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "PA10",
+      "configuration_status": "OEM_CATALOGUE_AND_SERVICE_DATA_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_xw60_2023_transaxle_matrix",
+        "toyota_prius_2026_owner_manual_hev"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PRIUS_ZVW65_2ZRFXE_1VM1WM_PB10Q810_AWD",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "ZVW65",
+      "generation": "XW60 / fifth generation 1.8 HEV E-Four",
+      "market_scope": [
+        "Japan"
+      ],
+      "production_period": "2022-12 onward",
+      "engine_code": "2ZR-FXE",
+      "engine_displacement_cc": 1797,
+      "motor_codes": [
+        "1VM",
+        "1WM"
+      ],
+      "drivetrain": "E-Four AWD",
+      "transmission_type": "e-CVT",
+      "transmission_codes": [
+        "PB10",
+        "Q810"
+      ],
+      "configuration_status": "OEM_CATALOGUE_AND_SERVICE_DATA_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_xw60_2023_transaxle_matrix",
+        "toyota_prius_2026_owner_manual_hev"
+      ]
+    },
+    {
+      "profile_key": "TOYOTA_PRIUS_MXWH61_M20AFXS_1VM_PB12_PHEV",
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "chassis_code": "MXWH61",
+      "generation": "XW60 / fifth generation PHEV",
+      "market_scope": [
+        "Japan",
+        "Australia"
+      ],
+      "production_period": "2022-12 to 2025-02 (Australian approval scope)",
+      "engine_code": "M20A-FXS",
+      "engine_displacement_cc": 1986,
+      "motor_code": "1VM",
+      "drivetrain": "FWD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "PB12",
+      "configuration_status": "GOVERNMENT_TYPE_APPROVAL_AND_OEM_MANUAL_CORROBORATED_PENDING_INDEPENDENT_REVIEW",
+      "confidence": "HIGH",
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_phev",
+        "toyota_prius_australia_mxwh61_approval"
+      ]
+    }
+  ],
+  "model_code_variants": [
+    {
+      "variant_id": "ZVW30-JP-US",
+      "chassis_code": "ZVW30",
+      "model_codes": [
+        "DAA-ZVW30",
+        "ZVW30L-AHXEBA"
+      ],
+      "market_scope": [
+        "Japan",
+        "United States"
+      ],
+      "period": "2009-04 to 2015-12",
+      "engine_code": "2ZR-FXE",
+      "motor_code": "3JM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "P410",
+      "source_ids": [
+        "toyota_prius_2010_service_manual_p410",
+        "toyota_prius_2014_owner_manual"
+      ]
+    },
+    {
+      "variant_id": "ZVW50-JP",
+      "chassis_code": "ZVW50",
+      "model_codes": [
+        "DAA-ZVW50",
+        "ZVW50L-AHXEBW"
+      ],
+      "market_scope": [
+        "Japan",
+        "Europe",
+        "Switzerland"
+      ],
+      "period": "2015-11 to 2018-12",
+      "engine_code": "2ZR-FXE",
+      "motor_code": "1NM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "P610",
+      "source_ids": [
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_2016_service_manual_p610",
+        "vic-2019",
+        "fedro-tas-tyres"
+      ]
+    },
+    {
+      "variant_id": "ZVW51-JP",
+      "chassis_code": "ZVW51",
+      "model_codes": [
+        "DAA-ZVW51",
+        "6AA-ZVW51"
+      ],
+      "market_scope": [
+        "Japan"
+      ],
+      "period": "2015-12 to 2023-01; 6AA type 2020-07 to 2023-01",
+      "engine_code": "2ZR-FXE",
+      "motor_code": "1NM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "P610",
+      "source_ids": [
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_flat_rate_manual_p610",
+        "mlit-2022-mlit-gas"
+      ]
+    },
+    {
+      "variant_id": "ZVW55-AWD",
+      "chassis_code": "ZVW55",
+      "model_codes": [
+        "DAA-ZVW55",
+        "ZVW55"
+      ],
+      "market_scope": [
+        "Japan",
+        "Australia"
+      ],
+      "period": "2015-12 to 2022-12; Australian approval 2018-01 to 2022-12",
+      "engine_code": "2ZR-FXE",
+      "motor_codes": [
+        "1NM",
+        "1MM"
+      ],
+      "drivetrain": "AWD / E-Four",
+      "transmission_type": "e-CVT",
+      "transmission_code": "P610",
+      "source_ids": [
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_flat_rate_manual_p610",
+        "toyota_prius_australia_zvw55_approval"
+      ]
+    },
+    {
+      "variant_id": "MXWH60-HEV-2WD",
+      "chassis_code": "MXWH60",
+      "model_codes": [
+        "6AA-MXWH60-AHXHB",
+        "6AA-MXWH60-AHXGB"
+      ],
+      "market_scope": [
+        "Japan"
+      ],
+      "period": "2022-12 onward",
+      "engine_code": "M20A-FXS",
+      "engine_displacement_cc": 1986,
+      "motor_code": "1VM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "PB10",
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_xw60_2023_transaxle_matrix",
+        "toyota_prius_2026_owner_manual_hev"
+      ]
+    },
+    {
+      "variant_id": "MXWH65-HEV-EFOUR",
+      "chassis_code": "MXWH65",
+      "model_codes": [
+        "6AA-MXWH65-AHXHB",
+        "6AA-MXWH65-AHXGB"
+      ],
+      "market_scope": [
+        "Japan"
+      ],
+      "period": "2022-12 onward",
+      "engine_code": "M20A-FXS",
+      "engine_displacement_cc": 1986,
+      "motor_codes": [
+        "1VM",
+        "1WM"
+      ],
+      "drivetrain": "E-Four AWD",
+      "transmission_type": "e-CVT",
+      "transmission_codes": [
+        "PB10",
+        "Q810"
+      ],
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_xw60_2023_transaxle_matrix",
+        "toyota_prius_2026_owner_manual_hev"
+      ]
+    },
+    {
+      "variant_id": "ZVW60-HEV-2WD",
+      "chassis_code": "ZVW60",
+      "model_codes": [
+        "6AA-ZVW60-AHXKB"
+      ],
+      "market_scope": [
+        "Japan"
+      ],
+      "period": "2022-12 onward",
+      "engine_code": "2ZR-FXE",
+      "engine_displacement_cc": 1797,
+      "motor_code": "1VM",
+      "drivetrain": "2WD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "PA10",
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_xw60_2023_transaxle_matrix",
+        "toyota_prius_2026_owner_manual_hev"
+      ]
+    },
+    {
+      "variant_id": "ZVW65-HEV-EFOUR",
+      "chassis_code": "ZVW65",
+      "model_codes": [
+        "6AA-ZVW65-AHXKB"
+      ],
+      "market_scope": [
+        "Japan"
+      ],
+      "period": "2022-12 onward",
+      "engine_code": "2ZR-FXE",
+      "engine_displacement_cc": 1797,
+      "motor_codes": [
+        "1VM",
+        "1WM"
+      ],
+      "drivetrain": "E-Four AWD",
+      "transmission_type": "e-CVT",
+      "transmission_codes": [
+        "PB10",
+        "Q810"
+      ],
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_xw60_2023_transaxle_matrix",
+        "toyota_prius_2026_owner_manual_hev"
+      ]
+    },
+    {
+      "variant_id": "MXWH61-PHEV",
+      "chassis_code": "MXWH61",
+      "model_codes": [
+        "MXWH61"
+      ],
+      "market_scope": [
+        "Japan",
+        "Australia"
+      ],
+      "period": "2022-12 to 2025-02 (Australian approval scope)",
+      "engine_code": "M20A-FXS",
+      "engine_displacement_cc": 1986,
+      "motor_code": "1VM",
+      "drivetrain": "FWD",
+      "transmission_type": "e-CVT",
+      "transmission_code": "PB12",
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_phev",
+        "toyota_prius_australia_mxwh61_approval"
+      ]
+    }
+  ],
+  "manufacturer_approved_maintenance": {
+    "XW30": {
+      "engine_oil": "Toyota Genuine 0W-20; 3.9/4.2 L",
+      "coolant": "Toyota Super Long Life Coolant; engine 7.2 L / PCU 2.1 L",
+      "transaxle": "ATF WS; P410 3.4 L"
+    },
+    "XW50": {
+      "engine_oil": "Toyota Genuine 0W-16; 3.9/4.2 L",
+      "coolant": "Toyota Super Long Life Coolant; engine 5.9 L / PCU 1.4 L",
+      "transaxle": "ATF WS; P610 3.6 L",
+      "rear_differential": "ZVW55 ATF WS 1.2 L"
+    },
+    "XW60_HEV": {
+      "engine_oil": {
+        "2ZR-FXE": "0W-16 3.9/4.2 L",
+        "M20A-FXS": "0W-8 JASO GLV-1 3.9/4.2 L"
+      },
+      "coolant": {
+        "2ZR-FXE": "SLLC engine 5.5 L / PCU 1.5 L",
+        "M20A-FXS": "SLLC engine 6.1 L / PCU 1.6 L"
+      },
+      "transaxle": {
+        "PA10": "e-Transaxle Fluid TE 3.0 L",
+        "PB10": "e-Transaxle Fluid TE 3.7 L",
+        "Q810": "rear e-Transaxle Fluid TE 1.39 L"
+      }
+    },
+    "XW60_PHEV": {
+      "engine_oil": "M20A-FXS 0W-8; 3.5/3.9 L",
+      "transaxle": "PB12 e-Transaxle Fluid TE 3.7 L"
+    },
+    "brake_fluid": "Toyota Genuine Brake Fluid 2500H-A",
+    "traction_battery": {
+      "XW60_HEV": {
+        "type": "Lithium-ion",
+        "capacity_ah": 4.08
+      },
+      "auxiliary_12v": {
+        "status": "NOT_ESTABLISHED"
+      }
+    },
+    "tyres_wheels": {
+      "XW30": "185/65R15, 195/65R15 and 215/45R17; exact grade/market mapping retained in 2014 manual",
+      "XW50": "195/65R15 91S on 15×6.5J; 215/45R17 87W on 17×7J; ZVW55 approval adds 225/40R18 88Y 18×7.5J ET40",
+      "XW60": [
+        {
+          "variant": "Z/G 2.0 HEV",
+          "tyre": "195/50R19 88H",
+          "wheel": "19×6.5J",
+          "pressure_front_kpa": 240,
+          "pressure_rear_kpa": 230
+        },
+        {
+          "variant": "U 1.8 HEV",
+          "tyre": "195/60R17 90H",
+          "wheel": "17×6.5J",
+          "pressure_front_kpa": 250,
+          "pressure_rear_kpa": 240
+        }
+      ]
+    },
+    "service_intervals": [
+      {
+        "service": "Tyre rotation",
+        "interval_km": 5000
+      },
+      {
+        "service": "Traction-battery cooling intake/filter cleaning",
+        "interval_km": 25000,
+        "condition": "high-use/high-traffic/dusty conditions"
+      }
+    ],
+    "engine_oil_service_interval": "NOT_ESTABLISHED; obtain model/market-specific Toyota maintenance schedule."
+  },
+  "maintenance_specifications": [
+    {
+      "id": "PRIUS_XW30_ENGINE_OIL",
+      "category": "ENGINE_OIL",
+      "engine_code": "2ZR-FXE",
+      "generation": "XW30",
+      "fluid": "Toyota Genuine Motor Oil 0W-20",
+      "specification": "SAE 0W-20",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "source_ids": [
+        "toyota_prius_2014_owner_manual",
+        "cap-oil-2024"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW30_COOLANT",
+      "category": "COOLANT",
+      "engine_code": "2ZR-FXE",
+      "generation": "XW30",
+      "fluid": "Toyota Super Long Life Coolant",
+      "engine_l": 7.2,
+      "power_control_unit_l": 2.1,
+      "source_ids": [
+        "toyota_prius_2014_owner_manual"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW30_TRANSAXLE",
+      "category": "TRANSAXLE_FLUID",
+      "transmission_code": "P410",
+      "fluid": "Toyota Genuine ATF WS",
+      "reference_capacity_l": 3.4,
+      "source_ids": [
+        "toyota_prius_2014_owner_manual",
+        "toyota_prius_2010_service_manual_p410"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW50_ENGINE_OIL",
+      "category": "ENGINE_OIL",
+      "engine_code": "2ZR-FXE",
+      "generation": "XW50",
+      "fluid": "Toyota Genuine Motor Oil 0W-16",
+      "specification": "SAE 0W-16",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "source_ids": [
+        "toyota_prius_2015_owner_manual"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW50_COOLANT",
+      "category": "COOLANT",
+      "engine_code": "2ZR-FXE",
+      "generation": "XW50",
+      "fluid": "Toyota Super Long Life Coolant",
+      "engine_l": 5.9,
+      "power_control_unit_l": 1.4,
+      "source_ids": [
+        "toyota_prius_2015_owner_manual"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW50_TRANSAXLE",
+      "category": "TRANSAXLE_FLUID",
+      "transmission_code": "P610",
+      "fluid": "Toyota Genuine ATF WS",
+      "reference_capacity_l": 3.6,
+      "source_ids": [
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_2016_service_manual_p610"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW50_AWD_REAR_DIFF",
+      "category": "REAR_DIFFERENTIAL_FLUID",
+      "chassis_code": "ZVW55",
+      "fluid": "Toyota Genuine ATF WS",
+      "reference_capacity_l": 1.2,
+      "source_ids": [
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_australia_zvw55_approval"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_BRAKE_FLUID",
+      "category": "BRAKE_FLUID",
+      "fluid": "Toyota Genuine Brake Fluid 2500H-A",
+      "applies_to": [
+        "XW30",
+        "XW50",
+        "XW60"
+      ],
+      "source_ids": [
+        "toyota_prius_2014_owner_manual",
+        "toyota_prius_2015_owner_manual",
+        "toyota_prius_2026_owner_manual_hev"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_2ZR_OIL",
+      "category": "ENGINE_OIL",
+      "engine_code": "2ZR-FXE",
+      "generation": "XW60 HEV",
+      "fluid": "Toyota Genuine Motor Oil 0W-16",
+      "specification": "SAE 0W-16",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_hev"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_M20A_OIL",
+      "category": "ENGINE_OIL",
+      "engine_code": "M20A-FXS",
+      "generation": "XW60 HEV",
+      "fluid": "Toyota Genuine Motor Oil 0W-8",
+      "specification": "JASO GLV-1 / SAE 0W-8",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_hev"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_2ZR_COOLANT",
+      "category": "COOLANT",
+      "engine_code": "2ZR-FXE",
+      "generation": "XW60 HEV",
+      "fluid": "Toyota Super Long Life Coolant",
+      "engine_l": 5.5,
+      "power_control_unit_l": 1.5,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_hev"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_M20A_COOLANT",
+      "category": "COOLANT",
+      "engine_code": "M20A-FXS",
+      "generation": "XW60 HEV",
+      "fluid": "Toyota Super Long Life Coolant",
+      "engine_l": 6.1,
+      "power_control_unit_l": 1.6,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_hev"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_2ZR_TRANSAXLE",
+      "category": "TRANSAXLE_FLUID",
+      "transmission_code": "PA10",
+      "fluid": "Toyota Genuine e-Transaxle Fluid TE",
+      "reference_capacity_l": 3,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_hev",
+        "toyota_prius_xw60_2023_transaxle_matrix"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_M20A_TRANSAXLE",
+      "category": "TRANSAXLE_FLUID",
+      "transmission_code": "PB10",
+      "fluid": "Toyota Genuine e-Transaxle Fluid TE",
+      "reference_capacity_l": 3.7,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_hev",
+        "toyota_prius_xw60_2023_transaxle_matrix"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_EFOUR_REAR_TRANSAXLE",
+      "category": "REAR_TRANSAXLE_FLUID",
+      "transmission_code": "Q810",
+      "fluid": "Toyota Genuine e-Transaxle Fluid TE",
+      "reference_capacity_l": 1.39,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_hev",
+        "toyota_prius_xw60_2023_transaxle_matrix"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_PHEV_OIL",
+      "category": "ENGINE_OIL",
+      "engine_code": "M20A-FXS",
+      "generation": "XW60 PHEV MXWH61",
+      "fluid": "Toyota Genuine Motor Oil 0W-8",
+      "specification": "SAE 0W-8",
+      "oil_only_l": 3.5,
+      "oil_and_filter_l": 3.9,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_phev"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_PHEV_TRANSAXLE",
+      "category": "TRANSAXLE_FLUID",
+      "transmission_code": "PB12",
+      "fluid": "Toyota Genuine e-Transaxle Fluid TE",
+      "reference_capacity_l": 3.7,
+      "source_ids": [
+        "toyota_prius_2026_owner_manual_phev",
+        "toyota_prius_australia_mxwh61_approval"
+      ],
+      "status": "OEM_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_TYRE_ROTATION_INTERVAL",
+      "category": "SERVICE_INTERVAL",
+      "service": "Tyre rotation",
+      "interval_km": 5000,
+      "source_ids": [
+        "toyota_prius_2023_owner_manual_tyre_rotation"
+      ],
+      "status": "OEM_OWNER_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_TRACTION_BATTERY_INTAKE_FILTER",
+      "category": "SERVICE_INTERVAL",
+      "service": "Traction-battery cooling intake/filter cleaning",
+      "interval_km": 25000,
+      "condition": "high-use/high-traffic/dusty operating conditions",
+      "source_ids": [
+        "toyota_prius_2023_owner_manual_battery_filter"
+      ],
+      "status": "OEM_OWNER_MANUAL_CONFIRMED_PENDING_REVIEW"
+    },
+    {
+      "id": "PRIUS_XW60_TYRE_WHEEL",
+      "category": "TYRE_WHEEL",
+      "generation": "XW60 HEV",
+      "options": [
+        {
+          "variant": "Z/G 2.0 HEV",
+          "tyre": "195/50R19 88H",
+          "wheel": "19×6.5J",
+          "cold_pressure_front_kpa": 240,
+          "cold_pressure_rear_kpa": 230
+        },
+        {
+          "variant": "U 1.8 HEV",
+          "tyre": "195/60R17 90H",
+          "wheel": "17×6.5J",
+          "cold_pressure_front_kpa": 250,
+          "cold_pressure_rear_kpa": 240
+        }
+      ],
+      "source_ids": [
+        "toyota_prius_xw60_2023_catalog",
+        "toyota_prius_2026_owner_manual_hev"
+      ],
+      "status": "OEM_CATALOGUE_AND_MANUAL_CONFIRMED_PENDING_REVIEW"
+    }
+  ],
+  "parts_cross_references": [
+    {
+      "part_id": "PRIUS_XW30_OIL_04152-37010",
+      "category": "OIL_FILTER_ELEMENT_KIT",
+      "oem_part_number": "04152-37010",
+      "chassis_code": "ZVW30",
+      "engine_code": "2ZR-FXE",
+      "period": "2009-04 to 2015-11",
+      "source_ids": [
+        "toyota_prius_epc_xw30_oil_filter"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_XW50_OIL_04152-37010",
+      "category": "OIL_FILTER_ELEMENT_KIT",
+      "oem_part_number": "04152-37010",
+      "chassis_codes": [
+        "ZVW50",
+        "ZVW51",
+        "ZVW55"
+      ],
+      "engine_code": "2ZR-FXE",
+      "period": "2015-11 to 2017-11",
+      "source_ids": [
+        "toyota_prius_epc_xw50_oil_filter"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_XW50_OIL_90915-10003",
+      "category": "OIL_FILTER",
+      "oem_part_number": "90915-10003",
+      "chassis_codes": [
+        "ZVW50",
+        "ZVW51",
+        "ZVW55"
+      ],
+      "engine_code": "2ZR-FXE",
+      "period": "from 2017-09; superseded by 90915-10009",
+      "source_ids": [
+        "toyota_prius_epc_xw50_oil_filter",
+        "vic-2019"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_XW60_OIL_90915-10003",
+      "category": "OIL_FILTER",
+      "oem_part_number": "90915-10003",
+      "chassis_code": "ZVW60",
+      "engine_code": "2ZR-FXE",
+      "period": "2022-12 to 2023-02",
+      "source_ids": [
+        "toyota_prius_epc_xw60_oil_filter"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_XW60_OIL_90915-10009",
+      "category": "OIL_FILTER",
+      "oem_part_number": "90915-10009",
+      "chassis_codes": [
+        "ZVW60",
+        "ZVW65",
+        "MXWH60",
+        "MXWH65"
+      ],
+      "engine_codes": [
+        "2ZR-FXE",
+        "M20A-FXS"
+      ],
+      "period": "from 2022-12; replaces 90915-10003",
+      "source_ids": [
+        "toyota_prius_epc_xw60_oil_filter"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_XW30_AIR_17801-37020-37021",
+      "category": "AIR_FILTER",
+      "oem_part_numbers": [
+        "17801-37020",
+        "17801-37021"
+      ],
+      "chassis_code": "ZVW30",
+      "engine_code": "2ZR-FXE",
+      "period": "17801-37020 2009-04–2011-07; 17801-37021 from 2011-07 supersedes",
+      "source_ids": [
+        "toyota_prius_epc_xw30_air_filter"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_XW50_AIR_17801-21060",
+      "category": "AIR_FILTER",
+      "oem_part_number": "17801-21060",
+      "chassis_codes": [
+        "ZVW50",
+        "ZVW51",
+        "ZVW55"
+      ],
+      "engine_code": "2ZR-FXE",
+      "source_ids": [
+        "vic-2019",
+        "toyota_prius_xw60_2023_catalog"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED",
+      "notes": "VIC supplier application and Toyota 2ZR-FXE XW60 EPC corroborate same OE reference; XW50 Toyota EPC air-cleaner page not independently retrieved."
+    },
+    {
+      "part_id": "PRIUS_XW60_AIR_17801-21060",
+      "category": "AIR_FILTER",
+      "oem_part_number": "17801-21060",
+      "chassis_codes": [
+        "ZVW60",
+        "ZVW65"
+      ],
+      "engine_code": "2ZR-FXE",
+      "period": "from 2022-12",
+      "source_ids": [
+        "toyota_prius_epc_xw60_air_filter"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_XW60_AIR_17801-24040",
+      "category": "AIR_FILTER",
+      "oem_part_number": "17801-24040",
+      "chassis_codes": [
+        "MXWH60",
+        "MXWH65"
+      ],
+      "engine_code": "M20A-FXS",
+      "period": "from 2022-12",
+      "source_ids": [
+        "toyota_prius_epc_xw60_air_filter"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_XW50_SPARK_90919-01281",
+      "category": "SPARK_PLUG",
+      "oem_part_number": "90919-01281",
+      "chassis_codes": [
+        "ZVW50",
+        "ZVW51",
+        "ZVW55"
+      ],
+      "engine_code": "2ZR-FXE",
+      "period": "through 2018-02",
+      "source_ids": [
+        "toyota_prius_epc_xw50_spark_plug"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_2ZR_SPARK_90919-01298",
+      "category": "SPARK_PLUG",
+      "oem_part_number": "90919-01298",
+      "chassis_codes": [
+        "ZVW50",
+        "ZVW51",
+        "ZVW55",
+        "ZVW60",
+        "ZVW65"
+      ],
+      "engine_code": "2ZR-FXE",
+      "period": "XW50 from 2018-03; XW60 from 2022-12",
+      "source_ids": [
+        "toyota_prius_epc_xw50_spark_plug",
+        "toyota_prius_epc_xw60_spark_plug"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "part_id": "PRIUS_M20A_SPARK_90919-01289",
+      "category": "SPARK_PLUG",
+      "oem_part_number": "90919-01289",
+      "chassis_codes": [
+        "MXWH60",
+        "MXWH65",
+        "MXWH61"
+      ],
+      "engine_code": "M20A-FXS",
+      "source_ids": [
+        "toyota_prius_epc_xw60_spark_plug"
+      ],
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    }
+  ],
+  "fitment_adjudications": [
+    {
+      "record_key": "VIC-TOYOTA_PRIUS-C110-025",
+      "supplier": "VIC",
+      "supplier_part_number": "C-110",
+      "oe_reference": "90915-10003",
+      "chassis_code": "ZVW50",
+      "model_code": "ZVW50L-AHXEBW",
+      "engine_code": "2ZR-FXE",
+      "period": "2017-09 to 2018-12",
+      "source_id": "vic-2019",
+      "semantic_status": "OEM_NUMBER_CORROBORATED_BUT_SUPERSESSION_REQUIRES_BUILD_DATE_CHECK",
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    },
+    {
+      "record_key": "VIC-TOYOTA_PRIUS-A1031-025",
+      "supplier": "VIC",
+      "supplier_part_number": "A-1031",
+      "oe_reference": "17801-21060",
+      "chassis_code": "ZVW50",
+      "model_code": "ZVW50L-AHXEBW",
+      "engine_code": "2ZR-FXE",
+      "period": "2017-09 to 2018-12",
+      "source_id": "vic-2019",
+      "semantic_status": "OEM_AIR_FILTER_NUMBER_CORROBORATED_BY_XW60_2ZR_APPLICATION; XW50 APPLICATION STILL MARKET/BUILD_SCOPED",
+      "fitment_approved": false,
+      "commercial_data_reuse_status": "NOT_ASSESSED"
+    }
+  ],
+  "semantic_adjudications": [
+    {
+      "key": "CAP-TOYOTA_PRIUS-028",
+      "classification": "COMPLEMENTARY_OEM_SPEC_CORROBORATION",
+      "decision": "CAP ZVW30 0W-20 and 3.9/4.2 L capacities match Toyota 2014 owner manual; same specification claim, not a separate configuration."
+    },
+    {
+      "key": "FEDRO-TOYOTA_PRIUS-027",
+      "classification": "COMPLEMENTARY_REGIONAL_TYPE_APPROVAL",
+      "decision": "Swiss ZVW50 approval 1TB140 adds 195/65R15 91H and ET40 wheel offset; retain Swiss type-approval scope rather than generalising to all markets."
+    },
+    {
+      "key": "JP-TOYOTA_PRIUS-005",
+      "classification": "EXACT_TYPE_APPROVAL_CORROBORATION",
+      "decision": "MLIT 6AA-ZVW51 confirms 2ZR-FXE 1.797 L and 1NM motor; 6AA emission/type designation is distinct from earlier DAA-ZVW51 claims."
+    },
+    {
+      "key": "VIC-TOYOTA_PRIUS-025",
+      "classification": "SUPPLIER_PART_CLAIM_CORROBORATED_WITH_SUPERSESSION",
+      "decision": "C-110/90915-10003 and A-1031/17801-21060 are supplier applications for ZVW50 2017-09–2018-12; Toyota EPC shows 90915-10009 superseding 90915-10003 from 2017-09, so preserve C-110 as legacy supplier claim and require build-date/VIN check."
+    },
+    {
+      "key": "IMAGE-WIKIDATA-TOYOTA_PRIUS-015",
+      "classification": "RIGHTS_VERIFIED_GENERATION_AND_GRADE_MATCH",
+      "decision": "2023 Prius Z HEV image is first-generation XW60 Z 2WD, matching the official Toyota catalogue's Z 2WD photo; Commons CC0 1.0 public-domain dedication is verified."
+    }
+  ],
+  "photographic_assets": [
+    {
+      "source_page": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/2023_Toyota_Prius_Z_HEV.jpg",
+      "file_title": "2023 Toyota Prius Z HEV.jpg",
+      "creator": "TTTNIS",
+      "capture_date": "2024-04-06",
+      "dimensions_px": "5489×2522",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "copyright_status": "Copyrighted work dedicated to the public domain by the copyright holder",
+      "commercial_use": true,
+      "attribution_required": false,
+      "visual_match_status": "2023 XW60 Prius Z HEV 2WD; matches Toyota catalogue image designation Z (2WD)",
+      "status": "RIGHTS_AND_VISUAL_REVIEW_COMPLETE_PENDING_LOCAL_ASSET_INGESTION",
+      "local_asset_copy": false,
+      "local_asset_sha256": null
+    }
+  ],
+  "jdm_evidence_references": {
+    "source_branch": "enrich/evidence-pilot-jdm-2026-12-06",
+    "crosswalk_path": "orchestration/ledger/jdm_evidence_pilot_825_crosswalk_2026-12-11.json",
+    "source_records": [
+      {
+        "batch": "028",
+        "blob_sha": "11b744cd312d6c3270ca6f2fbf3f646cf3848726",
+        "source_id": "cap-oil-2024",
+        "profile_key": "CAP-TOYOTA_PRIUS-028"
+      },
+      {
+        "batch": "027",
+        "blob_sha": "3ff8bcf81447ed31718f91fb82231d903e5313ea",
+        "source_id": "fedro-tas-tyres",
+        "profile_key": "FEDRO-TOYOTA_PRIUS-027"
+      },
+      {
+        "batch": "005",
+        "blob_sha": "3858fabdaab930e8bd183fd7b34a93e5e0473cdd",
+        "source_id": "mlit-2022-mlit-gas",
+        "profile_key": "JP-TOYOTA_PRIUS-005"
+      },
+      {
+        "batch": "025",
+        "blob_sha": "0f3d9dec2698958b33690cde5a388c23e55e3e6f",
+        "source_id": "vic-2019",
+        "profile_key": "VIC-TOYOTA_PRIUS-025"
+      },
+      {
+        "batch": "015",
+        "blob_sha": "537da852b3625bcbe8ed08fdec75a0096606eb75",
+        "source_id": "wikidata-commons",
+        "profile_key": "IMAGE-WIKIDATA-TOYOTA_PRIUS-015"
+      }
+    ],
+    "fitment_records": [
+      {
+        "record_key": "VIC-TOYOTA_PRIUS-C110-025",
+        "supplier": "VIC",
+        "supplier_part_number": "C-110",
+        "oe_reference": "90915-10003",
+        "chassis_code": "ZVW50",
+        "model_code": "ZVW50L-AHXEBW",
+        "engine_code": "2ZR-FXE",
+        "period": "2017-09 to 2018-12",
+        "source_id": "vic-2019",
+        "semantic_status": "OEM_NUMBER_CORROBORATED_BUT_SUPERSESSION_REQUIRES_BUILD_DATE_CHECK",
+        "fitment_approved": false,
+        "commercial_data_reuse_status": "NOT_ASSESSED"
+      },
+      {
+        "record_key": "VIC-TOYOTA_PRIUS-A1031-025",
+        "supplier": "VIC",
+        "supplier_part_number": "A-1031",
+        "oe_reference": "17801-21060",
+        "chassis_code": "ZVW50",
+        "model_code": "ZVW50L-AHXEBW",
+        "engine_code": "2ZR-FXE",
+        "period": "2017-09 to 2018-12",
+        "source_id": "vic-2019",
+        "semantic_status": "OEM_AIR_FILTER_NUMBER_CORROBORATED_BY_XW60_2ZR_APPLICATION; XW50 APPLICATION STILL MARKET/BUILD_SCOPED",
+        "fitment_approved": false,
+        "commercial_data_reuse_status": "NOT_ASSESSED"
+      }
+    ],
+    "maintenance_records": [
+      {
+        "record_key": "CAP-TOYOTA_PRIUS-028",
+        "source_id": "cap-oil-2024",
+        "configuration": "ZVW30 / 2ZR-FXE / 2009-05–2015-12",
+        "supplier_viscosity": "0W-20",
+        "supplier_oil_only_l": 3.9,
+        "supplier_oil_and_filter_l": 4.2,
+        "oem_comparison": "Toyota 2014 owner manual independently confirms 0W-20 and 3.9/4.2 L.",
+        "classification": "COMPLEMENTARY_OEM_SPEC_CORROBORATION"
+      },
+      {
+        "record_key": "FEDRO-TOYOTA_PRIUS-027",
+        "source_id": "fedro-tas-tyres",
+        "approval": "1TB140",
+        "model_code": "ZVW50L-AHXEBW",
+        "engine_code": "2ZR-FXE",
+        "approval_date": "2020-08-17",
+        "tyre": "195/65R15 91H",
+        "wheel": "6.5Jx15 ET40",
+        "classification": "COMPLEMENTARY_REGIONAL_TYPE_APPROVAL"
+      }
+    ],
+    "image_candidate_review": {
+      "source_id": "wikidata-commons",
+      "status": "RIGHTS_VERIFIED_AND_XW60_Z_2WD_MATCHED"
+    },
+    "reviewed_counts": {
+      "configuration_profiles": 4,
+      "fitment_records": 2,
+      "maintenance_records": 2,
+      "image_candidates": 1
+    },
+    "original_provenance_preserved": true,
+    "automatic_merge": false
+  },
+  "identifier_exception_review": {
+    "audit_register_path": "enrichment/research/audits/identifier-audit-exception-register-2026-12-11.json",
+    "wmi_partial_prefix_cases": [
+      {
+        "prefix": "4T",
+        "canonical_model_id": "TOYOTA_PRIUS",
+        "resolution_status": "PARTIAL_PREFIX_CLASSIFIED_NOT_RESOLVED"
+      },
+      {
+        "prefix": "JT",
+        "canonical_model_id": "TOYOTA_PRIUS",
+        "resolution_status": "PARTIAL_PREFIX_CLASSIFIED_NOT_RESOLVED"
+      }
+    ],
+    "source_ids": [
+      "nhtsa_wmi_three_character_requirement",
+      "nhtsa_toyota_prius_2010_model_label"
+    ],
+    "resolution_note": "49 CFR 565.15(a) requires the WMI section to occupy VIN positions 1–3. The existing two-character prefixes 4T and JT are not complete WMIs; a full VIN or exact manufacturer-assigned third character is required. No WMI value inferred."
+  },
+  "dds_mapping": {
+    "vehicle_identity": {
+      "make": "TOYOTA",
+      "model": "Prius",
+      "generation_codes": [
+        "XW30",
+        "XW50",
+        "XW60"
+      ],
+      "chassis_codes": [
+        "ZVW30",
+        "ZVW50",
+        "ZVW51",
+        "ZVW55",
+        "ZVW60",
+        "ZVW65",
+        "MXWH60",
+        "MXWH65",
+        "MXWH61"
+      ],
+      "engine_codes": [
+        "2ZR-FXE",
+        "M20A-FXS"
+      ],
+      "transmission_codes": [
+        "P410",
+        "P610",
+        "PA10",
+        "PB10",
+        "Q810",
+        "PB12"
+      ]
+    },
+    "maintenance": {
+      "source_priority": "OEM_OWNER_MANUAL_THEN_OEM_SERVICE_MANUAL",
+      "market_scope_required": true,
+      "reference_capacity_not_service_fill": true,
+      "model_specific_service_schedule_required": true,
+      "auxiliary_12v_battery_specification": "NOT_ESTABLISHED"
+    },
+    "parts": {
+      "OE_number_required": true,
+      "production_cut_in_required": true,
+      "market_build_scope_required": true,
+      "automatic_fitment": false,
+      "commercial_data_reuse_review_required": true
+    },
+    "imagery": {
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/2023_Toyota_Prius_Z_HEV.jpg",
+      "license": "CC0 1.0",
+      "commercial_use": true,
+      "attribution_required": false,
+      "local_asset_copy": false
+    },
+    "production_gate": {
+      "production_eligible": false,
+      "fitment_approved": false,
+      "independent_review_required": true
+    }
+  },
+  "source_register": {
+    "toyota_prius_2014_owner_manual": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_PRIMARY",
+      "url": "https://manual.toyota.jp/pdf/prius/prius_201405.pdf#page=530",
+      "locator": "2014 Prius ZVW30 owner's manual: 2ZR-FXE/3JM, engine oil 0W-20 3.9/4.2 L, coolant 7.2/2.1 L, transaxle ATF WS 3.4 L, brake fluid, tyres."
+    },
+    "toyota_prius_2015_owner_manual": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_PRIMARY",
+      "url": "https://toyota.jp/pages/contents/prius/004_p_001/pdf/spec/prius_201512.pdf#page=549",
+      "locator": "2015-12 Prius XW50 owner's manual: ZVW50/ZVW51/ZVW55, 2ZR-FXE, 1NM/1MM, oil 0W-16 3.9/4.2 L, coolant 5.9/1.4 L, ATF WS 3.6 L, rear differential 1.2 L, tyre/wheel."
+    },
+    "toyota_prius_2010_service_manual_p410": {
+      "publisher": "Toyota Motor Corporation service manual mirror",
+      "authority": "OEM_SERVICE_MANUAL",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Toyota/Prius/XW30%20Prius%20%282009-2015%29/2010%20Prius%20ZVW30%20Service%20Manual%20USDM%20%28RM1290U%29/2010%20Prius%20ZVW30%20Service%20Manual%20USDM%20%28RM1290U%29.pdf#page=112",
+      "locator": "2010 ZVW30 repair manual; Toyota model-specific identification/transaxle code P410."
+    },
+    "toyota_prius_2016_service_manual_p610": {
+      "publisher": "Toyota Motor Corporation service manual mirror",
+      "authority": "OEM_SERVICE_MANUAL",
+      "url": "https://jdmfsm.info/Auto/Japan/Toyota/Prius/XW50%20Prius%20%282015-2022%29/2016%20Prius%20ZVW50%20Service%20Manual%20General%20%28N00210%29/N00210/manual/repair/contents/RM100000000TL60.html",
+      "locator": "2016 ZVW50 Toyota service manual; engine 2ZR-FXE and transaxle code P610."
+    },
+    "toyota_prius_flat_rate_manual_p610": {
+      "publisher": "Toyota Motor Corporation",
+      "authority": "OEM_FLAT_RATE_MANUAL_MIRROR",
+      "url": "https://id.scribd.com/document/889459525/FM28U0U-201125",
+      "locator": "Toyota 2014–2021 flat-rate manual; P610 service family across ZVW50/ZVW51/ZVW55; source copy marked all rights reserved."
+    },
+    "toyota_prius_xw60_2023_catalog": {
+      "publisher": "Toyota Motor Corporation (Japan)",
+      "authority": "OEM_PRIMARY",
+      "url": "https://toyota.jp/pages/contents/carlineup/archive/prius/2023-01/pdf/prius_main_s_202301.pdf#page=5",
+      "locator": "2023-01 Japan Prius catalogue: exact 6AA-MXWH60/65 and 6AA-ZVW60/65 grade/model codes, M20A-FXS/2ZR-FXE, motor codes, 2WD/E-Four, wheel/tyre and 4.08 Ah lithium-ion traction battery."
+    },
+    "toyota_prius_xw60_2023_transaxle_matrix": {
+      "publisher": "Japan Automotive Inspection/Service technical data",
+      "authority": "INDUSTRY_TECHNICAL_PRIMARY",
+      "url": "https://www.jikencenter.co.jp/wp-content/uploads/J-929_1_2023_04.pdf#page=2",
+      "locator": "2023-04 Prius XW60 service-data table: ZVW60 2ZR-FXE 2WD PA10; MXWH60 M20A-FXS 2WD PB10; E-Four PB10+Q810."
+    },
+    "toyota_prius_2026_owner_manual_hev": {
+      "publisher": "Toyota Motor Corporation (Japan)",
+      "authority": "OEM_PRIMARY",
+      "url": "https://manual.toyota.jp/prius/3066/hev/ja_JP/contents/vhch08se010401.php",
+      "locator": "2026.07 Prius HEV specifications: 2ZR-FXE 0W-16 3.9/4.2 L; M20A-FXS 0W-8 3.9/4.2 L; coolant, e-Transaxle Fluid TE, rear differential, brake fluid, tyres and pressure."
+    },
+    "toyota_prius_2026_owner_manual_phev": {
+      "publisher": "Toyota Motor Corporation (Japan)",
+      "authority": "OEM_PRIMARY",
+      "url": "https://manual.toyota.jp/prius/3067/phev/ja_JP/contents/vhch09se010401.php",
+      "locator": "2026.07 Prius PHEV MXWH61/M20A-FXS: 0W-8 oil 3.5/3.9 L and e-Transaxle Fluid TE 3.7 L."
+    },
+    "toyota_prius_2023_owner_manual_tyre_rotation": {
+      "publisher": "Toyota Motor Corporation (Japan)",
+      "authority": "OEM_PRIMARY",
+      "url": "https://manual.toyota.jp/prius/2301/hev/ja_JP/contents/vhch06se020404.php",
+      "locator": "2023 Prius owner manual tyre rotation guidance; rotate every 5,000 km."
+    },
+    "toyota_prius_2023_owner_manual_battery_filter": {
+      "publisher": "Toyota Motor Corporation (Japan)",
+      "authority": "OEM_PRIMARY",
+      "url": "https://manual.toyota.jp/prius/2301/hev/ja_JP/contents/vhch06se020407.php",
+      "locator": "2023 Prius owner manual traction-battery cooling intake/filter cleaning; 25,000 km in high-use/high-traffic/dusty conditions."
+    },
+    "toyota_prius_australia_zvw55_approval": {
+      "publisher": "Australian Department of Infrastructure",
+      "authority": "GOVERNMENT_PRIMARY_TYPE_APPROVAL",
+      "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/MREDescriptorVehicleScopeSEV/?apprversionid=f406a72f-e8a3-f011-bbd3-7c1e526251c8&id=7ef1a459-61b8-f011-bbd2-7ced8da1753f&mrevariantid=daa297d0-e8a3-f011-aa43-7ced8da2e512",
+      "locator": "2018–2022 ZVW55; 2ZR-FXE 1797 cc; P610; AWD; RHD; approved 15/17/18-inch wheel and tyre sizes."
+    },
+    "toyota_prius_australia_mxwh61_approval": {
+      "publisher": "Australian Department of Infrastructure",
+      "authority": "GOVERNMENT_PRIMARY_TYPE_APPROVAL",
+      "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/MREDescriptorVehicleScopeSEV/?apprversionid=5d4ac785-1b24-f111-8342-7ced8da0d515&id=c482ea0f-09f3-ee11-904c-00224810bb84&mrevariantid=9d553127-1c24-f111-8341-7ced8dd123b0",
+      "locator": "2022-12 to 2025-02 MXWH61 PHEV; M20A-FXS 1986 cc; PB12; FWD; RHD; 17/19-inch tyre/wheel approvals."
+    },
+    "toyota_prius_epc_xw30_oil_filter": {
+      "publisher": "ToyotaEPC",
+      "authority": "OEM_PARTS_CATALOGUE_MIRROR",
+      "url": "https://toyotaepc.com/toyota/prius/JP/oil-filter?model_dir=222130",
+      "locator": "Prius XW30 ZVW30 2ZR-FXE; 04152-37010 element kit 2009-04 to 2015-11."
+    },
+    "toyota_prius_epc_xw30_air_filter": {
+      "publisher": "ToyotaEPC",
+      "authority": "OEM_PARTS_CATALOGUE_MIRROR",
+      "url": "https://toyotaepc.com/toyota/prius/JP/air-cleaner?model_dir=222130",
+      "locator": "Prius XW30 ZVW30 2ZR-FXE; 17801-37020 (2009-04–2011-07), superseded by 17801-37021 from 2011-07."
+    },
+    "toyota_prius_epc_xw50_oil_filter": {
+      "publisher": "ToyotaEPC",
+      "authority": "OEM_PARTS_CATALOGUE_MIRROR",
+      "url": "https://toyotaepc.com/toyota/prius/JP/oil-filter?model_dir=222140",
+      "locator": "Prius XW50 ZVW50/ZVW51/ZVW55; 04152-37010 through 2017-11; 90915-10003 and 90915-10009 supersession from 2017-09."
+    },
+    "toyota_prius_epc_xw50_spark_plug": {
+      "publisher": "ToyotaEPC",
+      "authority": "OEM_PARTS_CATALOGUE_MIRROR",
+      "url": "https://toyotaepc.com/toyota/prius/JP/ignition-coil-spark-plug-glow-plug?model_dir=222140",
+      "locator": "Prius XW50 2ZR-FXE spark plug 90919-01281 and later 90919-01298 by production cut-in."
+    },
+    "toyota_prius_epc_xw60_oil_filter": {
+      "publisher": "ToyotaEPC",
+      "authority": "OEM_PARTS_CATALOGUE_MIRROR",
+      "url": "https://toyotaepc.com/toyota/prius/JP/oil-filter?model_dir=222150",
+      "locator": "Prius XW60; 90915-10003 for 2ZR-FXE 2022-12 to 2023-02; 90915-10009 from 2022-12, replacing 10003 and applying to 2ZR-FXE/M20A-FXS."
+    },
+    "toyota_prius_epc_xw60_air_filter": {
+      "publisher": "ToyotaEPC",
+      "authority": "OEM_PARTS_CATALOGUE_MIRROR",
+      "url": "https://toyotaepc.com/toyota/prius/JP/air-cleaner?model_dir=222150",
+      "locator": "Prius XW60; 17801-21060 for 2ZR-FXE ZVW60/65; 17801-24040 for M20A-FXS MXWH60/65 from 2022-12."
+    },
+    "toyota_prius_epc_xw60_spark_plug": {
+      "publisher": "ToyotaEPC",
+      "authority": "OEM_PARTS_CATALOGUE_MIRROR",
+      "url": "https://toyotaepc.com/toyota/prius/JP/ignition-coil-spark-plug-glow-plug?model_dir=222150",
+      "locator": "Prius XW60; 90919-01298 for 2ZR-FXE; 90919-01289 for M20A-FXS."
+    },
+    "cap-oil-2024": {
+      "publisher": "CAP STYLE",
+      "authority": "SUPPLIER_TECHNICAL_CATALOGUE",
+      "url": "https://www.cap-style.co.jp/wp-content/uploads/2025/12/860bc5c179adf0b790d5c36051c2ca42-4.pdf",
+      "locator": "Prius ZVW30 2ZR-FXE 2009-05 to 2015-12; 0W-20 oil-only 3.9 L, with filter 4.2 L."
+    },
+    "fedro-tas-tyres": {
+      "publisher": "Swiss Federal Roads Office ASTRA/FEDRO",
+      "authority": "GOVERNMENT_PRIMARY_TYPE_APPROVAL",
+      "url": "https://opendata.astra.admin.ch/ivzod/4000-Typengenehmigungen_TAS/4300-Datensaetze/TAS_Automobil.xlsb",
+      "locator": "Approval 1TB140; Prius ZVW50L-AHXEBW; 2ZR-FXE; 2020-08-17; 195/65R15 91H and 6.5Jx15 ET40."
+    },
+    "mlit-2022-mlit-gas": {
+      "publisher": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
+      "authority": "GOVERNMENT_PRIMARY_TYPE_APPROVAL",
+      "url": "https://www.mlit.go.jp/jidosha/content/001474447.xls",
+      "locator": "2022 Japanese type-approval register; 6AA-ZVW51; 2ZR-FXE 1.797 L; 1NM hybrid motor."
+    },
+    "vic-2019": {
+      "publisher": "VIC aftermarket filter catalogue",
+      "authority": "SUPPLIER_APPLICATION_CATALOGUE",
+      "url": "https://keyparts.jp/wp-content/uploads/2019/05/VIC_2019_CATALOG.pdf",
+      "locator": "Prius ZVW50L-AHXEBW 2ZR-FXE 2017-09–2018-12; C-110 oil filter / 90915-10003 and A-1031 air filter / 17801-21060."
+    },
+    "wikidata-commons": {
+      "publisher": "Wikimedia Commons",
+      "authority": "COMMUNITY_PHOTOGRAPH_RIGHTS_METADATA",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
+      "locator": "2023 Prius Z HEV, creator TTTNIS, CC0 1.0 public-domain dedication, 5489×2522; image page records copyrighted work dedicated to public domain by copyright holder."
+    },
+    "nhtsa_wmi_three_character_requirement": {
+      "publisher": "United States Code of Federal Regulations",
+      "authority": "REGULATORY_PRIMARY",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/xhtml/CFR-2025-title49-vol6-part565.html",
+      "locator": "49 CFR 565.15(a): WMI occupies VIN positions 1–3; two-character prefixes are not complete WMIs."
+    },
+    "nhtsa_toyota_prius_2010_model_label": {
+      "publisher": "National Highway Traffic Safety Administration",
+      "authority": "GOVERNMENT_PRIMARY_MANUFACTURER_LABEL",
+      "url": "https://nrd-static.nhtsa.dot.gov/reports/vehdb/v00000/v06700/v06763R001.pdf#page=36",
+      "locator": "2010 Toyota Prius manufacturer label: model code ZVW30L-AHXEBA; transaxle P410; Japan manufacture."
+    },
+    "toyota_prius_toyota_tech_eu_zvw50_code": {
+      "publisher": "Toyota Motor Europe",
+      "authority": "OEM_PRIMARY_INSTALLATION_INSTRUCTIONS",
+      "url": "https://www.toyota-tech.eu/aimuploads/b0e49c76-3f35-4d5f-b158-00b9d9f033c1/Prius_LHD_Illuminated_Scuff_plates_PT942_47160_AIM_003_687_1.pdf#page=15",
+      "locator": "Toyota Europe installation instructions identify 2015/11 Prius vehicle code ZVW50L-AHXEBW."
+    }
+  },
+  "unresolved": [
+    "12V auxiliary battery group/CCA not established for each generation.",
+    "Engine-oil service intervals not established; require Toyota maintenance schedule by market.",
+    "XW50 oil-filter supplier number 90915-10003 is superseded by 90915-10009 from 2017-09; VIN/build-date confirmation required.",
+    "XW50 17801-21060 supplier cross-reference is supported by VIC; independent XW50 Toyota EPC air-cleaner page not retrieved.",
+    "XW60 PHEV traction battery capacity not included.",
+    "Photo rights verified but local image bytes not ingested/hashed.",
+    "No fitment approvals or commercial data reuse approvals.",
+    "Two-character 4T/JT prefixes remain classified as incomplete WMI prefixes under 49 CFR 565.15(a); exact third character requires a full VIN or manufacturer-assigned WMI."
+  ],
+  "safeguards": {
+    "original_master_825_unchanged": true,
+    "no_master_identifier_rewrite": true,
+    "no_configuration_merges": true,
+    "no_automatic_fitment_creation": true,
+    "fitment_approved": false,
+    "commercial_data_reuse_assessed": false,
+    "source_payloads_copied": 0,
+    "gemini_reservations_modified": false,
+    "paid_resources_used": false,
+    "production_eligible": false,
+    "independent_review_required": true
+  }
+}

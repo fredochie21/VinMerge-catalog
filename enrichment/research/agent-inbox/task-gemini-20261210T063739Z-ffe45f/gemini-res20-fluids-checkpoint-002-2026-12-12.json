@@ -1,0 +1,413 @@
+{
+  "checkpoint_id": "VM-RES20-FLUIDS-ENGINE-TRANS-ADDITIVE-CLOSURE-2026-12-12",
+  "parent_checkpoint_id": "VM-RES20-FLUIDS-ENGINE-TRANS-2026-12-12",
+  "assignment": "fluids_engine_trans",
+  "assignment_status": "CLOSED_HANDOFF_FOR_INDEPENDENT_REVIEW",
+  "production_eligible_global": false,
+  "additive_records": [
+    {
+      "record_id": "VM-RES20-018",
+      "model_id": "ALFA_ROMEO_156",
+      "market": "UK / International",
+      "generation": "932 (1997–2007)",
+      "production_year_from": 1997,
+      "production_year_to": 2007,
+      "engine_code": null,
+      "transmission_code": null,
+      "transmission_technology": "Manual / Selespeed",
+      "fluid_approval_spec": "10W-40 (Selenia)",
+      "attribute_path": "engine_oil.1_6_1_8_2_0_4cyl_capacity_l",
+      "capacity_type": "specification_fill",
+      "value": 4.5,
+      "unit": "L",
+      "service_interval_km": null,
+      "service_interval_months": null,
+      "source_url": "https://www.alfaworkshop.co.uk/alfa_156_handbook.shtml",
+      "source_title": "Alfa Romeo 156 Handbook - Alfa Workshop",
+      "page_or_table_ref": "Engine Oil Capacities — 1.6/1.8/2.0 litre engine",
+      "supporting_excerpt": "1.6/1.8/2.0 litre engine, 4.5 litres 10w40 (eg Selenia Oil).",
+      "applicability_notes": "1.6/1.8/2.0 litre 4-cylinder petrol variants; service refill vs. dry fill not separated in source excerpt",
+      "verification_status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-019",
+      "model_id": "ALFA_ROMEO_156",
+      "market": "UK / International",
+      "generation": "932 (1997–2007)",
+      "production_year_from": 1997,
+      "production_year_to": 2007,
+      "engine_code": "3.2 V6",
+      "transmission_code": null,
+      "transmission_technology": "Manual / Selespeed",
+      "fluid_approval_spec": "10W-40 (Selenia)",
+      "attribute_path": "engine_oil.3_2_v6_capacity_l",
+      "capacity_type": "specification_fill",
+      "value": 5.5,
+      "unit": "L",
+      "service_interval_km": null,
+      "service_interval_months": null,
+      "source_url": "https://www.alfaworkshop.co.uk/alfa_156_handbook.shtml",
+      "source_title": "Alfa Romeo 156 Handbook - Alfa Workshop",
+      "page_or_table_ref": "Engine Oil Capacities — V6 3.2 litre engine",
+      "supporting_excerpt": "V6 3.2 litre engine, 5.5 litres 10w40 (eg Selenia Oil).",
+      "applicability_notes": "V6 3.2 litre variant; 2.5 V6 and JTD diesel capacities remain unverified",
+      "verification_status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-020",
+      "model_id": "ALFA_ROMEO_156",
+      "market": "UK / International",
+      "generation": "932 (1997–2007)",
+      "production_year_from": 1997,
+      "production_year_to": 2007,
+      "engine_code": null,
+      "transmission_code": null,
+      "transmission_technology": "Manual gearbox",
+      "fluid_approval_spec": "75W-90",
+      "attribute_path": "transmission.gearbox_oil_capacity_l",
+      "capacity_type": "specification_fill",
+      "value": 2.0,
+      "unit": "L",
+      "service_interval_km": null,
+      "service_interval_months": null,
+      "source_url": "https://www.alfaworkshop.co.uk/alfa_156_handbook.shtml",
+      "source_title": "Alfa Romeo 156 Handbook - Alfa Workshop",
+      "page_or_table_ref": "Gearbox Oil Capacity",
+      "supporting_excerpt": "Gearbox Oil Capacity: 2.0 Litres, 75w90.",
+      "applicability_notes": "Manual gearbox oil capacity; Selespeed actuator hydraulic fluid listed separately as Selespeed Oil without litre volume",
+      "verification_status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-RES20-021",
+      "model_id": "ALFA_ROMEO_156",
+      "market": "UK / International",
+      "generation": "932 (1997–2007)",
+      "production_year_from": 1997,
+      "production_year_to": 2007,
+      "engine_code": null,
+      "transmission_code": null,
+      "transmission_technology": null,
+      "fluid_approval_spec": null,
+      "attribute_path": "maintenance.service_interval_miles",
+      "capacity_type": null,
+      "value": 12000,
+      "unit": "miles",
+      "service_interval_km": null,
+      "service_interval_months": null,
+      "source_url": "https://www.alfaworkshop.co.uk/alfa_156_handbook.shtml",
+      "source_title": "Alfa Romeo 156 Handbook - Alfa Workshop",
+      "page_or_table_ref": "Service interval",
+      "supporting_excerpt": "Service interval: 12,000 miles",
+      "applicability_notes": "UK handbook service interval preserved in original miles (12,000 miles); metric km/month schedule requires official Alfa Romeo 156 owner manual",
+      "verification_status": "EVIDENCE_FOUND_UNVERIFIED_SECONDARY",
+      "production_eligible": false
+    }
+  ],
+  "investigated_11_models_status": [
+    {
+      "model_id": "ALFA_ROMEO_156",
+      "status": "evidence_found",
+      "new_record_ids": [
+        "VM-RES20-018",
+        "VM-RES20-019",
+        "VM-RES20-020",
+        "VM-RES20-021"
+      ],
+      "attempted_sources": [
+        {
+          "url": "https://www.alfaworkshop.co.uk/alfa_156_handbook.shtml",
+          "fetch_status": "SUCCESS"
+        }
+      ],
+      "uncovered_fields": [
+        "exact_engine_codes",
+        "exact_transmission_codes",
+        "service_refill_vs_total_split",
+        "2_5_v6_and_jtd_diesel_capacities",
+        "metric_service_interval_km_and_months",
+        "selespeed_actuator_fluid_capacity_l"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_159",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.alfaworkshop.co.uk/alfa_159_handbook.shtml",
+          "fetch_status": "PERMISSION_DENIED"
+        },
+        {
+          "url": "https://aftersales.fiat.com/elum/",
+          "fetch_status": "NOT_IN_SEARCH_INDEX"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_166",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.alfaworkshop.co.uk/alfa_166_handbook.shtml",
+          "fetch_status": "PERMISSION_DENIED"
+        },
+        {
+          "url": "https://aftersales.fiat.com/elum/",
+          "fetch_status": "NOT_IN_SEARCH_INDEX"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ALFA_ROMEO_TONALE",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.alfaworkshop.co.uk/alfa_tonale_handbook.shtml",
+          "fetch_status": "PERMISSION_DENIED"
+        },
+        {
+          "url": "https://aftersales.fiat.com/elum/",
+          "fetch_status": "NOT_IN_SEARCH_INDEX"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_CAPTAIN",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "fetch_status": "NO_MODEL_SPECIFIC_TABLE_IN_EXCERPT"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_ECOMET",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "fetch_status": "NO_MODEL_SPECIFIC_TABLE_IN_EXCERPT"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_LYNX",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "fetch_status": "NO_MODEL_SPECIFIC_TABLE_IN_EXCERPT"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_MITR",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "fetch_status": "NO_MODEL_SPECIFIC_TABLE_IN_EXCERPT"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_OYSTER",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "fetch_status": "NO_MODEL_SPECIFIC_TABLE_IN_EXCERPT"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_PARTNER",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "fetch_status": "NO_MODEL_SPECIFIC_TABLE_IN_EXCERPT"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    },
+    {
+      "model_id": "ASHOK_LEYLAND_VIKING",
+      "status": "unresolved",
+      "new_record_ids": [],
+      "attempted_sources": [
+        {
+          "url": "https://www.scribd.com/document/542560662/%D0%9F%D0%9E%D0%A1%D0%A2%D0%95%D0%A0-%D0%A1%D0%A5%D0%95%D0%9C%D0%90-%D0%A1%D0%9C%D0%90%D0%97%D0%9A%D0%98",
+          "fetch_status": "NO_MODEL_SPECIFIC_TABLE_IN_EXCERPT"
+        }
+      ],
+      "uncovered_fields": [
+        "generation",
+        "engine_code",
+        "transmission_code",
+        "transmission_technology",
+        "fluid_approval_spec",
+        "engine_oil_capacity",
+        "transmission_fluid_capacity",
+        "service_interval_km",
+        "service_interval_months"
+      ]
+    }
+  ],
+  "count_reconciliation": {
+    "reserved_models_total": 20,
+    "prior_checkpoint_evidence_found": 9,
+    "additive_checkpoint_new_evidence_found": 1,
+    "combined_models_evidence_found": 10,
+    "combined_models_partial": 0,
+    "combined_models_unresolved": 10,
+    "reconciled_formula": "10 + 0 + 10 = 20",
+    "prior_atomic_records": 17,
+    "additive_atomic_records": 4,
+    "combined_atomic_records_total": 21,
+    "production_eligible_true_count": 0,
+    "production_eligible_false_count": 21
+  },
+  "handoff": {
+    "ready_for_independent_review": true,
+    "retained_record_ids": [
+      "VM-RES20-001",
+      "VM-RES20-002",
+      "VM-RES20-003",
+      "VM-RES20-004",
+      "VM-RES20-005",
+      "VM-RES20-006",
+      "VM-RES20-007",
+      "VM-RES20-008",
+      "VM-RES20-009",
+      "VM-RES20-010",
+      "VM-RES20-011",
+      "VM-RES20-012",
+      "VM-RES20-013",
+      "VM-RES20-014",
+      "VM-RES20-015",
+      "VM-RES20-016",
+      "VM-RES20-017",
+      "VM-RES20-018",
+      "VM-RES20-019",
+      "VM-RES20-020",
+      "VM-RES20-021"
+    ],
+    "reviewer_actions_required": [
+      "Upgrade secondary handbook/lookup records (VM-RES20-001..021) against direct OEM eLUM / Ashok Leyland export service PDFs / Audi erWin-equivalent owner manuals before schema validation.",
+      "Resolve remaining 10 models (ALFA_ROMEO_159, ALFA_ROMEO_166, ALFA_ROMEO_TONALE, ASHOK_LEYLAND_CAPTAIN, ASHOK_LEYLAND_ECOMET, ASHOK_LEYLAND_LYNX, ASHOK_LEYLAND_MITR, ASHOK_LEYLAND_OYSTER, ASHOK_LEYLAND_PARTNER, ASHOK_LEYLAND_VIKING) via direct PDF/document ingestion where web endpoints are blocked or unindexed.",
+      "Execute vinmerge_validate.py and independent reviewer sign-off gate prior to changing production_eligible from false."
+    ]
+  }
+}
+

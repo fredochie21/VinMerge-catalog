@@ -1,0 +1,214 @@
+{
+  "batch_id": "MAN-EXPORT-CONFIGURATIONS-BATCH-051-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "MAN_LION'S_COACH",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAN_TGL",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAN_TGM",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAN_TGS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAN_TGX",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "MAN_TGL",
+      "market": "Europe/MEA 2024",
+      "engine_options": [
+        {
+          "code": "D0834",
+          "displacement_cc": 4600,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            160,
+            190,
+            220
+          ]
+        },
+        {
+          "code": "D0836",
+          "displacement_cc": 6900,
+          "fuel": "diesel",
+          "grade_power_hp": [
+            250
+          ]
+        }
+      ],
+      "transmission": "6-speed manual / 6-speed TipMatic",
+      "drive": "4x2",
+      "source_ids": [
+        "man_tgl_tgm_specs",
+        "man_tgl_mea_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "MAN official TGL/TGM spec sheet identifies D0834 4.6L and D0836 6.9L engine families; TGL 4x2 with 6-speed manual/TipMatic, depending on model year."
+    },
+    {
+      "model_id": "MAN_TGM",
+      "market": "Europe/MEA 2024",
+      "engine": {
+        "code": "D0836",
+        "displacement_cc": 6900,
+        "fuel": "diesel",
+        "grade_power_hp": [
+          250,
+          290,
+          320
+        ]
+      },
+      "transmission": "9-speed or 12-speed TipMatic / manual",
+      "drive_options": [
+        "4x2",
+        "4x4",
+        "6x2",
+        "6x4"
+      ],
+      "source_ids": [
+        "man_tgl_tgm_specs",
+        "man_tgm_mea_brochure"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "MAN official spec sheet maps D0836 6.9L to TGM 250/290/320 PS and lists 4x2/4x4/6x2/6x4 chassis configurations."
+    },
+    {
+      "model_id": "MAN_TGS",
+      "market": "Europe/MEA 2024",
+      "engine_options": [
+        {
+          "code": "D2676",
+          "displacement_cc": 12419,
+          "fuel": "diesel"
+        },
+        {
+          "code": "D1556",
+          "displacement_cc": 9000,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "12-speed TipMatic",
+        "16-speed TipMatic/manual"
+      ],
+      "drive_options": [
+        "4x2",
+        "4x4",
+        "6x2",
+        "6x4",
+        "6x6",
+        "8x4"
+      ],
+      "source_ids": [
+        "man_tgs_equipment",
+        "man_mea_truck_brochure",
+        "man_d2676_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "MAN official TGS equipment and MEA technical sheet list D2676 12.4L and D1556 9.0L engine families, 12/16-speed TipMatic/manual and heavy-duty axle layouts. Exact output and gearbox pairing depend on GVW and market."
+    },
+    {
+      "model_id": "MAN_TGX",
+      "market": "Global/Europe 2024–2026",
+      "engine_options": [
+        {
+          "code": "D26",
+          "displacement_cc": 12419,
+          "fuel": "diesel"
+        },
+        {
+          "code": "D15",
+          "displacement_cc": 9000,
+          "fuel": "diesel"
+        },
+        {
+          "code": "D38",
+          "displacement_cc": 15256,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "MAN TipMatic 12-speed automated",
+      "drive_options": [
+        "4x2",
+        "6x2",
+        "6x4"
+      ],
+      "source_ids": [
+        "man_tgx_equipment",
+        "man_engine_series"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "MAN official TGX equipment identifies D26, D15 and D38 engine families; MAN Engines technical data gives 12.4L, 9.0L and 15.3L capacities. TipMatic and axle layout are grade-specific."
+    }
+  ],
+  "source_register": {
+    "man_tgl_tgm_specs": {
+      "publisher": "MAN Truck & Bus",
+      "url": "https://www.man.eu/uk/en/truck/all-models/the-man-tgm-and-man-tgl/specifications/tgm_l-specifications.html",
+      "locator": "D0836 6.9L TGM and D0834 4.6L TGL; 4x2/4x4/6x2/6x4 chassis"
+    },
+    "man_tgl_mea_brochure": {
+      "publisher": "MAN Truck & Bus",
+      "url": "https://www.man.eu/content/dam/man/countries/doc/middle-east/truck/MEA-Brochure-en.pdf#page=7",
+      "locator": "TGL 4x2, D0834/D0836, 160–250 hp, 6-speed gearbox"
+    },
+    "man_tgm_mea_brochure": {
+      "publisher": "MAN Truck & Bus",
+      "url": "https://www.man.eu/content/dam/man/countries/doc/middle-east/truck/MEA-Brochure-en.pdf#page=7",
+      "locator": "TGM 4x2/4x4/6x2/6x4, D0836 6.9L, 250–320 hp, 9/12-speed"
+    },
+    "man_tgs_equipment": {
+      "publisher": "MAN Truck & Bus",
+      "url": "https://www.man.eu/global/en/truck/all-models/the-man-tgs/equipment/tgs-equipment.html",
+      "locator": "TGS D2676 and D1556 engine families; MAN TipMatic and HydroDrive"
+    },
+    "man_mea_truck_brochure": {
+      "publisher": "MAN Truck & Bus",
+      "url": "https://www.man.eu/content/dam/man/countries/doc/middle-east/truck/MEA-Brochure-en.pdf#page=7",
+      "locator": "TGS/TGX 10.5–12.4L D2066/D2676; 12/16-speed TipMatic/manual; 4x2–8x4"
+    },
+    "man_d2676_specs": {
+      "publisher": "MAN Engines",
+      "url": "https://www.man.eu/engines/en/products/off-road/construction-and-special-machinery/construction-and-special-machinery.html",
+      "locator": "D2676 12.4L and D1556 9.0L engine family data"
+    },
+    "man_tgx_equipment": {
+      "publisher": "MAN Truck & Bus",
+      "url": "https://www.man.eu/global/en/truck/all-models/the-man-tgx/equipment/tgx-equipment.html",
+      "locator": "TGX D26/D15/D38 engine families and TipMatic"
+    },
+    "man_engine_series": {
+      "publisher": "MAN Engines",
+      "url": "https://www.man.eu/engines/en/products/off-road/construction-and-special-machinery/construction-and-special-machinery.html",
+      "locator": "D0834 4.6L, D0836 6.9L, D1556 9.0L, D2676 12.4L, D3876 15.3L"
+    }
+  },
+  "not_yet_researched": [
+    "MAN_LION'S_COACH"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "MAN Batch 051 includes four partially researched canonical model families; Lion's Coach remains queued.",
+    "D0834/D0836 are medium-duty engine families; D1556/D2676/D3876 are heavy-duty families. Do not assign TGL/TGM engine options to TGS/TGX without exact model/grade evidence.",
+    "MAN truck engine and transmission offerings vary by emission generation and destination; engine series and engine variant suffix remain separate.",
+    "Lion's Coach is a bus identity and requires bus-specific engine/chassis documentation.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "batch_id": "CHEVROLET-EXPORT-CONFIGURATIONS-BATCH-025-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "CHEVROLET_AVEO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_CAPTIVA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_COLORADO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_CRUZE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_EQUINOX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_MALIBU",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_SILVERADO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_SPARK",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_SUBURBAN",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_TAHOE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHEVROLET_TRAILBLAZER",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "CHEVROLET_COLORADO",
+      "generation": "2nd generation / 2022 North America",
+      "market": "United States",
+      "engine_options": [
+        {
+          "family": "2.5L DOHC I4 petrol",
+          "displacement_cc": null,
+          "fuel": "petrol"
+        },
+        {
+          "family": "3.6L DOHC V6 petrol",
+          "displacement_cc": null,
+          "fuel": "petrol"
+        },
+        {
+          "family": "2.8L Duramax turbo diesel",
+          "displacement_cc": 2776,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "6AT",
+        "8AT"
+      ],
+      "drive_options": [
+        "2WD",
+        "4WD"
+      ],
+      "source_ids": [
+        "chevrolet_colorado_2022_specs"
+      ],
+      "status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "notes": "GM official 2022 specification lists 2.5L I4, 3.6L V6 and 2.8L Duramax; 6AT/8AT and 2WD/4WD. The cited US lineup is not the same as global D-Max-derived Colorado variants."
+    },
+    {
+      "model_id": "CHEVROLET_TRAILBLAZER",
+      "generation": "1st generation export / 2013 Brazil",
+      "market": "Brazil/Latin America",
+      "engine_options": [
+        {
+          "family": "2.8 CTDI turbo diesel",
+          "displacement_cc": 2776,
+          "fuel": "diesel"
+        }
+      ],
+      "transmission": "6-speed automatic",
+      "drive": "4WD",
+      "source_ids": [
+        "chevrolet_trailblazer_2013_specs"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Chevrolet Brazil official technical sheet documents 2.8 CTDI 2,776 cc, longitudinal engine, 4WD and 6-speed automatic. This is a distinct platform from the later US-market Trailblazer crossover."
+    },
+    {
+      "model_id": "CHEVROLET_CRUZE",
+      "generation": "J300/J400 export representative 2018",
+      "market": "Brazil",
+      "engine_options": [
+        {
+          "family": "1.4L Turbo Ecotec",
+          "displacement_cc": 1399,
+          "fuel": "petrol_flex"
+        }
+      ],
+      "transmission": "6-speed automatic (Active Select)",
+      "source_ids": [
+        "chevrolet_cruze_2018_specs",
+        "chevrolet_cruze_2018_config"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Chevrolet Brazil official 2018 technical sheet confirms 1.4L turbo Ecotec, direct injection, flex-fuel and 6-speed automatic. Model/grade codes in the configuration sheet are market-specific; no engine code is inferred."
+    }
+  ],
+  "source_register": {
+    "chevrolet_colorado_2022_specs": {
+      "publisher": "General Motors / Chevrolet",
+      "url": "https://media.chevrolet.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Colorado/2022/2022%20Chevrolet%20Colorado-083021.pdf#page=1",
+      "locator": "2022 Colorado 2.5L I4, 3.6L V6, 2.8L Duramax diesel; 6AT/8AT; 2WD/4WD"
+    },
+    "chevrolet_trailblazer_2013_specs": {
+      "publisher": "General Motors / Chevrolet Brazil",
+      "url": "https://media.chevrolet.com/dld/content/media/br/pt/chevrolet/vehicles/Chevrolet/suvs/trailblazer/2013/_jcr_content/rightpar/sectioncontainer_1/par/download/file.res/FT_Chevrolet_Trailblazer%202013.pdf#page=1",
+      "locator": "Trailblazer 2.8 CTDI 2,776 cc, 4WD, 6-speed automatic"
+    },
+    "chevrolet_cruze_2018_specs": {
+      "publisher": "General Motors / Chevrolet Brazil",
+      "url": "https://media.chevrolet.com/dld/content/media/br/pt/chevrolet/vehicles/Chevrolet/carros/cruze/2018/_jcr_content/rightpar/sectioncontainer_1/par/download/file.res/CRUZE-SED%C3%83-2018.pdf#page=1",
+      "locator": "Cruze 1.4L Turbo Ecotec, direct injection flex-fuel, 6-speed automatic"
+    },
+    "chevrolet_cruze_2018_config": {
+      "publisher": "General Motors / Chevrolet Brazil",
+      "url": "https://media.chevrolet.com/dld/content/media/br/pt/chevrolet/vehicles/Chevrolet/carros/cruze/2018/_jcr_content/rightpar/sectioncontainer_1/par/download/file.res/CRUZE-SED%C3%83-2018.pdf#page=2",
+      "locator": "Cruze 2018 LT/LTZ market configuration and body/trim code table"
+    }
+  },
+  "not_yet_researched": [
+    "CHEVROLET_AVEO",
+    "CHEVROLET_CAPTIVA",
+    "CHEVROLET_EQUINOX",
+    "CHEVROLET_MALIBU",
+    "CHEVROLET_SILVERADO",
+    "CHEVROLET_SPARK",
+    "CHEVROLET_SUBURBAN",
+    "CHEVROLET_TAHOE"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Chevrolet Batch 025 includes three partially researched canonical models; eight remain queued.",
+    "Chevrolet Colorado and Trailblazer have multiple unrelated generation/platform identities across North America and international markets; the model name alone is not enough to select an engine.",
+    "The 2022 Colorado US specification must not be generalized to global D-Max-derived Colorado models.",
+    "No engine codes are inferred where GM technical sheets provide only commercial engine family names.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

@@ -1,0 +1,725 @@
+{
+  "schema_version": "1.0",
+  "checkpoint_id": "VINMERGE-JDM-TOYOTA-BATCH003-CROSSWALK-2026-12-11",
+  "generated_at": "2026-12-11",
+  "authoritative_branch": "research/audit-continuation-2026-12-11",
+  "source_branch": "enrich/evidence-pilot-jdm-2026-12-06",
+  "source_commit": "8f73f34459d52c6fc92fa698b2dd3cc33aaa4754",
+  "source_coverage_index": {
+    "path": "enrichment/research/coverage-index-825.json",
+    "blob_sha": "8783d6cdb801ad2c04cf20758739651f8d434209",
+    "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969"
+  },
+  "target_batch": {
+    "path": "enrichment/research/toyota-export-configurations-batch-003-2026-12-11.json",
+    "blob_sha": "b0ef81189f5bf2c280abea38b94887098c6c7857",
+    "canonical_models": 38,
+    "currently_unprofiled": 21
+  },
+  "policy": "Cross-branch evidence pointers only. No profile payloads, fitment records, maintenance values or images are copied into this branch. These references do not change Toyota profile counts or completion status. Any later ingestion must compare exact profile keys, source claims, market scope and applicability before importing.",
+  "summary": {
+    "pending_toyota_models": 21,
+    "with_jdm_evidence": 21,
+    "with_documented_configurations": 21,
+    "with_fitment_evidence": 21,
+    "with_maintenance_evidence": 21,
+    "with_image_candidates": 21,
+    "profiles_copied": 0
+  },
+  "models": [
+    {
+      "canonical_model_id": "TOYOTA_4RUNNER_SURF",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_4RUNNER_SURF-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-TOYOTA_4RUNNER_SURF-062",
+          "batch": "MASTER-EVIDENCE-2026-12-07-062",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "US-TOYOTA_4RUNNER_SURF-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_4RUNNER_SURF-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_AURIS",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_AURIS-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "FEDRO-TYRE-TOYOTA_AURIS-027",
+          "batch": "MASTER-EVIDENCE-2026-12-06-027",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-TOYOTA_AURIS-062",
+          "batch": "MASTER-EVIDENCE-2026-12-07-062",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_AURIS-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_AURIS-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 4,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 2,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_BELTA",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_BELTA-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_BELTA-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_BELTA-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_BELTA-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_CAMRY",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "FEDRO-TYRE-TOYOTA_CAMRY-027",
+          "batch": "MASTER-EVIDENCE-2026-12-06-027",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_CAMRY-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_CAMRY-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_CAMRY-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_COASTER",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_COASTER-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_COASTER-REG008",
+          "batch": "MASTER-EVIDENCE-2026-12-06-008",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-TOYOTA_COASTER-052",
+          "batch": "MASTER-EVIDENCE-2026-12-06-052",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_COASTER-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_CROWN",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_CROWN-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JOYFULL-TOYOTA_CROWN-049",
+          "batch": "MASTER-EVIDENCE-2026-12-06-049",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "JP-TOYOTA_CROWN-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_CROWN-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_C_HR",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_C_HR-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "FEDRO-TYRE-TOYOTA_C_HR-027",
+          "batch": "MASTER-EVIDENCE-2026-12-06-027",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_C_HR-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_C_HR-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_C_HR-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 4,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 2,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_DYNA",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "FEDRO-TYRE-TOYOTA_DYNA-027",
+          "batch": "MASTER-EVIDENCE-2026-12-06-027",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_DYNA-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_DYNA-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_DYNA-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_FJ_CRUISER",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "IMAGE-TITLE-TOYOTA_FJ_CRUISER-062",
+          "batch": "MASTER-EVIDENCE-2026-12-07-062",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_FJ_CRUISER-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-TOYOTA_FJ_CRUISER-052",
+          "batch": "MASTER-EVIDENCE-2026-12-06-052",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_FJ_CRUISER-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_FORTUNER",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_FORTUNER-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "MANN-NA-TOYOTA_FORTUNER-039",
+          "batch": "MASTER-EVIDENCE-2026-12-06-039",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "PH-TOYOTA_FORTUNER-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-TOYOTA_FORTUNER-052",
+          "batch": "MASTER-EVIDENCE-2026-12-06-052",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 1,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_INNOVA",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "ID-TOYOTA_INNOVA-OEM019",
+          "batch": "MASTER-EVIDENCE-2026-12-06-019",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_INNOVA-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "MANN-TOYOTA_INNOVA-029",
+          "batch": "MASTER-EVIDENCE-2026-12-06-029",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-TOYOTA_INNOVA-052",
+          "batch": "MASTER-EVIDENCE-2026-12-06-052",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 1,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_MARK_X",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_MARK_X-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_MARK_X-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "TYRE-TOYOTA_MARK_X-052",
+          "batch": "MASTER-EVIDENCE-2026-12-06-052",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_MARK_X-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_PASSO",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "JOYFULL-TOYOTA_PASSO-049",
+          "batch": "MASTER-EVIDENCE-2026-12-06-049",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "JP-TOYOTA_PASSO-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 2,
+      "jdm_fitment_evidence_count": 1,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_PREMIO",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_PREMIO-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "JP-TOYOTA_PREMIO-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-002",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 2,
+      "jdm_fitment_evidence_count": 1,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_PRIUS",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_PRIUS-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "FEDRO-TYRE-TOYOTA_PRIUS-027",
+          "batch": "MASTER-EVIDENCE-2026-12-06-027",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_PRIUS-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_PRIUS-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_PRIUS-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 4,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 2,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_RACTIS",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_RACTIS-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_RACTIS-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_RACTIS-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_RACTIS-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_RAIZE",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_RAIZE-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "JP-TOYOTA_RAIZE-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-003",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 2,
+      "jdm_fitment_evidence_count": 1,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_RUSH",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-TOYOTA_RUSH-051",
+          "batch": "MASTER-EVIDENCE-2026-12-06-051",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-TOYOTA_RUSH-062",
+          "batch": "MASTER-EVIDENCE-2026-12-07-062",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_RUSH-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_RUSH-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_SUCCEED",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-OIL-TOYOTA_SUCCEED-028",
+          "batch": "MASTER-EVIDENCE-2026-12-06-028",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-IDENTITY-TOYOTA_SUCCEED-015",
+          "batch": "MASTER-EVIDENCE-2026-12-06-015",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_SUCCEED-OEM016",
+          "batch": "MASTER-EVIDENCE-2026-12-06-016",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_SUCCEED-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_VITZ_YARIS",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "IMAGE-TITLE-TOYOTA_VITZ_YARIS-062",
+          "batch": "MASTER-EVIDENCE-2026-12-07-062",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JOYFULL-TOYOTA_VITZ_YARIS-049",
+          "batch": "MASTER-EVIDENCE-2026-12-06-049",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "JP-TOYOTA_VITZ_YARIS-001",
+          "batch": "MASTER-EVIDENCE-2026-12-06-002",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 2,
+      "jdm_fitment_evidence_count": 1,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    },
+    {
+      "canonical_model_id": "TOYOTA_WISH",
+      "authoritative_toyota_batch_status": "NOT_YET_RESEARCHED",
+      "jdm_evidence_profiles": [
+        {
+          "key": "CAP-TOYOTA_WISH-051",
+          "batch": "MASTER-EVIDENCE-2026-12-06-051",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "IMAGE-TITLE-TOYOTA_WISH-062",
+          "batch": "MASTER-EVIDENCE-2026-12-07-062",
+          "scope": "IMAGE_IDENTITY_ONLY"
+        },
+        {
+          "key": "JP-TOYOTA_WISH-REG005",
+          "batch": "MASTER-EVIDENCE-2026-12-06-005",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        },
+        {
+          "key": "VIC-TOYOTA_WISH-025",
+          "batch": "MASTER-EVIDENCE-2026-12-06-025",
+          "scope": "DOCUMENTED_CONFIGURATION"
+        }
+      ],
+      "jdm_documented_configuration_count": 3,
+      "jdm_fitment_evidence_count": 2,
+      "jdm_maintenance_evidence_count": 1,
+      "jdm_image_candidate_count": 1,
+      "jdm_technical_status": "SOURCE_DOCUMENTED_PARTIAL",
+      "integration_status": "REFERENCE_ONLY_PENDING_PROFILE_REVIEW",
+      "copied_profile_payload": false,
+      "counted_as_profiled_in_authoritative_manufacturer_index": false
+    }
+  ]
+}

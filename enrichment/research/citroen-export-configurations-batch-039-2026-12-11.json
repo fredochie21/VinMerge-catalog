@@ -1,0 +1,266 @@
+{
+  "batch_id": "CITROEN-EXPORT-CONFIGURATIONS-BATCH-039-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "CITROEN_BERLINGO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CITROEN_C1",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CITROEN_C2",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CITROEN_C3",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CITROEN_C3_AIRCROSS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CITROEN_C4",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CITROEN_C5",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CITROEN_C5_AIRCROSS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CITROEN_JUMPER_RELAY",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CITROEN_JUMPY_DISPATCH",
+      "status": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "CITROEN_BERLINGO",
+      "generation": "K9 / 3rd generation",
+      "market": "Europe 2025–2026",
+      "engine_options": [
+        {
+          "family": "PureTech 110",
+          "displacement_cc": 1199,
+          "fuel": "petrol",
+          "transmission": "6MT"
+        },
+        {
+          "family": "BlueHDi 100",
+          "displacement_cc": 1499,
+          "fuel": "diesel",
+          "transmission": "6MT"
+        },
+        {
+          "family": "BlueHDi 130",
+          "displacement_cc": 1499,
+          "fuel": "diesel",
+          "transmissions": [
+            "6MT",
+            "EAT8"
+          ]
+        }
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "citroen_berlingo_2025_italy",
+        "citroen_berlingo_2026_france"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Official Stellantis market sheets confirm 1,199 cc PureTech and 1,499 cc BlueHDi, with 6MT/EAT8 and M/XL body lengths. The XL 7-seat body remains a separate configuration."
+    },
+    {
+      "model_id": "CITROEN_C3",
+      "generation": "3rd generation / European 2022",
+      "market": "United Kingdom",
+      "engine_options": [
+        {
+          "family": "PureTech 83",
+          "displacement_cc": 1199,
+          "fuel": "petrol",
+          "transmission": "5MT"
+        },
+        {
+          "family": "PureTech 110",
+          "displacement_cc": 1199,
+          "fuel": "petrol",
+          "transmissions": [
+            "6MT",
+            "EAT6"
+          ]
+        },
+        {
+          "family": "BlueHDi 100",
+          "displacement_cc": 1499,
+          "fuel": "diesel",
+          "transmission": "5MT"
+        }
+      ],
+      "source_ids": [
+        "citroen_c3_2022_specs",
+        "citroen_c3_south_africa_2023"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Official Citroën price/spec guide gives 1,199 cc petrol and 1,499 cc diesel with exact 5MT/6MT/EAT6 pairings. South Africa C3 new-generation model is a separate regional vehicle/engine configuration."
+    },
+    {
+      "model_id": "CITROEN_C5_AIRCROSS",
+      "generation": "C84 / 1st generation",
+      "market": "Europe 2019–2024",
+      "engine_options": [
+        {
+          "family": "PureTech 130",
+          "displacement_cc": 1199,
+          "fuel": "petrol"
+        },
+        {
+          "family": "PureTech 180",
+          "displacement_cc": 1598,
+          "fuel": "petrol"
+        },
+        {
+          "family": "BlueHDi 130",
+          "displacement_cc": 1499,
+          "fuel": "diesel"
+        },
+        {
+          "family": "Hybrid 225 PHEV",
+          "displacement_cc": 1598,
+          "fuel": "plug_in_hybrid",
+          "battery_kwh": 13.2
+        },
+        {
+          "family": "Hybrid 180 PHEV",
+          "displacement_cc": 1598,
+          "fuel": "plug_in_hybrid",
+          "battery_kwh": 14.2
+        },
+        {
+          "family": "Hybrid 136 48V",
+          "displacement_cc": 1199,
+          "fuel": "mild_hybrid_petrol"
+        }
+      ],
+      "transmissions": [
+        "EAT8",
+        "e-DCS6"
+      ],
+      "drive": "FWD in cited PHEV and hybrid configurations",
+      "source_ids": [
+        "citroen_c5_aircross_hybrid_2019",
+        "citroen_c5_aircross_hybrid136",
+        "citroen_c5_aircross_phev_2022"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official Citroën sources document 1.6 PureTech + 13.2/14.2 kWh PHEV, 1.2 PureTech 1,199 cc + 21 kW motor/48V/e-DCS6, and petrol/diesel ICE families. Do not treat 48V hybrid and plug-in hybrid as equivalent."
+    },
+    {
+      "model_id": "CITROEN_JUMPY_DISPATCH",
+      "generation": "K0 / 3rd generation",
+      "market": "UK/Europe 2024",
+      "engine_options": [
+        {
+          "family": "BlueHDi 120",
+          "displacement_cc": 1499,
+          "fuel": "diesel",
+          "transmission": "6MT"
+        },
+        {
+          "family": "BlueHDi 145",
+          "displacement_cc": 1997,
+          "fuel": "diesel",
+          "transmissions": [
+            "6MT",
+            "EAT8"
+          ]
+        }
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "citroen_dispatch_2024_specs",
+        "citroen_jumpy_2025_update"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Official UK price/spec guide documents 1,499 cc and 1,997 cc diesel engines, 6MT and 8AT. Citroën's later 2.2L diesel update is a separate 2025/2026 market-specific powertrain."
+    }
+  ],
+  "source_register": {
+    "citroen_berlingo_2025_italy": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://www.media.stellantis.com/it-it/citroen/press/berlingo-combi-am-b0-prezzi-e-caratteristiche-tecniche#page=17",
+      "locator": "Berlingo PureTech 110 1,199 cc; BlueHDi 100/130 1,499 cc; 6MT/EAT8"
+    },
+    "citroen_berlingo_2026_france": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://www.media.stellantis.com/fr-fr/download-price-lists/194#page=9",
+      "locator": "Berlingo M/XL 1,199 cc PureTech and 1,499 cc BlueHDi; 6MT/EAT8"
+    },
+    "citroen_c3_2022_specs": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uploads/uk/model-pricelist/citroencarpricelist-62d1cf50cdace.pdf#page=8",
+      "locator": "C3 PureTech 83/110 1,199 cc and BlueHDi 100 1,499 cc; 5MT/6MT/EAT6"
+    },
+    "citroen_c3_south_africa_2023": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://www.media.stellantis.com/me-en/citroen/press/south-africa-the-all-new-citroen-c3-a-bold-new-crossover",
+      "locator": "South Africa C3 1.2L PureTech three-cylinder regional model"
+    },
+    "citroen_c5_aircross_hybrid_2019": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/citroen/press/new-c5-aircross-suv-hybrid-e-comfort-class-suv",
+      "locator": "C5 Aircross 1.6 PureTech 180 + 80 kW motor, 13.2 kWh PHEV, 225 hp, 4x2"
+    },
+    "citroen_c5_aircross_hybrid136": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://www.media.stellantis.com/uk-en/citroen/press/citroen-introduces-c5-aircross-hybrid-136-a-new-and-accessible-electrified-offering-with-no-re-charging-required",
+      "locator": "C5 Aircross 1.2 PureTech 1,199 cc + 21 kW electric motor, 48V, e-DCS6"
+    },
+    "citroen_c5_aircross_phev_2022": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/citroen/press/citroen-strengthens-its-plug-in-hybrid-offering-more-accessibility-with-a-new-180-hp-on-c5-aircross-and-extended-range-on-c5-aircross-and-c5-x-225-hp",
+      "locator": "C5 Aircross 1.6 PureTech PHEV; 13.2/14.2 kWh battery and 180/225 hp grades"
+    },
+    "citroen_dispatch_2024_specs": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://nocache.media.stellantis.com/uploads/uk/attachment/5204/citroendispatchedispatchpricespecguide-65f8777a54a99.pdf#page=11",
+      "locator": "Dispatch 1.5 BlueHDi 1,499 cc and 2.0 BlueHDi 1,997 cc; 6MT/8AT"
+    },
+    "citroen_jumpy_2025_update": {
+      "publisher": "Citroën / Stellantis Media",
+      "url": "https://www.media.stellantis.com/em-en/citroen/press/the-choice-energy-and-efficient-engines-for-families-leisure-and-professionals",
+      "locator": "Jumpy/SpaceTourer later 2.2L diesel upgrade; 150/180 hp manual/automatic depending market"
+    }
+  },
+  "not_yet_researched": [
+    "CITROEN_C1",
+    "CITROEN_C2",
+    "CITROEN_C3_AIRCROSS",
+    "CITROEN_C4",
+    "CITROEN_C5",
+    "CITROEN_JUMPER_RELAY"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Citroën Batch 039 includes four partially researched canonical models; six remain queued.",
+    "Berlingo and Jumpy/Dispatch are commercial/passenger vehicle families with body and wheelbase splits; preserve body variant and destination.",
+    "C5 Aircross 48V hybrid, plug-in hybrid and ICE powertrains are distinct configurations.",
+    "Jumper/Relay is still queued; do not transfer the Jumpy/Dispatch 1.5/2.0 BlueHDi configuration to Jumper/Relay.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

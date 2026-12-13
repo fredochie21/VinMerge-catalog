@@ -1,0 +1,304 @@
+{
+  "batch_id": "FORD-EXPORT-CONFIGURATIONS-BATCH-018-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "FORD_BRONCO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_ECOSPORT",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "FORD_EDGE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_ESCAPE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_EVEREST",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "FORD_EXPLORER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_FIESTA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_FOCUS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "FORD_FUSION",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_F_150",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_KUGA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_MAVERICK",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_MONDEO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_RANGER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "FORD_TOURNEO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_TRANSIT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "FORD_TRANSIT_CUSTOM",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "FORD_RANGER",
+      "generation": "T6/T6.2 export",
+      "market": "Australia/Thailand export",
+      "model_codes": [
+        "T6",
+        "T6.2"
+      ],
+      "variants": [
+        {
+          "engine_family": "2.2 TDCi",
+          "displacement_cc": 2198,
+          "fuel": "diesel",
+          "drive_options": [
+            "4x2",
+            "4x4"
+          ]
+        },
+        {
+          "engine_family": "3.2 TDCi",
+          "displacement_cc": 3198,
+          "fuel": "diesel",
+          "drive_options": [
+            "4x2",
+            "4x4"
+          ]
+        },
+        {
+          "engine_family": "2.0 single turbo",
+          "displacement_cc": 1996,
+          "fuel": "diesel",
+          "drive_options": [
+            "4x2",
+            "4x4"
+          ]
+        },
+        {
+          "engine_family": "2.0 Bi-Turbo",
+          "displacement_cc": 1996,
+          "fuel": "diesel",
+          "drive_options": [
+            "4x2",
+            "4x4"
+          ]
+        }
+      ],
+      "transmissions": [
+        "6MT",
+        "6AT",
+        "10AT"
+      ],
+      "source_ids": [
+        "ford_ranger_nextgen_thailand",
+        "ford_ranger_2020_australia"
+      ],
+      "status": "DOCUMENTED_EXPORT_POWERTRAIN_FAMILY",
+      "notes": "Ford official export brochures document 2.0L single/Bi-Turbo 1,996 cc and 2.2/3.2 TDCi generations. Keep T6 and T6.2 distinct; gearbox and drive vary by trim, cab and destination."
+    },
+    {
+      "model_id": "FORD_EVEREST",
+      "generation": "U375 / 2nd generation export",
+      "market": "South Africa/Australia export",
+      "model_codes": [
+        "U375"
+      ],
+      "variants": [
+        {
+          "engine_family": "2.2 TDCi",
+          "displacement_cc": 2198,
+          "fuel": "diesel",
+          "drive": "2WD or 4WD",
+          "transmission": "6AT"
+        },
+        {
+          "engine_family": "3.2 TDCi",
+          "displacement_cc": 3198,
+          "fuel": "diesel",
+          "drive": "2WD or 4WD",
+          "transmission": "6AT"
+        },
+        {
+          "engine_family": "2.0 Bi-Turbo",
+          "displacement_cc": 1996,
+          "fuel": "diesel",
+          "drive": "2WD or 4WD",
+          "transmission": "10AT"
+        }
+      ],
+      "source_ids": [
+        "ford_everest_2020_sa",
+        "ford_everest_2020_au"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "South African and Australian Ford brochures list 2.2/3.2 TDCi and 2.0 Bi-Turbo, with 2WD/4WD and 6AT/10AT by trim. Do not infer 4WD from Everest name alone."
+    },
+    {
+      "model_id": "FORD_ECOSPORT",
+      "generation": "B515 / 1st generation export",
+      "market": "European export specification",
+      "model_codes": [
+        "B515"
+      ],
+      "variants": [
+        {
+          "engine_family": "1.0 EcoBoost",
+          "displacement_cc": 999,
+          "fuel": "petrol_turbo",
+          "transmission": "5MT"
+        },
+        {
+          "engine_family": "1.5 Ti-VCT",
+          "displacement_cc": 1498,
+          "fuel": "petrol",
+          "transmissions": [
+            "5MT",
+            "6AT"
+          ]
+        },
+        {
+          "engine_family": "1.5 TDCi",
+          "displacement_cc": 1499,
+          "fuel": "diesel",
+          "transmission": "5MT"
+        }
+      ],
+      "drive": "FWD",
+      "source_ids": [
+        "ford_ecosport_eu_specs"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Ford official European specification sheet lists engine capacity, transmission and output. Other markets may have 2.0L or different 1.5L calibrations; those remain separate destination records."
+    },
+    {
+      "model_id": "FORD_FOCUS",
+      "generation": "C346/C519 European generations",
+      "market": "European technical specification",
+      "model_codes": [
+        "C346",
+        "C519"
+      ],
+      "variants": [
+        {
+          "engine_family": "1.5 TDCi",
+          "displacement_cc": 1499,
+          "fuel": "diesel"
+        },
+        {
+          "engine_family": "1.6 TDCi",
+          "displacement_cc": 1560,
+          "fuel": "diesel"
+        },
+        {
+          "engine_family": "2.0 TDCi",
+          "displacement_cc": 1997,
+          "fuel": "diesel"
+        }
+      ],
+      "transmissions": [
+        "manual",
+        "PowerShift/automatic by grade"
+      ],
+      "source_ids": [
+        "ford_focus_eu_tech_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Ford official technical sheet lists diesel capacities and output bands. Exact model code/engine-to-transmission pairing and petrol variants require their own market/year specification rows."
+    }
+  ],
+  "source_register": {
+    "ford_ranger_nextgen_thailand": {
+      "publisher": "Ford Motor Company Thailand",
+      "url": "https://media.ford.com/content/dam/fordmedia/img/thailand/5-2022/Next-GenRanger_Lineup/Brochure/Next-Gen%20Ranger%20Double%20Cab.pdf#page=5",
+      "locator": "Next-generation Ranger 2.0L diesel single turbo/Bi-Turbo 1,996 cc; output/torque and 6MT/6AT/10AT grades"
+    },
+    "ford_ranger_2020_australia": {
+      "publisher": "Ford Australia",
+      "url": "https://media.ford.com/content/dam/fordmedia/img/Ranger-e-Brochure-Ford%20Australia.pdf#page=5",
+      "locator": "Ranger export 3.2L five-cylinder diesel 3,198 cc and 2.0L Bi-Turbo 1,996 cc"
+    },
+    "ford_everest_2020_sa": {
+      "publisher": "Ford South Africa",
+      "url": "https://media.ford.com/content/dam/fordmedia/img/Everest-e-Brochure-Ford%20South%20Africa%2020200916.pdf#page=6",
+      "locator": "Everest 2.2 TDCi 2,198 cc, 3.2 TDCi 3,198 cc, 2.0 Turbo/Bi-Turbo 1,996 cc; 2WD/4WD; 6AT/10AT"
+    },
+    "ford_everest_2020_au": {
+      "publisher": "Ford Australia",
+      "url": "https://media.ford.com/content/dam/fordmedia/img/Everest-e-Brochure-Ford%20Australia-2020-25MY.pdf#page=5",
+      "locator": "Everest 2020.75MY 3.2L TDCi 3,198 cc and 2.0L Bi-Turbo 1,996 cc; 2WD/4WD"
+    },
+    "ford_ecosport_eu_specs": {
+      "publisher": "Ford of Europe",
+      "url": "https://media.ford.com/content/dam/fordmedia/Europe/documents/productReleases/EcoSport/EcoSportSpecifications_EU.pdf#page=1",
+      "locator": "EcoSport 1.0 EcoBoost 999 cc, 1.5 Ti-VCT, 1.5 TDCi 1,499 cc; 5MT/6AT"
+    },
+    "ford_focus_eu_tech_specs": {
+      "publisher": "Ford of Europe",
+      "url": "https://media.ford.com/content/dam/fordmedia/Europe/documents/productReleases/Focus/FordFocus_TechSpecs_EU.pdf#page=12",
+      "locator": "Focus 1.5 TDCi 1,499 cc, 1.6 TDCi 1,560 cc and 2.0 TDCi 1,997 cc"
+    }
+  },
+  "not_yet_researched": [
+    "FORD_BRONCO",
+    "FORD_EDGE",
+    "FORD_ESCAPE",
+    "FORD_EXPLORER",
+    "FORD_FIESTA",
+    "FORD_FUSION",
+    "FORD_F_150",
+    "FORD_KUGA",
+    "FORD_MAVERICK",
+    "FORD_MONDEO",
+    "FORD_TOURNEO",
+    "FORD_TRANSIT",
+    "FORD_TRANSIT_CUSTOM"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Ford Batch 018 is a market-specific powertrain evidence pass; thirteen of seventeen canonical models remain queued.",
+    "Ranger and Everest generation/year splits are critical: 2.2/3.2 TDCi and 2.0 EcoBlue are separate engine families.",
+    "Ford engine family names and displacements are retained where official brochures omit the detailed engine code; no code is inferred.",
+    "FWD/2WD/4WD, 6MT/6AT/10AT are assigned only where the cited regional brochure supports them.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

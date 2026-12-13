@@ -1,0 +1,92 @@
+{
+  "review_type": "coordinator_handoff_structural_review",
+  "task_id": "task-chatgpt-20261212T083256Z-c012ab",
+  "evidence_branch": "research/secondary-chatgpt-toyota12-20261212",
+  "evidence_commit": "d13b31ff3304c553ffe809bbbc6d442e0757afac",
+  "coordinator_base": "56b8ef37379a953b9ce3e33b2347387449cfe4e5",
+  "reviewed_at": "2026-12-13T04:01:01.119Z",
+  "scope_comparison": {
+    "base": "50bd73409f6c85e956fd02e193e0b4e703016146",
+    "head": "d13b31ff3304c553ffe809bbbc6d442e0757afac",
+    "commits": 126,
+    "changed_files": 51,
+    "outside_task_inbox": 0,
+    "final_commit_changes_only_manifest_and_validation_report": true
+  },
+  "local_validation": {
+    "runtime": "Python jsonschema Draft7Validator with FormatChecker",
+    "models": 12,
+    "model_ids_match": true,
+    "schema_errors": [],
+    "scope_errors": [],
+    "profiles": 39,
+    "duplicate_profiles": [],
+    "slices": {
+      "PARTIAL_MODEL_IDENTITY_ONLY": 12,
+      "PARTIAL_CONFIGURATION_CANDIDATES": 1,
+      "EVIDENCE_PENDING_REVIEW": 95,
+      "MODEL_LEVEL_ONLY": 12,
+      "PARTIAL": 23,
+      "RECORDED": 11,
+      "PARTIAL_OEM_VERIFIED": 11,
+      "GAP": 3
+    },
+    "claims": 670,
+    "source_ids": 319,
+    "missing_source_refs": [],
+    "fitment_candidates": 40,
+    "image_candidates": 24,
+    "image_identity_warnings": [
+      [
+        "TOYOTA_WISH",
+        0,
+        "metadata_file_page_differs_from_candidate_url"
+      ],
+      [
+        "TOYOTA_COASTER",
+        0,
+        "metadata_file_page_differs_from_candidate_url"
+      ],
+      [
+        "TOYOTA_SUCCEED",
+        0,
+        "metadata_file_page_differs_from_candidate_url"
+      ]
+    ]
+  },
+  "worker_reported_claim_classifications": {
+    "verified": 219,
+    "partial": 447,
+    "quarantined": 4
+  },
+  "disposition": "awaiting_independent_field_level_source_adjudication",
+  "independently_accepted_technical_claims_this_review": 0,
+  "model_slice_coverage_change": 0,
+  "production_eligible_models_added": 0,
+  "fitment_approvals_added": 0,
+  "quarantine": [
+    {
+      "model_id": "TOYOTA_WISH",
+      "candidate_index": 0,
+      "reason": "metadata_file_page_differs_from_candidate_url",
+      "action": "hold until image URL, metadata, rights and pixels are reconciled; no DDS use"
+    },
+    {
+      "model_id": "TOYOTA_COASTER",
+      "candidate_index": 0,
+      "reason": "metadata_file_page_differs_from_candidate_url",
+      "action": "hold until image URL, metadata, rights and pixels are reconciled; no DDS use"
+    },
+    {
+      "model_id": "TOYOTA_SUCCEED",
+      "candidate_index": 0,
+      "reason": "metadata_file_page_differs_from_candidate_url",
+      "action": "hold until image URL, metadata, rights and pixels are reconciled; no DDS use"
+    }
+  ],
+  "limitations": [
+    "Source registry ID presence is not verification of underlying sources, applicability, evidence truth, or image rights.",
+    "No original photo pixel inspection done in this checkpoint.",
+    "Existing reviewed data and gap ledger unchanged."
+  ]
+}

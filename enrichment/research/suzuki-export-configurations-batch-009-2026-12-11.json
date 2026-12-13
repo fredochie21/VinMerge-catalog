@@ -1,0 +1,361 @@
+{
+  "batch_id": "SUZUKI-EXPORT-CONFIGURATIONS-BATCH-009-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "SUZUKI_ALTO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUZUKI_APV",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_BALENO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_CARRY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUZUKI_CELERIO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_CIAZ",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_DZIRE_SWIFT_DZIRE",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_ERTIGA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUZUKI_EVERY",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_FRONX",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_GRAND_VITARA_ESCUDO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_GRAND_VITARA_HYBRID",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_HUSTLER",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_IGNIS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_JIMNY",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUZUKI_JIMNY_SIERRA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SOLIO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SPACIA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SWIFT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SWIFT_SPORT",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_SX4",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_S_CROSS",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_VITARA",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUZUKI_WAGON_R",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "SUZUKI_WAGON_R_STINGRAY",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "SUZUKI_XL6",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "SUZUKI_ALTO",
+      "model_codes": [
+        "HA25S",
+        "HA35S"
+      ],
+      "engine_options": [
+        {
+          "code": "K6A",
+          "displacement_cc": 658
+        },
+        {
+          "code": "R06A",
+          "displacement_cc": 658
+        }
+      ],
+      "source_ids": [
+        "suzuki_alto_environment_2011",
+        "suzuki_alto_pakistan_2019"
+      ],
+      "status": "DOCUMENTED_JDM_AND_EXPORT_ENGINE_FAMILY",
+      "notes": "2011 Suzuki environmental data maps HA25S to K6A and HA35S to R06A. 2019 Pakistan Alto launch confirms R06A 660cc, 5MT/AGS; Pakistan specification is not identical to every Japan-market grade."
+    },
+    {
+      "model_id": "SUZUKI_JIMNY",
+      "model_codes": [
+        "JB64",
+        "JB74"
+      ],
+      "engine_options": [
+        {
+          "code": "R06A",
+          "displacement_cc": 658,
+          "fuel": "petrol_turbo",
+          "model_codes": [
+            "JB64"
+          ]
+        },
+        {
+          "code": "K15B",
+          "displacement_cc": 1462,
+          "fuel": "petrol",
+          "model_codes": [
+            "JB74"
+          ]
+        }
+      ],
+      "drivetrain": "part-time 4WD with low-range transfer; ladder frame",
+      "source_ids": [
+        "suzuki_jimny_2018_launch",
+        "suzuki_jimny_5door_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "JB64 kei Jimny and JB74 Sierra/export Jimny must remain separate; Suzuki confirms R06A 660cc for kei and K15B 1.5L for compact Jimny."
+    },
+    {
+      "model_id": "SUZUKI_VITARA",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "M16A",
+          "displacement_cc": 1586,
+          "fuel": "petrol"
+        },
+        {
+          "code": "D16AA",
+          "displacement_cc": 1598,
+          "fuel": "diesel"
+        }
+      ],
+      "market_scope": "European export launch (2015)",
+      "source_ids": [
+        "suzuki_vitara_2014_launch"
+      ],
+      "status": "DOCUMENTED_EXPORT_POWERTRAIN_FAMILY",
+      "notes": "Suzuki's global launch release confirms 1.6L M16A petrol and D16AA diesel for new Vitara supplied throughout Europe. Exact chassis/model codes and 2WD/ALLGRIP pairings remain open."
+    },
+    {
+      "model_id": "SUZUKI_ERTIGA",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "K15B",
+          "displacement_cc": 1462,
+          "fuel": "petrol",
+          "market_scope": "Indonesia/India export"
+        },
+        {
+          "code": "K15C",
+          "displacement_cc": null,
+          "fuel": "petrol_hybrid",
+          "market_scope": "India; market-specific"
+        }
+      ],
+      "source_ids": [
+        "suzuki_shvs_india_asia_manual",
+        "suzuki_ertiga_2019_environment"
+      ],
+      "status": "PARTIAL_DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Suzuki battery dismantling manual distinguishes India-built K15B and K15C Ertiga variants and Indonesia-built K15B. Exact model code, displacement, transmission and drive suffixes require the corresponding market brochure."
+    },
+    {
+      "model_id": "SUZUKI_CARRY",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "K15B",
+          "displacement_cc": 1462,
+          "fuel": "petrol"
+        }
+      ],
+      "market_scope": "Global export Carry 1.5",
+      "source_ids": [
+        "suzuki_carry_global"
+      ],
+      "status": "DOCUMENTED_EXPORT_POWERTRAIN",
+      "notes": "Suzuki global Carry page confirms K15B 1,462 cc, 4-cylinder. Do not merge with Japanese kei Carry DA16T R06A 658 cc without model/market confirmation."
+    },
+    {
+      "model_id": "SUZUKI_WAGON_R",
+      "model_codes": [
+        "MH21S",
+        "HA24S"
+      ],
+      "engine_options": [
+        {
+          "code": "K6A",
+          "displacement_cc": 658
+        }
+      ],
+      "source_ids": [
+        "suzuki_environmental_report_2007"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "2007 Suzuki environmental report maps Wagon R MH21S to K6A 658 cc and 2WD; this is a representative Japan-market variant only."
+    },
+    {
+      "profile_key": "SUZUKI_JIMNY_SIERRA_JB74_EXPORT_001",
+      "canonical_model_id": "SUZUKI_JIMNY_SIERRA",
+      "family": "4th-generation compact Jimny / Jimny Sierra",
+      "market_scope": "Japan compact-car Jimny Sierra and export-market Jimny; excludes Japanese kei Jimny minicar and five-door India-market Jimny",
+      "production_period": "from 2018-07 Japan launch; export-market production from 2018 onward",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "K15B",
+          "displacement_cc": 1462,
+          "fuel": "petrol"
+        }
+      ],
+      "drivetrain": "part-time 4WD with low-range transfer gear",
+      "transmission_options": [
+        "5-speed manual",
+        "4-speed automatic"
+      ],
+      "configuration_status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "confidence": "HIGH_FOR_COMPACT_JIMNY_EXPORT_FAMILY",
+      "source_ids": [
+        "suzuki_jimny_2018_launch",
+        "suzuki_jimny_india_export_2021"
+      ],
+      "notes": "Suzuki's 5 July 2018 release distinguishes the Japanese-market kei Jimny (0.66L R06A turbo) from compact Jimny, sold in Japan as Jimny Sierra and overseas as Jimny, with 1.5L K15B and part-time 4WD/low-range transfer. Suzuki's 2021 India production/export release confirms export units share Japan-production specification and lists 1.5L with 5MT/4AT. Do not merge the kei Jimny, Sierra, five-door Jimny or destination-specific grade/steering configurations."
+    }
+  ],
+  "source_register": {
+    "suzuki_alto_environment_2011": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/corporate/environmental/report/pdf/2012_enve_all.pdf#page=123",
+      "locator": "Alto HA25S K6A and HA35S R06A; both 658 cc"
+    },
+    "suzuki_alto_pakistan_2019": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/globalnews/2019/0617.html",
+      "locator": "Pakistan Alto launch: R06A 660 cc, 5MT/AGS"
+    },
+    "suzuki_jimny_2018_launch": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/globalnews/2018/0705.html",
+      "locator": "5 July 2018 Japan launch; distinguishes kei Jimny R06A 0.66L from compact Jimny/Jimny Sierra with K15B 1.5L, part-time 4WD and low-range transfer."
+    },
+    "suzuki_jimny_5door_specs": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/automobile/lineup/jimny5door/",
+      "locator": "5-door Jimny 1.5L engine, 1,462 cc"
+    },
+    "suzuki_vitara_2014_launch": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/globalnews/2014/1003.html",
+      "locator": "European Vitara launch: M16A 1.6L petrol and D16AA 1.6L diesel"
+    },
+    "suzuki_shvs_india_asia_manual": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/xev_battery/download/pdf/dism50_lib_shvs_India_asia_en.pdf#page=1",
+      "locator": "India/Indonesia Ertiga K15B and India Ertiga K15C market/build distinctions"
+    },
+    "suzuki_ertiga_2019_environment": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/corporate/environmental/report/pdf/2019_enve_all.pdf#page=13",
+      "locator": "Indonesia-market Ertiga full model change with K15B 1.5L engine"
+    },
+    "suzuki_carry_global": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/automobile/lineup/carry/",
+      "locator": "Global Carry K15B 1,462 cc, four-cylinder"
+    },
+    "suzuki_environmental_report_2007": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/corporate/environmental/report/pdf/2007_enve_all.pdf#page=128",
+      "locator": "Wagon R MH21S K6A 658 cc, 2WD; Alto HA24S K6A"
+    },
+    "suzuki_jimny_india_export_2021": {
+      "publisher": "Suzuki Motor Corporation",
+      "url": "https://www.globalsuzuki.com/globalnews/2021/0120.html",
+      "locator": "20 January 2021 India production/export release; India-built export Jimny shares Japan production specification; 1.5L engine, 5MT/4AT."
+    }
+  },
+  "not_yet_researched": [
+    "SUZUKI_APV",
+    "SUZUKI_BALENO",
+    "SUZUKI_CELERIO",
+    "SUZUKI_CIAZ",
+    "SUZUKI_DZIRE_SWIFT_DZIRE",
+    "SUZUKI_EVERY",
+    "SUZUKI_FRONX",
+    "SUZUKI_GRAND_VITARA_ESCUDO",
+    "SUZUKI_GRAND_VITARA_HYBRID",
+    "SUZUKI_HUSTLER",
+    "SUZUKI_IGNIS",
+    "SUZUKI_SOLIO",
+    "SUZUKI_SPACIA",
+    "SUZUKI_SWIFT",
+    "SUZUKI_SWIFT_SPORT",
+    "SUZUKI_SX4",
+    "SUZUKI_S_CROSS",
+    "SUZUKI_WAGON_R_STINGRAY",
+    "SUZUKI_XL6"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Suzuki Batch 009 is a partial manufacturer checkpoint; 20 of 26 canonical models remain without a profile in this batch.",
+    "Market splits are material: kei R06A models are not interchangeable with export K15B models based on model name alone.",
+    "Vitara and Grand Vitara are separate platform families; do not combine their engines or 4WD systems.",
+    "All records remain research-only; no part fitment or production eligibility is created."
+  ]
+}

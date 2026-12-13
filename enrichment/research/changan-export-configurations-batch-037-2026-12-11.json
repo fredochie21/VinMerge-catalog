@@ -1,0 +1,181 @@
+{
+  "batch_id": "CHANGAN-EXPORT-CONFIGURATIONS-BATCH-037-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "CHANGAN_ALSVIN",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHANGAN_CS35_PLUS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CHANGAN_CS55_PLUS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CHANGAN_CS75_PLUS",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CHANGAN_CS95",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHANGAN_EADO",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "CHANGAN_HUNTER",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "CHANGAN_STAR",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "CHANGAN_CS35_PLUS",
+      "market": "Philippines/Middle East export",
+      "engine": {
+        "family": "NE1.4T Blue Whale TGDI",
+        "displacement_cc": 1392,
+        "fuel": "petrol_turbo"
+      },
+      "transmission": "7-speed wet DCT",
+      "drive": "FWD",
+      "source_ids": [
+        "changan_cs35_philippines_specs",
+        "changan_cs35_uae"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Regional specification identifies 1.4T GDI 1,392 cc, 7-speed wet DCT and front-wheel drive. Other CS35 Plus generations/1.6L versions remain separate."
+    },
+    {
+      "model_id": "CHANGAN_CS55_PLUS",
+      "market": "China/export",
+      "engine": {
+        "family": "Blue Whale NE1.5T GDI",
+        "displacement_cc": null,
+        "fuel": "petrol_turbo"
+      },
+      "transmissions": [
+        "6MT",
+        "7-speed wet DCT"
+      ],
+      "source_ids": [
+        "changan_cs55_china_specs"
+      ],
+      "status": "DOCUMENTED_POWERTRAIN_FAMILY",
+      "notes": "Changan official China page confirms NE1.5T GDI and 6MT/7-speed wet DCT. Displacement and exact engine code are not stated on the retrieved page."
+    },
+    {
+      "model_id": "CHANGAN_CS75_PLUS",
+      "market": "Peru/China export",
+      "engine_options": [
+        {
+          "code": "NE15TG-AC",
+          "displacement_cc": 1494,
+          "fuel": "petrol_turbo",
+          "transmission": "8AT",
+          "drive": "FWD"
+        },
+        {
+          "code": "JL486ZQ5",
+          "displacement_cc": 1998,
+          "fuel": "petrol_turbo",
+          "transmission": "8AT",
+          "drive_options": [
+            "FWD",
+            "on-demand AWD"
+          ]
+        }
+      ],
+      "source_ids": [
+        "changan_cs75_peru_specs",
+        "changan_cs75_2025_specs"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Changan regional spec lists NE15TG-AC 1,494 cc 1.5T with 8AT and 2.0T JL486ZQ5 1,998 cc with Aisin 8AT; AWD is limited to the higher 2.0T grade in the cited table."
+    },
+    {
+      "model_id": "CHANGAN_HUNTER",
+      "market": "South Africa/Global export",
+      "model_codes": [
+        "SC1031PAAD4"
+      ],
+      "engine": {
+        "code": "D20TCID",
+        "displacement_cc": 2000,
+        "fuel": "diesel_turbo"
+      },
+      "transmission_options": [
+        "6MT",
+        "6AT"
+      ],
+      "drive_options": [
+        "RWD 2WD",
+        "AWD 4WD"
+      ],
+      "source_ids": [
+        "changan_hunter_export_specs"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Regional Hunter spec sheet identifies model code SC1031PAAD4, 2.0L D20TCID 2,000 cc diesel, 6MT 2WD and 6AT 4WD. Source is a regional distributor sheet and requires primary Changan confirmation before full verification."
+    }
+  ],
+  "source_register": {
+    "changan_cs35_philippines_specs": {
+      "publisher": "Changan Philippines authorized distributor",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2022/08/Changan-CS35-Plus-2022-PH.pdf#page=2",
+      "locator": "CS35 Plus 1.4L TGDi 1,392 cc, 7-speed wet DCT"
+    },
+    "changan_cs35_uae": {
+      "publisher": "Changan UAE",
+      "url": "https://changan.ae/buy-online/cs35plus",
+      "locator": "CS35 Plus 1.4L Turbo GDI and 7DCT; 2.0T/8AT also listed for specific model variant"
+    },
+    "changan_cs55_china_specs": {
+      "publisher": "Changan Automobile",
+      "url": "https://www.changan.com.cn/cars/cs55plusblue/index.html",
+      "locator": "CS55 Plus Blue Whale NE1.5T GDI; 6MT/7-speed wet DCT"
+    },
+    "changan_cs75_peru_specs": {
+      "publisher": "Changan Peru",
+      "url": "https://www.changan.com.pe/media/rlcjqdzq/ficha-tecnica-new-cs75-plus.pdf#page=2",
+      "locator": "CS75 Plus NE15TG-AC 1,494 cc 1.5T/8AT and 2.0T JL486ZQ5 1,998 cc/8AT; FWD/AWD"
+    },
+    "changan_cs75_2025_specs": {
+      "publisher": "Changan Automobile export distributor",
+      "url": "https://chinavehiclehub.com/wp-content/uploads/2026/01/Changan-CS75PLUS-2025-SPECIFICATION.pdf#page=1",
+      "locator": "2025 CS75 Plus JL473ZQD 1,494 cc and JL486ZQ5 1,998 cc, 8AT; FWD/AWD"
+    },
+    "changan_hunter_export_specs": {
+      "publisher": "Changan regional distributor",
+      "url": "https://irp.cdn-website.com/4e7d5020/files/uploaded/44790_Changan_Hunter-Brochure_Digital.pdf#page=15",
+      "locator": "Hunter SC1031PAAD4, 2.0T D20TCID 2,000 cc diesel; 6MT RWD/6AT AWD"
+    }
+  },
+  "not_yet_researched": [
+    "CHANGAN_ALSVIN",
+    "CHANGAN_CS95",
+    "CHANGAN_EADO",
+    "CHANGAN_STAR"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Changan Batch 037 includes four partially researched canonical models; four remain queued.",
+    "CS35 Plus 1.4T/7DCT, CS55 Plus NE1.5T, CS75 Plus 1.5/2.0T and Hunter 2.0 diesel are separate engine and transmission configurations.",
+    "Hunter data is from a regional distributor sheet and is not marked fully verified pending primary manufacturer evidence.",
+    "No engine code or displacement is inferred where the source does not state it.",
+    "All records remain research-only; no parts fitment or production eligibility is created."
+  ]
+}

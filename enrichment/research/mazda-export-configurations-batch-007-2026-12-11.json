@@ -1,0 +1,669 @@
+{
+  "batch_id": "MAZDA-EXPORT-CONFIGURATIONS-BATCH-007-2026-12-11",
+  "collected_on": "2026-12-11",
+  "baseline": {
+    "repository": "fredochie21/VinMerge-catalog",
+    "canonical_model_count": 825,
+    "branch": "research/audit-continuation-2026-12-11"
+  },
+  "canonical_models": [
+    {
+      "canonical_model_id": "MAZDA_ATENZA_MAZDA6",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_AXELA_MAZDA3",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_BIANTE",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_BONGO",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_BT_50",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_CAROL",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_CX_3",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_CX_30",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_CX_5",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_CX_8",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_CX_9",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAZDA_DEMIO_MAZDA2",
+      "status": "RESEARCHED_PARTIAL"
+    },
+    {
+      "canonical_model_id": "MAZDA_FAMILIA",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAZDA_MPV",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAZDA_PREMACY",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAZDA_TITAN",
+      "status": "NOT_YET_RESEARCHED"
+    },
+    {
+      "canonical_model_id": "MAZDA_TRIBUTE",
+      "status": "NOT_YET_RESEARCHED"
+    }
+  ],
+  "documented_profiles": [
+    {
+      "model_id": "MAZDA_AXELA_MAZDA3",
+      "family": "BP / 4th generation Mazda3",
+      "model_codes": [
+        "BP5P",
+        "BPFP",
+        "BPEP",
+        "BP8P"
+      ],
+      "engine_options": [
+        {
+          "code": "P5-VPS",
+          "displacement_cc": 1496,
+          "fuel": "petrol"
+        },
+        {
+          "code": "PE-VPS",
+          "displacement_cc": 1997,
+          "fuel": "petrol"
+        },
+        {
+          "code": "S8-DPTS",
+          "displacement_cc": 1756,
+          "fuel": "diesel"
+        }
+      ],
+      "source_ids": [
+        "mazda3_2020_specs",
+        "mazda3_recall_model_codes"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "Mazda official specification table provides engine codes/displacements; official recall table confirms BP5P/BPFP/BPEP/BP8P frame-code families. Do not apply these BP-series engines to earlier Axela BL/BK models."
+    },
+    {
+      "model_id": "MAZDA_CX_5",
+      "family": "KF / 2nd generation",
+      "model_codes": [
+        "KFEP",
+        "KF5P",
+        "KF2P"
+      ],
+      "engine_options": [
+        {
+          "code": "PE-VPS",
+          "displacement_cc": 1997,
+          "fuel": "petrol",
+          "model_codes": [
+            "KFEP"
+          ]
+        },
+        {
+          "code": "PY-RPS",
+          "displacement_cc": 2488,
+          "fuel": "petrol",
+          "model_codes": [
+            "KF5P"
+          ]
+        },
+        {
+          "code": "SH-VPTS",
+          "displacement_cc": 2188,
+          "fuel": "diesel",
+          "model_codes": [
+            "KF2P"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD FF",
+        "4WD"
+      ],
+      "transmissions": [
+        "6EC-AT",
+        "6MT on specified diesel grades"
+      ],
+      "source_ids": [
+        "mazda_cx5_2025_specs",
+        "mazda_cx5_2018_specs",
+        "mazda_cx5_manual"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official 2025 environmental specification distinguishes KFEP/PE-VPS, KF5P/PY-RPS and KF2P/SH-VPTS with 2WD/4WD. Earlier-year output/engine suffix revisions must be retained by build period."
+    },
+    {
+      "model_id": "MAZDA_DEMIO_MAZDA2",
+      "family": "DJ / 4th generation",
+      "model_codes": [
+        "DJ5FS",
+        "DJ5AS",
+        "DJLFS",
+        "DJLAS"
+      ],
+      "engine_options": [
+        {
+          "code": "S5-DPTS",
+          "displacement_cc": 1498,
+          "fuel": "diesel",
+          "model_codes": [
+            "DJ5FS",
+            "DJ5AS"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD FF",
+        "4WD"
+      ],
+      "transmissions": [
+        "6EC-AT",
+        "6MT on specified grades"
+      ],
+      "source_ids": [
+        "mazda2_2023_specs",
+        "mazda2_chassis_index"
+      ],
+      "status": "DOCUMENTED_CONFIGURATION",
+      "notes": "Official 2023 Mazda2 sheet documents DJ5FS 2WD and DJ5AS 4WD, S5-DPTS 1,498 cc. Petrol and later Mazda2 variants require separate profile entries."
+    },
+    {
+      "model_id": "MAZDA_ATENZA_MAZDA6",
+      "family": "GJ / 3rd generation Mazda6",
+      "model_codes": [
+        "GJ2FP",
+        "GJ2FW",
+        "GJ2AP",
+        "GJ2AW"
+      ],
+      "engine_options": [
+        {
+          "code": null,
+          "displacement_cc": 2188,
+          "fuel": "diesel",
+          "model_codes": [
+            "GJ2FP",
+            "GJ2FW",
+            "GJ2AP",
+            "GJ2AW"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "2WD FF",
+        "4WD"
+      ],
+      "source_ids": [
+        "mazda6_2021_specs",
+        "mazda6_recall_model_codes"
+      ],
+      "status": "PARTIAL_DOCUMENTED_CONFIGURATION",
+      "notes": "Official Mazda specification/recall materials establish 2.2L diesel GJ2 frame-code variants and 2WD/4WD body families; engine suffix is not asserted until the exact spec-table line is extracted."
+    },
+    {
+      "model_id": "MAZDA_BT_50",
+      "family": "TF / 3rd generation (Isuzu-based)",
+      "model_codes": [
+        "TFR40",
+        "TFS40",
+        "TFR87",
+        "TFS87",
+        "TFR41",
+        "TFS41"
+      ],
+      "engine_options": [
+        {
+          "code": "4JJ3",
+          "displacement_cc": 2999,
+          "fuel": "diesel",
+          "model_codes": [
+            "TFR40",
+            "TFS40"
+          ]
+        },
+        {
+          "code": "RZ4E",
+          "displacement_cc": 1898,
+          "fuel": "diesel",
+          "model_codes": [
+            "TFR87",
+            "TFS87"
+          ]
+        }
+      ],
+      "drivetrain_options": [
+        "4x2",
+        "4x4"
+      ],
+      "source_ids": [
+        "mazda_bt50_2020_release",
+        "australia_bt50_approval"
+      ],
+      "status": "DOCUMENTED_EXPORT_CONFIGURATION",
+      "notes": "Mazda's 2020 global release confirms Australian Double Cab 4x4 automatic 3.0L/2,999 cc. Australian Government approval data decodes VIN fields: TFR=4x2, TFS=4x4, 40=4JJ3, 87=RZ4E. Treat this generation as Isuzu-derived, not as earlier Ford-based BT-50."
+    },
+    {
+      "model_id": "MAZDA_BONGO",
+      "family": "SK / SL series",
+      "model_codes": [
+        "SK82V",
+        "SK82M",
+        "SK82T",
+        "SK82L",
+        "SKE4T",
+        "SKE6T",
+        "SKE6V",
+        "SLP2V",
+        "SLP2M",
+        "SLP2T",
+        "SLP2L"
+      ],
+      "engine_options": [
+        {
+          "code": "F8-E",
+          "displacement_cc": 1789,
+          "fuel": "petrol",
+          "model_codes": [
+            "SK82V",
+            "SK82M",
+            "SK82T",
+            "SK82L"
+          ]
+        },
+        {
+          "code": "FE-E",
+          "displacement_cc": 1998,
+          "fuel": "petrol",
+          "model_codes": [
+            "SKE4T",
+            "SKE6T",
+            "SKE6V"
+          ]
+        },
+        {
+          "code": "L8",
+          "displacement_cc": 1798,
+          "fuel": "petrol",
+          "model_codes": [
+            "SLP2V",
+            "SLP2M",
+            "SLP2T",
+            "SLP2L"
+          ]
+        }
+      ],
+      "source_ids": [
+        "denso_mazda_bongo_catalogue"
+      ],
+      "status": "SECONDARY_CATALOGUE_EVIDENCE",
+      "notes": "DENSO catalogue crosswalk only; primary Mazda build-sheet confirmation required before promoting to fully verified. Keep van/truck/body and 2WD/4WD variants separate."
+    },
+    {
+      "profile_key": "MAZDA_CX3_JP_SKYACTIV_D15_001",
+      "canonical_model_id": "MAZDA_CX_3",
+      "family": "First-generation CX-3 Japan-market launch",
+      "market_scope": "Japan launch diesel-only specification; later petrol and export-market variants excluded",
+      "production_period": "from 2015-02-27; subsequent powertrain additions are separate",
+      "model_codes": [],
+      "engine_options": [
+        {
+          "code": "SKYACTIV-D 1.5",
+          "fuel": "diesel",
+          "market": "Japan"
+        }
+      ],
+      "drivetrain_options": [
+        "FWD",
+        "i-ACTIV AWD"
+      ],
+      "transmission_options": [
+        "SKYACTIV-DRIVE 6-speed automatic",
+        "SKYACTIV-MT 6-speed manual"
+      ],
+      "configuration_status": "DOCUMENTED_MARKET_POWERTRAIN",
+      "confidence": "HIGH_FOR_JAPAN_LAUNCH_LINEUP",
+      "source_ids": [
+        "mazda_cx3_japan_launch_2015",
+        "mazda_cx3_japan_global_powertrain_scope"
+      ],
+      "notes": "Mazda's 27 February 2015 Japan launch release states Japan CX-3 was exclusively SKYACTIV-D 1.5 diesel; every grade offered FWD or i-ACTIV AWD and SKYACTIV-DRIVE 6-speed automatic or SKYACTIV-MT 6-speed manual. Mazda's earlier global reveal states engine availability differs by market. Exact chassis code and precise displacement are not asserted in this profile; the later 2.0L petrol Japan variant introduced in 2017 is excluded."
+    },
+    {
+      "model_id": "MAZDA_CX_30",
+      "family": "DM / first generation Japan",
+      "model_codes": [
+        "DMEP",
+        "DM8P",
+        "DMFP",
+        "DMEJ3P",
+        "DM8R",
+        "DMEJ3R",
+        "DM5K3R"
+      ],
+      "engine_options": [
+        {
+          "code": "PE-VPS",
+          "displacement_cc": 1997,
+          "fuel": "petrol",
+          "model_codes": [
+            "DMEP"
+          ]
+        },
+        {
+          "code": "S8-DPTS",
+          "displacement_cc": 1756,
+          "fuel": "diesel",
+          "model_codes": [
+            "DM8P"
+          ]
+        },
+        {
+          "code": "HF-VPH",
+          "displacement_cc": 1997,
+          "fuel": "petrol Skyactiv-X",
+          "model_codes": [
+            "DMFP"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "6EC-AT",
+        "6MT"
+      ],
+      "source_ids": [
+        "mazda_cx30_2019_official_specs",
+        "mazda_cx30_official_chassis_series",
+        "mazda_cx30_2024_official_specs"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "Mazda Japan 2019/2024 specifications identify DMEP/PE-VPS 1,997 cc petrol, DM8P/S8-DPTS 1,756 cc diesel, and DMFP/HF-VPH 1,997 cc Skyactiv-X; 2WD/4WD and 6EC-AT/6MT combinations vary by grade. Mazda connected-service documentation confirms subsequent chassis-series codes including DMEJ3P, DM8R, DMEJ3R and DM5K3R. Do not extrapolate Japanese grade availability to export markets."
+    },
+    {
+      "model_id": "MAZDA_CAROL",
+      "family": "HB37S / HB97S Japan kei hatchback",
+      "model_codes": [
+        "HB37S",
+        "HB97S"
+      ],
+      "engine_options": [
+        {
+          "code": "R06A",
+          "displacement_cc": 657,
+          "fuel": "petrol",
+          "model_codes": [
+            "HB37S"
+          ]
+        },
+        {
+          "code": "R06D",
+          "displacement_cc": 657,
+          "fuel": "petrol mild-hybrid",
+          "model_codes": [
+            "HB97S"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "CVT"
+      ],
+      "source_ids": [
+        "mazda_carol_2025_official_specs",
+        "mazda_carol_2023_official_specs",
+        "mazda_carol_chassis_ranges"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "Mazda official 2025 specification identifies HB37S 660 DOHC and HB97S 660 DOHC VVT, both CVT, with 2WD/4WD variants. 2023 owner technical information identifies R06A and R06D 657 cc engines. HB97S is a mild-hybrid version; no high-voltage traction architecture is implied."
+    },
+    {
+      "model_id": "MAZDA_CX_8",
+      "family": "KG / first generation Japan",
+      "model_codes": [
+        "KG2P",
+        "KG5P"
+      ],
+      "engine_options": [
+        {
+          "code": "PY-VPS",
+          "displacement_cc": 2488,
+          "fuel": "petrol naturally aspirated",
+          "model_codes": [
+            "KG5P"
+          ]
+        },
+        {
+          "code": "PY-VPTS",
+          "displacement_cc": 2488,
+          "fuel": "petrol turbo",
+          "model_codes": [
+            "KG5P"
+          ]
+        },
+        {
+          "code": "SH-VPTS",
+          "displacement_cc": 2188,
+          "fuel": "diesel turbo",
+          "model_codes": [
+            "KG2P"
+          ]
+        }
+      ],
+      "transmission_options": [
+        "SKYACTIV-DRIVE 6EC-AT"
+      ],
+      "source_ids": [
+        "mazda_cx8_2022_official_specs",
+        "mazda_cx8_chassis_serial_reference"
+      ],
+      "status": "DOCUMENTED_JDM_CONFIGURATION",
+      "notes": "Mazda Japan 2022 specifications identify KG5P with PY-VPS 2.488L petrol and PY-VPTS 2.488L turbo petrol, and KG2P with SH-VPTS 2.188L diesel; all listed with 6EC-AT and 2WD/4WD grade variations. Model-year and grade distinctions retained."
+    },
+    {
+      "model_id": "MAZDA_BIANTE",
+      "family": "CC / Japan",
+      "model_codes": [
+        "CC3FW",
+        "CCEAW",
+        "CCEFW",
+        "CCFFW"
+      ],
+      "engine_options": [
+        {
+          "code": "LF-VD",
+          "displacement_cc": 1998,
+          "fuel": "petrol"
+        },
+        {
+          "code": "LF-VDS",
+          "displacement_cc": 1998,
+          "fuel": "petrol; i-stop application"
+        },
+        {
+          "code": "L3-VE",
+          "displacement_cc": 2260,
+          "fuel": "petrol"
+        }
+      ],
+      "source_ids": [
+        "mazda_biante_official_manual_chassis",
+        "mazda_biante_official_engine_fuel",
+        "mazda_biante_official_recall"
+      ],
+      "status": "DOCUMENTED_JDM_FAMILY",
+      "notes": "Mazda owner manual identifies chassis series CC3FW/CCEAW/CCEFW/CCFFW and engine families LF-VD, LF-VDS and L3-VE, with regular fuel for LF engines and premium fuel for L3-VE. Mazda recall records identify specific CCEFW/CCEA W model-year chassis ranges. Exact chassis-to-engine pairing and transmission grade are not inferred from these pages."
+    }
+  ],
+  "source_register": {
+    "mazda3_2020_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/mazda3/common/pdf/mazda3_specification_202012.pdf#page=24",
+      "locator": "P5-VPS 1,496 cc, PE-VPS 1,997 cc, S8-DPTS 1,756 cc"
+    },
+    "mazda3_recall_model_codes": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www2.mazda.co.jp/service/recall/sca/20210706001/",
+      "locator": "Official Mazda3 BP5P/BPFP/BPEP/BP8P frame-code families and production intervals"
+    },
+    "mazda_cx5_2025_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/cars/cx-5_kf/common/pdf/cx-5_specification_202510.pdf#page=13",
+      "locator": "2025 CX-5 KF2P/KFEP/KF5P; SH-VPTS 2.188L, PE-VPS 1.997L, PY-RPS 2.488L; 2WD/4WD"
+    },
+    "mazda_cx5_2018_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/cx-5/common/pdf/cx-5_specification_201810.pdf#page=8",
+      "locator": "2018 CX-5 engine suffixes PE-VPS, PY-RPS, PY-VPTS and SH-VPTS; drivetrain and transmission grade splits"
+    },
+    "mazda_cx5_manual": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/owner_support/manual/cx-5/",
+      "locator": "Official KF5P/KFEP/KF2P chassis series and build-period intervals"
+    },
+    "mazda2_2023_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/mazda2/common/pdf/mazda2_specification_202309.pdf#page=11",
+      "locator": "DJ5FS 2WD and DJ5AS 4WD; S5-DPTS 1,498 cc diesel"
+    },
+    "mazda2_chassis_index": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/owner_support/connected/pdf/cs_servicelist.pdf#page=1",
+      "locator": "Mazda2 DJ5FS/DJ5AS frame-code series and production-period indexing"
+    },
+    "mazda6_2021_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/mazda6/common/pdf/mazda6_speclist.pdf#page=2",
+      "locator": "Mazda6 GJ2FP 2WD FF 2.2L diesel grade"
+    },
+    "mazda6_recall_model_codes": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www2.mazda.co.jp/service/recall/sca/20250602001/",
+      "locator": "Mazda6/Atenza GJ2FP/GJ2FW/GJ2AP/GJ2AW frame-code variants and build ranges"
+    },
+    "mazda_bt50_2020_release": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2020/202006/200617a.html",
+      "locator": "2020 Australian-spec BT-50 Double Cab 4x4 automatic; 3.0L diesel 2,999 cc"
+    },
+    "australia_bt50_approval": {
+      "publisher": "Australian Government vehicle approval database",
+      "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/VTADetails/RVDRemarks/?apprversionid=f06027df-a6f6-ec11-a320-0050569ede77&id=75ac89aa-c219-ec11-a302-0050569e60b7",
+      "locator": "BT-50 VIN decoding: TFR=4x2, TFS=4x4, 40=4JJ3, 87=RZ4E"
+    },
+    "denso_mazda_bongo_catalogue": {
+      "publisher": "DENSO Japan catalogue",
+      "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/catalog/pdf/catalog_4_japan.pdf#page=10",
+      "locator": "Bongo SK82 F8-E, SKE FE-E, SLP2 L8 and S403/S413 2NR-VE crosswalk; secondary catalogue evidence"
+    },
+    "mazda_cx3_japan_launch_2015": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2015/201502/150227b.html",
+      "locator": "27 February 2015 Japan launch; SKYACTIV-D 1.5 exclusively in Japan; FWD/AWD; 6-speed EC-AT and 6MT combinations."
+    },
+    "mazda_cx3_japan_global_powertrain_scope": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2014/201411/141119a.html",
+      "locator": "19 November 2014 global reveal; SKYACTIV-D 1.5 diesel and SKYACTIV-G 2.0 petrol depending on market."
+    },
+    "mazda_cx30_2019_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/cars/cx-30/common/pdf/cx-30_specification_201912.pdf#page=8",
+      "locator": "Japan CX-30 2019 specifications: DMEP/PE-VPS 1.997L, DM8P/S8-DPTS 1.756L, DMFP/HF-VPH 1.997L; 2WD/4WD and 6EC-AT/6MT grade matrix."
+    },
+    "mazda_cx30_official_chassis_series": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www2.mazda.co.jp/carlife/owner/manual/connectedservice/7g/connectedservice_v1/beginning/overview.html",
+      "locator": "Official connected-service manual lists CX-30 chassis prefixes DM8P, DMEP, DMFP, DMEJ3P, DM8R, DMEJ3R and DM5K3R with serial-range applicability."
+    },
+    "mazda_cx30_2024_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/cars/cx-30/common/pdf/cx-30_specification_202406.pdf#page=2",
+      "locator": "2024 Japan CX-30 PE-VPH 1.997L petrol and S8-DPTS 1.756L diesel; output, torque and grade-specific 2WD/4WD specs."
+    },
+    "mazda_carol_2025_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/carol/common/pdf/carol_catalog.pdf#page=48",
+      "locator": "2025-07 official Carol specs: HB37S and HB97S; 660 DOHC / 660 DOHC VVT; CVT; 2WD/4WD."
+    },
+    "mazda_carol_2023_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/cars/carol/common/pdf/carol_specification_202312.pdf#page=1",
+      "locator": "2023 official Carol specification: 3BA-HB37S / 5AA-HB97S, CVT, FF/4WD; engine families corroborated by Mazda owner technical info."
+    },
+    "mazda_carol_chassis_ranges": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/content/dam/mazda/official/mazda-co-jp/owner_support/accessories/info_lib-history/pdf/web_cat/carol/carol_2302.pdf#page=1",
+      "locator": "Official accessory application table identifies HB37S and HB97S chassis prefixes and serial ranges from 100001."
+    },
+    "mazda_cx8_2022_official_specs": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/cars/cx-8/common/pdf/cx-8_specification_202211.pdf#page=20",
+      "locator": "Official 2022 Japan CX-8: KG5P PY-VPS 2.488L petrol and PY-VPTS 2.488L turbo; KG2P SH-VPTS 2.188L diesel; SKYACTIV-DRIVE 6EC-AT; 2WD/4WD grades."
+    },
+    "mazda_cx8_chassis_serial_reference": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/globalassets/assets/carlife/accessories/support/info_lib/now/common/pdf/ac-catalog/cx-8_2203.pdf#page=15",
+      "locator": "Official CX-8 accessory application lists KG2P and KG5P chassis prefixes and serial applicability."
+    },
+    "mazda_biante_official_manual_chassis": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www.mazda.co.jp/owner_support/manual/biante/",
+      "locator": "Official Biante manual index lists chassis CC3FW, CCEAW, CCEFW and CCFFW and corresponding manual serial applicability."
+    },
+    "mazda_biante_official_engine_fuel": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www2.mazda.co.jp/service/ownersmanual/biante/30111.html",
+      "locator": "Official owner manual lists LF-VD/LF-VDS and L3-VE engine families and their required fuel grades."
+    },
+    "mazda_biante_official_recall": {
+      "publisher": "Mazda Motor Corporation",
+      "url": "https://www2.mazda.co.jp/service/recall/sca/20121122117/",
+      "locator": "Official service campaign identifies DBA-CCEFW and DBA-CCEAW Biante chassis serial ranges and 2.0L application."
+    }
+  },
+  "not_yet_researched": [
+    "MAZDA_CX_9",
+    "MAZDA_FAMILIA",
+    "MAZDA_MPV",
+    "MAZDA_PREMACY",
+    "MAZDA_TITAN",
+    "MAZDA_TRIBUTE"
+  ],
+  "production_eligible": false,
+  "fitment_records": 0,
+  "notes": [
+    "Mazda Batch 007 contains six source-backed canonical model families and eleven remaining canonical models still queued.",
+    "Mazda3, CX-5 and Mazda2 engine and chassis mappings are from official Mazda specification documents.",
+    "BT-50 2020+ is Isuzu-derived; do not merge its 4JJ3/RZ4E engine families with earlier Ford-based BT-50 records.",
+    "Bongo data is secondary-catalogue evidence only and must not be promoted to fully verified without primary Mazda corroboration.",
+    "No parts fitment or production eligibility is created.",
+    "Two evidence profiles added 2026-12-11: CX-30 Japan DM-series and Carol HB37S/HB97S. Manufacturer specifications and chassis-series documentation are recorded; profiles remain pending review and not production eligible.",
+    "Two additional Japan-market Mazda evidence profiles added 2026-12-11: CX-8 KG series and Biante CC series. Engine families are only paired to chassis codes where the manufacturer source expressly supports it; otherwise options remain unpaired. Pending review."
+  ]
+}
