@@ -21,7 +21,7 @@
   ],
   "created_at": "2026-12-13T07:30:00Z",
   "claimed_at": "2026-12-13T07:30:00Z",
-  "checkpoint_at": "2026-12-13T10:48:00Z",
+  "checkpoint_at": "2026-12-13T10:53:00Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
@@ -30,21 +30,21 @@
     "completed_model_ids": [],
     "next_model_index": 0,
     "partial_evidence": {
-      "component_product_records": 102,
-      "part_number_reference_records": 113,
-      "fitment_candidates": 104,
+      "component_product_records": 103,
+      "part_number_reference_records": 115,
+      "fitment_candidates": 105,
       "verified_fitments": 0,
       "commercially_cleared_images": 0,
       "identity_intake_records": 11,
       "gemini_escalation_records": 11,
-      "schema_checks": "324/324 PASS (103 product incl. 1 archived, 115 references incl. 2 archived, 105 fitments incl. 1 rejected, 1 queue task; zero errors)",
+      "schema_checks": "328/328 PASS (104 product incl. 1 archived, 117 references incl. 2 archived, 106 fitments incl. 1 rejected, 1 queue task; zero errors)",
       "canonical_model_index_membership": "9/9 PASS",
       "lfs_master_payload_retrieved": true,
       "github_actions_latest": {},
       "previous_full_ci_checkpoint": "3/3 workflows PASS at commit 4a8ec53b8e340a81537fbe8b94f1c17328dce78d",
       "pull_request": 23,
-      "evidence_head_before_checkpoint_update": "f2a032e1c4892f8534e53690fb8fdd89f65071d8",
-      "status_note": "Added BMW X5 E70 4.8i/N62B48B left-side air-filter component: BMW OE 13 71 7 548 897 and MANN-FILTER C 3090 independently cross-referenced by MANN manufacturer catalogue. Configuration-level only; exact supplied VIN production date/FE82-specific ETK check remains open. Active totals 102 products, 113 references, 104 pending fitments; zero verified.",
+      "evidence_head_before_checkpoint_update": "4fcbf81ebb835a704318eed717b40102a482a110",
+      "status_note": "Added two evidence-backed configuration-level filter components: BMW X5 E70 4.8i/N62B48B left air filter (BMW OE 13717548897 / MANN C3090) and Mercedes W204 204.252/M272.921 air filter (Mercedes OE A2730940404 / AZUMI A31058SET). Exact supplied VIN build checks remain open. Active totals 103 products, 115 references, 105 pending fitments; zero verified.",
       "identity_reconciliation": {
         "BMW_X5": "WBAFE82080LJ52269; FE82/E70/4.8i/N62N type-code supported; full VIN data card pending",
         "HONDA_FIT_SHUTTLE": "GG7-3008589 exact Honda Fit Shuttle serial range confirmed by MLIT",
@@ -62,19 +62,47 @@
         "part_number_reference_records": 2,
         "fitment_candidates": 1,
         "verified_fitments": 0,
-        "canonical_part_id": "BMW_X5_E70_LEFT_AIR_FILTER_13717548897",
+        "canonical_part_id": "MERCEDES_W204_204252_AIR_FILTER_A2730940404",
         "reference_ids": [
-          "REF-BMW-X5-13717548897-OEM",
-          "REF-MANN-C3090-BMW-X5-E70-LEFT"
+          "REF-MERCEDES-W204-A2730940404-OEM",
+          "REF-AZUMI-A31058SET-MERCEDES-W204"
         ],
-        "fitment_id": "FIT-BMW-X5-E70-N62B48B-LEFT_AIR_FILTER_13717548897",
-        "validation": "JSON/schema required fields, enums, identifier normalization, date-time fields and referential integrity checked; duplicate canonical part ID/reference ID/fitment ID absent."
+        "fitment_id": "FIT-MERCEDES-W204-204252-M272921-AIR_FILTER_A2730940404",
+        "validation": "Schema structure, enums, normalized identifiers, provenance and duplicate IDs pass."
       },
-      "completed_model_ids": []
+      "completed_model_ids": [],
+      "incremental_batches": [
+        {
+          "component_product_records": 1,
+          "part_number_reference_records": 2,
+          "fitment_candidates": 1,
+          "verified_fitments": 0,
+          "canonical_part_id": "BMW_X5_E70_LEFT_AIR_FILTER_13717548897",
+          "reference_ids": [
+            "REF-BMW-X5-13717548897-OEM",
+            "REF-MANN-C3090-BMW-X5-E70-LEFT"
+          ],
+          "fitment_id": "FIT-BMW-X5-E70-N62B48B-LEFT_AIR_FILTER_13717548897",
+          "validation": "Schema structure, enums, normalized identifiers, provenance and duplicate IDs pass."
+        },
+        {
+          "component_product_records": 1,
+          "part_number_reference_records": 2,
+          "fitment_candidates": 1,
+          "verified_fitments": 0,
+          "canonical_part_id": "MERCEDES_W204_204252_AIR_FILTER_A2730940404",
+          "reference_ids": [
+            "REF-MERCEDES-W204-A2730940404-OEM",
+            "REF-AZUMI-A31058SET-MERCEDES-W204"
+          ],
+          "fitment_id": "FIT-MERCEDES-W204-204252-M272921-AIR_FILTER_A2730940404",
+          "validation": "Schema structure, enums, normalized identifiers, provenance and duplicate IDs pass."
+        }
+      ]
     }
   },
   "evidence_branch": "research/secondary-gpt-model-components-20261213",
-  "evidence_commit": "f2a032e1c4892f8534e53690fb8fdd89f65071d8",
+  "evidence_commit": "4fcbf81ebb835a704318eed717b40102a482a110",
   "review_required": true,
   "failure_reason": null,
   "output_artifact": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/manifest.json",
