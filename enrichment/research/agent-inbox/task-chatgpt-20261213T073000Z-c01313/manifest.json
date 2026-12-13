@@ -7,7 +7,7 @@
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
   "latest_checkpoint_commit": "ba5ce0df369b5faae340c21fc5b7875207b10ef9",
-  "generated_at": "2026-12-13T14:08:00Z",
+  "generated_at": "2026-12-13T14:25:00Z",
   "status": "INCREMENTAL_RESEARCH_CHECKPOINT_AWAITING_REVIEW",
   "production_eligible": false,
   "reservation": {
@@ -46,9 +46,9 @@
   "totals": {
     "canonical_models_reserved": 9,
     "vehicle_identifiers": 11,
-    "component_product_records": 73,
-    "part_number_reference_records": 78,
-    "fitment_candidate_records": 74,
+    "component_product_records": 76,
+    "part_number_reference_records": 82,
+    "fitment_candidate_records": 78,
     "verified_fitments": 0,
     "commercially_cleared_component_images": 0,
     "technical_escalations": 11
@@ -105,11 +105,11 @@
         "GG7-3008589",
         "GP2-3121143"
       ],
-      "component_records": 1,
-      "fitment_candidates": 2,
+      "component_records": 4,
+      "fitment_candidates": 6,
       "verified_fitments": 0,
       "image_assets": 0,
-      "identity": "GG7-3008589 confirmed Honda DBA-GG7 Fit Shuttle by MLIT recall frame range; GP2 remains separate Fit Shuttle Hybrid family; grade/engine/CVT pending"
+      "identity": "GG7-3008589 confirmed Honda Fit Shuttle by MLIT frame range; L15A model-level applications added, exact grade/build pending"
     },
     {
       "canonical_model_id": "HONDA_INSIGHT",
@@ -1001,6 +1001,39 @@
       "source": "BMW UK genuine parts application catalogue",
       "image_reference": null,
       "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_AIR_FILTER_17220RB0000",
+      "component_name": "Engine air filter",
+      "category_code": "FILTERS",
+      "record_status": "DRAFT",
+      "oem_reference": "17220-RB0-000",
+      "fitment_candidate": "Honda Fit Shuttle GG7 / L15A / 2011-2015 candidate",
+      "source": "HKS / Sakura / JIKIU application catalogues",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_WIPER_BLADE_DRIVER_WC126N",
+      "component_name": "Front windscreen wiper blade, driver side (RHD)",
+      "category_code": "WIPERS",
+      "record_status": "DRAFT",
+      "oem_reference": "WC126N",
+      "fitment_candidate": "Honda Fit Shuttle GG7 / L15A / 2011-2015 candidate",
+      "source": "HKS / Sakura / JIKIU application catalogues",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
+    },
+    {
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_WIPER_BLADE_PASSENGER_WC114N",
+      "component_name": "Front windscreen wiper blade, passenger side (RHD)",
+      "category_code": "WIPERS",
+      "record_status": "DRAFT",
+      "oem_reference": "WC114N",
+      "fitment_candidate": "Honda Fit Shuttle GG7 / L15A / 2011-2015 candidate",
+      "source": "HKS / Sakura / JIKIU application catalogues",
+      "image_reference": null,
+      "rights_status": "NO_IMAGE_INGESTED"
     }
   ],
   "evidence_gaps": [
@@ -1027,7 +1060,8 @@
     "Honda GG7-3008589 exact frame serial falls within official MLIT DBA-GG7 Honda Fit Shuttle recall range; exact grade/engine/CVT and part EPC applications remain pending.",
     "Mercedes WDC203046/203.046 pattern is evidenced by other full VIN records; exact supplied VIN still requires Mercedes data-card decode. Mercedes 166.075 type maps to AMG GLE 63 S 4MATIC/M157.982/722.9; exact VIN data card pending.",
     "BMW X5 FE82 batch adds six draft components: oil filter, right air filter, high-power spark plug, two cabin filtration options and left brake caliper housing. All six remain pending full VIN build/option verification.",
-    "Four CC BY-SA generic image sources have been rights-screened and recorded, but binaries have not been acquired, processed or ingested; image coverage remains zero."
+    "Four CC BY-SA generic image sources have been rights-screened and recorded, but binaries have not been acquired, processed or ingested; image coverage remains zero.",
+    "Honda Fit Shuttle GG7 now has an oil-filter fitment candidate, engine air-filter candidate (OE 17220-RB0-000 / Sakura A-16810), and separate RHD driver/passenger JIKIU wiper-blade candidates. All remain pending Honda EPC and exact frame/grade confirmation."
   ],
   "image_policy": "No images are included in this checkpoint. Public accessibility is not treated as a commercial licence. Generated illustrations are not used as genuine product photography or fitment evidence.",
   "integration_instructions": [
@@ -1268,6 +1302,17 @@
     "image-sources/commons-licensed-image-sources.json",
     "part-fitments/FIT-BMW-X5-FE82-RECIRCULATED_AIR_MICROFILTER.json",
     "part-fitments/FIT-BMW-X5-FE82-FINE_DUST_FILTER_SET.json",
-    "part-fitments/FIT-BMW-X5-FE82-LEFT_BRAKE_CALIPER_HOUSING.json"
+    "part-fitments/FIT-BMW-X5-FE82-LEFT_BRAKE_CALIPER_HOUSING.json",
+    "parts-products/HONDA_FIT_SHUTTLE_GG7_AIR_FILTER_17220RB0000.json",
+    "parts-products/HONDA_FIT_SHUTTLE_GG7_WIPER_BLADE_DRIVER_WC126N.json",
+    "parts-products/HONDA_FIT_SHUTTLE_GG7_WIPER_BLADE_PASSENGER_WC114N.json",
+    "part-number-references/REF-HONDA-GG7-17220RB0000-OEM.json",
+    "part-number-references/REF-HONDA-GG7-A16810-AFTERMARKET.json",
+    "part-number-references/REF-HONDA-GG7-WC126N-AFTERMARKET.json",
+    "part-number-references/REF-HONDA-GG7-WC114N-AFTERMARKET.json",
+    "part-fitments/FIT-HONDA-GG7-AIR_FILTER_17220RB0000.json",
+    "part-fitments/FIT-HONDA-GG7-WIPER_BLADE_DRIVER_WC126N.json",
+    "part-fitments/FIT-HONDA-GG7-WIPER_BLADE_PASSENGER_WC114N.json",
+    "part-fitments/FIT-HONDA-GG7-OIL-FILTER-15400RTA004.json"
   ]
 }
