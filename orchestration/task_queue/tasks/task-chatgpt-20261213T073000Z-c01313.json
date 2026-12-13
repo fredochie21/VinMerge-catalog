@@ -21,7 +21,7 @@
   ],
   "created_at": "2026-12-13T07:30:00Z",
   "claimed_at": "2026-12-13T07:30:00Z",
-  "checkpoint_at": "2026-12-13T11:11:00Z",
+  "checkpoint_at": "2026-12-13T11:20:00Z",
   "completed_at": null,
   "retry_count": 0,
   "max_retries": 3,
@@ -158,14 +158,15 @@
           "Toyota VJA300 vs FJA300 same numeric suffix",
           "GG7 Honda MLIT vs Kenya Gazette Nissan Note description"
         ],
-        "status": "AUDIT_COMPLETE_WITH_ACCESS_DEPENDENT_OEM_EPC_GATES"
+        "status": "AUDIT_COMPLETE_WITH_ACCESS_DEPENDENT_OEM_EPC_GATES",
+        "gp2_frame_identity": "EXACT_FRAME_RANGE_CONFIRMED_HYBRID_GRADE_PENDING"
       }
     },
-    "evidence_head_before_checkpoint_update": "181f6a4447582c10f043974e00a28adb1e4aaa42",
-    "status_note": "undefined Closure sweep parsed all 113 PR fitment files (112 active pending, one rejected audit record), reviewed all 11 OEM/EPC escalations, recorded new W166/Toyota/GG7 evidence conflicts and access gates in closure-audit-20261213.json. No fitment promotion, count expansion, gearbox research or image duplication. "
+    "evidence_head_before_checkpoint_update": "4baba720cc5e61118c17c7859a436db377e86688",
+    "status_note": "undefined Closure sweep parsed all 113 PR fitment files (112 active pending, one rejected audit record), reviewed all 11 OEM/EPC escalations, recorded new W166/Toyota/GG7 evidence conflicts and access gates in closure-audit-20261213.json. No fitment promotion, count expansion, gearbox research or image duplication.  Follow-up official MLIT cross-check confirms exact GP2-3121143 lies within DBA-GP2 Fit Shuttle recall frame range GP2-3100001–GP2-3123972; updated identity intake and closure audit. Grade/battery/IPU/motor/transaxle remain pending. "
   },
   "evidence_branch": "research/secondary-gpt-model-components-20261213",
-  "evidence_commit": "98bb773c05b61b64a51cebb12be33cb7a57bcda5",
+  "evidence_commit": "2ac230f18a8a7e01d0a8692726b99607f3b2ee50",
   "review_required": true,
   "failure_reason": null,
   "output_artifact": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/manifest.json",
