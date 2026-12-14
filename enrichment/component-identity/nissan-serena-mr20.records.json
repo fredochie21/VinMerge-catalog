@@ -1,247 +1,239 @@
 {
-    "dataset":  "nissan-serena-mr20-component-identity",
-    "created":  "2026-12-14",
-    "production_eligible":  false,
-    "builds_on":  [
-                      "PR #22 (VinMerge-catalog) installed-component contract",
-                      "DDS (dailydrivesourcing) PR #70 evidence intake"
-                  ],
-    "gaps":  [
-                 "No OEM assembly numbers (Nissan 31020-xxxxx) established; requires EPC / parts catalogue access.",
-                 "Gearbox family codes are from secondary web summaries and must be corroborated against Nissan service manual / EPC.",
-                 "Exact production ranges, per-grade drive/idle-stop gearbox variants and S-Hybrid gearbox calibration differences are unconfirmed.",
-                 "C25 and C27 engine/gearbox lines are only partially covered."
-             ],
-    "records":  [
-                    {
-                        "record_id":  "CID-NISSAN_SERENA-C26-ENGINE-MR20DD",
-                        "canonical_model_id":  "NISSAN_SERENA",
-                        "component_category":  "engine",
-                        "configuration_scope":  "factory",
-                        "identity":  {
-                                         "manufacturer":  "Nissan",
-                                         "family_code":  "MR20DD",
-                                         "manufacturer_alias_codes":  [
-
-                                                                      ],
-                                         "engine_code":  "MR20DD",
-                                         "oem_assembly_numbers":  [
-
-                                                                  ]
-                                     },
-                        "applicability":  {
-                                              "generation":  "C26",
-                                              "production_range":  "approx. 2010-2016 (unconfirmed)",
-                                              "drivetrain":  "any",
-                                              "idle_stop":  "any",
-                                              "market":  "Japan"
-                                          },
-                        "hybrid":  "unknown",
-                        "interchange":  {
-                                            "relationship":  "unknown",
-                                            "criteria_required":  [
-                                                                      "engine_code_exact",
-                                                                      "oem_assembly_number",
-                                                                      "generation",
-                                                                      "market",
-                                                                      "ecu_calibration"
-                                                                  ]
-                                        },
-                        "confidence":  "secondary_candidate",
-                        "review_status":  "pending_review",
-                        "evidence":  [
-                                         {
-                                             "source_type":  "secondary_web",
-                                             "source_reference":  "web search summary 2026-12-14 (wikipedia, auto-data.net, garispec.co.ke as cited by summariser)",
-                                             "claim":  "C26 Serena 2.0 L petrol engine listed as MR20DD, direct injection; S-Hybrid variant uses same engine plus ECO motor."
-                                         }
-                                     ],
-                        "notes":  "MR20 alone does not select a transmission. MR20DE (earlier C25) is a different code and is NOT covered by this record.",
-                        "sourcing_action":  "confirm_component_then_quote"
-                    },
-                    {
-                        "record_id":  "CID-NISSAN_SERENA-C26-GEARBOX-CVT-JF011E",
-                        "canonical_model_id":  "NISSAN_SERENA",
-                        "component_category":  "gearbox",
-                        "configuration_scope":  "factory",
-                        "identity":  {
-                                         "manufacturer":  "JATCO",
-                                         "family_code":  "JF011E",
-                                         "manufacturer_alias_codes":  [
-                                                                          "RE0F10A"
-                                                                      ],
-                                         "engine_code":  "MR20DD",
-                                         "oem_assembly_numbers":  [
-
-                                                                  ]
-                                     },
-                        "applicability":  {
-                                              "generation":  "C26",
-                                              "production_range":  null,
-                                              "drivetrain":  "unknown",
-                                              "idle_stop":  "unknown",
-                                              "market":  "Japan"
-                                          },
-                        "hybrid":  "unknown",
-                        "interchange":  {
-                                            "relationship":  "candidate",
-                                            "criteria_required":  [
-                                                                      "family_code_with_suffix",
-                                                                      "oem_assembly_number",
-                                                                      "drivetrain_2wd_4wd",
-                                                                      "idle_stop_or_s_hybrid_match",
-                                                                      "final_drive_ratio_and_tcm_calibration",
-                                                                      "connector_and_controller",
-                                                                      "generation_and_production_range",
-                                                                      "market",
-                                                                      "independent_review"
-                                                                  ]
-                                        },
-                        "confidence":  "secondary_candidate",
-                        "review_status":  "pending_review",
-                        "evidence":  [
-                                         {
-                                             "source_type":  "secondary_web",
-                                             "source_reference":  "web search summary 2026-12-14 (tssgp.com cited by summariser)",
-                                             "claim":  "JF011E is the JATCO code and RE0F10A the Nissan designation; summary states C26 Serena uses this CVT. Uncorroborated; also unclear whether 4WD and S-Hybrid grades use the same unit."
-                                         },
-                                         {
-                                             "source_type":  "manufacturer",
-                                             "source_reference":  "https://www.nissan.co.jp/SP/OM/SERENA/1704/manual_t00um1va6a.pdf#page=328",
-                                             "claim":  "C26 owner handbook: NS-3 CVT fluid; reference quantities 7.3 L 2WD no idle stop, 7.4 L 2WD idle stop, 8.3 L 4WD. Implies at least three scoped variants. Fluid data only, not gearbox identity (carried from PR #22)."
-                                         }
-                                     ],
-                        "notes":  "The summariser said NS-2 or NS-3; the Nissan handbook says NS-3 and takes precedence for C26. Do not apply to swapped gearboxes.",
-                        "sourcing_action":  "confirm_component_then_quote"
-                    },
-                    {
-                        "record_id":  "CID-NISSAN_SERENA-C26-HYBRID-S_HYBRID",
-                        "canonical_model_id":  "NISSAN_SERENA",
-                        "component_category":  "hybrid_assembly",
-                        "configuration_scope":  "factory",
-                        "identity":  {
-                                         "manufacturer":  "Nissan",
-                                         "family_code":  "S-Hybrid ECO motor system",
-                                         "manufacturer_alias_codes":  [
-                                                                          "Smart Simple Hybrid"
-                                                                      ],
-                                         "engine_code":  "MR20DD",
-                                         "oem_assembly_numbers":  [
-
-                                                                  ]
-                                     },
-                        "applicability":  {
-                                              "generation":  "C26",
-                                              "production_range":  "from Aug 2012 (per summary; unconfirmed)",
-                                              "drivetrain":  "unknown",
-                                              "idle_stop":  "yes",
-                                              "market":  "Japan"
-                                          },
-                        "hybrid":  "mild_s_hybrid",
-                        "interchange":  {
-                                            "relationship":  "unknown",
-                                            "criteria_required":  [
-                                                                      "system_part_numbers_motor_battery_controller",
-                                                                      "generation",
-                                                                      "independent_review"
-                                                                  ]
-                                        },
-                        "confidence":  "secondary_candidate",
-                        "review_status":  "pending_review",
-                        "evidence":  [
-                                         {
-                                             "source_type":  "secondary_web",
-                                             "source_reference":  "web search summary 2026-12-14 (nissannews.com, carbarn.com.au as cited by summariser)",
-                                             "claim":  "S-Hybrid is a mild hybrid: upgraded starter/generator (ECO motor), sub-battery, idle stop and launch assist. The drivetrain is the MR20DD plus CVT, not a series hybrid."
-                                         }
-                                     ],
-                        "notes":  "Mild hybrid: the gearbox family is NOT shown to differ from non-hybrid; unconfirmed either way.",
-                        "sourcing_action":  "confirm_component_then_quote"
-                    },
-                    {
-                        "record_id":  "CID-NISSAN_SERENA-C27-GEARBOX-CVT-JF016E",
-                        "canonical_model_id":  "NISSAN_SERENA",
-                        "component_category":  "gearbox",
-                        "configuration_scope":  "factory",
-                        "identity":  {
-                                         "manufacturer":  "JATCO",
-                                         "family_code":  "JF016E",
-                                         "manufacturer_alias_codes":  [
-                                                                          "RE0F10E"
-                                                                      ],
-                                         "engine_code":  "MR20DD",
-                                         "oem_assembly_numbers":  [
-
-                                                                  ]
-                                     },
-                        "applicability":  {
-                                              "generation":  "C27",
-                                              "production_range":  "2016- (unconfirmed)",
-                                              "drivetrain":  "unknown",
-                                              "idle_stop":  "unknown",
-                                              "market":  "Japan"
-                                          },
-                        "hybrid":  "unknown",
-                        "interchange":  {
-                                            "relationship":  "not_interchangeable",
-                                            "criteria_required":  [
-                                                                      "generation_c27_vs_c26_confirmed_separate",
-                                                                      "oem_assembly_number"
-                                                                  ]
-                                        },
-                        "confidence":  "unverified",
-                        "review_status":  "pending_review",
-                        "evidence":  [
-                                         {
-                                             "source_type":  "secondary_web",
-                                             "source_reference":  "web search summary 2026-12-14",
-                                             "claim":  "Single low-quality summary claims C27 S-Hybrid uses JF016E/RE0F10E. Treated as unverified lead only; the summary\u0027s alias mapping is not trusted."
-                                         }
-                                     ],
-                        "notes":  "Relationship to the C26 unit is presumed not interchangeable until OEM evidence says otherwise; this is a safety default, not a finding.",
-                        "sourcing_action":  "confirm_component_then_quote"
-                    },
-                    {
-                        "record_id":  "CID-NISSAN_SERENA-EXCL-E_POWER",
-                        "canonical_model_id":  "NISSAN_SERENA",
-                        "component_category":  "hybrid_assembly",
-                        "configuration_scope":  "exclusion",
-                        "identity":  {
-                                         "manufacturer":  "Nissan",
-                                         "family_code":  "e-POWER",
-                                         "manufacturer_alias_codes":  [
-
-                                                                      ],
-                                         "engine_code":  null,
-                                         "oem_assembly_numbers":  [
-
-                                                                  ]
-                                     },
-                        "applicability":  {
-                                              "generation":  "C27/C28",
-                                              "production_range":  null,
-                                              "drivetrain":  "unknown",
-                                              "idle_stop":  "unknown",
-                                              "market":  "Japan"
-                                          },
-                        "hybrid":  "series_e_power",
-                        "interchange":  {
-                                            "relationship":  "not_interchangeable",
-                                            "criteria_required":  [
-                                                                      "engine_code_not_mr20"
-                                                                  ]
-                                        },
-                        "confidence":  "unverified",
-                        "review_status":  "pending_review",
-                        "evidence":  [
-                                         {
-                                             "source_type":  "secondary_web",
-                                             "source_reference":  "web search summaries 2026-12-14",
-                                             "claim":  "e-POWER is a series hybrid with engine as generator and is distinct from the MR20DD S-Hybrid. Engine code not MR20; not corroborated by OEM here."
-                                         }
-                                     ],
-                        "notes":  "Exclusion rule: an MR20-labelled Serena must never be matched to e-POWER components and vice versa.",
-                        "sourcing_action":  "do_not_offer"
-                    }
-                ]
+  "dataset": "nissan-serena-mr20-component-identity",
+  "created": "2026-12-14",
+  "production_eligible": false,
+  "builds_on": [
+    "PR #22 (VinMerge-catalog) installed-component contract",
+    "DDS (dailydrivesourcing) PR #70 evidence intake"
+  ],
+  "gaps": [
+    "No OEM assembly numbers (Nissan 31020-xxxxx) established; requires EPC / parts catalogue access.",
+    "Gearbox family codes are from secondary web summaries and must be corroborated against Nissan service manual / EPC.",
+    "Exact production ranges, per-grade drive/idle-stop gearbox variants and S-Hybrid gearbox calibration differences are unconfirmed.",
+    "C25 and C27 engine/gearbox lines are only partially covered.",
+    "Nissan service manual (nissan-techinfo) and EPC are subscription/dealer gated; no free manufacturer source for gearbox code or 31020-xxxxx assembly. Needs authorised access or an EPC export."
+  ],
+  "records": [
+    {
+      "record_id": "CID-NISSAN_SERENA-C26-ENGINE-MR20DD",
+      "canonical_model_id": "NISSAN_SERENA",
+      "component_category": "engine",
+      "configuration_scope": "factory",
+      "identity": {
+        "manufacturer": "Nissan",
+        "family_code": "MR20DD",
+        "manufacturer_alias_codes": [],
+        "engine_code": "MR20DD",
+        "oem_assembly_numbers": []
+      },
+      "applicability": {
+        "generation": "C26",
+        "production_range": "approx. 2010-2016 (unconfirmed)",
+        "drivetrain": "any",
+        "idle_stop": "any",
+        "market": "Japan"
+      },
+      "hybrid": "unknown",
+      "interchange": {
+        "relationship": "unknown",
+        "criteria_required": [
+          "engine_code_exact",
+          "oem_assembly_number",
+          "generation",
+          "market",
+          "ecu_calibration"
+        ]
+      },
+      "confidence": "secondary_candidate",
+      "review_status": "pending_review",
+      "evidence": [
+        {
+          "source_type": "secondary_web",
+          "source_reference": "web search summary 2026-12-14 (wikipedia, auto-data.net, garispec.co.ke as cited by summariser)",
+          "claim": "C26 Serena 2.0 L petrol engine listed as MR20DD, direct injection; S-Hybrid variant uses same engine plus ECO motor."
+        }
+      ],
+      "notes": "MR20 alone does not select a transmission. MR20DE (earlier C25) is a different code and is NOT covered by this record.",
+      "sourcing_action": "confirm_component_then_quote"
+    },
+    {
+      "record_id": "CID-NISSAN_SERENA-C26-GEARBOX-CVT-JF011E",
+      "canonical_model_id": "NISSAN_SERENA",
+      "component_category": "gearbox",
+      "configuration_scope": "factory",
+      "identity": {
+        "manufacturer": "JATCO",
+        "family_code": "JF011E",
+        "manufacturer_alias_codes": [
+          "RE0F10A"
+        ],
+        "engine_code": "MR20DD",
+        "oem_assembly_numbers": []
+      },
+      "applicability": {
+        "generation": "C26",
+        "production_range": null,
+        "drivetrain": "unknown",
+        "idle_stop": "unknown",
+        "market": "Japan"
+      },
+      "hybrid": "unknown",
+      "interchange": {
+        "relationship": "candidate",
+        "criteria_required": [
+          "family_code_with_suffix",
+          "oem_assembly_number",
+          "drivetrain_2wd_4wd",
+          "idle_stop_or_s_hybrid_match",
+          "final_drive_ratio_and_tcm_calibration",
+          "connector_and_controller",
+          "generation_and_production_range",
+          "market",
+          "independent_review"
+        ]
+      },
+      "confidence": "secondary_candidate",
+      "review_status": "pending_review",
+      "evidence": [
+        {
+          "source_type": "secondary_web",
+          "source_reference": "web search summary 2026-12-14 (tssgp.com cited by summariser)",
+          "claim": "JF011E is the JATCO code and RE0F10A the Nissan designation; summary states C26 Serena uses this CVT. Uncorroborated; also unclear whether 4WD and S-Hybrid grades use the same unit."
+        },
+        {
+          "source_type": "manufacturer",
+          "source_reference": "https://www.nissan.co.jp/SP/OM/SERENA/1704/manual_t00um1va6a.pdf#page=328",
+          "claim": "C26 owner handbook: NS-3 CVT fluid; reference quantities 7.3 L 2WD no idle stop, 7.4 L 2WD idle stop, 8.3 L 4WD. Implies at least three scoped variants. Fluid data only, not gearbox identity (carried from PR #22)."
+        },
+        {
+          "source_type": "secondary_web",
+          "source_reference": "web search 2026-12-14 (at-manuals.com, atoc.ru, rebuilder listings as cited by summariser)",
+          "claim": "Third-party pages repeat JF011E/RE0F10A for C26 and a generic 31020-xxxxx transmission part-number family prefix. No exact suffix is established; one summary gives NS-2 or NS-3 and a 7.8 US qt dry fill, which conflicts with or is unscoped against the Nissan handbook (NS-3; 7.3/7.4/8.3 L reference quantities)."
+        }
+      ],
+      "notes": "The summariser said NS-2 or NS-3; the Nissan handbook says NS-3 and takes precedence for C26. Do not apply to swapped gearboxes. 31020- is only a family prefix; do not derive an assembly number from it.",
+      "sourcing_action": "confirm_component_then_quote"
+    },
+    {
+      "record_id": "CID-NISSAN_SERENA-C26-HYBRID-S_HYBRID",
+      "canonical_model_id": "NISSAN_SERENA",
+      "component_category": "hybrid_assembly",
+      "configuration_scope": "factory",
+      "identity": {
+        "manufacturer": "Nissan",
+        "family_code": "S-Hybrid ECO motor system",
+        "manufacturer_alias_codes": [
+          "Smart Simple Hybrid"
+        ],
+        "engine_code": "MR20DD",
+        "oem_assembly_numbers": []
+      },
+      "applicability": {
+        "generation": "C26",
+        "production_range": "from Aug 2012 (per summary; unconfirmed)",
+        "drivetrain": "unknown",
+        "idle_stop": "yes",
+        "market": "Japan"
+      },
+      "hybrid": "mild_s_hybrid",
+      "interchange": {
+        "relationship": "unknown",
+        "criteria_required": [
+          "system_part_numbers_motor_battery_controller",
+          "generation",
+          "independent_review"
+        ]
+      },
+      "confidence": "secondary_candidate",
+      "review_status": "pending_review",
+      "evidence": [
+        {
+          "source_type": "secondary_web",
+          "source_reference": "web search summary 2026-12-14 (nissannews.com, carbarn.com.au as cited by summariser)",
+          "claim": "S-Hybrid is a mild hybrid: upgraded starter/generator (ECO motor), sub-battery, idle stop and launch assist. The drivetrain is the MR20DD plus CVT, not a series hybrid."
+        }
+      ],
+      "notes": "Mild hybrid: the gearbox family is NOT shown to differ from non-hybrid; unconfirmed either way.",
+      "sourcing_action": "confirm_component_then_quote"
+    },
+    {
+      "record_id": "CID-NISSAN_SERENA-C27-GEARBOX-CVT-JF016E",
+      "canonical_model_id": "NISSAN_SERENA",
+      "component_category": "gearbox",
+      "configuration_scope": "factory",
+      "identity": {
+        "manufacturer": "JATCO",
+        "family_code": "JF016E",
+        "manufacturer_alias_codes": [
+          "RE0F10E"
+        ],
+        "engine_code": "MR20DD",
+        "oem_assembly_numbers": []
+      },
+      "applicability": {
+        "generation": "C27",
+        "production_range": "2016- (unconfirmed)",
+        "drivetrain": "unknown",
+        "idle_stop": "unknown",
+        "market": "Japan"
+      },
+      "hybrid": "unknown",
+      "interchange": {
+        "relationship": "not_interchangeable",
+        "criteria_required": [
+          "generation_c27_vs_c26_confirmed_separate",
+          "oem_assembly_number"
+        ]
+      },
+      "confidence": "unverified",
+      "review_status": "pending_review",
+      "evidence": [
+        {
+          "source_type": "secondary_web",
+          "source_reference": "web search summary 2026-12-14",
+          "claim": "Single low-quality summary claims C27 S-Hybrid uses JF016E/RE0F10E. Treated as unverified lead only; the summary's alias mapping is not trusted."
+        }
+      ],
+      "notes": "Relationship to the C26 unit is presumed not interchangeable until OEM evidence says otherwise; this is a safety default, not a finding.",
+      "sourcing_action": "confirm_component_then_quote"
+    },
+    {
+      "record_id": "CID-NISSAN_SERENA-EXCL-E_POWER",
+      "canonical_model_id": "NISSAN_SERENA",
+      "component_category": "hybrid_assembly",
+      "configuration_scope": "exclusion",
+      "identity": {
+        "manufacturer": "Nissan",
+        "family_code": "e-POWER",
+        "manufacturer_alias_codes": [],
+        "engine_code": null,
+        "oem_assembly_numbers": []
+      },
+      "applicability": {
+        "generation": "C27/C28",
+        "production_range": null,
+        "drivetrain": "unknown",
+        "idle_stop": "unknown",
+        "market": "Japan"
+      },
+      "hybrid": "series_e_power",
+      "interchange": {
+        "relationship": "not_interchangeable",
+        "criteria_required": [
+          "engine_code_not_mr20"
+        ]
+      },
+      "confidence": "unverified",
+      "review_status": "pending_review",
+      "evidence": [
+        {
+          "source_type": "secondary_web",
+          "source_reference": "web search summaries 2026-12-14",
+          "claim": "e-POWER is a series hybrid with engine as generator and is distinct from the MR20DD S-Hybrid. Engine code not MR20; not corroborated by OEM here."
+        }
+      ],
+      "notes": "Exclusion rule: an MR20-labelled Serena must never be matched to e-POWER components and vice versa.",
+      "sourcing_action": "do_not_offer"
+    }
+  ]
 }

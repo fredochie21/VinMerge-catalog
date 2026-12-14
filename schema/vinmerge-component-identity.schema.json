@@ -58,6 +58,11 @@
       }
     },
     "sourcing_action": {"enum": ["confirm_component_then_quote", "quote_verified", "do_not_offer"], "description": "Unverified records must route to component confirmation (label/assembly photo, VIN, drivetrain) and a supplier quotation, never a fitment claim."},
+    "intake_extension": {
+      "type": "object",
+      "description": "Optional PR #70 admin-intake fields: controller, connectors, mounts, ratio, replacement{manufacturer,code,assembly_number,hybrid,relationship}, maintenance{fluid_specification,capacity,capacity_basis,procedure_reference}.",
+      "additionalProperties": true
+    },
     "notes": {"type": "string"}
   },
   "allOf": [
