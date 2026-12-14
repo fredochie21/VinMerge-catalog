@@ -484,7 +484,7 @@
         }
       ],
       "engine": {
-        "code": "N62N / N62B48B",
+        "code": "N62N",
         "displacement": "4.8L V8 petrol",
         "status": "TYPE_CODE_CATALOGUE_SUPPORTED"
       },
@@ -510,9 +510,16 @@
       },
       "source_refs": [
         "S07",
-        "S08",
-        "S09"
-      ]
+        "S08"
+      ],
+      "non_equivalent_engine_candidate": {
+        "code": "N62B48B",
+        "status": "NOT_EQUIVALENT_UNPROVEN",
+        "source_refs": [
+          "S09"
+        ],
+        "note": "MANN filter application evidence is a separate candidate and does not prove N62B48B is equivalent to the FE82/N62N target type."
+      }
     },
     {
       "profile_id": "MERCEDES_C_W203_203046",
