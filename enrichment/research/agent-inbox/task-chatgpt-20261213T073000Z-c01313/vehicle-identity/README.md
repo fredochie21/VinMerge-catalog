@@ -6,7 +6,6 @@ This folder contains a research-only, data-driven VIN/JDM identity resolver and 
 
 ```bash
 python -m unittest discover -s enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/vehicle-identity -p 'test_*.py' -v
-python -m pytest tests/test_vehicle_identity_resolver.py -v
 ```
 
 ## Boundaries
