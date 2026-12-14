@@ -76,6 +76,12 @@ def resolve_identifier(raw: str) -> dict:
         return {**base, "status": "UNRESOLVED_STANDARD_VIN", "identity_level": "VIN_STRUCTURE_ONLY",
                 "reason": "No supported WMI/VDS/type-code rule; do not guess or broaden to make-only stock."}
 
+    # A registered WMI with a non-17-character value is a malformed VIN, not a JDM frame.
+    known_wmis = {w for rule in _DATA["vin_type_code_rules"] for w in rule["wmi"]}
+    known_wmis.update(w for rule in _DATA["vin_descriptor_rules"] for w in rule["wmi"])
+    if len(value) != 17 and len(value) >= 3 and value[:3] in known_wmis:
+        return _invalid(raw, "registered standard VIN WMI requires exactly 17 characters")
+
     # Explicitly distinct namespaces must never be treated as aliases.
     for blocked in sorted(_DATA["blocked_distinct_prefixes"], key=lambda x: len(x["prefix"]), reverse=True):
         if value.startswith(blocked["prefix"]):
