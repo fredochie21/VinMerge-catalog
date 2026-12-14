@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "assignment": "DDS/VinMerge corrective assignment A — Vehicle intelligence",
+  "baseline": {
+    "source": "model-identity-intake.json at PR #23 current head",
+    "supplied_identifiers": 11,
+    "canonical_model_ids": 9,
+    "exact_vin_or_frame_variant_resolutions": 0,
+    "status": "Existing evidence was primarily sample-specific intake with unresolved build fields."
+  },
+  "new_coverage": {
+    "reusable_vin_type_code_rules": 5,
+    "reusable_vin_descriptor_rules": 1,
+    "reusable_jdm_chassis_prefix_rules": 4,
+    "distinct_prefix_guards": 2,
+    "model_configuration_profiles": 9,
+    "genuine_held_out_vin_or_frame_inputs": 10,
+    "test_cases": 15,
+    "exact_build_promotions": 0,
+    "exact_frame_range_confirmations": 1,
+    "production_eligible_records": 0
+  },
+  "target_models": {
+    "BMW_X1": "WBA + VL32 type-code rule; E84 / X1 18i / N46N / ECE RHD; exact build pending.",
+    "BMW_X5": "WBA + FE82 type-code rule; E70 / X5 4.8i / N62N; exact build and gearbox pending.",
+    "SUBARU_FORESTER": "SH5 chassis-family rule only; detailed engine/transmission configuration remains with the existing Gemini reservation.",
+    "MERCEDES_BENZ_C_CLASS": "WDC/WDD + 203046 and 204252 rules; type-code-level engine references; exact data cards pending.",
+    "MERCEDES_BENZ_GLE": "WDC/WDD + 166075 rule; M157.982 / 4MATIC / 722.9 family; secondary 166.074 conflict retained.",
+    "LAND_ROVER_DISCOVERY": "SAL + RA2A/RA2B descriptor rule; decode only source-supported engine/year/steering fields.",
+    "HONDA_FIT_SHUTTLE": "GP2 frame prefix and official MLIT serial range; LDA-MF6 / MF6 IMA / CVT / FF.",
+    "NISSAN_X_TRAIL": "NT32 chassis family; non-hybrid MR20DD / 4WD / Xtronic CVT; HNT32 blocked as distinct.",
+    "TOYOTA_LAND_CRUISER": "FJA300 frame family; F33A-FTV / 10AT / 4WD; VJA300 blocked as distinct."
+  },
+  "boundaries": [
+    "No exact VIN build, serial-specific gearbox or factory-option promotion.",
+    "No component products, fitments, images, inventory, pricing or production changes.",
+    "No changes to shared gap_ledger.json or other worker reservations.",
+    "Subaru SH5 detailed configuration remains assigned to task-gemini-20261214T053000Z-a1b2c3.",
+    "All records are research-only pending independent evidence review."
+  ]
+}
