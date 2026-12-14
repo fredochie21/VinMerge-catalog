@@ -4,7 +4,7 @@
   "title": "VinMerge component identity and compatibility record (DDS intake, review-only)",
   "description": "Complements PR #22 installed-component schema; does not replace it. Records are review-only candidates and never authorise promotion to the master catalogue.",
   "type": "object",
-  "required": ["sourcing_action", "record_id", "canonical_model_id", "component_category", "configuration_scope", "identity", "applicability", "hybrid", "confidence", "review_status", "evidence"],
+  "required": ["hybrid_architecture", "hybrid_architecture_detail", "sourcing_action", "record_id", "canonical_model_id", "component_category", "configuration_scope", "identity", "applicability", "hybrid", "confidence", "review_status", "evidence"],
   "additionalProperties": false,
   "properties": {
     "record_id": {"type": "string", "pattern": "^CID-[A-Z0-9_\\-]+$"},
@@ -34,6 +34,8 @@
       }
     },
     "hybrid": {"enum": ["none", "mild_s_hybrid", "series_e_power", "full", "unknown"]},
+    "hybrid_architecture": {"enum": ["non_hybrid", "s_hybrid", "conventional_hybrid", "e_power", "unknown"], "description": "Specific architecture; preserved end-to-end into PR #70 scope.hybrid_architecture. Must agree with `hybrid`."},
+    "hybrid_architecture_detail": {"type": "string", "minLength": 1, "description": "Human-readable architecture text sent to DDS. Describes the powertrain only; it never implies gearbox compatibility."},
     "interchange": {
       "type": "object",
       "required": ["relationship", "criteria_required"],
@@ -66,6 +68,11 @@
     "notes": {"type": "string"}
   },
   "allOf": [
+    {"if": {"properties": {"hybrid": {"const": "none"}}, "required": ["hybrid"]}, "then": {"properties": {"hybrid_architecture": {"const": "non_hybrid"}}}},
+    {"if": {"properties": {"hybrid": {"const": "mild_s_hybrid"}}, "required": ["hybrid"]}, "then": {"properties": {"hybrid_architecture": {"const": "s_hybrid"}}}},
+    {"if": {"properties": {"hybrid": {"const": "full"}}, "required": ["hybrid"]}, "then": {"properties": {"hybrid_architecture": {"const": "conventional_hybrid"}}}},
+    {"if": {"properties": {"hybrid": {"const": "series_e_power"}}, "required": ["hybrid"]}, "then": {"properties": {"hybrid_architecture": {"const": "e_power"}}}},
+    {"if": {"properties": {"hybrid": {"const": "unknown"}}, "required": ["hybrid"]}, "then": {"properties": {"hybrid_architecture": {"const": "unknown"}}}},
     {
       "if": {"properties": {"review_status": {"const": "verified"}}},
       "then": {"required": ["reviewed_by"], "properties": {"confidence": {"const": "verified_oem"}, "identity": {"properties": {"oem_assembly_numbers": {"minItems": 1}}}, "evidence": {"minItems": 2}}}

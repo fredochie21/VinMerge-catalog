@@ -54,7 +54,9 @@
         }
       ],
       "notes": "MR20 alone does not select a transmission. MR20DE (earlier C25) is a different code and is NOT covered by this record.",
-      "sourcing_action": "confirm_component_then_quote"
+      "sourcing_action": "confirm_component_then_quote",
+      "hybrid_architecture": "unknown",
+      "hybrid_architecture_detail": "Not separated: MR20DD is used in both non-hybrid and S-Hybrid (mild hybrid) C26 variants"
     },
     {
       "record_id": "CID-NISSAN_SERENA-C26-GEARBOX-CVT-JF011E",
@@ -112,7 +114,9 @@
         }
       ],
       "notes": "The summariser said NS-2 or NS-3; the Nissan handbook says NS-3 and takes precedence for C26. Do not apply to swapped gearboxes. 31020- is only a family prefix; do not derive an assembly number from it.",
-      "sourcing_action": "confirm_component_then_quote"
+      "sourcing_action": "confirm_component_then_quote",
+      "hybrid_architecture": "unknown",
+      "hybrid_architecture_detail": "Not established for this gearbox: hybrid state of the installed unit is unknown; S-Hybrid vs non-hybrid gearbox difference unconfirmed"
     },
     {
       "record_id": "CID-NISSAN_SERENA-C26-HYBRID-S_HYBRID",
@@ -154,7 +158,9 @@
         }
       ],
       "notes": "Mild hybrid: the gearbox family is NOT shown to differ from non-hybrid; unconfirmed either way.",
-      "sourcing_action": "confirm_component_then_quote"
+      "sourcing_action": "confirm_component_then_quote",
+      "hybrid_architecture": "s_hybrid",
+      "hybrid_architecture_detail": "S-Hybrid (Smart Simple Hybrid): mild hybrid, ECO starter/generator motor and sub-battery on MR20DD, idle stop and launch assist; not a series hybrid"
     },
     {
       "record_id": "CID-NISSAN_SERENA-C27-GEARBOX-CVT-JF016E",
@@ -195,7 +201,9 @@
         }
       ],
       "notes": "Relationship to the C26 unit is presumed not interchangeable until OEM evidence says otherwise; this is a safety default, not a finding.",
-      "sourcing_action": "confirm_component_then_quote"
+      "sourcing_action": "confirm_component_then_quote",
+      "hybrid_architecture": "unknown",
+      "hybrid_architecture_detail": "Not established: hybrid state of this unit is unknown"
     },
     {
       "record_id": "CID-NISSAN_SERENA-EXCL-E_POWER",
@@ -233,7 +241,9 @@
         }
       ],
       "notes": "Exclusion rule: an MR20-labelled Serena must never be matched to e-POWER components and vice versa.",
-      "sourcing_action": "do_not_offer"
+      "sourcing_action": "do_not_offer",
+      "hybrid_architecture": "e_power",
+      "hybrid_architecture_detail": "e-POWER: series hybrid, engine drives a generator only; distinct from S-Hybrid and conventional hybrid"
     }
   ]
 }
