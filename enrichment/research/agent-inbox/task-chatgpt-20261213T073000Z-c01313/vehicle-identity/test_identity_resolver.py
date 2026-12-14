@@ -100,6 +100,27 @@ class VehicleIdentityResolverTests(unittest.TestCase):
             with self.subTest(frame=frame):
                 self.assertIsNone(resolve_identifier(frame).get("canonical_model_id"))
 
+    def test_unknown_valid_standard_vin_does_not_fall_back_to_make_only(self):
+        result = resolve_identifier("WBA00000000000000")
+        self.assertEqual(result["status"], "UNRESOLVED_STANDARD_VIN")
+        self.assertNotIn("canonical_model_id", result)
+
+    def test_machine_readable_records_have_unique_ids_and_valid_evidence(self):
+        from identity_resolver import _DATA
+        source_ids = [item["id"] for item in _DATA["sources"]]
+        self.assertEqual(len(source_ids), len(set(source_ids)))
+        known_sources = set(source_ids)
+        profile_ids = [item["profile_id"] for item in _DATA["profiles"]]
+        self.assertEqual(len(profile_ids), len(set(profile_ids)))
+        known_profiles = set(profile_ids)
+        for group in ("vin_type_code_rules", "vin_descriptor_rules", "jdm_chassis_rules"):
+            for rule in _DATA[group]:
+                self.assertIn(rule["profile_id"], known_profiles)
+                self.assertTrue(set(rule["source_refs"]).issubset(known_sources))
+        for profile in _DATA["profiles"]:
+            self.assertTrue(set(profile["source_refs"]).issubset(known_sources))
+            self.assertFalse(profile["exact_build"]["resolved"])
+
 
 if __name__ == "__main__":
     unittest.main()
