@@ -68,10 +68,11 @@ class VehicleIdentityResolverTests(unittest.TestCase):
             self.assertEqual(resolve_identifier(frame)["status"], "FRAME_RANGE_CONFIRMED")
 
     def test_nt32_remains_distinct_from_hnt32_hybrid(self):
-        for frame in ("NT32-510858", "nt32 510858"):
+        for frame in ("NT32-510858", "NT32-533100", "nt32 510858"):
             result = resolve_identifier(frame)
             self.assertEqual(result["canonical_model_id"], "NISSAN_X_TRAIL")
             self.assertEqual(result["profile"]["engine"]["code"], "MR20DD")
+            self.assertEqual(result["model_year"], 2015)
         hybrid = resolve_identifier("HNT32-510858")
         self.assertEqual(hybrid["status"], "DISTINCT_PREFIX_NOT_ALIAS")
         self.assertIsNone(hybrid.get("canonical_model_id"))
@@ -84,11 +85,12 @@ class VehicleIdentityResolverTests(unittest.TestCase):
         self.assertEqual(conflict["status"], "DISTINCT_PREFIX_NOT_ALIAS")
 
     def test_subaru_sh5_returns_family_not_single_grade(self):
-        result = resolve_identifier("SH5")
-        self.assertEqual(result["canonical_model_id"], "SUBARU_FORESTER")
-        self.assertEqual(result["status"], "FAMILY_ONLY")
-        self.assertIsNone(result["profile"]["engine"]["code"])
-        self.assertFalse(result["exact_build_resolved"])
+        for frame in ("SH5", "SH5-016121", "sh5 016121"):
+            result = resolve_identifier(frame)
+            self.assertEqual(result["canonical_model_id"], "SUBARU_FORESTER")
+            self.assertEqual(result["status"], "FAMILY_ONLY" if frame == "SH5" else "CHASSIS_FAMILY_SUPPORTED_BUILD_PENDING")
+            self.assertIsNone(result["profile"]["engine"]["code"])
+            self.assertFalse(result["exact_build_resolved"])
 
     def test_normalization_does_not_accept_arbitrary_punctuation(self):
         self.assertEqual(normalize_identifier(" gp2 - 3121143 "), "GP23121143")
