@@ -4,7 +4,7 @@
   "canonical_part_id": "BMW_X1_E84_AIR_FILTER_13717532754",
   "vehicle_ref": "BMW_X1",
   "vehicle_ref_type": "CANONICAL_MODEL_ID",
-  "fitment_level": "UNCERTAIN",
+  "fitment_level": "CONDITIONAL",
   "status": "PENDING_REVIEW",
   "market_codes": [
     "UNRESOLVED"
@@ -14,27 +14,27 @@
       "E84"
     ],
     "engine_codes": [
-      "N46B20B"
+      "N46B20A"
     ],
     "model_year_from": 2010,
     "model_year_to": 2015
   },
   "evidence": [
     {
+      "source_type": "MANUFACTURER",
+      "source_name": "MANN-FILTER C 1361 application and OE catalogue",
+      "source_reference": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c1361_mann-filter.html",
+      "collected_at": "2026-12-14T08:05:00Z",
+      "notes": "MANN lists BMW X1 E84 18i / N46 B20A, 1,995 cc, 110 kW/150 hp, 03/2010–06/2015 and cross-references OE 13 71 7 532 754. Configuration support is limited to this engine row."
+    },
+    {
       "source_type": "OEM_CATALOGUE",
       "source_name": "PartsNavigator BMW X1 E84 sDrive18i catalogue",
       "source_reference": "https://partsnavigator.com.au/carbase?ctModificationId=3435",
       "collected_at": "2026-12-13T08:40:00Z",
-      "notes": "Application table lists X1 E84 sDrive18i / N46 B20 B for 2010/01–2015/06. The full supplied VIN has not been independently decoded to this engine/grade; retain as candidate only."
-    },
-    {
-      "source_type": "MANUFACTURER",
-      "source_name": "MANN-FILTER official product/application catalogue",
-      "source_reference": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c1361_mann-filter.html",
-      "collected_at": "2026-12-13T12:00:00Z",
-      "notes": "MANN-FILTER lists C 1361 for BMW X1 (E84) 18i, N46 B20A, 1,995 cc, 110 kW/150 hp, 03/2010–06/2015 and cross-references BMW OE 13 71 7 532 754 (13717532754). Existing PartsNavigator candidate identifies supplied sample as N46B20B; engine suffix differs. Retain as manufacturer alternative candidate only, not verified for WBAVL32020VN78595 until BMW EPC/data card resolves the engine code."
+      "notes": "Separate candidate identifies sample VIN family as N46 B20 B. The suffix conflict is unresolved for WBAVL32020VN78595; B20B is not included in the MANN-supported application."
     }
   ],
   "created_at": "2026-12-13T08:40:00Z",
-  "updated_at": "2026-12-13T12:00:00Z"
+  "updated_at": "2026-12-14T08:05:00Z"
 }
