@@ -1,0 +1,105 @@
+import unittest
+from identity_resolver import resolve_identifier, normalize_identifier
+
+
+class VehicleIdentityResolverTests(unittest.TestCase):
+    def test_bmw_x1_type_code_generalizes_to_genuine_unseen_vins(self):
+        for vin in ("WBAVL32020VN78595", "WBAVL320X0VL04285", "WBAVL32060VP94868"):
+            with self.subTest(vin=vin):
+                result = resolve_identifier(vin)
+                self.assertEqual(result["canonical_model_id"], "BMW_X1")
+                self.assertEqual(result["type_code"], "VL32")
+                self.assertEqual(result["profile"]["engine"]["code"], "N46N")
+                self.assertFalse(result["exact_build_resolved"])
+
+    def test_bmw_x5_fe82_generalizes_to_adjacent_genuine_vin(self):
+        for vin in ("WBAFE82080LJ52269", "WBAFE82020LJ52249"):
+            result = resolve_identifier(vin)
+            self.assertEqual(result["canonical_model_id"], "BMW_X5")
+            self.assertEqual(result["type_code"], "FE82")
+            self.assertFalse(result["exact_build_resolved"])
+
+    def test_mercedes_w203_type_code_not_exact_vin_allowlist(self):
+        for vin in ("WDC2030462R214232", "WDC2030462R241396", "WDC2030462R217132"):
+            result = resolve_identifier(vin)
+            self.assertEqual(result["type_code"], "203.046")
+            self.assertEqual(result["profile"]["engine"]["code"], "M271.946")
+
+    def test_mercedes_w204_type_code(self):
+        result = resolve_identifier("WDD2042522F157989")
+        self.assertEqual(result["type_code"], "204.252")
+        self.assertEqual(result["profile"]["engine"]["code"], "M272.921")
+        self.assertIn("market badge", " ".join(result["profile"]["exact_build"]["unresolved"]))
+
+    def test_mercedes_w166_type_code_and_conflict_are_preserved(self):
+        for vin in ("WDC1660752A848050", "WDC1660752A855193"):
+            result = resolve_identifier(vin)
+            self.assertEqual(result["type_code"], "166.075")
+            self.assertEqual(result["profile"]["engine"]["code"], "M157.982")
+            self.assertEqual(result["profile"]["conflict"]["status"], "SECONDARY_SOURCE_CONFLICT")
+
+    def test_land_rover_vds_descriptor_extracts_engine_year_and_steering(self):
+        result = resolve_identifier("SALRA2AKXHA011263")
+        self.assertEqual(result["canonical_model_id"], "LAND_ROVER_DISCOVERY")
+        self.assertEqual(result["engine_candidate"], "306DT 3.0L V6 turbo-diesel")
+        self.assertEqual(result["model_year"], 2017)
+        self.assertEqual(result["steering_transmission_candidate"], "RHD automatic")
+        self.assertFalse(result["exact_build_resolved"])
+
+    def test_land_rover_related_unseen_vins_use_family_descriptor(self):
+        for vin in ("SALRA2AKXKA090313", "SALRA2BK1JA064003"):
+            result = resolve_identifier(vin)
+            self.assertEqual(result["canonical_model_id"], "LAND_ROVER_DISCOVERY")
+            self.assertEqual(result["identity_level"], "VIN_DESCRIPTOR")
+
+    def test_gp2_hyphen_space_and_compact_forms_normalize(self):
+        values = ("GP2-3121143", "gp2 3121143", "GP23121143")
+        results = [resolve_identifier(x) for x in values]
+        self.assertEqual({r["normalized"] for r in results}, {"GP23121143"})
+        self.assertTrue(all(r["canonical_model_id"] == "HONDA_FIT_SHUTTLE" for r in results))
+        self.assertTrue(all(r["status"] == "FRAME_RANGE_CONFIRMED" for r in results))
+
+    def test_gp2_published_range_boundaries(self):
+        for frame in ("GP2-3100001", "GP2-3123972"):
+            self.assertEqual(resolve_identifier(frame)["status"], "FRAME_RANGE_CONFIRMED")
+
+    def test_nt32_remains_distinct_from_hnt32_hybrid(self):
+        for frame in ("NT32-510858", "nt32 510858"):
+            result = resolve_identifier(frame)
+            self.assertEqual(result["canonical_model_id"], "NISSAN_X_TRAIL")
+            self.assertEqual(result["profile"]["engine"]["code"], "MR20DD")
+        hybrid = resolve_identifier("HNT32-510858")
+        self.assertEqual(hybrid["status"], "DISTINCT_PREFIX_NOT_ALIAS")
+        self.assertIsNone(hybrid.get("canonical_model_id"))
+
+    def test_fja300_remains_distinct_from_vja300(self):
+        result = resolve_identifier("FJA300-4057096")
+        self.assertEqual(result["canonical_model_id"], "TOYOTA_LAND_CRUISER")
+        self.assertEqual(result["profile"]["engine"]["code"], "F33A-FTV")
+        conflict = resolve_identifier("VJA300-4057096")
+        self.assertEqual(conflict["status"], "DISTINCT_PREFIX_NOT_ALIAS")
+
+    def test_subaru_sh5_returns_family_not_single_grade(self):
+        result = resolve_identifier("SH5")
+        self.assertEqual(result["canonical_model_id"], "SUBARU_FORESTER")
+        self.assertEqual(result["status"], "FAMILY_ONLY")
+        self.assertIsNone(result["profile"]["engine"]["code"])
+        self.assertFalse(result["exact_build_resolved"])
+
+    def test_normalization_does_not_accept_arbitrary_punctuation(self):
+        self.assertEqual(normalize_identifier(" gp2 - 3121143 "), "GP23121143")
+        self.assertEqual(resolve_identifier("GP2/3121143")["status"], "INVALID")
+
+    def test_invalid_standard_vins_fail_closed(self):
+        for vin in ("WBAVL32020VN7859", "WBAVL32020VN785950", "WBAIL32020VN78595", "WBAOL32020VN78595", "WBAQL32020VN78595"):
+            with self.subTest(vin=vin):
+                self.assertEqual(resolve_identifier(vin)["status"], "INVALID")
+
+    def test_invalid_or_unknown_jdm_identifiers_fail_closed(self):
+        for frame in ("NT32-ABCDEF", "GP2-123", "XYZ-123456", "HNT32-510858"):
+            with self.subTest(frame=frame):
+                self.assertNotEqual(resolve_identifier(frame).get("canonical_model_id"), "NISSAN_X_TRAIL" if frame.startswith("HNT32") else None)
+
+
+if __name__ == "__main__":
+    unittest.main()
