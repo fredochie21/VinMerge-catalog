@@ -55,6 +55,41 @@ class HondaOilFilterReferentialIntegrityTests(unittest.TestCase):
         self.assertEqual(gp2["status"], "PENDING_REVIEW")
         self.assertEqual(ze2["status"], "PENDING_REVIEW")
 
+
+    def test_bmw_and_honda_fitment_canonical_ids_resolve_to_product_records(self):
+        products = {}
+        for product_path in PRODUCTS.glob("*.json"):
+            product = read_json(product_path)
+            products[product["canonical_part_id"]] = product
+
+        audited_vehicles = {"BMW_X1", "BMW_X5", "HONDA_FIT_SHUTTLE", "HONDA_INSIGHT"}
+        audited = []
+        for fitment_path in FITMENTS.glob("*.json"):
+            fitment = read_json(fitment_path)
+            if fitment.get("vehicle_ref") in audited_vehicles:
+                audited.append(fitment)
+                self.assertIn(
+                    fitment["canonical_part_id"],
+                    products,
+                    f"{fitment_path.name} points to missing canonical product",
+                )
+        self.assertGreaterEqual(len(audited), 20)
+
+    def test_bmw_and_honda_part_number_references_resolve_to_product_records(self):
+        products = {
+            read_json(p)["canonical_part_id"]
+            for p in PRODUCTS.glob("*.json")
+        }
+        for reference_path in REFERENCES.glob("*.json"):
+            reference = read_json(reference_path)
+            canonical_id = reference.get("canonical_part_id", "")
+            if canonical_id.startswith(("BMW_", "HONDA_")):
+                self.assertIn(
+                    canonical_id,
+                    products,
+                    f"{reference_path.name} points to missing canonical product",
+                )
+
     def test_oem_reference_identity_does_not_inherit_model_specific_product_id(self):
         plc = read_json(PRODUCTS / "HONDA_OIL_FILTER_15400PLC004.json")
         rta = read_json(PRODUCTS / "HONDA_OIL_FILTER_15400RTA004.json")
