@@ -232,6 +232,148 @@
         "S20",
         "S23",
         "S24"
+      ],
+      "serial_year_ranges": [
+        {
+          "model_year": 2015,
+          "ranges": [
+            [
+              36738,
+              43286
+            ],
+            [
+              509819,
+              534396
+            ]
+          ]
+        },
+        {
+          "model_year": 2016,
+          "ranges": [
+            [
+              43287,
+              53993
+            ],
+            [
+              534397,
+              550163
+            ]
+          ]
+        },
+        {
+          "model_year": 2017,
+          "ranges": [
+            [
+              53994,
+              63389
+            ],
+            [
+              70005,
+              70007
+            ],
+            [
+              70101,
+              84581
+            ],
+            [
+              550164,
+              552192
+            ],
+            [
+              580007,
+              580008
+            ],
+            [
+              580101,
+              583620
+            ]
+          ]
+        },
+        {
+          "model_year": 2018,
+          "ranges": [
+            [
+              84582,
+              101134
+            ],
+            [
+              300001,
+              300975
+            ],
+            [
+              583621,
+              587744
+            ]
+          ]
+        },
+        {
+          "model_year": 2019,
+          "ranges": [
+            [
+              300976,
+              314506
+            ],
+            [
+              320001,
+              320003
+            ],
+            [
+              320101,
+              320136
+            ],
+            [
+              587745,
+              592216
+            ],
+            [
+              595001,
+              595097
+            ]
+          ]
+        },
+        {
+          "model_year": 2020,
+          "ranges": [
+            [
+              320137,
+              321408
+            ],
+            [
+              330001,
+              330009
+            ],
+            [
+              595096,
+              602296
+            ],
+            [
+              605001,
+              605002
+            ],
+            [
+              605101,
+              608444
+            ]
+          ]
+        },
+        {
+          "model_year": 2021,
+          "ranges": [
+            [
+              608445,
+              615363
+            ]
+          ]
+        },
+        {
+          "model_year": 2022,
+          "ranges": [
+            [
+              615364,
+              620335
+            ]
+          ]
+        }
       ]
     },
     {
@@ -621,7 +763,8 @@
       },
       "source_refs": [
         "S25",
-        "S26"
+        "S26",
+        "S39"
       ]
     },
     {
@@ -732,7 +875,9 @@
       "source_refs": [
         "S20",
         "S23",
-        "S24"
+        "S24",
+        "S36",
+        "S37"
       ]
     },
     {
@@ -786,7 +931,7 @@
       "source_refs": [
         "S21",
         "S22",
-        "S27"
+        "S38"
       ]
     }
   ],
@@ -1000,6 +1145,30 @@
       "title": "DOT Report Land Rover L462 related VIN example",
       "url": "https://dot.report/vin/SALRA2BK1JA064003",
       "scope": "Genuine related L462 VIN example; family corroboration only."
+    },
+    {
+      "id": "S36",
+      "title": "JDM History NT32 JAMA-derived chassis serial/year ranges",
+      "url": "https://jdmhistory.co.uk/specs/nissan/nt32",
+      "scope": "2015–2022 NT32 chassis serial ranges; explicitly reference information, not a build certificate."
+    },
+    {
+      "id": "S37",
+      "title": "Japanese X-Trail NT32 auction inspection sheet",
+      "url": "https://www.ntpcarmost.com/CarImg/02524678/1.pdf",
+      "scope": "Genuine held-out NT32-533100, 2016 X-Trail 20Xt / DBA-NT32 / 2.0L; auction sheet, not OEM build data."
+    },
+    {
+      "id": "S38",
+      "title": "Toyota EPC Land Cruiser 300 chassis and engine matrix",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/generation/300",
+      "scope": "FJA300 maps to F33A-FTV; VJA300 maps to V35A-FTS; 2021-present family and market catalogue distinctions."
+    },
+    {
+      "id": "S39",
+      "title": "Kenya Gazette 18 October 2019, chassis entry SH5-016121",
+      "url": "https://new.kenyalaw.org/akn/ke/officialGazette/2019-10-18/140/eng%402019-10-18/source#page=35",
+      "scope": "Genuine SH5-016121 listed as a used Subaru Forester; Kenya import/registration evidence, not engine or grade evidence."
     }
   ],
   "held_out_identifiers": [
@@ -1052,6 +1221,16 @@
       "value": "GP2-3123972",
       "role": "official MLIT published GP2 range boundary",
       "source_ref": "S17"
+    },
+    {
+      "value": "NT32-533100",
+      "role": "genuine unseen 2016 NT32 chassis from Japanese auction inspection sheet",
+      "source_ref": "S37"
+    },
+    {
+      "value": "SH5-016121",
+      "role": "genuine unseen Subaru Forester SH5 chassis from Kenya Gazette",
+      "source_ref": "S39"
     }
   ]
 }
