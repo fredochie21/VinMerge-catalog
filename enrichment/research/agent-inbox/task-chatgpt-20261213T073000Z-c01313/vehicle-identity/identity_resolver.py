@@ -42,9 +42,11 @@ def resolve_identifier(raw: str) -> dict:
         wmi, vds = value[:3], value[3:9]
         base = {
             "input": raw, "normalized": value, "identifier_type": "VIN",
-            "wmi": wmi, "vds": vds, "check_digit": value[8],
-            "model_year_code": value[9], "plant_code": value[10],
-            "serial": value[11:], "check_digit_validation": "NOT_EVALUATED_MARKET_RULE_REQUIRED",
+            "wmi": wmi, "vds_standard_4_to_8": value[3:8],
+            "manufacturer_descriptor_4_to_9": value[3:9],
+            "position_9_value": value[8], "position_10_value": value[9],
+            "position_11_value": value[10], "serial": value[11:],
+            "position_9_interpretation": "MARKET_AND_MANUFACTURER_SPECIFIC_NOT_ASSUMED_TO_BE_CHECK_DIGIT",
             "exact_build_resolved": False
         }
         for rule in _DATA["vin_type_code_rules"]:
