@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-gemini-20261214T053000Z-a1b2c3",
-  "checkpoint_id": "GEMINI-CONT-20261214-CP2",
+  "checkpoint_id": "GEMINI-CONT-20261214-CP3",
   "worker": "gemini-continuation-research",
   "repository": "fredochie21/VinMerge-catalog",
   "branch": "research/gemini-continuation-20261214",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "generated_at": "2026-12-14T06:08:00Z",
-  "status": "CHECKPOINT_2_READY_FOR_INDEPENDENT_REVIEW",
+  "generated_at": "2026-12-14T16:12:00Z",
+  "status": "CHECKPOINT_3_VEHICLE_BATCH_1_COMPLETE_QUOTA_PAUSED",
   "production_eligible": false,
   "checkpoint_metrics": {
     "cumulative_vehicle_research_records_reviewed": 50,
@@ -22,15 +22,22 @@
     "standardized_webp_total_bytes": 6882814,
     "skipped_flagged_or_unavailable_images": 4,
     "download_failures": 0,
-    "canonical_825_membership_verified": "50/50 PASS"
+    "canonical_825_membership_verified": "50/50 PASS",
+    "existing_46_wikimedia_webp_assets_preserved_verified": "46/46 PASS",
+    "ai_vehicle_reference_1600x1200_webp_generated": 10,
+    "ai_vehicle_reference_batch_1_total_bytes": 620294,
+    "ai_vehicle_reference_remaining_priority_queued": 2,
+    "pr23_component_products_indexed_for_ai_production": 110,
+    "ai_component_reference_1000x1000_webp_generated": 0,
+    "free_gemini_image_quota_status": "HTTP 429 RESOURCE_EXHAUSTED after 10 images (reset ~4h31m); zero paid services used; zero generic substitutions"
   },
   "reservation_disjointness": {
     "preserved_existing_tasks": [
-      "task-gemini-20261210T063739Z-ffe45f (RES20 Alfa/Ashok/Audi A1 — untouched)",
-      "task-gemini-20261212T151348Z-c862e3 (CV006 UD Croner & Force Urbania — untouched)",
-      "task-chatgpt-20261212T083256Z-c012ab (Secondary GPT 12 Toyota models — untouched, zero overlap)",
-      "task-chatgpt-20261212T100731Z-a3c91e (Honda 3-model config pilot — untouched, zero overlap)",
-      "task-chatgpt-20261213T073000Z-c01313 (Second GPT 9-model component assignment PR #23 — untouched, zero overlap)"
+      "task-gemini-20261210T063739Z-ffe45f (RES20 Alfa/Ashok/Audi A1 \u2014 untouched)",
+      "task-gemini-20261212T151348Z-c862e3 (CV006 UD Croner & Force Urbania \u2014 untouched)",
+      "task-chatgpt-20261212T083256Z-c012ab (Secondary GPT 12 Toyota models \u2014 untouched, zero overlap)",
+      "task-chatgpt-20261212T100731Z-a3c91e (Honda 3-model config pilot \u2014 untouched, zero overlap)",
+      "task-chatgpt-20261213T073000Z-c01313 (Second GPT 9-model component assignment PR #23 \u2014 untouched, zero overlap)"
     ],
     "overlap_count": 0
   },
@@ -45,6 +52,8 @@
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/checkpoint-007-vehicle-image-adjudication-30models-batch2.json",
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets-manifest-4x3-webp.json",
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/ATTRIBUTION.md",
-    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/manifest.json"
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/manifest.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/ai-vehicle-reference-manifest.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/ai-component-reference-manifest.json"
   ]
 }
