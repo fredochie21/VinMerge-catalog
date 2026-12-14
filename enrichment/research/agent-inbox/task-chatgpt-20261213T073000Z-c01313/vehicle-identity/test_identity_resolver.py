@@ -98,7 +98,7 @@ class VehicleIdentityResolverTests(unittest.TestCase):
     def test_invalid_or_unknown_jdm_identifiers_fail_closed(self):
         for frame in ("NT32-ABCDEF", "GP2-123", "XYZ-123456", "HNT32-510858"):
             with self.subTest(frame=frame):
-                self.assertNotEqual(resolve_identifier(frame).get("canonical_model_id"), "NISSAN_X_TRAIL" if frame.startswith("HNT32") else None)
+                self.assertIsNone(resolve_identifier(frame).get("canonical_model_id"))
 
 
 if __name__ == "__main__":
