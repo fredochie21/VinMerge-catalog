@@ -1,6 +1,9 @@
 name: VINMERGE Vehicle Identity Research Tests
 
 on:
+  push:
+    branches:
+      - "research/secondary-gpt-model-components-20261213"
   pull_request:
     types: [opened, synchronize, reopened]
     branches:
