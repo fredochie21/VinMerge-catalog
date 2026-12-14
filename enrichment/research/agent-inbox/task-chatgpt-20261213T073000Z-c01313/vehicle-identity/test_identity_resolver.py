@@ -29,6 +29,10 @@ class VehicleIdentityResolverTests(unittest.TestCase):
         result = resolve_identifier("WDD2042522F157989")
         self.assertEqual(result["type_code"], "204.252")
         self.assertEqual(result["profile"]["engine"]["code"], "M272.921")
+        self.assertEqual(result["position_9_value"], "2")
+        self.assertEqual(result["manufacturer_descriptor_4_to_9"], "204252")
+        self.assertNotIn("check_digit", result)
+        self.assertNotIn("model_year_code", result)
         self.assertIn("market badge", " ".join(result["profile"]["exact_build"]["unresolved"]))
 
     def test_mercedes_w166_type_code_and_conflict_are_preserved(self):
