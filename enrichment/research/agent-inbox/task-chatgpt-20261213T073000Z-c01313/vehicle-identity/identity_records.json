@@ -33,19 +33,20 @@
       1,
       3
     ],
-    "vds_positions_1_based": [
+    "standard_us_vds_positions_1_based": [
       4,
-      9
+      8
     ],
-    "check_digit_position_1_based": 9,
-    "model_year_code_position_1_based": 10,
-    "plant_position_1_based": 11,
+    "standard_us_check_digit_position_1_based": 9,
+    "standard_us_year_code_position_1_based": 10,
+    "standard_us_plant_position_1_based": 11,
     "serial_positions_1_based": [
       12,
       17
     ],
     "allowed_characters_regex": "^[A-HJ-NPR-Z0-9]{17}$",
-    "note": "VIN check-digit validation is deliberately not universalized: market/manufacturer-specific rules are required. Raw model-year code is retained unless a scoped manufacturer rule supports decoding."
+    "manufacturer_descriptor_note": "Manufacturer-specific type descriptors may use characters beyond the generic VDS slice, including position 9. Retain raw positions 4–9; do not assign universal check-digit, year or plant semantics across non-North-American markets.",
+    "market_rule": "Position 9 is a check digit only where the applicable jurisdiction/manufacturer VIN standard requires it. Positions 10 and 11 are not decoded as model year and plant unless a scoped manufacturer rule defines them."
   },
   "vin_type_code_rules": [
     {
