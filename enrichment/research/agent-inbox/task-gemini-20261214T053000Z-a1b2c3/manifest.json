@@ -7,8 +7,8 @@
   "branch": "research/gemini-continuation-20261214",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "generated_at": "2026-12-14T16:40:00Z",
-  "status": "CHECKPOINT_3_VALIDATED_READY_FOR_BATCH_2_AFTER_2335_EAT",
+  "generated_at": "2026-12-14T16:56:00Z",
+  "status": "CHECKPOINT_3_DEFECTS_RECORDED_PROVISIONAL_SCHEDULED_2335_EAT",
   "production_eligible": false,
   "checkpoint_metrics": {
     "cumulative_vehicle_research_records_reviewed": 50,
@@ -32,7 +32,13 @@
     "free_gemini_image_quota_status": "HTTP 429 RESOURCE_EXHAUSTED after 10 images (reset ~4h31m); zero paid services used; zero generic substitutions",
     "dds_vehicle_ingestion_manifest_assets": 10,
     "forensic_visual_review_completed": "10/10 inspected (9 PASS/PASS_WITH_MINOR_NOTES, 1 NT32 emblem refinement queued)",
-    "batch_2_continuation_prepared": "10 images (2 vehicles + 8 priority PR #23 components) scheduled after 2026-12-14T23:35:00+03:00 (EAT)"
+    "batch_2_continuation_prepared": "10 images (2 vehicles + 8 priority PR #23 components) scheduled after 2026-12-14T23:35:00+03:00 (EAT)",
+    "ai_vehicle_release_approved_count": 0,
+    "ai_vehicle_provisional_acceptance_candidates": 10,
+    "ai_vehicle_with_zero_known_defects": 1,
+    "ai_vehicle_with_recorded_specification_defects": 9,
+    "recorded_non_info_specification_defects": 14,
+    "continuation_scheduled_eat": "2026-12-14T23:36:00+03:00 (after 23:35 EAT gate; free quota only)"
   },
   "reservation_disjointness": {
     "preserved_existing_tasks": [

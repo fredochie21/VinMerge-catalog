@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_id": "task-gemini-20261214T053000Z-a1b2c3",
   "checkpoint_id": "GEMINI-CONT-20261214-CP3",
-  "generated_at": "2026-12-14T16:40:00Z",
+  "generated_at": "2026-12-14T16:56:00Z",
   "production_eligible": false,
   "asset_class": "AI_GENERATED_VEHICLE_REFERENCE_IMAGERY",
   "explicit_ai_disclaimer": "All assets listed in this manifest are AI-generated studio reference images created exclusively using free Gemini capabilities for catalog visual standardization and research review. They are NOT OEM photographs, carry no implied OEM endorsement or verified fitment, and remain production_eligible: false pending founder/independent approval.",
@@ -12,22 +12,36 @@
     "integrity_verified": "46/46 SHA-256 and dimensions verified untouched"
   },
   "target_standard": {
-    "format": "webp",
+    "target_markets": [
+      "Kenya-relevant RHD",
+      "JDM",
+      "UK/ECE"
+    ],
+    "preserve_chassis_generation_body_exterior": true,
+    "background": "#FFFFFF",
+    "aspect_ratio": "4:3",
     "width_px": 1600,
     "height_px": 1200,
-    "aspect_ratio": "4:3",
-    "background": "#FFFFFF",
+    "format": "webp",
     "perspective": "consistent front three-quarter left",
     "no_registration_plates": true,
     "no_people": true,
     "no_watermarks": true,
+    "no_distorted_manufacturer_badges": true,
+    "explicit_ai_vehicle_reference_label_required": true,
+    "release_approval_policy": "Images with known specification defects MUST NOT be classified as release-approved; retain as PROVISIONAL_ACCEPTANCE_CANDIDATE pending correction and independent review.",
     "paid_services_used": false
   },
   "counts": {
     "priority_vehicles_requested": 12,
     "completed_and_validated_batch_1": 10,
     "pending_after_free_quota_reset": 2,
-    "total_bytes_batch_1": 620294
+    "total_bytes_batch_1": 620294,
+    "release_approved": 0,
+    "provisional_acceptance_candidates": 10,
+    "assets_with_zero_known_specification_defects": 1,
+    "assets_with_known_specification_defects": 9,
+    "recorded_non_info_specification_defects": 14
   },
   "quota_limitation_notice": {
     "status": "FREE_GEMINI_IMAGE_QUOTA_EXHAUSTED_AFTER_BATCH_1",
@@ -86,10 +100,26 @@
       "format": "webp",
       "output_bytes": 60960,
       "output_sha256": "73a94025f0837d3c1c8180a70803c9d0135b3dde11ed54503068058b2df63fff",
-      "visual_review_status": "PASSED",
-      "visual_review_notes": "PASS (Strong SH5 match): Unmistakable 3rd-gen SH5 (2008-2012) boxy upright SUV body, flared arches, raised silver roof rails, rear roof whip antenna, smooth non-scoop NA hood, 5-spoke alloys, round fog pods, pure #FFFFFF background, zero plates/people/watermarks. Minor notes: depicts 2011-2012 SH facelift slatted grille and mirror repeaters (authentic SH5); cabin shows LHD steering wheel.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Strong 3rd-gen SH5 body/arches/non-scoop NA hood/pure #FFFFFF compliance, zero plates/watermarks. Recorded defect: LHD steering wheel instead of Kenya-relevant JDM RHD (queued under Priority 5).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
+          "severity": "MINOR",
+          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant JDM/RHD configuration.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        },
+        {
+          "defect_code": "SUB_ERA_FACELIFT_VARIANCE_NOTE",
+          "severity": "INFO",
+          "description": "Depicts 2011-2012 SH facelift slatted grille and mirror-integrated turn repeaters (authentic SH5 chassis; noted vs 2008-2010 pre-facelift grille).",
+          "remediation_priority": "OPTIONAL_PRESERVE_SH5_ACCURACY"
+        }
+      ]
     },
     {
       "canonical_model_id": "BMW_X1",
@@ -140,10 +170,20 @@
       "format": "webp",
       "output_bytes": 58014,
       "output_sha256": "3f011be16c057da66b387a06a48acf0e7878d59f472f3c27debb65a920ae654d",
-      "visual_review_status": "PASSED",
-      "visual_review_notes": "PASS (High E84 accuracy): Authentic pre-LCI E84 (2009-2012) long-hood crossover proportions, upright twin kidney grille, eyebrow headlights, high-cheek round fog lamps, pre-LCI black/silver front lower lip, fender-mounted side repeater, Hofmeister kink, satin roof rails, clean BMW roundels, pure #FFFFFF background, zero plates/people/watermarks. Minor note: cabin shows LHD steering wheel.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate pre-LCI E84 exterior, fender repeater, kidney grille, pure #FFFFFF, zero plates/watermarks. Recorded defect: LHD steering wheel instead of RHD (queued under Priority 5).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
+          "severity": "MINOR",
+          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant UK/ECE/JDM RHD configuration.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        }
+      ]
     },
     {
       "canonical_model_id": "BMW_X5",
@@ -194,10 +234,26 @@
       "format": "webp",
       "output_bytes": 59078,
       "output_sha256": "79298a001618b7d2def54dc8917d67d86c96f06b5fe2b7193835f493c2be484b",
-      "visual_review_status": "PASSED",
-      "visual_review_notes": "PASS (High E70 accuracy): Authentic pre-LCI E70 (2007-2010) muscular SUV proportions, wide twin kidney grille, dual-projector headlights, high-mounted round fog lamps above horizontal silver intake bars, black wheel-arch cladding, twin-5-spoke alloys, clean BMW roundels, pure #FFFFFF background, zero plates/people/watermarks. Minor regional notes: includes US-spec vertical amber front bumper side reflector and LHD cabin.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate pre-LCI E70 body/grille/high fogs/pure #FFFFFF, zero plates/watermarks. Recorded defects: US-spec amber bumper side reflector and LHD cabin instead of UK/ECE/JDM RHD (queued under Priority 5).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "REGIONAL_US_AMBER_REFLECTOR_DISCREPANCY",
+          "severity": "MODERATE",
+          "description": "North American/US-spec vertical amber front bumper side reflector present instead of clean UK/ECE/JDM bumper.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        },
+        {
+          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
+          "severity": "MINOR",
+          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant UK/ECE/JDM RHD configuration.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        }
+      ]
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
@@ -248,10 +304,20 @@
       "format": "webp",
       "output_bytes": 63798,
       "output_sha256": "fcdf0f7e3683d1911b50131c5f96fedb8aa01608119937a02717962a6b87914e",
-      "visual_review_status": "PASSED",
-      "visual_review_notes": "PASS (High S204 Estate accuracy): Clearly differentiated 5-door Estate / T-Modell (S204 pre-facelift, 2008-2011) with long flat wagon roofline, elongated D-pillar quarter glass, roof rails, sharp pre-facelift W204 headlights, round lower fogs, Avantgarde large-star grille, pure #FFFFFF background, zero plates/people/watermarks. Minor notes: Avantgarde trim grille (vs Elegance standing star); cabin shows LHD steering wheel.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate pre-facelift S204 5-door Estate/T-Modell body, Avantgarde grille, pure #FFFFFF, zero plates/watermarks. Recorded defect: LHD steering wheel instead of RHD (queued under Priority 5).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
+          "severity": "MINOR",
+          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant UK/ECE/JDM RHD configuration.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        }
+      ]
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
@@ -302,10 +368,20 @@
       "format": "webp",
       "output_bytes": 70520,
       "output_sha256": "3879ad830e82e786d0565e430b30907c5f4b142d6e16d24a0efd15597e339421",
-      "visual_review_status": "PASSED",
-      "visual_review_notes": "PASS (Excellent W203 Sedan accuracy): Spot-on facelift W203 4-door Sedan (2004-2007) with unmistakable clear-lens twin-oval peanut headlights, standing hood star, 3-slat chrome grille, Elegance chrome bumper rubbing strip, 3-bar lower intake with round fog lamps, clean 4-door sedan roofline, pure #FFFFFF background, zero plates/people/watermarks. Minor note: cabin shows LHD steering wheel.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate facelift W203 4-door Sedan, twin-oval clear headlights, standing hood star, pure #FFFFFF, zero plates/watermarks. Recorded defect: LHD steering wheel instead of RHD (queued under Priority 5).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
+          "severity": "MINOR",
+          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant UK/ECE/JDM RHD configuration.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        }
+      ]
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_GLE",
@@ -356,10 +432,32 @@
       "format": "webp",
       "output_bytes": 70128,
       "output_sha256": "8a9dd7e833bf2e36a16ef6cb4c4b76cd01381c8e37219fb39b81101692cd08c6",
-      "visual_review_status": "PASSED",
-      "visual_review_notes": "PASS (Strong W166 GLE SUV family match): Clearly W166 5-door GLE SUV (2015-2018, not C292 Coupe or pre-facelift ML) with signature thick forward-sloping C-pillar and wraparound rear glass, swept LED headlights, hood vents, AMG-Line styling, pure #FFFFFF background, zero plates/people/watermarks. Minor trim/regional notes: depicts GLE AMG-Line twin-louvre grille/apron (not full GLE 63 S 166.075 single-blade aero kit); shows US-spec amber headlight corner marker and LHD cabin.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate W166 5-door GLE SUV silhouette and forward-sloping C-pillar, pure #FFFFFF, zero plates/watermarks. Recorded defects: US amber headlight corner, LHD cabin, and AMG-Line vs GLE 63 S trim variance (queued under Priority 5).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "REGIONAL_US_AMBER_HEADLIGHT_MARKER_DISCREPANCY",
+          "severity": "MODERATE",
+          "description": "US-spec amber outer headlight corner marker present instead of clean UK/ECE/JDM clear corner lamp.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        },
+        {
+          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
+          "severity": "MINOR",
+          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant UK/ECE/JDM RHD configuration.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        },
+        {
+          "defect_code": "TRIM_AERO_VARIANCE_GLE_AMG_LINE_VS_63S",
+          "severity": "MINOR",
+          "description": "Depicts GLE AMG-Line twin-louvre grille/apron rather than specific GLE 63 S (166.075) single-blade AMG apron.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        }
+      ]
     },
     {
       "canonical_model_id": "HONDA_FIT_SHUTTLE",
@@ -410,10 +508,26 @@
       "format": "webp",
       "output_bytes": 62288,
       "output_sha256": "af57fbeb70efb8750050f675dc11cfb5d72cd6e1f4df437f1eba8ab429f64dd9",
-      "visual_review_status": "PASSED_WITH_MINOR_NOTES",
-      "visual_review_notes": "PASS WITH MINOR NOTES (Strong GP2 vs GG7 chassis separation): Authentic JDM RHD Fit Shuttle extended-tail 5-door wagon with GP2 Hybrid translucent blue-tinted upper grille bar, blue-accented headlight bezels, and front fog lamps, pure #FFFFFF background, zero plates/people/watermarks. Minor defects flagged for optional post-reset refinement: (1) tiny front fender HYBRID badge has slightly garbled micro-text on close zoom; (2) raised roof rails shown whereas standard JDM GP2 normally has a smooth roof.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Authentic JDM RHD cabin and GP2 blue-accented hybrid grille/headlights, pure #FFFFFF, zero plates/watermarks. Recorded defects: non-standard raised roof rails and slightly distorted fender HYBRID badge text (queued under Priority 4).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "EXTERIOR_ROOF_RAILS_DISCREPANCY",
+          "severity": "MODERATE",
+          "description": "Raised silver roof rails rendered on GP2 whereas standard JDM Fit Shuttle Hybrid GP2 has a smooth roof.",
+          "remediation_priority": "POST_RESET_PRIORITY_4"
+        },
+        {
+          "defect_code": "DISTORTED_FENDER_HYBRID_BADGE_MICROTEXT",
+          "severity": "MODERATE",
+          "description": "Front fender rectangular HYBRID badge contains slightly distorted micro-text on close inspection.",
+          "remediation_priority": "POST_RESET_PRIORITY_4"
+        }
+      ]
     },
     {
       "canonical_model_id": "HONDA_FIT_SHUTTLE",
@@ -464,10 +578,13 @@
       "format": "webp",
       "output_bytes": 57640,
       "output_sha256": "3d4ce9a82e0d751f8a93229baefd57a4c5d8d804a0ad2da6cefe347ac664bc1e",
-      "visual_review_status": "PASSED",
-      "visual_review_notes": "PASS (Strong GG7 petrol distinction): Authentic JDM RHD Fit Shuttle GG7 extended-tail 5-door petrol wagon with matte dark slatted non-hybrid grille (zero blue tint), clear halogen headlights, blank fog-lamp covers, smooth roof without rails, pure #FFFFFF background, zero plates/people/watermarks. Cleanly differentiated side-by-side from GP2 Hybrid.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_NO_KNOWN_DEFECTS",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (ZERO KNOWN SPECIFICATION DEFECTS; AWAITING INDEPENDENT REVIEW): Authentic JDM RHD cabin, Fit Shuttle GG7 extended-tail petrol wagon body, dark slatted non-hybrid grille, smooth roof, clean H emblem, pure #FFFFFF, zero plates/people/watermarks.",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": []
     },
     {
       "canonical_model_id": "HONDA_INSIGHT",
@@ -518,10 +635,20 @@
       "format": "webp",
       "output_bytes": 56342,
       "output_sha256": "efa9332e8eeb819f696eb148c60a24368523120a2f42522a9ffe1257c83e4403",
-      "visual_review_status": "PASSED",
-      "visual_review_notes": "PASS (High ZE2 liftback accuracy): Unmistakable 2nd-gen Honda Insight ZE2 (2009-2011) Kammback 5-door aerodynamic wedge liftback cleanly separated from Fit Shuttle GP2/GG7 wagons; narrow blue-accented projector headlights, 3-slat horizontal grille, triangular lower bumper lamp pockets, rising lower door crease, pure #FFFFFF background, zero plates/people/watermarks. Minor note: cabin shows LHD steering wheel rather than JDM RHD.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate 2nd-gen ZE2 Kammback liftback silhouette and fascia, pure #FFFFFF, zero plates/watermarks. Recorded defect: LHD steering wheel instead of JDM RHD (queued under Priority 5).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
+          "severity": "MINOR",
+          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant JDM RHD configuration.",
+          "remediation_priority": "POST_RESET_PRIORITY_5"
+        }
+      ]
     },
     {
       "canonical_model_id": "NISSAN_X_TRAIL",
@@ -572,10 +699,26 @@
       "format": "webp",
       "output_bytes": 61526,
       "output_sha256": "42e6d31e607c8068324e81d591fbc60e46188c2093f932861be1fbcbd42fbd45",
-      "visual_review_status": "PASSED_WITH_MINOR_REFINEMENT_QUEUED",
-      "visual_review_notes": "CONDITIONALLY PASSED (Refinement queued after quota reset): Accurate pre-facelift 3rd-gen Nissan X-Trail NT32/T32 (2013-2017) body, V-Motion grille, boomerang DRLs, round fog pods, silver roof rails, black lower cladding, pure #FFFFFF studio backdrop, zero plates/people/watermarks. Confirmed defect: front grille emblem micro-text reads garbled 'HESAN' instead of 'NISSAN' (and LHD cabin); queued for regeneration after free Gemini image quota resets.",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate pre-facelift T32/NT32 body and pure #FFFFFF studio backdrop, zero plates/watermarks. Recorded defects: MAJOR distorted front grille badge ('HESAN') and LHD cabin (queued under Priority 3).",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
-      "production_eligible": false
+      "production_eligible": false,
+      "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
+      "release_approved": false,
+      "known_specification_defects": [
+        {
+          "defect_code": "DISTORTED_MANUFACTURER_BADGE_TEXT",
+          "severity": "MAJOR",
+          "description": "Front grille emblem lettering is distorted ('HESAN' instead of 'NISSAN'). Violates no-distorted-badges standard.",
+          "remediation_priority": "POST_RESET_PRIORITY_3"
+        },
+        {
+          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
+          "severity": "MINOR",
+          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant JDM RHD configuration.",
+          "remediation_priority": "POST_RESET_PRIORITY_3"
+        }
+      ]
     }
   ],
   "queued_next_batch_vehicles": [
@@ -620,5 +763,51 @@
       "status": "OPTIONAL_REFINEMENT_AWAITING_FREE_QUOTA_RESET"
     }
   ],
-  "visual_audit_completed_at": "2026-12-14T16:35:00Z"
+  "visual_audit_completed_at": "2026-12-14T16:35:00Z",
+  "release_approved_count": 0,
+  "provisional_acceptance_policy": "No asset with known specification defects is classified as release-approved. All 10 Batch 1 assets are retained as PROVISIONAL_ACCEPTANCE_CANDIDATE (production_eligible: false) pending defect remediation and independent approval.",
+  "post_quota_reset_priorities": [
+    {
+      "priority": 1,
+      "target": "TOYOTA_LAND_CRUISER (FJA300)",
+      "action": "Generate missing RHD/JDM/ECE vehicle reference image",
+      "batch": "post_reset_batch_2"
+    },
+    {
+      "priority": 2,
+      "target": "LAND_ROVER_DISCOVERY (L462)",
+      "action": "Generate missing RHD/UK-ECE vehicle reference image",
+      "batch": "post_reset_batch_2"
+    },
+    {
+      "priority": 3,
+      "target": "NISSAN_X_TRAIL (NT32)",
+      "action": "Regenerate to fix distorted 'HESAN' front emblem and convert to RHD JDM spec",
+      "batch": "post_reset_batch_2"
+    },
+    {
+      "priority": 4,
+      "target": "HONDA_FIT_SHUTTLE (GP2)",
+      "action": "Regenerate with smooth roof (no raised roof rails) and clean/absent distorted fender HYBRID micro-text (RHD JDM)",
+      "batch": "post_reset_batch_2"
+    },
+    {
+      "priority": 5,
+      "target": "E70, W166, SH5, E84, S204, W203, ZE2",
+      "action": "Correct regional US amber markers (E70, W166) and standardize Kenya-relevant RHD/JDM/UK-ECE configurations",
+      "batch": "post_reset_batch_2_and_3"
+    },
+    {
+      "priority": 6,
+      "target": "8 Priority PR #23 Components",
+      "action": "Generate 1000x1000 WebP unbranded AI component references (MANN HU 514 x, Blue Print ADBP750041, KYB 333495, HU 815/2 x, C 3397, CUK 26 028-2, Brembo P50102N, DENSO SKJ20DR-M13)",
+      "batch": "post_reset_batch_3"
+    },
+    {
+      "priority": 7,
+      "target": "825-Model Progressive Population",
+      "action": "Expand progressively across 110 PR #23 products and 825-model catalogue reusing canonical component identifiers",
+      "batch": "post_reset_batch_3_onward"
+    }
+  ]
 }
