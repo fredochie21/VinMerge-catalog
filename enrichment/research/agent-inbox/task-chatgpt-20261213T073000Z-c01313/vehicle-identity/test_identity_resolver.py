@@ -17,6 +17,9 @@ class VehicleIdentityResolverTests(unittest.TestCase):
             result = resolve_identifier(vin)
             self.assertEqual(result["canonical_model_id"], "BMW_X5")
             self.assertEqual(result["type_code"], "FE82")
+            self.assertEqual(result["profile"]["engine"]["code"], "N62N")
+            self.assertEqual(result["profile"]["non_equivalent_engine_candidate"]["code"], "N62B48B")
+            self.assertEqual(result["profile"]["non_equivalent_engine_candidate"]["status"], "NOT_EQUIVALENT_UNPROVEN")
             self.assertFalse(result["exact_build_resolved"])
 
     def test_mercedes_w203_type_code_not_exact_vin_allowlist(self):
