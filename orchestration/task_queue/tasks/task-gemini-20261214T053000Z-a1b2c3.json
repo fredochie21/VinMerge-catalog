@@ -1,0 +1,59 @@
+{
+  "task_id": "task-gemini-20261214T053000Z-a1b2c3",
+  "status": "awaiting_review",
+  "agent_id": "gemini",
+  "model_ids": [
+    "TOYOTA_COROLLA_FIELDER",
+    "TOYOTA_COROLLA_AXIO",
+    "TOYOTA_ALLION",
+    "TOYOTA_PROBOX",
+    "TOYOTA_HARRIER",
+    "TOYOTA_RAV4",
+    "TOYOTA_HILUX",
+    "TOYOTA_LAND_CRUISER_PRADO",
+    "SUBARU_FORESTER",
+    "SUBARU_IMPREZA",
+    "SUBARU_XV_CROSSTREK",
+    "SUBARU_OUTBACK",
+    "MAZDA_CX_5",
+    "MAZDA_DEMIO_MAZDA2",
+    "MAZDA_AXELA_MAZDA3",
+    "MITSUBISHI_OUTLANDER",
+    "MITSUBISHI_PAJERO_SPORT",
+    "SUZUKI_SWIFT",
+    "HONDA_FIT_JAZZ",
+    "HONDA_VEZEL_HR_V"
+  ],
+  "slices": [
+    "specs_configuration",
+    "fluids_engine_trans",
+    "fluids_coolant",
+    "imagery_rights_cleared"
+  ],
+  "created_at": "2026-12-14T05:30:00Z",
+  "claimed_at": "2026-12-14T05:30:00Z",
+  "checkpoint_at": "2026-12-14T05:40:00Z",
+  "completed_at": null,
+  "retry_count": 0,
+  "max_retries": 3,
+  "cooldown_until": null,
+  "checkpoint": {
+    "completed_model_ids": [],
+    "next_model_index": 20,
+    "partial_evidence": {
+      "vehicle_research_records_reviewed": 20,
+      "toyota_supplementary_config_records": 8,
+      "manufacturer_spec_enrichment_records": 12,
+      "maintenance_fluid_gaps_addressed": 6,
+      "vehicle_image_records_adjudicated": 20,
+      "vehicle_images_commercially_eligible_clean_or_noted": 18,
+      "vehicle_images_flagged_or_rejected_for_replacement": 2,
+      "canonical_825_membership_verified": "20/20 PASS"
+    }
+  },
+  "evidence_branch": "research/gemini-continuation-20261214",
+  "evidence_commit": null,
+  "review_required": true,
+  "failure_reason": null,
+  "output_artifact": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/manifest.json"
+}

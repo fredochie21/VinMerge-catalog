@@ -1,0 +1,746 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-gemini-20261214T053000Z-a1b2c3",
+  "checkpoint_id": "GEMINI-CONT-20261214-002-SPEC12",
+  "workstream": "A_manufacturer_vehicle_spec_enrichment",
+  "generated_at": "2026-12-14T05:40:00Z",
+  "branch": "research/gemini-continuation-20261214",
+  "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
+  "production_eligible_global": false,
+  "record_count": 12,
+  "records": [
+    {
+      "record_id": "VM-GEM-20261214-SPEC-009",
+      "canonical_model_id": "SUBARU_FORESTER",
+      "make": "SUBARU",
+      "model": "Forester",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)",
+        "Australia"
+      ],
+      "generation": "SJ (4th Gen, 2012–2018) & SK (5th Gen, 2018–2024)",
+      "chassis_frame_codes": [
+        "SJ5",
+        "SJG",
+        "SK9",
+        "SKE",
+        "SK5"
+      ],
+      "wmi_prefixes": [
+        "JF1",
+        "JF2"
+      ],
+      "configurations": [
+        {
+          "frame_code": "SJ5",
+          "drivetrain": "Symmetrical AWD",
+          "engine_code": "FB20 (2.0L Boxer NA)",
+          "displacement_cc": 1995,
+          "max_power": "109 kW (148 PS) @ 6,200 rpm",
+          "max_torque": "196 Nm @ 4,200 rpm",
+          "transmission": "Lineartronic CVT (TR580) / 6MT"
+        },
+        {
+          "frame_code": "SK9",
+          "drivetrain": "Symmetrical AWD",
+          "engine_code": "FB25 (2.5L Direct-Injection Boxer)",
+          "displacement_cc": 2498,
+          "max_power": "136 kW (184 PS) @ 5,800 rpm",
+          "max_torque": "239 Nm @ 4,400 rpm",
+          "transmission": "Lineartronic CVT (TR580)"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Subaru Japan — Forester Official Lineup & Specifications",
+          "url": "https://www.subaru.jp/forester/forester/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Subaru Australia — Forester Technical Specifications",
+          "url": "https://www.subaru.com.au/forester",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "SJG FA20 DIT Turbo (TR690 High-Torque CVT) vs SKE e-Boxer exact sub-trim weights"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-010",
+      "canonical_model_id": "SUBARU_IMPREZA",
+      "make": "SUBARU",
+      "model": "Impreza",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)"
+      ],
+      "generation": "GJ/GP (4th Gen, 2011–2016) & GK/GT (5th Gen, 2016–2023)",
+      "chassis_frame_codes": [
+        "GP2",
+        "GP3",
+        "GP6",
+        "GP7",
+        "GJ2",
+        "GJ7",
+        "GT2",
+        "GT3",
+        "GT6",
+        "GT7"
+      ],
+      "wmi_prefixes": [
+        "JF1"
+      ],
+      "configurations": [
+        {
+          "frame_code": "GP2 / GP3",
+          "drivetrain": "FF (GP2) / AWD (GP3)",
+          "engine_code": "FB16 (1.6L Boxer NA)",
+          "displacement_cc": 1599,
+          "max_power": "85 kW (115 PS) @ 5,600 rpm",
+          "max_torque": "148 Nm @ 4,000 rpm",
+          "transmission": "Lineartronic CVT (TR580) / 5MT"
+        },
+        {
+          "frame_code": "GP7 / GT7",
+          "drivetrain": "Symmetrical AWD",
+          "engine_code": "FB20 (2.0L Boxer; DI on GT7)",
+          "displacement_cc": 1995,
+          "max_power": "110 kW (GP7) / 113 kW (154 PS, GT7)",
+          "max_torque": "196 Nm",
+          "transmission": "Lineartronic CVT (TR580)"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Subaru Japan — Impreza Official Specifications",
+          "url": "https://www.subaru.jp/impreza/impreza/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "GPE Hybrid (2015–2016) motor/battery pack exact spec"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-011",
+      "canonical_model_id": "SUBARU_XV_CROSSTREK",
+      "make": "SUBARU",
+      "model": "XV / Crosstrek",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)",
+        "Australia"
+      ],
+      "generation": "GP (1st Gen XV, 2012–2017) & GT (2nd Gen XV, 2017–2023)",
+      "chassis_frame_codes": [
+        "GP7",
+        "GPE",
+        "GT3",
+        "GT7",
+        "GTE"
+      ],
+      "wmi_prefixes": [
+        "JF1"
+      ],
+      "configurations": [
+        {
+          "frame_code": "GP7",
+          "drivetrain": "Symmetrical AWD",
+          "engine_code": "FB20 (2.0L Boxer NA)",
+          "displacement_cc": 1995,
+          "max_power": "110 kW (150 PS) @ 6,200 rpm",
+          "max_torque": "196 Nm @ 4,200 rpm",
+          "transmission": "Lineartronic CVT (TR580)"
+        },
+        {
+          "frame_code": "GT7 / GTE",
+          "drivetrain": "Symmetrical AWD",
+          "engine_code": "FB20 DI (GT7) / FB20 e-Boxer (GTE)",
+          "displacement_cc": 1995,
+          "max_power": "113 kW (154 PS, GT7) / 107 kW + 10 kW motor (GTE)",
+          "max_torque": "196 Nm (GT7) / 188 Nm engine (GTE)",
+          "transmission": "Lineartronic CVT (TR580)"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Subaru Global — XV / Crosstrek Model Information",
+          "url": "https://www.subaru-global.com/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Subaru Australia — XV / Crosstrek Specifications",
+          "url": "https://www.subaru.com.au/crosstrek",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "GT3 1.6L FB16 JDM entry grade exact curb weight & tyre sizes"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-012",
+      "canonical_model_id": "SUBARU_OUTBACK",
+      "make": "SUBARU",
+      "model": "Outback",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM Legacy Outback)",
+        "Kenya / East Africa (RHD Import)",
+        "Australia"
+      ],
+      "generation": "BS (5th Gen, 2014–2021) & BT (6th Gen, 2021–present)",
+      "chassis_frame_codes": [
+        "BS9",
+        "BT5"
+      ],
+      "wmi_prefixes": [
+        "JF1",
+        "JF2"
+      ],
+      "configurations": [
+        {
+          "frame_code": "BS9",
+          "drivetrain": "Symmetrical AWD",
+          "engine_code": "FB25 (2.5L Boxer NA)",
+          "displacement_cc": 2498,
+          "max_power": "129 kW (175 PS) @ 5,800 rpm",
+          "max_torque": "235 Nm @ 4,000 rpm",
+          "transmission": "Lineartronic CVT (TR580)"
+        },
+        {
+          "frame_code": "BT5",
+          "drivetrain": "Symmetrical AWD",
+          "engine_code": "CB18 (1.8L DIT Turbo Boxer, JDM)",
+          "displacement_cc": 1795,
+          "max_power": "130 kW (177 PS) @ 5,200–5,600 rpm",
+          "max_torque": "300 Nm @ 1,600–3,600 rpm",
+          "transmission": "Lineartronic CVT"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Subaru Japan — Legacy Outback Official Specifications",
+          "url": "https://www.subaru.jp/legacy/outback/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Subaru Australia — Outback Specifications",
+          "url": "https://www.subaru.com.au/outback",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "Export BT9 FB25D 2.5L vs JDM BT5 CB18 1.8T regional gear ratio differences"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-013",
+      "canonical_model_id": "MAZDA_CX_5",
+      "make": "MAZDA",
+      "model": "CX-5",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)",
+        "Global"
+      ],
+      "generation": "KE (1st Gen, 2012–2017) & KF (2nd Gen, 2017–present)",
+      "chassis_frame_codes": [
+        "KEEFW",
+        "KEEAW",
+        "KE2FW",
+        "KE2AW",
+        "KFEP",
+        "KF5P",
+        "KF2P"
+      ],
+      "wmi_prefixes": [
+        "JMZ",
+        "JM0",
+        "JM3"
+      ],
+      "configurations": [
+        {
+          "frame_code": "KEEFW / KFEP",
+          "drivetrain": "FF (2WD) / i-ACTIV AWD",
+          "engine_code": "PE-VPS (SKYACTIV-G 2.0L Petrol)",
+          "displacement_cc": 1997,
+          "max_power": "114–115 kW (155–156 PS) @ 6,000 rpm",
+          "max_torque": "196–199 Nm @ 4,000 rpm",
+          "transmission": "SKYACTIV-Drive 6-speed Automatic (FW6A-EL)"
+        },
+        {
+          "frame_code": "KE2FW / KE2AW / KF2P",
+          "drivetrain": "FF (2WD) / i-ACTIV AWD",
+          "engine_code": "SH-VPTS (SKYACTIV-D 2.2L Twin-Turbo Diesel)",
+          "displacement_cc": 2188,
+          "max_power": "129 kW (175 PS, KE) / 140 kW (190 PS, KF)",
+          "max_torque": "420 Nm (KE) / 450 Nm (KF) @ 2,000 rpm",
+          "transmission": "SKYACTIV-Drive 6-speed Automatic (GW6A-EL) / 6MT"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Mazda Japan — CX-5 Official Specifications",
+          "url": "https://www.mazda.co.jp/cars/cx-5/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Mazda Global — CX-5 Owner's Manual & Technical Documentation",
+          "url": "https://www.mazda.com/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "PY-VPS 2.5L NA and PY-VPTS 2.5T (KF5P) JDM vs export octane/output matrix"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-014",
+      "canonical_model_id": "MAZDA_DEMIO_MAZDA2",
+      "make": "MAZDA",
+      "model": "Demio / Mazda2",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)"
+      ],
+      "generation": "DJ (4th Gen, 2014–present)",
+      "chassis_frame_codes": [
+        "DJ3FS",
+        "DJ3AS",
+        "DJ5FS",
+        "DJ5AS",
+        "DJLFS",
+        "DJLAS"
+      ],
+      "wmi_prefixes": [
+        "JMZ",
+        "JM0"
+      ],
+      "configurations": [
+        {
+          "frame_code": "DJ3FS",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "P3-VPS (SKYACTIV-G 1.3L Petrol)",
+          "displacement_cc": 1299,
+          "max_power": "68 kW (92 PS) @ 6,000 rpm",
+          "max_torque": "121 Nm @ 4,000 rpm",
+          "transmission": "SKYACTIV-Drive 6AT / 5MT"
+        },
+        {
+          "frame_code": "DJLFS",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "P5-VPS (SKYACTIV-G 1.5L Petrol)",
+          "displacement_cc": 1496,
+          "max_power": "81 kW (110 PS) @ 6,000 rpm",
+          "max_torque": "141–142 Nm @ 4,000 rpm",
+          "transmission": "SKYACTIV-Drive 6AT / 6MT"
+        },
+        {
+          "frame_code": "DJ5FS",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "S5-DPTS (SKYACTIV-D 1.5L Turbo Diesel)",
+          "displacement_cc": 1498,
+          "max_power": "77 kW (105 PS) @ 4,000 rpm",
+          "max_torque": "250 Nm (6AT) / 220 Nm (6MT)",
+          "transmission": "SKYACTIV-Drive 6AT / 6MT"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Mazda Japan — Mazda2 (Demio DJ) Official Specifications",
+          "url": "https://www.mazda.co.jp/cars/mazda2/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "2019 Demio-to-Mazda2 JDM badge transition exact frame serial cutoff"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-015",
+      "canonical_model_id": "MAZDA_AXELA_MAZDA3",
+      "make": "MAZDA",
+      "model": "Axela / Mazda3",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)"
+      ],
+      "generation": "BM/BY (3rd Gen, 2013–2019) & BP (4th Gen, 2019–present)",
+      "chassis_frame_codes": [
+        "BM5FS",
+        "BM5FP",
+        "BMEFS",
+        "BM2FS",
+        "BYEFP",
+        "BP5P",
+        "BPFP"
+      ],
+      "wmi_prefixes": [
+        "JMZ",
+        "JM0",
+        "JM1"
+      ],
+      "configurations": [
+        {
+          "frame_code": "BM5FS / BM5FP",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "P5-VPS (SKYACTIV-G 1.5L Petrol)",
+          "displacement_cc": 1496,
+          "max_power": "82 kW (111 PS) @ 6,000 rpm",
+          "max_torque": "144 Nm @ 3,500 rpm",
+          "transmission": "SKYACTIV-Drive 6AT / 6MT"
+        },
+        {
+          "frame_code": "BM2FS",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "SH-VPTR (SKYACTIV-D 2.2L Diesel)",
+          "displacement_cc": 2188,
+          "max_power": "129 kW (175 PS) @ 4,500 rpm",
+          "max_torque": "420 Nm @ 2,000 rpm",
+          "transmission": "SKYACTIV-Drive 6AT / 6MT"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Mazda Japan — Mazda3 Official Specifications",
+          "url": "https://www.mazda.co.jp/cars/mazda3/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "BYEFP Hybrid (PE-VPH + Toyota THS-II licensed E-CVT) exact transaxle fluid/capacity confirmation"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-016",
+      "canonical_model_id": "MITSUBISHI_OUTLANDER",
+      "make": "MITSUBISHI",
+      "model": "Outlander",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)",
+        "Australia"
+      ],
+      "generation": "GF / GG (3rd Gen, 2012–2021)",
+      "chassis_frame_codes": [
+        "GF7W",
+        "GF8W",
+        "GG2W",
+        "GG3W"
+      ],
+      "wmi_prefixes": [
+        "JMB",
+        "JA4"
+      ],
+      "configurations": [
+        {
+          "frame_code": "GF7W",
+          "drivetrain": "2WD (FF)",
+          "engine_code": "4J11 (2.0L MIVEC SOHC)",
+          "displacement_cc": 1998,
+          "max_power": "110 kW (150 PS) @ 6,000 rpm",
+          "max_torque": "190 Nm @ 4,200 rpm",
+          "transmission": "INVECS-III CVT (Jatco JF016E)"
+        },
+        {
+          "frame_code": "GF8W",
+          "drivetrain": "4WD",
+          "engine_code": "4J12 (2.4L MIVEC SOHC)",
+          "displacement_cc": 2359,
+          "max_power": "124 kW (169 PS) @ 6,000 rpm",
+          "max_torque": "220 Nm @ 4,200 rpm",
+          "transmission": "INVECS-III CVT"
+        },
+        {
+          "frame_code": "GG2W / GG3W",
+          "drivetrain": "Twin Motor 4WD PHEV",
+          "engine_code": "4B11 (2.0L, GG2W) / 4B12 (2.4L, GG3W) + Dual Motors",
+          "displacement_cc": "1998 / 2359",
+          "max_power": "87 kW (4B11) / 94 kW (4B12) + 60 kW F / 60–70 kW R motors",
+          "max_torque": "186–199 Nm engine",
+          "transmission": "Single-speed Transaxle (Series/Parallel Hybrid)"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Mitsubishi Motors Global — Outlander & Outlander PHEV Technical Overview",
+          "url": "https://www.mitsubishi-motors.com/en/products/outlander_phev/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Mitsubishi Motors Australia — Outlander Specifications",
+          "url": "https://www.mitsubishi-motors.com.au/vehicles/outlander.html",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "Exact Jatco CVTF-J4 fluid drain/refill vs dry capacity for GF7W/GF8W"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-017",
+      "canonical_model_id": "MITSUBISHI_PAJERO_SPORT",
+      "make": "MITSUBISHI",
+      "model": "Pajero Sport",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Kenya / East Africa",
+        "Australia",
+        "Thailand / ASEAN"
+      ],
+      "generation": "KS / KR (3rd Gen, 2015–present)",
+      "chassis_frame_codes": [
+        "KS1W",
+        "KS3W",
+        "KR1W"
+      ],
+      "wmi_prefixes": [
+        "MMB",
+        "MMA"
+      ],
+      "configurations": [
+        {
+          "frame_code": "KS1W",
+          "drivetrain": "Super Select 4WD-II",
+          "engine_code": "4N15 (2.4L MIVEC DI-D Turbo Diesel)",
+          "displacement_cc": 2442,
+          "max_power": "133 kW (181 PS) @ 3,500 rpm",
+          "max_torque": "430 Nm @ 2,500 rpm",
+          "transmission": "8-speed Automatic (Aisin AWR8B45) / 6MT"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Mitsubishi Motors Australia — Pajero Sport Specifications",
+          "url": "https://www.mitsubishi-motors.com.au/vehicles/pajero-sport.html",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "4N15 service refill oil capacity discrepancy (6.4L vs 8.3–8.4L by sump/cooler spec) pending direct KS1W Owner's Manual table"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-018",
+      "canonical_model_id": "SUZUKI_SWIFT",
+      "make": "SUZUKI",
+      "model": "Swift",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)",
+        "Global"
+      ],
+      "generation": "ZC72S (3rd Gen, 2010–2016) & ZC83S / ZC53S (4th Gen, 2017–2023)",
+      "chassis_frame_codes": [
+        "ZC72S",
+        "ZD72S",
+        "ZC83S",
+        "ZD83S",
+        "ZC53S",
+        "ZC43S",
+        "ZC33S"
+      ],
+      "wmi_prefixes": [
+        "JS2",
+        "MA3"
+      ],
+      "configurations": [
+        {
+          "frame_code": "ZC72S",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "K12B (1.2L 4-cyl Petrol)",
+          "displacement_cc": 1242,
+          "max_power": "67 kW (91 PS) @ 6,000 rpm",
+          "max_torque": "118 Nm @ 4,800 rpm",
+          "transmission": "CVT (Jatco JF015E) / 5MT"
+        },
+        {
+          "frame_code": "ZC83S / ZC53S",
+          "drivetrain": "FF (2WD) / Mild Hybrid (ZC53S)",
+          "engine_code": "K12C (1.2L DualJet)",
+          "displacement_cc": 1242,
+          "max_power": "67 kW (91 PS) @ 6,000 rpm",
+          "max_torque": "118 Nm @ 4,400 rpm",
+          "transmission": "CVT / 5MT"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Suzuki Japan — Swift Official Specifications",
+          "url": "https://www.suzuki.co.jp/car/swift/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Global Suzuki — Swift Model Information",
+          "url": "https://www.globalsuzuki.com/automobile/lineup/swift/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "ZC43S Full Hybrid 5AGS vs ZC53S Mild Hybrid CVT exact fluid specifications"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-019",
+      "canonical_model_id": "HONDA_FIT_JAZZ",
+      "make": "HONDA",
+      "model": "Fit / Jazz",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)",
+        "Global"
+      ],
+      "generation": "GK / GP (3rd Gen, 2013–2020)",
+      "chassis_frame_codes": [
+        "GK3",
+        "GK4",
+        "GK5",
+        "GK6",
+        "GP5",
+        "GP6"
+      ],
+      "wmi_prefixes": [
+        "JHM"
+      ],
+      "configurations": [
+        {
+          "frame_code": "GK3",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "L13B (1.3L DOHC i-VTEC Earth Dreams)",
+          "displacement_cc": 1317,
+          "max_power": "73 kW (100 PS) @ 6,000 rpm",
+          "max_torque": "119 Nm @ 5,000 rpm",
+          "transmission": "Honda CVT (HCF-2) / 5MT"
+        },
+        {
+          "frame_code": "GK5",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "L15B (1.5L Direct-Injection DOHC i-VTEC)",
+          "displacement_cc": 1496,
+          "max_power": "97 kW (132 PS) @ 6,600 rpm",
+          "max_torque": "155 Nm @ 4,600 rpm",
+          "transmission": "Honda CVT (HCF-2) / 6MT"
+        },
+        {
+          "frame_code": "GP5",
+          "drivetrain": "FF (2WD) Sport Hybrid i-DCD",
+          "engine_code": "LEB-H1 (1.5L Atkinson) + H1 Motor",
+          "displacement_cc": 1496,
+          "max_power": "81 kW (110 PS) engine / 101 kW (137 PS) system",
+          "max_torque": "134 Nm engine + 160 Nm motor",
+          "transmission": "7-speed Dual Clutch Transmission (i-DCD, ATF DW-1)"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Honda Japan — Fit (GK/GP) Factbook & Official Archive",
+          "url": "https://www.honda.co.jp/FACTBOOK/auto/fit/201309/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "GR1–GR8 (4th Gen Fit e:HEV, 2020+) separate generation configuration sheet"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-SPEC-020",
+      "canonical_model_id": "HONDA_VEZEL_HR_V",
+      "make": "HONDA",
+      "model": "Vezel / HR-V",
+      "workstream": "A_manufacturer_vehicle_spec_enrichment",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)",
+        "Global"
+      ],
+      "generation": "RU (1st Gen Vezel / 2nd Gen HR-V, 2013–2021)",
+      "chassis_frame_codes": [
+        "RU1",
+        "RU2",
+        "RU3",
+        "RU4"
+      ],
+      "wmi_prefixes": [
+        "JHM"
+      ],
+      "configurations": [
+        {
+          "frame_code": "RU1 / RU2",
+          "drivetrain": "FF (RU1) / 4WD (RU2)",
+          "engine_code": "L15B (1.5L Direct-Injection DOHC i-VTEC)",
+          "displacement_cc": 1496,
+          "max_power": "96 kW (131 PS) @ 6,600 rpm",
+          "max_torque": "155 Nm @ 4,600 rpm",
+          "transmission": "Honda CVT (HCF-2)"
+        },
+        {
+          "frame_code": "RU3 / RU4",
+          "drivetrain": "FF (RU3) / 4WD (RU4) Sport Hybrid i-DCD",
+          "engine_code": "LEB-H1 (1.5L Atkinson) + H1 Motor",
+          "displacement_cc": 1496,
+          "max_power": "97 kW (132 PS) engine / 112 kW (152 PS) system",
+          "max_torque": "156 Nm engine + 160 Nm motor",
+          "transmission": "7-speed Dual Clutch Transmission (i-DCD, ATF DW-1)"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Honda Japan — Vezel (RU1–RU4) Factbook & Official Archive",
+          "url": "https://www.honda.co.jp/FACTBOOK/auto/vezel/201312/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "RU1 Touring L15B Turbo (2019–2021) exact CVT fluid capacity vs NA RU1"
+      ],
+      "production_eligible": false
+    }
+  ]
+}
