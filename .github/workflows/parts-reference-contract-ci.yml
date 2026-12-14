@@ -5,6 +5,10 @@ on:
     paths:
       - "schema/vinmerge-parts-*.schema.json"
       - "examples/parts/**"
+      - "tests/test_component_referential_integrity.py"
+      - "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/**"
+      - "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/parts-products/**"
+      - "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-number-references/**"
       - "scripts/validate_parts_contracts.py"
       - ".github/workflows/parts-reference-contract-ci.yml"
   pull_request:
@@ -31,3 +35,5 @@ jobs:
         run: python -m py_compile scripts/validate_parts_contracts.py
       - name: Validate schemas and fixtures
         run: python scripts/validate_parts_contracts.py
+      - name: Run semantic component referential-integrity regression tests
+        run: python tests/test_component_referential_integrity.py
