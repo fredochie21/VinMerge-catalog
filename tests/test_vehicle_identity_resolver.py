@@ -1,5 +1,6 @@
 """CI-discovered wrapper for the task-scoped vehicle identity regression suite."""
 # The source tests remain colocated with the evidence records; this wrapper keeps them in root pytest discovery.
+# Position-9 semantics are manufacturer/market-specific; Mercedes type codes may include it.
 import sys
 from pathlib import Path
 
