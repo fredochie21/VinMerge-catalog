@@ -1,4 +1,5 @@
 """CI-discovered wrapper for the task-scoped vehicle identity regression suite."""
+# The source tests remain colocated with the evidence records; this wrapper keeps them in root pytest discovery.
 import sys
 from pathlib import Path
 
