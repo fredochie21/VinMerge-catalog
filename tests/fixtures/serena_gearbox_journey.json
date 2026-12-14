@@ -1,0 +1,17 @@
+{
+  "journey": "nissan-serena-mr20-gearbox-sourcing",
+  "cases": [
+    {"id": "bare-mr20", "query": {"model": "NISSAN_SERENA", "engine_code": "MR20"},
+     "expect": {"outcome": "need_more_info", "candidates": [], "approved_interchange": false, "open_questions_include": ["generation", "drivetrain", "idle_stop"]}},
+    {"id": "c26-2wd-idle-stop-factory", "query": {"model": "NISSAN_SERENA", "engine_code": "MR20DD", "generation": "C26", "drivetrain": "2WD", "idle_stop": "yes", "scope": "factory"},
+     "expect": {"outcome": "candidate_only", "candidates": ["CID-NISSAN_SERENA-C26-GEARBOX-CVT-JF011E"], "approved_interchange": false, "open_questions_include": []}},
+    {"id": "c26-4wd-factory", "query": {"model": "NISSAN_SERENA", "engine_code": "MR20DD", "generation": "C26", "drivetrain": "4WD", "idle_stop": "no", "scope": "factory"},
+     "expect": {"outcome": "candidate_only", "candidates": ["CID-NISSAN_SERENA-C26-GEARBOX-CVT-JF011E"], "approved_interchange": false, "open_questions_include": []}},
+    {"id": "swapped-gearbox-no-vin-inheritance", "query": {"model": "NISSAN_SERENA", "engine_code": "MR20DD", "generation": "C26", "drivetrain": "2WD", "idle_stop": "yes", "scope": "installed_unverified"},
+     "expect": {"outcome": "need_identification", "candidates": [], "approved_interchange": false, "open_questions_include": ["oem_assembly_number"]}},
+    {"id": "e-power-rejected", "query": {"model": "NISSAN_SERENA", "hybrid": "series_e_power", "generation": "C27"},
+     "expect": {"outcome": "reject", "candidates": [], "approved_interchange": false, "open_questions_include": []}},
+    {"id": "s-hybrid-not-assumed-distinct-gearbox", "query": {"model": "NISSAN_SERENA", "engine_code": "MR20DD", "generation": "C26", "drivetrain": "2WD", "idle_stop": "yes", "hybrid": "mild_s_hybrid", "scope": "factory"},
+     "expect": {"outcome": "candidate_only", "candidates": ["CID-NISSAN_SERENA-C26-GEARBOX-CVT-JF011E"], "approved_interchange": false, "open_questions_include": []}}
+  ]
+}

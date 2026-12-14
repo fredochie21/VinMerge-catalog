@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vinmerge-component-identity.schema.json",
+  "title": "VinMerge component identity and compatibility record (DDS intake, review-only)",
+  "description": "Complements PR #22 installed-component schema; does not replace it. Records are review-only candidates and never authorise promotion to the master catalogue.",
+  "type": "object",
+  "required": ["sourcing_action", "record_id", "canonical_model_id", "component_category", "configuration_scope", "identity", "applicability", "hybrid", "confidence", "review_status", "evidence"],
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {"type": "string", "pattern": "^CID-[A-Z0-9_\\-]+$"},
+    "canonical_model_id": {"type": "string"},
+    "component_category": {"enum": ["engine", "gearbox", "differential", "transfer_case", "hybrid_assembly"]},
+    "configuration_scope": {"enum": ["factory", "installed_unverified", "donor", "exclusion"]},
+    "identity": {
+      "type": "object",
+      "required": ["manufacturer", "family_code", "engine_code", "oem_assembly_numbers"],
+      "properties": {
+        "manufacturer": {"type": ["string", "null"]},
+        "family_code": {"type": ["string", "null"], "description": "Gearbox/unit family code, e.g. JATCO JF011E. A candidate until corroborated."},
+        "manufacturer_alias_codes": {"type": "array", "items": {"type": "string"}},
+        "engine_code": {"type": ["string", "null"]},
+        "oem_assembly_numbers": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "applicability": {
+      "type": "object",
+      "required": ["generation", "production_range", "drivetrain", "market"],
+      "properties": {
+        "generation": {"type": "string"},
+        "production_range": {"type": ["string", "null"]},
+        "drivetrain": {"enum": ["2WD", "4WD", "any", "unknown"]},
+        "idle_stop": {"enum": ["yes", "no", "any", "unknown"]},
+        "market": {"type": ["string", "null"]}
+      }
+    },
+    "hybrid": {"enum": ["none", "mild_s_hybrid", "series_e_power", "full", "unknown"]},
+    "interchange": {
+      "type": "object",
+      "required": ["relationship", "criteria_required"],
+      "properties": {
+        "relationship": {"enum": ["unknown", "candidate", "direct_replacement", "not_interchangeable"]},
+        "criteria_required": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+      }
+    },
+    "confidence": {"enum": ["verified_oem", "manufacturer_lead", "secondary_candidate", "unverified"]},
+    "review_status": {"enum": ["gap", "pending_review", "verified", "rejected"]},
+    "reviewed_by": {"type": "string"},
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_type", "source_reference", "claim"],
+        "properties": {
+          "source_type": {"enum": ["manufacturer", "oem_catalogue", "supplier_aftermarket", "secondary_web", "component_label", "model_knowledge"]},
+          "source_reference": {"type": "string"},
+          "claim": {"type": "string"}
+        }
+      }
+    },
+    "sourcing_action": {"enum": ["confirm_component_then_quote", "quote_verified", "do_not_offer"], "description": "Unverified records must route to component confirmation (label/assembly photo, VIN, drivetrain) and a supplier quotation, never a fitment claim."},
+    "notes": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"review_status": {"const": "verified"}}},
+      "then": {"required": ["reviewed_by"], "properties": {"confidence": {"const": "verified_oem"}, "identity": {"properties": {"oem_assembly_numbers": {"minItems": 1}}}, "evidence": {"minItems": 2}}}
+    },
+    {
+      "if": {"properties": {"review_status": {"not": {"const": "verified"}}, "configuration_scope": {"not": {"const": "exclusion"}}}},
+      "then": {"properties": {"sourcing_action": {"const": "confirm_component_then_quote"}}}
+    },
+    {
+      "if": {"properties": {"interchange": {"properties": {"relationship": {"const": "direct_replacement"}}, "required": ["relationship"]}}, "required": ["interchange"]},
+      "then": {"properties": {"review_status": {"const": "verified"}}}
+    }
+  ]
+}
