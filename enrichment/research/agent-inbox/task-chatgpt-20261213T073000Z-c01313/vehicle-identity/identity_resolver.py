@@ -102,6 +102,20 @@ def resolve_identifier(raw: str) -> dict:
             return _invalid(raw, "JDM chassis serial must be numeric and within the prefix-specific length")
         profile = next(p for p in _DATA["profiles"] if p["profile_id"] == rule["profile_id"])
         frame_range_status = "NOT_SPECIFIED"
+        model_year = None
+        if serial and rule.get("serial_year_ranges"):
+            number = int(serial)
+            matching_years = [
+                item["model_year"] for item in rule["serial_year_ranges"]
+                if any(lo <= number <= hi for lo, hi in item["ranges"])
+            ]
+            if len(matching_years) == 1:
+                model_year = matching_years[0]
+                frame_range_status = "WITHIN_PUBLISHED_YEAR_RANGE"
+            elif len(matching_years) > 1:
+                frame_range_status = "AMBIGUOUS_PUBLISHED_YEAR_RANGE"
+            else:
+                frame_range_status = "NOT_IN_PUBLISHED_YEAR_RANGES"
         if serial and rule.get("serial_range"):
             number = int(serial)
             lo, hi = rule["serial_range"]["from"], rule["serial_range"]["to"]
@@ -116,7 +130,8 @@ def resolve_identifier(raw: str) -> dict:
         return {"input": raw, "normalized": value, "identifier_type": "JDM_FRAME",
                 "status": status, "identity_level": rule["identity_level"],
                 "manufacturer": rule["manufacturer"], "prefix": rule["prefix"], "serial": serial or None,
-                "frame_range_status": frame_range_status, "canonical_model_id": profile["canonical_model_id"],
+                "frame_range_status": frame_range_status, "model_year": model_year,
+                "canonical_model_id": profile["canonical_model_id"],
                 "profile_id": profile["profile_id"], "variant_resolution": "FAMILY_ONLY_VARIANT_PENDING",
                 "exact_build_resolved": False, "profile": profile}
 
