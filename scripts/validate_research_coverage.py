@@ -50,7 +50,7 @@ def main():
         require(bid not in seen_batches, f"Duplicate batch ID: {bid}")
         seen_batches.add(bid)
         require(batch["baseline_lfs_sha256"] == sha and batch["production_eligible"] is False, f"Invalid batch baseline or approval: {bid}")
-        batches.append({"id": bid, "path": str(path.relative_to(ROOT))})
+        batches.append({"id": bid, "path": path.relative_to(ROOT).as_posix()})
         local_profiles = {}
         for p in batch["profiles"]:
             ident = p["canonical_model_id_candidate"]
