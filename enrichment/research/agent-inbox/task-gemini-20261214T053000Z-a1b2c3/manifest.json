@@ -1,24 +1,28 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-gemini-20261214T053000Z-a1b2c3",
-  "checkpoint_id": "GEMINI-CONT-20261214-CP1",
+  "checkpoint_id": "GEMINI-CONT-20261214-CP2",
   "worker": "gemini-continuation-research",
   "repository": "fredochie21/VinMerge-catalog",
   "branch": "research/gemini-continuation-20261214",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "generated_at": "2026-12-14T05:40:00Z",
-  "status": "CHECKPOINT_1_READY_FOR_INDEPENDENT_REVIEW",
+  "generated_at": "2026-12-14T06:08:00Z",
+  "status": "CHECKPOINT_2_READY_FOR_INDEPENDENT_REVIEW",
   "production_eligible": false,
   "checkpoint_metrics": {
-    "vehicle_research_records_reviewed": 20,
-    "toyota_supplementary_config_records": 8,
-    "manufacturer_spec_enrichment_records": 12,
-    "maintenance_fluid_gaps_addressed": 6,
-    "vehicle_image_records_adjudicated": 20,
-    "vehicle_images_commercially_eligible_clean_or_noted": 18,
-    "vehicle_images_flagged_or_rejected_for_replacement": 2,
-    "canonical_825_membership_verified": "20/20 PASS"
+    "cumulative_vehicle_research_records_reviewed": 50,
+    "checkpoint_1_vehicle_records": 20,
+    "checkpoint_2_additional_vehicle_records": 30,
+    "cumulative_maintenance_fluid_gaps_addressed": 16,
+    "checkpoint_1_fluid_gaps": 6,
+    "checkpoint_2_additional_fluid_gaps": 10,
+    "cumulative_vehicle_image_records_adjudicated": 50,
+    "standardized_4x3_webp_assets_downloaded": 46,
+    "standardized_webp_total_bytes": 6882814,
+    "skipped_flagged_or_unavailable_images": 4,
+    "download_failures": 0,
+    "canonical_825_membership_verified": "50/50 PASS"
   },
   "reservation_disjointness": {
     "preserved_existing_tasks": [
@@ -36,6 +40,11 @@
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/checkpoint-002-manufacturer-vehicle-specs-12models.json",
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/checkpoint-003-maintenance-fluids-6models.json",
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/checkpoint-004-vehicle-image-adjudication-20models.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/checkpoint-005-vehicle-specs-30models-batch2.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/checkpoint-006-maintenance-fluids-10models-batch2.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/checkpoint-007-vehicle-image-adjudication-30models-batch2.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets-manifest-4x3-webp.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/ATTRIBUTION.md",
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/manifest.json"
   ]
 }
