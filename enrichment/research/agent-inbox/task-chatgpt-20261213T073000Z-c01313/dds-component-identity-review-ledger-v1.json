@@ -19,12 +19,26 @@
   "counts": {
     "eligible_for_import": 0,
     "rejected_active": 0,
-    "duplicate_records": 0,
-    "pending_independent_review": 136,
+    "duplicate_records": 1,
+    "pending_independent_review": 135,
     "active_records": 136,
-    "unique_brand_part_number_identities": 27
+    "unique_brand_part_number_identities": null
   },
-  "duplicate_groups": [],
+  "duplicate_groups": [
+    {
+      "brand": "BMW",
+      "part_number": "12122158252",
+      "canonical_part_ids": [
+        "BMW_X1_E84_SPARK_PLUG_12122158252",
+        "BMW_X5_E70_HIGH_POWER_SPARK_PLUG_12122158252"
+      ],
+      "source_record_paths": [
+        "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/parts-products/BMW_X1_E84_SPARK_PLUG_12122158252.json",
+        "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/parts-products/BMW_X5_E70_HIGH_POWER_SPARK_PLUG_12122158252.json"
+      ],
+      "decision": "MERGE_IDENTITY_ONLY_AFTER_INDEPENDENT_CONFIRMATION; retain separate vehicle fitment records"
+    }
+  ],
   "decision": "No component identity is marked approved. Existing source records are DRAFT and references PENDING_REVIEW; this reviewer cannot provide the independent acceptance required by the assignment. The import package is therefore intentionally empty.",
   "entries": [
     {
@@ -181,7 +195,8 @@
       "source": "PartsNavigator BMW X1 E84 sDrive18i application catalogue",
       "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/parts-products/BMW_X1_E84_SPARK_PLUG_12122158252.json",
       "identity_review_status": "PENDING_INDEPENDENT_ACCEPTANCE",
-      "reviewer_note": "Existing manifest summary is not itself approval. Verify manufacturer.name, every OEM/aftermarket number and provenance in the linked product JSON and matching part-number-reference records."
+      "reviewer_note": "Existing manifest summary is not itself approval. Verify manufacturer.name, every OEM/aftermarket number and provenance in the linked product JSON and matching part-number-reference records.",
+      "duplicate_group": "BMW|12122158252"
     },
     {
       "canonical_part_id": "BMW_X1_E84_TRANSMISSION_FILTER_24152357284",
@@ -570,7 +585,8 @@
       "source": "BMW UK genuine parts application catalogue",
       "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/parts-products/BMW_X5_E70_HIGH_POWER_SPARK_PLUG_12122158252.json",
       "identity_review_status": "PENDING_INDEPENDENT_ACCEPTANCE",
-      "reviewer_note": "Existing manifest summary is not itself approval. Verify manufacturer.name, every OEM/aftermarket number and provenance in the linked product JSON and matching part-number-reference records."
+      "reviewer_note": "Existing manifest summary is not itself approval. Verify manufacturer.name, every OEM/aftermarket number and provenance in the linked product JSON and matching part-number-reference records.",
+      "duplicate_group": "BMW|12122158252"
     },
     {
       "canonical_part_id": "BMW_X5_E70_LEFT_AIR_FILTER_13717548897",
@@ -1845,5 +1861,6 @@
     "Do not normalize BMW N62B48B to N62N; retain source engine labels and unresolved BMW X1 N46B20A/N46B20B conflict.",
     "Separate identity approval from vehicle fitment approval; no product identity record grants compatibility.",
     "Photo references are not approved product images: 0 downloaded binaries, 0 WebP derivatives, 0 commercially cleared exact-product assets. Commons records are representative generic visuals only; PR #24 SVGs are schematic illustrations."
-  ]
+  ],
+  "duplicate_detection_status": "One confirmed duplicate brand/part-number pair identified from product records; full field-level extraction across all 136 records is not complete, so no claim is made that this is the exhaustive duplicate count."
 }
