@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "priority-sample-vehicle-components-20261215",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "status": "INITIAL_STAGING_DRAFT",
+  "production_eligible": false,
+  "totals": {
+    "product_records": 3,
+    "part_number_references": 3,
+    "fitment_candidates": 3,
+    "verified_fitments": 0,
+    "commercially_cleared_photos": 0
+  },
+  "priority_vehicles": [
+    {
+      "vehicle": "BMW X5 E70 4.8i",
+      "vin": "WBAFE82080LJ52269",
+      "type": "FE82",
+      "engine": "N62N",
+      "scenario": "Timing system; existing records inspected; further bank-specific component enrichment still required."
+    },
+    {
+      "vehicle": "Mercedes-Benz C230 Estate S204",
+      "vin": "WDD2042522F157989",
+      "type": "204.252",
+      "engine": "M272.921 candidate",
+      "scenario": "Suspension."
+    },
+    {
+      "vehicle": "Nissan Serena HFC26",
+      "type": "HFC26",
+      "engine": "MR20DD",
+      "transmission": "RE0F10F GR50 candidate",
+      "scenario": "Gearbox identification."
+    }
+  ],
+  "limitations": [
+    "BMW timing chain only in this compact commit; existing candidate timing items need review; exact SKU repair kit and tensioner additions deferred to next batch.",
+    "Mercedes one front-right stabilizer link staged; front strut/tension strut records require EPC/VIN option confirmation.",
+    "Nissan gearbox ID is donor-market corroboration, not Nissan EPC confirmation.",
+    "No image rights cleared. Catalogue illustrations/reseller photographs must not be reused commercially without permission."
+  ]
+}
