@@ -1,0 +1,1039 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "phase8b-exploded-assembly-diagram-map-batch-01-20261215",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "repository": "fredochie21/VinMerge-catalog",
+  "branch": "research/secondary-gpt-model-components-20261213",
+  "base_commit": "dfe3d0e19b6b40624b91692157af8b5656a14c60",
+  "status": "RESEARCH_ONLY_DIAGRAM_MAPPING_CHECKPOINT",
+  "production_eligible": false,
+  "purpose": "Initial source-linked exploded-assembly mapping for the three founder-priority configurations. No diagram image binaries are copied; all source diagrams remain linked to their original hosts. Component mappings reuse canonical IDs where available and preserve unresolved catalogue rows without inventing identifiers.",
+  "vehicle_configurations": [
+    {
+      "vehicle": "BMW X5 E70 4.8i",
+      "identifier": "WBAFE82080LJ52269",
+      "type_code": "FE82",
+      "engine_code": "N62N",
+      "identity_scope": "TYPE_CODE_AND_ADJACENT_EPC_SAMPLE_ONLY",
+      "target_vin_build_verified": false
+    },
+    {
+      "vehicle": "Mercedes-Benz C230 Estate S204",
+      "identifier": "WDD2042522F157989",
+      "type_code": "204.252",
+      "engine_code": "M272.921_CANDIDATE",
+      "identity_scope": "PARTSOUQ_204.252_C_STATION_WAGON_CATALOGUE_SCOPE",
+      "target_vin_build_verified": false
+    },
+    {
+      "vehicle": "Nissan Serena HFC26",
+      "identifiers": [
+        "HFC26-220039",
+        "HFC26-220039"
+      ],
+      "engine_code": "MR20DD",
+      "identity_scope": "HFC26_JAPAN_CATALOGUE_SCOPE; EXACT_FRAME_GRADE_PENDING",
+      "target_frame_build_verified": false
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "BMW_E70_FE82_TIMING_CYL_1_4_REALOEM_11_3267",
+      "manufacturer": "BMW",
+      "catalogue": "RealOEM",
+      "assembly_group": "Engine > Valve train > Timing gear / timing chain",
+      "diagram_title": "Timing gear, timing chain, cylinders 1–4",
+      "source_url": "https://www.realoem.com/bmw/enUS/showparts?diagId=11_3267&id=FE83-USA---E70-BMW-X5+4.8i",
+      "source_application": "X5 E70 4.8i; RealOEM FE83 USA display variant; compare to FE82 ECE 05/2007 PartSouq EPC",
+      "source_rights_status": "LINK_ONLY_NO_REPRODUCTION_PERMISSION_RECORDED",
+      "diagram_rights_status": "NOT_CLEARED_FOR_REPRODUCTION",
+      "diagram_image_copied": false,
+      "diagram_items": [
+        {
+          "callout": "01",
+          "description": "Timing chain",
+          "oem_part_number": "11317504468",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_CHAIN_11317504468",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "02",
+          "description": "Sprocket",
+          "oem_part_number": "11217528438",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "03",
+          "description": "Woodruff key 4X5",
+          "oem_part_number": "07119951453",
+          "quantity_per_diagram": 2,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "04",
+          "description": "Adjustment unit, inlet camshaft",
+          "oem_part_number": "11367506775",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "05",
+          "description": "Adjustment unit, outlet camshaft, cylinders 1–4",
+          "oem_part_number": "11367534718",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "06",
+          "description": "Central screw M10X1X75",
+          "oem_part_number": "11367501423",
+          "quantity_per_diagram": 2,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "07",
+          "description": "Guide rail",
+          "oem_part_number": "11317533479",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_11317533479",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "08",
+          "description": "Bolt",
+          "oem_part_number": "11311439551",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "09",
+          "description": "Torx bolt M8X38",
+          "oem_part_number": "11317504455",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "10",
+          "description": "Chain tensioner",
+          "oem_part_number": "11317533462",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_TENSIONER_RAIL_BANK1_11317533462",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "11",
+          "description": "Bearing screw",
+          "oem_part_number": "11317552896",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "12",
+          "description": "O-ring 17.0X1.8 mm",
+          "oem_part_number": "11411722837",
+          "quantity_per_diagram": 2,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "13",
+          "description": "Chain tensioner",
+          "oem_part_number": "11311439552",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_CHAIN_TENSIONER_11311439552",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "14",
+          "description": "Gasket ring A22X27",
+          "oem_part_number": "11317507432",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "15",
+          "description": "Slide rail",
+          "oem_part_number": "11317504471",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_SLIDE_RAIL_BANK1_11317504471",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "16",
+          "description": "Gasket, asbestos-free",
+          "oem_part_number": "11317501735",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "17",
+          "description": "Hex bolt M8X50",
+          "oem_part_number": "11317501744",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "18",
+          "description": "Hex bolt with washer M6X70",
+          "oem_part_number": "07119902063",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        }
+      ]
+    },
+    {
+      "diagram_id": "BMW_E70_FE82_TIMING_CYL_5_8_REALOEM_11_3268",
+      "manufacturer": "BMW",
+      "catalogue": "RealOEM",
+      "assembly_group": "Engine > Valve train > Timing gear / timing chain",
+      "diagram_title": "Timing gear, timing chain, cylinders 5–8",
+      "source_url": "https://www.realoem.com/bmw/enUS/showparts?diagId=11_3268&id=FE83-USA-02-2008-E70-BMW-X5_48i",
+      "source_application": "X5 E70 4.8i; RealOEM 2008 USA display variant; PartSouq FE82 ECE sample is 05/2007",
+      "source_rights_status": "LINK_ONLY_NO_REPRODUCTION_PERMISSION_RECORDED",
+      "diagram_rights_status": "NOT_CLEARED_FOR_REPRODUCTION",
+      "diagram_image_copied": false,
+      "diagram_items": [
+        {
+          "callout": "01",
+          "description": "Timing chain",
+          "oem_part_number": "11317504468",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_CHAIN_11317504468",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "02",
+          "description": "Sprocket",
+          "oem_part_number": "11217528438",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "03",
+          "description": "Woodruff key 4X5",
+          "oem_part_number": "07119951453",
+          "quantity_per_diagram": 2,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "04",
+          "description": "Adjustment unit, inlet camshaft",
+          "oem_part_number": "11367506775",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "05",
+          "description": "Adjustment unit, outlet camshaft, cylinders 5–8",
+          "oem_part_number": "11367512182",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "06",
+          "description": "Central screw M10X1X75",
+          "oem_part_number": "11367501423",
+          "quantity_per_diagram": 2,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "07",
+          "description": "Guide rail",
+          "oem_part_number": "11317533489",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_BANK2_11317533489",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "08",
+          "description": "Bolt",
+          "oem_part_number": "11317533488",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "09",
+          "description": "Torx bolt M8X38",
+          "oem_part_number": "11317504455",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "10",
+          "description": "Chain tensioner (EPC description; supplier nomenclature conflict retained)",
+          "oem_part_number": "11317533483",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "IDENTITY_CONFLICT_HOLD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "11",
+          "description": "Bolt",
+          "oem_part_number": "11317533488",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "12",
+          "description": "Chain tensioner",
+          "oem_part_number": "11311439552",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_CHAIN_TENSIONER_11311439552",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "13",
+          "description": "Gasket ring A22X27",
+          "oem_part_number": "11317507432",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "14",
+          "description": "Oil spraying nozzle",
+          "oem_part_number": "11317548033",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "15",
+          "description": "Fillister-head screw M6X20",
+          "oem_part_number": "07119906055",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "16",
+          "description": "Slide rail",
+          "oem_part_number": "11317504475",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": "BMW_X5_E70_FE82_TIMING_SLIDE_RAIL_BANK2_11317504475",
+          "identity_status": "EXISTING_CANONICAL_RECORD",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "17",
+          "description": "Gasket, asbestos-free",
+          "oem_part_number": "11317501735",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "18",
+          "description": "Hex bolt M8X50",
+          "oem_part_number": "11317501744",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "callout": "19",
+          "description": "Hex bolt with washer M6X70",
+          "oem_part_number": "07119902063",
+          "quantity_per_diagram": 1,
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "application_status": "MODEL_DIAGRAM_SCOPE_ONLY",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        }
+      ]
+    },
+    {
+      "diagram_id": "BMW_E70_FE82_OIL_COOLER_LINES_PARTSOUQ_CID208053",
+      "manufacturer": "BMW",
+      "catalogue": "PartSouq / BMW EPC",
+      "assembly_group": "Engine > Lubrication / oil supply > Oil cooler connection",
+      "diagram_title": "Engine oil cooler / oil cooler line",
+      "source_url": "https://partsouq.com/en/catalog/genuine/unit?c=BMW&cid=208053&q=&ssd=%24%2AKwG9iZiz_LnmvOXX5PviieXx0dbI8e3o_7O_q_33yfOt6eDv9OLmvrmrpK397uKy-v6tvrmq8vD8y636sa20q7m40bm_5ujm8vD86_nO8qmg-v708_T2-evh4rW0oc_1q-Xm6qur64vL-spav0rKetrrOorcjMs-T6uQAAAABBFOAO%24&uid=1058759113&vid=301797197",
+      "source_application": "X5 4.8i FE82 / E70 / N62N / ECE / RHD catalogue sample",
+      "source_rights_status": "LINK_ONLY_NO_REPRODUCTION_PERMISSION_RECORDED",
+      "diagram_rights_status": "NOT_CLEARED_FOR_REPRODUCTION",
+      "diagram_image_copied": false,
+      "diagram_items": []
+    },
+    {
+      "diagram_id": "MB_W204_204252_STEERING_PARTSOUQ",
+      "manufacturer": "Mercedes-Benz",
+      "catalogue": "PartSouq / Mercedes EPC",
+      "assembly_group": "Steering > Power steering hydraulic circuit",
+      "diagram_title": "Steering hydraulic circuit / expansion and pressure lines",
+      "source_url": "https://partsouq.com/en/catalog/genuine/diagram?c=MB201810&number=A2044604124&ssd=%24%2AKwESJjcucxRIf2N7R24TBEpefnlnFhkUFQcoG1NVZmhlbFh7CQQdYGAUFxQVEBRNRlkUX1BCSGFdBg9VUU5USksMA0tHW01JEhESFRUTBAhbBAgCGwQFDANLT1tNSRFndQUMA0VKW01JFhN3BQwDUEdbTUkRA1sAAAAAaPB2AA%3D%3D%24&vid=0",
+      "source_application": "C STATION WAGON type 204.252; M272.921; Standard / North America / Japan catalogue scope",
+      "source_rights_status": "LINK_ONLY_NO_REPRODUCTION_PERMISSION_RECORDED",
+      "diagram_rights_status": "NOT_CLEARED_FOR_REPRODUCTION",
+      "diagram_image_copied": false,
+      "diagram_items": [
+        {
+          "diagram_callout_or_catalogue_code": "275",
+          "description": "O-RING",
+          "oem_part_number": "A0159972245",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "285",
+          "description": "HEXALOBULAR BOLT",
+          "oem_part_number": "N000000000276",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "310",
+          "description": "BRACKET",
+          "oem_part_number": "A2214660240",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "270",
+          "description": "SEALING RING",
+          "oem_part_number": "N007603016105",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "250",
+          "description": "EXPANSION HOSE",
+          "oem_part_number": "A2044605524",
+          "canonical_part_id": "MB_S204_204252_POWER_STEERING_EXPANSION_HOSE_2044605524",
+          "identity_status": "EXISTING_CANDIDATE_RECORD",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "250",
+          "description": "HIGH-PRESSURE EXPANSION HOSE",
+          "oem_part_number": "A2044600324",
+          "canonical_part_id": "MB_S204_204252_POWER_STEERING_HIGH_PRESSURE_HOSE_2044600324",
+          "identity_status": "EXISTING_CANDIDATE_RECORD",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "250",
+          "description": "EXPANSION HOSE",
+          "oem_part_number": "A2044605824",
+          "canonical_part_id": "MB_S204_204252_POWER_STEERING_EXPANSION_HOSE_2044605824",
+          "identity_status": "EXISTING_CANDIDATE_RECORD",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "250",
+          "description": "HIGH-PRESSURE LINE",
+          "oem_part_number": "A2044604224",
+          "canonical_part_id": "MB_S204_204252_POWER_STEERING_HIGH_PRESSURE_LINE_2044604224",
+          "identity_status": "EXISTING_CANDIDATE_RECORD",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "250",
+          "description": "HIGH-PRESSURE LINE",
+          "oem_part_number": "A2044604124",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "260",
+          "description": "HOLLOW SCREW",
+          "oem_part_number": "A0019901263",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "280",
+          "description": "O-RING",
+          "oem_part_number": "A0159972245",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "320",
+          "description": "HEXAGON NUT",
+          "oem_part_number": "N910112006001",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "290",
+          "description": "HEXALOBULAR BOLT",
+          "oem_part_number": "N000000000276",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "360",
+          "description": "HEXAGON NUT",
+          "oem_part_number": "N910112006001",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "350",
+          "description": "BRACKET",
+          "oem_part_number": "A2044600135",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "460",
+          "description": "LOW-PRESSURE LINE",
+          "oem_part_number": "A2124660381",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "460",
+          "description": "PRESSURE LINE",
+          "oem_part_number": "A2044661281",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "440",
+          "description": "COOLING PIPE",
+          "oem_part_number": "A2044602024",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "470",
+          "description": "BINDER",
+          "oem_part_number": "A0069976190",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "410",
+          "description": "BINDER",
+          "oem_part_number": "A0069976190",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "390",
+          "description": "LOW-PRESSURE HOSE",
+          "oem_part_number": "A2044606224",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "390",
+          "description": "LOW-PRESSURE LINE",
+          "oem_part_number": "A2044606924",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "390",
+          "description": "LOW-PRESSURE HOSE",
+          "oem_part_number": "A2044600924",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "390",
+          "description": "EXPANSION HOSE",
+          "oem_part_number": "A2044606424",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "400",
+          "description": "O-RING",
+          "oem_part_number": "A0159972245",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "420",
+          "description": "SCREW",
+          "oem_part_number": "A0009901617",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout_or_catalogue_code": "420",
+          "description": "HEXALOBULAR BOLT",
+          "oem_part_number": "N000000001114",
+          "canonical_part_id": null,
+          "identity_status": "UNREGISTERED_DIAGRAM_ITEM",
+          "quantity_per_diagram": null,
+          "application_status": "204.252_C_STATION_WAGON_PARTSOUQ_CATALOGUE_SCOPE",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        }
+      ]
+    },
+    {
+      "diagram_id": "NISSAN_C26_HFC26_MR20DD_WATER_PUMP_THERMOSTAT_PARTSOUQ",
+      "manufacturer": "Nissan",
+      "catalogue": "PartSouq / Nissan EPC",
+      "assembly_group": "Engine & fuel system > Water pump, cooling fan & thermostat",
+      "diagram_title": "Water pump, cooling fan & thermostat",
+      "source_url": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=110604BB0C&ssd=%24%2AKwGnk4KJo_j9xsXb3OSnj__ry8zSo6yhoLKdrubg093Q2e3OvLGo1aWioqOkp9OO8p3r4vr21e-x-Ljg5LfE0sDU2bG97q-s_PCxqLfew7Pg4LPmtqmw1qals-Dgu_Pisaikob-zqaP8r8-xo8rDsb3u8IHYxqGi0dCxve7xgafD17C5tqfOhJWNutO8wbe4saSTh53DwLHP6AAAAABcIxox%24",
+      "source_application": "Serena C26 / HFC26 / MR20DD / Japan / 08.2012–08.2016; grade exclusions are attached to selected pump and housing rows",
+      "source_rights_status": "LINK_ONLY_NO_REPRODUCTION_PERMISSION_RECORDED",
+      "diagram_rights_status": "NOT_CLEARED_FOR_REPRODUCTION",
+      "diagram_image_copied": false,
+      "diagram_items": [
+        {
+          "diagram_callout": null,
+          "source_item_code": "24236G",
+          "description": "BRACKET-CONNECTOR",
+          "oem_part_number": "242361VA0A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": null,
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "22830A",
+          "description": "BOLT",
+          "oem_part_number": "01125E6011",
+          "quantity_per_diagram": null,
+          "canonical_part_id": null,
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "081588251F",
+          "description": null,
+          "oem_part_number": "081588251F",
+          "quantity_per_diagram": null,
+          "canonical_part_id": null,
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21230",
+          "description": "VALVE ASSY-WATER CONTROL",
+          "oem_part_number": "212303RC0A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_CONTROL_VALVE_212303RC0A",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21200",
+          "description": "THERMOSTAT ASSY",
+          "oem_part_number": "21200ED00A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_THERMOSTAT_21200ED00A",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21049MA",
+          "description": "SEAL-O RING",
+          "oem_part_number": "210493RC0A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_CONTROL_VALVE_ORING_210493RC0A",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21049M",
+          "description": "SEAL-O RING",
+          "oem_part_number": "21049ED00B",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_CONTROL_VALVE_ORING_21049ED00B",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "22630",
+          "description": "ENGINE COOLANT TEMPERATURE SENSOR",
+          "oem_part_number": "22630JN00A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_COOLANT_TEMP_SENSOR_22630JN00A",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "11062",
+          "description": "GASKET-WATER OUTLET",
+          "oem_part_number": "110621KC0A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_OUTLET_GASKET_110621KC0A",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "13049N",
+          "description": "INLET-WATER",
+          "oem_part_number": "13049EN200",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_INLET_13049EN200",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "11060",
+          "description": "OUTLET-WATER",
+          "oem_part_number": "110601VA0D",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_OUTLET_110601VA0D",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "11060",
+          "description": "OUTLET-WATER",
+          "oem_part_number": "110601VA0C",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_OUTLET_110601VA0C",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "11060",
+          "description": "OUTLET-WATER",
+          "oem_part_number": "110604BB0C",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_OUTLET_110604BB0C",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "13050N",
+          "description": "GASKET-WATER INLET",
+          "oem_part_number": "13050EN20B",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_INLET_GASKET_13050EN20B",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21014",
+          "description": "GASKET-WATER PUMP",
+          "oem_part_number": "210141KC0A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_PUMP_GASKET_210141KC0A",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21010K",
+          "description": "PUMP KIT-WATER",
+          "oem_part_number": "B10101VA0B",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_PUMP_KIT_B10101VA0B",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21010K",
+          "description": "PUMP KIT-WATER",
+          "oem_part_number": "B10101VA0A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_WATER_PUMP_KIT_B10101VA0A",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "11061",
+          "description": "HOUSING-THERMOSTAT",
+          "oem_part_number": "110611VA1D",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_THERMOSTAT_HOUSING_110611VA1D",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "11061",
+          "description": "HOUSING-THERMOSTAT",
+          "oem_part_number": "110611VA1C",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_THERMOSTAT_HOUSING_110611VA1C",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "11061",
+          "description": "HOUSING-THERMOSTAT",
+          "oem_part_number": "110611VA1B",
+          "quantity_per_diagram": null,
+          "canonical_part_id": "NISSAN_HFC26_MR20DD_THERMOSTAT_HOUSING_110611VA1B",
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21010R",
+          "description": "SCREW",
+          "oem_part_number": "210121KC0B",
+          "quantity_per_diagram": null,
+          "canonical_part_id": null,
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "11060A",
+          "description": "BOLT",
+          "oem_part_number": "119163RC0A",
+          "quantity_per_diagram": null,
+          "canonical_part_id": null,
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21010AA",
+          "description": "BOLT",
+          "oem_part_number": "01125E8041",
+          "quantity_per_diagram": null,
+          "canonical_part_id": null,
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        },
+        {
+          "diagram_callout": null,
+          "source_item_code": "21010A",
+          "description": "BOLT",
+          "oem_part_number": "01125E0181",
+          "quantity_per_diagram": null,
+          "canonical_part_id": null,
+          "identity_status": "SOURCE_CATALOGUE_IDENTITY_LISTED; CANONICAL_RECORD_LINK_PENDING",
+          "application_status": "HFC26_MR20DD_CATALOGUE_SCOPE; GRADE_CONDITIONS_PRESENT",
+          "exact_vin_fitment_status": "NOT_VERIFIED"
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "existing_canonical_records_reused": true,
+    "duplicate_canonical_records_created": 0,
+    "exact_vin_fitments_verified": 0,
+    "commercial_image_rights_cleared": 0,
+    "diagram_reproduction_rights_cleared": 0,
+    "source_images_downloaded": 0,
+    "diagram_images_downloaded": 0,
+    "paid_sources_used": 0,
+    "production_or_dds_changes": 0
+  },
+  "limitations": [
+    "BMW RealOEM callouts and PartSouq FE82 ECE 05/2007 EPC are adjacent model/configuration evidence, not the target VIN WBAFE82080LJ52269 build sheet. RealOEM's displayed vehicle ID is FE83 USA; PartSouq provides FE82 ECE RHD. Do not merge regional/production variants without VIN EPC.",
+    "BMW OE 11317533483 is retained as an identity conflict hold: EPC labels chain tensioner while aftermarket image cross-reference calls it a guide rail.",
+    "Mercedes PartSouq 204.252 station-wagon source is a steering diagram; it does not establish that every listed part is fitted to the supplied VIN. Suspension link diagram callouts still need a separate exact S204 EPC diagram.",
+    "Nissan PartSouq water pump diagram lists HFC26/MR20DD parts and source item codes, not a stable numeric exploded-view callout number in the returned text. These are stored as source_item_code, not misrepresented as numbered callouts.",
+    "HFC26-220039 and HFC26-220039 are the same target identifier; the Phase 8B worker separately handles HFC26-220039 identity data. No assumption is made that another HFC26 sample donor or grade matches it.",
+    "Diagram image and product image rights remain separate. Publicly visible catalogue drawings and reseller product photographs are linked only; no reuse permission is inferred."
+  ],
+  "next_research": [
+    "BMW X5 FE82 engine gasket kit, cylinder head, oil filter, water pump, cooling system, fuel system and transmission groups",
+    "Mercedes S204 204.252 front/rear suspension and stabilizer diagrams; M272.921 engine, cooling, transmission and braking assemblies",
+    "Nissan HFC26 MR20DD engine, intake, ignition, oil, fuel, CVT, front/rear axle, brake, body and electrical groups",
+    "Resolve the full 16-identifier DDS sample register and process all remaining configurations without overlapping Phase 8B vehicle-identity work"
+  ]
+}
