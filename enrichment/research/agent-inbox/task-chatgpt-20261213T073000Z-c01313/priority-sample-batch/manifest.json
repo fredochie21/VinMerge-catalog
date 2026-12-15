@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "batch_id": "priority-sample-vehicle-components-20261215",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
-  "status": "INITIAL_STAGING_DRAFT",
+  "status": "INITIAL_STAGING_REVIEWED_PENDING_INDEPENDENT_ACCEPTANCE",
   "production_eligible": false,
   "totals": {
-    "product_records": 3,
-    "part_number_references": 3,
-    "fitment_candidates": 3,
+    "product_records": 6,
+    "part_number_references": 6,
+    "fitment_candidates": 6,
     "verified_fitments": 0,
     "commercially_cleared_photos": 0
   },
@@ -35,9 +35,23 @@
     }
   ],
   "limitations": [
-    "BMW timing chain only in this compact commit; existing candidate timing items need review; exact SKU repair kit and tensioner additions deferred to next batch.",
-    "Mercedes one front-right stabilizer link staged; front strut/tension strut records require EPC/VIN option confirmation.",
-    "Nissan gearbox ID is donor-market corroboration, not Nissan EPC confirmation.",
-    "No image rights cleared. Catalogue illustrations/reseller photographs must not be reused commercially without permission."
-  ]
+    "BMW: timing chain, guide rail and tensioner identities are sourced to Partsouq FE82 ECE 05/2007 EPC diagrams; model-level applicability only; exact supplied VIN build, market, production date and supersession remain unverified.",
+    "Mercedes: front-right stabilizer link is catalogued by CTR for C230 type 204252; front-left OE A2043203789 is identified as a front-left stabilizer link by Tecnorot/Orjin but exact 204.252 VIN and suspension-option applicability remain conditional.",
+    "Nissan: 310203VX0D / RE0F10F GR50 is corroborated by donor listings for HFC26/MR20DD/2WD, including 2012 and 2013 examples; Nissan EPC part-number mapping and donor unit tag remain to be independently checked.",
+    "All six products and references remain DRAFT/PENDING_REVIEW; all six fitments remain PENDING_REVIEW; none is exact-VIN verified or production eligible.",
+    "No commercially cleared exact-SKU photographs or WebP binaries are present. Filenames are reserved only; no image is represented as downloaded or processed."
+  ],
+  "staged_component_ids": [
+    "BMW_X5_E70_FE82_TIMING_CHAIN_11317504468",
+    "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_11317533479",
+    "BMW_X5_E70_FE82_TIMING_CHAIN_TENSIONER_11311439552",
+    "MERCEDES_S204_204252_FRONT_STABILIZER_LINK_RH_2043203889",
+    "MERCEDES_S204_204252_FRONT_STABILIZER_LINK_LH_2043203789",
+    "NISSAN_SERENA_HFC26_MR20DD_CVT_ASSEMBLY_310203VX0D"
+  ],
+  "identity_review": {
+    "secondary_research_review_complete": true,
+    "independent_acceptance": false,
+    "production_import_authorized": false
+  }
 }
