@@ -8,11 +8,13 @@
     "active_component_product_records": 136,
     "archived_excluded": 1,
     "archived_exclusion": "BMW_7SERIES_E38_OIL_FILTER_11427512300",
-    "source_product_files": 137
+    "source_product_files": 137,
+    "field_level_review_complete_for_new_records": 27,
+    "carried_forward_records_requiring_full_source_extraction": 109
   },
   "reviewer": {
     "reviewed_by": "ChatGPT — secondary assignment reviewer",
-    "review_type": "self-review / evidence triage",
+    "review_type": "self-review / evidence triage; record-level extraction incomplete for carried-forward source records",
     "independent_approval": false,
     "approval_state": "PENDING_INDEPENDENT_ACCEPTANCE"
   },
@@ -20,7 +22,7 @@
     "eligible_for_import": 0,
     "rejected_active": 0,
     "duplicate_records": 1,
-    "pending_independent_review": 135,
+    "pending_independent_review": 136,
     "active_records": 136,
     "unique_brand_part_number_identities": null
   },
@@ -39,7 +41,7 @@
       "decision": "MERGE_IDENTITY_ONLY_AFTER_INDEPENDENT_CONFIRMATION; retain separate vehicle fitment records"
     }
   ],
-  "decision": "No component identity is marked approved. Existing source records are DRAFT and references PENDING_REVIEW; this reviewer cannot provide the independent acceptance required by the assignment. The import package is therefore intentionally empty.",
+  "decision": "All 136 active identities remain pending independent acceptance. The 27 new BMW/Honda source records were inspected at product-file level in this pass. The other 109 active records are enumerated from the existing manifest and require full source JSON/reference field extraction and independent acceptance. No identities are approved for import.",
   "entries": [
     {
       "canonical_part_id": "BMW_X1_E84_AIR_FILTER_13717532754",
@@ -1862,5 +1864,5 @@
     "Separate identity approval from vehicle fitment approval; no product identity record grants compatibility.",
     "Photo references are not approved product images: 0 downloaded binaries, 0 WebP derivatives, 0 commercially cleared exact-product assets. Commons records are representative generic visuals only; PR #24 SVGs are schematic illustrations."
   ],
-  "duplicate_detection_status": "One confirmed duplicate brand/part-number pair identified from product records; full field-level extraction across all 136 records is not complete, so no claim is made that this is the exhaustive duplicate count."
+  "duplicate_detection_status": "One confirmed duplicate brand/part-number pair identified; the pair remains pending and is included in the 136 pending records. Exhaustive deduplication across all source JSON/reference fields is not complete; do not treat 1 as a final exhaustive duplicate count."
 }
