@@ -10,7 +10,7 @@
   "purpose": "First incremental expansion batch for the three founder-priority vehicle configurations. Adds only catalogue-listed component identities not present in the existing 16-identity priority sample; all fitment claims remain subject to target VIN/frame, build, grade, option and production checks.",
   "source_population": {
     "existing_priority_identities": 16,
-    "new_candidate_identities": 28,
+    "new_candidate_identities": 25,
     "duplicate_component_ids": 0,
     "exact_vin_verified": 0,
     "import_eligible": 0,
@@ -566,7 +566,31 @@
       "image_status": "NO_RIGHTS_CLEARED_EXACT_SKU_PHOTO",
       "image_permission": "NOT_CLEARED",
       "notes": "HFC26-specific EPC catalogue evidence supports identity at model/diagram scope; exact target frame suffix, grade and production month remain pending."
-    },
+    }
+  ],
+  "controls": {
+    "existing_records_overwritten": 0,
+    "existing_records_duplicated": 0,
+    "cross_model_compatibility_asserted": 0,
+    "exact_vin_fitments_promoted": 0,
+    "paid_apis_used": 0,
+    "ai_generated_product_photos": 0,
+    "deferred_candidates": 3
+  },
+  "limitations": [
+    "BMW catalogue pages identify FE82/N62N at sample/model scope, including a different sample VIN; they do not establish exact target VIN applicability.",
+    "Mercedes PartSouq catalogue pages identify type 204.252 / C Station Wagon and M272.921 context; target VIN-specific equipment, hydraulic and brake options remain unverified.",
+    "Nissan EPC pages identify HFC26/MR20DD at catalogue diagram scope; full target frame suffix and grade remain required. Alternate revisions are separate and not interchangeable by assumption.",
+    "This is an identity research ledger, not an approved fitment/import batch. No component product files, production records or DDS database rows are promoted."
+  ],
+  "acceptance_gates": [
+    "Independent review of OEM identity and source page",
+    "Exact target VIN/frame EPC and production range",
+    "Engine/grade/market/options and position confirmation",
+    "Aftermarket reference verification",
+    "Exact-SKU image and written commercial-use permission"
+  ],
+  "deferred_candidates": [
     {
       "canonical_part_id": "NISSAN_HFC26_MR20DD_AC_COMPRESSOR_CLUTCH_926601VA0D",
       "manufacturer": "Nissan",
@@ -586,7 +610,8 @@
       "exact_vin_verified": false,
       "image_status": "NO_RIGHTS_CLEARED_EXACT_SKU_PHOTO",
       "image_permission": "NOT_CLEARED",
-      "notes": "HFC26-specific EPC catalogue evidence supports identity at model/diagram scope; exact target frame suffix, grade and production month remain pending."
+      "notes": "HFC26-specific EPC catalogue evidence supports identity at model/diagram scope; exact target frame suffix, grade and production month remain pending.",
+      "review_status": "DEFERRED_NOT_COUNTED_IN_BATCH"
     },
     {
       "canonical_part_id": "NISSAN_HFC26_MR20DD_AC_BLOWER_ASSEMBLY_272101VA0B",
@@ -607,7 +632,8 @@
       "exact_vin_verified": false,
       "image_status": "NO_RIGHTS_CLEARED_EXACT_SKU_PHOTO",
       "image_permission": "NOT_CLEARED",
-      "notes": "HFC26-specific EPC catalogue evidence supports identity at model/diagram scope; exact target frame suffix, grade and production month remain pending."
+      "notes": "HFC26-specific EPC catalogue evidence supports identity at model/diagram scope; exact target frame suffix, grade and production month remain pending.",
+      "review_status": "DEFERRED_NOT_COUNTED_IN_BATCH"
     },
     {
       "canonical_part_id": "NISSAN_HFC26_MR20DD_AC_BLOWER_MOTOR_27225EN00B",
@@ -628,28 +654,8 @@
       "exact_vin_verified": false,
       "image_status": "NO_RIGHTS_CLEARED_EXACT_SKU_PHOTO",
       "image_permission": "NOT_CLEARED",
-      "notes": "HFC26-specific EPC catalogue evidence supports identity at model/diagram scope; exact target frame suffix, grade and production month remain pending."
+      "notes": "HFC26-specific EPC catalogue evidence supports identity at model/diagram scope; exact target frame suffix, grade and production month remain pending.",
+      "review_status": "DEFERRED_NOT_COUNTED_IN_BATCH"
     }
-  ],
-  "controls": {
-    "existing_records_overwritten": 0,
-    "existing_records_duplicated": 0,
-    "cross_model_compatibility_asserted": 0,
-    "exact_vin_fitments_promoted": 0,
-    "paid_apis_used": 0,
-    "ai_generated_product_photos": 0
-  },
-  "limitations": [
-    "BMW catalogue pages identify FE82/N62N at sample/model scope, including a different sample VIN; they do not establish exact target VIN applicability.",
-    "Mercedes PartSouq catalogue pages identify type 204.252 / C Station Wagon and M272.921 context; target VIN-specific equipment, hydraulic and brake options remain unverified.",
-    "Nissan EPC pages identify HFC26/MR20DD at catalogue diagram scope; full target frame suffix and grade remain required. Alternate revisions are separate and not interchangeable by assumption.",
-    "This is an identity research ledger, not an approved fitment/import batch. No component product files, production records or DDS database rows are promoted."
-  ],
-  "acceptance_gates": [
-    "Independent review of OEM identity and source page",
-    "Exact target VIN/frame EPC and production range",
-    "Engine/grade/market/options and position confirmation",
-    "Aftermarket reference verification",
-    "Exact-SKU image and written commercial-use permission"
   ]
 }
