@@ -1,0 +1,115 @@
+{
+  "schema_version": "vinmerge.vehicle-intelligence-regression/1.0",
+  "phase": "8B",
+  "production_eligible": false,
+  "tests": [
+    {
+      "id": "P8B-BMW-X5-001",
+      "input": "WBAFE82080LJ52269",
+      "input_type": "VIN",
+      "expected_make": "BMW",
+      "expected_platform": "E70",
+      "expected_type_code_candidate": "FE82",
+      "must_not_assert_exact_build": true,
+      "expected_model_level_engine_candidate": "N62B48O1",
+      "must_flag_engine_suffix_conflict": true,
+      "must_not_accept_generic_engine_code": "N62N",
+      "expected_drivetrain": "xDrive AWD"
+    },
+    {
+      "id": "P8B-BMW-X1-001",
+      "input": "WBAVL32020VN78595",
+      "input_type": "VIN",
+      "expected_make": "BMW",
+      "expected_platform": "E84",
+      "expected_type_code_candidate": "VL32",
+      "expected_model": "sDrive18i",
+      "expected_drivetrain": "RWD",
+      "must_preserve_engine_candidates": [
+        "N46B20O2",
+        "N46B20B"
+      ],
+      "must_not_select_gearbox_without_build_record": true
+    },
+    {
+      "id": "P8B-SUBARU-SH5-001",
+      "input": "SH5-044812",
+      "input_type": "chassis",
+      "expected_make": "Subaru",
+      "expected_platform": "SH5",
+      "must_return_engine_variants": [
+        "EJ20_NA",
+        "EJ205_TURBO"
+      ],
+      "must_return_transmission_variants": [
+        "5MT",
+        "4AT"
+      ],
+      "must_not_infer_grade_from_chassis_family": true
+    },
+    {
+      "id": "P8B-NISSAN-HFC26-001",
+      "input": "HFC26-220039",
+      "input_type": "chassis",
+      "expected_make": "Nissan",
+      "expected_platform": "C26",
+      "expected_model_code": "HFC26",
+      "expected_engine_candidate": "MR20DD",
+      "expected_hybrid_architecture": "S-HYBRID",
+      "must_not_label_full_hybrid": true,
+      "must_not_assign_RE0F10F_without_EPC": true
+    },
+    {
+      "id": "P8B-NISSAN-KNJ10-001",
+      "input": "KNJ10-200123",
+      "input_type": "chassis",
+      "expected_make": "Nissan",
+      "expected_platform": "J10",
+      "expected_model_code": "KNJ10",
+      "expected_engine_candidate": "MR20DE",
+      "expected_drivetrain": "4WD",
+      "expected_transmission_type": "CVT-M6",
+      "must_not_assign_exact_CVT_code_without_EPC": true
+    },
+    {
+      "id": "P8B-SUBARU-PUBLIC-SAMPLE-001",
+      "input": "JF1SH5LS59G037080",
+      "input_type": "VIN",
+      "expected_make": "Subaru",
+      "expected_platform_candidate": "SH5",
+      "purpose": "cross-source EPC parsing smoke test only",
+      "must_not_infer_unreturned_grade": true
+    },
+    {
+      "id": "P8B-HONDA-PUBLIC-SAMPLE-001",
+      "input": "GP2-3002761",
+      "input_type": "chassis",
+      "expected_make": "Honda",
+      "expected_platform_candidate": "GP2",
+      "purpose": "cross-manufacturer frame/EPC parsing smoke test only",
+      "must_not_infer_unreturned_option_codes": true
+    },
+    {
+      "id": "P8B-TOYOTA-PUBLIC-SAMPLE-001",
+      "input": "NMTBT3JE10R050011",
+      "input_type": "VIN",
+      "expected_make": "Toyota",
+      "purpose": "WMI/VIN parsing smoke test only; no model assertion"
+    },
+    {
+      "id": "P8B-TOYOTA-PUBLIC-SAMPLE-002",
+      "input": "JTMWRREV70D005679",
+      "input_type": "VIN",
+      "expected_make": "Toyota",
+      "purpose": "WMI/VIN parsing smoke test only; no model assertion"
+    }
+  ],
+  "invariants": [
+    "A VIN/chassis-family match does not imply a confirmed engine, gearbox, grade, market, or production date.",
+    "Model-level option sets must remain multi-valued until an exact build/EPC response selects one.",
+    "No unsupported service fluid or interval may be returned as recommended.",
+    "A Nissan S-HYBRID label must not be normalized to full hybrid.",
+    "Subaru SH5 manual and automatic AWD implementations must remain distinct.",
+    "BMW type-code mappings must not be represented as BMW factory build-sheet confirmation."
+  ]
+}
