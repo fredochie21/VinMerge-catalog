@@ -1,0 +1,4168 @@
+{
+  "schema_version": 1,
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "repository": "fredochie21/VinMerge-catalog",
+  "branch": "research/secondary-gpt-model-components-20261213",
+  "source_head": "d71d089b43c6d95c656868330391a91e38a123fa",
+  "review_scope": {
+    "fitment_candidate_files": 139,
+    "active_candidates": 138,
+    "rejected_historical": 1,
+    "exact_vin_verified": 0
+  },
+  "counts": {
+    "configuration_supported_pending_independent_review": 23,
+    "conditional_or_conflicted": 31,
+    "unresolved_or_missing_evidence": 84,
+    "rejected": 1,
+    "total": 139,
+    "approved_fitments": 0,
+    "production_eligible": 0
+  },
+  "decision_policy": "Configuration-supported means catalogue application evidence only. It does not assert exact sample VIN/frame, production serial, market, grade, option, installed equipment or supersession approval.",
+  "global_safeguards": [
+    "BMW X5 FE82 target type is N62N; do not normalize the separate N62B48B aftermarket catalogue row as an engine-code synonym. Keep the left air-filter reference and its source label separate.",
+    "BMW X1 E84 N46B20A manufacturer catalogue evidence conflicts with the N46B20B candidate; exact VIN engine code and production date required. Transmission kit 24152357284 remains gated by S2TMA=Yes, GA6L45R and production from 2010-09.",
+    "Nissan NT32 is non-hybrid. HNT32 is the hybrid chassis; do not assign RM31 motor, battery, inverter or hybrid controls to NT32-510858.",
+    "Honda GG7/L15A petrol uses OE 15400-PLC-004; GP2/LDA-MF6 hybrid and Insight ZE2/LDA-MF6 use 15400-RTA-004. Keep distinct canonical identities and separate fitment rows; no IMA battery/IPU/inverter/transaxle interchange is inferred.",
+    "Factory configuration is not the same as currently installed equipment. Require factory build/EPC evidence for original fitment; record retrofits/replacements separately with physical inspection evidence.",
+    "Discovery L462 engine variants and serial breakpoints remain separate; do not assign 2.0TP, 2.0TD, 3.0SC or 3.0TD components to the sample VIN without JLR TOPIx/EPC decode.",
+    "Mercedes W166 cabin filter requires SA P21; Brembo pad requires Teves, AMG Sports Package and non-carbon-ceramic discs. W203 CUK3461/1 requires RHD and THERMATIC/climate option.",
+    "Toyota FJA300 and VJA300 are distinct frame prefixes. Do not substitute same numeric suffix; confirm physical frame plate and exact Toyota EPC build."
+  ],
+  "approval_requirements": [
+    "Independent reviewer identity and dated decision for each record.",
+    "Exact OEM EPC/build data where the candidate depends on VIN/frame serial, production breakpoint, market, grade, engine, transmission, options, side, connector, axle or brake package.",
+    "Resolve source conflicts and supersession/interchange relationships without part-number similarity assumptions.",
+    "Separate identity approval from fitment approval; exact VIN fitment remains 0.",
+    "No inventory, dealer availability, price, stock or production promotion from this package."
+  ],
+  "records": [
+    {
+      "fitment_id": "FIT-BMW-X1-E84-AIR-FILTER-13717532754",
+      "canonical_part_id": "BMW_X1_E84_AIR_FILTER_13717532754",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 2,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue",
+        "MANN-FILTER official product/application catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-AIR-FILTER-13717532754.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-CABIN-FILTER-64319313519",
+      "canonical_part_id": "BMW_X1_E84_CABIN_FILTER_64319313519",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 2,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue",
+        "MANN-FILTER official product/application catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-CABIN-FILTER-64319313519.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-FRONT-DISC-34116792219",
+      "canonical_part_id": "BMW_X1_E84_FRONT_BRAKE_DISC_34116792219",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-FRONT-DISC-34116792219.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-FRONT-PAD-34116780711",
+      "canonical_part_id": "BMW_X1_E84_FRONT_BRAKE_PAD_34116780711",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-FRONT-PAD-34116780711.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-FUEL-FILTER-16117373514",
+      "canonical_part_id": "BMW_X1_E84_FUEL_FILTER_16117373514",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-FUEL-FILTER-16117373514.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-OIL-DRAIN-SEAL-07119963151",
+      "canonical_part_id": "BMW_X1_E84_OIL_DRAIN_SEAL_07119963151",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-OIL-DRAIN-SEAL-07119963151.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-OIL-FILTER-11427508969",
+      "canonical_part_id": "BMW_X1_E84_OIL_FILTER_11427508969",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 2,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue",
+        "MANN-FILTER official product/application catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-OIL-FILTER-11427508969.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-PAD-SENSOR-34356792562",
+      "canonical_part_id": "BMW_X1_E84_BRAKE_PAD_SENSOR_34356792562",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-PAD-SENSOR-34356792562.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-PAD-SENSOR-34356792565",
+      "canonical_part_id": "BMW_X1_E84_BRAKE_PAD_SENSOR_34356792565",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-PAD-SENSOR-34356792565.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-REAR-DISC-34216864900",
+      "canonical_part_id": "BMW_X1_E84_REAR_BRAKE_DISC_34216864900",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-REAR-DISC-34216864900.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-REAR-PAD-34216774692",
+      "canonical_part_id": "BMW_X1_E84_REAR_BRAKE_PAD_34216774692",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-REAR-PAD-34216774692.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-SPARK-PLUG-12122158252",
+      "canonical_part_id": "BMW_X1_E84_SPARK_PLUG_12122158252",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-SPARK-PLUG-12122158252.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X1-E84-TRANS-FILTER-24152357284",
+      "canonical_part_id": "BMW_X1_E84_TRANSMISSION_FILTER_24152357284",
+      "vehicle_ref": "BMW_X1",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "CONDITIONAL",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E84"
+        ],
+        "engine_codes": [
+          "N46B20B"
+        ],
+        "model_year_from": 2010,
+        "model_year_to": 2015,
+        "option_codes": [
+          "S2TMA"
+        ],
+        "transmission_codes": [
+          "GA6L45R"
+        ],
+        "production_date_from": "2010-09"
+      },
+      "evidence_count": 3,
+      "evidence_sources": [
+        "PartsNavigator BMW X1 E84 sDrive18i catalogue",
+        "BMW ETK/RealOEM E84 18i fluid-change kit diagram",
+        "BMW E84 option S2TMA transmission-type reference"
+      ],
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X1-E84-TRANS-FILTER-24152357284.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-E70-N62B48B-LEFT_AIR_FILTER_13717548897",
+      "canonical_part_id": "BMW_X5_E70_LEFT_AIR_FILTER_13717548897",
+      "vehicle_ref": "BMW_X5",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62B48B"
+        ],
+        "model_year_from": 2006,
+        "model_year_to": 2010
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "MANN-FILTER C 3090 application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-E70-N62B48B-LEFT_AIR_FILTER_13717548897.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-FINE_DUST_FILTER_SET",
+      "canonical_part_id": "BMW_X5_E70_FINE_DUST_FILTER_SET_64316804939",
+      "vehicle_ref": "BMW_X5",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2006,
+        "model_year_to": 2010
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "BMW UK genuine parts application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-FINE_DUST_FILTER_SET.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-HIGH_POWER_SPARK_PLUG_12122158252",
+      "canonical_part_id": "BMW_X5_E70_HIGH_POWER_SPARK_PLUG_12122158252",
+      "vehicle_ref": "BMW_X5",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2006,
+        "model_year_to": 2010
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "BMW UK genuine high-power spark plug application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-HIGH_POWER_SPARK_PLUG_12122158252.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-LEFT_BRAKE_CALIPER_HOUSING",
+      "canonical_part_id": "BMW_X5_E70_LEFT_BRAKE_CALIPER_HOUSING_34116776785",
+      "vehicle_ref": "BMW_X5",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2006,
+        "model_year_to": 2010
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "BMW UK genuine parts application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-LEFT_BRAKE_CALIPER_HOUSING.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-OIL_FILTER_ELEMENT_11427542021",
+      "canonical_part_id": "BMW_X5_E70_OIL_FILTER_ELEMENT_11427542021",
+      "vehicle_ref": "BMW_X5",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2006,
+        "model_year_to": 2010
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "BMW UK genuine oil-filter element application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-OIL_FILTER_ELEMENT_11427542021.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-RECIRCULATED_AIR_MICROFILTER",
+      "canonical_part_id": "BMW_X5_E70_RECIRCULATED_AIR_MICROFILTER_64319194098",
+      "vehicle_ref": "BMW_X5",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2006,
+        "model_year_to": 2010,
+        "special_equipment": [
+          "04NB",
+          "0534"
+        ]
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "BMW UK genuine parts application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-RECIRCULATED_AIR_MICROFILTER.json"
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-RIGHT_AIR_FILTER_13717548898",
+      "canonical_part_id": "BMW_X5_E70_RIGHT_AIR_FILTER_13717548898",
+      "vehicle_ref": "BMW_X5",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2006,
+        "model_year_to": 2010
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "BMW UK genuine right air-filter element application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-RIGHT_AIR_FILTER_13717548898.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR011279-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_3SC_LR011279",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0SC"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR011279-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR011593-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_AIR_FILTER_LR011593",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR011593-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR013148-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_3TD_LR013148",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR013148-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR033302-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_REAR_BRAKE_DISC_LR033302",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR033302-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR035489-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FRONT_DROP_LINK_LR035489",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR035489-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR035543-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_DRIVE_BELT_3SC_PRIMARY_LR035543",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0SC"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR035543-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR035750-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_O2_FRONT_3SC_LR035750",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0SC"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR035750-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR038934-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FRONT_BRAKE_DISC_LR038934",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR038934-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR041978-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FUEL_FILTER_3TD_LR041978",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR041978-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR045959-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_BRAKE_PAD_WEAR_SENSOR_LR045959",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR045959-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR050998-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_SPARK_PLUG_3SC_LR050998",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0SC"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR050998-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR069054-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TIMING_BELT_REAR_3TD_LR069054",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR069054-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR071038-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_DRIVE_BELT_3TD_LR071038",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR071038-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR071040-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_DRIVE_BELT_3SC_SECONDARY_LR071040",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0SC"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR071040-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR073669-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_OIL_FILTER_2L_LR073669",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TP",
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR073669-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR078606-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_INJECTOR_3TD_LR078606",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR078606-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR078913-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TIMING_BELT_MAIN_3TD_LR078913",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR078913-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR079263-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_DRIVE_BELT_2L_LR079263",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TP",
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR079263-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR081609-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_REAR_ABS_SENSOR_LR081609",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR081609-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR081610-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FRONT_ABS_SENSOR_LR081610",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR081610-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR082465-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_O2_FRONT_2TD_LR082465",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR082465-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR082466-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_O2_REAR_2TD_LR082466",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR082466-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR084095-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FRONT_LOWER_ARM_RH_LR084095",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR084095-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR084097-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FRONT_LOWER_ARM_LH_LR084097",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR084097-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR084605-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TURBO_3TD_LH_LR084605",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR084605-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR084606-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TURBO_3TD_MONO_LR084606",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR084606-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR089625-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_WATER_PUMP_3TD_LR089625",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR089625-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR091617-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_SPARK_PLUG_2TP_LR091617",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TP"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR091617-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR094642-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_BATTERY_LR094642",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR094642-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR097165-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_WATER_PUMP_3SC_LR097165",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0SC"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR097165-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR103234-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_FUEL_FILTER_2TD_LR103234",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR103234-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR105985-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_ALTERNATOR_2TP_LR105985",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TP"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR105985-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR108260-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_REAR_BRAKE_PAD_LR108260",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR108260-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR112413-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TURBO_2TD_LOW_LR112413",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR112413-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR112415-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TURBO_2TD_HIGH_LR112415",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR112415-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR116338-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TURBO_2TP_LR116338",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TP"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR116338-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR116631-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TURBO_3TD_RH_LR116631",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR116631-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR116639-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_O2_FRONT_2TP_LR116639",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TP"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR116639-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR122585-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_WHEEL_BEARING_LR122585",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR122585-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR123392-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_WATER_PUMP_2TP_LR123392",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TP"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR123392-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR128794-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_REAR_CONTROL_ARM_RH_LR128794",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR128794-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR128795-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_REAR_CONTROL_ARM_LH_LR128795",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR128795-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR129893-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_WATER_PUMP_2TD_LR129893",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR129893-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR136928-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_O2_REAR_3SC_LR136928",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "3.0SC"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR136928-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-DISCOVERY5-LR140581-CANDIDATE",
+      "canonical_part_id": "LAND_ROVER_DISCOVERY5_L462_TURBO_2TD_MONO_LR140581",
+      "vehicle_ref": "LAND_ROVER_DISCOVERY",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "L462"
+        ],
+        "engine_codes": [
+          "2.0TD"
+        ],
+        "model_year_from": 2017,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Land Rover Trade Parts Competitive Parts Catalogue April 2021"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-DISCOVERY5-LR140581-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-FJA300-1567452010-CANDIDATE",
+      "canonical_part_id": "TOYOTA_LC300_OIL_FILTER_RECEIVER_1567452010",
+      "vehicle_ref": "TOYOTA_LAND_CRUISER",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "JP",
+        "ARL",
+        "EUR",
+        "GCC",
+        "GEN"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "FJA300"
+        ],
+        "engine_codes": [
+          "F33AFTV"
+        ],
+        "model_year_from": 2021,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Toyota EPC-derived parts catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-FJA300-1567452010-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-FJA300-9040419015-CANDIDATE",
+      "canonical_part_id": "TOYOTA_LC300_OIL_FILTER_UNION_9040419015",
+      "vehicle_ref": "TOYOTA_LAND_CRUISER",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "JP",
+        "ARL",
+        "EUR",
+        "GCC",
+        "GEN"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "FJA300"
+        ],
+        "engine_codes": [
+          "F33AFTV"
+        ],
+        "model_year_from": 2021,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Toyota EPC-derived parts catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-FJA300-9040419015-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-FJA300-9091510010-CANDIDATE",
+      "canonical_part_id": "TOYOTA_LC300_OIL_FILTER_SUB_ASSY_9091510010",
+      "vehicle_ref": "TOYOTA_LAND_CRUISER",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "JP",
+        "ARL",
+        "EUR",
+        "GCC",
+        "GEN"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "FJA300"
+        ],
+        "engine_codes": [
+          "F33AFTV"
+        ],
+        "model_year_from": 2021,
+        "model_year_to": null
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Toyota EPC-derived parts catalogue"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-FJA300-9091510010-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-FIT-SHUTTLE-GG7-FRONT-ROTOR-CANDIDATE",
+      "canonical_part_id": "HONDA_FRONT_BRAKE_DISC_ROTOR_45251SCC900",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "JP"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GG7"
+        ],
+        "engine_codes": [
+          "L15A"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "ADVICS"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-FIT-SHUTTLE-GG7-FRONT-ROTOR-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-FIT-SHUTTLE-GP2-FRONT-ROTOR-CANDIDATE",
+      "canonical_part_id": "HONDA_FRONT_BRAKE_DISC_ROTOR_45251SCC900",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "JP"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GP2"
+        ],
+        "engine_codes": [
+          "LDA"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "ADVICS"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-FIT-SHUTTLE-GP2-FRONT-ROTOR-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GG7-AIR_FILTER_17220RB0000",
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_AIR_FILTER_17220RB0000",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GG7"
+        ],
+        "engine_codes": [
+          "L15A"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "HKS Fit Shuttle GG7 application chart; stock air element part number"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GG7-AIR_FILTER_17220RB0000.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GG7-IGNITION_COIL_ASTEMO_U09005",
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_IGNITION_COIL_ASTEMO_U09005",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GG7"
+        ],
+        "engine_codes": [
+          "L15A"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Astemo ignition coil application catalogue 2026"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GG7-IGNITION_COIL_ASTEMO_U09005.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GG7-OIL-FILTER-15400RTA004",
+      "canonical_part_id": "HONDA_INSIGHT_ZE2_OIL_FILTER_15400RTA004",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GG7"
+        ],
+        "engine_codes": [
+          "L15A"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Fitment Lab Fit Shuttle GG7 maintenance reference"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GG7-OIL-FILTER-15400RTA004.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GG7-SPARK_PLUG_DENSO_SKJ20DRM13",
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_SPARK_PLUG_DENSO_SKJ20DRM13",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GG7"
+        ],
+        "engine_codes": [
+          "L15A"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "DENSO spark plug application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GG7-SPARK_PLUG_DENSO_SKJ20DRM13.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GG7-WIPER_BLADE_DRIVER_WC126N",
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_WIPER_BLADE_DRIVER_WC126N",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GG7"
+        ],
+        "engine_codes": [
+          "L15A"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "JIKIU Fit Shuttle GG7 L15A application table; WC126N driver-side RHD"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GG7-WIPER_BLADE_DRIVER_WC126N.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GG7-WIPER_BLADE_PASSENGER_WC114N",
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GG7_WIPER_BLADE_PASSENGER_WC114N",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GG7"
+        ],
+        "engine_codes": [
+          "L15A"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "JIKIU Fit Shuttle GG7 L15A application table; WC114N passenger-side RHD"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GG7-WIPER_BLADE_PASSENGER_WC114N.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GP2-IGNITION_COIL_FRONT_ASTEMO_U09010",
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GP2_IGNITION_COIL_FRONT_ASTEMO_U09010",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GP2"
+        ],
+        "engine_codes": [
+          "LDA-MF6"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Astemo ignition coil application catalogue 2026"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GP2-IGNITION_COIL_FRONT_ASTEMO_U09010.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GP2-IGNITION_COIL_REAR_ASTEMO_U09009",
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GP2_IGNITION_COIL_REAR_ASTEMO_U09009",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GP2"
+        ],
+        "engine_codes": [
+          "LDA-MF6"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Astemo ignition coil application catalogue 2026"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GP2-IGNITION_COIL_REAR_ASTEMO_U09009.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GP2-SPARK_PLUG_DENSO_VFKH20",
+      "canonical_part_id": "HONDA_FIT_SHUTTLE_GP2_SPARK_PLUG_DENSO_VFKH20",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GP2"
+        ],
+        "engine_codes": [
+          "LDA-MF6"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "DENSO spark plug application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GP2-SPARK_PLUG_DENSO_VFKH20.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-ZE2-15400RTA004-CANDIDATE",
+      "canonical_part_id": "HONDA_INSIGHT_ZE2_OIL_FILTER_15400RTA004",
+      "vehicle_ref": "HONDA_INSIGHT",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "JP"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "ZE2"
+        ],
+        "engine_codes": [
+          "LDA-MF6"
+        ],
+        "model_year_from": 2009,
+        "model_year_to": 2014
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Fitment Lab"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-ZE2-15400RTA004-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-MERCEDES-W166-GLE63S-OIL-FILTER-CANDIDATE",
+      "canonical_part_id": "MERCEDES_GLE_W166_OIL_FILTER_HU6008_1Z",
+      "vehicle_ref": "MERCEDES_BENZ_GLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "W166"
+        ],
+        "engine_codes": [
+          "M157.982"
+        ],
+        "model_year_from": 2015,
+        "model_year_to": 2018
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "MANN-FILTER"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-MERCEDES-W166-GLE63S-OIL-FILTER-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-MERCEDES-W204-204252-M272921-AIR_FILTER_A2730940404",
+      "canonical_part_id": "MERCEDES_W204_204252_AIR_FILTER_A2730940404",
+      "vehicle_ref": "MERCEDES_BENZ_C_CLASS",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "W204"
+        ],
+        "engine_codes": [
+          "M272.921"
+        ],
+        "trim_codes": [
+          "204.252"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2012
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "AZUMI A31058SET application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-MERCEDES-W204-204252-M272921-AIR_FILTER_A2730940404.json"
+    },
+    {
+      "fitment_id": "FIT-MERCEDES-W204-204252-OIL-FILTER-CANDIDATE",
+      "canonical_part_id": "MERCEDES_CCLASS_W204_OIL_FILTER_1121800009",
+      "vehicle_ref": "MERCEDES_BENZ_C_CLASS",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "W204"
+        ],
+        "engine_codes": [
+          "M272.921"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2009
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "MANN-FILTER"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-MERCEDES-W204-204252-OIL-FILTER-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+      "canonical_part_id": "MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+      "vehicle_ref": "MERCEDES_BENZ_GLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "W166",
+          "166.075"
+        ],
+        "engine_codes": [
+          "M157.982"
+        ],
+        "trim_codes": [
+          "166.075"
+        ],
+        "model_year_from": 2015,
+        "model_year_to": 2018
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "MANN-FILTER official vehicle application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-MERCEDES_W166_GLE63S_AIR_FILTER_C3397.json"
+    },
+    {
+      "fitment_id": "FIT-MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+      "canonical_part_id": "MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+      "vehicle_ref": "MERCEDES_BENZ_GLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "CONDITIONAL",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "W166",
+          "166.075"
+        ],
+        "engine_codes": [
+          "M157.982"
+        ],
+        "trim_codes": [
+          "166.075"
+        ],
+        "model_year_from": 2015,
+        "model_year_to": 2018
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "MANN-FILTER official vehicle application catalogue"
+      ],
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2.json"
+    },
+    {
+      "fitment_id": "FIT-MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+      "canonical_part_id": "MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+      "vehicle_ref": "MERCEDES_BENZ_GLE",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "CONDITIONAL",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "W166",
+          "166.075"
+        ],
+        "engine_codes": [
+          "M157.982"
+        ],
+        "trim_codes": [
+          "166.075"
+        ],
+        "model_year_from": 2015,
+        "model_year_to": 2018
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "Brembo official vehicle application catalogue"
+      ],
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N.json"
+    },
+    {
+      "fitment_id": "FIT-MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+      "canonical_part_id": "MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+      "vehicle_ref": "MERCEDES_BENZ_C_CLASS",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "W203",
+          "203.046"
+        ],
+        "engine_codes": [
+          "M271.946"
+        ],
+        "trim_codes": [
+          "203.046"
+        ],
+        "model_year_from": 2002,
+        "model_year_to": 2007
+      },
+      "evidence_count": 2,
+      "evidence_sources": [
+        "MANN-FILTER official vehicle application catalogue",
+        "Magneti Marelli application catalogue — Mercedes C-Class W203"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-MERCEDES_W203_C180K_OIL_FILTER_HU514X.json"
+    },
+    {
+      "fitment_id": "FIT-MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1",
+      "canonical_part_id": "MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1",
+      "vehicle_ref": "MERCEDES_BENZ_C_CLASS",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "CONDITIONAL",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "W203",
+          "203.046"
+        ],
+        "engine_codes": [
+          "M271.946"
+        ],
+        "trim_codes": [
+          "203.046"
+        ],
+        "model_year_from": 2002,
+        "model_year_to": 2007
+      },
+      "evidence_count": 2,
+      "evidence_sources": [
+        "MANN-FILTER official vehicle application catalogue",
+        "Magneti Marelli application catalogue — Mercedes C-Class W203"
+      ],
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-1520865F0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_OIL_FILTER_1520865F0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "JP"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2013,
+        "model_year_to": 2022
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq / Fitment Lab"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-1520865F0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-224011VA1C-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_SPARK_PLUG_224011VA1C",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "JP"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2013,
+        "model_year_to": 2022
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq / Fitment Lab"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-224011VA1C-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-AIR_FILTER_165464BA1A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_AIR_FILTER_165464BA1A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-AIR_FILTER_165464BA1A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-AIR_FILTER_165464BA1B-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_AIR_FILTER_165464BA1B",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-AIR_FILTER_165464BA1B-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-AIR_FILTER_165464BC2A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_AIR_FILTER_165464BC2A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-AIR_FILTER_165464BC2A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-AIR_FILTER_165464BD0C-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_AIR_FILTER_165464BD0C",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-AIR_FILTER_165464BD0C-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_LH_411614BT0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_BAFFLE_PLATE_LH_411614BT0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_LH_411614BT0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_RH_411514BT0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_BAFFLE_PLATE_RH_411514BT0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_BAFFLE_PLATE_RH_411514BT0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_BRAKE_PAD_D10604BA0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_BRAKE_PAD_D10604BA0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_BRAKE_PAD_D10604BA0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_BRAKE_PAD_HARDWARE_D10804BA0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_BRAKE_PAD_HARDWARE_D10804BA0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_BRAKE_PAD_HARDWARE_D10804BA0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_CALIPER_LH_410114BA0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_LH_410114BA0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_LH_410114BA0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_CALIPER_LH_410114BA0C-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_LH_410114BA0C",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_LH_410114BA0C-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_CALIPER_RH_410014BA0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_RH_410014BA0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_RH_410014BA0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_CALIPER_RH_410014BA0C-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_RH_410014BA0C",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_RH_410014BA0C-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-FRONT_CALIPER_SEAL_KIT_D1120JE22A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_FRONT_CALIPER_SEAL_KIT_D1120JE22A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-FRONT_CALIPER_SEAL_KIT_D1120JE22A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-PARKING_BRAKE_SHOE_D40604BA1A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_PARKING_BRAKE_SHOE_D40604BA1A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-PARKING_BRAKE_SHOE_D40604BA1A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-REAR_BRAKE_PAD_D40604BA0B-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_D40604BA0B",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-REAR_BRAKE_PAD_D40604BA0B-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-REAR_BRAKE_PAD_D40604BA0C-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_D40604BA0C",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-REAR_BRAKE_PAD_D40604BA0C-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-REAR_BRAKE_PAD_HARDWARE_D40804BA0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_BRAKE_PAD_HARDWARE_D40804BA0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-REAR_BRAKE_PAD_HARDWARE_D40804BA0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-REAR_CALIPER_LH_440114BA0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_CALIPER_LH_440114BA0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-REAR_CALIPER_LH_440114BA0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-REAR_CALIPER_RH_440014BA0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_CALIPER_RH_440014BA0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-REAR_CALIPER_RH_440014BA0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-NISSAN-NT32-REAR_CALIPER_SEAL_KIT_D41204BA0A-CANDIDATE",
+      "canonical_part_id": "NISSAN_XTRAIL_NT32_REAR_CALIPER_SEAL_KIT_D41204BA0A",
+      "vehicle_ref": "NISSAN_X_TRAIL",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "UNCERTAIN",
+      "market_codes": [
+        "GENERAL_ASIA_RHD"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "NT32"
+        ],
+        "engine_codes": [
+          "MR20DD"
+        ],
+        "model_year_from": 2014,
+        "model_year_to": 2015,
+        "drivetrain": "4WD",
+        "transmission": "CVT",
+        "seat_configuration": "2-row"
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "PartSouq Nissan genuine parts catalogue — T32 MR20DD 4WD RHD brake group"
+      ],
+      "decision": "UNRESOLVED",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-NISSAN-NT32-REAR_CALIPER_SEAL_KIT_D41204BA0A-CANDIDATE.json"
+    },
+    {
+      "fitment_id": "FIT-TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038",
+      "canonical_part_id": "TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038",
+      "vehicle_ref": "TOYOTA_LAND_CRUISER",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "FJA300"
+        ],
+        "engine_codes": [
+          "F33A-FTV"
+        ],
+        "model_year_from": 2022
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "MANN-FILTER official vehicle application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038.json"
+    },
+    {
+      "fitment_id": "FIT-TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038",
+      "canonical_part_id": "TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038",
+      "vehicle_ref": "TOYOTA_LAND_CRUISER",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "UNRESOLVED"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "FJA300"
+        ],
+        "engine_codes": [
+          "F33A-FTV"
+        ],
+        "model_year_from": 2022
+      },
+      "evidence_count": 1,
+      "evidence_sources": [
+        "MANN-FILTER official product/application catalogue"
+      ],
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false,
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038.json"
+    },
+    {
+      "fitment_id": "FIT-HONDA-GP2-OIL-FILTER-15400RTA004",
+      "canonical_part_id": "HONDA_OIL_FILTER_15400RTA004",
+      "vehicle_ref": "HONDA_FIT_SHUTTLE",
+      "decision": "CONFIGURATION_SUPPORTED_PENDING_INDEPENDENT_REVIEW",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "JDM"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "GP2"
+        ],
+        "engine_codes": [
+          "LDA-MF6"
+        ],
+        "model_year_from": 2011,
+        "model_year_to": 2015
+      },
+      "evidence_sources": [
+        "Honda Fit Shuttle Hybrid GP2 Parts Catalog",
+        "HKS Oil Filter Application Chart"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-HONDA-GP2-OIL-FILTER-15400RTA004.json",
+      "review_reason": "Manufacturer application evidence supports the component/vehicle configuration only; exact GP2 frame, grade and production serial still require Honda EPC approval.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-BRAKE_PAD_SET_S212A_34112413038",
+      "canonical_part_id": "BMW_X5_FE82_BRAKE_PAD_SET_S212A_34112413038",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-BRAKE_PAD_SET_S212A_34112413038.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-COOLANT_HOSE_17127536231",
+      "canonical_part_id": "BMW_X5_FE82_COOLANT_HOSE_17127536231",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-COOLANT_HOSE_17127536231.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-COOLANT_LEVEL_SWITCH_17137553919",
+      "canonical_part_id": "BMW_X5_FE82_COOLANT_LEVEL_SWITCH_17137553919",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-COOLANT_LEVEL_SWITCH_17137553919.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-COOLANT_TEMPERATURE_SENSOR_13621433076",
+      "canonical_part_id": "BMW_X5_FE82_COOLANT_TEMPERATURE_SENSOR_13621433076",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-COOLANT_TEMPERATURE_SENSOR_13621433076.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-CRANKSHAFT_SPEED_SENSOR_13627548995",
+      "canonical_part_id": "BMW_X5_FE82_CRANKSHAFT_SPEED_SENSOR_13627548995",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-CRANKSHAFT_SPEED_SENSOR_13627548995.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-EXPANSION_TANK_17138621092",
+      "canonical_part_id": "BMW_X5_FE82_EXPANSION_TANK_17138621092",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-EXPANSION_TANK_17138621092.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-FRONT_BRAKE_PAD_SET_STANDARD_34112413048",
+      "canonical_part_id": "BMW_X5_FE82_FRONT_BRAKE_PAD_SET_STANDARD_34112413048",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-FRONT_BRAKE_PAD_SET_STANDARD_34112413048.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-FRONT_CALIPER_HOUSING_RIGHT_VARIANT_A_34116776786",
+      "canonical_part_id": "BMW_X5_FE82_FRONT_CALIPER_HOUSING_RIGHT_VARIANT_A_34116776786",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-FRONT_CALIPER_HOUSING_RIGHT_VARIANT_A_34116776786.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-FUEL_LEVEL_SENSOR_LEFT_DELIVERY_UNIT_16117195470",
+      "canonical_part_id": "BMW_X5_FE82_FUEL_LEVEL_SENSOR_LEFT_DELIVERY_UNIT_16117195470",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-FUEL_LEVEL_SENSOR_LEFT_DELIVERY_UNIT_16117195470.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-FUEL_PUMP_DELIVERY_UNIT_16117195464",
+      "canonical_part_id": "BMW_X5_FE82_FUEL_PUMP_DELIVERY_UNIT_16117195464",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-FUEL_PUMP_DELIVERY_UNIT_16117195464.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-FUEL_PUMP_DELIVERY_UNIT_AUX_HEATER_16117195467",
+      "canonical_part_id": "BMW_X5_FE82_FUEL_PUMP_DELIVERY_UNIT_AUX_HEATER_16117195467",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-FUEL_PUMP_DELIVERY_UNIT_AUX_HEATER_16117195467.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-LAMBDA_PROBE_BLACK_1_11787561410",
+      "canonical_part_id": "BMW_X5_FE82_LAMBDA_PROBE_BLACK_1_11787561410",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-LAMBDA_PROBE_BLACK_1_11787561410.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-LAMBDA_PROBE_BLACK_2_11787539125",
+      "canonical_part_id": "BMW_X5_FE82_LAMBDA_PROBE_BLACK_2_11787539125",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-LAMBDA_PROBE_BLACK_2_11787539125.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-LAMBDA_PROBE_GREY_1_11787557223",
+      "canonical_part_id": "BMW_X5_FE82_LAMBDA_PROBE_GREY_1_11787557223",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-LAMBDA_PROBE_GREY_1_11787557223.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-LAMBDA_PROBE_GREY_2_11787558179",
+      "canonical_part_id": "BMW_X5_FE82_LAMBDA_PROBE_GREY_2_11787558179",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-LAMBDA_PROBE_GREY_2_11787558179.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-OIL_LEVEL_SENSOR_12617607910",
+      "canonical_part_id": "BMW_X5_FE82_OIL_LEVEL_SENSOR_12617607910",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-OIL_LEVEL_SENSOR_12617607910.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-OIL_LEVEL_SENSOR_GASKET_12611744292",
+      "canonical_part_id": "BMW_X5_FE82_OIL_LEVEL_SENSOR_GASKET_12611744292",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-OIL_LEVEL_SENSOR_GASKET_12611744292.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-REAR_CALIPER_HOUSING_LEFT_34216776789",
+      "canonical_part_id": "BMW_X5_FE82_REAR_CALIPER_HOUSING_LEFT_34216776789",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-REAR_CALIPER_HOUSING_LEFT_34216776789.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-REAR_CALIPER_HOUSING_RIGHT_34216776790",
+      "canonical_part_id": "BMW_X5_FE82_REAR_CALIPER_HOUSING_RIGHT_34216776790",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-REAR_CALIPER_HOUSING_RIGHT_34216776790.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-THERMOSTAT_11537586885",
+      "canonical_part_id": "BMW_X5_FE82_THERMOSTAT_11537586885",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-THERMOSTAT_11537586885.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-VENTILATED_BRAKE_DISC_A_34116886481",
+      "canonical_part_id": "BMW_X5_FE82_VENTILATED_BRAKE_DISC_A_34116886481",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-VENTILATED_BRAKE_DISC_A_34116886481.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-VENTILATED_BRAKE_DISC_B_34216886480",
+      "canonical_part_id": "BMW_X5_FE82_VENTILATED_BRAKE_DISC_B_34216886480",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-VENTILATED_BRAKE_DISC_B_34216886480.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-VENT_PIPE_17127536236",
+      "canonical_part_id": "BMW_X5_FE82_VENT_PIPE_17127536236",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-VENT_PIPE_17127536236.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-WATER_PUMP_11517586779",
+      "canonical_part_id": "BMW_X5_FE82_WATER_PUMP_11517586779",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-WATER_PUMP_11517586779.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-X5-FE82-WATER_PUMP_GASKET_11517508535",
+      "canonical_part_id": "BMW_X5_FE82_WATER_PUMP_GASKET_11517508535",
+      "vehicle_ref": "BMW_X5",
+      "decision": "CONDITIONAL_OR_CONFLICTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-X5-FE82-WATER_PUMP_GASKET_11517508535.json",
+      "review_reason": "EPC-mirror evidence supports a 05/2007 E70/FE82/N62N configuration slice only; preserve listed option/position restrictions and obtain independent BMW EPC confirmation.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    },
+    {
+      "fitment_id": "FIT-BMW-7-E38-728I-OIL-FILTER-CANDIDATE",
+      "canonical_part_id": "BMW_7_E38_728I_OIL_FILTER",
+      "vehicle_ref": "BMW_X5",
+      "decision": "REJECTED",
+      "status": "PENDING_REVIEW",
+      "fitment_level": "MODEL_CONFIRMED",
+      "market_codes": [
+        "ECE"
+      ],
+      "constraints": {
+        "chassis_codes": [
+          "E70"
+        ],
+        "engine_codes": [
+          "N62N"
+        ],
+        "trim_codes": [
+          "FE82"
+        ],
+        "model_year_from": 2007,
+        "model_year_to": 2010,
+        "fitment_restriction": "Preserve part-specific EPC conditions: S212A brake option, S536A auxiliary-heater option, connector colour, bank/position, axle/side, exact part variant, routing and diagram position. Exact VIN/build confirmation remains outstanding.",
+        "exact_vin_verified": false
+      },
+      "evidence_sources": [
+        "BMW genuine parts EPC mirror — X5 4.8i FE82 (05/2007), Partsouq reproduction"
+      ],
+      "source_record_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/part-fitments/FIT-BMW-7-E38-728I-OIL-FILTER-CANDIDATE.json",
+      "review_reason": "Unrelated BMW E38 728i/M52B28 oil-filter candidate; archived product excluded and fitment rejected.",
+      "independent_approval": "REQUIRED",
+      "production_eligible": false
+    }
+  ]
+}
