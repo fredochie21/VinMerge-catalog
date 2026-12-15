@@ -1,0 +1,450 @@
+{
+  "schema_version": "vinmerge.vehicle-profile-enrichment/1.0",
+  "phase": "8B",
+  "status": "research",
+  "production_eligible": false,
+  "generated_at": "2026-12-15",
+  "identity_policy": {
+    "exact_identifier_is_not_factory_build_confirmation": true,
+    "model_level_values_must_not_be_promoted_to_exact_vehicle_values": true,
+    "unresolved_fields_use_null": true,
+    "source_market_and_production_scope_must_be_retained": true
+  },
+  "vehicles": [
+    {
+      "canonical_model_id": "BMW_X5_E70",
+      "supplied_identifier": {
+        "kind": "VIN",
+        "value": "WBAFE82080LJ52269"
+      },
+      "platform": "E70",
+      "body_style": {
+        "value": "5-door Sports Activity Vehicle (SAV)",
+        "evidence_level": "manufacturer_model"
+      },
+      "manufacturer_type_code": {
+        "value": "FE82",
+        "evidence_level": "type_code_reference",
+        "note": "E70 X5 4.8i; right-hand drive; Europe. Type-code mapping is not an individual factory data card."
+      },
+      "production_application": {
+        "from": "2006-05",
+        "to": "2010-01",
+        "evidence_level": "type_code_reference"
+      },
+      "engine": {
+        "model_level_candidates": [
+          {
+            "code": "N62B48O1",
+            "displacement_cc": 4799,
+            "evidence_level": "BMW_technical_training"
+          },
+          {
+            "code": "N62B48B",
+            "displacement_cc": 4798,
+            "evidence_level": "BMW_Japan_press_material"
+          }
+        ],
+        "fuel": "petrol",
+        "aspiration": "naturally aspirated",
+        "output_kw": 261,
+        "output_ps": 355,
+        "torque_nm_candidates": [
+          {
+            "value": 460,
+            "market_scope": "BMW E70 technical training specification"
+          },
+          {
+            "value": 475,
+            "market_scope": "BMW Japan press specification"
+          }
+        ],
+        "exact_engine_serial": null,
+        "note": "BMW source nomenclature differs between the technical-training and Japan press documents; preserve source-specific aliases until the exact build record is obtained. PR #23's generic N62N label is not sufficiently specific."
+      },
+      "transmission": {
+        "type": "6-speed automatic Steptronic",
+        "model_code": "GA6HP26TU",
+        "evidence_level": "BMW_technical_training",
+        "exact_unit_serial": null
+      },
+      "drivetrain": {
+        "value": "xDrive all-wheel drive",
+        "evidence_level": "type_code_reference"
+      },
+      "fuel_configuration": {
+        "value": "premium unleaded petrol; BMW training material specifies RON 91-98",
+        "evidence_level": "BMW_technical_training"
+      },
+      "sales_market": {
+        "value": "European right-hand-drive type-code application",
+        "evidence_level": "type_code_reference",
+        "exact_destination_market": null
+      },
+      "service": {
+        "engine_oil_spec": null,
+        "engine_oil_viscosity": null,
+        "coolant_spec": null,
+        "transmission_fluid_spec": null,
+        "service_interval": null,
+        "reason": "No VIN-specific CBS service plan or complete manufacturer fluid specification captured in this phase."
+      },
+      "exact_vehicle_confirmation": {
+        "status": "not_confirmed",
+        "vin_decode_source": null,
+        "build_date": null,
+        "market": null,
+        "engine_serial": null,
+        "gearbox_serial": null
+      },
+      "evidence_ids": [
+        "BMW-E70-01",
+        "BMW-E70-02",
+        "BMW-E70-03"
+      ]
+    },
+    {
+      "canonical_model_id": "BMW_X1_E84",
+      "supplied_identifier": {
+        "kind": "VIN",
+        "value": "WBAVL32020VN78595"
+      },
+      "platform": "E84",
+      "body_style": {
+        "value": "5-door Sports Activity Vehicle",
+        "evidence_level": "model_archive"
+      },
+      "manufacturer_type_code": {
+        "value": "VL32",
+        "evidence_level": "type_code_reference",
+        "note": "X1 sDrive18i, RHD, Europe; mapping is supported at type-code level only."
+      },
+      "production_application": {
+        "from": "2008-09",
+        "to": "2009-11",
+        "evidence_level": "type_code_reference"
+      },
+      "engine": {
+        "model_level_candidates": [
+          {
+            "code": "N46B20O2",
+            "displacement_cc": 1995,
+            "evidence_level": "VL32_model_archive"
+          }
+        ],
+        "conflicting_catalogue_candidates": [
+          {
+            "code": "N46B20B",
+            "displacement_cc": 1995,
+            "evidence_level": "aftermarket_application_catalogues",
+            "note": "Existing PR #23 candidate suffix; not reconciled with VL32 archive nomenclature."
+          }
+        ],
+        "fuel": "petrol",
+        "aspiration": "naturally aspirated",
+        "output_kw": 110,
+        "output_ps": 150,
+        "torque_nm": 200,
+        "exact_engine_serial": null,
+        "note": "Do not silently normalize N46B20O2 to N46B20B. The VIN's apparent VL32 type-code segment supports the sDrive18i type family but is not a factory build record."
+      },
+      "transmission": {
+        "model_level_options": [
+          "6-speed manual",
+          "6-speed automatic"
+        ],
+        "gearbox_code": null,
+        "evidence_level": "type_approval_reference",
+        "note": "The individual gearbox option is not established by the supplied VIN."
+      },
+      "drivetrain": {
+        "value": "sDrive rear-wheel drive",
+        "evidence_level": "type_code_reference"
+      },
+      "fuel_configuration": {
+        "value": "petrol",
+        "evidence_level": "type_code_reference"
+      },
+      "sales_market": {
+        "value": "Europe; right-hand drive",
+        "evidence_level": "type_code_reference"
+      },
+      "service": {
+        "engine_oil_spec": null,
+        "engine_oil_viscosity": null,
+        "coolant_spec": null,
+        "transmission_fluid_spec": null,
+        "service_interval": null,
+        "reason": "Exact build and market-specific BMW service data not captured."
+      },
+      "exact_vehicle_confirmation": {
+        "status": "not_confirmed",
+        "vin_decode_source": null,
+        "build_date": null,
+        "market": null,
+        "engine_serial": null,
+        "gearbox_serial": null
+      },
+      "evidence_ids": [
+        "BMW-X1-01",
+        "BMW-X1-02",
+        "BMW-X1-03"
+      ]
+    },
+    {
+      "canonical_model_id": "SUBARU_FORESTER_SH5",
+      "supplied_identifier": {
+        "kind": "chassis",
+        "value": "SH5-044812"
+      },
+      "platform": "SH5",
+      "body_style": {
+        "value": "5-door SUV",
+        "evidence_level": "model_catalogue"
+      },
+      "manufacturer_type_code": {
+        "value": "SH5",
+        "evidence_level": "chassis_family"
+      },
+      "production_application": {
+        "from": "2007-12",
+        "to": "2012-11",
+        "evidence_level": "manufacturer_model_catalogue"
+      },
+      "engine": {
+        "model_level_candidates": [
+          {
+            "grade_family": "2.0X/XS naturally aspirated",
+            "code": "EJ20",
+            "displacement_cc": 1994,
+            "output_kw": 109,
+            "output_ps": 148,
+            "torque_nm": 191,
+            "aspiration": "naturally aspirated"
+          },
+          {
+            "grade_family": "2.0XT turbo",
+            "code": "EJ205 family",
+            "displacement_cc": 1994,
+            "output_kw": 169,
+            "output_ps": 230,
+            "torque_nm": 319,
+            "aspiration": "turbocharged"
+          }
+        ],
+        "fuel": "petrol",
+        "exact_engine_suffix": null,
+        "note": "SH5 chassis alone does not distinguish naturally aspirated and turbo grades or engine suffix/revision."
+      },
+      "transmission": {
+        "model_level_options": [
+          {
+            "type": "5-speed manual",
+            "example_code": "TY758VBZAA",
+            "drivetrain_pairing": "viscous-coupling centre differential AWD",
+            "scope": "specific XT applied-model examples only"
+          },
+          {
+            "type": "4-speed automatic",
+            "example_code": "TZ1B8LBZAA",
+            "drivetrain_pairing": "active-torque-split AWD",
+            "scope": "specific XT applied-model examples only"
+          }
+        ],
+        "exact_gearbox_code": null
+      },
+      "drivetrain": {
+        "model_level_value": "full-time Symmetrical AWD",
+        "variant_details": "manual viscous-centre differential versus automatic active-torque-split configurations",
+        "exact_vehicle_value": null
+      },
+      "fuel_configuration": {
+        "value": "petrol",
+        "evidence_level": "model_catalogue"
+      },
+      "sales_market": {
+        "value": "Japanese Domestic Market configurations documented; other export applications exist",
+        "evidence_level": "model_catalogue",
+        "exact_market": null
+      },
+      "service": {
+        "engine_oil_spec": null,
+        "engine_oil_viscosity": null,
+        "coolant_spec": null,
+        "transmission_fluid_spec": null,
+        "service_interval": null,
+        "reason": "No applied-model-specific owner's manual/service schedule for SH5-044812 verified."
+      },
+      "exact_vehicle_confirmation": {
+        "status": "not_confirmed",
+        "build_date": null,
+        "grade": null,
+        "engine_code": null,
+        "transmission_code": null
+      },
+      "evidence_ids": [
+        "SUBARU-SH5-01",
+        "SUBARU-SH5-02",
+        "SUBARU-SH5-03",
+        "SUBARU-SH5-04"
+      ]
+    },
+    {
+      "canonical_model_id": "NISSAN_SERENA_HFC26",
+      "supplied_identifier": {
+        "kind": "chassis",
+        "value": "HFC26-220039"
+      },
+      "platform": "C26",
+      "body_style": {
+        "value": "5-door minivan/MPV",
+        "evidence_level": "manufacturer_grade_specification"
+      },
+      "manufacturer_type_code": {
+        "value": "DAA-HFC26",
+        "evidence_level": "chassis_model_code_reference"
+      },
+      "production_application": {
+        "from": "2012-08",
+        "to": "2016-08",
+        "evidence_level": "Nissan_C26_S-HYBRID_model_range"
+      },
+      "engine": {
+        "model_level_candidates": [
+          {
+            "code": "MR20DD",
+            "displacement_cc": 1997,
+            "output_kw": 108,
+            "output_ps": 147,
+            "torque_nm": 210,
+            "aspiration": "naturally aspirated"
+          }
+        ],
+        "fuel": "regular petrol",
+        "exact_engine_serial": null
+      },
+      "hybrid": {
+        "configuration": "Nissan S-HYBRID stop/start energy-recovery system; not a full hybrid traction drivetrain",
+        "motor_output_kw": 1.8,
+        "motor_output_ps": 2.4,
+        "motor_torque_nm": 53.6,
+        "auxiliary_battery_configuration": "main S-95 12V-64Ah plus auxiliary K-42 12V-27Ah in documented 2WD S-HYBRID specification",
+        "evidence_level": "Nissan_grade_specification_and_Nissan_FAQ"
+      },
+      "transmission": {
+        "type": "Xtronic CVT",
+        "gearbox_code": null,
+        "possible_code": "RE0F10F",
+        "possible_code_status": "unverified_secondary_same-model example only",
+        "exact_unit_serial": null
+      },
+      "drivetrain": {
+        "value": "2WD/front-wheel drive for documented HFC26 S-HYBRID grade",
+        "evidence_level": "Nissan_grade_specification"
+      },
+      "fuel_configuration": {
+        "value": "regular unleaded petrol plus 1.8 kW S-HYBRID motor assist",
+        "evidence_level": "Nissan_grade_specification"
+      },
+      "sales_market": {
+        "value": "Japan",
+        "evidence_level": "manufacturer_grade_specification"
+      },
+      "service": {
+        "engine_oil_spec": null,
+        "engine_oil_viscosity": null,
+        "coolant_spec": null,
+        "transmission_fluid_spec": null,
+        "service_interval": null,
+        "reason": "Nissan service schedule and fluid specifications for exact chassis/grade not verified."
+      },
+      "exact_vehicle_confirmation": {
+        "status": "not_confirmed",
+        "build_date": null,
+        "grade": null,
+        "hybrid_equipment_data_card": null,
+        "gearbox_code": null
+      },
+      "evidence_ids": [
+        "NISSAN-HFC26-01",
+        "NISSAN-HFC26-02",
+        "NISSAN-HFC26-03",
+        "NISSAN-HFC26-04"
+      ]
+    },
+    {
+      "canonical_model_id": "NISSAN_DUALIS_KNJ10",
+      "supplied_identifier": {
+        "kind": "chassis",
+        "value": "KNJ10-200123"
+      },
+      "platform": "J10",
+      "body_style": {
+        "value": "5-door compact SUV",
+        "evidence_level": "Nissan_model_specification"
+      },
+      "manufacturer_type_code": {
+        "value": "DBA-KNJ10",
+        "evidence_level": "Nissan_model_specification"
+      },
+      "production_application": {
+        "from": "2007-12",
+        "to": "2013-06",
+        "evidence_level": "Nissan_model_range"
+      },
+      "engine": {
+        "model_level_candidates": [
+          {
+            "code": "MR20DE",
+            "displacement_cc": 1997,
+            "output_kw": 101,
+            "output_ps": 137,
+            "torque_nm": 200,
+            "aspiration": "naturally aspirated"
+          }
+        ],
+        "fuel": "regular unleaded petrol",
+        "exact_engine_serial": null
+      },
+      "transmission": {
+        "type": "Xtronic CVT-M6 (CVT with 6-step manual mode)",
+        "gearbox_code": null,
+        "possible_code": "RE0F10A/JF011E",
+        "possible_code_status": "not confirmed in manufacturer material for supplied frame",
+        "exact_unit_serial": null
+      },
+      "drivetrain": {
+        "value": "full-time 4WD",
+        "evidence_level": "Nissan_J10_specification"
+      },
+      "fuel_configuration": {
+        "value": "petrol",
+        "evidence_level": "Nissan_J10_specification"
+      },
+      "sales_market": {
+        "value": "Japan",
+        "evidence_level": "Nissan_J10_specification"
+      },
+      "service": {
+        "engine_oil_spec": null,
+        "engine_oil_viscosity": null,
+        "coolant_spec": null,
+        "transmission_fluid_spec": null,
+        "service_interval": null,
+        "reason": "No manufacturer maintenance schedule or fluid specification tied to KNJ10-200123 verified."
+      },
+      "exact_vehicle_confirmation": {
+        "status": "not_confirmed",
+        "build_date": null,
+        "grade": null,
+        "engine_serial": null,
+        "gearbox_code": null
+      },
+      "evidence_ids": [
+        "NISSAN-KNJ10-01",
+        "NISSAN-KNJ10-02",
+        "NISSAN-KNJ10-03"
+      ]
+    }
+  ]
+}
