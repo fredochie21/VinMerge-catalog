@@ -6,8 +6,8 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "6612118a8753aa794ffbba75d533fb3e9fa12bbe",
-  "generated_at": "2026-12-16T15:45:00Z",
+  "latest_checkpoint_commit": "0e6662dcae6b87c0be614cd5b98e3a6c0439e586",
+  "generated_at": "2026-12-16T16:10:00Z",
   "status": "PHASE10B_COMPONENT_TECHNICAL_KNOWLEDGE_BATCH_01_COMMITTED; DDS_RUNTIME_CONTRACT_GAP_IDENTIFIED",
   "production_eligible": false,
   "reservation": {
@@ -1957,7 +1957,8 @@
     "phase10/phase10-component-intelligence-register-20261216.json",
     "phase10/phase10b-component-technical-knowledge-batch-01-20261216.json",
     "phase10/phase10b-dds-integration-readiness-20261216.json",
-    "phase10/phase10b-component-technical-knowledge-batch-02-hfc26-cooling-20261216.json"
+    "phase10/phase10b-component-technical-knowledge-batch-02-hfc26-cooling-20261216.json",
+    "phase10/phase10b-component-technical-knowledge-batch-03-hfc26-radiator-fan-20261216.json"
   ],
   "assembly_library": {
     "status": "RESEARCH_ONLY_IN_PROGRESS",
@@ -2015,16 +2016,17 @@
       "Honda GP2/GG7/ZE2 grade and IMA build gates",
       "Toyota FJA300 frame/market/production phase"
     ],
-    "note": "Eight component-level knowledge records across BMW E70 N62 timing-drive components, Mercedes W166 front stabilizer links and Nissan HFC26 MR20DD cooling components. Existing 24 Phase 10 source-indexed candidate rows preserved; batch 02 enriches three existing HFC26 candidates rather than duplicating them. Stable proposed canonical IDs are review keys only, not DDS product rows. No canonical product, part-reference or fitment totals increased. DDS ComponentTechnicalKnowledgeService was not found in inspected branches; runtime technical-knowledge persistence remains blocked pending a real service contract.",
-    "technical_knowledge_records": 8,
+    "note": "Ten component-level knowledge records across BMW E70 N62 timing-drive components, Mercedes W166 front stabilizer links and Nissan HFC26 MR20DD cooling components. Existing 24 Phase 10 source-indexed candidate rows preserved; batches 02 and 03 enrich existing HFC26 candidates rather than duplicating them. No canonical product, part-reference or fitment totals increased. DDS ComponentTechnicalKnowledgeService was not found in inspected branches; runtime technical-knowledge persistence remains blocked pending a real service contract.",
+    "technical_knowledge_records": 10,
     "technical_knowledge_target": 100,
-    "technical_knowledge_remaining": 92,
+    "technical_knowledge_remaining": 90,
     "technical_knowledge_batch": "phase10/phase10b-component-technical-knowledge-batch-01-20261216.json",
     "dds_integration_readiness": "phase10/phase10b-dds-integration-readiness-20261216.json",
     "dds_component_technical_knowledge_service": "NOT_FOUND_IN_INSPECTED_DDS_BRANCHES; ADAPTER_CONTRACT_REQUIRED",
     "technical_knowledge_batches": [
       "phase10/phase10b-component-technical-knowledge-batch-01-20261216.json",
-      "phase10/phase10b-component-technical-knowledge-batch-02-hfc26-cooling-20261216.json"
+      "phase10/phase10b-component-technical-knowledge-batch-02-hfc26-cooling-20261216.json",
+      "phase10/phase10b-component-technical-knowledge-batch-03-hfc26-radiator-fan-20261216.json"
     ]
   }
 }
