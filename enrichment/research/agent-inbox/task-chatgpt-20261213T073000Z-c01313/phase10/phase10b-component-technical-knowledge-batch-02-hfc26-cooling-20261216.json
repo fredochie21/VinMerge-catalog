@@ -1,0 +1,384 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "phase10b-component-technical-knowledge-batch-02-hfc26-cooling-20261216",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "base_commit": "0d2c3b32dd1cd0f73d98b541b96c5e786503b109",
+  "status": "RESEARCH_ONLY_INDEPENDENT_REVIEW_REQUIRED",
+  "production_eligible": false,
+  "purpose": "Add component-level MR20DD cooling knowledge to the existing Phase 10 HFC26 candidates without duplicating their identity rows.",
+  "records": [
+    {
+      "record_id": "CTK-NISSAN-HFC26-MR20DD-THERMOSTAT-21200ED00A",
+      "source_candidate_id": "P10-HFC26-21200ED00A",
+      "component": {
+        "manufacturer": "Nissan",
+        "name": "Engine coolant thermostat assembly",
+        "oe_part_numbers": [
+          "21200-ED00A"
+        ],
+        "aftermarket_references": []
+      },
+      "applicability": {
+        "vehicle_family": "Nissan Serena C26 HFC26 MR20DD",
+        "target_chassis": "HFC26-220039",
+        "market": "Japan JDM",
+        "production_scope": "C26 HFC26 MR20DD catalogue 08/2012–08/2016",
+        "status": "CATALOGUE_FAMILY_ONLY",
+        "limitations": [
+          "PartSouq HFC26 EPC lists the OE reference for MR20DD, but the target frame/grade selection is not fully resolved.",
+          "Detailed MR20DD workshop test data below is from a Qashqai J11 MR20DD ESM cross-reference; confirm the HFC26 C26 ESM revision and exact part build before using numeric test standards.",
+          "No exact VIN/frame fitment is asserted."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Regulates coolant flow through the engine and radiator circuit as the engine warms up, helping the engine reach and maintain its operating temperature.",
+        "location": "On the engine cooling circuit near the water inlet and thermostat housing; MR20DD ESM diagrams place it on the lower-left side of the engine assembly near the water pump.",
+        "failure_symptoms": [
+          "Engine temperature rises abnormally if the thermostat fails to open or coolant circulation is restricted.",
+          "Poor heat transfer/overheating can be associated with a thermostat stuck closed; this is a system-level symptom, not proof of thermostat failure."
+        ],
+        "common_causes": [
+          "Thermostat stuck closed (MR20DD troubleshooting chart identifies this as a poor-heat-transfer cause).",
+          "Seal leakage or abnormal valve opening/closing behaviour must be tested rather than presumed."
+        ],
+        "owner_checks": [
+          "Watch for a temperature warning or abnormal temperature rise; stop safely if the engine overheats.",
+          "Do not remove a radiator cap or open a pressurized cooling system while hot.",
+          "Ask the workshop to check coolant level, leaks, fan operation and thermostat function before replacing parts."
+        ]
+      },
+      "mechanic_mode": {
+        "purpose_and_operation": "Thermostat opens/closes the radiator-side coolant path. MR20DD CVT cooling schematics show separate thermostat and water-control-valve states; both regulate different coolant paths.",
+        "location": "Thermostat housing/water inlet side of the MR20DD engine; exact Serena mounting/access should be checked against HFC26 ESM and EPC.",
+        "failure_symptoms_and_causes": [
+          {
+            "symptom": "Engine overheating / poor heat transfer",
+            "cause": "Thermostat and/or water control valve stuck closed are listed in the MR20DD cooling troubleshooting chart; do not diagnose one component from the symptom alone.",
+            "evidence_scope": "MR20DD engine-family service manual."
+          }
+        ],
+        "diagnostic_checks": [
+          "For P1217 engine-overtemperature diagnosis, follow the MR20DD cooling-system workflow: check coolant level/fill, fan operation and circuit, leaks, radiator cap, water pump, thermostat, water control valve and ECT sensor.",
+          "Bench-test the removed thermostat in heated water while stirring; record opening temperature, full-open lift and closing temperature against the correct HFC26 specification.",
+          "After installation, pressure-test for coolant leaks and warm the engine while checking for leakage, following the exact HFC26 ESM."
+        ],
+        "fault_codes": [
+          {
+            "code": "P1217",
+            "meaning": "Engine over temperature",
+            "scope": "C26 MR20DD ESM; system-level DTC, not a thermostat-specific code."
+          }
+        ],
+        "related_replacement_components": [
+          "P10-HFC26-21049ED00B thermostat/water-outlet seal candidate",
+          "P10-HFC26-210493RC0A related O-ring candidate",
+          "P10-HFC26-212303RC0A water control valve",
+          "P10-HFC26-22630JN00A engine coolant temperature sensor",
+          "11062-1KC0A water-outlet gasket (C26 catalogue reference)"
+        ],
+        "required_tools": [
+          "Cooling-system pressure tester and correct adapter",
+          "Controlled hot-water bath and thermometer for bench test",
+          "CONSULT-compatible scan tool for DTC/live coolant-temperature review"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [
+          "OE thermostat seal/O-ring reference 21049-ED00B appears in HFC26 MR20DD EPC; verify exact seal position and quantity by target-frame diagram."
+        ],
+        "calibration_relearn": [],
+        "evidence_gaps": [
+          "HFC26-specific thermostat opening temperature, lift and closing values were not confirmed; no numeric values copied from another model.",
+          "No verified aftermarket thermostat reference.",
+          "No HFC26 torque values, labour time or exact removal/installation sequence admitted."
+        ]
+      },
+      "evidence": [
+        "SRC-HFC26-EPC",
+        "SRC-C26-MR20DD-ESM",
+        "SRC-MR20DD-COOLING-ESM"
+      ]
+    },
+    {
+      "record_id": "CTK-NISSAN-HFC26-MR20DD-WATER-CONTROL-VALVE-212303RC0A",
+      "source_candidate_id": "P10-HFC26-212303RC0A",
+      "component": {
+        "manufacturer": "Nissan",
+        "name": "Water control valve assembly",
+        "oe_part_numbers": [
+          "21230-3RC0A"
+        ],
+        "aftermarket_references": []
+      },
+      "applicability": {
+        "vehicle_family": "Nissan Serena C26 HFC26 MR20DD",
+        "target_chassis": "HFC26-220039",
+        "market": "Japan JDM",
+        "production_scope": "C26 HFC26 MR20DD catalogue 08/2012–08/2016",
+        "status": "CATALOGUE_FAMILY_ONLY",
+        "limitations": [
+          "HFC26 EPC lists the OE part number for MR20DD. Exact frame/grade selection remains open.",
+          "MR20DD CVT circuit description is cross-referenced from a Qashqai J11 ESM; confirm C26 coolant routing and option package before any vehicle-specific publication.",
+          "No exact-VIN fitment is asserted."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Controls a secondary coolant-flow path through the MR20DD engine cooling circuit; it works alongside the thermostat to route coolant as required.",
+        "location": "On the right side of the MR20DD engine assembly near the water outlet. In the MR20DD CVT schematic it is positioned in the block-to-water-outlet path and participates in the oil-cooler/CVT warmer/heater coolant routing.",
+        "failure_symptoms": [
+          "Engine overheating or poor heat transfer may occur if the thermostat or water control valve sticks closed; the symptom does not identify which valve has failed."
+        ],
+        "common_causes": [
+          "Valve stuck closed or failing its specified opening/lift/closing behaviour.",
+          "Seal or O-ring leakage at the valve/water-outlet interface."
+        ],
+        "owner_checks": [
+          "If the engine overheats, stop safely and have the entire cooling circuit diagnosed; do not assume the water control valve is the cause.",
+          "Ask the workshop to check the thermostat, water control valve, coolant level, leaks, radiator and fan as a system."
+        ]
+      },
+      "mechanic_mode": {
+        "purpose_and_operation": "MR20DD CVB schematic distinguishes thermostat and water-control-valve states: thermostat closed/control valve closed; thermostat open/control valve closed; thermostat open/control valve open. The valve therefore controls a distinct coolant path rather than duplicating the thermostat.",
+        "location": "Water outlet assembly on the right side of the MR20DD engine; exact HFC26 hose/CVT warmer routing requires C26 ESM confirmation.",
+        "failure_symptoms_and_causes": [
+          {
+            "symptom": "Poor heat transfer / engine overtemperature",
+            "cause": "MR20DD troubleshooting chart lists thermostat and water control valve stuck closed as causes.",
+            "evidence_scope": "MR20DD engine-family workshop reference."
+          },
+          {
+            "symptom": "Coolant leakage at valve/outlet interface",
+            "cause": "Damaged, displaced or incorrectly seated rubber ring/O-ring is an inspection target; no HFC26 failure rate asserted.",
+            "evidence_scope": "MR20DD service procedure describes a separate rubber ring and installation orientation."
+          }
+        ],
+        "diagnostic_checks": [
+          "For P1217, follow the complete MR20DD overheat workflow; P1217 is not specific to this valve.",
+          "Remove and bench-test only under the correct ESM: immerse in heated water, measure opening temperature, maximum lift and closing temperature against the correct specification.",
+          "Inspect rubber ring seating and valve flange for damage; inspect water outlet and adjacent hoses for coolant leaks.",
+          "After installation, pressure-test cooling system and warm engine to verify no leaks."
+        ],
+        "fault_codes": [
+          {
+            "code": "P1217",
+            "meaning": "Engine over temperature",
+            "scope": "C26 MR20DD ESM; system-level, not a water-control-valve-specific DTC."
+          }
+        ],
+        "related_replacement_components": [
+          "P10-HFC26-210493RC0A O-ring candidate",
+          "P10-HFC26-21049ED00B O-ring candidate",
+          "P10-HFC26-21200ED00A thermostat",
+          "P10-HFC26-22630JN00A ECT sensor",
+          "11060-1VA0D/11060-1VA0C water outlet catalogue variants"
+        ],
+        "required_tools": [
+          "Cooling-system pressure tester and correct adapter",
+          "Heated-water bath and thermometer for valve bench test",
+          "CONSULT-compatible scan tool"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [
+          "21049-3RC0A and 21049-ED00B appear as related O-ring references in the HFC26 EPC; exact location, number and reuse policy must be confirmed by diagram.",
+          "Use the correct water-outlet gasket and coolant consumables from the exact HFC26 EPC/ESM."
+        ],
+        "calibration_relearn": [],
+        "evidence_gaps": [
+          "Qashqai MR20DD ESM water-control-valve temperature/lift values are not copied into this HFC26 record; target C26 standards must be read from its ESM.",
+          "No verified aftermarket valve alternative.",
+          "No exact HFC26 torque, labour, or procedure sequence accepted."
+        ]
+      },
+      "evidence": [
+        "SRC-HFC26-EPC",
+        "SRC-C26-MR20DD-ESM",
+        "SRC-MR20DD-COOLING-ESM"
+      ]
+    },
+    {
+      "record_id": "CTK-NISSAN-HFC26-MR20DD-ECT-SENSOR-22630JN00A",
+      "source_candidate_id": "P10-HFC26-22630JN00A",
+      "component": {
+        "manufacturer": "Nissan",
+        "name": "Engine coolant temperature sensor",
+        "oe_part_numbers": [
+          "22630-JN00A"
+        ],
+        "aftermarket_references": []
+      },
+      "applicability": {
+        "vehicle_family": "Nissan Serena C26 HFC26 MR20DD",
+        "target_chassis": "HFC26-220039",
+        "market": "Japan JDM",
+        "production_scope": "C26 HFC26 MR20DD catalogue 08/2012–08/2016",
+        "status": "CATALOGUE_FAMILY_ONLY",
+        "limitations": [
+          "C26 HFC26 EPC lists 22630-JN00A as the MR20DD engine coolant temperature sensor.",
+          "Detailed P0117/P0118 sensor electrical tests are cross-referenced from a Qashqai J11 MR20DD ESM. Confirm HFC26 harness connector, terminal numbering and specification before pin-level diagnosis.",
+          "No exact VIN fitment is asserted."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Measures engine coolant temperature so the engine control system can monitor temperature and manage engine operation.",
+        "location": "Mounted in the water outlet assembly in the MR20DD cooling circuit.",
+        "failure_symptoms": [
+          "An electrical circuit fault can produce an engine warning light and implausible coolant-temperature information; the fault may be in the wiring/connectors rather than the sensor itself."
+        ],
+        "common_causes": [
+          "Open or short circuit in the sensor harness/connectors.",
+          "Faulty coolant temperature sensor."
+        ],
+        "owner_checks": [
+          "If the temperature warning appears or the engine overheats, stop safely and have the cooling system and sensor circuit checked.",
+          "Do not assume a sensor replacement will fix a genuine cooling-system overheat."
+        ]
+      },
+      "mechanic_mode": {
+        "purpose_and_operation": "Thermistor-based engine coolant temperature input to ECM; MR20DD ESM defines P0117/P0118 as low/high ECT sensor circuit voltage faults.",
+        "location": "Fitted to the water outlet assembly; HFC26 EPC identifies OE 22630-JN00A.",
+        "failure_symptoms_and_causes": [
+          {
+            "symptom": "P0117",
+            "cause": "ECT sensor circuit low voltage; possible harness/connector open/short or sensor fault.",
+            "evidence_scope": "MR20DD ECM ESM."
+          },
+          {
+            "symptom": "P0118",
+            "cause": "ECT sensor circuit high voltage; possible harness/connector open/short or sensor fault.",
+            "evidence_scope": "MR20DD ECM ESM."
+          },
+          {
+            "symptom": "P1217 engine overtemperature",
+            "cause": "May be part of the overheat diagnostic tree, but P1217 also lists cooling fan, relay, radiator, hoses, cap, water pump, thermostat, water control valve and coolant-level causes.",
+            "evidence_scope": "C26 MR20DD ESM; not sensor-specific."
+          }
+        ],
+        "diagnostic_checks": [
+          "Read DTCs and freeze-frame data; distinguish P0117/P0118 circuit faults from P1217 system overheat.",
+          "Check sensor supply and ground circuit continuity using the exact HFC26 wiring diagram; do not copy Qashqai connector pin numbers.",
+          "Bench-check sensor resistance at controlled coolant-equivalent temperatures using the correct C26 MR20DD specification.",
+          "MR20DD Qashqai ESM reference resistance values are 2.37–2.63 kΩ at 20°C, 0.68–1.00 kΩ at 50°C and 0.236–0.260 kΩ at 90°C; retain as cross-model reference only until C26 manual confirms the same sensor calibration."
+        ],
+        "fault_codes": [
+          {
+            "code": "P0117",
+            "meaning": "ECT sensor 1 circuit low",
+            "scope": "MR20DD engine-family ESM; confirm C26 calibration/diagnostic coverage."
+          },
+          {
+            "code": "P0118",
+            "meaning": "ECT sensor 1 circuit high",
+            "scope": "MR20DD engine-family ESM; confirm C26 calibration/diagnostic coverage."
+          },
+          {
+            "code": "P1217",
+            "meaning": "Engine over temperature",
+            "scope": "C26 MR20DD; system-level code, not ECT-sensor-specific."
+          }
+        ],
+        "related_replacement_components": [
+          "P10-HFC26-21200ED00A thermostat",
+          "P10-HFC26-212303RC0A water control valve",
+          "P10-HFC26-210493RC0A and 21049ED00B related seal candidates",
+          "11060-1VA0D/11060-1VA0C water outlet variants"
+        ],
+        "required_tools": [
+          "CONSULT-compatible scan tool",
+          "Digital multimeter",
+          "Controlled-temperature water bath and thermometer for bench test"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [
+          "Sensor sealing arrangement must be checked in the exact C26 water-outlet diagram; no separate sensor seal number admitted."
+        ],
+        "calibration_relearn": [],
+        "evidence_gaps": [
+          "Exact C26 ECT sensor resistance table and connector pinout not independently checked against the C26 ESM; Qashqai values are cross-model reference only.",
+          "No verified aftermarket sensor reference or supersession.",
+          "No torque, installation steps or labour time admitted."
+        ]
+      },
+      "evidence": [
+        "SRC-HFC26-EPC",
+        "SRC-C26-MR20DD-ESM",
+        "SRC-MR20DD-ECM-ESM"
+      ]
+    }
+  ],
+  "source_register": [
+    {
+      "source_id": "SRC-HFC26-EPC",
+      "publisher": "PartSouq Nissan EPC mirror",
+      "reference": "Nissan Serena C26 HFC26 MR20DD Japan 08/2012–08/2016 — Water Pump, Cooling Fan & Thermostat",
+      "url": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=110604BB0C",
+      "authority": "secondary",
+      "claims": [
+        "Lists 21200-ED00A thermostat, 21230-3RC0A water control valve, 22630-JN00A ECT sensor and related O-rings for HFC26 MR20DD."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-C26-MR20DD-ESM",
+      "publisher": "Nissan C26 MR20DD ESM, hosted reproduction",
+      "reference": "ENGINE CONTROL SYSTEM C26, Revision August 2012, EC-145–146 P1217 Engine Over Temperature",
+      "url": "https://www.scribd.com/document/976721890/ENGINE-MENCHANICAL-C26",
+      "authority": "authoritative_secondary",
+      "claims": [
+        "P1217 indicates engine overtemperature and lists cooling fan circuit, IPDM E/R, fan relay/motor/fan, hoses, radiator, cap, water pump, thermostat, water control valve and coolant level among possible causes."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-MR20DD-COOLING-ESM",
+      "publisher": "Nissan MR20DD ESM, hosted reproduction",
+      "reference": "Qashqai J11 MR20DD Section CO — cooling circuit, thermostat, water control valve, overheating cause analysis and water-control-valve inspection",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Nissan/Qashqai/J11%20Qashqai%20%282014%29/2014%20Qashqai%20J11%20Service%20Manual/CO.pdf",
+      "authority": "authoritative_secondary",
+      "claims": [
+        "Shows MR20DD thermostat/water-control-valve coolant-routing logic and component locations.",
+        "Lists thermostat and water control valve stuck closed as causes of poor heat transfer.",
+        "Describes bench checks of valve opening temperature, maximum lift and closing temperature.",
+        "Used as engine-family diagnostic reference only; exact HFC26 values and procedures remain gated."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-MR20DD-ECM-ESM",
+      "publisher": "Nissan MR20DD ECM ESM, hosted reproduction",
+      "reference": "Qashqai J11 MR20DD ECM-190–193 P0117/P0118 ECT sensor diagnosis and component inspection",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Nissan/Qashqai/J11%20Qashqai%20%282014%29/2014%20Qashqai%20J11%20Service%20Manual/ECM.pdf",
+      "authority": "authoritative_secondary",
+      "claims": [
+        "Defines P0117/P0118 circuit conditions and possible causes.",
+        "Gives ECT sensor resistance reference at 20°C, 50°C and 90°C; connector pin numbers not transferred to HFC26."
+      ],
+      "licence_status": "internal_reference_only"
+    }
+  ],
+  "controls": {
+    "source_candidate_rows_reused": [
+      "P10-HFC26-21200ED00A",
+      "P10-HFC26-212303RC0A",
+      "P10-HFC26-22630JN00A"
+    ],
+    "duplicate_candidate_rows_created": 0,
+    "new_canonical_products": 0,
+    "exact_vin_fitments": 0,
+    "torque_values": 0,
+    "installation_procedures": 0,
+    "aftermarket_interchangeability_claims": 0,
+    "image_assets_created": 0,
+    "maintenance_research_overlap": "Avoided; this batch covers component function, diagnosis and failure mechanisms, not maintenance schedules or fluid specifications."
+  }
+}
