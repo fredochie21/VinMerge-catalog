@@ -7,13 +7,13 @@
     "#25",
     "#23"
   ],
-  "updated_at": "2026-12-16T09:26:00Z",
-  "status": "BATCH_2_COMPLETED_9_OF_12_ZERO_DEFECT_BATCH_3_SCHEDULED_AFTER_1720_EAT",
+  "updated_at": "2026-12-16T16:28:00Z",
+  "status": "BATCH_3_COMPLETED_12_OF_12_VEHICLES_ZERO_DEFECT_8_AI_COMPONENTS_COMPLETE_BATCH_4_QUEUED_AFTER_20261221_1335_EAT",
   "earliest_execution_window": {
-    "eat": "2026-12-16T17:20:00+03:00",
-    "utc": "2026-12-16T14:20:00Z",
-    "scheduler_note": "Free Gemini image quota hit HTTP 429 RESOURCE_EXHAUSTED at 2026-12-16T09:20:49Z (reset ~4h55m -> ~17:16 EAT). Safe continuation strictly after 2026-12-16T17:20:00+03:00; enforce single-shot prompts per image to preserve 10-image batch budget.",
-    "quota_policy": "Free Gemini image generation quota (Nano Banana) only. Zero paid services. Zero generic placeholder substitutions. No production deployment."
+    "eat": "2026-12-21T13:35:00+03:00",
+    "utc": "2026-12-21T10:35:00Z",
+    "scheduler_note": "Weekly free Gemini image generation quota reached HTTP 429 RESOURCE_EXHAUSTED at 2026-12-16T16:22:39Z (~114h10m reset -> 2026-12-21T13:35:00+03:00). Zero retries performed; execute Batch 4 (MANN-HU815-2X + next 9 canonical PR #23 component classes) strictly after 2026-12-21T13:35:00+03:00.",
+    "quota_policy": "Free Gemini image generation quota only. Zero paid services. Zero generic placeholder substitutions. No production deployment."
   },
   "dds_vehicle_image_standard": {
     "target_markets": [
@@ -413,7 +413,7 @@
     "reuse_rule": "Generate one canonical AI-reference illustration per distinct component geometry class and reuse across compatible models among the 110 PR #23 products and 825-model catalogue; never duplicate identical geometry unnecessarily and never imply verified SKU fitment.",
     "disk_hygiene": "Compress to WebP, immediately delete raw JPGs after conversion, validate and commit/push each batch incrementally."
   },
-  "checkpoint_id": "GEMINI-CONT-20261216-CP4",
+  "checkpoint_id": "GEMINI-CONT-20261216-CP6",
   "batch_2_execution_summary_20261216": {
     "executed_at_utc": "2026-12-16T09:26:00Z",
     "priority_1_fja300": "COMPLETED_ZERO_KNOWN_DEFECTS",
@@ -699,5 +699,27 @@
       ],
       "fitment_verified": false
     }
-  ]
+  ],
+  "batch_3_execution_summary_20261216": {
+    "executed_at_utc": "2026-12-16T16:28:00Z",
+    "vehicles_remediated": [
+      "NT32 (clean silver emblem bar + RHD)",
+      "S204 (RHD)",
+      "W203 (RHD)"
+    ],
+    "priority_vehicles_zero_defect_total": "12/12",
+    "ai_components_generated_1000x1000_webp": [
+      "MANN-HU514X",
+      "BLUEPRINT-ADBP750041",
+      "KYB-333495",
+      "MANN-C3397",
+      "MANN-CUK26028-2",
+      "BREMBO-P50102N",
+      "DENSO-SKJ20DR-M13",
+      "BOSCH-0986221023"
+    ],
+    "deferred_to_batch_4_slot_1_http_429": [
+      "MANN-HU815-2X"
+    ]
+  }
 }

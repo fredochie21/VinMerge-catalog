@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-gemini-20261214T053000Z-a1b2c3",
-  "checkpoint_id": "GEMINI-CONT-20261216-CP4",
-  "generated_at": "2026-12-16T09:26:00Z",
+  "checkpoint_id": "GEMINI-CONT-20261216-CP6",
+  "generated_at": "2026-12-16T16:28:00Z",
   "production_eligible": false,
   "asset_class": "AI_GENERATED_VEHICLE_REFERENCE_IMAGERY",
   "explicit_ai_disclaimer": "All assets listed in this manifest are AI-generated studio reference images created exclusively using free Gemini capabilities for catalog visual standardization and research review. They are NOT OEM photographs, carry no implied OEM endorsement or verified fitment, and remain production_eligible: false pending founder/independent approval.",
@@ -38,22 +38,23 @@
     "completed_and_validated_batch_1": 10,
     "new_vehicles_generated_batch_2": 2,
     "remediated_vehicles_batch_2": 7,
+    "remediated_vehicles_batch_3": 3,
     "pending_new_priority_vehicles": 0,
-    "pending_defect_remediation_vehicles": 3,
-    "total_bytes_12_vehicles": 738678,
+    "pending_defect_remediation_vehicles": 0,
+    "total_bytes_12_vehicles": 730570,
     "release_approved": 0,
     "provisional_acceptance_candidates": 12,
-    "assets_with_zero_known_specification_defects": 9,
-    "assets_with_known_specification_defects": 3,
-    "recorded_non_info_specification_defects": 3
+    "assets_with_zero_known_specification_defects": 12,
+    "assets_with_known_specification_defects": 0,
+    "recorded_non_info_specification_defects": 0
   },
   "quota_limitation_notice": {
-    "status": "FREE_GEMINI_IMAGE_QUOTA_EXHAUSTED_AFTER_BATCH_2",
+    "status": "ALL_12_PRIORITY_VEHICLES_ZERO_DEFECT_WEEKLY_IMAGE_QUOTA_REACHED_AFTER_BATCH_3",
     "error_code": "HTTP 429 RESOURCE_EXHAUSTED",
-    "observed_at_utc": "2026-12-16T09:20:49Z",
-    "completed_in_batch_2_window": "9 vehicle outputs (2 new: FJA300, L462 + 7 defect remediations: GP2, E70, W166, SH5, E84, ZE2 fully clean; NT32 RHD fixed)",
-    "estimated_reset_window": "~4h55m from 2026-12-16T09:20:49Z (~2026-12-16T14:16:00Z / 17:16 EAT); safe earliest continuation 2026-12-16T17:20:00+03:00 EAT",
-    "policy_compliance": "Per Founder Priority instructions, zero paid image generation services were invoked and zero generic placeholder illustrations were substituted. Batch 3 will resume after the free quota reset."
+    "observed_at_utc": "2026-12-16T16:22:39Z",
+    "completed_in_batch_3_window": "11 images (3 final vehicle remediations: NT32, S204, W203 -> 12/12 zero-defect + 8 unbranded PR #23 component technical references)",
+    "estimated_reset_window": "~114h10m from 2026-12-16T16:22:39Z (~2026-12-21T10:35:00Z / 2026-12-21T13:35:00+03:00)",
+    "policy_compliance": "Zero paid services used; zero generic placeholder substitutions; zero retries performed after HTTP 429."
   },
   "assets": [
     {
@@ -238,8 +239,8 @@
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
       "generation_code": "S204",
       "display_name": "Mercedes-Benz C-Class Estate S204 (2008-2014)",
-      "body_configuration": "5-door station wagon / Estate (T-Modell S204 pre-facelift)",
-      "batch": "checkpoint_3_ai_vehicle_batch_1",
+      "body_configuration": "5-door station wagon / Estate (T-Modell S204 pre-facelift, UK/ECE/JDM RHD)",
+      "batch": "checkpoint_6_ai_vehicle_batch_3_remediated",
       "asset_origin": "AI_GENERATED_REFERENCE",
       "ai_reference_label": "AI-GENERATED VEHICLE REFERENCE IMAGE (NOT AN OEM PHOTOGRAPH; RESEARCH-ONLY)",
       "generation_tool": "Google Antigravity Gemini Image Generator (Nano Banana, free tier)",
@@ -281,29 +282,22 @@
       },
       "aspect_ratio": "4:3",
       "format": "webp",
-      "output_bytes": 63798,
-      "output_sha256": "fcdf0f7e3683d1911b50131c5f96fedb8aa01608119937a02717962a6b87914e",
-      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
-      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate pre-facelift S204 5-door Estate/T-Modell body, Avantgarde grille, pure #FFFFFF, zero plates/watermarks. Recorded defect: LHD steering wheel instead of RHD (quota exhausted at HTTP 429 before S204 edit; queued Slot 2 in post-reset Batch 3).",
+      "output_bytes": 60866,
+      "output_sha256": "4c41d0867334a9bf8b733ea94e9508b2b7e4000036b957bafe2adf1d18dc4147",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_NO_KNOWN_DEFECTS",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (ZERO KNOWN SPECIFICATION DEFECTS; AWAITING INDEPENDENT REVIEW): Remediated in Batch 3 to Kenya-relevant UK/ECE/JDM RHD cabin (steering wheel on right side, flat near-side passenger dash). Preserves pre-facelift S204 5-door Estate/T-Modell body, Avantgarde grille, crisp Mercedes star, pure #FFFFFF backdrop, zero plates/watermarks.",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
       "production_eligible": false,
       "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
       "release_approved": false,
-      "known_specification_defects": [
-        {
-          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
-          "severity": "MINOR",
-          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant UK/ECE/JDM RHD configuration.",
-          "remediation_priority": "POST_RESET_BATCH_3_SLOT_2"
-        }
-      ]
+      "known_specification_defects": []
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
       "generation_code": "W203",
       "display_name": "Mercedes-Benz C-Class Sedan W203 (2000-2007)",
-      "body_configuration": "4-door sedan (W203 facelift C180 Kompressor styling)",
-      "batch": "checkpoint_3_ai_vehicle_batch_1",
+      "body_configuration": "4-door sedan (W203 facelift C180 Kompressor styling, UK/ECE/JDM RHD)",
+      "batch": "checkpoint_6_ai_vehicle_batch_3_remediated",
       "asset_origin": "AI_GENERATED_REFERENCE",
       "ai_reference_label": "AI-GENERATED VEHICLE REFERENCE IMAGE (NOT AN OEM PHOTOGRAPH; RESEARCH-ONLY)",
       "generation_tool": "Google Antigravity Gemini Image Generator (Nano Banana, free tier)",
@@ -345,22 +339,15 @@
       },
       "aspect_ratio": "4:3",
       "format": "webp",
-      "output_bytes": 70520,
-      "output_sha256": "3879ad830e82e786d0565e430b30907c5f4b142d6e16d24a0efd15597e339421",
-      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
-      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Accurate facelift W203 4-door Sedan, twin-oval clear headlights, standing hood star, pure #FFFFFF, zero plates/watermarks. Recorded defect: LHD steering wheel instead of RHD (quota exhausted at HTTP 429 before W203 edit; queued Slot 3 in post-reset Batch 3).",
+      "output_bytes": 67570,
+      "output_sha256": "863eab0eaa54ff607b3ab1e8fb1f114518da9d425733ae74989c2582783c780c",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_NO_KNOWN_DEFECTS",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (ZERO KNOWN SPECIFICATION DEFECTS; AWAITING INDEPENDENT REVIEW): Remediated in Batch 3 to Kenya-relevant UK/ECE/JDM RHD cabin (steering wheel on right side, flat near-side passenger dash). Preserves facelift W203 4-door Sedan body, clear twin-oval peanut headlights, standing hood star, pure #FFFFFF backdrop, zero plates/watermarks.",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
       "production_eligible": false,
       "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
       "release_approved": false,
-      "known_specification_defects": [
-        {
-          "defect_code": "RHD_SPECIFICATION_DISCREPANCY",
-          "severity": "MINOR",
-          "description": "Cabin interior displays LHD steering wheel instead of Kenya-relevant UK/ECE/JDM RHD configuration.",
-          "remediation_priority": "POST_RESET_BATCH_3_SLOT_3"
-        }
-      ]
+      "known_specification_defects": []
     },
     {
       "canonical_model_id": "MERCEDES_BENZ_GLE",
@@ -595,7 +582,7 @@
       "generation_code": "NT32",
       "display_name": "Nissan X-Trail NT32 (3rd Generation T32, 2013-2019)",
       "body_configuration": "5-door compact crossover SUV (NT32 / T32 4WD, JDM RHD)",
-      "batch": "checkpoint_4_ai_vehicle_batch_2_partial_remediation",
+      "batch": "checkpoint_6_ai_vehicle_batch_3_remediated",
       "asset_origin": "AI_GENERATED_REFERENCE",
       "ai_reference_label": "AI-GENERATED VEHICLE REFERENCE IMAGE (NOT AN OEM PHOTOGRAPH; RESEARCH-ONLY)",
       "generation_tool": "Google Antigravity Gemini Image Generator (Nano Banana, free tier)",
@@ -637,22 +624,15 @@
       },
       "aspect_ratio": "4:3",
       "format": "webp",
-      "output_bytes": 59622,
-      "output_sha256": "919c6ef56e44ef0fbf530a0ea5a93fa6e825a01f5883845a97e2b2f429aaebd4",
-      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_DEFECTS_RECORDED",
-      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (NOT RELEASE-APPROVED): Partially remediated in Batch 2 — RHD_SPECIFICATION_DISCREPANCY RESOLVED (authentic JDM RHD steering wheel on right side, flat near-side passenger dash). Remaining MAJOR defect: tiny ~35px front grille emblem lettering still renders distorted ('HESAN'); clean solid silver emblem bar edit hit HTTP 429 quota wall and is queued Slot 1 in post-reset Batch 3.",
+      "output_bytes": 57396,
+      "output_sha256": "7897e8d10d8ca00b913e6483b04d1c37498935e1824664bc7ddb2edd571f6e19",
+      "visual_review_status": "PROVISIONAL_ACCEPTANCE_CANDIDATE_NO_KNOWN_DEFECTS",
+      "visual_review_notes": "PROVISIONAL ACCEPTANCE CANDIDATE (ZERO KNOWN SPECIFICATION DEFECTS; AWAITING INDEPENDENT REVIEW): Remediated across Batches 2-3 — JDM RHD cabin verified and garbled 'HESAN' badge micro-text eliminated into a clean solid brushed chrome/silver emblem bar (zero distorted lettering). Preserves pre-facelift T32/NT32 exterior, pure #FFFFFF backdrop, zero plates/people/watermarks.",
       "commercial_rights_status": "AI_GENERATED_INTERNAL_REFERENCE_NO_THIRD_PARTY_PHOTO_RIGHTS",
       "production_eligible": false,
       "acceptance_classification": "PROVISIONAL_ACCEPTANCE_CANDIDATE",
       "release_approved": false,
-      "known_specification_defects": [
-        {
-          "defect_code": "DISTORTED_MANUFACTURER_BADGE_TEXT",
-          "severity": "MAJOR",
-          "description": "Front grille emblem micro-text remains distorted ('HESAN' instead of 'NISSAN' or a clean solid silver emblem bar). Violates no-distorted-badges standard.",
-          "remediation_priority": "POST_RESET_BATCH_3_SLOT_1"
-        }
-      ]
+      "known_specification_defects": []
     },
     {
       "canonical_model_id": "TOYOTA_LAND_CRUISER",
@@ -769,82 +749,51 @@
       "known_specification_defects": []
     }
   ],
-  "queued_next_batch_vehicles": [
-    {
-      "queue_order": 1,
-      "batch": "post_reset_batch_3",
-      "canonical_model_id": "NISSAN_X_TRAIL",
-      "generation_code": "NT32",
-      "display_name": "Nissan X-Trail NT32 (Clean solid silver emblem bar / eliminate distorted 'HESAN' text; preserve RHD)",
-      "body_configuration": "5-door compact crossover SUV (NT32 / T32 4WD, JDM RHD)",
-      "target_filename": "nissan_x_trail_nt32__front-3q__4x3__ai-ref.webp",
-      "status": "QUEUED_DEFECT_FIX_AWAITING_FREE_QUOTA_RESET"
-    },
-    {
-      "queue_order": 2,
-      "batch": "post_reset_batch_3",
-      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
-      "generation_code": "S204",
-      "display_name": "Mercedes-Benz C-Class Estate S204 (Convert LHD cabin to Kenya-relevant UK/ECE/JDM RHD)",
-      "body_configuration": "5-door station wagon / Estate (T-Modell S204 pre-facelift, UK/ECE/JDM RHD)",
-      "target_filename": "mercedes_benz_c_class_s204__front-3q__4x3__ai-ref.webp",
-      "status": "QUEUED_DEFECT_FIX_AWAITING_FREE_QUOTA_RESET"
-    },
-    {
-      "queue_order": 3,
-      "batch": "post_reset_batch_3",
-      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
-      "generation_code": "W203",
-      "display_name": "Mercedes-Benz C-Class Sedan W203 (Convert LHD cabin to Kenya-relevant UK/ECE/JDM RHD)",
-      "body_configuration": "4-door sedan (W203 facelift C180 Kompressor styling, UK/ECE/JDM RHD)",
-      "target_filename": "mercedes_benz_c_class_w203__front-3q__4x3__ai-ref.webp",
-      "status": "QUEUED_DEFECT_FIX_AWAITING_FREE_QUOTA_RESET"
-    }
-  ],
-  "visual_audit_completed_at": "2026-12-16T09:26:00Z",
+  "queued_next_batch_vehicles": [],
+  "visual_audit_completed_at": "2026-12-16T16:28:00Z",
   "release_approved_count": 0,
-  "provisional_acceptance_policy": "No asset with known specification defects is classified as release-approved. All 12 priority vehicle assets (9 zero-defect, 3 with recorded defects) are retained as PROVISIONAL_ACCEPTANCE_CANDIDATE (production_eligible: false, release_approved: false) pending remaining defect remediation and independent approval.",
+  "provisional_acceptance_policy": "All 12 priority vehicle studio reference assets now have ZERO known specification defects and remain classified as PROVISIONAL_ACCEPTANCE_CANDIDATE (production_eligible: false, release_approved: false) pending independent founder review.",
   "post_quota_reset_priorities": [
     {
       "priority": 1,
       "target": "TOYOTA_LAND_CRUISER (FJA300)",
-      "action": "COMPLETED in Batch 2 (CP4) — RHD JDM/UK-ECE, 1600x1200 WebP, pure #FFFFFF, zero known defects",
+      "action": "COMPLETED (CP4) — 0 known defects",
       "batch": "completed_batch_2_cp4"
     },
     {
       "priority": 2,
       "target": "LAND_ROVER_DISCOVERY (L462)",
-      "action": "COMPLETED in Batch 2 (CP4) — RHD UK/ECE, 1600x1200 WebP, pure #FFFFFF, zero known defects",
+      "action": "COMPLETED (CP4) — 0 known defects",
       "batch": "completed_batch_2_cp4"
     },
     {
       "priority": 3,
       "target": "NISSAN_X_TRAIL (NT32)",
-      "action": "PARTIALLY COMPLETED in Batch 2 (CP4) — RHD fixed; remaining distorted front emblem text ('HESAN') queued Slot 1 in Batch 3 (clean silver emblem bar)",
-      "batch": "post_reset_batch_3"
+      "action": "COMPLETED (CP6) — RHD fixed + clean solid silver emblem bar (0 known defects)",
+      "batch": "completed_batch_3_cp6"
     },
     {
       "priority": 4,
       "target": "HONDA_FIT_SHUTTLE (GP2)",
-      "action": "COMPLETED in Batch 2 (CP4) — smooth roof (no roof rails), clean fender (no distorted HYBRID micro-text), RHD preserved, zero known defects",
+      "action": "COMPLETED (CP4) — smooth roof + clean fender + RHD (0 known defects)",
       "batch": "completed_batch_2_cp4"
     },
     {
       "priority": 5,
-      "target": "E70, W166, SH5, E84, ZE2 (COMPLETED) | S204, W203 (QUEUED BATCH 3)",
-      "action": "5/7 COMPLETED in Batch 2 (CP4) with zero known defects (E70 amber+RHD, W166 amber+RHD+GLE 63 S aero, SH5 RHD, E84 RHD, ZE2 RHD); S204 & W203 RHD fixes queued Slots 2-3 in Batch 3",
-      "batch": "post_reset_batch_3"
+      "target": "E70, W166, SH5, E84, ZE2, S204, W203",
+      "action": "ALL 7/7 COMPLETED (CP4 + CP6) — 12/12 priority vehicles at 0 known defects",
+      "batch": "completed_batch_2_and_3"
     },
     {
       "priority": 6,
       "target": "8 Priority PR #23 Components",
-      "action": "Generate 1000x1000 WebP unbranded AI component references (Top 7 in Batch 3 Slots 4-10; 8th DENSO SKJ20DR-M13 in Batch 4 Slot 1)",
-      "batch": "post_reset_batch_3_and_4"
+      "action": "7/8 COMPLETED in Batch 3 (CP6) + BOSCH-0986221023 (Priority 7); MANN-HU815-2X queued Batch 4 Slot 1 after weekly quota reset",
+      "batch": "post_reset_batch_4"
     },
     {
       "priority": 7,
       "target": "825-Model Progressive Population",
-      "action": "Expand progressively in batches of 10 across 110 PR #23 products and 825-model catalogue reusing canonical component identifiers (starting Batch 4 Slot 2 with BOSCH-0986221023)",
+      "action": "Expand progressively across remaining canonical PR #23 component geometry classes after weekly quota reset (~2026-12-21T13:35 EAT)",
       "batch": "post_reset_batch_4_onward"
     }
   ]
