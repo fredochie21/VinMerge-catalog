@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-gemini-20261214T053000Z-a1b2c3",
+  "checkpoint_id": "GEMINI-CONT-20261214-003-FLUIDS6",
+  "workstream": "C_maintenance_fluids_and_service_specs",
+  "generated_at": "2026-12-14T05:40:00Z",
+  "branch": "research/gemini-continuation-20261214",
+  "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
+  "production_eligible_global": false,
+  "record_count": 6,
+  "records": [
+    {
+      "record_id": "VM-GEM-20261214-FLUID-001",
+      "canonical_model_id": "TOYOTA_COROLLA_FIELDER",
+      "slices": [
+        "fluids_engine_trans",
+        "fluids_coolant"
+      ],
+      "generation": "E160 (NZE161G / NZE164G / NKE165G)",
+      "configurations": [
+        {
+          "engine_code": "1NZ-FE (NZE161G / NZE164G)",
+          "engine_oil_viscosity": "SAE 0W-20 (preferred) / 5W-30",
+          "engine_oil_standard": "API SN / SP, ILSAC GF-5 / GF-6A",
+          "engine_oil_capacity_l": {
+            "with_filter": 3.7,
+            "without_filter": 3.4
+          },
+          "transmission_fluid_spec": "Toyota Genuine CVT Fluid FE (E160 Super CVT-i; do not mix with older TC)",
+          "transmission_fluid_capacity_l": {
+            "total_dry_2wd": 7.47,
+            "total_dry_4wd": 7.88,
+            "service_drain_refill": null
+          },
+          "coolant_spec": "Toyota Super Long Life Coolant (Pink, 50/50 pre-mixed, ethylene glycol non-silicate)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "FMVSS No. 116 DOT 3 or DOT 4"
+        },
+        {
+          "engine_code": "1NZ-FXE Hybrid (NKE165G)",
+          "engine_oil_viscosity": "SAE 0W-20",
+          "engine_oil_standard": "API SN / SP, ILSAC GF-5 / GF-6A",
+          "engine_oil_capacity_l": {
+            "with_filter": 3.7,
+            "without_filter": 3.4
+          },
+          "transmission_fluid_spec": "Toyota Genuine ATF WS (THS-II E-CVT transaxle; NOT CVT Fluid FE)",
+          "transmission_fluid_capacity_l": {
+            "service_drain_refill": null
+          },
+          "coolant_spec": "Toyota Super Long Life Coolant (separate engine & inverter loops)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "FMVSS No. 116 DOT 3 or DOT 4"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Japan — Corolla Fielder E160 Owner's Manual Reference",
+          "url": "https://toyota.jp/ownersmanual/corollafielder/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_fields": [
+        "Exact E160 coolant loop litre volumes (engine vs hybrid inverter) and CVT drain-and-refill service volume"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-FLUID-002",
+      "canonical_model_id": "TOYOTA_HILUX",
+      "slices": [
+        "fluids_engine_trans",
+        "fluids_coolant"
+      ],
+      "generation": "AN120 / AN130 (GUN125 2GD-FTV / GUN126 1GD-FTV)",
+      "configurations": [
+        {
+          "engine_code": "1GD-FTV (2.8L Diesel, GUN126)",
+          "engine_oil_viscosity": "SAE 0W-30 or 5W-30 (DPF-equipped)",
+          "engine_oil_standard": "ACEA C2 / C5 or JASO DL-1 (DPF-equipped); ACEA B1 / API CF-4 (non-DPF export)",
+          "engine_oil_capacity_l": {
+            "with_filter": 7.5,
+            "without_filter": null,
+            "note": "7.5 L standard GUN126 service fill with filter; verify exact pan/cooler revision by VIN"
+          },
+          "transmission_fluid_spec": "Toyota Genuine ATF WS (AC60F 6AT) / Toyota Genuine Gear Oil LV 75W MT (RC60F 6MT)",
+          "transmission_fluid_capacity_l": {
+            "service_drain_refill": null
+          },
+          "coolant_spec": "Toyota Super Long Life Coolant (Pink, 50/50 pre-mixed)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "FMVSS No. 116 DOT 3 or DOT 4"
+        },
+        {
+          "engine_code": "2GD-FTV (2.4L Diesel, GUN125)",
+          "engine_oil_viscosity": "SAE 0W-30 or 5W-30 (DPF-equipped)",
+          "engine_oil_standard": "ACEA C2 / JASO DL-1 (DPF-equipped)",
+          "engine_oil_capacity_l": {
+            "with_filter": 7.5,
+            "without_filter": null
+          },
+          "transmission_fluid_spec": "Toyota Genuine ATF WS (6AT) / LV 75W MT (6MT)",
+          "transmission_fluid_capacity_l": {
+            "service_drain_refill": null
+          },
+          "coolant_spec": "Toyota Super Long Life Coolant (Pink)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "FMVSS No. 116 DOT 3 or DOT 4"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Australia — Hilux Owner's Manual & Maintenance Portal",
+          "url": "https://www.toyota.com.au/owners/manuals",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota South Africa — Hilux Specifications & Service",
+          "url": "https://www.toyota.co.za/ranges/hilux",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_fields": [
+        "Exact front/rear differential and transfer case litre capacities and 6AT pan-drain volume by build year"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-FLUID-003",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "slices": [
+        "fluids_engine_trans",
+        "fluids_coolant"
+      ],
+      "generation": "J150 (GDJ150 1GD-FTV / TRJ150 2TR-FE)",
+      "configurations": [
+        {
+          "engine_code": "1GD-FTV (2.8L Diesel, GDJ150)",
+          "engine_oil_viscosity": "SAE 0W-30 or 5W-30",
+          "engine_oil_standard": "ACEA C2 (up to 2020) / ACEA C5 or C2 (2020+)",
+          "engine_oil_capacity_l": {
+            "with_filter": 7.7,
+            "without_filter": null
+          },
+          "transmission_fluid_spec": "Toyota Genuine ATF WS (AC60F 6-speed Automatic)",
+          "transmission_fluid_capacity_l": {
+            "service_drain_refill": null
+          },
+          "differential_fluid_spec": "Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 (non-LSD) / LX 75W-85 GL-5 (LSD)",
+          "coolant_spec": "Toyota Super Long Life Coolant (Pink, 50/50 pre-mixed)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "FMVSS No. 116 DOT 3 or DOT 4"
+        },
+        {
+          "engine_code": "2TR-FE (2.7L Petrol, TRJ150)",
+          "engine_oil_viscosity": "SAE 0W-20 or 5W-30",
+          "engine_oil_standard": "API SN / SP, ILSAC GF-5 / GF-6A",
+          "engine_oil_capacity_l": {
+            "with_filter": 5.6,
+            "without_filter": null
+          },
+          "transmission_fluid_spec": "Toyota Genuine ATF WS (6AT)",
+          "transmission_fluid_capacity_l": {
+            "service_drain_refill": null
+          },
+          "coolant_spec": "Toyota Super Long Life Coolant (Pink)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "FMVSS No. 116 DOT 3 or DOT 4"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Australia — LandCruiser Prado 150 Owner's Manual Portal",
+          "url": "https://www.toyota.com.au/owners/manuals",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_fields": [
+        "Exact coolant capacity with/without rear heater core and transfer case 75W LF litre volume"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-FLUID-004",
+      "canonical_model_id": "SUBARU_FORESTER",
+      "slices": [
+        "fluids_engine_trans",
+        "fluids_coolant"
+      ],
+      "generation": "SJ5 (FB20) / SK9 (FB25)",
+      "configurations": [
+        {
+          "engine_code": "FB20 (2.0L Boxer NA, SJ5)",
+          "engine_oil_viscosity": "SAE 0W-20 (Full Synthetic)",
+          "engine_oil_standard": "API SN / SP, ILSAC GF-5 / GF-6A",
+          "engine_oil_capacity_l": {
+            "with_filter": 4.8,
+            "without_filter": null
+          },
+          "transmission_fluid_spec": "Genuine Subaru Lineartronic CVTF-II (Green, SOA427V1660 / K0425Y0710; TR580 chain CVT — do not use push-belt CVT fluid)",
+          "transmission_fluid_capacity_l": {
+            "total_dry_range_l": "9.5-12.5",
+            "service_drain_refill_range_l": "4.5-5.5"
+          },
+          "coolant_spec": "Subaru Super Coolant (Blue, pre-mixed 50/50)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "FMVSS No. 116 DOT 3 or DOT 4"
+        },
+        {
+          "engine_code": "FB25 (2.5L Boxer DI, SK9)",
+          "engine_oil_viscosity": "SAE 0W-20 (Full Synthetic)",
+          "engine_oil_standard": "API SN / SP, ILSAC GF-5 / GF-6A",
+          "engine_oil_capacity_l": {
+            "with_filter": 4.4,
+            "without_filter": null,
+            "note": "4.4–4.8 L range across FB25 revisions; confirm exact SK9 year table"
+          },
+          "transmission_fluid_spec": "Genuine Subaru Lineartronic CVTF-II / CVTF-III (by production year)",
+          "transmission_fluid_capacity_l": {
+            "service_drain_refill": null
+          },
+          "coolant_spec": "Subaru Super Coolant (Blue)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "FMVSS No. 116 DOT 3 or DOT 4"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Subaru Japan — Forester Owner's Manual Archive",
+          "url": "https://www.subaru.jp/afterservice/tnst/forester/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Subaru Australia — Forester Owners & Service",
+          "url": "https://www.subaru.com.au/owners",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_fields": [
+        "Exact front/rear differential GL-5 75W-90 litre capacities and SK9 coolant total fill"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-FLUID-005",
+      "canonical_model_id": "MAZDA_CX_5",
+      "slices": [
+        "fluids_engine_trans",
+        "fluids_coolant"
+      ],
+      "generation": "KE / KF (PE-VPS SKYACTIV-G 2.0L & SH-VPTS SKYACTIV-D 2.2L)",
+      "configurations": [
+        {
+          "engine_code": "PE-VPS (SKYACTIV-G 2.0L Petrol)",
+          "engine_oil_viscosity": "SAE 0W-20 (preferred) / 5W-30 (region-dependent)",
+          "engine_oil_standard": "API SN / SP, ILSAC GF-5 / GF-6 or ACEA A5/B5",
+          "engine_oil_capacity_l": {
+            "with_filter": 4.2,
+            "without_filter": null
+          },
+          "transmission_fluid_spec": "Mazda Genuine ATF FZ (SKYACTIV-Drive 6AT — do not substitute M-V or Dexron)",
+          "transmission_fluid_capacity_l": {
+            "total_dry_l": 7.8,
+            "service_drain_refill_range_l": "3.5-4.5"
+          },
+          "coolant_spec": "Mazda Genuine FL22 Coolant (Green/Blue, pre-mixed)",
+          "coolant_capacity_l": 7.1,
+          "awd_driveline_fluids": {
+            "transfer_case": "Mazda Long Life Hypoid Gear Oil SG1 (80W-90 GL-5, 0.45 L)",
+            "rear_differential": "Mazda Long Life Hypoid Gear Oil SG1 (80W-90 GL-5, 0.35 L)"
+          },
+          "brake_fluid_spec": "SAE J1703 / FMVSS No. 116 DOT 3 or DOT 4"
+        },
+        {
+          "engine_code": "SH-VPTS (SKYACTIV-D 2.2L Diesel)",
+          "engine_oil_viscosity": "SAE 0W-30 or 5W-30",
+          "engine_oil_standard": "ACEA C3 or JASO DL-1 (DPF low-SAPS required)",
+          "engine_oil_capacity_l": {
+            "with_filter": 5.1,
+            "without_filter": 4.8
+          },
+          "transmission_fluid_spec": "Mazda Genuine ATF FZ (SKYACTIV-Drive 6AT)",
+          "transmission_fluid_capacity_l": {
+            "total_dry_l": 8.0,
+            "service_drain_refill": null
+          },
+          "coolant_spec": "Mazda Genuine FL22 Coolant",
+          "coolant_capacity_l": 8.7,
+          "brake_fluid_spec": "SAE J1703 / FMVSS No. 116 DOT 3 or DOT 4"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Mazda USA — CX-5 Owner's Manual (Capacities & Specifications)",
+          "url": "https://www.mazdausa.com/owners/how-to-use-my-mazda",
+          "authority": "OEM"
+        },
+        {
+          "title": "Mazda Japan — CX-5 Owner's Manual Portal",
+          "url": "https://www.mazda.co.jp/carlife/owner/manual/cx-5/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_fields": [
+        "KF post-2020 SH-VPTS oil dilution service interval variation in East Africa high-sulfur diesel markets"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-FLUID-006",
+      "canonical_model_id": "HONDA_FIT_JAZZ",
+      "slices": [
+        "fluids_engine_trans",
+        "fluids_coolant"
+      ],
+      "generation": "GK3 / GK5 (CVT) & GP5 (7-Speed i-DCD Hybrid)",
+      "configurations": [
+        {
+          "engine_code": "L13B (GK3 1.3L) / L15B (GK5 1.5L) Petrol CVT",
+          "engine_oil_viscosity": "SAE 0W-20",
+          "engine_oil_standard": "API SN / SP, ILSAC GF-5 / GF-6A",
+          "engine_oil_capacity_l": {
+            "with_filter": null,
+            "note": "Verify exact L13B vs L15B sump table from GK3/GK5 JDM Owner's Manual"
+          },
+          "transmission_fluid_spec": "Genuine Honda Ultra HCF-2 (CVT ONLY — do not use HMMF or ATF DW-1)",
+          "transmission_fluid_capacity_l": {
+            "service_drain_refill_range_l": "3.1-3.4",
+            "total_dry_l": null
+          },
+          "coolant_spec": "Genuine Honda All Season Antifreeze/Coolant Type 2 (Blue, 50/50 pre-mixed)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "Honda Heavy Duty Brake Fluid DOT 3 or DOT 4"
+        },
+        {
+          "engine_code": "LEB-H1 (GP5 1.5L Sport Hybrid i-DCD)",
+          "engine_oil_viscosity": "SAE 0W-20 (Honda Ultra Next / 0W-20)",
+          "engine_oil_standard": "API SN / SP, ILSAC GF-5 / GF-6A",
+          "engine_oil_capacity_l": {
+            "with_filter": null
+          },
+          "transmission_fluid_spec": "Genuine Honda ATF DW-1 (7-speed i-DCD dual-clutch transmission ONLY — NOT HCF-2)",
+          "transmission_fluid_capacity_l": {
+            "service_drain_refill": null,
+            "note": "Separate clutch actuator DOT-4 fluid circuit must also be serviced per i-DCD schedule"
+          },
+          "coolant_spec": "Genuine Honda All Season Antifreeze/Coolant Type 2 (Blue)",
+          "coolant_capacity_l": null,
+          "brake_fluid_spec": "Honda Heavy Duty Brake Fluid DOT 3 or DOT 4"
+        }
+      ],
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Honda Japan — Fit (GK/GP) Official Owner's Manual Portal",
+          "url": "https://www.honda.co.jp/ownersmanual/HondaMotor/auto/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_fields": [
+        "Exact L13B/L15B/LEB-H1 engine oil and coolant litre tables from JDM GK/GP Owner's Manual PDF"
+      ],
+      "production_eligible": false
+    }
+  ]
+}

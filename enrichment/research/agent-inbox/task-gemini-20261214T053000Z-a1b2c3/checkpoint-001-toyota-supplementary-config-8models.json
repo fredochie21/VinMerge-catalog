@@ -1,0 +1,577 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-gemini-20261214T053000Z-a1b2c3",
+  "checkpoint_id": "GEMINI-CONT-20261214-001-TOY8",
+  "workstream": "B_supplementary_toyota_configuration_evidence",
+  "generated_at": "2026-12-14T05:40:00Z",
+  "branch": "research/gemini-continuation-20261214",
+  "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
+  "production_eligible_global": false,
+  "record_count": 8,
+  "records": [
+    {
+      "record_id": "VM-GEM-20261214-TOY-001",
+      "canonical_model_id": "TOYOTA_COROLLA_FIELDER",
+      "make": "TOYOTA",
+      "model": "Corolla Fielder",
+      "workstream": "B_supplementary_toyota_configuration_evidence",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)"
+      ],
+      "generation": "E160 (3rd Generation, 2012–present)",
+      "chassis_frame_codes": [
+        "NZE161G",
+        "NZE164G",
+        "NRE161G",
+        "NKE165G"
+      ],
+      "wmi_prefixes": [
+        "JTD",
+        "JTN"
+      ],
+      "configurations": [
+        {
+          "frame_code": "NZE161G",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "max_power": "80 kW (109 PS) @ 6,000 rpm",
+          "max_torque": "138 Nm @ 4,400 rpm",
+          "transmission": "Super CVT-i (5MT also offered on base X)",
+          "fuel_tank_l": 42
+        },
+        {
+          "frame_code": "NKE165G",
+          "drivetrain": "FF (2WD) Hybrid Synergy Drive",
+          "engine_code": "1NZ-FXE + 1LM Motor",
+          "displacement_cc": 1496,
+          "max_power": "54 kW (74 PS) engine + 45 kW (61 PS) motor",
+          "max_torque": "111 Nm engine + 169 Nm motor",
+          "transmission": "THS-II E-CVT",
+          "fuel_tank_l": 36
+        }
+      ],
+      "dimensions_mm": {
+        "length": "4360-4400",
+        "width": 1695,
+        "height": 1475,
+        "wheelbase": 2600
+      },
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Global — Corolla Fielder 160 Series Technical Overview",
+          "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60004120/index.html",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota Japan — Corolla Fielder Official Lineup & Specs",
+          "url": "https://toyota.jp/corollafielder/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "Exact NRE161G 2NR-FKE facelift compression/output verification by production month"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-TOY-002",
+      "canonical_model_id": "TOYOTA_COROLLA_AXIO",
+      "make": "TOYOTA",
+      "model": "Corolla Axio",
+      "workstream": "B_supplementary_toyota_configuration_evidence",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)"
+      ],
+      "generation": "E160 (2nd Generation Axio, 2012–present)",
+      "chassis_frame_codes": [
+        "NZE161",
+        "NZE164",
+        "NRE160",
+        "NRE161",
+        "NKE165"
+      ],
+      "wmi_prefixes": [
+        "JTD",
+        "JTN"
+      ],
+      "configurations": [
+        {
+          "frame_code": "NZE161",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "max_power": "80 kW (109 PS) @ 6,000 rpm",
+          "max_torque": "138 Nm @ 4,400 rpm",
+          "transmission": "Super CVT-i / 5MT",
+          "fuel_tank_l": 42
+        },
+        {
+          "frame_code": "NKE165",
+          "drivetrain": "FF (2WD) Hybrid",
+          "engine_code": "1NZ-FXE + 1LM Motor",
+          "displacement_cc": 1496,
+          "max_power": "54 kW (74 PS) engine / ~73 kW (100 PS) system",
+          "max_torque": "111 Nm engine",
+          "transmission": "THS-II E-CVT",
+          "fuel_tank_l": 36
+        }
+      ],
+      "dimensions_mm": {
+        "length": "4360-4400",
+        "width": 1695,
+        "height": "1460-1475",
+        "wheelbase": 2600
+      },
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Japan — Corolla Axio Official Specifications",
+          "url": "https://toyota.jp/corollaaxio/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota Global — Corolla 11th Gen (E160 JDM) Press Release",
+          "url": "https://global.toyota/en/detail/1670549",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "1.3L 1NR-FE (NRE160) curb mass split by trim grade"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-TOY-003",
+      "canonical_model_id": "TOYOTA_ALLION",
+      "make": "TOYOTA",
+      "model": "Allion",
+      "workstream": "B_supplementary_toyota_configuration_evidence",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)"
+      ],
+      "generation": "T260 (2nd Generation, 2007–2021)",
+      "chassis_frame_codes": [
+        "NZT260",
+        "ZRT260",
+        "ZRT261",
+        "ZRT265"
+      ],
+      "wmi_prefixes": [
+        "JTD",
+        "JTN"
+      ],
+      "configurations": [
+        {
+          "frame_code": "NZT260",
+          "drivetrain": "FF (2WD) — A15 Grade",
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "max_power": "80 kW (109 PS) @ 6,000 rpm",
+          "max_torque": "136 Nm @ 4,800 rpm",
+          "transmission": "Super CVT-i",
+          "fuel_tank_l": 60
+        },
+        {
+          "frame_code": "ZRT260",
+          "drivetrain": "FF (2WD) — A18 Grade",
+          "engine_code": "2ZR-FAE (Valvematic)",
+          "displacement_cc": 1797,
+          "max_power": "105 kW (143 PS) @ 6,200 rpm",
+          "max_torque": "173 Nm @ 4,000 rpm",
+          "transmission": "Super CVT-i",
+          "fuel_tank_l": 60
+        }
+      ],
+      "dimensions_mm": {
+        "length": "4595-4615",
+        "width": 1695,
+        "height": 1475,
+        "wheelbase": 2700
+      },
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Global — Allion 2nd Generation Vehicle Lineage",
+          "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60000180/index.html",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota Japan — Allion Used Car Official Catalog Archive",
+          "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALLION/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "ZRT261 3ZR-FAE 2.0L pre-2010 vs post-2010 emissions/output revision"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-TOY-004",
+      "canonical_model_id": "TOYOTA_PROBOX",
+      "make": "TOYOTA",
+      "model": "Probox",
+      "workstream": "B_supplementary_toyota_configuration_evidence",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)"
+      ],
+      "generation": "XP160 (2014–present)",
+      "chassis_frame_codes": [
+        "NSP160V",
+        "NCP160V",
+        "NCP165V",
+        "NHP160V"
+      ],
+      "wmi_prefixes": [
+        "JTD"
+      ],
+      "configurations": [
+        {
+          "frame_code": "NCP160V",
+          "drivetrain": "FF (2WD) Van",
+          "engine_code": "1NZ-FE",
+          "displacement_cc": 1496,
+          "max_power": "80 kW (109 PS) @ 6,000 rpm",
+          "max_torque": "138 Nm @ 4,400 rpm",
+          "transmission": "Super CVT-i",
+          "max_payload_kg": "400 (2-seat) / 250 (5-seat)"
+        },
+        {
+          "frame_code": "NHP160V",
+          "drivetrain": "FF (2WD) Hybrid Van",
+          "engine_code": "1NZ-FXE + 1LM Motor",
+          "displacement_cc": 1496,
+          "max_power": "54 kW (74 PS) engine + 45 kW (61 PS) motor",
+          "max_torque": "111 Nm engine + 169 Nm motor",
+          "transmission": "THS-II E-CVT",
+          "max_payload_kg": "350 (2-seat) / 200 (5-seat)"
+        }
+      ],
+      "dimensions_mm": {
+        "length": 4245,
+        "width": 1695,
+        "height": "1475-1490",
+        "wheelbase": 2550
+      },
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Japan — Probox Official Specifications & Grades",
+          "url": "https://toyota.jp/probox/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota Japan — Probox Official Spec PDF Archive",
+          "url": "https://toyota.jp/pages/contents/probox/001_p_008/pdf/spec/probox_spec_201811.pdf",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "NSP160V 1NR-FE 1.3L exact payload/axle rating comparison vs NCP165V 4WD"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-TOY-005",
+      "canonical_model_id": "TOYOTA_HARRIER",
+      "make": "TOYOTA",
+      "model": "Harrier",
+      "workstream": "B_supplementary_toyota_configuration_evidence",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa (RHD Import)"
+      ],
+      "generation": "XU60 (2013–2020) & XU80 (2020–present, TNGA-K)",
+      "chassis_frame_codes": [
+        "ZSU60W",
+        "ZSU65W",
+        "AVU65W",
+        "MXUA80",
+        "MXUA85",
+        "AXUH80",
+        "AXUH85"
+      ],
+      "wmi_prefixes": [
+        "JTM"
+      ],
+      "configurations": [
+        {
+          "frame_code": "ZSU60W",
+          "drivetrain": "FF (2WD)",
+          "engine_code": "3ZR-FAE",
+          "displacement_cc": 1986,
+          "max_power": "111 kW (151 PS) @ 6,100 rpm",
+          "max_torque": "193 Nm @ 3,800 rpm",
+          "transmission": "Super CVT-i (7-speed sequential)"
+        },
+        {
+          "frame_code": "MXUA80",
+          "drivetrain": "FF (2WD) TNGA-K",
+          "engine_code": "M20A-FKS (Dynamic Force)",
+          "displacement_cc": 1986,
+          "max_power": "126 kW (171 PS) @ 6,600 rpm",
+          "max_torque": "207 Nm @ 4,800 rpm",
+          "transmission": "Direct Shift-CVT",
+          "fuel_tank_l": 55
+        },
+        {
+          "frame_code": "AXUH80 / AXUH85",
+          "drivetrain": "FF (2WD) / E-Four AWD",
+          "engine_code": "A25A-FXS + 3NM/4NM Motors",
+          "displacement_cc": 2487,
+          "max_power": "131 kW (178 PS) engine + 88 kW front motor (+ 40 kW rear E-Four)",
+          "max_torque": "221 Nm engine",
+          "transmission": "THS-II E-CVT"
+        }
+      ],
+      "dimensions_mm": {
+        "XU60": {
+          "length": 4725,
+          "width": 1835,
+          "height": 1690,
+          "wheelbase": 2660
+        },
+        "XU80": {
+          "length": 4740,
+          "width": 1855,
+          "height": 1660,
+          "wheelbase": 2690
+        }
+      },
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Global Newsroom — All-New Harrier (XU80) Launch Specifications",
+          "url": "https://global.toyota/en/newsroom/toyota/32255259.html",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota Japan — Harrier Official Specifications",
+          "url": "https://toyota.jp/harrier/",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "ASU60W 8AR-FTS 2.0L Turbo (2017–2020) exact 6AT gear ratio table"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-TOY-006",
+      "canonical_model_id": "TOYOTA_RAV4",
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "workstream": "B_supplementary_toyota_configuration_evidence",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa",
+        "Global"
+      ],
+      "generation": "XA50 (5th Generation, 2019–present, TNGA-K)",
+      "chassis_frame_codes": [
+        "MXAA52",
+        "MXAA54",
+        "AXAH52",
+        "AXAH54"
+      ],
+      "wmi_prefixes": [
+        "JTM",
+        "2T3"
+      ],
+      "configurations": [
+        {
+          "frame_code": "MXAA54",
+          "drivetrain": "Dynamic Torque Vectoring / DTC 4WD",
+          "engine_code": "M20A-FKS (Dynamic Force 2.0L)",
+          "displacement_cc": 1986,
+          "max_power": "126 kW (171 PS) @ 6,600 rpm",
+          "max_torque": "207 Nm @ 4,800 rpm",
+          "transmission": "Direct Shift-CVT",
+          "fuel_tank_l": 55
+        },
+        {
+          "frame_code": "AXAH54",
+          "drivetrain": "E-Four AWD Hybrid",
+          "engine_code": "A25A-FXS (2.5L Hybrid)",
+          "displacement_cc": 2487,
+          "max_power": "131 kW (178 PS) engine / 163 kW (222 PS) system combined",
+          "max_torque": "221 Nm engine",
+          "transmission": "THS-II E-CVT",
+          "fuel_tank_l": 55
+        }
+      ],
+      "dimensions_mm": {
+        "length": "4600-4610",
+        "width": "1855-1865",
+        "height": "1685-1690",
+        "wheelbase": 2690
+      },
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Japan — RAV4 Official Lineup & Specifications",
+          "url": "https://toyota.jp/rav4/",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota Global Newsroom — All-New RAV4 (XA50) Japan Launch",
+          "url": "https://global.toyota/en/newsroom/toyota/27546050.html",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "East Africa / Toyota Kenya ACA44/MXAA54 regional suspension and ground clearance package codes"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-TOY-007",
+      "canonical_model_id": "TOYOTA_HILUX",
+      "make": "TOYOTA",
+      "model": "Hilux",
+      "workstream": "B_supplementary_toyota_configuration_evidence",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Kenya / East Africa",
+        "South Africa",
+        "Australia",
+        "Japan (JDM)"
+      ],
+      "generation": "AN120 / AN130 (8th Generation, 2015–present)",
+      "chassis_frame_codes": [
+        "GUN125",
+        "GUN126",
+        "GUN135",
+        "GUN136",
+        "TGN126"
+      ],
+      "wmi_prefixes": [
+        "AHT",
+        "MR0",
+        "MRO"
+      ],
+      "configurations": [
+        {
+          "frame_code": "GUN125",
+          "drivetrain": "4WD Part-Time",
+          "engine_code": "2GD-FTV (2.4L VNT Intercooled Turbo Diesel)",
+          "displacement_cc": 2393,
+          "max_power": "110 kW (150 PS) @ 3,400 rpm",
+          "max_torque": "400 Nm @ 1,600–2,000 rpm",
+          "transmission": "6-speed Manual (RC60F) / 6-speed Automatic (AC60F)"
+        },
+        {
+          "frame_code": "GUN126",
+          "drivetrain": "4WD Part-Time",
+          "engine_code": "1GD-FTV (2.8L VNT Intercooled Turbo Diesel)",
+          "displacement_cc": 2755,
+          "max_power": "130 kW (2015–2020) / 150 kW (204 PS, 2020+ facelift)",
+          "max_torque": "450 Nm (2015–2020) / 500 Nm (2020+ 6AT)",
+          "transmission": "6-speed Manual (RC60F) / 6-speed Automatic (AC60F)"
+        }
+      ],
+      "dimensions_mm": {
+        "length": 5325,
+        "width": 1855,
+        "height": 1815,
+        "wheelbase": 3085
+      },
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota South Africa — Hilux Specification Sheets",
+          "url": "https://www.toyota.co.za/ranges/hilux",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota Australia — Hilux Technical Specifications",
+          "url": "https://www.toyota.com.au/hilux",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "East Africa non-DPF vs DPF Euro-2/Euro-4 2GD-FTV/1GD-FTV destination build codes"
+      ],
+      "production_eligible": false
+    },
+    {
+      "record_id": "VM-GEM-20261214-TOY-008",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER_PRADO",
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "workstream": "B_supplementary_toyota_configuration_evidence",
+      "slice": "specs_configuration",
+      "market_scope": [
+        "Japan (JDM)",
+        "Kenya / East Africa",
+        "Australia"
+      ],
+      "generation": "J150 (4th Generation, 2009–2023)",
+      "chassis_frame_codes": [
+        "TRJ150W",
+        "GDJ150W",
+        "GDJ151W",
+        "KDJ150R",
+        "GRJ150R"
+      ],
+      "wmi_prefixes": [
+        "JTE"
+      ],
+      "configurations": [
+        {
+          "frame_code": "TRJ150W",
+          "drivetrain": "Full-Time 4WD (Torsen LSD)",
+          "engine_code": "2TR-FE (2.7L Dual VVT-i Petrol)",
+          "displacement_cc": 2693,
+          "max_power": "120 kW (163 PS) @ 5,200 rpm",
+          "max_torque": "246 Nm @ 3,900 rpm",
+          "transmission": "6-speed Automatic (AC60F, post-2015; 4AT pre-2015)"
+        },
+        {
+          "frame_code": "GDJ150W / GDJ151W",
+          "drivetrain": "Full-Time 4WD (Torsen LSD)",
+          "engine_code": "1GD-FTV (2.8L Turbo Diesel)",
+          "displacement_cc": 2755,
+          "max_power": "130 kW (177 PS, 2015–2020) / 150 kW (204 PS, 2020+)",
+          "max_torque": "450 Nm (2015–2020) / 500 Nm (2020+)",
+          "transmission": "6-speed Automatic (AC60F)"
+        }
+      ],
+      "dimensions_mm": {
+        "length": 4825,
+        "width": 1885,
+        "height": 1850,
+        "wheelbase": 2790
+      },
+      "verification_tier": "MANUFACTURER_BACKED_RESEARCH_CANDIDATE",
+      "evidence_sources": [
+        {
+          "title": "Toyota Global Newsroom — Land Cruiser Prado J150 1GD-FTV Update",
+          "url": "https://global.toyota/en/detail/8344061",
+          "authority": "OEM"
+        },
+        {
+          "title": "Toyota Australia — LandCruiser Prado 150 Specifications",
+          "url": "https://www.toyota.com.au/landcruiser-prado",
+          "authority": "OEM"
+        }
+      ],
+      "unresolved_gaps": [
+        "J250 (GDJ250/TRJ250, 2024+) separate generation configuration matrix"
+      ],
+      "production_eligible": false
+    }
+  ]
+}
