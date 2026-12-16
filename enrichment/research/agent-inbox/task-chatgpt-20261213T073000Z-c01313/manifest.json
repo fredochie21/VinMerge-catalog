@@ -6,9 +6,9 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "23ba4b475bf4dc7e519d273dd831664d8f3f5be9",
-  "generated_at": "2026-12-16T12:15:00Z",
-  "status": "PHASE10_SOURCE_INDEXED_COMPONENT_INTAKE_COMMITTED; TECHNICAL_REVIEW_PENDING",
+  "latest_checkpoint_commit": "fbec5f9aa8dcf4d384e399008cc145845623dfdf",
+  "generated_at": "2026-12-16T14:00:00Z",
+  "status": "PHASE10B_COMPONENT_TECHNICAL_KNOWLEDGE_BATCH_01_COMMITTED; DDS_RUNTIME_CONTRACT_GAP_IDENTIFIED",
   "production_eligible": false,
   "reservation": {
     "canonical_model_ids": [
@@ -1954,7 +1954,9 @@
     "closure-audit-20261213.json",
     "phase8b/phase8b-exploded-assembly-diagram-mapping-batch-01-20261215.json",
     "phase8b/phase8b-assembly-coverage-register-20261215.json",
-    "phase10/phase10-component-intelligence-register-20261216.json"
+    "phase10/phase10-component-intelligence-register-20261216.json",
+    "phase10/phase10b-component-technical-knowledge-batch-01-20261216.json",
+    "phase10/phase10b-dds-integration-readiness-20261216.json"
   ],
   "assembly_library": {
     "status": "RESEARCH_ONLY_IN_PROGRESS",
@@ -2012,6 +2014,12 @@
       "Honda GP2/GG7/ZE2 grade and IMA build gates",
       "Toyota FJA300 frame/market/production phase"
     ],
-    "note": "The 23 rows are source-indexed catalogue/system candidates, not canonical product records. Existing Phase 8A identities and Phase 8B five diagrams/110 rows are not duplicated. Existing cumulative component, reference and fitment totals remain unchanged."
+    "note": "Five component-level technical knowledge dossiers committed as review material. Existing 24 Phase 10 source-indexed candidate rows are preserved. No canonical product, part-reference or fitment totals increased. DDS importer currently accepts reviewed identities and catalogue applications only; component technical knowledge persistence is not present in inspected integration branch.",
+    "technical_knowledge_records": 5,
+    "technical_knowledge_target": 100,
+    "technical_knowledge_remaining": 95,
+    "technical_knowledge_batch": "phase10/phase10b-component-technical-knowledge-batch-01-20261216.json",
+    "dds_integration_readiness": "phase10/phase10b-dds-integration-readiness-20261216.json",
+    "dds_component_technical_knowledge_service": "NOT_FOUND_IN_INSPECTED_DDS_BRANCHES; ADAPTER_CONTRACT_REQUIRED"
   }
 }
