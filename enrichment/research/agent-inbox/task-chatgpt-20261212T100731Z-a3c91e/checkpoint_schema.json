@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["schema_version", "task_id", "reservation_commit", "model_ids", "slices", "production_eligible", "fitment_eligible", "independent_review_required", "sources", "profiles", "jdm_reconciliation"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "task_id": {"type": "string", "minLength": 1},
+    "reservation_commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+    "model_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "slices": {"const": ["specs_configuration"]},
+    "production_eligible": {"const": false},
+    "fitment_eligible": {"const": false},
+    "independent_review_required": {"const": true},
+    "sources": {
+      "type": "object", "minProperties": 1,
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false,
+        "required": ["url", "title", "locator", "market", "document_scope"],
+        "properties": {
+          "url": {"type": "string", "pattern": "^https://www\\.honda\\.co\\.jp/"},
+          "title": {"type": "string", "minLength": 1},
+          "locator": {"type": "string", "minLength": 1},
+          "market": {"const": "JP"},
+          "document_scope": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "profiles": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["profile_id", "canonical_model_id", "slice", "market", "source_id", "grade_scope", "configuration", "status", "production_eligible", "fitment_eligible", "unresolved"],
+        "properties": {
+          "profile_id": {"type": "string", "minLength": 1},
+          "canonical_model_id": {"type": "string", "minLength": 1},
+          "slice": {"const": "specs_configuration"},
+          "market": {"const": "JP"},
+          "source_id": {"type": "string", "minLength": 1},
+          "grade_scope": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+          "configuration": {
+            "type": "object", "additionalProperties": false,
+            "required": ["model_type_code", "engine_code", "engine_displacement_cc", "drivetrain", "transmission_technology", "transmission_description"],
+            "properties": {
+              "model_type_code": {"type": "string", "minLength": 1},
+              "engine_code": {"type": "string", "minLength": 1},
+              "engine_displacement_cc": {"type": "integer", "minimum": 1},
+              "drivetrain": {"enum": ["FF", "2WD", "4WD"]},
+              "transmission_technology": {"enum": ["CVT", "MANUAL"]},
+              "transmission_description": {"type": "string", "minLength": 1},
+              "fuel_type": {"type": "string", "minLength": 1},
+              "engine_power_kw": {"type": "number", "minimum": 1},
+              "engine_torque_nm": {"type": "number", "minimum": 1},
+              "seats": {"type": "integer", "minimum": 1},
+              "fuel_tank_l": {"type": "number", "minimum": 1},
+              "max_payload_kg": {"type": "number", "minimum": 1},
+              "hybrid_system": {"type": "string", "minLength": 1},
+              "motor_code": {"type": "string", "minLength": 1},
+              "motor_power_kw": {"type": "number", "minimum": 1},
+              "motor_torque_nm": {"type": "number", "minimum": 1}
+            }
+          },
+          "status": {"const": "OEM_SOURCE_CHECKED_PENDING_INDEPENDENT_REVIEW"},
+          "production_eligible": {"const": false},
+          "fitment_eligible": {"const": false},
+          "unresolved": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    },
+    "jdm_reconciliation": {
+      "type": "array", "minItems": 1,
+      "items": {"type": "object", "required": ["canonical_model_id", "prior_refs", "disposition"], "properties": {
+        "canonical_model_id": {"type": "string"}, "prior_refs": {"type": "array"}, "disposition": {"type": "string", "minLength": 1}
+      }, "additionalProperties": false}
+    }
+  }
+}
