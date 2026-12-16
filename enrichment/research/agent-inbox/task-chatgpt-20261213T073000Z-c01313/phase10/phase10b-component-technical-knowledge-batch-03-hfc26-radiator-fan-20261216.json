@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "phase10b-component-technical-knowledge-batch-03-hfc26-radiator-fan-20261216",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "base_commit": "a1abc4aaa70db8c4c93fb4923734faf5a244f98e",
+  "status": "RESEARCH_ONLY_INDEPENDENT_REVIEW_REQUIRED",
+  "production_eligible": false,
+  "records": [
+    {
+      "record_id": "CTK-NISSAN-HFC26-MR20DD-RADIATOR-21400JG40A",
+      "canonical_part_id": "NISSAN_SERENA_HFC26_MR20DD_RADIATOR_21400JG40A",
+      "source_candidate_id": "P10-HFC26-21400JG40A",
+      "component": {
+        "manufacturer": "Nissan",
+        "name": "Engine radiator assembly",
+        "oe_part_numbers": [
+          "21400-JG40A"
+        ],
+        "aftermarket_references": []
+      },
+      "applicability": {
+        "vehicle_family": "Nissan Serena C26 HFC26 MR20DD",
+        "target_chassis": "HFC26-220039",
+        "market": "Japan",
+        "catalogue_examples": [
+          "HFC26 07/2015 Japan MR20DD twin-fan catalogue"
+        ],
+        "status": "CATALOGUE_FAMILY_ONLY",
+        "limitations": [
+          "OE 21400-JG40A is listed for an HFC26 MR20DD 07/2015 catalogue example; exact target grade/frame and fan/shroud package remain unconfirmed.",
+          "No exact VIN fitment or radiator-core interchange is asserted.",
+          "No aftermarket radiator reference independently verified."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Transfers heat from engine coolant to outside air so the engine can maintain a safe operating temperature.",
+        "location": "At the front cooling module, ahead of the engine and behind the grille; mounted with upper/lower rubber supports and connected to the coolant hoses.",
+        "failure_symptoms": [
+          "Engine temperature rises or overheat warning appears.",
+          "Coolant level repeatedly falls if the radiator or its connections leak.",
+          "Cooling performance can deteriorate if radiator tubes are internally clogged or fins/air passages are blocked."
+        ],
+        "common_causes": [
+          "Coolant leakage from radiator core, seams, tanks or hose connections.",
+          "Radiator cooling tubes clogged by foreign material such as rust, dirt or sand.",
+          "Fins damaged or blocked by dirt, paper or physical impact."
+        ],
+        "owner_checks": [
+          "If the engine overheats, stop safely and allow it to cool; never open a hot pressurized radiator cap.",
+          "Check for visible coolant loss only when the system is cold; have the radiator pressure-tested if coolant loss is suspected.",
+          "Do not replace the radiator based on temperature symptoms alone; fan, cap, hoses, water pump, thermostat and water control valve are also in the diagnostic tree."
+        ]
+      },
+      "mechanic_mode": {
+        "purpose_and_operation": "Heat exchanger that rejects engine-coolant heat to ambient airflow through the radiator core.",
+        "location": "Front cooling module. HFC26 EPC shows radiator, shroud/fan assembly, reservoir tank, upper/lower hoses, mounts and radiator cap as associated parts.",
+        "failure_symptoms_and_causes": [
+          {
+            "symptom": "P1217 engine overtemperature",
+            "cause": "C26 MR20DD diagnostic list includes radiator, radiator hoses, radiator cap and cooling fan system among possible causes; P1217 is not radiator-specific.",
+            "evidence_scope": "C26 MR20DD ESM."
+          },
+          {
+            "symptom": "Poor heat transfer",
+            "cause": "MR20DD cooling troubleshooting chart identifies clogged radiator cooling tubes from foreign material and damaged/blocked fins.",
+            "evidence_scope": "MR20DD engine-family cooling ESM."
+          }
+        ],
+        "diagnostic_checks": [
+          "Confirm coolant level and correct fill/bleed state using HFC26 procedure.",
+          "Pressure-test the cold cooling system and inspect radiator core, end tanks, seams, hose necks, cap and associated hoses for leakage.",
+          "Inspect the air side for blocked fins, paper/dirt contamination and impact damage; inspect coolant-side flow restriction using the applicable workshop procedure.",
+          "Verify cooling-fan operation before condemning the radiator; P1217 includes fan and electrical causes.",
+          "Confirm radiator part number and fan/shroud package by exact frame/grade EPC selection."
+        ],
+        "fault_codes": [
+          {
+            "code": "P1217",
+            "meaning": "Engine over temperature",
+            "scope": "C26 MR20DD system-level DTC; not radiator-specific."
+          }
+        ],
+        "related_replacement_components": [
+          "P10-HFC26-214801VM1A cooling fan motor/shroud candidate",
+          "21430-7999A radiator cap catalogue reference",
+          "21710-1VA0A radiator reservoir tank catalogue reference",
+          "21501-1VA0A upper radiator hose catalogue reference",
+          "21503-1VM0A lower radiator hose catalogue reference",
+          "215064M400 upper radiator mounting rubber catalogue reference",
+          "215074U00A lower radiator mounting rubber catalogue reference"
+        ],
+        "required_tools": [
+          "Cooling-system pressure tester and correct radiator adapter",
+          "Cooling-system fill/bleed equipment per HFC26 ESM",
+          "CONSULT-compatible scan tool for P1217/fan diagnosis"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [
+          "Inspect/renew only the EPC-specified hose clamps, upper/lower rubber mounts and coolant consumables after exact frame selection."
+        ],
+        "calibration_relearn": [],
+        "evidence_gaps": [
+          "No HFC26 radiator pressure test value, torque, removal/installation procedure or labour time admitted.",
+          "No aftermarket radiator cross-reference verified.",
+          "Exact radiator variant for HFC26-220039 remains unconfirmed."
+        ]
+      },
+      "evidence": [
+        "SRC-HFC26-RADIATOR-EPC",
+        "SRC-C26-MR20DD-ESM",
+        "SRC-MR20DD-COOLING-ESM"
+      ]
+    },
+    {
+      "record_id": "CTK-NISSAN-HFC26-MR20DD-FAN-214801VM1A",
+      "canonical_part_id": "NISSAN_SERENA_HFC26_MR20DD_COOLING_FAN_214801VM1A",
+      "source_candidate_id": "P10-HFC26-214801VM1A",
+      "component": {
+        "manufacturer": "Nissan",
+        "name": "Cooling fan motor and shroud assembly",
+        "oe_part_numbers": [
+          "21480-1VM1A"
+        ],
+        "aftermarket_references": []
+      },
+      "applicability": {
+        "vehicle_family": "Nissan Serena C26 HFC26 MR20DD",
+        "target_chassis": "HFC26-220039",
+        "market": "Japan",
+        "catalogue_examples": [
+          "HFC26 07/2015 Japan MR20DD twin-fan catalogue; listed grade subset"
+        ],
+        "status": "RESTRICTED_CATALOGUE_CANDIDATE",
+        "limitations": [
+          "PartSouq HFC26 listing restricts 21480-1VM1A to specified MR20DD grades (20X S-H/20X S-HS/HWS G-S/HWS G-SS/20G S-H/20G S-HS).",
+          "A separate C26 20S single-fan listing shows other motor/shroud references; do not interchange 21480-1VM1A with 21480-1VM0A or 21481-1VA0A without exact EPC selection.",
+          "Target HFC26-220039 grade and fan configuration remain unconfirmed."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Moves air through the radiator when vehicle speed alone does not provide enough airflow, helping control coolant temperature.",
+        "location": "Mounted behind the radiator in the front cooling module, inside the fan shroud.",
+        "failure_symptoms": [
+          "Engine temperature rises at idle or in slow traffic if the fan does not operate correctly.",
+          "Cooling may improve when road speed increases, but this pattern is only a diagnostic clue and not proof of fan failure.",
+          "Fan may fail to run, run abnormally or produce mechanical noise if its motor, blades or control circuit are defective."
+        ],
+        "common_causes": [
+          "Open/short in fan wiring or connectors.",
+          "Fan relay, IPDM E/R or fan-control circuit fault.",
+          "Fan motor failure, high resistance to rotation or damaged fan blades."
+        ],
+        "owner_checks": [
+          "If the engine temperature rises, stop safely; do not place hands near the fan because it may start automatically.",
+          "Have a workshop command fan operation with a scan tool and check the electrical circuit before replacing the assembly."
+        ]
+      },
+      "mechanic_mode": {
+        "purpose_and_operation": "Electric fan and shroud assembly provides forced airflow through the radiator; HFC26 ESM component list identifies a cooling-fan control module, fan motor and fan relay.",
+        "location": "Behind the radiator, at the front cooling module. EPC lists fan motor/shroud and radiator shroud as distinct catalogue rows for some variants.",
+        "failure_symptoms_and_causes": [
+          {
+            "symptom": "P1217 engine overtemperature",
+            "cause": "C26 MR20DD ESM lists cooling-fan circuit open/short, IPDM E/R, fan relay, fan motor and fan as possible causes.",
+            "evidence_scope": "C26 MR20DD ESM."
+          },
+          {
+            "symptom": "Reduced airflow / poor heat transfer",
+            "cause": "MR20DD cooling troubleshooting chart identifies fan not operating, high resistance to fan rotation and damaged blades.",
+            "evidence_scope": "MR20DD engine-family cooling ESM."
+          }
+        ],
+        "diagnostic_checks": [
+          "Read ECM DTCs and freeze-frame data; check P1217 priority conditions before component replacement.",
+          "Use CONSULT active test/fan duty control as supported by the exact HFC26 control system; verify fan speed response across commanded range.",
+          "Inspect fan blades for damage/obstruction and check that the fan rotates freely with the system safely isolated.",
+          "Check fan motor power, ground, connectors, harness, relay and fan-control module using the C26 wiring diagram; do not transfer Qashqai connector pinouts.",
+          "Verify the exact fan/shroud part number against target HFC26 grade and single/twin-fan catalogue group."
+        ],
+        "fault_codes": [
+          {
+            "code": "P1217",
+            "meaning": "Engine over temperature",
+            "scope": "C26 MR20DD system-level DTC; not fan-specific."
+          }
+        ],
+        "related_replacement_components": [
+          "P10-HFC26-21400JG40A radiator assembly",
+          "214831VM0A radiator shroud assembly catalogue reference for listed twin-fan package",
+          "214934GA0A fan control module catalogue reference in later C26LL listing only; not target-approved",
+          "272061VM0A fan sub-harness catalogue reference in later C26LL listing only; not target-approved"
+        ],
+        "required_tools": [
+          "CONSULT-compatible scan tool with supported fan active test",
+          "Digital multimeter and wiring diagram for the exact HFC26 grade",
+          "Safe vehicle lift/inspection equipment as required"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [
+          "Use exact EPC fasteners, brackets and shroud fixings; do not assume later C26LL fasteners fit earlier HFC26."
+        ],
+        "calibration_relearn": [],
+        "evidence_gaps": [
+          "No aftermarket fan motor or assembly reference verified.",
+          "Exact fan grade/configuration for target HFC26-220039 is unresolved.",
+          "No HFC26 fan motor current draw, resistance limits, torque values, removal/installation procedure or labour time admitted."
+        ]
+      },
+      "evidence": [
+        "SRC-HFC26-RADIATOR-EPC",
+        "SRC-HFC26-FAN-GRADE-EPC",
+        "SRC-C26-MR20DD-ESM",
+        "SRC-MR20DD-COOLING-ESM"
+      ]
+    }
+  ],
+  "source_register": [
+    {
+      "source_id": "SRC-HFC26-RADIATOR-EPC",
+      "publisher": "PartSouq Nissan EPC mirror",
+      "reference": "Serena C26 HFC26 MR20DD 07/2015 Japan — radiator/shroud/inverter cooling twin-fan group",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=HFC26-276450",
+      "authority": "secondary",
+      "claims": [
+        "Radiator OE 21400-JG40A and associated hoses, cap, reservoir, mounts and fan/shroud are listed for the HFC26 MR20DD example."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-HFC26-FAN-GRADE-EPC",
+      "publisher": "PartSouq Nissan EPC mirror",
+      "reference": "Serena C26 HFC26 MR20DD 07/2015 Japan — fan assembly grade restrictions",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=HFC26-276450",
+      "authority": "secondary",
+      "claims": [
+        "Fan motor/shroud 21480-1VM1A is listed for a defined subset of MR20DD grades; this is not universal across HFC26."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-C26-MR20DD-ESM",
+      "publisher": "Nissan C26 MR20DD ESM, hosted reproduction",
+      "reference": "ENGINE CONTROL SYSTEM C26, Revision August 2012, EC-145–146 P1217 Engine Over Temperature",
+      "url": "https://www.scribd.com/document/976721890/ENGINE-MENCHANICAL-C26",
+      "authority": "authoritative_secondary",
+      "claims": [
+        "P1217 possible causes include fan circuit, IPDM E/R, fan relay, fan motor, fan, radiator hoses, radiator, cap, water pump, thermostat, water control valve and coolant level.",
+        "C26 component location list identifies fan control module, fan motor and fan relay."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-MR20DD-COOLING-ESM",
+      "publisher": "Nissan MR20DD ESM, hosted reproduction",
+      "reference": "Qashqai J11 MR20DD Section CO — overheating cause analysis",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Nissan/Qashqai/J11%20Qashqai%20%282014%29/2014%20Qashqai%20J11%20Service%20Manual/CO.pdf",
+      "authority": "authoritative_secondary",
+      "claims": [
+        "MR20DD troubleshooting chart lists clogged radiator tubes, damaged/blocked fins, fan not operating, high fan rotational resistance and damaged fan blades as poor-heat-transfer/reduced-airflow causes.",
+        "Used as engine-family diagnostic reference only; HFC26-specific wiring and test limits not transferred."
+      ],
+      "licence_status": "internal_reference_only"
+    }
+  ],
+  "controls": {
+    "existing_candidate_rows_reused": [
+      "P10-HFC26-21400JG40A",
+      "P10-HFC26-214801VM1A"
+    ],
+    "new_duplicate_rows": 0,
+    "new_canonical_products": 0,
+    "new_fitments": 0,
+    "torque_values": 0,
+    "installation_procedures": 0,
+    "aftermarket_alternatives_verified": 0,
+    "image_assets_created": 0
+  }
+}
