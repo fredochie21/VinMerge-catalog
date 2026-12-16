@@ -6,9 +6,9 @@
   "branch": "research/secondary-gpt-model-components-20261213",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "latest_checkpoint_commit": "eaa4654016dab14fe27e2296c9cd919ad10d563d",
-  "generated_at": "2026-12-15T14:50:00Z",
-  "status": "ASSEMBLY_DIAGRAM_MAPPING_BATCH_01_COMMITTED; COVERAGE_REGISTERED; RESEARCH_IN_PROGRESS",
+  "latest_checkpoint_commit": "23ba4b475bf4dc7e519d273dd831664d8f3f5be9",
+  "generated_at": "2026-12-16T12:15:00Z",
+  "status": "PHASE10_SOURCE_INDEXED_COMPONENT_INTAKE_COMMITTED; TECHNICAL_REVIEW_PENDING",
   "production_eligible": false,
   "reservation": {
     "canonical_model_ids": [
@@ -1953,7 +1953,8 @@
     "parts-products/MERCEDES_W204_204252_AIR_FILTER_A2730940404.json",
     "closure-audit-20261213.json",
     "phase8b/phase8b-exploded-assembly-diagram-mapping-batch-01-20261215.json",
-    "phase8b/phase8b-assembly-coverage-register-20261215.json"
+    "phase8b/phase8b-assembly-coverage-register-20261215.json",
+    "phase10/phase10-component-intelligence-register-20261216.json"
   ],
   "assembly_library": {
     "status": "RESEARCH_ONLY_IN_PROGRESS",
@@ -1976,6 +1977,41 @@
       "phase8b/phase8b-exploded-assembly-diagram-mapping-batch-01-20261215.json",
       "phase8b/phase8b-assembly-coverage-register-20261215.json"
     ],
-    "note": "Diagram rows without canonical product records remain unregistered candidates. Existing source URLs are retained; no diagram or product image is reproduced. Phase 8B vehicle-identity work is consumed as an evidence dependency only; its branch is not modified."
+    "note": "Phase 8B five diagrams/110 mapped rows remain unchanged. Phase 10 adds 23 source-indexed candidate rows only; no diagram/product image binaries copied, no permissions cleared, no canonical products or exact-VIN fitments promoted. Existing source URLs are retained.",
+    "phase10_source_indexed_rows": 23,
+    "phase10_artifact": "phase10/phase10-component-intelligence-register-20261216.json"
+  },
+  "phase10_component_intelligence": {
+    "artifact": "phase10/phase10-component-intelligence-register-20261216.json",
+    "commit": "23ba4b475bf4dc7e519d273dd831664d8f3f5be9",
+    "configurations_reviewed": 13,
+    "source_indexed_rows": 23,
+    "new_canonical_products": 0,
+    "new_part_number_references": 0,
+    "new_fitment_records": 0,
+    "exact_vin_fitments_verified": 0,
+    "technical_knowledge_contract": "OWNER_AND_MECHANIC_MODES_DEFINED; COMPONENT_DETAILS_REQUIRE_CONFIGURATION_SCOPED_OEM_WORKSHOP_EVIDENCE",
+    "systems_touched": [
+      "engine",
+      "transmission",
+      "cooling",
+      "suspension",
+      "steering",
+      "brakes",
+      "electrical",
+      "fuel",
+      "air_conditioning",
+      "service"
+    ],
+    "unresolved_configuration_families": [
+      "Subaru Forester SH5 exact engine suffix and transmission code",
+      "BMW X1 E84 N46 engine suffix and build",
+      "BMW X5 FE82 ECE vs FE83 USA diagram reconciliation",
+      "Mercedes W203/S204/W166 exact VIN data cards and option packages",
+      "Nissan HFC26/NT32/J10 exact grade and frame gates",
+      "Honda GP2/GG7/ZE2 grade and IMA build gates",
+      "Toyota FJA300 frame/market/production phase"
+    ],
+    "note": "The 23 rows are source-indexed catalogue/system candidates, not canonical product records. Existing Phase 8A identities and Phase 8B five diagrams/110 rows are not duplicated. Existing cumulative component, reference and fitment totals remain unchanged."
   }
 }
