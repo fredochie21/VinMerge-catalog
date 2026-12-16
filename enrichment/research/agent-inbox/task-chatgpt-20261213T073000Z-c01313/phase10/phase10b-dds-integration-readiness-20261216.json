@@ -3,14 +3,14 @@
   "artifact_id": "PHASE10B-DDS-COMPONENT-TECHNICAL-KNOWLEDGE-INTEGRATION-READINESS-20261216",
   "task_id": "task-chatgpt-20261213T073000Z-c01313",
   "branch": "research/secondary-gpt-model-components-20261213",
-  "base_commit": "bed2ac86ac606d711dd1056be9c21afe1f3de0b0",
+  "base_commit": "0e6662dcae6b87c0be614cd5b98e3a6c0439e586",
   "status": "INDEPENDENT_REVIEW_PACKAGE_PREPARED; RUNTIME_SERVICE_CONTRACT_GAP_IDENTIFIED",
   "production_eligible": false,
   "preserved_phase10_candidate_rows": 24,
   "technical_knowledge_batch": "phase10b-component-technical-knowledge-batch-01-20261216.json",
-  "technical_knowledge_records": 8,
+  "technical_knowledge_records": 10,
   "target_technical_knowledge_records": 100,
-  "remaining_target_records": 92,
+  "remaining_target_records": 90,
   "dds_repository_review": {
     "repository": "fredochie21/dailydrivesourcing",
     "inspected_branch": "integration/local-acceptance-20261214",
@@ -98,7 +98,8 @@
     "Resolve FE82 target VIN engine build/production and obtain N62N-specific timing repair documentation before promoting N62-specific cross-reference material.",
     "Resolve W166 target 166.075 applicability; Daimler LI32.22-P-058735 table does not list 166.075.",
     "Run schema validation, source-link review, duplicate checks and DDS staging dry-run only after a compatible adapter exists.",
-    "Confirm C26 HFC26-specific thermostat/water-control-valve specifications and ECT sensor calibration against the exact HFC26 MR20DD ESM; Qashqai J11 MR20DD values are cross-model references only."
+    "Confirm C26 HFC26-specific thermostat/water-control-valve specifications and ECT sensor calibration against the exact HFC26 MR20DD ESM; Qashqai J11 MR20DD values are cross-model references only.",
+    "Resolve HFC26-220039 exact grade and single/twin-fan package before accepting radiator/fan assembly applications; 21480-1VM1A is restricted to specified grades."
   ],
   "safety_controls": {
     "exact_vin_fitment": false,
@@ -110,6 +111,7 @@
   },
   "technical_knowledge_batches": [
     "phase10/phase10b-component-technical-knowledge-batch-01-20261216.json",
-    "phase10/phase10b-component-technical-knowledge-batch-02-hfc26-cooling-20261216.json"
+    "phase10/phase10b-component-technical-knowledge-batch-02-hfc26-cooling-20261216.json",
+    "phase10/phase10b-component-technical-knowledge-batch-03-hfc26-radiator-fan-20261216.json"
   ]
 }
