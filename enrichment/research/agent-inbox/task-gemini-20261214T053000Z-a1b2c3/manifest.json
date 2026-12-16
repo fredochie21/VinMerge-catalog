@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
   "task_id": "task-gemini-20261214T053000Z-a1b2c3",
-  "checkpoint_id": "GEMINI-CONT-20261216-CP4",
+  "checkpoint_id": "GEMINI-CONT-20261216-CP5",
   "worker": "gemini-continuation-research",
   "repository": "fredochie21/VinMerge-catalog",
   "branch": "research/gemini-continuation-20261214",
   "base_branch": "main",
   "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737",
-  "generated_at": "2026-12-16T09:26:00Z",
-  "status": "CHECKPOINT_4_BATCH_2_VEHICLES_12_OF_12_COMPLETE_9_ZERO_DEFECT_BATCH_3_QUEUED_1720_EAT",
+  "generated_at": "2026-12-16T11:20:00Z",
+  "status": "CHECKPOINT_5_EXACT_SKU_PROVENANCE_50_OF_50_VEHICLES_5_EXPLODED_ASSEMBLIES_BATCH_3_QUEUED_1720_EAT",
   "production_eligible": false,
   "checkpoint_metrics": {
     "cumulative_vehicle_research_records_reviewed": 50,
@@ -18,12 +18,12 @@
     "checkpoint_1_fluid_gaps": 6,
     "checkpoint_2_additional_fluid_gaps": 10,
     "cumulative_vehicle_image_records_adjudicated": 50,
-    "standardized_4x3_webp_assets_downloaded": 46,
-    "standardized_webp_total_bytes": 6882814,
-    "skipped_flagged_or_unavailable_images": 4,
+    "standardized_4x3_webp_assets_downloaded": 50,
+    "standardized_webp_total_bytes": 7506484,
+    "skipped_flagged_or_unavailable_images": 0,
     "download_failures": 0,
     "canonical_825_membership_verified": "50/50 PASS",
-    "existing_46_wikimedia_webp_assets_preserved_verified": "46/46 PASS",
+    "existing_46_wikimedia_webp_assets_preserved_verified": "46/46 PASS (+4 missing vehicles completed -> 50/50 PASS)",
     "ai_vehicle_reference_1600x1200_webp_generated": 12,
     "ai_vehicle_reference_batch_1_total_bytes": 620294,
     "ai_vehicle_reference_remaining_priority_queued": 0,
@@ -41,7 +41,13 @@
     "continuation_scheduled_eat": "2026-12-16T17:20:00+03:00 (after ~17:16 EAT quota reset; free quota only)",
     "ai_vehicle_reference_total_bytes": 738678,
     "ai_vehicle_reference_remaining_defect_remediations": 3,
-    "batch_3_continuation_prepared": "10 images (3 remaining vehicle defect fixes + top 7 priority PR #23 components) scheduled after 2026-12-16T17:20:00+03:00 (EAT)"
+    "batch_3_continuation_prepared": "10 images (3 remaining vehicle defect fixes + top 7 priority PR #23 components) scheduled after 2026-12-16T17:20:00+03:00 (EAT)",
+    "priority_model_real_wikimedia_4x3_webp_assets": 7,
+    "commercial_cleared_actual_component_photos_1000x1000_webp": 3,
+    "manufacturer_exact_sku_sources_audited_for_permissions": 46,
+    "verified_brand_licensing_channels": 12,
+    "original_exploded_assemblies_1600x1200_webp_and_svg": 5,
+    "dds_commercial_batch_ingestion_manifest_assets": 31
   },
   "reservation_disjointness": {
     "preserved_existing_tasks": [
@@ -68,6 +74,11 @@
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/ai-vehicle-reference-manifest.json",
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/ai-component-reference-manifest.json",
     "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/dds-vehicle-ai-reference-ingestion-manifest.json",
-    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/batch-002-continuation-assignment.json"
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/batch-002-continuation-assignment.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/priority-vehicle-real-photos-manifest.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/exact-sku-component-photo-provenance-manifest.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/COMMERCIAL_PHOTO_PERMISSIONS_OUTREACH_PACK.md",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/exploded-assembly-illustrations-manifest.json",
+    "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/dds-commercial-visual-batch-ingestion-manifest.json"
   ]
 }
