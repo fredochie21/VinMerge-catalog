@@ -1,0 +1,175 @@
+{
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "status": "checkpoint",
+  "agent_id": "chatgpt",
+  "model_ids": [
+    "BMW_X1",
+    "MERCEDES_BENZ_C_CLASS",
+    "MERCEDES_BENZ_GLE",
+    "LAND_ROVER_DISCOVERY",
+    "HONDA_FIT_SHUTTLE",
+    "HONDA_INSIGHT",
+    "NISSAN_X_TRAIL",
+    "TOYOTA_LAND_CRUISER",
+    "BMW_X5"
+  ],
+  "slices": [
+    "component_catalogue",
+    "component_fitment_evidence",
+    "component_image_research",
+    "technical_escalations"
+  ],
+  "created_at": "2026-12-13T07:30:00Z",
+  "claimed_at": "2026-12-13T07:30:00Z",
+  "checkpoint_at": "2026-12-13T11:20:00Z",
+  "completed_at": null,
+  "retry_count": 0,
+  "max_retries": 3,
+  "cooldown_until": null,
+  "checkpoint": {
+    "completed_model_ids": [],
+    "next_model_index": 0,
+    "partial_evidence": {
+      "component_product_records": 110,
+      "part_number_reference_records": 133,
+      "fitment_candidates": 112,
+      "verified_fitments": 0,
+      "commercially_cleared_images": 0,
+      "identity_intake_records": 11,
+      "gemini_escalation_records": 11,
+      "schema_checks": "360/360 PASS (111 product incl. 1 archived, 135 references incl. 2 archived, 113 fitments incl. 1 rejected, 1 queue task; zero errors)",
+      "canonical_model_index_membership": "9/9 PASS",
+      "lfs_master_payload_retrieved": true,
+      "github_actions_latest": {
+        "VINMERGE Visual Ingestion CI": {
+          "run_id": 49101747436,
+          "conclusion": "success"
+        },
+        "Multi-Agent Orchestration CI": {
+          "run_id": 49101747409,
+          "conclusion": "success"
+        },
+        "VINMERGE Phase 2 Model Enrichment": {
+          "run_id": 49101747478,
+          "conclusion": "success"
+        }
+      },
+      "previous_full_ci_checkpoint": "3/3 workflows PASS at commit 4a8ec53b8e340a81537fbe8b94f1c17328dce78d",
+      "pull_request": 23,
+      "evidence_head_before_checkpoint_update": "8d0254dbf4ec3e6140ddb4343c1627efc647ebc2",
+      "status_note": "Added seven source-backed component products: W203 C180 Kompressor oil filter and RHD cabin filter; W166 GLE63 S air filter, P21 activated-carbon cabin filter and conditional Brembo front pads; FJA300 particulate and activated-carbon cabin filters. Added 18 part-number references (including Toyota and Mercedes OE cross-references) and seven configuration fitment candidates. Also reconciled three BMW X1 MANN catalogue leads against N46B20B candidate, documenting N46B20A / CC-CD discrepancies without promoting fitment. Totals 110 active products, 133 active references, 112 pending fitment candidates, zero verified exact-VIN fitments. W203 203.046-to-M271.946 mapping additionally corroborated by Magneti Marelli Tier-1 application catalogue; exact WDC VIN data card remains pending. Manifest file index reconciled to all 364 task-scoped PR files; eight previously omitted BMW X5/Mercedes W204 component, reference and fitment paths added. Existing BMW X1 gearbox candidate 24152357284 audited only: BMW ETK/RealOEM limits it to E84 18i with S2TMA=Yes / GA6L45R and production from 09/2010. Candidate constrained accordingly; exact VIN option remains pending. No gearbox research scope expanded.",
+      "identity_reconciliation": {
+        "BMW_X1": "E84 sDrive18i remains candidate. PartsNavigator says N46B20B; MANN HU815/2x/C1361 show N46B20A and CU8430 later N46 B20 CC/CD/B20. Exact VIN engine suffix/build pending.",
+        "BMW_X5": "WBAFE82080LJ52269 FE82/E70 X5 4.8i/N62N supported at type-code level; exact VIN production date/engine serial/gearbox pending.",
+        "MERCEDES_BENZ_C_CLASS": "W204 204.252/M272.921 and W203 203.046 C180 Kompressor/M271.946 supported by catalogues; exact VIN data cards and WDC prefix integrity pending. W203 RHD cabin filter requires steering/climate option confirmation.",
+        "MERCEDES_BENZ_GLE": "166.075 / GLE63 S 4MATIC / M157.982 supported at type-code level; air filter C3397, P21 cabin filter CUK26028-2, and Brembo P50102N brake candidate added; exact VIN, P21 and brake options pending.",
+        "TOYOTA_LAND_CRUISER": "FJA300 / F33A-FTV / 3.3 Twin Turbo 4WD application confirmed by MANN; CU25038 and CUK25038 plus Toyota OE cross-references added; exact frame/grade/market/production pending."
+      },
+      "quarantined_records": {
+        "product": "BMW_7SERIES_E38_OIL_FILTER_11427512300 archived",
+        "fitment": "FIT-BMW-7-E38-728I-OIL-FILTER-CANDIDATE rejected; excluded from sample VIN linkage"
+      },
+      "image_sources_license_screened": 4,
+      "image_binaries_ingested": 0,
+      "latest_incremental_batch": {
+        "component_product_records": 7,
+        "part_number_reference_records": 18,
+        "fitment_candidates": 7,
+        "verified_fitments": 0,
+        "canonical_part_ids": [
+          "MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+          "MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1",
+          "MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+          "MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+          "MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+          "TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038",
+          "TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038"
+        ],
+        "validation": "32 newly created product/reference/fitment files passed structural schema checks, enum/normalization checks, and duplicate/referential-integrity review; seven new products remain DRAFT and seven fitments PENDING_REVIEW."
+      },
+      "completed_model_ids": [],
+      "incremental_batches": [
+        {
+          "component_product_records": 1,
+          "part_number_reference_records": 2,
+          "fitment_candidates": 1,
+          "verified_fitments": 0,
+          "canonical_part_id": "BMW_X5_E70_LEFT_AIR_FILTER_13717548897",
+          "reference_ids": [
+            "REF-BMW-X5-13717548897-OEM",
+            "REF-MANN-C3090-BMW-X5-E70-LEFT"
+          ],
+          "fitment_id": "FIT-BMW-X5-E70-N62B48B-LEFT_AIR_FILTER_13717548897",
+          "validation": "Schema structure, enums, normalized identifiers, provenance and duplicate IDs pass."
+        },
+        {
+          "component_product_records": 1,
+          "part_number_reference_records": 2,
+          "fitment_candidates": 1,
+          "verified_fitments": 0,
+          "canonical_part_id": "MERCEDES_W204_204252_AIR_FILTER_A2730940404",
+          "reference_ids": [
+            "REF-MERCEDES-W204-A2730940404-OEM",
+            "REF-AZUMI-A31058SET-MERCEDES-W204"
+          ],
+          "fitment_id": "FIT-MERCEDES-W204-204252-M272921-AIR_FILTER_A2730940404",
+          "validation": "Schema structure, enums, normalized identifiers, provenance and duplicate IDs pass."
+        },
+        {
+          "component_product_records": 7,
+          "part_number_reference_records": 15,
+          "fitment_candidates": 7,
+          "verified_fitments": 0,
+          "canonical_part_ids": [
+            "MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+            "MERCEDES_W203_C180K_RHD_CABIN_FILTER_CUK3461_1",
+            "MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+            "MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+            "MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+            "TOYOTA_LC300_FJA300_CABIN_FILTER_CU25038",
+            "TOYOTA_LC300_FJA300_CABIN_FILTER_CUK25038"
+          ],
+          "validation": "Seven source-backed component products, seven aftermarket references, eight OEM cross-references, and seven conditional/model-level fitments created. All remain draft/pending review; no exact VIN approval."
+        },
+        {
+          "component_product_records": 0,
+          "part_number_reference_records": 3,
+          "fitment_candidates": 0,
+          "verified_fitments": 0,
+          "canonical_part_ids": [
+            "BMW_X1_E84_OIL_FILTER_11427508969",
+            "BMW_X1_E84_AIR_FILTER_13717532754",
+            "BMW_X1_E84_CABIN_FILTER_64319313519"
+          ],
+          "validation": "Added three MANN catalogue candidate references and updated three existing BMW X1 product plus three fitment records to document N46B20A / N46 B20 CC-CD versus PartsNavigator N46B20B discrepancy; all kept pending and unverified."
+        }
+      ],
+      "latest_closure_audit": {
+        "path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/closure-audit-20261213.json",
+        "commit": "181f6a4447582c10f043974e00a28adb1e4aaa42",
+        "fitment_files_parsed": 113,
+        "active_pending_fitments": 112,
+        "rejected_historical_fitments": 1,
+        "technical_escalations_reviewed": 11,
+        "exact_vin_verified": 0,
+        "fitment_promotions": 0,
+        "new_conflicts": [
+          "W166 166.074 vs 166.075 secondary listing",
+          "Toyota VJA300 vs FJA300 same numeric suffix",
+          "GG7 Honda MLIT vs Kenya Gazette Nissan Note description"
+        ],
+        "status": "AUDIT_COMPLETE_WITH_ACCESS_DEPENDENT_OEM_EPC_GATES",
+        "gp2_frame_identity": "EXACT_FRAME_RANGE_CONFIRMED_HYBRID_GRADE_PENDING"
+      }
+    },
+    "evidence_head_before_checkpoint_update": "4baba720cc5e61118c17c7859a436db377e86688",
+    "status_note": "undefined Closure sweep parsed all 113 PR fitment files (112 active pending, one rejected audit record), reviewed all 11 OEM/EPC escalations, recorded new W166/Toyota/GG7 evidence conflicts and access gates in closure-audit-20261213.json. No fitment promotion, count expansion, gearbox research or image duplication.  Follow-up official MLIT cross-check confirms exact GP2-3121143 lies within DBA-GP2 Fit Shuttle recall frame range GP2-3100001–GP2-3123972; updated identity intake and closure audit. Grade/battery/IPU/motor/transaxle remain pending. "
+  },
+  "evidence_branch": "research/secondary-gpt-model-components-20261213",
+  "evidence_commit": "2ac230f18a8a7e01d0a8692726b99607f3b2ee50",
+  "review_required": true,
+  "failure_reason": null,
+  "output_artifact": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/manifest.json",
+  "scope_policy": "Exclusive reservation for model-specific component catalogue research on the nine canonical model IDs. Keep individual chassis/VINs and powertrain variants distinct. Do not modify the authoritative LFS master, shared gap ledger, DDS, production, CI or another worker's task. Component candidates remain draft/pending review until independent OEM or manufacturer corroboration. No stock, pricing or availability data.",
+  "base_commit": "304d4564b61dab869cc85c8758b1e0cbb5ed6737"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "fitment_id": "FIT-HONDA-GG7-OIL-FILTER-15400RTA004",
+  "canonical_part_id": "HONDA_OIL_FILTER_15400PLC004",
+  "vehicle_ref": "HONDA_FIT_SHUTTLE",
+  "vehicle_ref_type": "CANONICAL_MODEL_ID",
+  "fitment_level": "MODEL_CONFIRMED",
+  "status": "PENDING_REVIEW",
+  "market_codes": [
+    "JDM"
+  ],
+  "constraints": {
+    "chassis_codes": [
+      "GG7"
+    ],
+    "engine_codes": [
+      "L15A"
+    ],
+    "model_year_from": 2011,
+    "model_year_to": 2015
+  },
+  "evidence": [
+    {
+      "source_type": "AFTERMARKET_CATALOGUE",
+      "source_name": "HKS Oil Filter Application Chart",
+      "source_reference": "https://www.hks-power.co.jp/en/product_search/product/935/maker/3/media/print",
+      "collected_at": "2026-12-14T07:30:00Z",
+      "notes": "HKS lists Fit Shuttle GG7, L15A, 2011/06–2015/04 with Honda OE oil filter 15400-PLC-004, M20×P1.5. The same chart separately lists Fit Shuttle GP2/LDA-MF6 with 15400-RTA-004. This directly contradicts the earlier Fitment Lab GG7/RTA-004 assignment."
+    },
+    {
+      "source_type": "AFTERMARKET_CATALOGUE",
+      "source_name": "FitInPart Honda 15400-PLC-004 application catalogue",
+      "source_reference": "https://www.fitinpart.sg/v2/en/product/60657/honda-15400-plc-004",
+      "collected_at": "2026-12-14T07:30:00Z",
+      "notes": "Independent catalogue explicitly lists Fit Shuttle GG7/L15A (Jun 2011–Apr 2015) and Fit Shuttle GP2/LDA in the same application table. OE application only; Honda EPC grade/frame check remains pending."
+    }
+  ],
+  "created_at": "2026-12-13T14:15:00Z",
+  "updated_at": "2026-12-14T07:30:00Z"
+}

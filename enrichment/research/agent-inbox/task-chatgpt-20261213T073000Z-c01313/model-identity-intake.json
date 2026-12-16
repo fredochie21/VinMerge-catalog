@@ -1,0 +1,440 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "generated_at": "2026-12-13T11:20:00Z",
+  "repository": "fredochie21/VinMerge-catalog",
+  "branch": "research/secondary-gpt-model-components-20261213",
+  "production_eligible": false,
+  "summary": {
+    "supplied_identifiers": 11,
+    "canonical_model_ids": 9,
+    "model_families_supported": 7,
+    "exact_vin_or_frame_variant_resolutions": 0,
+    "component_records": 7,
+    "verified_fitments": 0
+  },
+  "identity_policy": "A matching model family does not establish exact engine, gearbox, grade, market, body or component fitment. Candidate evidence is retained without promoting unsupported configuration details.",
+  "records": [
+    {
+      "input_identifier": "WBAVL32020VN78595",
+      "identifier_type": "VIN",
+      "canonical_model_id": "BMW_X1",
+      "make": "BMW",
+      "model": "X1",
+      "generation_candidate": "E84",
+      "identity_status": "MODEL_FAMILY_SUPPORTED_VARIANT_PENDING",
+      "engine_candidate": "N46B20B / 2.0 petrol candidate only",
+      "transmission": "UNRESOLVED",
+      "notes": "A Japan export listing reports a vehicle with the same WBAVL320 prefix as a 2012 BMW X1 sDrive18i, 1,990 cc petrol; a recycler listing associates WBAVL320 with N46B20B. Neither source proves this full VIN's precise type code or engine. Gemini batch VM-B1-006 N47 diesel filter is incompatible with the owner-reported sDrive18i petrol configuration and must not be linked to this VIN. Existing N46B20B remains a secondary candidate only; exact VIN build/engine code must be confirmed.",
+      "evidence": [
+        {
+          "url": "https://www.nsjapanauto.com/stock/bmw-x1-sdrive-18i-x-line-nsj-46852",
+          "source": "NS Japan Auto listing with WBAVL320 partial VIN",
+          "status": "SECONDARY_CANDIDATE"
+        },
+        {
+          "url": "https://www.kra-auction.com/bidder/auctions/1285/items?active=0&page=14&tab=items",
+          "source": "KRA auction listing associates WBAVL320 with N46B20B",
+          "status": "SECONDARY_CANDIDATE"
+        }
+      ]
+    },
+    {
+      "input_identifier": "WBAFE82080LJ52269",
+      "identifier_type": "VIN",
+      "canonical_model_id": "BMW_X5",
+      "make": "BMW",
+      "model": "X5",
+      "generation_candidate": "E70",
+      "identity_status": "MODEL_TYPE_SUPPORTED_EXACT_VIN_BUILD_PENDING",
+      "engine_candidate": "N62N / N62B48B 4.8L V8 candidate",
+      "transmission": "Automatic; exact gearbox code pending",
+      "notes": "BMW parts-catalogue lookup for supplied FE82 type code identifies X5 4.8i E70 with N62N. BMW UK parts catalogue lists FE82 E70 X5 4.8i production 2006-05 to 2010-01. The supplied full VIN has not been independently decoded in BMW AIR/ETK; retain exact build date, engine serial, market and gearbox as pending. Gemini batch VM-B1-002 N55 oil-filter candidate conflicts with this FE82 / E70 / 4.8i / N62N model-type evidence and must not be linked to this VIN.",
+      "evidence": [
+        {
+          "url": "https://shop.bmw.co.uk/product/genuine-oil-filter-element-11-42-7-542-021",
+          "source": "BMW UK genuine oil-filter product application table; explicitly lists X5 E70 4.8i N62N FE82",
+          "status": "BMW_MANUFACTURER_CATALOGUE_TYPE_CODE"
+        },
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/vehicle?c=BMW&cid=&q=WBAFE82020LJ52249",
+          "source": "PartSouq BMW catalogue for adjacent FE82 VIN; lists X5 4.8i E70 N62N FE82",
+          "status": "EPC_DERIVED_ADJACENT_VIN_NOT_EXACT"
+        },
+        {
+          "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/hu823x_mann-filter.html",
+          "source": "MANN-FILTER HU823x lists X5 E70 4.8i / N62B48B, 11/2006–06/2010",
+          "status": "AFTERMARKET_MANUFACTURER_APPLICATION"
+        }
+      ]
+    },
+    {
+      "input_identifier": "WDD2042522F157989",
+      "identifier_type": "VIN",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "make": "MERCEDES_BENZ",
+      "model": "C-Class",
+      "generation_candidate": "W204",
+      "identity_status": "MODEL_TYPE_AND_ENGINE_FAMILY_SUPPORTED_FULL_VIN_BUILD_PENDING",
+      "engine_candidate": "M272.921 2.5L V6 candidate; type 204.252 is C230/C250 regional sales designation",
+      "transmission": "UNRESOLVED; exact transmission code requires Mercedes data card",
+      "notes": "Mercedes W204 technical model guide lists 204.052/204.252 as C230/C250 with M272.921 2.5L V6 (2007–2009). The C230/C250 badge varies by market; 204.252 does not indicate the M271 1.8L C250 CGI. Exact supplied VIN production date, market, engine serial and gearbox remain pending Mercedes EPC/data card.",
+      "evidence": [
+        {
+          "url": "https://act.mercedes-benz-clubs.com/wp-content/uploads/sites/105/2019/06/Technical-Model-Chassis-Engine-Guide-1946-2018.pdf#page=52",
+          "source": "Mercedes-Benz technical model/chassis/engine guide; W204 204.052/204.252 C230/C250 M272.921",
+          "status": "MODEL_TYPE_ENGINE_REFERENCE"
+        },
+        {
+          "url": "https://device.report/m/a13d07dc3f85f0ded73bb1724f1b9a3b2f43b10f423618269bd8949f408fcfc0",
+          "source": "Mercedes-Benz W204 initial training module; C230 M272.921",
+          "status": "OEM_TRAINING_DOCUMENT"
+        }
+      ]
+    },
+    {
+      "input_identifier": "WDC1660752A848050",
+      "identifier_type": "VIN",
+      "canonical_model_id": "MERCEDES_BENZ_GLE",
+      "make": "MERCEDES_BENZ",
+      "model": "GLE / earlier M-Class",
+      "generation_candidate": "W166",
+      "identity_status": "MODEL_TYPE_CODE_CONFIRMED_FULL_VIN_BUILD_PENDING",
+      "engine_candidate": "M157.982 5.5L V8 biturbo (166.075 type-code application)",
+      "transmission": "722.9 / 7G-Tronic family; exact transmission number pending",
+      "notes": "Mercedes-Benz historical model designation document maps type 166.075 to AMG GLE 63 S 4MATIC, engine 157.982, transmission 722.9. This supports the AMG variant at type-code level; exact VIN build, engine serial and transmission number remain to be decoded before assigning VIN-exact components. A secondary exporter listing prints this exact chassis string but labels the vehicle CBA-166074; Mercedes-Benz historical designation documentation distinguishes 166.074 AMG GLE63 from 166.075 AMG GLE63 4MATIC S-model while listing both with M157.982 and 722.9. Treat the seller label as an unresolved S-model designation discrepancy, not evidence of a different engine family; exact OEM data card still controls.",
+      "evidence": [
+        {
+          "url": "https://dam.oneweb.mercedes-benz.com/api/public/content/18ceb756-310e-4a47-ad2c-6156e6d6676a-modeldesignationhistoricaldocument__83ba4b97-7201-4346-91e5-561ba73a3ba0.pdf?v=bcb2b63e#page=2",
+          "source": "Mercedes-Benz historical model designation document, type 166.075 / M157.982 / 722.9",
+          "status": "MANUFACTURER_MODEL_DESIGNATION"
+        },
+        {
+          "url": "https://www.lastvin.com/vin/a8NMV2orjOkKEQln9",
+          "source": "LastVIN record for adjacent WDC1660752A855193 AMG GLE 63 S 4MATIC",
+          "status": "SECONDARY_NEARBY_VIN_NOT_EXACT"
+        },
+        {
+          "url": "https://sp.beforward.jp/mercedes-benz/gle-class/cd081007/id/15033409/",
+          "source": "BE FORWARD listing with exact chassis text but CBA-166074 seller designation; seller disclaims verification",
+          "status": "SECONDARY_CONFLICT_EXACT_CHASSIS_TEXT"
+        }
+      ]
+    },
+    {
+      "input_identifier": "WDC2030462R214232",
+      "identifier_type": "VIN",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "make": "MERCEDES_BENZ",
+      "model": "C-Class",
+      "generation_candidate": "W203",
+      "identity_status": "TYPE_CODE_SUPPORTED_FULL_VIN_PENDING",
+      "engine_candidate": "203.046 / M271 Kompressor candidate",
+      "transmission": "UNRESOLVED",
+      "notes": "Type code 203.046 is independently recorded on WDC-prefixed Mercedes C180 Kompressor W203 VINs, including Japanese-market examples with M271 and 5-speed automatic. The WDC prefix therefore is not itself proof of a transcription error. Exact supplied full VIN and engine/gearbox remain unverified; no exact fitment. Japan National Tax Agency auction record for a separate WDC2030462R****** C180 Kompressor documents type GH-203046, engine 271, 1.79L petrol, RHD, 5-speed automatic and FR; this corroborates the supplied prefix/type family but not the exact VIN suffix.",
+      "evidence": [
+        {
+          "url": "https://www.lastvin.com/vin/r1M9Wdwr94jXAqgNv",
+          "source": "LastVIN record for WDC2030462R241396, C180 Kompressor type 203.046, M271, Japan",
+          "status": "SECONDARY_EXACT_TYPE_AND_WMI_PATTERN"
+        },
+        {
+          "url": "https://www.lastvin.com/vin/KB3ag2WemRQQdR79V",
+          "source": "LastVIN record for WDC2030462R217132, C180 Kompressor type 203.046, M271, Japan",
+          "status": "SECONDARY_EXACT_TYPE_AND_WMI_PATTERN"
+        },
+        {
+          "url": "https://www.koubai.nta.go.jp/auctionx/public/hp0307.php?baikyaku_no=2030001&koubai_kind=5&koubai_nendo=2026&koubai_no=05&kyoku_no=07001",
+          "source": "Japan National Tax Agency official auction record for WDC2030462R****** C180 Kompressor, engine type 271",
+          "status": "GOVERNMENT_SECONDARY_VEHICLE_RECORD_PREFIX_ONLY"
+        }
+      ]
+    },
+    {
+      "input_identifier": "SALRA2AKXHA011263",
+      "identifier_type": "VIN",
+      "canonical_model_id": "LAND_ROVER_DISCOVERY",
+      "make": "LAND_ROVER",
+      "model": "Discovery",
+      "generation_candidate": "Discovery 5 / L462 candidate",
+      "identity_status": "MODEL_FAMILY_CANDIDATE_EXACT_VIN_PENDING",
+      "engine_candidate": "UNRESOLVED",
+      "transmission": "UNRESOLVED",
+      "notes": "Other SALRA2AKX* VIN examples resolve to Land Rover Discovery, but no exact record for this supplied VIN was found. Do not infer model year, engine or gearbox.",
+      "evidence": [
+        {
+          "url": "https://dot.report/vin/SALRA2AKXKA090313",
+          "source": "Similar SALRA2AKX VIN decoded as 2019 Land Rover Discovery",
+          "status": "SIMILAR_VIN_ONLY"
+        },
+        {
+          "url": "https://dot.report/vin/SALRA2BK1JA064003",
+          "source": "SALRA2B VIN decoded as 2018 Land Rover Discovery",
+          "status": "RELATED_VIN_ONLY"
+        }
+      ]
+    },
+    {
+      "input_identifier": "GG7-3008589",
+      "identifier_type": "JAPANESE_FRAME",
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "make": "HONDA",
+      "model": "Fit Shuttle",
+      "generation_candidate": "GG7 / 2011-2015",
+      "identity_status": "EXACT_FRAME_RANGE_CONFIRMED_MODEL_VARIANT_PENDING",
+      "engine_candidate": "L15A 1.5L petrol candidate",
+      "transmission": "CVT candidate",
+      "notes": "The exact serial GG7-3008589 lies within the official Japanese MLIT recall range DBA-GG7 Honda Fit Shuttle GG7-3006716 to GG7-3009388 (2012-01-06 to 2012-06-08). This independently confirms Honda Fit Shuttle as manufacturer/model for this frame. Grade, L15A suffix and CVT remain EPC-pending. Kenya Gazette customs row 1220/19 separately pairs GG7-3008589 with a Nissan Note/E11 goods description, conflicting with the official MLIT DBA-GG7 Honda Fit Shuttle frame range. Retain as an import-record discrepancy; manufacturer recall range remains the stronger identity evidence.",
+      "evidence": [
+        {
+          "url": "https://fitment.tokyo/en/cars/honda/fit-shuttle/gg7",
+          "source": "Fitment Lab GG7 model/engine/transmission listing",
+          "status": "SECONDARY_CONFIGURATION"
+        },
+        {
+          "url": "https://www.advicsaftermarket.co.jp/pdf/ROTOR210331.pdf#page=106",
+          "source": "ADVICS Fit Shuttle GG7 application row",
+          "status": "AFTERMARKET_APPLICATION"
+        },
+        {
+          "url": "https://www.mlit.go.jp/common/001118350.pdf#page=2",
+          "source": "Japan MLIT official recall table: Honda DBA-GG7 Fit Shuttle chassis range GG7-3006716–3009388",
+          "status": "OEM_GOVERNMENT_RECALL_RECORD_EXACT_FRAME_RANGE"
+        },
+        {
+          "url": "https://s3-eu-west-1.amazonaws.com/s3.sourceafrica.net/documents/119681/GAZETTE-NOTICE.pdf#page=52",
+          "source": "Kenya Gazette 16-Aug-2019 customs list row 1220/19; GG7-3008589 paired with Nissan Note/E11 description",
+          "status": "GOVERNMENT_IMPORT_RECORD_CONFLICT"
+        }
+      ]
+    },
+    {
+      "input_identifier": "ZE2-1219160",
+      "identifier_type": "JAPANESE_FRAME",
+      "canonical_model_id": "HONDA_INSIGHT",
+      "make": "HONDA",
+      "model": "Insight",
+      "generation_candidate": "ZE2",
+      "identity_status": "CHASSIS_FAMILY_AND_IMA_ARCHITECTURE_CONFIRMED_GRADE_PENDING",
+      "engine_candidate": "LDA-MF6 1.339L inline-4 Atkinson-cycle family; IMA motor MF6",
+      "transmission": "Honda Multimatic S CVT family; exact transaxle code pending",
+      "notes": "Honda official ZE2 press information identifies DAA-ZE2 with LDA-MF6 1.339L engine, FF and CVT. Honda official specifications list MF6 electric motor and thin AC synchronous brushless machine. The IMA motor is integrated inline between engine and CVT (Honda 2010 Insight press kit). Keep ZE2-specific battery/IPU/inverter/control components distinct from GP2 Fit Shuttle hybrid until EPC interchange evidence exists.",
+      "evidence": [
+        {
+          "url": "https://www.honda.co.jp/factbook/auto/INSIGHT/200902/20.html",
+          "source": "Honda official Insight ZE2 2009 press information; DAA-ZE2, LDA-MF6 1.339L, FF/CVT",
+          "status": "OEM_MODEL_POWERTRAIN"
+        },
+        {
+          "url": "https://www.honda.co.jp/auto-archive/insight/2013/webcatalog/spec/pdf/insight-spec-list.pdf#page=1",
+          "source": "Honda official 2013 Insight specifications; LDA-MF6, MF6 motor, 100V",
+          "status": "OEM_ENGINE_AND_MOTOR_SPEC"
+        },
+        {
+          "url": "https://hondanews.com/en-US/releases/release-fd1b8bd458e649c7c63308004c34bbd2-2010-honda-insight-overview",
+          "source": "Honda 2010 Insight press kit; IMA motor location between engine and CVT",
+          "status": "OEM_ARCHITECTURE_DESCRIPTION"
+        }
+      ]
+    },
+    {
+      "input_identifier": "NT32-510858",
+      "identifier_type": "JAPANESE_FRAME",
+      "canonical_model_id": "NISSAN_X_TRAIL",
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "generation_candidate": "NT32 / T32",
+      "identity_status": "MODEL_TYPE_CONFIRMED_NON_HYBRID_FULL_BUILD_PENDING",
+      "engine_candidate": "MR20DD 2.0L petrol (NT32); hybrid HNT32 is separate DAA-HNT32 / MR20DD+RM31",
+      "transmission": "Xtronic CVT family; exact transmission code pending",
+      "notes": "Nissan Japan's 2018 model/price specification explicitly separates DBA-NT32 (non-hybrid 4WD) from DAA-HNT32 (hybrid 4WD). The hybrid HNT32 adds RM31 electric motor to MR20DD and uses Xtronic CVT. Supplied frame begins NT32, not HNT32; do not apply HNT32 hybrid battery, inverter or motor parts. Exact build month/grade and serial EPC lookup still pending.",
+      "evidence": [
+        {
+          "url": "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/x-trail/1803/pdf/T32_20180401.pdf#page=1",
+          "source": "Nissan Japan 2018 official X-Trail price/spec sheet; DBA-NT32 vs DAA-HNT32 and MR20DD+RM31 hybrid footnote",
+          "status": "OEM_MODEL_TYPE_AND_POWERTRAIN_DISTINCTION"
+        },
+        {
+          "url": "https://www2.nissan.co.jp/SP/X-TRAIL/SPECIFICATIONS/index.html",
+          "source": "Nissan Japan official X-Trail specification page; hybrid grades list MR20DD+RM31 and Xtronic CVT",
+          "status": "OEM_HYBRID_POWERTRAIN"
+        }
+      ]
+    },
+    {
+      "input_identifier": "FJA300-4057096",
+      "identifier_type": "JAPANESE_FRAME",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "make": "TOYOTA",
+      "model": "Land Cruiser 300",
+      "generation_candidate": "FJA300 / J300",
+      "identity_status": "CHASSIS_FAMILY_AND_ENGINE_SUPPORTED_VARIANT_PENDING",
+      "engine_candidate": "F33A-FTV 3.3L V6 diesel",
+      "transmission": "10-speed automatic candidate",
+      "notes": "FJA300 is the Land Cruiser 300 diesel chassis family. Toyota EPC-derived lookup identifies F33A-FTV and 10-speed automatic on FJA300; exact grade, destination market, drive configuration and transmission assembly code still require the exact frame lookup. Secondary trade data separately reports VJA300-4057096 with V35A (same numeric suffix, different frame prefix). This is not evidence that the supplied FJA300 frame is VJA300; retain as a prefix conflict requiring frame-plate confirmation.",
+      "evidence": [
+        {
+          "url": "https://toyotaepc.com/toyota/land-cruiser/generation/300",
+          "source": "Toyota EPC-derived LC300 chassis/engine table",
+          "status": "EPC_DERIVED_REFERENCE"
+        },
+        {
+          "url": "https://www.toyodiy.com/parts/q?vin=JTMAAABJ804013293",
+          "source": "ToyoDIY Toyota EPC lookup for FJA300 / F33A-FTV / 10-speed AT",
+          "status": "EPC_DERIVED_REFERENCE"
+        },
+        {
+          "url": "https://en.nbd.ltd/trader/info/NBDDIY325021610",
+          "source": "NBD trade data listing for VJA300-4057096 / V35A, not the supplied FJA300 prefix",
+          "status": "SECONDARY_PREFIX_CONFLICT_NOT_EXACT_FRAME"
+        }
+      ]
+    },
+    {
+      "input_identifier": "GP2-3121143",
+      "identifier_type": "JAPANESE_FRAME",
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "make": "HONDA",
+      "model": "Fit Shuttle Hybrid",
+      "generation_candidate": "GP2 / 2011-2015",
+      "identity_status": "EXACT_FRAME_RANGE_CONFIRMED_HYBRID_GRADE_PENDING",
+      "engine_candidate": "LDA-MF6 1.339L petrol engine + MF6 IMA motor",
+      "transmission": "CVT/AT family; exact code unresolved",
+      "notes": "Honda official Fit Shuttle factbook separates GP2 hybrid from GG7 L15A petrol. GP2 uses LDA-MF6 1.339L engine and MF6 thin AC synchronous brushless motor, rated 10kW / 100V, with CVT. Do not transfer GG7 non-hybrid parts or assume all ZE2 IMA assemblies interchange; confirm battery/IPU and transaxle by GP2 EPC. Japan MLIT official recall notice additionally lists DBA-GP2 Fit Shuttle frame range GP2-3100001 to GP2-3123972 (2012-06-14 to 2012-12-28), which contains exact supplied frame GP2-3121143. This confirms the supplied frame as the GP2 Fit Shuttle hybrid family; grade, battery/IPU, motor serial and transaxle remain EPC-pending.",
+      "evidence": [
+        {
+          "url": "https://www.honda.co.jp/factbook/auto/fitshuttle/201106/20110616_fitshuttle.pdf#page=13",
+          "source": "Honda official Fit Shuttle June 2011 factbook; GP2 LDA-MF6 engine and MF6 motor, 10kW, 100V",
+          "status": "OEM_HYBRID_POWERTRAIN_SPEC"
+        },
+        {
+          "url": "https://www.honda.co.jp/rescue-auto/pdf/fitshuttle.pdf#page=4",
+          "source": "Honda official Fit Shuttle Hybrid rescue manual; GP2 hybrid chassis family",
+          "status": "OEM_CHASSIS_FAMILY"
+        },
+        {
+          "url": "https://www.mlit.go.jp/common/001159011.pdf#page=3",
+          "source": "Japan MLIT official recall table; Honda DBA-GP2 Fit Shuttle frame range GP2-3100001–GP2-3123972",
+          "status": "OEM_GOVERNMENT_RECALL_RECORD_EXACT_FRAME_RANGE"
+        }
+      ]
+    }
+  ],
+  "canonical_master_crosscheck": {
+    "artifact": "GitHub Actions artifact vinmerge-current-lfs-master from run 49081979762",
+    "artifact_sha256": "50aaa7b563ca0ce66d8ac513573b26bf5f9785d5c6fdcaeb50db7cc19a86c1e2",
+    "master_payload_bytes": 6266755,
+    "source": "VINMERGE_CURRENT_LFS_MASTER.json",
+    "findings": [
+      {
+        "canonical_model_id": "BMW_X1",
+        "registered_chassis_codes": [
+          "E84",
+          "F48",
+          "U11"
+        ],
+        "target_candidate": "E84"
+      },
+      {
+        "canonical_model_id": "BMW_7_SERIES",
+        "registered_chassis_codes": [
+          "E32",
+          "E38",
+          "E65",
+          "F01",
+          "G11"
+        ],
+        "target_generation": "UNRESOLVED"
+      },
+      {
+        "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+        "registered_chassis_codes": [
+          "W202",
+          "W203",
+          "W204",
+          "W205",
+          "W206"
+        ],
+        "registered_wmi": [
+          "WDB",
+          "WDD",
+          "W1K",
+          "W1N",
+          "WDF",
+          "WD3"
+        ],
+        "note": "WDC203046 supplied WMI does not match the C-Class registry WMI list; escalated."
+      },
+      {
+        "canonical_model_id": "MERCEDES_BENZ_GLE",
+        "registered_chassis_codes": [
+          "W166",
+          "V167"
+        ]
+      },
+      {
+        "canonical_model_id": "LAND_ROVER_DISCOVERY",
+        "registered_chassis_codes": [
+          "L319",
+          "L462",
+          "L550"
+        ],
+        "registered_wmi": [
+          "SAL",
+          "SAD"
+        ]
+      },
+      {
+        "canonical_model_id": "HONDA_FIT_SHUTTLE",
+        "registered_chassis_codes": [],
+        "note": "Current canonical master has no Fit Shuttle chassis/engine codes; GG7 and GP2 remain research candidates."
+      },
+      {
+        "canonical_model_id": "HONDA_INSIGHT",
+        "registered_chassis_codes": [
+          "ZE1",
+          "ZE2",
+          "ZE3",
+          "ZE4"
+        ],
+        "registered_engine_codes": [
+          "ECA",
+          "LDA",
+          "LEB"
+        ]
+      },
+      {
+        "canonical_model_id": "NISSAN_X_TRAIL",
+        "registered_chassis_codes": [
+          "T30",
+          "T31",
+          "T32",
+          "T33"
+        ],
+        "registered_engine_codes": [
+          "QR20DE",
+          "SR20VET",
+          "MR20DE",
+          "M9R",
+          "QR25DE",
+          "MR20DD",
+          "MR20DD Hybrid",
+          "KR15DDT e-POWER"
+        ]
+      },
+      {
+        "canonical_model_id": "TOYOTA_LAND_CRUISER",
+        "registered_chassis_codes": [
+          "J70",
+          "J80",
+          "J100",
+          "J200",
+          "J300"
+        ],
+        "note": "FJA300 is not separately listed in current canonical chassis-code set; retain as subfamily candidate pending Toyota EPC validation."
+      }
+    ],
+    "exact_supplied_identifiers_found_in_master": 0,
+    "interpretation": "Master cross-check confirms canonical model-family routing only. It does not decode the supplied full VINs or frame serials, and does not establish exact variant fitment."
+  }
+}

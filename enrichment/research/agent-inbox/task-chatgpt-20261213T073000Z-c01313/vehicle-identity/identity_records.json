@@ -1,0 +1,1250 @@
+{
+  "schema_version": "1.0.0",
+  "assignment": "DDS/VinMerge corrective assignment A — Vehicle intelligence",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "branch": "research/secondary-gpt-model-components-20261213",
+  "production_eligible": false,
+  "identity_policy": "Resolve identifiers by manufacturer namespace and reusable WMI/VDS/type-code or JDM chassis-prefix rules. A type-code or frame-family result is not an exact build decode and never establishes component fitment. Preserve unresolved serial, grade, market, option and gearbox fields.",
+  "acceptance_defects": {
+    "DDS-01": {
+      "title": "Standard VIN manufacturer descriptor overfitting",
+      "defect": "Resolution must not depend on exact sample VIN strings. Apply WMI-scoped manufacturer VDS/type-code descriptors, retain raw VIN sections, and return only type-level identity when exact build data is unavailable.",
+      "acceptance": [
+        "unseen VINs sharing a supported WMI/type code resolve through the same rule",
+        "type code and model-family identity are distinct from exact build identity",
+        "unsupported or malformed VINs fail closed",
+        "check-digit rules are market-specific and are not universally assumed"
+      ]
+    },
+    "DDS-02": {
+      "title": "JDM chassis namespace and normalization failure",
+      "defect": "JDM frame identifiers must use a separate chassis namespace, normalize case and separators, use longest-prefix matching, and preserve distinct chassis prefixes such as NT32/HNT32 and FJA300/VJA300.",
+      "acceptance": [
+        "hyphenated, unhyphenated and whitespace-separated chassis forms normalize consistently",
+        "unknown or malformed chassis identifiers do not fall through to VIN decoding",
+        "frame serial ranges are applied only where supported",
+        "model-family identity remains separate from grade and exact build"
+      ]
+    }
+  },
+  "vin_layout": {
+    "standard_length": 17,
+    "wmi_positions_1_based": [
+      1,
+      3
+    ],
+    "standard_us_vds_positions_1_based": [
+      4,
+      8
+    ],
+    "standard_us_check_digit_position_1_based": 9,
+    "standard_us_year_code_position_1_based": 10,
+    "standard_us_plant_position_1_based": 11,
+    "serial_positions_1_based": [
+      12,
+      17
+    ],
+    "allowed_characters_regex": "^[A-HJ-NPR-Z0-9]{17}$",
+    "manufacturer_descriptor_note": "Manufacturer-specific type descriptors may use characters beyond the generic VDS slice, including position 9. Retain raw positions 4–9; do not assign universal check-digit, year or plant semantics across non-North-American markets.",
+    "market_rule": "Position 9 is a check digit only where the applicable jurisdiction/manufacturer VIN standard requires it. Positions 10 and 11 are not decoded as model year and plant unless a scoped manufacturer rule defines them."
+  },
+  "vin_type_code_rules": [
+    {
+      "rule_id": "BMW_E84_VL32",
+      "manufacturer": "BMW",
+      "wmi": [
+        "WBA"
+      ],
+      "type_code_slice_zero_based": [
+        3,
+        7
+      ],
+      "type_code": "VL32",
+      "profile_id": "BMW_X1_E84_VL32",
+      "identity_level": "MANUFACTURER_TYPE_CODE",
+      "source_refs": [
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "rule_id": "BMW_E70_FE82",
+      "manufacturer": "BMW",
+      "wmi": [
+        "WBA"
+      ],
+      "type_code_slice_zero_based": [
+        3,
+        7
+      ],
+      "type_code": "FE82",
+      "profile_id": "BMW_X5_E70_FE82",
+      "identity_level": "MANUFACTURER_TYPE_CODE",
+      "source_refs": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "rule_id": "MERCEDES_W203_203046",
+      "manufacturer": "Mercedes-Benz",
+      "wmi": [
+        "WDC",
+        "WDD"
+      ],
+      "type_code_slice_zero_based": [
+        3,
+        9
+      ],
+      "type_code": "203046",
+      "display_type_code": "203.046",
+      "profile_id": "MERCEDES_C_W203_203046",
+      "identity_level": "MANUFACTURER_TYPE_CODE",
+      "source_refs": [
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "rule_id": "MERCEDES_W204_204252",
+      "manufacturer": "Mercedes-Benz",
+      "wmi": [
+        "WDC",
+        "WDD"
+      ],
+      "type_code_slice_zero_based": [
+        3,
+        9
+      ],
+      "type_code": "204252",
+      "display_type_code": "204.252",
+      "profile_id": "MERCEDES_C_W204_204252",
+      "identity_level": "MANUFACTURER_TYPE_CODE",
+      "source_refs": [
+        "S11"
+      ]
+    },
+    {
+      "rule_id": "MERCEDES_W166_166075",
+      "manufacturer": "Mercedes-Benz",
+      "wmi": [
+        "WDC",
+        "WDD"
+      ],
+      "type_code_slice_zero_based": [
+        3,
+        9
+      ],
+      "type_code": "166075",
+      "display_type_code": "166.075",
+      "profile_id": "MERCEDES_GLE_W166_166075",
+      "identity_level": "MANUFACTURER_TYPE_CODE",
+      "source_refs": [
+        "S12",
+        "S13"
+      ]
+    }
+  ],
+  "vin_descriptor_rules": [
+    {
+      "rule_id": "LAND_ROVER_L462_SAL_RA2A_RA2B",
+      "manufacturer": "Land Rover",
+      "wmi": [
+        "SAL"
+      ],
+      "vds_prefixes": [
+        "RA2A",
+        "RA2B"
+      ],
+      "profile_id": "LAND_ROVER_DISCOVERY_L462",
+      "engine_code_position_zero_based": 7,
+      "engine_code_map": {
+        "K": "306DT 3.0L V6 turbo-diesel"
+      },
+      "model_year_code_position_zero_based": 9,
+      "model_year_code_map": {
+        "H": 2017,
+        "J": 2018,
+        "K": 2019
+      },
+      "steering_transmission_code_position_zero_based": 10,
+      "steering_transmission_code_map": {
+        "A": "RHD automatic"
+      },
+      "identity_level": "VIN_DESCRIPTOR",
+      "source_refs": [
+        "S14",
+        "S15",
+        "S16"
+      ]
+    }
+  ],
+  "jdm_chassis_rules": [
+    {
+      "prefix": "FJA300",
+      "manufacturer": "Toyota",
+      "profile_id": "TOYOTA_LC300_FJA300",
+      "serial_length": [
+        6,
+        8
+      ],
+      "serial_range": null,
+      "identity_level": "CHASSIS_FAMILY",
+      "source_refs": [
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "prefix": "GP2",
+      "manufacturer": "Honda",
+      "profile_id": "HONDA_FIT_SHUTTLE_GP2",
+      "serial_length": [
+        7,
+        7
+      ],
+      "serial_range": {
+        "from": 3100001,
+        "to": 3123972,
+        "from_date": "2012-06-14",
+        "to_date": "2012-12-28",
+        "authority": "Japan MLIT recall range"
+      },
+      "identity_level": "FRAME_RANGE",
+      "source_refs": [
+        "S17",
+        "S18",
+        "S19"
+      ]
+    },
+    {
+      "prefix": "NT32",
+      "manufacturer": "Nissan",
+      "profile_id": "NISSAN_XTRAIL_T32_NT32",
+      "serial_length": [
+        5,
+        8
+      ],
+      "serial_range": null,
+      "identity_level": "CHASSIS_FAMILY",
+      "source_refs": [
+        "S20",
+        "S23",
+        "S24"
+      ],
+      "serial_year_ranges": [
+        {
+          "model_year": 2015,
+          "ranges": [
+            [
+              36738,
+              43286
+            ],
+            [
+              509819,
+              534396
+            ]
+          ]
+        },
+        {
+          "model_year": 2016,
+          "ranges": [
+            [
+              43287,
+              53993
+            ],
+            [
+              534397,
+              550163
+            ]
+          ]
+        },
+        {
+          "model_year": 2017,
+          "ranges": [
+            [
+              53994,
+              63389
+            ],
+            [
+              70005,
+              70007
+            ],
+            [
+              70101,
+              84581
+            ],
+            [
+              550164,
+              552192
+            ],
+            [
+              580007,
+              580008
+            ],
+            [
+              580101,
+              583620
+            ]
+          ]
+        },
+        {
+          "model_year": 2018,
+          "ranges": [
+            [
+              84582,
+              101134
+            ],
+            [
+              300001,
+              300975
+            ],
+            [
+              583621,
+              587744
+            ]
+          ]
+        },
+        {
+          "model_year": 2019,
+          "ranges": [
+            [
+              300976,
+              314506
+            ],
+            [
+              320001,
+              320003
+            ],
+            [
+              320101,
+              320136
+            ],
+            [
+              587745,
+              592216
+            ],
+            [
+              595001,
+              595097
+            ]
+          ]
+        },
+        {
+          "model_year": 2020,
+          "ranges": [
+            [
+              320137,
+              321408
+            ],
+            [
+              330001,
+              330009
+            ],
+            [
+              595096,
+              602296
+            ],
+            [
+              605001,
+              605002
+            ],
+            [
+              605101,
+              608444
+            ]
+          ]
+        },
+        {
+          "model_year": 2021,
+          "ranges": [
+            [
+              608445,
+              615363
+            ]
+          ]
+        },
+        {
+          "model_year": 2022,
+          "ranges": [
+            [
+              615364,
+              620335
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "prefix": "SH5",
+      "manufacturer": "Subaru",
+      "profile_id": "SUBARU_FORESTER_SH5",
+      "serial_length": [
+        0,
+        8
+      ],
+      "serial_range": null,
+      "identity_level": "CHASSIS_FAMILY",
+      "source_refs": [
+        "S25",
+        "S26"
+      ]
+    }
+  ],
+  "blocked_distinct_prefixes": [
+    {
+      "prefix": "HNT32",
+      "not_alias_of": "NT32",
+      "reason": "HNT32 is the distinct X-Trail hybrid chassis namespace; do not collapse it into non-hybrid NT32.",
+      "source_refs": [
+        "S20"
+      ]
+    },
+    {
+      "prefix": "VJA300",
+      "not_alias_of": "FJA300",
+      "reason": "VJA300 is a distinct Land Cruiser 300 petrol frame prefix; same numeric suffix does not make it FJA300.",
+      "source_refs": [
+        "S27"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "profile_id": "BMW_X1_E84_VL32",
+      "canonical_model_id": "BMW_X1",
+      "make": "BMW",
+      "model": "X1",
+      "series": "E84",
+      "manufacturer_type_code": "VL32",
+      "family_identity": "X1 18i / sDrive18i",
+      "production_range": {
+        "from": "2009",
+        "to": "2016",
+        "scope": "E84 generation; VL32 type-code applications independently documented for 2010, 2011 and 2013."
+      },
+      "regional_applications": [
+        {
+          "market": "ECE",
+          "steering": "RHD",
+          "type_code": "VL32"
+        }
+      ],
+      "engine": {
+        "code": "N46N",
+        "displacement": "2.0L petrol",
+        "status": "TYPE_CODE_CATALOGUE_SUPPORTED"
+      },
+      "transmission": {
+        "family": null,
+        "code": null,
+        "status": "UNRESOLVED",
+        "note": "The source catalogue's transmission field is an internal code; do not expand it to a gearbox model."
+      },
+      "drivetrain": {
+        "type": "RWD",
+        "label": "sDrive",
+        "status": "MODEL_TYPE_SUPPORTED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "production date",
+          "engine serial",
+          "market build sheet",
+          "transmission code",
+          "factory options"
+        ]
+      },
+      "source_refs": [
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "profile_id": "BMW_X5_E70_FE82",
+      "canonical_model_id": "BMW_X5",
+      "make": "BMW",
+      "model": "X5",
+      "series": "E70",
+      "manufacturer_type_code": "FE82",
+      "family_identity": "X5 4.8i",
+      "production_range": {
+        "from": "2006-05",
+        "to": "2010-01",
+        "scope": "FE82 model-type application"
+      },
+      "regional_applications": [
+        {
+          "market": "ECE/UK catalogue application",
+          "steering": "market-specific"
+        }
+      ],
+      "engine": {
+        "code": "N62N",
+        "displacement": "4.8L V8 petrol",
+        "status": "TYPE_CODE_CATALOGUE_SUPPORTED"
+      },
+      "transmission": {
+        "family": "automatic",
+        "code": null,
+        "status": "FAMILY_ONLY"
+      },
+      "drivetrain": {
+        "type": "AWD",
+        "label": "xDrive / four-wheel drive",
+        "status": "MODEL_TYPE_SUPPORTED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "production date",
+          "engine serial",
+          "market",
+          "gearbox code",
+          "factory options"
+        ]
+      },
+      "source_refs": [
+        "S07",
+        "S08"
+      ],
+      "non_equivalent_engine_candidate": {
+        "code": "N62B48B",
+        "status": "NOT_EQUIVALENT_UNPROVEN",
+        "source_refs": [
+          "S09"
+        ],
+        "note": "MANN filter application evidence is a separate candidate and does not prove N62B48B is equivalent to the FE82/N62N target type."
+      }
+    },
+    {
+      "profile_id": "MERCEDES_C_W203_203046",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "series": "W203/S203",
+      "manufacturer_type_code": "203.046",
+      "family_identity": "C 180 Kompressor",
+      "production_range": {
+        "from": "2002",
+        "to": "2006",
+        "scope": "type 203.046 model application"
+      },
+      "regional_applications": [
+        {
+          "market": "Japan examples corroborate WDC prefix and RHD; exact supplied VIN market pending"
+        }
+      ],
+      "engine": {
+        "code": "M271.946",
+        "displacement": "1,796cc supercharged petrol inline-four",
+        "output": "105kW / 220Nm",
+        "status": "TYPE_CODE_SUPPORTED"
+      },
+      "transmission": {
+        "family": null,
+        "code": null,
+        "status": "UNRESOLVED"
+      },
+      "drivetrain": {
+        "type": "RWD",
+        "status": "MODEL_TYPE_SUPPORTED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "exact VIN data card",
+          "production date",
+          "transmission",
+          "grade",
+          "factory options",
+          "steering/climate equipment"
+        ]
+      },
+      "source_refs": [
+        "S10",
+        "S28",
+        "S31",
+        "S32"
+      ]
+    },
+    {
+      "profile_id": "MERCEDES_C_W204_204252",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "series": "W204",
+      "manufacturer_type_code": "204.252",
+      "family_identity": "C 230 / C 250 regional sales designation",
+      "production_range": {
+        "from": "2007",
+        "to": "2009",
+        "scope": "204.252 type application; sales badge varies by market"
+      },
+      "regional_applications": [
+        {
+          "market": "market-dependent C230/C250 badge"
+        }
+      ],
+      "engine": {
+        "code": "M272.921",
+        "displacement": "2,496cc V6 petrol",
+        "output": "150kW",
+        "status": "TYPE_CODE_SUPPORTED"
+      },
+      "transmission": {
+        "family": null,
+        "code": null,
+        "status": "UNRESOLVED"
+      },
+      "drivetrain": {
+        "type": "RWD",
+        "status": "MODEL_TYPE_SUPPORTED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "market badge",
+          "production date",
+          "engine serial",
+          "transmission code",
+          "factory options"
+        ]
+      },
+      "source_refs": [
+        "S11",
+        "S29"
+      ]
+    },
+    {
+      "profile_id": "MERCEDES_GLE_W166_166075",
+      "canonical_model_id": "MERCEDES_BENZ_GLE",
+      "make": "Mercedes-Benz",
+      "model": "GLE / M-Class",
+      "series": "W166",
+      "manufacturer_type_code": "166.075",
+      "family_identity": "AMG 63 S 4MATIC",
+      "production_range": {
+        "from": "2015",
+        "to": "2018",
+        "scope": "W166 166.075 application; badge naming changes across facelift"
+      },
+      "regional_applications": [
+        {
+          "market": "global; exact VIN market pending"
+        }
+      ],
+      "engine": {
+        "code": "M157.982",
+        "displacement": "5,461cc V8 biturbo petrol",
+        "output": "410kW / 760Nm",
+        "status": "MANUFACTURER_TYPE_DESIGNATION_SUPPORTED"
+      },
+      "transmission": {
+        "family": "722.9 / 7G-Tronic",
+        "code": null,
+        "status": "FAMILY_ONLY"
+      },
+      "drivetrain": {
+        "type": "AWD",
+        "label": "4MATIC",
+        "status": "TYPE_CODE_SUPPORTED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "exact OEM data card",
+          "engine/transmission serial",
+          "model year/badge",
+          "SA options",
+          "brake system"
+        ]
+      },
+      "conflict": {
+        "status": "SECONDARY_SOURCE_CONFLICT",
+        "detail": "A seller page repeats the supplied chassis string but labels it CBA-166074. Do not overwrite the Mercedes 166.075 type-code mapping; require OEM data card."
+      },
+      "source_refs": [
+        "S12",
+        "S13",
+        "S30",
+        "S33"
+      ]
+    },
+    {
+      "profile_id": "LAND_ROVER_DISCOVERY_L462",
+      "canonical_model_id": "LAND_ROVER_DISCOVERY",
+      "make": "Land Rover",
+      "model": "Discovery 5",
+      "series": "L462",
+      "family_identity": "2017 Discovery 3.0 TD6",
+      "production_range": {
+        "from": "2017",
+        "to": "2017",
+        "scope": "only the supplied VIN's model-year character H; L462 generation spans additional years"
+      },
+      "regional_applications": [
+        {
+          "market": "VIN indicates RHD; market country unresolved"
+        }
+      ],
+      "engine": {
+        "code": "306DT",
+        "displacement": "2,993cc V6 turbo-diesel",
+        "output": "190kW / 258PS",
+        "status": "VIN_DESCRIPTOR_AND_MODEL_REFERENCE_SUPPORTED"
+      },
+      "transmission": {
+        "family": "automatic",
+        "code": null,
+        "status": "FAMILY_ONLY",
+        "note": "VIN descriptor identifies automatic; exact transmission model/code is not inferred."
+      },
+      "drivetrain": {
+        "type": "4WD",
+        "status": "MODEL_FAMILY_SUPPORTED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "exact JLR build sheet",
+          "grade/trim",
+          "gearbox code",
+          "serial cutoffs",
+          "suspension/equipment"
+        ]
+      },
+      "source_refs": [
+        "S14",
+        "S15",
+        "S16",
+        "S34",
+        "S35"
+      ]
+    },
+    {
+      "profile_id": "SUBARU_FORESTER_SH5",
+      "canonical_model_id": "SUBARU_FORESTER",
+      "make": "Subaru",
+      "model": "Forester",
+      "series": "SH5",
+      "family_identity": "third-generation Forester JDM chassis family",
+      "production_range": {
+        "from": "2007-12",
+        "to": "2012-11",
+        "scope": "Japan model range"
+      },
+      "regional_applications": [
+        {
+          "market": "Japan Domestic Market",
+          "steering": "RHD"
+        }
+      ],
+      "configuration_owner": "task-gemini-20261214T053000Z-a1b2c3",
+      "engine": {
+        "code": null,
+        "displacement": null,
+        "status": "DELEGATED_TO_EXISTING_RESERVED_CONFIGURATION_WORKER"
+      },
+      "transmission": {
+        "family": null,
+        "code": null,
+        "status": "DELEGATED_TO_EXISTING_RESERVED_CONFIGURATION_WORKER"
+      },
+      "drivetrain": {
+        "type": null,
+        "status": "NOT_DUPLICATED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "grade",
+          "engine variant",
+          "transmission",
+          "serial/build month"
+        ]
+      },
+      "source_refs": [
+        "S25",
+        "S26",
+        "S39"
+      ]
+    },
+    {
+      "profile_id": "HONDA_FIT_SHUTTLE_GP2",
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "make": "Honda",
+      "model": "Fit Shuttle Hybrid",
+      "series": "GP2",
+      "family_identity": "DAA-GP2 hybrid frame family",
+      "production_range": {
+        "from": "2011-06",
+        "to": "2015-03",
+        "scope": "Fit Shuttle Japan sales range; supplied frame is inside 2012 MLIT recall range"
+      },
+      "regional_applications": [
+        {
+          "market": "Japan Domestic Market",
+          "steering": "RHD"
+        }
+      ],
+      "engine": {
+        "code": "LDA-MF6",
+        "displacement": "1,339cc petrol inline-four",
+        "status": "OEM_SUPPORTED"
+      },
+      "hybrid_motor": {
+        "code": "MF6",
+        "output": "10kW / 100V",
+        "status": "OEM_SUPPORTED"
+      },
+      "transmission": {
+        "family": "CVT",
+        "code": null,
+        "status": "OEM_FAMILY_SUPPORTED"
+      },
+      "drivetrain": {
+        "type": "FWD",
+        "label": "FF",
+        "status": "OEM_SUPPORTED"
+      },
+      "exact_frame_range": {
+        "from": 3100001,
+        "to": 3123972,
+        "from_date": "2012-06-14",
+        "to_date": "2012-12-28",
+        "status": "OFFICIAL_MLIT_RANGE"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "grade",
+          "battery/IPU",
+          "inverter",
+          "motor serial",
+          "transaxle code"
+        ]
+      },
+      "source_refs": [
+        "S17",
+        "S18",
+        "S19"
+      ]
+    },
+    {
+      "profile_id": "NISSAN_XTRAIL_T32_NT32",
+      "canonical_model_id": "NISSAN_X_TRAIL",
+      "make": "Nissan",
+      "model": "X-Trail",
+      "series": "T32",
+      "family_identity": "DBA-NT32 non-hybrid 4WD chassis family",
+      "production_range": {
+        "from": "2013",
+        "to": "2022",
+        "scope": "T32 generation; NT32 is the Japan-market 4WD namespace"
+      },
+      "regional_applications": [
+        {
+          "market": "Japan Domestic Market",
+          "steering": "RHD"
+        }
+      ],
+      "engine": {
+        "code": "MR20DD",
+        "displacement": "2.0L petrol",
+        "status": "MODEL_TYPE_SUPPORTED; exact serial build pending"
+      },
+      "transmission": {
+        "family": "Xtronic CVT",
+        "code": null,
+        "status": "OEM_MODEL_FAMILY_SUPPORTED"
+      },
+      "drivetrain": {
+        "type": "4WD",
+        "label": "ALL MODE 4x4-i",
+        "status": "OEM_MODEL_FAMILY_SUPPORTED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "production month",
+          "grade",
+          "seat configuration",
+          "engine serial",
+          "CVT code"
+        ]
+      },
+      "distinct_from": "HNT32 hybrid; do not transfer RM31 motor, battery or inverter facts to NT32.",
+      "source_refs": [
+        "S20",
+        "S23",
+        "S24",
+        "S36",
+        "S37",
+        "S40"
+      ]
+    },
+    {
+      "profile_id": "TOYOTA_LC300_FJA300",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "make": "Toyota",
+      "model": "Land Cruiser 300",
+      "series": "300",
+      "family_identity": "FJA300 3.3L V6 diesel frame family",
+      "production_range": {
+        "from": "2021-07",
+        "to": null,
+        "scope": "EPC-derived FJA300 family start; exact serial date unresolved"
+      },
+      "regional_applications": [
+        {
+          "market": "General/GCC/Europe and other destination variants",
+          "steering": "RHD and LHD variants exist"
+        }
+      ],
+      "engine": {
+        "code": "F33A-FTV",
+        "displacement": "3,345cc V6 turbo-diesel",
+        "status": "EPC_AND_MANUFACTURER_REFERENCE_SUPPORTED"
+      },
+      "transmission": {
+        "family": "Direct Shift-10AT",
+        "code": null,
+        "status": "MODEL_FAMILY_SUPPORTED"
+      },
+      "drivetrain": {
+        "type": "4WD",
+        "label": "full-time four-wheel drive",
+        "status": "MODEL_FAMILY_SUPPORTED"
+      },
+      "exact_build": {
+        "resolved": false,
+        "unresolved": [
+          "exact frame plate",
+          "destination market",
+          "grade/model code",
+          "production date",
+          "seat count",
+          "equipment"
+        ]
+      },
+      "conflict": {
+        "status": "DISTINCT_FRAME_PREFIX",
+        "detail": "VJA300-4057096 is a separate petrol frame prefix; same numeric suffix is not evidence of FJA300 identity."
+      },
+      "source_refs": [
+        "S21",
+        "S22",
+        "S38"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "NHTSA vPIC overview",
+      "url": "https://vpic.nhtsa.dot.gov/about/",
+      "scope": "Manufacturer-submitted VIN data; centralized basic VIN decoding; model-year and jurisdiction limitations."
+    },
+    {
+      "id": "S02",
+      "title": "NHTSA VIN structure / manufacturer information guide",
+      "url": "https://vpic.nhtsa.dot.gov/mfrportal/Manufacturers/displayfile/8678?guid=7ab19640-df05-4662-8567-1f889b4674ae#page=47",
+      "scope": "17-position VIN, WMI/VDS/VIS sections and position definitions."
+    },
+    {
+      "id": "S03",
+      "title": "PartSouq BMW X1 18i VL32 2010 VIN range",
+      "url": "https://partsouq.com/catalogs/bmw/vehicle/vin/wbavl320x0vl04285/c1o/record/range/13889248/",
+      "scope": "Genuine held-out VIN; VL32/52063, E84, N46N, ECE, RHD."
+    },
+    {
+      "id": "S04",
+      "title": "PartSouq BMW X1 18i VL32 2011 VIN range",
+      "url": "https://partsouq.com/catalogs/bmw/vehicle/vin/wbavl32060vp94868/c1o/record/range/13892804/",
+      "scope": "Genuine held-out VIN; VL32/52063, E84, N46N, ECE, RHD."
+    },
+    {
+      "id": "S05",
+      "title": "PartSouq BMW X1 E84 model matrix",
+      "url": "https://partsouq.com/en/catalog/genuine/pick?c=BMW&model=X1+E84",
+      "scope": "VL32 is E84 X1 18i, N46N, ECE, RHD; sibling type codes remain distinct."
+    },
+    {
+      "id": "S06",
+      "title": "BMW E84 production code archive",
+      "url": "https://www.bimmerarchive.org/e-code/e84.html",
+      "scope": "E84 X1 generation and production-code regional/drivetrain distinctions."
+    },
+    {
+      "id": "S07",
+      "title": "BMW UK genuine oil-filter application table",
+      "url": "https://shop.bmw.co.uk/product/genuine-oil-filter-element-11-42-7-542-021",
+      "scope": "FE82 E70 X5 4.8i N62N type-code application."
+    },
+    {
+      "id": "S08",
+      "title": "PartSouq adjacent FE82 VIN EPC result",
+      "url": "https://partsouq.com/en/catalog/genuine/vehicle?c=BMW&cid=&q=WBAFE82020LJ52249",
+      "scope": "Genuine held-out VIN / adjacent FE82 type-code catalogue reference, not target VIN data card."
+    },
+    {
+      "id": "S09",
+      "title": "MANN-FILTER BMW X5 E70 4.8i application",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/hu823x_mann-filter.html",
+      "scope": "N62B48B engine application corroboration; not a VIN build sheet."
+    },
+    {
+      "id": "S10",
+      "title": "Mercedes-Benz Clubs technical model/chassis/engine guide — W203",
+      "url": "https://act.mercedes-benz-clubs.com/wp-content/uploads/sites/105/2019/06/Technical-Model-Chassis-Engine-Guide-1946-2018.pdf#page=50",
+      "scope": "203.046 C180 Kompressor / M271.946 / 1,796cc / 105kW; 2002–2006."
+    },
+    {
+      "id": "S11",
+      "title": "Mercedes-Benz Clubs technical model/chassis/engine guide — W204",
+      "url": "https://act.mercedes-benz-clubs.com/wp-content/uploads/sites/105/2019/06/Technical-Model-Chassis-Engine-Guide-1946-2018.pdf#page=52",
+      "scope": "204.252 C230/C250 regional naming and M272.921 type-level application."
+    },
+    {
+      "id": "S12",
+      "title": "Mercedes-Benz historical model designation document",
+      "url": "https://dam.oneweb.mercedes-benz.com/api/public/content/18ceb756-310e-4a47-ad2c-6156e6d6676a-modeldesignationhistoricaldocument__83ba4b97-7201-4346-91e5-561ba73a3ba0.pdf?v=bcb2b63e#page=2",
+      "scope": "166.075 AMG derivative, M157.982 and 722.9 family."
+    },
+    {
+      "id": "S13",
+      "title": "Mercedes-Benz Clubs W166 technical model guide",
+      "url": "https://act.mercedes-benz-clubs.com/wp-content/uploads/sites/105/2019/06/Technical-Model-Chassis-Engine-Guide-1946-2018.pdf#page=54",
+      "scope": "166.075 / M157.982 / 5,461cc / 410kW / 760Nm / 4MATIC."
+    },
+    {
+      "id": "S14",
+      "title": "Land Rover Discovery L462 2017 VIN identification codes",
+      "url": "https://lemon-manuals.org.ua/Land%20Rover/2017/Discovery%20First%20Edition%2C%203.0L%20Eng%20VIN%20V/Repair%20and%20Diagnosis%20%28Single%20Page%29/General%20Information/Identification/Identification%20Codes%20--%20Discovery%2FL462/Identification%20Codes/Description%20And%20Operation/",
+      "scope": "2017 VIN character K = 306DT, H = 2017 model year, A = RHD automatic."
+    },
+    {
+      "id": "S15",
+      "title": "Land Rover model-year VIN guidance",
+      "url": "https://www.landrover.co.uk/ownership/identify-model-year.html",
+      "scope": "Manufacturer model-year character guidance."
+    },
+    {
+      "id": "S16",
+      "title": "Australian Government Road Vehicle Descriptor — L462 Discovery",
+      "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/VTADetails/RVDRemarks/?apprversionid=12382527-1104-ee11-8f6e-002248933665&id=51893be5-663c-ec11-a316-0050569ede77",
+      "scope": "L462 VIN structure and later engine descriptor; applicant-supplied data, explicitly not independently verified by department."
+    },
+    {
+      "id": "S17",
+      "title": "Japan MLIT Honda DBA-GP2 Fit Shuttle recall range",
+      "url": "https://www.mlit.go.jp/common/001159011.pdf#page=3",
+      "scope": "Official frame range GP2-3100001–GP2-3123972, 2012-06-14–2012-12-28."
+    },
+    {
+      "id": "S18",
+      "title": "Honda Fit Shuttle 2011 official factbook",
+      "url": "https://www.honda.co.jp/factbook/auto/fitshuttle/201106/20110616_fitshuttle.pdf#page=13",
+      "scope": "GP2 LDA-MF6 / MF6 hybrid architecture and specifications."
+    },
+    {
+      "id": "S19",
+      "title": "Honda Fit Shuttle official 2015 archived specifications",
+      "url": "https://www.honda.co.jp/auto-archive/fitshuttle/2015/webcatalog/performance/",
+      "scope": "GP2 FF, CVT, 1.339L LDA-MF6, MF6 10kW/100V."
+    },
+    {
+      "id": "S20",
+      "title": "Nissan Japan 2018 X-Trail T32 official price/spec sheet",
+      "url": "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/x-trail/1803/pdf/T32_20180401.pdf#page=1",
+      "scope": "DBA-NT32 4WD versus DAA-HNT32 hybrid; Xtronic CVT; two-row/three-row grades."
+    },
+    {
+      "id": "S21",
+      "title": "Toyota EPC-derived FJA300 frame/model lookup",
+      "url": "https://www.toyodiy.com/parts/q?vin=JTMAABBJ704034027",
+      "scope": "FJA300, F33A-FTV 3.3L diesel, 10-speed automatic; market/steering/seat variants."
+    },
+    {
+      "id": "S22",
+      "title": "Toyota Auto Body Land Cruiser FJA300L specification",
+      "url": "https://portal.toyota-body.co.jp/dakar/en/season2024/team/machine.html",
+      "scope": "FJA300L, F33A-FTV 3,345cc, Direct Shift-10AT and full-time 4WD; rally specification is not production-grade evidence."
+    },
+    {
+      "id": "S23",
+      "title": "Nissan Global X-Trail generation history",
+      "url": "https://www.nissan-global.com/EN/STORIES/RELEASES/the-x-trail-25-year-journey/",
+      "scope": "T32 generation production period 2013–2022."
+    },
+    {
+      "id": "S24",
+      "title": "VinMerge Nissan NT32 identity intake evidence",
+      "url": "https://github.com/fredochie21/VinMerge-catalog/pull/23",
+      "scope": "Existing NT32-510858 research record; exact serial grade/build remains pending."
+    },
+    {
+      "id": "S25",
+      "title": "Subaru official Forester SH5 2.0X grade specification",
+      "url": "https://ucar.subaru.jp/php/catalog/grade.php?cat_id=10045164",
+      "scope": "DBA-SH5, EJ20 1,994cc naturally aspirated; 148PS."
+    },
+    {
+      "id": "S26",
+      "title": "Subaru official Forester SH5 model/grade range",
+      "url": "https://ucar.subaru.jp/php/catalog/model.php?car_cd=10452006&getyear=200712",
+      "scope": "2007-12 to 2012-11 model range; DBA-SH5/CBA-SH5 and 4AT/4WD grades."
+    },
+    {
+      "id": "S27",
+      "title": "Toyota trade-data VJA300 prefix conflict",
+      "url": "https://en.nbd.ltd/trader/info/NBDDIY325021610",
+      "scope": "VJA300-4057096 is distinct from supplied FJA300-4057096; secondary source only."
+    },
+    {
+      "id": "S28",
+      "title": "Japan National Tax Agency public auction WDC203046 examples",
+      "url": "https://www.koubai.nta.go.jp/auctionx/public/hp0307.php?baikyaku_no=2030001&koubai_kind=5&koubai_nendo=2026&koubai_no=05&kyoku_no=07001",
+      "scope": "WDC2030462R****** prefix/type family, M271 engine; not exact supplied VIN build."
+    },
+    {
+      "id": "S29",
+      "title": "Mercedes-Benz W204 initial training material",
+      "url": "https://device.report/m/a13d07dc3f85f0ded73bb1724f1b9a3b2f43b10f423618269bd8949f408fcfc0",
+      "scope": "W204 C230/M272.921 type-level corroboration."
+    },
+    {
+      "id": "S30",
+      "title": "BE FORWARD conflicting W166 listing",
+      "url": "https://sp.beforward.jp/mercedes-benz/gle-class/cd081007/id/15033409/",
+      "scope": "Exact chassis text but seller labels CBA-166074; conflict signal only, not OEM authority."
+    },
+    {
+      "id": "S31",
+      "title": "LastVIN WDC2030462R241396 type-code example",
+      "url": "https://www.lastvin.com/vin/r1M9Wdwr94jXAqgNv",
+      "scope": "Genuine held-out W203 type-code example; corroborates 203.046 / C180 Kompressor / M271; not the target VIN data card."
+    },
+    {
+      "id": "S32",
+      "title": "LastVIN WDC2030462R217132 type-code example",
+      "url": "https://www.lastvin.com/vin/KB3ag2WemRQQdR79V",
+      "scope": "Genuine held-out W203 type-code example; corroborates 203.046 / C180 Kompressor / M271; not the target VIN data card."
+    },
+    {
+      "id": "S33",
+      "title": "LastVIN WDC1660752A855193 adjacent type-code example",
+      "url": "https://www.lastvin.com/vin/a8NMV2orjOkKEQln9",
+      "scope": "Genuine adjacent W166 VIN example; type-code corroboration only, not the target VIN data card."
+    },
+    {
+      "id": "S34",
+      "title": "DOT Report Land Rover L462 related VIN example",
+      "url": "https://dot.report/vin/SALRA2AKXKA090313",
+      "scope": "Genuine related L462 VIN example; family corroboration only."
+    },
+    {
+      "id": "S35",
+      "title": "DOT Report Land Rover L462 related VIN example",
+      "url": "https://dot.report/vin/SALRA2BK1JA064003",
+      "scope": "Genuine related L462 VIN example; family corroboration only."
+    },
+    {
+      "id": "S36",
+      "title": "JDM History NT32 JAMA-derived chassis serial/year ranges",
+      "url": "https://jdmhistory.co.uk/specs/nissan/nt32",
+      "scope": "2015–2022 NT32 chassis serial ranges; explicitly reference information, not a build certificate."
+    },
+    {
+      "id": "S37",
+      "title": "Japanese X-Trail NT32 auction inspection sheet",
+      "url": "https://www.ntpcarmost.com/CarImg/02524678/1.pdf",
+      "scope": "Genuine held-out NT32-533100, 2016 X-Trail 20Xt / DBA-NT32 / 2.0L; auction sheet, not OEM build data."
+    },
+    {
+      "id": "S38",
+      "title": "Toyota EPC Land Cruiser 300 chassis and engine matrix",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/generation/300",
+      "scope": "FJA300 maps to F33A-FTV; VJA300 maps to V35A-FTS; 2021-present family and market catalogue distinctions."
+    },
+    {
+      "id": "S39",
+      "title": "Kenya Gazette 18 October 2019, chassis entry SH5-016121",
+      "url": "https://new.kenyalaw.org/akn/ke/officialGazette/2019-10-18/140/eng%402019-10-18/source#page=35",
+      "scope": "Genuine SH5-016121 listed as a used Subaru Forester; Kenya import/registration evidence, not engine or grade evidence."
+    },
+    {
+      "id": "S40",
+      "title": "Schaeffler aftermarket catalogue — Nissan X-Trail T32 engine applications",
+      "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/automotiveaftermarket/catalogs/download_5/schaeffler-aftermarket-catalog-ina-oap-2018-2019_LowRes.pdf#page=135",
+      "scope": "T32 2.0 MR20DD 106kW; NT32 ALL MODE 4x4-i application. Aftermarket application reference, not an exact vehicle build sheet."
+    }
+  ],
+  "held_out_identifiers": [
+    {
+      "value": "WBAVL320X0VL04285",
+      "role": "genuine unseen BMW X1 VL32 VIN",
+      "source_ref": "S03"
+    },
+    {
+      "value": "WBAVL32060VP94868",
+      "role": "genuine unseen BMW X1 VL32 VIN",
+      "source_ref": "S04"
+    },
+    {
+      "value": "WBAFE82020LJ52249",
+      "role": "genuine adjacent BMW X5 FE82 VIN",
+      "source_ref": "S08"
+    },
+    {
+      "value": "WDC2030462R241396",
+      "role": "genuine unseen Mercedes W203 type-code example",
+      "source_ref": "S31"
+    },
+    {
+      "value": "WDC2030462R217132",
+      "role": "genuine unseen Mercedes W203 type-code example",
+      "source_ref": "S32"
+    },
+    {
+      "value": "WDC1660752A855193",
+      "role": "genuine adjacent Mercedes W166 type-code example",
+      "source_ref": "S33"
+    },
+    {
+      "value": "SALRA2AKXKA090313",
+      "role": "genuine related Land Rover L462 VIN",
+      "source_ref": "S34"
+    },
+    {
+      "value": "SALRA2BK1JA064003",
+      "role": "genuine related Land Rover L462 VIN",
+      "source_ref": "S35"
+    },
+    {
+      "value": "GP2-3100001",
+      "role": "official MLIT published GP2 range boundary",
+      "source_ref": "S17"
+    },
+    {
+      "value": "GP2-3123972",
+      "role": "official MLIT published GP2 range boundary",
+      "source_ref": "S17"
+    },
+    {
+      "value": "NT32-533100",
+      "role": "genuine unseen 2016 NT32 chassis from Japanese auction inspection sheet",
+      "source_ref": "S37"
+    },
+    {
+      "value": "SH5-016121",
+      "role": "genuine unseen Subaru Forester SH5 chassis from Kenya Gazette",
+      "source_ref": "S39"
+    }
+  ]
+}

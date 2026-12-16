@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "reference_id": "REF-BMW-24152357284-OEM-CANDIDATE",
+  "canonical_part_id": "BMW_X1_E84_TRANSMISSION_FILTER_24152357284",
+  "identifier_type": "OEM",
+  "relationship": "PRIMARY",
+  "value_raw": "24152357284",
+  "value_normalized": "24152357284",
+  "issuer": "BMW",
+  "market_codes": [
+    "UNRESOLVED"
+  ],
+  "status": "PENDING_REVIEW",
+  "evidence": [
+    {
+      "source_type": "OEM_CATALOGUE",
+      "source_name": "PartsNavigator BMW X1 E84 sDrive18i catalogue",
+      "source_reference": "https://partsnavigator.com.au/carbase?ctModificationId=3435",
+      "collected_at": "2026-12-13T10:57:00Z",
+      "notes": "PartsNavigator lists automatic transmission oil filter 24152357284 for X1 E84 sDrive18i/N46B20B. Exact brake package or gearbox variant not confirmed; retain pending BMW EPC validation."
+    },
+    {
+      "source_type": "OEM_CATALOGUE",
+      "source_name": "BMW ETK/RealOEM fluid-change kit and transmission-option catalogue",
+      "source_reference": "https://www.realoem.com/bmw/enUS/showparts?diagId=24_1393&id=VL32-EUR---E84-BMW-X1+18i",
+      "collected_at": "2026-12-13T12:00:00Z",
+      "notes": "BMW ETK/RealOEM fluid-change kit diagram lists 24 15 2 357 284 as a VALUE PARTS fluid-filter kit for X1 E84 18i only with transmission option S2TMA=Yes, with production transition from 09/2010. BMW option catalogue maps S2TMA to GA6L45R. This is a conditional automatic-transmission kit application, not a universal E84 sDrive18i part. The supplied WBAVL32020VN78595 exact gearbox option/production date remains unconfirmed; retain PENDING_REVIEW and do not link without VIN EPC confirmation."
+    },
+    {
+      "source_type": "OEM_CATALOGUE",
+      "source_name": "BMW E84 option S2TMA transmission-type reference",
+      "source_reference": "https://www.realoem.com/bmw/enUS/options?code=S2TMA&series=E84",
+      "collected_at": "2026-12-13T12:00:00Z",
+      "notes": "BMW option reference maps S2TMA to GA6L45R. Confirm exact option code from supplied VIN's data card before linking this filter kit."
+    }
+  ],
+  "created_at": "2026-12-13T10:57:00Z",
+  "updated_at": "2026-12-13T12:00:00Z"
+}

@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "generated_at": "2026-12-13T12:00:00Z",
+  "intended_reviewer": "Gemini — independent OEM/EPC technical adjudication",
+  "status": "OPEN_RESEARCH_HANDOFF",
+  "production_eligible": false,
+  "instructions": "Resolve only from manufacturer/OEM EPC, workshop manual, homologation or directly attributable technical documentation. Return exact source URL, document title, page/table, market, production date, engine code, transmission code, and exact applicability. Do not infer interchangeability from shared model names or visual similarity. Keep unresolved items open rather than guessing.",
+  "escalations": [
+    {
+      "id": "VIN-BMW-X1-001",
+      "priority": "HIGH",
+      "identifier": "WBAVL32020VN78595",
+      "canonical_model_id": "BMW_X1",
+      "questions": [
+        "Confirm full VIN decode and BMW type code/production date.",
+        "Confirm E84 body, grade, engine code and gearbox code; determine whether N46B20B applies to this full VIN.",
+        "Retrieve EPC group numbers and exact OEM references for engine, transmission, brake, suspension and electrical components.",
+        "Quarantine Gemini VM-B1-006 N47 diesel filter lead: it conflicts with owner-reported sDrive18i petrol. Existing N46B20B remains a secondary candidate only; exact VIN/engine code must be resolved.",
+        "New MANN-FILTER catalogues list E84 18i oil/air filter applications under N46 B20A and later cabin filter applications under N46 B20 CC/CD/B20; this differs from the PartsNavigator N46B20B candidate. Resolve exact engine suffix and production date before any of these aftermarket leads are linked as interchangeable."
+      ],
+      "blocking_fields": [
+        "exact_engine_code",
+        "gearbox_code",
+        "production_date",
+        "type_code",
+        "market",
+        "OEM_part_numbers",
+        "engine_fuel_type",
+        "N47_candidate_quarantine",
+        "MANN_N46B20A_vs_N46B20B_conflict",
+        "CU8430_production_range"
+      ]
+    },
+    {
+      "id": "VIN-BMW-7SERIES-002",
+      "priority": "CRITICAL",
+      "identifier": "WBAFE82080LJ52269",
+      "canonical_model_id": "BMW_X5",
+      "questions": [
+        "Confirm exact full VIN decode and production date in BMW AIR/ETK; current BMW manufacturer catalogue identifies type FE82 as X5 E70 4.8i / N62N.",
+        "Confirm engine serial, market and automatic gearbox code for this exact VIN.",
+        "Retrieve exact ETK oil-filter element, air filters, spark plugs, brakes, suspension and electrical groups.",
+        "Quarantine Gemini VM-B1-002 N55 filter lead: it conflicts with the FE82 / E70 / 4.8i / N62N type-code evidence."
+      ],
+      "blocking_fields": [
+        "exact_build_date",
+        "engine_serial",
+        "gearbox_code",
+        "market",
+        "VIN_exact_OE_numbers",
+        "N55_candidate_quarantine"
+      ]
+    },
+    {
+      "id": "VIN-MB-W204-003",
+      "priority": "HIGH",
+      "identifier": "WDD2042522F157989",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "questions": [
+        "Mercedes W204 model guide lists type 204.252 as C230/C250 regional sales designation with M272.921 2.5L V6 (not the M271 1.8L CGI).",
+        "Confirm exact VIN market badge, production date, engine serial and transmission code from Mercedes EPC/data card before assigning variant-specific components."
+      ],
+      "blocking_fields": [
+        "market_badge",
+        "production_date",
+        "engine_serial",
+        "transmission_code",
+        "OE_supersessions"
+      ]
+    },
+    {
+      "id": "VIN-MB-W166-004",
+      "priority": "CRITICAL",
+      "identifier": "WDC1660752A848050",
+      "canonical_model_id": "MERCEDES_BENZ_GLE",
+      "questions": [
+        "Mercedes-Benz model designation reference maps 166.075 to AMG GLE 63 S 4MATIC / M157.982 / 722.9. Confirm exact supplied VIN data card, engine serial, transmission number and build date.",
+        "Determine VIN-specific AMG brake, cooling, driveline and suspension package from EPC.",
+        "MANN C3397 lists GLE 63 AMG S W166/M157.982 air filters (two required); CUK26028-2 lists cabin filter only with optional SA P21. Brembo P50102N is front Prime Ceramic pad for 166.075 with Teves/AMG Sports Package, not carbon ceramic discs. Confirm SA P21, brake system, AMG Sports Package and disc material from exact EPC."
+      ],
+      "blocking_fields": [
+        "exact_VIN_data_card",
+        "engine_serial",
+        "transmission_number",
+        "production_date",
+        "AMG_component_EPC",
+        "SA_P21_cabin_filter_option",
+        "AMG_sports_package",
+        "Teves_braking_system",
+        "carbon_ceramic_disc_exclusion"
+      ]
+    },
+    {
+      "id": "VIN-MB-W203-005",
+      "priority": "CRITICAL",
+      "identifier": "WDC2030462R214232",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "questions": [
+        "WDC-prefixed VINs with type 203.046 are independently documented for Japanese-market C180 Kompressor W203; do not treat WDC as a standalone invalid-WMI conclusion.",
+        "Decode this exact full VIN through Mercedes EPC/data card; confirm M271 engine serial, market, production date and transmission.",
+        "Only then map exact engine service parts and brake/suspension variants.",
+        "MANN HU514x lists C180 Kompressor W203/M271.946 (06/2002–12/2007); CUK3461/1 lists the same engine/application but is explicitly right-hand drive with THERMATIC/climate-system conditions. Confirm exact VIN steering side and climate option before linking CUK3461/1."
+      ],
+      "blocking_fields": [
+        "exact_full_VIN_decode",
+        "engine_serial",
+        "market",
+        "production_date",
+        "transmission_code",
+        "steering_side",
+        "THERMATIC_or_air_conditioning_option"
+      ]
+    },
+    {
+      "id": "VIN-LR-DISCOVERY-006",
+      "priority": "HIGH",
+      "identifier": "SALRA2AKXHA011263",
+      "canonical_model_id": "LAND_ROVER_DISCOVERY",
+      "questions": [
+        "Decode exact model year and confirm Discovery generation (L462) versus other Discovery platform.",
+        "Resolve engine family (Ingenium 2.0 versus 3.0 TD6/SDV6) and transmission code from VIN/EPC.",
+        "Identify air suspension, brake, transfer case, differential and electronic module variants."
+      ],
+      "blocking_fields": [
+        "model_year",
+        "platform",
+        "engine_code",
+        "gearbox_code",
+        "suspension_variant",
+        "driveline"
+      ]
+    },
+    {
+      "id": "FRAME-HONDA-GG7-007",
+      "priority": "MEDIUM",
+      "identifier": "GG7-3008589",
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "questions": [
+        "Honda Fit Shuttle GG7 manufacturer/model is now confirmed by official MLIT recall serial range GG7-3006716–3009388, which includes GG7-3008589.",
+        "Confirm exact grade, L15A engine suffix, CVT code and OEM component part numbers in Honda EPC.",
+        "Corroborate ADVICS front rotor 45251-SCC-900 against Honda EPC dimensions/application before retaining fitment."
+      ],
+      "blocking_fields": [
+        "grade",
+        "engine_suffix",
+        "transmission_code",
+        "Honda_EPC_part_numbers",
+        "brake_rotor_dimensions"
+      ]
+    },
+    {
+      "id": "FRAME-HONDA-ZE2-008",
+      "priority": "HIGH",
+      "identifier": "ZE2-1219160",
+      "canonical_model_id": "HONDA_INSIGHT",
+      "questions": [
+        "Honda official press/spec sources confirm DAA-ZE2 / LDA-MF6 1.339L / MF6 motor / CVT IMA architecture.",
+        "Confirm exact grade, battery/IPU pack, inverter, motor serial, CVT code and part numbers in Honda EPC.",
+        "Do not assume ZE2 and GP2 battery/IPU/motor assemblies are interchangeable merely because both use LDA-MF6/MF6 IMA family."
+      ],
+      "blocking_fields": [
+        "grade",
+        "IMA_battery_IPU",
+        "inverter",
+        "motor_serial",
+        "transaxle_code",
+        "EPC_interchange"
+      ]
+    },
+    {
+      "id": "FRAME-NISSAN-NT32-009",
+      "priority": "HIGH",
+      "identifier": "NT32-510858",
+      "canonical_model_id": "NISSAN_X_TRAIL",
+      "questions": [
+        "Nissan Japan 2018 official price/spec sheet distinguishes DBA-NT32 non-hybrid from DAA-HNT32 hybrid; HNT32 hybrid adds RM31 motor to MR20DD and uses Xtronic CVT.",
+        "Supplied frame prefix is NT32, not HNT32; keep RM31 motor, battery, inverter and hybrid control parts out of this sample unless full VIN/EPC proves HNT32.",
+        "Confirm NT32 exact production month, grade, market, drivetrain, MR20DD engine serial and CVT code in Nissan FAST/EPC."
+      ],
+      "blocking_fields": [
+        "production_date",
+        "grade",
+        "market",
+        "engine_serial",
+        "CVT_code",
+        "4WD_configuration"
+      ]
+    },
+    {
+      "id": "FRAME-TOYOTA-FJA300-010",
+      "priority": "CRITICAL",
+      "identifier": "FJA300-4057096",
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "questions": [
+        "Resolve full FJA300 frame in Toyota EPC to model code, destination, RHD/LHD, grade and production month.",
+        "Confirm F33A-FTV subvariant and 10-speed transmission code/assembly.",
+        "Resolve 5-seat/7-seat body, KDSS/AVS/air suspension, brake package, differential/transfer case and market-specific electronics.",
+        "MANN manufacturer catalogues list FJA300 3.3 Twin Turbo 4WD/F33A-FTV from 02/2022 for cabin filters CU25038 (Toyota OE 87139-60030) and CUK25038 (OE 87139-50110/87139-30110). Confirm exact frame build/grade/market and do not treat particulate and activated-carbon variants as interchangeable."
+      ],
+      "blocking_fields": [
+        "full_model_code",
+        "destination_market",
+        "engine_suffix",
+        "transmission_code",
+        "suspension_package",
+        "brake_package",
+        "differential_codes",
+        "cabin_filter_media_variant",
+        "Toyota_OE_application_confirmation"
+      ]
+    },
+    {
+      "id": "FRAME-HONDA-GP2-011",
+      "priority": "HIGH",
+      "identifier": "GP2-3121143",
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "questions": [
+        "Honda official Fit Shuttle factbook confirms GP2 hybrid uses LDA-MF6 1.339L engine and MF6 motor, 10kW / 100V; GG7 is separate L15A petrol.",
+        "Confirm GP2 battery/IPU, inverter, motor and CVT exact assembly by serial/grade EPC.",
+        "Do not transfer GG7 non-hybrid component fitments or assume full ZE2 hybrid assembly interchange."
+      ],
+      "blocking_fields": [
+        "production_date",
+        "grade",
+        "IMA_battery_IPU",
+        "inverter",
+        "motor_serial",
+        "transaxle_code"
+      ]
+    }
+  ],
+  "general_gates": [
+    "All OEM numbers and supersessions must be sourced from an exact market/grade/VIN EPC illustration or OEM parts bulletin.",
+    "Aftermarket cross-references must be independently corroborated by the manufacturer's own catalogue and must retain the exact application range.",
+    "Fitment status remains PENDING_REVIEW until independent source review; no part-number similarity, model-name match or image match may promote it.",
+    "Hybrid and EV parts require exact battery, motor, inverter, voltage class and control-module distinctions.",
+    "Image assets require source permission/licence and attribution metadata before ingestion."
+  ]
+}

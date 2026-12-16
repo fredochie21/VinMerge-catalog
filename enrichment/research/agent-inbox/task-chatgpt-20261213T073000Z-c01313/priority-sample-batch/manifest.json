@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "priority-sample-vehicle-components-20261215-b2",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "status": "RESEARCH_STAGING_REVIEWED_PENDING_INDEPENDENT_ACCEPTANCE",
+  "production_eligible": false,
+  "totals": {
+    "product_records": 16,
+    "part_number_references": 17,
+    "fitment_candidates": 16,
+    "verified_fitments": 0,
+    "commercially_cleared_photos": 0
+  },
+  "priority_vehicles": [
+    {
+      "vehicle": "BMW X5 E70 4.8i",
+      "vin": "WBAFE82080LJ52269",
+      "type": "FE82",
+      "engine": "N62N",
+      "scenario": "Eight timing-system identities across both banks; FE82 ECE 05/2007 EPC sample only; exact VIN build/supersession pending."
+    },
+    {
+      "vehicle": "Mercedes-Benz C230 Estate S204",
+      "vin": "WDD2042522F157989",
+      "type": "204.252",
+      "engine": "M272.921 candidate",
+      "scenario": "Front and rear LH/RH stabilizer links staged; exact S204 body/EPC and suspension-option applicability pending."
+    },
+    {
+      "vehicle": "Nissan Serena HFC26",
+      "type": "HFC26",
+      "engine": "MR20DD",
+      "transmission": "RE0F10F GR50 candidate",
+      "scenario": "CVT assembly remains donor/unit-tag candidate; oil filter, air-cleaner element and NGK spark plug staged."
+    }
+  ],
+  "limitations": [
+    "BMW: timing chain, guide rail and tensioner identities are sourced to Partsouq FE82 ECE 05/2007 EPC diagrams; model-level applicability only; exact supplied VIN build, market, production date and supersession remain unverified.",
+    "Mercedes: front-right stabilizer link is catalogued by CTR for C230 type 204252; front-left OE A2043203789 is identified as a front-left stabilizer link by Tecnorot/Orjin but exact 204.252 VIN and suspension-option applicability remain conditional.",
+    "Nissan: 310203VX0D / RE0F10F GR50 is corroborated by donor listings for HFC26/MR20DD/2WD, including 2012 and 2013 examples; Nissan EPC part-number mapping and donor unit tag remain to be independently checked.",
+    "All six products and references remain DRAFT/PENDING_REVIEW; all six fitments remain PENDING_REVIEW; none is exact-VIN verified or production eligible.",
+    "No commercially cleared exact-SKU photographs or WebP binaries are present. Filenames are reserved only; no image is represented as downloaded or processed.",
+    "BMW additions are not a complete overhaul kit; quantities, fasteners, gaskets, production range and supersession unresolved.",
+    "Mercedes rear-link application is W204 C-Class; exact S204 estate body and option-code fitment must be checked in EPC.",
+    "Nissan service identities are HFC26 Japan 05/2014 EPC sample; exact frame suffix/grade pending. NGK fitment conditional.",
+    "Nissan CVT assembly 310203VX0D remains an unverified donor/unit-tag candidate; no Nissan EPC mapping or physical tag confirmation obtained.",
+    "No exact-SKU photos downloaded. Tecnorot exact SKU image pages found but reuse rights uncleared; BMW/Nissan EPC entries are not product photos."
+  ],
+  "staged_component_ids": [
+    "BMW_X5_E70_FE82_TIMING_CHAIN_11317504468",
+    "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_11317533479",
+    "BMW_X5_E70_FE82_TIMING_CHAIN_TENSIONER_11311439552",
+    "MERCEDES_S204_204252_FRONT_STABILIZER_LINK_RH_2043203889",
+    "MERCEDES_S204_204252_FRONT_STABILIZER_LINK_LH_2043203789",
+    "NISSAN_SERENA_HFC26_MR20DD_CVT_ASSEMBLY_310203VX0D",
+    "BMW_X5_E70_FE82_TIMING_SLIDE_RAIL_BANK1_11317504471",
+    "BMW_X5_E70_FE82_TIMING_TENSIONER_RAIL_BANK1_11317533462",
+    "BMW_X5_E70_FE82_TIMING_TENSIONER_RAIL_BANK2_11317533483",
+    "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_BANK2_11317533489",
+    "BMW_X5_E70_FE82_TIMING_SLIDE_RAIL_BANK2_11317504475",
+    "MERCEDES_S204_204252_REAR_STABILIZER_LINK_LH_2043200589",
+    "MERCEDES_S204_204252_REAR_STABILIZER_LINK_RH_2043200489",
+    "NISSAN_SERENA_HFC26_MR20DD_OIL_FILTER_AY100NS004",
+    "NISSAN_SERENA_HFC26_MR20DD_AIR_CLEANER_ELEMENT_AY120NS00101",
+    "NISSAN_SERENA_HFC26_MR20DD_SPARK_PLUG_NGK_DILKAR7D11H"
+  ],
+  "identity_review": {
+    "secondary_research_review_complete": true,
+    "independent_acceptance": false,
+    "production_import_authorized": false
+  },
+  "review_disposition": {
+    "product_records": "All staged product identities remain DRAFT.",
+    "part_number_references": "All references remain PENDING_REVIEW.",
+    "fitment_candidates": "All fitment records remain PENDING_REVIEW.",
+    "exact_vin_verified": 0,
+    "production_eligible": 0,
+    "commercially_cleared_photos": 0,
+    "image_binaries_downloaded": 0,
+    "webp_derivatives_created": 0
+  },
+  "staging_bundle": "priority-sample-batch/component-library-batch-2.json"
+}

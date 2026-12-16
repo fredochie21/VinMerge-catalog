@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "phase8b-assembly-coverage-register-20261215",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "repository": "fredochie21/VinMerge-catalog",
+  "branch": "research/secondary-gpt-model-components-20261213",
+  "base_commit": "36f8c0520999f5aaa9695777f25df0a9d364f714",
+  "status": "INITIAL_SCOPE_REGISTER; ASSEMBLY_ENUMERATION_IN_PROGRESS",
+  "production_eligible": false,
+  "scope": {
+    "canonical_model_families": 14,
+    "identifiers": 14,
+    "reservation_models": [
+      "BMW_X1",
+      "MERCEDES_BENZ_C_CLASS",
+      "MERCEDES_BENZ_GLE",
+      "LAND_ROVER_DISCOVERY",
+      "HONDA_FIT_SHUTTLE",
+      "HONDA_INSIGHT",
+      "NISSAN_X_TRAIL",
+      "TOYOTA_LAND_CRUISER",
+      "BMW_X5"
+    ],
+    "phase8b_overlap": [
+      "BMW_X1_E84_VL32",
+      "BMW_X5_E70_FE82",
+      "NISSAN_SERENA_C26_HFC26"
+    ],
+    "phase8b_additions": [
+      "SUBARU_FORESTER_SH5",
+      "NISSAN_DUALIS_J10_KNJ10"
+    ]
+  },
+  "vehicles": [
+    {
+      "model": "BMW_X5_E70_FE82",
+      "name": "BMW X5 E70 4.8i",
+      "identifiers": [
+        "WBAFE82080LJ52269"
+      ],
+      "engine": "N62N type-code candidate",
+      "groups": [
+        "Engine / short engine",
+        "Engine block and crankcase",
+        "Cylinder head and valvetrain",
+        "Timing chain — cylinders 1–4",
+        "Timing chain — cylinders 5–8",
+        "Lubrication / oil pump / oil filter",
+        "Oil cooler and oil lines",
+        "Cooling / water pump / thermostat / hoses",
+        "Intake / exhaust",
+        "Fuel delivery",
+        "Transmission and transfer case",
+        "Front/rear axle and suspension",
+        "Steering",
+        "Front/rear brakes",
+        "Body / glazing / trim",
+        "Electrical / engine management",
+        "HVAC"
+      ],
+      "status": "PARTIAL_GROUP_ENUMERATION",
+      "sources": [
+        "https://www.realoem.com/bmw/enUS/partgrp?id=FE82-EUR---E70-BMW-X5+4.8i&mg=11",
+        "https://www.realoem.com/bmw/enUS/showparts?diagId=11_3267&id=FE83-USA---E70-BMW-X5+4.8i",
+        "https://www.realoem.com/bmw/enUS/showparts?diagId=11_3268&id=FE83-USA-02-2008-E70-BMW-X5_48i",
+        "https://partsouq.com/en/catalog/genuine/unit?c=BMW&cid=208053&q=&ssd=%24%2AKwG9iZiz_LnmvOXX5PviieXx0dbI8e3o_7O_q_33yfOt6eDv9OLmvrmrpK397uKy-v6tvrmq8vD8y636sa20q7m40bm_5ujm8vD86_nO8qmg-v708_T2-evh4rW0oc_1q-Xm6qur0vKetrrOorcjMs-T6uQAAAABBFOAO%24&uid=1058759113&vid=301797197"
+      ],
+      "notes": "RealOEM timing pages show FE83 USA and 2008 variants; PartSouq oil cooler shows FE82 ECE/RHD 05/2007. Exact target VIN production/market build not yet matched."
+    },
+    {
+      "model": "MERCEDES_BENZ_C_CLASS_204252",
+      "name": "Mercedes-Benz C230 Estate S204",
+      "identifiers": [
+        "WDD2042522F157989"
+      ],
+      "engine": "M272.921 candidate",
+      "groups": [
+        "Engine / crankcase / cylinder head / timing",
+        "Lubrication and filtration",
+        "Cooling",
+        "Intake / fuel / exhaust",
+        "Automatic transmission (data-card ID required)",
+        "Front axle / suspension",
+        "Rear axle / suspension",
+        "Steering hydraulics",
+        "Front/rear brakes",
+        "Body / doors / tailgate / glazing",
+        "Electrical / SAM / sensors",
+        "HVAC"
+      ],
+      "status": "PARTIAL_GROUP_ENUMERATION",
+      "sources": [
+        "https://partsouq.com/en/catalog/genuine/diagram?c=MB201810&number=A2044604124&ssd=%24%2AKwESJjcucxRIf2N7R24TBEpefnlnFhkUFQcoG1NVZmhlbFh7CQQdYGAUFxQVEBRNRlkUX1BCSGFdBg9VUU5USksMA0tHW01JEhESFRUTBAhbBAgCGwQFDANLT1tNSRFndQUMA0VKW01JFhN3BQwDUEdbTUkRA1sAAAAAaPB2AA%3D%3D%24&vid=0",
+        "https://partsouq.com/en/catalog/genuine/diagram?c=MB201810&number=A0002702600&ssd=%24%2AKwHxxdTFrKeOj_W3gqXTwam9nZqE9fr39uTi7auCvua14P-p7_jk7-Cop-H45_WqoLr28Ofo4bGm5aC2qu_gqK_h-Of23Meq7-CmquH45_Goxarv4LOn4fjn9rjpAAAAADjh42A%3D%24"
+      ],
+      "notes": "PartSouq identifies C STATION WAGON 204.252 / M272.921. Steering diagram mapped. Suspension diagrams and exact data-card options remain open."
+    },
+    {
+      "model": "MERCEDES_BENZ_C_CLASS_203046",
+      "name": "Mercedes-Benz C-Class W203 C180 Kompressor",
+      "identifiers": [
+        "WDC2030462R214232"
+      ],
+      "engine": "M271.946 candidate",
+      "groups": [
+        "Engine",
+        "Lubrication / filtration",
+        "Cooling",
+        "Intake / fuel / exhaust",
+        "Transmission",
+        "Axles / suspension",
+        "Steering",
+        "Brakes",
+        "Body / electrical / HVAC"
+      ],
+      "status": "NOT_ENUMERATED"
+    },
+    {
+      "model": "MERCEDES_BENZ_GLE_W166_166075",
+      "name": "Mercedes-AMG GLE 63 S W166",
+      "identifiers": [
+        "WDC1660752A848050"
+      ],
+      "engine": "M157.982 type-code candidate",
+      "groups": [
+        "Engine",
+        "Lubrication",
+        "Cooling / charge-air",
+        "Fuel / induction / exhaust",
+        "Transmission / transfer case",
+        "Axles / suspension",
+        "Steering",
+        "Brakes (Teves/carbon-ceramic options)",
+        "Body",
+        "Electrical / HVAC"
+      ],
+      "status": "NOT_ENUMERATED"
+    },
+    {
+      "model": "LAND_ROVER_DISCOVERY_L462",
+      "name": "Land Rover Discovery 5 L462",
+      "identifiers": [
+        "SALRA2AKXHA011263"
+      ],
+      "engine": "VIN descriptor suggests 306DT diesel; exact engine build pending",
+      "groups": [
+        "Engine / timing",
+        "Lubrication",
+        "Cooling",
+        "Fuel / injection",
+        "Turbo / charge-air",
+        "Transmission / transfer case",
+        "Front/rear suspension",
+        "Steering",
+        "Brakes",
+        "Body / chassis",
+        "Electrical / ADAS",
+        "HVAC"
+      ],
+      "status": "NOT_ENUMERATED"
+    },
+    {
+      "model": "HONDA_FIT_SHUTTLE_GG7",
+      "name": "Honda Fit Shuttle GG7 petrol",
+      "identifiers": [
+        "GG7-3008589"
+      ],
+      "engine": "L15A candidate",
+      "groups": [
+        "Engine",
+        "Lubrication",
+        "Cooling",
+        "Fuel / intake / exhaust",
+        "Transmission",
+        "Front/rear suspension",
+        "Steering",
+        "Brakes",
+        "Body",
+        "Electrical / HVAC"
+      ],
+      "status": "NOT_ENUMERATED"
+    },
+    {
+      "model": "HONDA_FIT_SHUTTLE_GP2",
+      "name": "Honda Fit Shuttle GP2 hybrid",
+      "identifiers": [
+        "GP2-3121143"
+      ],
+      "engine": "LDA-MF6 / IMA architecture; exact grade pending",
+      "groups": [
+        "Engine",
+        "IMA motor / IPU / battery",
+        "Inverter / cooling",
+        "CVT/transaxle",
+        "Lubrication",
+        "Cooling",
+        "Fuel / intake / exhaust",
+        "Axles / suspension",
+        "Steering",
+        "Brakes",
+        "Body / electrical / HVAC"
+      ],
+      "status": "NOT_ENUMERATED"
+    },
+    {
+      "model": "HONDA_INSIGHT_ZE2",
+      "name": "Honda Insight ZE2",
+      "identifiers": [
+        "ZE2-1219160"
+      ],
+      "engine": "LDA-MF6 / IMA architecture",
+      "groups": [
+        "Engine",
+        "IMA motor / IPU / battery",
+        "Inverter / cooling",
+        "CVT/transaxle",
+        "Lubrication",
+        "Cooling",
+        "Fuel / intake / exhaust",
+        "Axles / suspension",
+        "Steering",
+        "Brakes",
+        "Body / electrical / HVAC"
+      ],
+      "status": "NOT_ENUMERATED"
+    },
+    {
+      "model": "NISSAN_XTRAIL_T32_NT32",
+      "name": "Nissan X-Trail T32 NT32",
+      "identifiers": [
+        "NT32-510858"
+      ],
+      "engine": "MR20DD 4WD candidate",
+      "groups": [
+        "Engine / gasket / timing",
+        "Lubrication",
+        "Cooling",
+        "Intake / fuel / exhaust",
+        "CVT / transmission",
+        "Transfer / propeller shaft",
+        "Front/rear axle",
+        "Suspension / steering",
+        "Front/rear brakes",
+        "Body",
+        "Electrical / HVAC"
+      ],
+      "status": "NOT_ENUMERATED"
+    },
+    {
+      "model": "TOYOTA_LAND_CRUISER_300_FJA300",
+      "name": "Toyota Land Cruiser 300 FJA300",
+      "identifiers": [
+        "FJA300-4057096"
+      ],
+      "engine": "F33A-FTV 3.3 twin-turbo candidate",
+      "groups": [
+        "Engine / timing",
+        "Lubrication",
+        "Cooling / charge-air",
+        "Fuel / injection / exhaust",
+        "Transmission / transfer case",
+        "Front/rear axle / suspension",
+        "Steering",
+        "Brakes",
+        "Body / frame",
+        "Electrical / ADAS / HVAC"
+      ],
+      "status": "NOT_ENUMERATED"
+    },
+    {
+      "model": "BMW_X1_E84_VL32",
+      "name": "BMW X1 E84 sDrive18i",
+      "identifiers": [
+        "WBAVL32020VN78595"
+      ],
+      "engine": "N46 family; engine suffix unresolved",
+      "groups": [
+        "Engine / timing",
+        "Lubrication",
+        "Cooling",
+        "Intake / fuel / exhaust",
+        "Transmission (option/build-dependent)",
+        "Front/rear axle / suspension",
+        "Steering",
+        "Brakes",
+        "Body / electrical / HVAC"
+      ],
+      "status": "PHASE8B_IDENTITY_INPUT_PENDING_ASSEMBLY_RESEARCH",
+      "coordination": "Use Phase 8B PR #26 vehicle profile as identity input; no profile edits."
+    },
+    {
+      "model": "SUBARU_FORESTER_SH5",
+      "name": "Subaru Forester SH5",
+      "identifiers": [
+        "SH5-044812"
+      ],
+      "engine": "EJ20 branch (NA/turbo unresolved)",
+      "groups": [
+        "Engine / timing",
+        "Lubrication",
+        "Cooling",
+        "Turbo/charge-air where fitted",
+        "Fuel / intake / exhaust",
+        "5MT or 4AT (unresolved)",
+        "AWD centre differential / transfer",
+        "Front/rear suspension",
+        "Steering",
+        "Brakes",
+        "Body / electrical / HVAC"
+      ],
+      "status": "PHASE8B_IDENTITY_INPUT_PENDING_ASSEMBLY_RESEARCH",
+      "coordination": "Use Phase 8B PR #26 profile; do not infer turbo/gearbox from SH5 alone."
+    },
+    {
+      "model": "NISSAN_SERENA_C26_HFC26",
+      "name": "Nissan Serena C26 HFC26",
+      "identifiers": [
+        "HFC26-220039"
+      ],
+      "engine": "MR20DD S-HYBRID/2WD branch subject to exact frame grade",
+      "groups": [
+        "Engine / gasket / cylinder block / head",
+        "Timing / valvetrain",
+        "Lubrication / oil filter",
+        "Cooling / water pump / thermostat / radiator / inverter cooling",
+        "Intake / fuel / exhaust",
+        "Ignition / sensors / ECU",
+        "CVT / transmission (exact unit unassigned)",
+        "Front/rear axle / suspension",
+        "Steering",
+        "Front/rear brakes",
+        "Body / doors / glazing",
+        "Electrical / S-HYBRID",
+        "HVAC"
+      ],
+      "status": "PARTIAL_GROUP_ENUMERATION",
+      "sources": [
+        "https://partsouq.com/en/catalog/genuine/vehicle?c=NISSAN201809&cid=&q=&ssd=%24%2AKwFeantBWi4ZJgE7BUVAXAYSMjUrWlVYWUtkVx8ZKiQpIBQ3RUhRLFxZW15YWyN2CWQSGwMPLBZIAUEZHU49KzktIEhEF1ZVBQlIUU4nOkoZGUofT1BJL19cShkZQgobSFFdWEZKUFoFVjZIWjM6SEQXCXghP1hbKClIRBcIeF46LklAT143fWx0QipEOE5BSF1qfmQ6OUg2EQAAAADjWVMa%24&vid=0",
+        "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=110604BB0C&ssd=%24%2AKwGnk4KJo_j9xsXb3OSnj__ry8zSo6yhoLKdrubg093Q2e3OvLGo1aWioqOkp9OO8p3r4vr21e-x-Ljg5LfE0sDU2bG97q-s_PCxqLfew7Pg4LPmtqmw1qals-Dgu_Pisaikob-zqaP8r8-xo8rDsb3u8IHYxqGi0dCxve7xgafD17C5tqfOhJWNutO8wbe4saSTh53DwLHP6AAAAABcIxox%24"
+      ],
+      "notes": "PartSouq HFC26 2012–2016 Japan catalogue lists five major categories and 101A–276A engine/fuel diagrams; target frame and grade selection remain pending."
+    },
+    {
+      "model": "NISSAN_DUALIS_J10_KNJ10",
+      "name": "Nissan Dualis KNJ10",
+      "identifiers": [
+        "KNJ10-200123"
+      ],
+      "engine": "MR20DE / 4WD / CVT-M6 model-level only",
+      "groups": [
+        "Engine / timing",
+        "Lubrication",
+        "Cooling",
+        "Intake / fuel / exhaust",
+        "CVT / transfer",
+        "Front/rear axle / suspension",
+        "Steering",
+        "Brakes",
+        "Body",
+        "Electrical / HVAC"
+      ],
+      "status": "PHASE8B_IDENTITY_INPUT_PENDING_ASSEMBLY_RESEARCH",
+      "coordination": "Use Phase 8B PR #26 profile as identity input; exact CVT assembly not assigned."
+    }
+  ],
+  "controls": {
+    "vehicle_identity_is_not_exact_build": true,
+    "assembly_group_status_is_not_component_fitment": true,
+    "unknown_groups_are_not_marked_complete": true,
+    "phase8b_worker_branch_not_modified": true,
+    "shared_gap_ledger_not_modified": true,
+    "production_eligible": false
+  },
+  "next_steps": [
+    "Complete diagram group discovery for the three priority configurations.",
+    "Resolve exact vehicle build data and diagram year/market filters before promoting callout mappings.",
+    "Enumerate remaining reserved configurations in model batches while avoiding Phase 8B identity work.",
+    "Add component product/reference records in deduplicated batches of 25; diagram map rows without canonical IDs remain unregistered candidates."
+  ]
+}

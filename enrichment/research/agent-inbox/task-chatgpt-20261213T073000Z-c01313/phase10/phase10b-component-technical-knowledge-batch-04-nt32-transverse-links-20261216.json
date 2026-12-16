@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "phase10b-component-technical-knowledge-batch-04-nt32-transverse-links-20261216",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "base_commit": "f7297ac3af1eab31ad41f3e55dec44c841c3cfbe",
+  "status": "RESEARCH_ONLY_INDEPENDENT_REVIEW_REQUIRED",
+  "production_eligible": false,
+  "records": [
+    {
+      "record_id": "CTK-NISSAN-NT32-MR20DD-FRONT-TRANSVERSE-LINK-RH-545004CA0A",
+      "canonical_part_id": "NISSAN_XTRAIL_T32_NT32_MR20DD_FRONT_TRANSVERSE_LINK_RH_545004CA0A",
+      "source_candidate_id": "P10-NT32-545004CA0A",
+      "component": {
+        "manufacturer": "Nissan",
+        "name": "Front right transverse link / lower control arm assembly",
+        "oe_part_numbers": [
+          "54500-4CA0A"
+        ],
+        "aftermarket_references": [
+          {
+            "manufacturer": "CTR",
+            "reference": "CQ0845R",
+            "type": "front lower right control arm",
+            "scope": "CTR T32 catalogue cross-reference; exact vehicle/drive/grade to confirm."
+          },
+          {
+            "manufacturer": "SIDEM",
+            "reference": "41671R",
+            "type": "front right transverse control arm with ball joint",
+            "scope": "SIDEM T32 04/2014 onward catalogue cross-reference."
+          },
+          {
+            "manufacturer": "CTR",
+            "reference": "CB0332",
+            "type": "front lower ball joint",
+            "scope": "CTR lists OE 54500-4CA0A/54501-4CA0A; not evidence that Nissan services the ball joint separately from the complete link."
+          }
+        ]
+      },
+      "applicability": {
+        "vehicle_family": "Nissan X-Trail T32 / NT32 MR20DD",
+        "target_configuration": "NT32 MR20DD 4WD; exact 2-row/3-row, market and gearbox still open",
+        "status": "CATALOGUE_FAMILY_ONLY",
+        "limitations": [
+          "PartSouq MR20DD catalogue example lists 54500-4CA0A as RH transverse link for a 2-row 4WD M-CVT European LHD variant.",
+          "Nissan 2015 T32 workshop manual describes the MR20DD front transverse-link inspection, but this does not prove exact fitment for the target NT32 3-row/6MT or market.",
+          "No exact VIN fitment is asserted."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Supports the lower front suspension and connects the wheel/steering-knuckle area to the front suspension member while allowing controlled wheel movement.",
+        "location": "Front axle, right side, lower transverse link between the front suspension member/subframe and steering knuckle; carries the outer ball joint and inner bushings.",
+        "failure_symptoms": [
+          "Front-suspension noise, shake, vibration, shimmy, judder or poor ride/handling may occur, but Nissan's NVH chart lists multiple possible front-axle causes; none is unique to this link.",
+          "Visible damage includes a torn ball-joint boot, grease leakage, cracked/deformed link or bushing, and detectable joint play."
+        ],
+        "common_causes": [
+          "Ball-joint wear or loss of lubrication after boot damage.",
+          "Cracked/deformed transverse link or deteriorated bushing.",
+          "Excessive ball-joint swing torque or axial end play."
+        ],
+        "owner_checks": [
+          "Have the vehicle inspected if front-end noise, vibration or unstable handling develops.",
+          "Do not assume the arm is faulty from noise alone; a workshop must inspect the joint, bushings, wheel alignment and adjacent suspension parts."
+        ]
+      },
+      "mechanic_mode": {
+        "purpose_and_operation": "The transverse link locates the lower front wheel assembly and transfers suspension loads through its inner bushings and outer ball joint.",
+        "location": "Front lower suspension, right-hand side.",
+        "failure_symptoms_and_causes": [
+          {
+            "symptom": "Front-suspension noise/shake/vibration/shimmy/judder/poor handling",
+            "cause": "Nissan NVH chart identifies multiple front suspension/axle causes; symptom is non-specific and requires component isolation.",
+            "evidence_scope": "Nissan T32 MR20DD FSU NVH chart."
+          },
+          {
+            "symptom": "Excessive ball-joint movement or looseness",
+            "cause": "Joint wear, boot damage/grease loss, or link deformation; Nissan specifies replacement of the transverse link assembly if swing torque or axial end play is outside standard.",
+            "evidence_scope": "Nissan T32 MR20DD FSU-18."
+          }
+        ],
+        "diagnostic_checks": [
+          "Inspect transverse link and bushing for deformation, cracks or damage.",
+          "Inspect ball-joint boot for cracks/damage and grease leakage.",
+          "Move the ball stud at least ten times by hand and confirm smooth movement without binding.",
+          "Measure ball-joint swing torque with a spring balance at the specified cutout; compare only with the exact T32 FSU-24 standard.",
+          "Check axial end play; if swing torque or end play exceeds the applicable standard, replace the transverse-link assembly per Nissan procedure.",
+          "After replacement, check wheel alignment and adjust steering-angle-sensor neutral position per the applicable BRC procedure."
+        ],
+        "fault_codes": [],
+        "related_replacement_components": [
+          "NISSAN_XTRAIL_T32_NT32_MR20DD_FRONT_TRANSVERSE_LINK_LH_545014CA0A",
+          "ball-joint boot and ball-joint assembly (catalogue cross-reference only; Nissan procedure directs complete transverse-link replacement if out of standard)",
+          "inner transverse-link bushings",
+          "front stabilizer link and stabilizer bar (inspect for adjacent wear/noise)"
+        ],
+        "required_tools": [
+          "Vehicle lift and approved support equipment",
+          "Spring balance for ball-joint swing-torque measurement",
+          "Wheel-alignment equipment",
+          "Nissan CONSULT or equivalent capable of steering-angle sensor neutral-position procedure"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [
+          "Use exact EPC-selected mounting hardware and inspect bushings/boot; final tightening conditions must follow the exact Nissan manual and vehicle loading position."
+        ],
+        "calibration_relearn": [
+          "After installation, Nissan T32 FSU-18 directs wheel-alignment inspection and steering-angle-sensor neutral-position adjustment per BRC-99."
+        ],
+        "evidence_gaps": [
+          "No numeric swing-torque or axial-end-play threshold copied; read exact FSU-24 revision for target vehicle.",
+          "No torque values, removal/installation sequence or labour time populated.",
+          "Aftermarket catalogue cross-references do not prove exact target NT32 grade/market fitment."
+        ]
+      },
+      "evidence": [
+        "SRC-NT32-FSU-ESM",
+        "SRC-NT32-EPC",
+        "SRC-NT32-AFTERMARKET"
+      ]
+    },
+    {
+      "record_id": "CTK-NISSAN-NT32-MR20DD-FRONT-TRANSVERSE-LINK-LH-545014CA0A",
+      "canonical_part_id": "NISSAN_XTRAIL_T32_NT32_MR20DD_FRONT_TRANSVERSE_LINK_LH_545014CA0A",
+      "source_candidate_id": "P10-NT32-545014CA0A",
+      "component": {
+        "manufacturer": "Nissan",
+        "name": "Front left transverse link / lower control arm assembly",
+        "oe_part_numbers": [
+          "54501-4CA0A"
+        ],
+        "aftermarket_references": [
+          {
+            "manufacturer": "CTR",
+            "reference": "CQ0845L",
+            "type": "front lower left control arm",
+            "scope": "CTR T32 catalogue cross-reference; exact vehicle/drive/grade to confirm."
+          },
+          {
+            "manufacturer": "SIDEM",
+            "reference": "41670R",
+            "type": "front left transverse control arm with ball joint",
+            "scope": "SIDEM T32 04/2014 onward catalogue cross-reference."
+          },
+          {
+            "manufacturer": "CTR",
+            "reference": "CB0332",
+            "type": "front lower ball joint",
+            "scope": "CTR lists OE 54500-4CA0A/54501-4CA0A; not evidence that Nissan services the ball joint separately from the complete link."
+          }
+        ]
+      },
+      "applicability": {
+        "vehicle_family": "Nissan X-Trail T32 / NT32 MR20DD",
+        "target_configuration": "NT32 MR20DD 4WD; exact 2-row/3-row, market and gearbox still open",
+        "status": "CATALOGUE_FAMILY_ONLY",
+        "limitations": [
+          "PartSouq MR20DD catalogue example lists 54501-4CA0A as LH transverse link for a 2-row 4WD M-CVT European LHD variant.",
+          "Nissan 2015 T32 workshop manual describes MR20DD transverse-link inspection; exact target NT32 grade/market not proven.",
+          "No exact VIN fitment is asserted."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Supports the lower left front suspension and locates the wheel/knuckle relative to the front suspension member while allowing suspension articulation.",
+        "location": "Front axle, left side, lower transverse link between the front suspension member/subframe and steering knuckle.",
+        "failure_symptoms": [
+          "Front-suspension noise, shake, vibration, shimmy, judder or poor handling can have several possible causes; they do not identify the left transverse link by themselves.",
+          "Physical findings include torn ball-joint boot, grease leakage, cracked/deformed link or bushing, or measurable joint play."
+        ],
+        "common_causes": [
+          "Ball-joint wear or loss of lubrication after boot damage.",
+          "Cracked/deformed transverse link or deteriorated bushing.",
+          "Swing torque or axial end play outside Nissan specification."
+        ],
+        "owner_checks": [
+          "Have front suspension noise or handling changes inspected by a qualified workshop.",
+          "Do not order the left link solely from a symptom description; confirm the side and inspect both front suspension corners."
+        ]
+      },
+      "mechanic_mode": {
+        "purpose_and_operation": "Lower front suspension locating link with inner bushings and outer ball joint; controls wheel path under steering and suspension movement.",
+        "location": "Front lower suspension, left-hand side.",
+        "failure_symptoms_and_causes": [
+          {
+            "symptom": "Front-suspension noise/shake/vibration/shimmy/judder/poor handling",
+            "cause": "Nissan's T32 NVH chart lists multiple possible causes; symptom alone is insufficient for diagnosis.",
+            "evidence_scope": "Nissan T32 MR20DD FSU NVH chart."
+          },
+          {
+            "symptom": "Ball-joint boot damage, grease leakage, binding or excessive end play",
+            "cause": "Physical joint/boot damage or wear; Nissan directs complete transverse-link replacement if swing torque or axial end play exceeds standard.",
+            "evidence_scope": "Nissan T32 MR20DD FSU-18."
+          }
+        ],
+        "diagnostic_checks": [
+          "Inspect link and bushing for deformation, cracks or damage.",
+          "Inspect ball-joint boot for cracks and grease leakage.",
+          "Move the ball stud at least ten times by hand; check smooth movement and absence of binding.",
+          "Measure swing torque with a spring balance and axial end play against the target vehicle's FSU-24 specifications.",
+          "Replace the complete transverse link if Nissan's applicable swing-torque or axial-end-play standard is exceeded.",
+          "After installation, perform wheel-alignment inspection and steering-angle-sensor neutral-position adjustment per Nissan procedure."
+        ],
+        "fault_codes": [],
+        "related_replacement_components": [
+          "NISSAN_XTRAIL_T32_NT32_MR20DD_FRONT_TRANSVERSE_LINK_RH_545004CA0A",
+          "ball-joint boot/ball-joint cross-reference only; OEM serviceability must be checked",
+          "inner transverse-link bushings",
+          "front stabilizer link and stabilizer bar"
+        ],
+        "required_tools": [
+          "Vehicle lift and approved support equipment",
+          "Spring balance",
+          "Wheel-alignment equipment",
+          "Nissan CONSULT or equivalent for steering-angle sensor neutral-position adjustment"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [
+          "Use exact EPC-selected mounting hardware; final tightening must follow Nissan procedure at the prescribed vehicle position and load condition."
+        ],
+        "calibration_relearn": [
+          "After installation, check wheel alignment and adjust steering-angle-sensor neutral position according to Nissan T32 BRC-99."
+        ],
+        "evidence_gaps": [
+          "No numeric swing-torque/end-play values copied; exact FSU-24 specification must be read for the target build.",
+          "No torque values, installation steps or labour time populated.",
+          "Aftermarket catalogue references are not exact-VIN fitment proof."
+        ]
+      },
+      "evidence": [
+        "SRC-NT32-FSU-ESM",
+        "SRC-NT32-EPC",
+        "SRC-NT32-AFTERMARKET"
+      ]
+    }
+  ],
+  "source_register": [
+    {
+      "source_id": "SRC-NT32-FSU-ESM",
+      "publisher": "Nissan T32 Service Manual, Section FSU",
+      "reference": "2015 X-Trail T32 MR20DD Front Suspension, FSU-7 and FSU-18",
+      "url": "https://www.jdmfsm.info/Auto/Japan/Nissan/X-Trail/T32%20X-Trail%20%282015%29/2015%20X-Trail%20T32%20Service%20Manual/FSU.pdf",
+      "authority": "authoritative_secondary",
+      "claims": [
+        "Nissan describes transverse-link/bushing visual inspection, ball-joint boot inspection, swing-torque and axial-end-play checks.",
+        "If swing torque or axial end play exceeds standard, replace transverse link assembly.",
+        "After installation, check wheel alignment and adjust steering-angle-sensor neutral position."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-NT32-EPC",
+      "publisher": "PartSouq Nissan EPC mirror",
+      "reference": "Nissan X-Trail T32 MR20DD EA6 2-row 4WD M-CVT front suspension member",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=7&q=",
+      "authority": "secondary",
+      "claims": [
+        "Lists 54500-4CA0A RH and 54501-4CA0A LH transverse links in a specific MR20DD 2-row 4WD M-CVT Europe LHD catalogue example.",
+        "Exact target grade/market/gearbox must be resolved."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-NT32-AFTERMARKET",
+      "publisher": "CTR and SIDEM manufacturer catalogues",
+      "reference": "Nissan X-Trail T32 front suspension cross references",
+      "url": "https://ctr-cdn2-e7f6e5bugjh6gfc0.z01.azurefd.net/aftermarket/files/9ca774fd8e539b5b15be693178f4f3ca.pdf",
+      "authority": "primary",
+      "claims": [
+        "CTR CQ0845R/L and SIDEM 41671R/41670R are listed as front lower control-arm cross-references to OE 54500-4CA0A/54501-4CA0A.",
+        "CTR CB0332 is listed as a ball-joint cross-reference; separate serviceability is not inferred."
+      ],
+      "licence_status": "internal_reference_only"
+    }
+  ],
+  "controls": {
+    "existing_phase10_candidate_rows_reused": [
+      "P10-NT32-545004CA0A",
+      "P10-NT32-545014CA0A"
+    ],
+    "new_duplicate_candidates": 0,
+    "new_product_rows": 0,
+    "new_fitment_rows": 0,
+    "torque_values": 0,
+    "installation_procedures": 0,
+    "exact_vin_fitment": false
+  }
+}

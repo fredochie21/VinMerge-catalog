@@ -1,0 +1,544 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "phase10b-component-technical-knowledge-batch-01-20261216",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "base_commit": "33596b0c1f3a1040738587e7a3b040a6548a02c7",
+  "status": "RESEARCH_ONLY_INDEPENDENT_REVIEW_REQUIRED",
+  "production_eligible": false,
+  "target": "100 component-level technical knowledge records",
+  "checkpoint": {
+    "previous_phase10_candidate_rows_preserved": 24,
+    "new_technical_knowledge_records": 5,
+    "canonical_product_records_added": 0,
+    "fitment_records_added": 0
+  },
+  "records": [
+    {
+      "record_id": "CTK-BMW-E70-N62-TIMING-CHAIN-11317504468",
+      "canonical_part_id": "BMW_X5_E70_FE82_TIMING_CHAIN_11317504468",
+      "identity_status": "PREVIOUSLY_REVIEWED_IDENTITY_ONLY",
+      "component": {
+        "manufacturer": "BMW",
+        "name": "Camshaft timing chain",
+        "oe_part_numbers": [
+          "11317504468"
+        ],
+        "aftermarket_references": [
+          {
+            "manufacturer": "INA / Schaeffler",
+            "reference": "11317504468.INAk2",
+            "type": "two-bank timing-chain overhaul kit",
+            "scope": "Kit-level reference only; includes two timing chains and related rails/tensioners; not a standalone-chain interchange confirmation."
+          }
+        ]
+      },
+      "applicability": {
+        "vehicle_family": "BMW X5 E70 4.8i FE82",
+        "target_identifier": "WBAFE82080LJ52269",
+        "engine_code_candidate": "N62N",
+        "status": "MODEL_AND_ADJACENT_EPC_SAMPLE_ONLY",
+        "limitations": [
+          "Existing identity evidence is FE82 ECE 05/2007 adjacent-VIN catalogue evidence, not the target VIN build.",
+          "BMW N62 training and N62/N62TU repair references are architecture/workshop cross-references only; N62N-specific procedure and exact part applicability remain unverified.",
+          "Do not widen this to E70 4.8i generally or assume all N62/N62TU procedures apply to N62N."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Transfers crankshaft rotation to the camshafts so valve opening and closing remain synchronized with piston movement.",
+        "location": "Inside the front timing case, running from the crankshaft drive to the camshaft/VANOS drive for each cylinder bank.",
+        "failure_symptoms": [],
+        "symptom_status": "No N62N-specific symptom set was established from the accepted sources. Do not present startup rattle, rough running or a DTC as proof that this chain has failed.",
+        "owner_action": "If abnormal timing-area noise, warning lights or engine running problems occur, stop treating the symptom as a parts diagnosis and arrange professional mechanical timing and lubrication checks."
+      },
+      "mechanic_mode": {
+        "system_description": "BMW N62 training material describes one toothed camshaft drive chain per cylinder bank and a separate roller chain for the oil pump. The oil-pump chain must not be conflated with the camshaft chains.",
+        "installation_location": "Front timing case; crankshaft sprocket to camshaft/VANOS sprockets, both banks.",
+        "failure_mechanisms": [
+          {
+            "mechanism": "Chain wear/elongation",
+            "evidence_status": "GENERAL_MECHANICAL_FAILURE_MODE_NOT_CONFIRMED_FOR_TARGET_N62N"
+          },
+          {
+            "mechanism": "Guide or tensioning-rail damage leading to loss of controlled chain path",
+            "evidence_status": "INSPECTABLE_FAILURE_MODE; TARGET_N62N_PREVALENCE_NOT_ESTABLISHED"
+          },
+          {
+            "mechanism": "Insufficient lubrication/oil supply to hydraulic tensioning and chain lubrication points",
+            "evidence_status": "BMW N62 training confirms oil-fed tensioning/guide features; target-specific failure diagnosis not established"
+          }
+        ],
+        "diagnostic_checks": [
+          "Read and preserve DME fault memory and freeze-frame data; no specific DTC list is asserted by this record.",
+          "Inspect accessible timing-chain guides/rails for cracking, missing material, abnormal wear and oil-feed obstruction using the correct N62N workshop access procedure.",
+          "Verify mechanical camshaft timing with the exact BMW N62N timing-check procedure and its specified locking/setting tools; do not substitute N62/N62TU tool references without confirmation.",
+          "Check engine oil level, oil condition and measured oil pressure/oil supply using the N62N specification; the older N62 training pressure figures are not accepted as N62N limits.",
+          "Inspect sprocket teeth, chain condition, tensioning rails and tensioner as a system; a single noisy component must not be presumed failed."
+        ],
+        "fault_codes": [],
+        "related_replacement_components": [
+          "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_11317533479",
+          "BMW_X5_E70_FE82_TIMING_CHAIN_TENSIONER_11311439552",
+          "11317533462 bank 1 tensioning rail (kit listing; identity/applicability not separately accepted)",
+          "11317504471 bank 1 upper slide rail (kit listing; identity/applicability not separately accepted)",
+          "11317533489 bank 2 guide rail (kit listing; identity/applicability not separately accepted)",
+          "11317504475 bank 2 upper slide rail (kit listing; identity/applicability not separately accepted)",
+          "11217528438 crankshaft sprocket (kit listing; identity/applicability not separately accepted)"
+        ],
+        "required_tools": [],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [],
+        "calibration_relearn": [],
+        "evidence_gaps": [
+          "No N62N-specific BMW workshop repair procedure, timing tolerance, DTC table, torque data, replacement interval or labour time verified.",
+          "INA reference is a kit-level aftermarket listing; no standalone INA chain part number verified.",
+          "Do not import the older N62 training's oil pressure thresholds as N62N values."
+        ]
+      },
+      "evidence": [
+        "SRC-BMW-N62-TRAINING",
+        "SRC-BMW-N62-REPAIR",
+        "SRC-BMW-FE82-EPC",
+        "SRC-INA-N62-KIT"
+      ]
+    },
+    {
+      "record_id": "CTK-BMW-E70-N62-TIMING-GUIDE-11317533479",
+      "canonical_part_id": "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_11317533479",
+      "identity_status": "PREVIOUSLY_REVIEWED_IDENTITY_ONLY",
+      "component": {
+        "manufacturer": "BMW",
+        "name": "Timing-chain guide rail, bank 1–4",
+        "oe_part_numbers": [
+          "11317533479"
+        ],
+        "aftermarket_references": [
+          {
+            "manufacturer": "INA / Schaeffler",
+            "reference": "11317504468.INAk2",
+            "type": "two-bank timing-chain overhaul kit",
+            "scope": "Kit contents list OE 11317533479 as bank 1 guide rail; no separately catalogued aftermarket guide-rail number verified."
+          }
+        ]
+      },
+      "applicability": {
+        "vehicle_family": "BMW X5 E70 4.8i FE82",
+        "target_identifier": "WBAFE82080LJ52269",
+        "engine_code_candidate": "N62N",
+        "status": "MODEL_AND_ADJACENT_EPC_SAMPLE_ONLY",
+        "limitations": [
+          "FE82 ECE 05/2007 catalogue sample differs from target VIN.",
+          "N62/N62TU workshop material is a technical cross-reference only; exact N62N build applicability is open."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Keeps the timing chain on its intended path and helps prevent uncontrolled chain movement.",
+        "location": "Inside the front timing case on the cylinder bank 1–4 chain path; exact access position depends on the N62N engine assembly.",
+        "failure_symptoms": [],
+        "symptom_status": "No N62N-specific symptom-to-guide-rail failure association verified. Visible guide damage is a finding, not an inferred diagnosis."
+      },
+      "mechanic_mode": {
+        "system_description": "A fixed guide rail controls chain travel; BMW N62 training describes an upper cylinder-head guide with an oil passage/jet and a rubber-coated steel sealing interface. The target part 11317533479 is identified in the FE82 ECE sample EPC as the bank 1–4 guide rail.",
+        "failure_mechanisms": [
+          {
+            "mechanism": "Cracking, fracture, wear or loss of guide material",
+            "evidence_status": "PHYSICAL_INSPECTION_CATEGORY; TARGET_N62N_PATTERN_NOT_ESTABLISHED"
+          },
+          {
+            "mechanism": "Restricted oil feed to oil-lubricated chain guide features",
+            "evidence_status": "SYSTEM_DESIGN_FACT; TARGET_FAILURE_NOT_ESTABLISHED"
+          }
+        ],
+        "diagnostic_checks": [
+          "Inspect the guide surface and mounting points for cracks, missing fragments, abnormal wear or oil-feed obstruction using the correct N62N access procedure.",
+          "Inspect chain alignment and contact pattern; inspect the mating tensioning rail and sprocket surfaces at the same time.",
+          "If debris is found in the oil/filter, retain and identify it before concluding a guide failure.",
+          "Confirm OE part number and bank position against target VIN/engine serial EPC selection before ordering."
+        ],
+        "fault_codes": [],
+        "related_replacement_components": [
+          "BMW_X5_E70_FE82_TIMING_CHAIN_11317504468",
+          "BMW_X5_E70_FE82_TIMING_CHAIN_TENSIONER_11311439552",
+          "11317533462 bank 1 tensioning rail",
+          "11317504471 bank 1 upper slide rail",
+          "required sealing interface/gasket to be selected from exact EPC"
+        ],
+        "required_tools": [],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [],
+        "calibration_relearn": [],
+        "evidence_gaps": [
+          "No N62N-specific guide-rail removal/installation steps or fastener torques verified.",
+          "No confirmed failure rate, symptom set, service interval or N62N aftermarket standalone cross-reference."
+        ]
+      },
+      "evidence": [
+        "SRC-BMW-N62-TRAINING",
+        "SRC-BMW-FE82-EPC",
+        "SRC-INA-N62-KIT"
+      ]
+    },
+    {
+      "record_id": "CTK-BMW-E70-N62-CHAIN-TENSIONER-11311439552",
+      "canonical_part_id": "BMW_X5_E70_FE82_TIMING_CHAIN_TENSIONER_11311439552",
+      "identity_status": "PREVIOUSLY_REVIEWED_IDENTITY_ONLY",
+      "component": {
+        "manufacturer": "BMW",
+        "name": "Hydraulic timing-chain tensioner",
+        "oe_part_numbers": [
+          "11311439552"
+        ],
+        "aftermarket_references": [
+          {
+            "manufacturer": "INA / Schaeffler",
+            "reference": "11317504468.INAk2",
+            "type": "two-bank timing-chain overhaul kit",
+            "scope": "Kit listing includes two OE 11311439552 tensioners; no separate INA tensioner reference verified."
+          }
+        ]
+      },
+      "applicability": {
+        "vehicle_family": "BMW X5 E70 4.8i FE82",
+        "target_identifier": "WBAFE82080LJ52269",
+        "engine_code_candidate": "N62N",
+        "status": "MODEL_AND_ADJACENT_EPC_SAMPLE_ONLY",
+        "limitations": [
+          "Adjacent FE82 ECE catalogue sample only; exact target VIN/engine serial not resolved.",
+          "BMW N62 training material describes hydraulic oil-fed chain tensioning architecture but does not establish N62N-specific thresholds or replacement procedure."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Maintains controlled tension in the camshaft timing chain so it remains engaged with its guides and sprockets.",
+        "location": "Mounted at the cylinder-head/timing-chain tensioning assembly; one tensioner is shown for each cylinder bank in the N62-family diagrams.",
+        "failure_symptoms": [],
+        "symptom_status": "No N62N-specific symptom list was validated. A brief or persistent timing-area noise is not sufficient to condemn the tensioner."
+      },
+      "mechanic_mode": {
+        "system_description": "BMW N62 training describes oil-fed chain tensioning. It documents a ball/check-valve oil feed for the bank 1–4 tensioning rail and a separately valved oil jet for bank 5–8 chain lubrication. The training's stated pressure thresholds belong to that training-engine scope and are not transferred to N62N.",
+        "failure_mechanisms": [
+          {
+            "mechanism": "Hydraulic tensioning response impaired by restricted or inadequate oil supply",
+            "evidence_status": "DESIGN-BASED_DIAGNOSTIC_HYPOTHESIS; NOT_CONFIRMED_FOR_TARGET_N62N"
+          },
+          {
+            "mechanism": "Mechanical wear or sticking of tensioner/rail",
+            "evidence_status": "INSPECTION_HYPOTHESIS; TARGET_N62N_PATTERN_NOT_ESTABLISHED"
+          }
+        ],
+        "diagnostic_checks": [
+          "Check oil level, oil condition and N62N-specific measured oil pressure before condemning a hydraulic tensioner.",
+          "Inspect tensioner body, sealing washer/O-ring and plunger movement only using the exact BMW procedure.",
+          "Inspect both bank tensioning rails, chain guides and oil feed paths for related damage or restriction.",
+          "Verify camshaft timing mechanically using N62N-specific instructions after any timing-drive repair."
+        ],
+        "fault_codes": [],
+        "related_replacement_components": [
+          "BMW_X5_E70_FE82_TIMING_CHAIN_11317504468",
+          "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_11317533479",
+          "11317533462 bank 1 tensioning rail",
+          "11317533489 bank 2 guide rail",
+          "tensioner seal/washer to be selected from exact EPC"
+        ],
+        "required_tools": [],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [],
+        "calibration_relearn": [],
+        "evidence_gaps": [
+          "N62N-specific oil pressure specification, tensioner test criteria, seal part number and torque not verified.",
+          "No standalone aftermarket tensioner number verified; kit reference only.",
+          "No N62N-specific DTCs or adaptation/relearn procedure established."
+        ]
+      },
+      "evidence": [
+        "SRC-BMW-N62-TRAINING",
+        "SRC-BMW-FE82-EPC",
+        "SRC-INA-N62-KIT"
+      ]
+    },
+    {
+      "record_id": "CTK-MB-W166-FRONT-STABILIZER-LINK-LH-1663200789",
+      "canonical_part_id": "MERCEDES_W166_FRONT_STABILIZER_LINK_LH_1663200789",
+      "identity_status": "NEW_CANDIDATE_IDENTITY_REQUIRES_INDEPENDENT_REVIEW",
+      "component": {
+        "manufacturer": "Mercedes-Benz",
+        "name": "Front left stabilizer-bar link / torsion-bar linkage",
+        "oe_part_numbers": [
+          "A1663200789"
+        ],
+        "aftermarket_references": [
+          {
+            "manufacturer": "RIW",
+            "reference": "ME4087",
+            "type": "front-left stabilizer link",
+            "scope": "RIW GLE W166 2011– catalogue cross-reference."
+          },
+          {
+            "manufacturer": "OCAP",
+            "reference": "0595784",
+            "type": "stabilizer link",
+            "scope": "OCAP catalogue W166/X166 family cross-reference; exact vehicle options require EPC."
+          }
+        ]
+      },
+      "applicability": {
+        "vehicle_family": "Mercedes-Benz Model 166 / W166",
+        "target_identifier": null,
+        "engine_code_candidate": "M157.982 for requested 166.075 sample; not established by link catalogue",
+        "status": "MODEL_FAMILY_CANDIDATE_ONLY",
+        "limitations": [
+          "Daimler LI32.22-P-058735 validity table lists model variants 166.003, .004, .023, .024, .055, .056, .057, .058, .062, .073 and .074; requested 166.075 is not listed. Do not apply this bulletin to 166.075 without a VIN-specific XENTRY/WIS check.",
+          "RIW catalogue is W166 family-level; exact AMG suspension and option-code application is not established.",
+          "No exact VIN fitment or OE supersession is asserted."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Links the front stabilizer bar to the suspension so the bar can resist left-to-right body roll during cornering and uneven road movement.",
+        "location": "Front axle, left side, between the stabilizer bar and the suspension linkage.",
+        "failure_symptoms": [
+          "Daimler bulletin reports front-axle rumbling, knocking, thumping or cracking noises in specified Model 166 variants; these symptoms are not unique to the link."
+        ],
+        "symptom_status": "MANUFACTURER_BULLETIN_MODEL_166_SCOPE; requested 166.075 is outside the listed model-code table.",
+        "owner_action": "Have the front suspension and, where fitted, AIRMATIC/Active Curve System checked before purchasing a link. Do not treat a noise report as confirmation."
+      },
+      "mechanic_mode": {
+        "failure_causes": [
+          "Play in stabilizer-link bearing joints.",
+          "Insufficient tightening of stabilizer-link threaded connections.",
+          "Alternative causes listed by Daimler include outdated AIRMATIC/ACS software and cavitation in the active front stabilizer bar; therefore noise alone is not diagnostic."
+        ],
+        "diagnostic_checks": [
+          "First verify model code, VIN, suspension type and SA option codes against current Mercedes XENTRY/WIS applicability.",
+          "Inspect both front link-rod ball-joint bearings for play and inspect threaded connections for correct condition/retention.",
+          "For vehicles matching the bulletin's stated validity, follow the controlled link-disconnection road-test diagnostic in LI32.22-P-058735; this is a workshop-only procedure, not an owner test.",
+          "For AIRMATIC code 489 and/or ACS code 468, check control-unit software level and update only according to current XENTRY procedure.",
+          "If noise persists after the bulletin's prescribed checks, localize with a Chassis Ear and investigate the active stabilizer bar/other front axle sources."
+        ],
+        "fault_codes": [],
+        "related_replacement_components": [
+          "MERCEDES_W166_FRONT_STABILIZER_LINK_RH_1663200889",
+          "A1663203411 front stabilizer bar — bulletin notes AMG bar only as required after diagnosis"
+        ],
+        "required_tools": [
+          "Mercedes XENTRY diagnostic system for suspension/ACS software checks where equipped",
+          "Chassis Ear for noise localization"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [],
+        "calibration_relearn": [
+          "AIRMATIC/ACS control-unit software update may be required where the vehicle and bulletin conditions match; no coding/calibration steps are supplied in this record."
+        ],
+        "evidence_gaps": [
+          "Target 166.075 not included in the bulletin's validity table; applicability must be confirmed independently.",
+          "No exact VIN EPC part selection, link torque, removal/installation sequence or labour time verified.",
+          "No supersession/interchangeability beyond catalogue cross-references established."
+        ]
+      },
+      "evidence": [
+        "SRC-MB-166-TSB",
+        "SRC-RIW-W166",
+        "SRC-OCAP-W166"
+      ]
+    },
+    {
+      "record_id": "CTK-MB-W166-FRONT-STABILIZER-LINK-RH-1663200889",
+      "canonical_part_id": "MERCEDES_W166_FRONT_STABILIZER_LINK_RH_1663200889",
+      "identity_status": "NEW_CANDIDATE_IDENTITY_REQUIRES_INDEPENDENT_REVIEW",
+      "component": {
+        "manufacturer": "Mercedes-Benz",
+        "name": "Front right stabilizer-bar link / torsion-bar linkage",
+        "oe_part_numbers": [
+          "A1663200889"
+        ],
+        "aftermarket_references": [
+          {
+            "manufacturer": "RIW",
+            "reference": "ME4086",
+            "type": "front-right stabilizer link",
+            "scope": "RIW GLE W166 2011– catalogue cross-reference."
+          },
+          {
+            "manufacturer": "OCAP",
+            "reference": "0585784",
+            "type": "stabilizer link",
+            "scope": "OCAP catalogue W166/X166 family cross-reference."
+          }
+        ]
+      },
+      "applicability": {
+        "vehicle_family": "Mercedes-Benz Model 166 / W166",
+        "target_identifier": null,
+        "engine_code_candidate": "M157.982 for requested 166.075 sample; not established by link catalogue",
+        "status": "MODEL_FAMILY_CANDIDATE_ONLY",
+        "limitations": [
+          "Daimler LI32.22-P-058735 model-code table ends at 166.074 and does not list requested 166.075; bulletin symptoms/diagnostics must not be represented as verified for 166.075.",
+          "RIW catalogue application is family-level; exact AMG suspension/options remain open.",
+          "No exact VIN fitment or supersession asserted."
+        ]
+      },
+      "owner_mode": {
+        "purpose": "Transfers stabilizer-bar movement to the right front suspension link to help control body roll.",
+        "location": "Front axle, right side, between front stabilizer bar and suspension linkage.",
+        "failure_symptoms": [
+          "The Daimler bulletin describes front-axle rumbling, knocking, thumping or cracking for its listed Model 166 variants; this is not unique to a failed link and does not establish applicability to 166.075."
+        ],
+        "symptom_status": "MANUFACTURER_BULLETIN_MODEL_166_SCOPE; 166.075 NOT LISTED.",
+        "owner_action": "Request a workshop inspection of both front links and the suspension system before ordering."
+      },
+      "mechanic_mode": {
+        "failure_causes": [
+          "Play in stabilizer-link bearing joints.",
+          "Insufficient tightening of link-rod threaded connections.",
+          "Alternative Model 166 causes include AIRMATIC/ACS software state and active stabilizer-bar cavitation."
+        ],
+        "diagnostic_checks": [
+          "Verify target VIN/model code and SA suspension option codes against XENTRY/WIS.",
+          "Inspect right and left link joints and threaded connections for play/looseness.",
+          "Use the Daimler bulletin's workshop-only disconnection/test-drive diagnostic only when its exact validity conditions are met.",
+          "Check AIRMATIC/ACS software where codes 489/468 apply; use Chassis Ear if the noise remains unexplained."
+        ],
+        "fault_codes": [],
+        "related_replacement_components": [
+          "MERCEDES_W166_FRONT_STABILIZER_LINK_LH_1663200789",
+          "A1663203411 front stabilizer bar — only where specified by the bulletin after diagnosis"
+        ],
+        "required_tools": [
+          "Mercedes XENTRY diagnostic system where AIRMATIC/ACS is fitted",
+          "Chassis Ear for noise localization"
+        ],
+        "installation_difficulty": null,
+        "labour_estimate": null,
+        "torque_specifications": [],
+        "removal_procedure": [],
+        "installation_procedure": [],
+        "seals_fasteners_consumables": [],
+        "calibration_relearn": [
+          "AIRMATIC/ACS software update may be required if current XENTRY diagnosis and vehicle option codes call for it; no specific calibration sequence supplied."
+        ],
+        "evidence_gaps": [
+          "Requested 166.075 is not in Daimler bulletin's listed model-code table.",
+          "Exact VIN, OE EPC applicability, torque, installation procedure and labour remain unverified.",
+          "No supersession or interchangeability claim accepted."
+        ]
+      },
+      "evidence": [
+        "SRC-MB-166-TSB",
+        "SRC-RIW-W166",
+        "SRC-OCAP-W166"
+      ]
+    }
+  ],
+  "source_register": [
+    {
+      "source_id": "SRC-BMW-N62-TRAINING",
+      "publisher": "BMW AG Service Training (hosted reproduction)",
+      "reference": "New Generation N62 Engine, Chapter 3, Chain Drive, pp.50–57; lubrication circuit pp.79–80",
+      "url": "https://manualzz.com/doc/55759354/bmw-n62-series--n62b36--n62b44-service-training",
+      "authority": "authoritative_secondary",
+      "claims": [
+        "One toothed chain drives camshafts on each cylinder bank; oil pump has a separate roller chain.",
+        "BMW training describes oil-fed chain tensioning and guide lubrication features.",
+        "Training document scope is N62B36/N62B44, not target N62N; no N62N torque/diagnostic limits inferred."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-BMW-N62-REPAIR",
+      "publisher": "BMW AG TIS (hosted reproduction)",
+      "reference": "11 31 052 Replacing Both Timing Chains (N62/N62TU); E63 645Ci N62",
+      "url": "https://workshop-manuals.com/bmw/6_series_e63/645ci_n62_coupe/2_repair_instructions/11__engine_%28n62%29/31__camshaft/7_ra__replacing_both_timing_chains_%28n62_n62tu%29/",
+      "authority": "authoritative_secondary",
+      "claims": [
+        "TIS lists special tools 11 2 001, 11 2 002, 11 2 003 and 11 2 007 for its N62/N62TU procedure.",
+        "Procedure scope is E63 645Ci N62; tools/procedure not automatically assigned to E70 FE82 N62N."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-BMW-FE82-EPC",
+      "publisher": "Partsouq BMW EPC mirror",
+      "reference": "BMW X5 E70 FE82 ECE 05/2007 timing-chain diagrams; adjacent VIN WBAFE82020LJ52249, not target VIN",
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=BMW&gid=13495&q=WBAFE82020LJ52249&vid=1232894529",
+      "authority": "secondary",
+      "claims": [
+        "Existing reviewed identities OE 11317504468, 11317533479 and 11311439552 are present in FE82 ECE catalogue sample.",
+        "Catalogue identity does not establish supplied target VIN fitment."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-INA-N62-KIT",
+      "publisher": "BimmerWorld retail catalogue",
+      "reference": "INA N62 two-bank timing-chain overhaul kit, catalogue reference 11317504468.INAk2",
+      "url": "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Overhaul-Kit-OEM-550i-650i-750-X5-V8-N62-11317504468.html",
+      "authority": "secondary",
+      "claims": [
+        "Kit listing attributes kit to INA/Schaeffler and enumerates BMW OE chain, rails, sprocket and tensioner references.",
+        "Aftermarket evidence is kit-level only; standalone alternatives and target VIN application are not independently confirmed."
+      ],
+      "licence_status": "permission_required"
+    },
+    {
+      "source_id": "SRC-MB-166-TSB",
+      "publisher": "Daimler AG / Mercedes-Benz, reproduced by NHTSA",
+      "reference": "LI32.22-P-058735, Version 3, 2014-04-09, pages 1–3",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2014/SB-10062818-2280.pdf",
+      "authority": "primary",
+      "claims": [
+        "Model 166 front axle rumbling causes include stabilizer link bearing play/loose threaded connections, AIRMATIC/ACS software and active stabilizer bar cavitation.",
+        "OE left link A1663200789 and right link A1663200889 are listed.",
+        "Model-code applicability table lists 166.003 through 166.074 entries and does not list 166.075."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-RIW-W166",
+      "publisher": "RIW manufacturer catalogue",
+      "reference": "MERCEDES GLE (W166) 2011– link stabilizer entries ME4086 RH and ME4087 LH",
+      "url": "https://www.riw.com.tr/en/catalog/MERCEDES/GLE/%28W166%29%202011%20-",
+      "authority": "primary",
+      "claims": [
+        "ME4086 front right link references 1663200889/A1663200889.",
+        "ME4087 front left link references 1663200789/A1663200789."
+      ],
+      "licence_status": "internal_reference_only"
+    },
+    {
+      "source_id": "SRC-OCAP-W166",
+      "publisher": "OCAP manufacturer catalogue",
+      "reference": "M Class/GL Class W166/X166 steering and suspension catalogue",
+      "url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf",
+      "authority": "primary",
+      "claims": [
+        "OCAP references 0585784/0595784 as front stabilizer links with OE 1663200889/1663200789 in W166/X166 family context."
+      ],
+      "licence_status": "internal_reference_only"
+    }
+  ],
+  "controls": {
+    "exact_vin_fitment_created": false,
+    "unsupported_torque_values_created": false,
+    "installation_procedures_created": false,
+    "aftermarket_interchangeability_promoted": false,
+    "fault_codes_invented": false,
+    "labour_estimates_invented": false,
+    "image_assets_created": false,
+    "existing_24_phase10_candidate_rows_modified": false,
+    "open_code_11317533483_hold_preserved": true,
+    "owner_and_mechanic_modes_separated": true
+  }
+}

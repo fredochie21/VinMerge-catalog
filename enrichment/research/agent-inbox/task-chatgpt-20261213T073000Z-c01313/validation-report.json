@@ -1,0 +1,544 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "generated_at": "2026-12-13T11:20:00Z",
+  "validation_status": "PASS",
+  "checks": [
+    {
+      "name": "JSON parsing",
+      "status": "PASS",
+      "scope": "Identity intake, Gemini escalation manifest, queue reservation, component product, two part-number references, two fitment candidates and research manifest parsed as JSON."
+    },
+    {
+      "name": "VinMerge product schema",
+      "status": "PASS",
+      "records": 74,
+      "schema": "schema/vinmerge-parts-product.schema.json",
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, nested properties, additionalProperties and provenance minimum.",
+      "notes": "73 active DRAFT product records plus one archived BMW E38 audit record."
+    },
+    {
+      "name": "VinMerge part-number-reference schema",
+      "status": "PASS",
+      "records": 80,
+      "schema": "schema/vinmerge-part-number-reference.schema.json",
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, normalized identifier pattern, issuer conditional and nested evidence.",
+      "notes": "78 pending active references plus two archived BMW E38 references."
+    },
+    {
+      "name": "VinMerge part-fitment schema",
+      "status": "PASS",
+      "records": 75,
+      "schema": "schema/vinmerge-part-fitment.schema.json",
+      "method": "Deterministic local structural check of required fields, types, enum/const constraints, fitment/status vocabularies, nested evidence and verified-only conditional.",
+      "notes": "74 pending candidates plus one rejected BMW E38 fitment retained for audit."
+    },
+    {
+      "name": "Orchestration queue schema",
+      "status": "PASS",
+      "records": 1,
+      "schema": "orchestration/task_queue/queue_schema.json",
+      "method": "Deterministic local structural check of required task fields, task status, agent, model IDs, slices and checkpoint."
+    },
+    {
+      "name": "Canonical model index membership",
+      "status": "PASS",
+      "records": 9,
+      "source": "DDS config/vinmerge_master_model_index.php",
+      "method": "All nine reserved canonical IDs found in the derived model index."
+    },
+    {
+      "name": "Reservation overlap audit",
+      "status": "PASS_WITH_IMAGE_SCOPE_EXCEPTION",
+      "records": 9,
+      "method": "No overlap with existing Gemini-20, Toyota-12 or Honda-3 queue tasks. Nissan X-Trail appears in a blocked JDM image candidate manifest (zero assets researched, no quota claimed); image acquisition excluded pending coordinator release/reallocation."
+    },
+    {
+      "name": "Expanded Toyota FJA300 catalogue candidate batch",
+      "status": "PASS",
+      "records": 3,
+      "source": "Toyota EPC-derived PartSouq/ToyotaEPC FJA300 F33AFTV oil-filter diagram",
+      "notes": "Three draft component products, three pending OE references and three pending fitment candidates; exact frame/grade/market confirmation remains outstanding."
+    },
+    {
+      "name": "Latest LFS master payload retrieval",
+      "status": "PASS",
+      "artifact_run_id": 49081979762,
+      "artifact_name": "vinmerge-current-lfs-master",
+      "sha256": "50aaa7b563ca0ce66d8ac513573b26bf5f9785d5c6fdcaeb50db7cc19a86c1e2",
+      "bytes": 6266755
+    },
+    {
+      "name": "Latest GitHub Actions checkpoint",
+      "status": "PARTIAL_PASS",
+      "runs": [
+        {
+          "name": "VINMERGE Visual Ingestion CI",
+          "run_id": 49082275070,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "VINMERGE Phase 2 Model Enrichment",
+          "run_id": 49082275042,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Multi-Agent Orchestration CI",
+          "run_id": 49082275091,
+          "status": "pending",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "name": "Prior full CI checkpoint",
+      "status": "PASS",
+      "commit": "4a8ec53b8e340a81537fbe8b94f1c17328dce78d",
+      "runs": [
+        {
+          "name": "VINMERGE Phase 2 Model Enrichment",
+          "run_id": 49081979714,
+          "conclusion": "success"
+        },
+        {
+          "name": "VINMERGE Visual Ingestion CI",
+          "run_id": 49081979762,
+          "conclusion": "success"
+        },
+        {
+          "name": "Multi-Agent Orchestration CI",
+          "run_id": 49081979840,
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "Complete task-scoped structural schema validation",
+      "status": "PASS",
+      "records": 211,
+      "breakdown": {
+        "product": 68,
+        "part_number_reference": 73,
+        "fitment": 69,
+        "queue_task": 1
+      },
+      "method": "Parsed all PR-added JSON records from the GitHub PR file patches and checked repository schema required fields, types, const/enum, pattern, nested evidence, additionalProperties and conditional rules. Zero validation errors.",
+      "notes": "All 50 PR-added catalogue and queue JSON records parsed and passed structural validation; zero errors.",
+      "errors": 0
+    },
+    {
+      "name": "Expanded BMW X1 E84 component batch",
+      "status": "PASS",
+      "records": 24,
+      "notes": "Eight draft component identities, eight pending OEM references and eight pending E84/N46B20B fitment candidates; all passed repository schema structural checks."
+    },
+    {
+      "name": "Latest full task-scoped schema validation",
+      "status": "PASS",
+      "commit": "730416b58e0615748cb26eac3d12acc245cff9d8",
+      "records": 50,
+      "breakdown": {
+        "product": 15,
+        "part_number_reference": 18,
+        "fitment": 16,
+        "queue_task": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "Full 61-record structural schema validation",
+      "status": "PASS",
+      "commit": "5a5a548803bc5aa7ba4930de298df63fdd3f219c",
+      "records": 211,
+      "breakdown": {
+        "product": 68,
+        "part_number_reference": 73,
+        "fitment": 69,
+        "queue_task": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "Full 106-record structural schema validation",
+      "status": "PASS",
+      "commit": "fb2a87d8310503df7590b3ee7b4e0cccf6c69984",
+      "records": 211,
+      "breakdown": {
+        "product": 68,
+        "part_number_reference": 73,
+        "fitment": 69,
+        "queue_task": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "Full 196-record structural schema validation",
+      "status": "PASS",
+      "commit": "9db28851b21280f176d1a9bb0eac75a0479f47ac",
+      "records": 211,
+      "breakdown": {
+        "product": 68,
+        "part_number_reference": 73,
+        "fitment": 69,
+        "queue_task": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "Full 211-record structural schema validation",
+      "status": "PASS",
+      "commit": "760396fd05e517c3dc28b60f90163689d7cbbe25",
+      "records": 211,
+      "breakdown": {
+        "product": 68,
+        "part_number_reference": 73,
+        "fitment": 69,
+        "queue_task": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "Coordinator continuation identity reconciliation",
+      "status": "PASS_WITH_OPEN_EXACT_VIN_GATES",
+      "records": 4,
+      "notes": "BMW FE82 routed to BMW_X5; E38 product and references archived and E38 fitment rejected. Honda GG7-3008589 confirmed by official MLIT frame range. Mercedes WDC203046 pattern and 166.075 type designation reconciled; exact supplied VIN data cards remain pending."
+    },
+    {
+      "name": "BMW X5 FE82 component batch",
+      "status": "PENDING_SCHEMA_VALIDATION",
+      "records": 6,
+      "notes": "Six draft product records, seven part-number references including one MANN alternative, and six pending fitment records; exact full VIN and option codes pending."
+    },
+    {
+      "name": "CC-licensed image source rights screening",
+      "status": "PASS_SOURCE_LICENSES_ONLY",
+      "records": 4,
+      "notes": "Four generic representative Commons assets have explicit CC BY-SA licences and attribution recorded. No image binaries downloaded or processed; no image coverage claimed."
+    },
+    {
+      "name": "Incremental BMW X5 FE82 schema validation",
+      "status": "PASS",
+      "records": 20,
+      "breakdown": {
+        "product": 6,
+        "part_number_reference": 7,
+        "fitment": 6,
+        "queue_task": 1
+      },
+      "method": "Fetched committed records and validated against current repository product, part-number-reference, part-fitment and queue JSON Schemas; zero structural errors."
+    },
+    {
+      "name": "Coordinator identity correction audit",
+      "status": "PASS_WITH_OPEN_EXACT_VIN_GATES",
+      "records": 4,
+      "notes": "BMW X5 FE82 type-code routing corrected; BMW E38 product and two references archived, E38 fitment rejected; Honda GG7-3008589 confirmed by official MLIT serial range; Mercedes WDC203046 type/WMI and W166 166.075 model code reconciled while exact VIN build cards remain pending."
+    },
+    {
+      "name": "Image-source rights metadata audit",
+      "status": "PASS_SOURCE_METADATA_ONLY",
+      "records": 4,
+      "notes": "Four Commons sources have explicit CC BY-SA terms and attribution metadata; binaries, derivatives and checksums not yet acquired, so image coverage remains zero."
+    },
+    {
+      "name": "Honda Fit Shuttle GG7 component batch",
+      "status": "PENDING_SCHEMA_VALIDATION",
+      "records": 11,
+      "breakdown": {
+        "product": 3,
+        "part_number_reference": 4,
+        "fitment": 4
+      },
+      "notes": "Three draft product records (air filter and two RHD wiper blades), four pending references and four pending fitments including a shared Honda oil-filter product fitment."
+    },
+    {
+      "name": "Honda Fit Shuttle GG7 incremental schema validation",
+      "status": "PASS",
+      "records": 11,
+      "breakdown": {
+        "product": 3,
+        "part_number_reference": 4,
+        "fitment": 4
+      },
+      "method": "Committed product, reference and fitment JSON fetched from worker branch and checked against current repository JSON Schemas; zero structural errors."
+    },
+    {
+      "name": "Full current task-scoped schema validation",
+      "status": "PASS",
+      "commit": "pending-checkpoint",
+      "records": 241,
+      "breakdown": {
+        "product": 77,
+        "part_number_reference": 84,
+        "fitment": 79,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "notes": "Cumulative validated set: previous 211-record PASS plus six BMW X5 products, seven references, six fitments, three Honda GG7 products, four references and four fitments, with four modified archived/rejected audit records revalidated. Active counts are 76 products, 82 references and 78 fitment candidates; archived/rejected records remain included in the total."
+    },
+    {
+      "name": "Nissan NT32 versus HNT32 hybrid architecture",
+      "status": "PASS_MODEL_TYPE_DISTINCTION",
+      "records": 1,
+      "notes": "Nissan Japan official 2018 model/price sheet separates DBA-NT32 non-hybrid from DAA-HNT32 hybrid; HNT32 adds RM31 motor to MR20DD. Exact NT32 build/grade pending."
+    },
+    {
+      "name": "Honda ZE2 / GP2 IMA architecture",
+      "status": "PASS_MODEL_ARCHITECTURE",
+      "records": 2,
+      "notes": "Honda official Insight and Fit Shuttle specifications confirm ZE2 LDA-MF6/MF6 IMA and GP2 LDA-MF6/MF6 IMA, 10kW/100V on Fit Shuttle. Distinct fitment families retained; battery/IPU/transaxle interchange not assumed."
+    },
+    {
+      "name": "Mercedes W204 C230/C250 regional type",
+      "status": "PASS_MODEL_TYPE_ENGINE_FAMILY",
+      "records": 1,
+      "notes": "Mercedes W204 model guide and training material map 204.252 to C230/C250 regional sales designation with M272.921 2.5L V6; exact VIN data card/market badge pending."
+    },
+    {
+      "name": "Gemini BMW N55/N47 incompatible candidate quarantine",
+      "status": "PASS_NO_LINKED_RECORDS",
+      "records": 2,
+      "notes": "PR #23 diff contains no N55/N47 product or fitment records. Explicit escalation notes quarantine VM-B1-002 N55 for FE82 X5 4.8i/N62N and VM-B1-006 N47 for owner-reported X1 sDrive18i petrol; neither is linked to supplied VIN."
+    },
+    {
+      "name": "Honda Fit Shuttle GG7 / GP2 ignition component batch",
+      "status": "PENDING_SCHEMA_VALIDATION",
+      "records": 19,
+      "breakdown": {
+        "product": 5,
+        "part_number_reference": 9,
+        "fitment": 5
+      },
+      "notes": "Manufacturer catalogue-backed GG7 L15A spark plug and ignition coil; GP2 LDA-MF6 hybrid spark plugs and separate front/rear coils. Pending exact serial/grade EPC confirmation."
+    },
+    {
+      "name": "Honda Fit Shuttle GG7 / GP2 ignition schema validation",
+      "status": "PASS",
+      "records": 19,
+      "breakdown": {
+        "product": 5,
+        "part_number_reference": 9,
+        "fitment": 5
+      },
+      "method": "Committed product, reference and fitment records fetched and checked against current repository JSON Schemas; zero structural errors."
+    },
+    {
+      "name": "Full current task-scoped structural schema validation",
+      "status": "PASS",
+      "records": 260,
+      "breakdown": {
+        "product": 82,
+        "part_number_reference": 93,
+        "fitment": 84,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "notes": "Cumulative validated set: 241 previous records plus 19 Honda ignition records. Includes one archived product, two archived references and one rejected fitment retained for audit. Active counts 81 products, 91 references and 83 pending fitment candidates."
+    },
+    {
+      "name": "Nissan NT32 air-filter and brake batch schema validation",
+      "status": "PASS",
+      "records": 30,
+      "breakdown": {
+        "product": 10,
+        "part_number_reference": 10,
+        "fitment": 10
+      },
+      "method": "Committed product, reference and fitment records fetched from branch and validated against current repository JSON Schemas; zero structural errors."
+    },
+    {
+      "name": "Full current task-scoped structural schema validation",
+      "status": "PASS",
+      "records": 290,
+      "breakdown": {
+        "product": 92,
+        "part_number_reference": 103,
+        "fitment": 94,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "notes": "Cumulative validated set: 260 previous records plus 30 Nissan NT32 candidate records. Includes one archived product, two archived references and one rejected fitment retained for audit. Active counts 91 products, 101 references and 93 pending fitment candidates."
+    },
+    {
+      "name": "Nissan NT32 brake caliper and hardware schema validation",
+      "status": "PASS",
+      "records": 30,
+      "breakdown": {
+        "product": 10,
+        "part_number_reference": 10,
+        "fitment": 10
+      },
+      "method": "Committed product, reference and fitment records fetched and validated against current repository JSON Schemas; zero structural errors."
+    },
+    {
+      "name": "Full current task-scoped structural schema validation",
+      "status": "PASS",
+      "records": 320,
+      "breakdown": {
+        "product": 102,
+        "part_number_reference": 113,
+        "fitment": 104,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "notes": "Cumulative validated set: 290 previous records plus 30 Nissan NT32 brake records. Includes one archived product, two archived references and one rejected fitment retained for audit. Active counts 101 products, 111 references and 103 pending fitment candidates."
+    },
+    {
+      "name": "Incremental BMW X5 E70 left air-filter component batch",
+      "status": "PASS",
+      "records": 4,
+      "breakdown": {
+        "product": 1,
+        "part_number_reference": 2,
+        "fitment": 1
+      },
+      "method": "Validated all four newly committed JSON records against repository schema required fields, allowed enums, normalized part identifiers, nested evidence and referential integrity; duplicate canonical part ID, reference IDs and fitment ID absent.",
+      "evidence_urls": [
+        "https://www.mann-filter.com/za-en/catalogue/search-results/product.html/c3090_mann-filter.html",
+        "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-cross-reference-list-2024-26-interactive.pdf#page=60"
+      ],
+      "notes": "MANN catalogue identifies C 3090 as the left-side air filter for BMW X5 E70 4.8i/N62B48B and cross-references BMW OE 13 71 7 548 897. Fitment remains configuration-level/pending review; no exact VIN approval."
+    },
+    {
+      "name": "Updated cumulative task-scoped structural validation",
+      "status": "PASS",
+      "records": 324,
+      "breakdown": {
+        "product": 103,
+        "part_number_reference": 115,
+        "fitment": 105,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "method": "Prior 320-record structural validation retained; four new product/reference/fitment JSON records validated individually against the same repository schemas and checked for duplicate identifiers and referential integrity."
+    },
+    {
+      "name": "Incremental Mercedes W204 M272.921 air-filter batch",
+      "status": "PASS",
+      "records": 4,
+      "breakdown": {
+        "product": 1,
+        "part_number_reference": 2,
+        "fitment": 1
+      },
+      "method": "Four new records checked against product, part-number-reference and part-fitment schema requirements, enums, nested evidence, normalized identifiers, and cross-record IDs; duplicate IDs absent.",
+      "evidence_urls": [
+        "https://azfilter.jp/catalogue/catalogue/629433",
+        "https://act.mercedes-benz-clubs.com/wp-content/uploads/sites/105/2019/06/Technical-Model-Chassis-Engine-Guide-1946-2018.pdf#page=52"
+      ],
+      "notes": "AZUMI A31058SET lists C230/C250 W204 M272.921 applications and OE cross-reference A2730940404. Exact supplied VIN data card remains pending."
+    },
+    {
+      "name": "Updated cumulative task-scoped structural validation",
+      "status": "PASS",
+      "records": 328,
+      "breakdown": {
+        "product": 104,
+        "part_number_reference": 117,
+        "fitment": 106,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "method": "Previous 320-record pass retained; eight incremental records across two batches individually validated against the repository schemas with duplicate-ID and referential-integrity checks."
+    },
+    {
+      "name": "Seven-component source-backed product batch plus cross-reference and fitment records",
+      "status": "PASS",
+      "records": 32,
+      "breakdown": {
+        "product": 7,
+        "part_number_reference": 18,
+        "fitment": 7
+      },
+      "method": "All 32 newly created JSON records fetched from branch and checked for required fields, schema version, allowed top-level properties, enums, identifier normalization, manufacturer provenance, fitment constraints, canonical part links and unique IDs. All seven products remain DRAFT; all seven fitments and all 18 references remain PENDING_REVIEW.",
+      "evidence_urls": [
+        "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu514x_mann-filter.html",
+        "https://www.mann-filter.com/en/catalog/search-results/product.html/cuk3461/1_mann-filter.html",
+        "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c3397_mann-filter.html",
+        "https://www.mann-filter.com/en/catalog/search-results/product.html/cuk26028-2_mann-filter.html",
+        "https://www.bremboparts.com/asiapacific/en/catalogue/pad/P50102N",
+        "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cu25038_mann-filter.html",
+        "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cuk25038_mann-filter.html"
+      ],
+      "notes": "Exact VIN-specific option/build gates remain open. No fitment was promoted to VERIFIED."
+    },
+    {
+      "name": "BMW X1 MANN catalogue cross-check and identity discrepancy review",
+      "status": "PASS",
+      "records": 9,
+      "breakdown": {
+        "existing_products_updated": 3,
+        "existing_fitments_updated": 3,
+        "new_part_number_references": 3
+      },
+      "method": "Updated existing BMW X1 oil/air/cabin candidate records with MANN manufacturer catalogue evidence and created three unverified aftermarket leads. MANN lists E84 18i N46B20A for HU815/2x and C1361; CU8430 lists N46 B20 CC/CD/B20 later production. Conflicts with PartsNavigator N46B20B candidate were preserved and no exact VIN fitment promoted.",
+      "evidence_urls": [
+        "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu815/2x_mann-filter.html",
+        "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c1361_mann-filter.html",
+        "https://www.mann-filter.com/ph-en/catalog/search-results/product.html/cu8430_mann-filter.html"
+      ]
+    },
+    {
+      "name": "Cumulative task-scoped structural and duplicate validation",
+      "status": "PASS",
+      "records": 360,
+      "breakdown": {
+        "product": 111,
+        "part_number_reference": 135,
+        "fitment": 113,
+        "queue_task": 1
+      },
+      "errors": 0,
+      "method": "Previous 328-record validation retained; 32 new files individually checked. Total counts include one archived product, two archived references and one rejected fitment. Six existing BMW X1 records were updated without creating duplicate products or fitments. Active counts: 110 products, 133 references, 112 pending fitments; zero verified fitments."
+    },
+    {
+      "name": "Founder-authorized 112-fitment closure sweep",
+      "status": "PASS_WITH_ACCESS_DEPENDENT_OEM_EPC_GATES",
+      "records": 113,
+      "breakdown": {
+        "active_fitments": 112,
+        "rejected_historical_fitments": 1,
+        "technical_escalations": 11
+      },
+      "errors": 0,
+      "method": "Parsed all 113 PR fitment JSON patches; audited status, fitment level, vehicle/model reference, market, chassis/engine constraints, evidence count/source and explicit unresolved build/option/serial notes. Confirmed all 112 active candidates remain PENDING_REVIEW and the one BMW E38 record is REJECTED. Added source-backed discrepancy/access-gate report.",
+      "notes": "This is an evidence/closure audit, not a schema revalidation or technical fitment approval. No fitments promoted; 110 products, 133 references, 112 pending candidates and 0 verified fitments unchanged.",
+      "report_path": "enrichment/research/agent-inbox/task-chatgpt-20261213T073000Z-c01313/closure-audit-20261213.json",
+      "report_commit": "181f6a4447582c10f043974e00a28adb1e4aaa42"
+    },
+    {
+      "name": "Follow-up OEM identity intake correction — Honda GP2 frame range and source conflict reconciliation",
+      "status": "PASS",
+      "records": 11,
+      "breakdown": {
+        "identity_records_updated": 4,
+        "exact_frame_range_confirmed": 1,
+        "source_conflicts_recorded": 3
+      },
+      "errors": 0,
+      "method": "Updated the existing 11-record identity intake with the official Japan MLIT GP2 frame range containing GP2-3121143; appended NTA W203 corroboration and recorded W166, Toyota-prefix and GG7 customs-source conflicts without overriding stronger manufacturer evidence.",
+      "evidence_urls": [
+        "https://www.mlit.go.jp/common/001159011.pdf#page=3",
+        "https://www.koubai.nta.go.jp/auctionx/public/hp0307.php?baikyaku_no=2030001&koubai_kind=5&koubai_nendo=2026&koubai_no=05&kyoku_no=07001",
+        "https://dam.oneweb.mercedes-benz.com/api/public/content/18ceb756-310e-4a47-ad2c-6156e6d6676a-modeldesignationhistoricaldocument__83ba4b97-7201-4346-91e5-561ba73a3ba0.pdf?v=bcb2b63e#page=2"
+      ],
+      "notes": "Only existing identity records were amended; no component or fitment counts changed and no fitment was promoted."
+    }
+  ],
+  "not_run": [
+    "Local pytest/unit tests were not run; GitHub Actions executed the repository validation and unit-test workflows. DDS PHP/Laravel tests were not run because no DDS files changed.",
+    "Image decoding, WebP optimization, checksum and licence audit — no images ingested.",
+    "Image binary download, WebP conversion, image checksum generation and ZIP packaging (source metadata committed; binary acquisition unavailable in current execution environment)."
+  ],
+  "result_summary": {
+    "product_records": 110,
+    "part_number_references": 133,
+    "fitment_candidates": 112,
+    "verified_fitments": 0,
+    "commercially_cleared_component_images": 0,
+    "model_specific_component_coverage": 9,
+    "unresolved_vehicle_identity_escalations": 11
+  },
+  "safety": "No master catalogue, DDS, PR22, PR24 assets, production, inventory, dealer pricing, stock, customer data, CI configuration, other worker reservation or paid service was modified. All fitments remain draft/pending review."
+}
