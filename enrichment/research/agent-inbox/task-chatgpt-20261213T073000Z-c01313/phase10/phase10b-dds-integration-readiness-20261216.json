@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_id": "PHASE10B-DDS-COMPONENT-TECHNICAL-KNOWLEDGE-INTEGRATION-READINESS-20261216",
+  "task_id": "task-chatgpt-20261213T073000Z-c01313",
+  "branch": "research/secondary-gpt-model-components-20261213",
+  "base_commit": "fbec5f9aa8dcf4d384e399008cc145845623dfdf",
+  "status": "INDEPENDENT_REVIEW_PACKAGE_PREPARED; RUNTIME_SERVICE_CONTRACT_GAP_IDENTIFIED",
+  "production_eligible": false,
+  "preserved_phase10_candidate_rows": 24,
+  "technical_knowledge_batch": "phase10b-component-technical-knowledge-batch-01-20261216.json",
+  "technical_knowledge_records": 5,
+  "target_technical_knowledge_records": 100,
+  "remaining_target_records": 95,
+  "dds_repository_review": {
+    "repository": "fredochie21/dailydrivesourcing",
+    "inspected_branch": "integration/local-acceptance-20261214",
+    "inspected_head": "577fb623f4016222d41c5d96a5113c74a7f60a78",
+    "additional_branches_inspected": [
+      "main",
+      "feature/vehicle-technical-intelligence-contracts",
+      "feature/vinmerge-learning-integration-foundation-2026-09-21"
+    ],
+    "exact_class_name_searched": "ComponentTechnicalKnowledgeService",
+    "exact_class_found": false,
+    "service_tree_matches": [],
+    "note": "The exact ComponentTechnicalKnowledgeService class was not present in the inspected DDS repository trees or GitHub code search. Do not claim runtime alignment with a class that is not present in the inspected heads. If this service exists in an unpushed local branch, its contract must be supplied through a pushed commit or source file before a runtime payload can be asserted as compatible."
+  },
+  "existing_dds_surfaces": {
+    "catalogue_product_profile": {
+      "file": "app/Services/CatalogueProductProfile.php",
+      "role": "Builds product detail view models from PartsProduct identity, description, applications, related products and images.",
+      "technical_knowledge_support": "No dedicated structured component technical knowledge output field found in inspected class."
+    },
+    "reviewed_component_evidence": {
+      "file": "app/Services/ReviewedComponentEvidence.php",
+      "role": "Evidence review for engine/gearbox interchange and maintenance references.",
+      "accepted_component_categories": [
+        "engine",
+        "gearbox"
+      ],
+      "accepted_kinds": [
+        "interchange",
+        "maintenance"
+      ],
+      "limitation": "Not a general component knowledge service; does not accept chassis components, symptoms, causes, diagnostics, repair procedures, torque, tools or related replacement component narratives."
+    },
+    "identity_importer": {
+      "file": "app/Console/Commands/ImportVinMergeComponentIdentities.php",
+      "role": "Imports reviewed identity records, catalogue applications, identity context and related canonical IDs to isolated staging SQLite only.",
+      "schema_version": 1,
+      "required_record_fields": [
+        "canonical_part_id",
+        "brand",
+        "part_number",
+        "name",
+        "source",
+        "reviewed_by",
+        "identity_review_status"
+      ],
+      "limitation": "Importer does not persist a component_technical_knowledge object. It imports no fitment_master records or dealer inventory."
+    },
+    "vehicle_technical_record_contract": {
+      "file": "docs/contracts/vehicle-technical-record.schema.json",
+      "role": "Vehicle-scoped maintenance specifications, service procedures, diagnostic guidance and technical bulletins.",
+      "limitation": "Records attach to canonical vehicle profiles; not a component master technical knowledge contract."
+    },
+    "vehicle_component_compatibility_contract": {
+      "file": "docs/contracts/vehicle-component-compatibility.schema.json",
+      "role": "Vehicle-to-component specifications/compatibility, including selected component categories.",
+      "limitation": "Does not define component purpose, failure mechanisms, symptoms, diagnostic workflows, repair operations, torque or labour fields."
+    }
+  },
+  "integration_disposition": {
+    "phase10b_package_ready_for_independent_review": true,
+    "directly_importable_as_component_technical_knowledge": false,
+    "existing_reviewed_identity_ids": [
+      "BMW_X5_E70_FE82_TIMING_CHAIN_11317504468",
+      "BMW_X5_E70_FE82_TIMING_GUIDE_RAIL_11317533479",
+      "BMW_X5_E70_FE82_TIMING_CHAIN_TENSIONER_11311439552"
+    ],
+    "identity_only_import_possible_after_current_DDS_staging_gate": true,
+    "new_w166_link_identities_require_identity_review": true,
+    "technical_knowledge_persistence_requires_service_contract": true,
+    "no_dds_repository_modified": true
+  },
+  "proposed_nonbreaking_mapping": {
+    "product_identity": "PartsProduct fields: canonical_part_id, brand, part_number, name, description, oem_part_numbers, aftermarket_part_numbers, cross_references, attributes",
+    "technical_knowledge": "Keep as a separate versioned component-level knowledge object keyed by canonical_part_id; do not stuff it into vehicle technical records or treat it as fitment.",
+    "applicability": "Store catalogue-scope and exact-VIN verification as separate statuses. Catalogue evidence must never create fitment_master rows.",
+    "evidence": "Store each source, authority, URL, scope, captured date, licence status and reviewer; supplier/AI evidence cannot approve itself.",
+    "review": "Require a different reviewer from the submitter for approval; preserve rejected/conflicting records and source history.",
+    "publication": "Only approved knowledge with supported applicability may appear as definitive; unsupported fields remain null or explicit evidence gaps."
+  },
+  "blockers_and_gates": [
+    "Confirm or publish the actual ComponentTechnicalKnowledgeService implementation and its input/output contract.",
+    "Add an additive persistence/read path for component knowledge; existing importer and CatalogueProductProfile do not currently persist/render the technical knowledge payload.",
+    "Independently review the five knowledge records and the new W166 candidate identities.",
+    "Resolve FE82 target VIN engine build/production and obtain N62N-specific timing repair documentation before promoting N62-specific cross-reference material.",
+    "Resolve W166 target 166.075 applicability; Daimler LI32.22-P-058735 table does not list 166.075.",
+    "Run schema validation, source-link review, duplicate checks and DDS staging dry-run only after a compatible adapter exists."
+  ],
+  "safety_controls": {
+    "exact_vin_fitment": false,
+    "torque_and_installation_procedure_promotion": false,
+    "interchangeability_promotion": false,
+    "production_database_writes": false,
+    "inventory_or_price_writes": false,
+    "image_or_diagram_asset_changes": false
+  }
+}
