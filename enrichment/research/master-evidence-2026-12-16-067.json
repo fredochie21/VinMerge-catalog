@@ -1,0 +1,843 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-16-067",
+  "collected_on": "2026-12-16",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "OEM Japan owner-manual fluid, tyre and hybrid-system service references for the four Honda chassis keys of the twelve DDS priority sample families (Fit Shuttle GG7/GG8/GP2, Insight ZE2), adding maintenance categories not already covered for those keys by the 941 reconciled records",
+  "production_eligible": false,
+  "notes": [
+    "Review-only research batch. Does not modify the frozen 825-model Git LFS master and does not approve production maintenance, fitment or imagery.",
+    "Every fluid and tyre value below is transcribed from the 仕様 (specifications) table of a Honda Japan owner manual. Capacities are the manual's 交換時 (at-change) reference quantities, not dry-fill, flush or drain-and-refill values. Confirm exact grade, equipment and OEM service procedure before any commercial use.",
+    "Batch 066 recorded these Honda manuals as unusable because the PDFs use CID-keyed fonts. That finding does not reproduce: with PyMuPDF 1.28.2 the same free PDFs at https://www.honda.co.jp/ownersmanual/pdf/auto/ return the full Japanese text layer, including the 仕様 tables. No OCR was needed and none was used for this batch. The batch 066 gap statement for Honda should be treated as superseded.",
+    "The owner manual prints displacement but not engine codes. Engine, motor and transmission codes below are therefore corroborated from the matching Honda Japan factbook pages, which are cited as separate sources and are not used to override any owner-manual value: Fit Shuttle GG7/GG8 use L15A, GP2 uses LDA with MF6 motor, and Insight ZE2 1.3 uses LDA with MF6 motor. The Insight factbook specification page is image-only and was read from the rendered page; no OCR was used. The 2012-11 Insight 1.5 L Exclusive engine code is not printed on either the owner-manual page or the 2009-02 factbook, so it is left unresolved rather than inferred from displacement.",
+    "The Fit Shuttle hybrid GP2 engine-oil figures (3.0 L / 3.2 L) duplicate the existing supplier record CAP-OIL-HONDA_FIT_SHUTTLE-028 exactly, so they are recorded only as OEM corroboration in the reconciliation report, not as a second record. The Insight 2012-11 1.3 L figures are the same 3.0 L / 3.2 L as CAP-OIL-HONDA_INSIGHT-028, but that supplier record is scoped to 2009-02 to 2011-11, so the 2012-11 edition is recorded here to cover the later date range.",
+    "Brake-fluid specification and washer-tank capacity are identical on the petrol and hybrid pages of the Fit Shuttle manuals. Inside the petrol manual the chassis-wide rows are recorded once in the shared profile; the hybrid manual is a separate document for a separate chassis, so its identical rows are recorded under the GP2 profile to keep that key self-contained.",
+    "Hybrid-system records are owner-manual safety and condition requirements, not a service interval. The Fit Shuttle and Insight owner manuals delegate replacement intervals to the separate メンテナンスノート; no interval is inferred here. The records preserve the manual's 100 V high-voltage warning, orange-cable prohibition, Ni-MH battery handling and battery-cooling/periodic-driving instructions.",
+    "Not covered in this pass: Mercedes-Benz W203/S204/W166, Land Rover L462 and BMW E84/E70, which remain blocked by HTTP 403, VIN-gated iGuide or unreachable BMW manual portals as documented in the batch 066 report. The later Honda manual editions 30TF96201 (2013-06) and 30TM86300 (2014-05) were not re-read; values are scoped to the editions cited below."
+  ],
+  "sources": {
+    "honda-ownersmanual-catalogue-jp": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/ownersmanual/HondaMotor/auto/data/search.json",
+      "locator": "Honda Japan owner-manual catalogue index; entries for フィット シャトル (fitshuttle), フィット シャトル ハイブリッド (fitshuttlehybrid) and インサイト (insight) naming document ids 30TF76000, 30TF96002, 30TM86031 and 30TM86202 and their release dates",
+      "kind": "OEM_DOCUMENT_CATALOGUE"
+    },
+    "honda-fitshuttle-2011-om-jp": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/ownersmanual/pdf/auto/fitshuttle/30TF76000_web.pdf",
+      "locator": "フィット シャトル 2011-06 owner manual, document id 30TF76000, 仕様 pages: fluids and capacities on printed p.264 / PDF p.266 (デファレンシャルオイル / ブレーキフルード / トランスミッションフルード / 推奨エンジンオイル / 冷却水 / ウォッシャー液), tyre and rim table on printed p.265 / PDF p.267",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "honda-fitshuttlehybrid-2011-om-jp": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/ownersmanual/pdf/auto/fitshuttlehybrid/30TF96002_web.pdf",
+      "locator": "フィット シャトル ハイブリッド 2011-06 owner manual, document id 30TF96002, 仕様 page (printed p.277, PDF p.278): ブレーキフルード / トランスミッションフルード / 推奨エンジンオイル / 冷却水 / ウォッシャー液 / タイヤ tables",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "honda-insight-2010-om-jp": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/ownersmanual/pdf/auto/insight/30TM86031_web.pdf",
+      "locator": "インサイト 2010-02 owner manual, document id 30TM86031, 仕様 page (printed p.219, PDF p.220): 推奨エンジンオイル / 冷却水 / トランスミッションオイル / ブレーキ液 / ウォッシャー液 / タイヤ tables",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "honda-insight-2012-om-jp": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/ownersmanual/pdf/auto/insight/30TM86202_web.pdf",
+      "locator": "インサイト 2012-11 owner manual, document id 30TM86202, 仕様：1.3L 車 (printed p.236, PDF p.238) and 仕様：1.5L 車 (printed p.237, PDF p.239): ブレーキフルード / トランスミッションフルード / 推奨エンジンオイル / 冷却水 / ウォッシャー液 / タイヤ tables",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "honda-fitshuttle-2011-factbook-jp": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/factbook/auto/fitshuttle/201106/20110616_fitshuttle.pdf",
+      "locator": "FIT SHUTTLE 2011-06 factbook, 主要諸元 page (PDF p.13): 車名・型式, 原動機型式, エンジン型式 and トランスミッション columns. Documents ホンダ・DBA-GG7 with L15A and CVT, ホンダ・DBA-GG8 with L15A and electronically controlled 5-speed AT, and ホンダ・DAA-GP2 with LDA engine, MF6 motor and CVT.",
+      "kind": "OEM_FACTBOOK"
+    },
+    "honda-insight-2009-factbook-jp": {
+      "publisher": "Honda",
+      "url": "https://www.honda.co.jp/factbook/auto/INSIGHT/200902/090205INSIGHT.pdf",
+      "locator": "HYBRID INSIGHT 2009-02 factbook, 主要諸元 page (PDF p.18; image-only spread, read from the rendered page): 車名・型式 ホンダ・DAA-ZE2, エンジン型式 LDA, 原動機型式 LDA-MF6, トランスミッション ホンダマルチマチックS無段変速オートマチック (CVT).",
+      "kind": "OEM_FACTBOOK"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-15PETROL-SHARED-067",
+      "canonical_model_id_candidate": "HONDA_FIT_SHUTTLE",
+      "frame_prefix": "GG7+GG8",
+      "model": "Honda Fit Shuttle (petrol, shared chassis table)",
+      "market": "JP",
+      "document_scope": "フィット シャトル 2011-06 owner manual, 仕様 page, rows published chassis-wide without a 2WD/4WD split (推奨エンジンオイル, ブレーキフルード, ウォッシャー液, タイヤ); transmission fluid, differential fluid and coolant split by drive and are recorded under the GG7/GG8 profiles",
+      "engine": "L15A (1,496 cm3; Honda factbook, owner manual prints displacement only)",
+      "fuel": "petrol",
+      "drive": "2WD / 4WD",
+      "transmission": "Honda Multi Matic S CVT (2WD) / electronically controlled 5-speed automatic (4WD); fluids HMMF / ATF DW-1 as printed",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "honda-fitshuttle-2011-om-jp",
+        "honda-fitshuttle-2011-factbook-jp",
+        "honda-ownersmanual-catalogue-jp"
+      ],
+      "claims": {
+        "frame_codes": [
+          "GG7",
+          "GG8"
+        ],
+        "displacement_l": 1.5,
+        "documented_engine": "L15A",
+        "documented_transmission": "Honda Multi Matic S CVT (2WD) / electronically controlled 5-speed automatic (4WD)",
+        "documented_engine_source": "honda-fitshuttle-2011-factbook-jp"
+      },
+      "notes": "The engine-oil, brake-fluid, washer and tyre rows are printed once for the whole 1.5 L petrol chassis, so they are recorded here instead of being duplicated per drive type. GG7 is the 2WD key and GG8 the 4WD key; only the transmission-fluid and coolant rows split by drive. Engine code L15A is from the 2011-06 factbook 主要諸元 page, not from the owner-manual specification table. Do not apply to the hybrid GP2 or to the later GK-series Shuttle.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GG7-067",
+      "canonical_model_id_candidate": "HONDA_FIT_SHUTTLE",
+      "frame_prefix": "GG7",
+      "model": "Honda Fit Shuttle (petrol, 2WD)",
+      "market": "JP",
+      "document_scope": "フィット シャトル 2011-06 owner manual, 仕様 page, rows marked ※11：2WD 車",
+      "engine": "L15A (1,496 cm3; Honda factbook, owner manual prints displacement only)",
+      "fuel": "petrol",
+      "drive": "2WD",
+      "transmission": "Honda Multi Matic S CVT (owner manual prints HMMF fluid)",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "honda-fitshuttle-2011-om-jp",
+        "honda-fitshuttle-2011-factbook-jp",
+        "honda-ownersmanual-catalogue-jp"
+      ],
+      "claims": {
+        "frame_codes": [
+          "GG7"
+        ],
+        "displacement_l": 1.5,
+        "documented_engine": "L15A",
+        "documented_transmission": "Honda Multi Matic S CVT",
+        "documented_engine_source": "honda-fitshuttle-2011-factbook-jp"
+      },
+      "notes": "2WD key of the DDS sample. The manual prints HMMF for 2WD and ATF DW-1 for 4WD in the same トランスミッションフルード table; HMMF is Honda's CVT fluid, so the row is filed as CVT_FLUID_REFERENCE. The 2011-06 factbook documents L15A with a Honda Multi Matic S CVT for the FF chassis. Do not transfer the 4WD ATF row or the 4WD coolant volume to this key.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GG8-067",
+      "canonical_model_id_candidate": "HONDA_FIT_SHUTTLE",
+      "frame_prefix": "GG8",
+      "model": "Honda Fit Shuttle (petrol, 4WD)",
+      "market": "JP",
+      "document_scope": "フィット シャトル 2011-06 owner manual, 仕様 page, rows marked ※10：4WD 車 plus the 4WD-only デファレンシャルオイル row",
+      "engine": "L15A (1,496 cm3; Honda factbook, owner manual prints displacement only)",
+      "fuel": "petrol",
+      "drive": "4WD",
+      "transmission": "Electronically controlled 5-speed automatic (owner manual prints ATF DW-1 fluid)",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "honda-fitshuttle-2011-om-jp",
+        "honda-fitshuttle-2011-factbook-jp",
+        "honda-ownersmanual-catalogue-jp"
+      ],
+      "claims": {
+        "frame_codes": [
+          "GG8"
+        ],
+        "displacement_l": 1.5,
+        "documented_engine": "L15A",
+        "documented_transmission": "Electronically controlled 5-speed automatic",
+        "documented_engine_source": "honda-fitshuttle-2011-factbook-jp"
+      },
+      "notes": "4WD key of the DDS sample. The トランスミッションフルード table gives ATF DW-1 2.2 L for 4WD vehicles, and デファレンシャルオイル is annotated 4WD 車のみ. The 2011-06 factbook documents L15A with an electronically controlled 5-speed automatic for the 4WD chassis. Do not apply the 2WD HMMF or 2WD coolant figures to this key.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GP2-067",
+      "canonical_model_id_candidate": "HONDA_FIT_SHUTTLE",
+      "frame_prefix": "GP2",
+      "model": "Honda Fit Shuttle Hybrid",
+      "market": "JP",
+      "document_scope": "フィット シャトル ハイブリッド 2011-06 owner manual, 仕様 page",
+      "engine": "LDA (1,339 cm3; Honda factbook, owner manual prints displacement only)",
+      "motor": "MF6",
+      "fuel": "petrol hybrid",
+      "drive": "2WD",
+      "transmission": "Honda Multi Matic S CVT (owner manual prints HMMF fluid)",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "honda-fitshuttlehybrid-2011-om-jp",
+        "honda-fitshuttle-2011-factbook-jp",
+        "honda-ownersmanual-catalogue-jp"
+      ],
+      "claims": {
+        "frame_codes": [
+          "GP2"
+        ],
+        "displacement_l": 1.3,
+        "documented_engine": "LDA",
+        "documented_motor": "MF6",
+        "documented_transmission": "Honda Multi Matic S CVT",
+        "documented_engine_source": "honda-fitshuttle-2011-factbook-jp"
+      },
+      "notes": "Hybrid key of the DDS sample. The manual covers a 1,339 cm3 IMA hybrid and prints HMMF 2.8 L for the transmission, a 40 L fuel tank and 15-inch 185/60R15 84H tyres only. The 2011-06 factbook documents LDA engine, MF6 motor and Honda Multi Matic S CVT for DAA-GP2. Do not apply petrol GG7/GG8 engine-oil or tyre rows to this key.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-067",
+      "canonical_model_id_candidate": "HONDA_INSIGHT",
+      "frame_prefix": "ZE2",
+      "model": "Honda Insight (2010-02 edition)",
+      "market": "JP",
+      "document_scope": "インサイト 2010-02 owner manual, 仕様 page",
+      "engine": "LDA (1,339 cm3; Honda factbook, owner manual prints displacement only)",
+      "motor": "MF6",
+      "fuel": "petrol hybrid",
+      "drive": "2WD",
+      "transmission": "Honda Multi Matic S CVT (owner manual prints HMMF fluid)",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "honda-insight-2010-om-jp",
+        "honda-insight-2009-factbook-jp",
+        "honda-ownersmanual-catalogue-jp"
+      ],
+      "claims": {
+        "frame_codes": [
+          "ZE2"
+        ],
+        "displacement_l": 1.3,
+        "documented_engine": "LDA",
+        "documented_motor": "MF6",
+        "documented_transmission": "Honda Multi Matic S CVT",
+        "documented_engine_source": "honda-insight-2009-factbook-jp"
+      },
+      "notes": "First ZE2 edition on the Honda Japan portal (release 2009-02). The 2009-02 factbook documents ホンダ・DAA-ZE2 with LDA engine, MF6 motor and Honda Multi Matic S CVT. Tyre table is grade-split: 175/65R15 84S for G/L and 185/55R16 83V for LS. The 2012-11 edition changes both tyre sizes and the coolant volume, so its values are held in the separate ZE2 2012 profile.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-2012-067",
+      "canonical_model_id_candidate": "HONDA_INSIGHT",
+      "frame_prefix": "ZE2",
+      "model": "Honda Insight (2012-11 edition, 1.3 L and 1.5 L Exclusive)",
+      "market": "JP",
+      "document_scope": "インサイト 2012-11 owner manual, 仕様：1.3L 車 and 仕様：1.5L 車 pages",
+      "engine": "1,339 cm3 LDA (1.3 L; 2009-02 factbook) / 1,496 cm3 (1.5 L Exclusive; code not printed)",
+      "fuel": "petrol hybrid",
+      "drive": "2WD",
+      "transmission": "Honda Multi Matic S CVT (owner manual prints HMMF fluid)",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "honda-insight-2012-om-jp",
+        "honda-insight-2009-factbook-jp",
+        "honda-ownersmanual-catalogue-jp"
+      ],
+      "claims": {
+        "frame_codes": [
+          "ZE2"
+        ],
+        "displacement_l": [
+          1.3,
+          1.5
+        ],
+        "documented_engine": "LDA (1.3 L only)",
+        "documented_engine_1_5": null,
+        "documented_engine_scope": "The 1.3 L engine code is corroborated by the 2009-02 factbook; the 1.5 L インサイト エクスクルーシブ engine code is not printed in either the 2012-11 owner manual or the 2009-02 factbook and remains unresolved."
+      },
+      "notes": "Facelift edition of the DDS ZE2 key. It publishes two specification pages: 1.3 L (printed p.236) and 1.5 L インサイト エクスクルーシブ (printed p.237). The 1.3 L engine-oil figures (3.0 L / 3.2 L) match the existing supplier record and are not re-recorded here; the 1.5 L figures are new. Do not assign an engine code to the 1.5 L variant without a model-specific source.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [],
+  "maintenance": [
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-15PETROL-SHARED-067",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.264 / PDF p.266), ■推奨エンジンオイル table (規定量: オイル交換時 3.4 ℓ / オイル、オイルフィルター同時交換時 3.6 ℓ)",
+      "market": "JP",
+      "frame_codes": [
+        "GG7",
+        "GG8"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "recommended_specification": "Honda Genuine Ultra LEO SM (API SM/GF4, SAE 0W-20) as the most fuel-efficient grade; alternative Honda Genuine Ultra LTD SM (API SM/GF4, SAE 5W-30)",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.6,
+      "viscosity_tokens_as_reported": [
+        "0W-20",
+        "5W-30"
+      ],
+      "service_condition": "Owner-manual reference capacity at oil change and at oil-plus-filter change; check the final level with the dipstick",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Printed once for the 1.5 L petrol chassis, so it applies to both GG7 and GG8. The owner manual gives no engine code and no drain interval; the interval lives in the separate メンテナンスノート. Confirm grade availability for the target market before quoting."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-15PETROL-SHARED-067",
+      "category": "BRAKE_FLUID_SPECIFICATION_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.264 / PDF p.266), ■ブレーキフルード table (指定液, 規定量 not published)",
+      "market": "JP",
+      "frame_codes": [
+        "GG7",
+        "GG8"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "recommended_specification": "Honda Genuine Ultra Brake Fluid DOT3/DOT4",
+      "capacity_l": null,
+      "service_condition": "Specification only; the owner manual publishes no brake-fluid capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Specification row only. Do not infer a fill volume; use the OEM bleed procedure and reservoir level."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-15PETROL-SHARED-067",
+      "category": "WASHER_FLUID_CAPACITY_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.264 / PDF p.266), ■ウォッシャー液 table (タンク容量 2.0 ℓ)",
+      "market": "JP",
+      "frame_codes": [
+        "GG7",
+        "GG8"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "recommended_specification": "Honda Genuine Window Washer Fluid; adjust concentration to ambient temperature",
+      "capacity_l": 2.0,
+      "service_condition": "Owner-manual reference tank capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Tank capacity only, not a fill quantity for a concentrated washer additive. Confirm reservoir variant before quoting."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-15PETROL-SHARED-067",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.265 / PDF p.267), ■タイヤ table (サイズ・空気圧・リムサイズ; ※1：185/60R15 84H 装着車, ※2：185/55R16 83V 装着車)",
+      "market": "JP",
+      "frame_codes": [
+        "GG7",
+        "GG8"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "tyre_size_candidates_as_reported": [
+        "185/60R15 84H",
+        "185/55R16 83V"
+      ],
+      "wheel_size_by_tyre": {
+        "185/60R15 84H": "15 x 5 1/2J (steel or aluminium wheel)",
+        "185/55R16 83V": "16 x 6J (aluminium wheel)"
+      },
+      "cold_pressure_kpa_front_rear_by_size": {
+        "185/60R15 84H": [
+          230,
+          210
+        ],
+        "185/55R16 83V": [
+          220,
+          210
+        ]
+      },
+      "service_condition": "Grade/option dependent; verify the door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Placard pressures for the 2011-06 petrol Fit Shuttle. The table does not split by 2WD/4WD but the 16-inch size is grade-dependent; confirm the fitted wheel and placard before fitment."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GG7-067",
+      "category": "CVT_FLUID_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.264 / PDF p.266), ■トランスミッションフルード table, Honda純正ウルトラHMMF row (※11：2WD 車)",
+      "market": "JP",
+      "frame_codes": [
+        "GG7"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "recommended_specification": "Honda Genuine Ultra HMMF (Honda Multi Matic Fluid)",
+      "reference_capacity_l": 3.0,
+      "service_condition": "Owner-manual reference quantity at fluid change (交換時), 2WD vehicles",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Applies to the 2WD key only; the same table prints ATF DW-1 for 4WD. HMMF is Honda's CVT fluid and is filed under CVT_FLUID_REFERENCE. Confirm transmission type and OEM level-check procedure before service use."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GG7-067",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.264 / PDF p.266), ■冷却水 table, 4.56ℓ※11 row (※11：2WD 車)",
+      "market": "JP",
+      "frame_codes": [
+        "GG7"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "recommended_specification": "Honda Genuine Ultra e-Coolant, 50% concentration",
+      "capacity_l": 4.56,
+      "includes_reservoir_max_l": 0.44,
+      "service_condition": "Owner-manual reference quantity at coolant change, including 0.44 L in the reserve tank",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "2WD figure only; the 4WD row is 4.53 L. Premixed 50% concentration as printed; confirm the market-specific coolant before service use."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GG8-067",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.264 / PDF p.266), ■トランスミッションフルード table, Honda純正ウルトラATF DW-1 row (※10：4WD 車)",
+      "market": "JP",
+      "frame_codes": [
+        "GG8"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "recommended_specification": "Honda Genuine Ultra ATF DW-1",
+      "reference_capacity_l": 2.2,
+      "service_condition": "Owner-manual reference quantity at fluid change (交換時), 4WD vehicles",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "The manual prints an ATF row rather than HMMF for the 4WD chassis, which is consistent with the 4WD driveline in this edition but is not stated as a gear count. Do not substitute HMMF or a non-DW-1 ATF."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GG8-067",
+      "category": "DIFFERENTIAL_FLUID_CAPACITY_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.264 / PDF p.266), ■デファレンシャルオイル table (規定量 1.0 ℓ（交換時）, annotated 4WD 車のみ)",
+      "market": "JP",
+      "frame_codes": [
+        "GG8"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "position": "rear",
+      "recommended_specification": "Honda Genuine Ultra DPSF-II (Dual Pump System Fluid II)",
+      "capacity_l": 1.0,
+      "service_condition": "Owner-manual reference quantity at fluid change; 4WD vehicles only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Rear differential of the 4WD chassis, filled with DPSF-II only. The manual lists no front differential row. Confirm axle type and OEM fill/level procedure."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GG8-067",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "honda-fitshuttle-2011-om-jp",
+      "source_locator": "仕様 (printed p.264 / PDF p.266), ■冷却水 table, 4.53ℓ※10 row (※10：4WD 車)",
+      "market": "JP",
+      "frame_codes": [
+        "GG8"
+      ],
+      "engine": "L15A (owner manual prints 1,496 cm3)",
+      "recommended_specification": "Honda Genuine Ultra e-Coolant, 50% concentration",
+      "capacity_l": 4.53,
+      "includes_reservoir_max_l": 0.44,
+      "service_condition": "Owner-manual reference quantity at coolant change, including 0.44 L in the reserve tank",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "4WD figure only; the 2WD row is 4.56 L. Premixed 50% concentration as printed."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GP2-067",
+      "category": "CVT_FLUID_REFERENCE",
+      "source_id": "honda-fitshuttlehybrid-2011-om-jp",
+      "source_locator": "仕様 (printed p.277 / PDF p.278), ■トランスミッションフルード table (指定液 Honda純正ウルトラHMMF, 規定量 2.8 ℓ（交換時）)",
+      "market": "JP",
+      "frame_codes": [
+        "GP2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "recommended_specification": "Honda Genuine Ultra HMMF (Honda Multi Matic Fluid)",
+      "reference_capacity_l": 2.8,
+      "service_condition": "Owner-manual reference quantity at fluid change (交換時)",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Hybrid manual publishes a single HMMF row without a drive split. The hybrid page repeats the petrol brake-fluid DOT3/DOT4 specification and 2.0 L washer tank unchanged, so those are not re-recorded here."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GP2-067",
+      "category": "BRAKE_FLUID_SPECIFICATION_REFERENCE",
+      "source_id": "honda-fitshuttlehybrid-2011-om-jp",
+      "source_locator": "仕様 (printed p.277 / PDF p.278), ■ブレーキフルード table (指定液, 規定量 not published)",
+      "market": "JP",
+      "frame_codes": [
+        "GP2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "recommended_specification": "Honda Genuine Ultra Brake Fluid DOT3/DOT4",
+      "capacity_l": null,
+      "service_condition": "Specification only; the owner manual publishes no brake-fluid capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Same specification as the petrol chassis but cited from the separate hybrid manual so the GP2 key is self-contained. Specification row only; do not infer a fill volume."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GP2-067",
+      "category": "WASHER_FLUID_CAPACITY_REFERENCE",
+      "source_id": "honda-fitshuttlehybrid-2011-om-jp",
+      "source_locator": "仕様 (printed p.277 / PDF p.278), ■ウォッシャー液 table (タンク容量 2.0 ℓ)",
+      "market": "JP",
+      "frame_codes": [
+        "GP2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "recommended_specification": "Honda Genuine Window Washer Fluid; adjust concentration to ambient temperature",
+      "capacity_l": 2.0,
+      "service_condition": "Owner-manual reference tank capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Same capacity as the petrol chassis, cited from the hybrid manual. Tank capacity only, not a fill quantity for a concentrated additive."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GP2-067",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "honda-fitshuttlehybrid-2011-om-jp",
+      "source_locator": "仕様 (printed p.277 / PDF p.278), ■タイヤ table (サイズ 185/60R15 84H, 空気圧 前輪230[2.3]/後輪210[2.1])",
+      "market": "JP",
+      "frame_codes": [
+        "GP2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "tyre_size_candidates_as_reported": [
+        "185/60R15 84H"
+      ],
+      "wheel_size_by_tyre": {
+        "185/60R15 84H": "15 x 5 1/2J (steel or aluminium wheel)"
+      },
+      "cold_pressure_kpa_front_rear_by_size": {
+        "185/60R15 84H": [
+          230,
+          210
+        ]
+      },
+      "service_condition": "Grade dependent; verify the door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "The hybrid manual lists only the 15-inch size, so the 16-inch 185/55R16 83V petrol option must not be applied to GP2. Confirm the fitted wheel and placard before fitment."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GP2-067",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "honda-fitshuttlehybrid-2011-om-jp",
+      "source_locator": "仕様 (printed p.277 / PDF p.278), ■冷却水 table (規定量 4.56ℓ（交換時：リザーブタンク0.44ℓ含む）)",
+      "market": "JP",
+      "frame_codes": [
+        "GP2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "recommended_specification": "Honda Genuine Ultra e-Coolant, 50% concentration",
+      "capacity_l": 4.56,
+      "includes_reservoir_max_l": 0.44,
+      "service_condition": "Owner-manual reference quantity at coolant change, including 0.44 L in the reserve tank",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Hybrid coolant volume equals the 2WD petrol figure but is published in a separate manual; do not apply it to the 4WD petrol chassis. The hybrid tyre table lists only 185/60R15 84H at 230/210 kPa and is recorded under its own tyre record."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GP2-067",
+      "category": "HYBRID_HIGH_VOLTAGE_SAFETY_REFERENCE",
+      "source_id": "honda-fitshuttlehybrid-2011-om-jp",
+      "source_locator": "クイックガイド (printed p.8 / PDF p.9), ご使用にあたっての注意 and 事故が起きたとき: Honda IMA システムには触れない; 高電圧部位や配線（オレンジ色）には絶対に触れない; 点検・修理はHonda販売店; IMAバッテリーはニッケル水素",
+      "market": "JP",
+      "frame_codes": [
+        "GP2"
+      ],
+      "engine": "LDA",
+      "system_voltage_v": 100,
+      "battery_chemistry": "Nickel-metal hydride (Ni-MH)",
+      "service_condition": "Owner-manual safety requirement: do not disassemble or touch the IMA system or orange high-voltage wiring; inspection and repair only at a Honda dealer; after a severe collision do not touch high-voltage parts; use an electrical-fire extinguisher.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Safety reference only, not a service interval or a repair procedure. The manual states that the IMA system uses 100 V and that the battery is Ni-MH. Confirm the exact model-year manual and local high-voltage service rules before any workshop use."
+    },
+    {
+      "model_id": "HONDA_FIT_SHUTTLE",
+      "profile_key": "OEM-JP-HONDA_FIT_SHUTTLE-GP2-067",
+      "category": "IMA_BATTERY_CONDITION_REFERENCE",
+      "source_id": "honda-fitshuttlehybrid-2011-om-jp",
+      "source_locator": "クイックガイド (printed p.8 / PDF p.9), IMA バッテリーのコンディションを良好に保つために: 冷却風取り入れ口をふさがない; 月に一度、30分以上走行をして充電してください; IMA システム警告灯/充電警告灯",
+      "market": "JP",
+      "frame_codes": [
+        "GP2"
+      ],
+      "engine": "LDA",
+      "service_condition": "Keep the battery cooling-air intake unobstructed and free of water or foreign objects; drive for at least 30 minutes once a month to charge the IMA battery; if the IMA system warning lamp or charge warning lamp illuminates, have the vehicle inspected.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Condition-maintenance guidance, not a replacement interval. The manual warns that a blocked cooling-air intake raises IMA battery temperature and can reduce output, and that long periods without driving can discharge or shorten the life of the Ni-MH battery."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-067",
+      "category": "CVT_FLUID_REFERENCE",
+      "source_id": "honda-insight-2010-om-jp",
+      "source_locator": "仕様 (printed p.219 / PDF p.220), ■トランスミッションオイル table (指定液 Honda純正ウルトラHMMF, 規定量 交換時 2.8ℓ)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "recommended_specification": "Honda Genuine Ultra HMMF (Honda Multi Matic Fluid)",
+      "reference_capacity_l": 2.8,
+      "service_condition": "Owner-manual reference quantity at fluid change (交換時)",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "2010-02 edition. Confirm transmission type and OEM level-check procedure; the 2012-11 edition publishes the same 2.8 L HMMF figure, so it is not duplicated here."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-067",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "honda-insight-2010-om-jp",
+      "source_locator": "仕様 (printed p.219 / PDF p.220), ■冷却水 table (規定量 4.55ℓ（交換時：リザーブタンク0.44ℓ含む）)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "recommended_specification": "Honda Genuine Ultra e-Coolant, 50% concentration",
+      "capacity_l": 4.55,
+      "includes_reservoir_max_l": 0.44,
+      "service_condition": "Owner-manual reference quantity at coolant change, including 0.44 L in the reserve tank",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "2010-02 edition only; the 2012-11 edition changes this figure to 4.41 L (1.3 L) and 4.35 L (1.5 L) and is recorded separately."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-067",
+      "category": "BRAKE_FLUID_SPECIFICATION_REFERENCE",
+      "source_id": "honda-insight-2010-om-jp",
+      "source_locator": "仕様 (printed p.219 / PDF p.220), ■ブレーキ液 table (指定液, 規定量 not published)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "recommended_specification": "Honda Genuine Brake Fluid DOT3/DOT4",
+      "capacity_l": null,
+      "service_condition": "Specification only; the owner manual publishes no brake-fluid capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Specification row only. Do not infer a fill volume."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-067",
+      "category": "WASHER_FLUID_CAPACITY_REFERENCE",
+      "source_id": "honda-insight-2010-om-jp",
+      "source_locator": "仕様 (printed p.219 / PDF p.220), ■ウォッシャー液 table (タンク容量 2.5ℓ)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "recommended_specification": "Honda Genuine Window Washer Fluid; adjust concentration to ambient temperature",
+      "capacity_l": 2.5,
+      "service_condition": "Owner-manual reference tank capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Tank capacity only; the 2012-11 edition publishes the same 2.5 L and is not duplicated."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-067",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "honda-insight-2010-om-jp",
+      "source_locator": "仕様 (printed p.219 / PDF p.220), ■タイヤ table (サイズ・空気圧・リムサイズ; ※6：G、L, ※7：LS)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA (owner manual prints 1,339 cm3)",
+      "tyre_size_candidates_as_reported": [
+        "175/65R15 84S",
+        "185/55R16 83V"
+      ],
+      "wheel_size_by_tyre": {
+        "175/65R15 84S": "15 x 5 1/2J",
+        "185/55R16 83V": "16 x 6J"
+      },
+      "cold_pressure_kpa_front_rear_by_size": {
+        "175/65R15 84S": [
+          230,
+          230
+        ],
+        "185/55R16 83V": [
+          230,
+          220
+        ]
+      },
+      "service_condition": "Grade dependent (G/L on 15-inch, LS on 16-inch); verify the door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "2010-02 edition. This tyre table is grade-split and differs from the 2012-11 edition, which moves to 185/60R15 84H and 185/55R16 83V at 230/220 kPa; do not merge the two."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-067",
+      "category": "HYBRID_HIGH_VOLTAGE_SAFETY_REFERENCE",
+      "source_id": "honda-insight-2010-om-jp",
+      "source_locator": "クイックガイド (printed p.7 / PDF p.8), ご使用にあたっての注意 and 事故が起きたとき: Honda IMA システムには触れない; 高電圧部位や配線（オレンジ色）には絶対に触れない; 点検・修理はHonda販売店; IMAバッテリーはニッケル水素",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA",
+      "system_voltage_v": 100,
+      "battery_chemistry": "Nickel-metal hydride (Ni-MH)",
+      "service_condition": "Owner-manual safety requirement: do not disassemble or touch the IMA system or orange high-voltage wiring; inspection and repair only at a Honda dealer; after a severe collision do not touch high-voltage parts; use an electrical-fire extinguisher.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Safety reference only, not a service interval or a repair procedure. The manual states that the IMA system uses 100 V and that the battery is Ni-MH. Confirm the exact model-year manual and local high-voltage service rules before any workshop use."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-067",
+      "category": "IMA_BATTERY_CONDITION_REFERENCE",
+      "source_id": "honda-insight-2010-om-jp",
+      "source_locator": "クイックガイド (printed p.7 / PDF p.8), ご使用にあたっての注意: 冷却風取り入れ口をふさがない; 月に一度、30分以上走行してください; IMA システム警告灯/充電警告灯",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA",
+      "service_condition": "Keep the battery cooling-air intake unobstructed and free of water or foreign objects; drive for at least 30 minutes once a month to charge the IMA battery; if the IMA system warning lamp or charge warning lamp illuminates, have the vehicle inspected.",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Condition-maintenance guidance, not a replacement interval. The manual warns that a blocked cooling-air intake raises IMA battery temperature and can reduce output, and that long periods without driving can discharge or shorten the life of the Ni-MH battery."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-2012-067",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "honda-insight-2012-om-jp",
+      "source_locator": "仕様：1.3L 車 (printed p.236 / PDF p.238), ■推奨エンジンオイル table (オイル交換時 3.0 ℓ / オイル、オイルフィルター同時交換時 3.2 ℓ)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "1,339 cm3 (LDA per 2009-02 factbook; owner manual prints displacement only)",
+      "recommended_specification": "Honda Genuine Ultra Green (SAE 0W-20) as the most fuel-efficient grade; alternative Honda Genuine Ultra LEO SN (API SN, SAE 0W-20)",
+      "oil_only_l": 3.0,
+      "oil_and_filter_l": 3.2,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "service_condition": "Owner-manual reference capacity at oil change and at oil-plus-filter change; check the final level with the dipstick",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "2012-11 edition 1.3 L. The existing supplier record CAP-OIL-HONDA_INSIGHT-028 carries the same 3.0 L / 3.2 L figures but is scoped to 2009-02 to 2011-11, so this record covers the later edition rather than duplicating its date range."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-2012-067",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "honda-insight-2012-om-jp",
+      "source_locator": "仕様：1.5L 車 (printed p.237 / PDF p.239), ■推奨エンジンオイル table (オイル交換時 3.4 ℓ / オイル、オイルフィルター同時交換時 3.6 ℓ)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "1,496 cm3 (インサイト エクスクルーシブ; engine code not printed)",
+      "recommended_specification": "Honda Genuine Ultra Green (SAE 0W-20) as the most fuel-efficient grade; alternative Honda Genuine Ultra LEO SN (API SN, SAE 0W-20)",
+      "oil_only_l": 3.4,
+      "oil_and_filter_l": 3.6,
+      "viscosity_tokens_as_reported": [
+        "0W-20"
+      ],
+      "service_condition": "Owner-manual reference capacity at oil change and at oil-plus-filter change; check the final level with the dipstick",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "1.5 L インサイト エクスクルーシブ only. The 1.3 L page of the same manual publishes 3.0 L / 3.2 L and is recorded separately under this profile because the existing supplier record CAP-OIL-HONDA_INSIGHT-028 stops at 2011-11."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-2012-067",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "honda-insight-2012-om-jp",
+      "source_locator": "仕様：1.3L 車 (printed p.236 / PDF p.238) and 仕様：1.5L 車 (printed p.237 / PDF p.239), ■冷却水 tables (規定量 4.41ℓ / 4.35ℓ, both 交換時：リザーブタンク0.44ℓ含む)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA (1.3 L) / 1,496 cm3 (1.5 L; code not printed)",
+      "recommended_specification": "Honda Genuine Ultra e-Coolant, 50% concentration",
+      "capacity_l": 4.41,
+      "capacity_1_5_l": 4.35,
+      "includes_reservoir_max_l": 0.44,
+      "service_condition": "Owner-manual reference quantities at coolant change, including 0.44 L in the reserve tank",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Two volumes are published in this edition: 4.41 L for the 1.3 L and 4.35 L for the 1.5 L Exclusive, both lower than the 4.55 L of the 2010-02 edition. Confirm the engine variant before quoting."
+    },
+    {
+      "model_id": "HONDA_INSIGHT",
+      "profile_key": "OEM-JP-HONDA_INSIGHT-ZE2-2012-067",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "honda-insight-2012-om-jp",
+      "source_locator": "仕様：1.3L 車 (printed p.236 / PDF p.238) and 仕様：1.5L 車 (printed p.237 / PDF p.239), ■タイヤ tables (※7：185/60R15 84H 装着車, ※8：185/55R16 83V 装着車)",
+      "market": "JP",
+      "frame_codes": [
+        "ZE2"
+      ],
+      "engine": "LDA (1.3 L) / 1,496 cm3 (1.5 L; code not printed)",
+      "tyre_size_candidates_as_reported": [
+        "185/60R15 84H",
+        "185/55R16 83V"
+      ],
+      "wheel_size_by_tyre": {
+        "185/60R15 84H": "15 x 6J (steel or aluminium wheel)",
+        "185/55R16 83V": "16 x 6J (aluminium wheel)"
+      },
+      "cold_pressure_kpa_front_rear_by_size": {
+        "185/60R15 84H": [
+          230,
+          220
+        ],
+        "185/55R16 83V": [
+          230,
+          220
+        ]
+      },
+      "service_condition": "Tyre-size dependent; verify the door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "2012-11 edition replaces the 2010-02 sizes (175/65R15 84S, 185/55R16 83V) with 185/60R15 84H and 185/55R16 83V at a uniform 230/220 kPa. Do not merge with the earlier ZE2 tyre record."
+    }
+  ],
+  "images": []
+}
