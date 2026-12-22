@@ -1,0 +1,607 @@
+{
+  "assignment_id": "VM-ACQ-020-GPT2",
+  "checkpoint": "CP-02",
+  "created_utc": "2026-12-22",
+  "branch": "research/vm-acq-020-gpt2-front-lower-arm-20261222",
+  "parent_commit": "20bc594d948ed964a6286ebbdd410f3645e743e4",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "frame": "GP2-3121143",
+    "model_code": "DAA-GP2",
+    "engine": "LDA",
+    "grade": "HYBRID SMART",
+    "market": "Japan",
+    "transmission": "AT",
+    "configuration_applicability": "GP2-specific catalogue diagram",
+    "exact_frame_serial_fitment": "not_independently_verified"
+  },
+  "assembly": {
+    "reference": "TF91B2700",
+    "description": "Front lower arm / front stabilizer diagram group",
+    "catalogue_url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063"
+  },
+  "mapping_validation": {
+    "source": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+    "source_status": "verified_GP2_configuration_catalogue",
+    "catalogue_identity": "FIT SHUTTLE HYB / DAA-GP2 / LDA / HYBRID SMART / Japan / AT",
+    "expected_callouts": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mapping": [
+      {
+        "callout": 6,
+        "oem": "51306-TM8-G01",
+        "catalogue_description": "BUSH, FR. STABILIZER HOLDER"
+      },
+      {
+        "callout": 7,
+        "oem": "51308-TF0-010",
+        "catalogue_description": "BRACKET, FR. STABILIZER"
+      },
+      {
+        "callout": 8,
+        "oem": "51320-TF0-003",
+        "catalogue_description": "LINK COMP., FR. STABILIZER"
+      },
+      {
+        "callout": 9,
+        "oem": "51350-TF0-030",
+        "catalogue_description": "ARM ASSY., R. FR. LOWER"
+      },
+      {
+        "callout": 10,
+        "oem": "51360-TF0-H03",
+        "catalogue_description": "ARM ASSY., L. FR. LOWER (HID)"
+      }
+    ],
+    "validation": "All five requested OEM references and callout numbers match the target GP2 diagram. The LH HID note is explicit in the catalogue and must remain a fitment restriction."
+  },
+  "quantity_policy": "Required vehicle quantity, package/sales quantity and search URL qty parameters are distinct fields. A query parameter such as qty=2, a cart default of 1, or one diagram callout is not proof of required vehicle quantity. Where secondary catalogues publish Require Quantity, it is recorded as secondary evidence and not silently upgraded to GP2-specific quantity.",
+  "records": [
+    {
+      "callout": 6,
+      "oem": "51306-TM8-G01",
+      "description": "BUSH, FR. STABILIZER HOLDER",
+      "position": "Front axle stabilizer bar holder; elastomer bush sits between stabilizer bar and its holder/bracket. Exact GP2 side/orientation not specified; normally paired left/right but that positional inference is not used as an OEM quantity.",
+      "quantity": {
+        "gp2_catalogue_required": null,
+        "gp2_status": "not exposed in parsed GP2 diagram",
+        "secondary_required": 2,
+        "secondary_status": "HondaPartsNow/AutoPartsPrime Require Quantity 2 for other Honda application listings",
+        "package_quantity": null,
+        "query_parameter_excluded": true
+      },
+      "dimensions": {
+        "retailer_item": "1.7 × 1.7 × 1.6 in",
+        "aftermarket_bar_bore": "18 mm (FEBEST HSB-GP1F D18 listing; this listing labels its product rear stabilizer bush, so not accepted as verified GP2 front-bush dimension)",
+        "engineering_dimensions": "not verified"
+      },
+      "supersessions": [],
+      "supersession_status": "no_Honda_issued_supersession_verified",
+      "aftermarket": [
+        {
+          "brand": "FEBEST",
+          "part_number": "HSB-GP1F",
+          "classification": "candidate_OE_cross_reference",
+          "status": "conditional_not_approved",
+          "reason": "Cross-references 51306-TM8-G01 and D18, but product is marketed as REAR stabilizer bush despite OEM target being front stabilizer holder bush; placement conflict must be resolved before substitution.",
+          "source": "https://www.autoverse.co.ke/product/af5e66c2-71e3-455b-a7de-7dd58d97791b"
+        },
+        {
+          "brand": "FEBI BILSTEIN",
+          "part_number": "SMK688168FI",
+          "classification": "candidate_stabilizer_bush",
+          "status": "cross_reference_only",
+          "reason": "Third-party OEM-code index lists 51306-TM8-G01 and front axle, inner diameter 18 mm, length 42 mm, thickness 43 mm, width 40 mm; specific GP2 applicability not independently established.",
+          "source": "https://www.signeda.lt/en/carparts/oem/51306tm8g01"
+        },
+        {
+          "brand": "BLUE PRINT",
+          "part_number": "SMK568618BR",
+          "classification": "candidate_stabilizer_mount_kit",
+          "status": "cross_reference_only",
+          "reason": "Third-party OEM-code index lists 51306-TM8-G01, front axle left/right, dimensions 42×40×43 mm and 18 mm inner diameter; exact GP2 fitment unverified.",
+          "source": "https://www.signeda.lt/en/carparts/oem/51306tm8g01"
+        }
+      ],
+      "restrictions": [
+        "GP2 catalogue confirms front stabilizer holder bush identity.",
+        "Do not use rear-bush placement claims as proof of front installation.",
+        "Verify stabilizer bar diameter and bush shape before substituting; 18 mm dimension is candidate cross-reference data only."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 6 maps to 51306TM8G01 BUSH, FR. STABILIZER HOLDER.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/genuine/honda~bush~51306-tm8-g01.html",
+          "claim": "Front stabilizer bar bushing; retailer item dimensions 1.7 x 1.7 x 1.6 inches; Require Quantity 2.",
+          "status": "secondary_retailer_identity_quantity_and_item_dimensions"
+        },
+        {
+          "source": "FEBEST / Autoverse Kenya",
+          "url": "https://www.autoverse.co.ke/product/af5e66c2-71e3-455b-a7de-7dd58d97791b",
+          "claim": "HSB-GP1F D18 cross-references 51306-TM8-G01 but is described as REAR stabilizer bush and lists Fit Shuttle Hybrid family; placement conflict recorded.",
+          "status": "aftermarket_cross_reference_with_position_conflict"
+        },
+        {
+          "source": "Signeda OEM-code index",
+          "url": "https://www.signeda.lt/en/carparts/oem/51306tm8g01",
+          "claim": "Lists FEBI front axle bush 18mm ID, 42mm length, 43mm thickness, 40mm width and BLUE PRINT front axle kit with same dimensions.",
+          "status": "third_party_cross_reference_dimensions_not_GP2_validated"
+        }
+      ],
+      "aftermarket_status": "candidates_only_no_verified_GP2_fitment"
+    },
+    {
+      "callout": 7,
+      "oem": "51308-TF0-010",
+      "description": "BRACKET, FR. STABILIZER",
+      "position": "Front stabilizer bar clamp/holder bracket; retains stabilizer bush to vehicle mounting point. GP2 parsed catalogue does not identify individual left/right bracket orientation.",
+      "quantity": {
+        "gp2_catalogue_required": null,
+        "gp2_status": "not exposed in GP2 diagram text",
+        "secondary_required": 2,
+        "secondary_status": "HondaPartsNow Require Quantity 2 for listed other Honda applications",
+        "package_quantity": null,
+        "query_parameter_excluded": true
+      },
+      "dimensions": {
+        "retailer_item": "4.9 × 2.4 × 0.2 in",
+        "engineering_drawing": "not verified"
+      },
+      "supersessions": [],
+      "supersession_status": "no_Honda_issued_supersession_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_manufacturer_specific_aftermarket_equivalent_found",
+      "restrictions": [
+        "GP2 catalogue confirms front stabilizer bracket identity.",
+        "Do not confuse this steel retaining bracket with the elastomer stabilizer bush at callout 6.",
+        "No aftermarket bracket cross-reference sufficiently supported."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 7 maps to 51308TF0010 BRACKET, FR. STABILIZER.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/genuine/honda~bracket~51308-tf0-010.html",
+          "claim": "Front stabilizer bar bracket; retailer dimensions 4.9 x 2.4 x 0.2 inches; Require Quantity 2; fitment list includes other Honda models.",
+          "status": "secondary_retailer_identity_quantity_and_item_dimensions"
+        }
+      ]
+    },
+    {
+      "callout": 8,
+      "oem": "51320-TF0-003",
+      "description": "LINK COMP., FR. STABILIZER",
+      "position": "Front stabilizer link / drop link, left/right positions; JIKIU identifies LS28110 as front stabilizer, position left/right.",
+      "quantity": {
+        "gp2_catalogue_required": null,
+        "gp2_status": "not exposed in GP2 diagram text",
+        "secondary_required": 2,
+        "secondary_status": "MEYLE 31-16 060 0049/HD catalogue reports required quantity 2 for this OE reference on other Honda applications",
+        "package_quantity": null,
+        "query_parameter_excluded": true
+      },
+      "dimensions": {
+        "jikiu_LS28110": {
+          "full_length_mm": 352,
+          "mounting_length_mm": 325,
+          "height1_mm": 55,
+          "height2_mm": 55,
+          "thread1": "M10×1.25",
+          "thread2": "M10×1.25",
+          "material": "steel",
+          "status": "manufacturer_catalogue_specification"
+        },
+        "engineering_drawing": "Honda GP2 drawing dimensions not verified"
+      },
+      "supersessions": [],
+      "supersession_status": "no_Honda_issued_supersession_verified",
+      "aftermarket": [
+        {
+          "brand": "JIKIU",
+          "part_number": "LS28110",
+          "classification": "complete_stabilizer_link",
+          "status": "OE_cross_reference_supported_not_GP2_chassis_serial_verified",
+          "source": "https://www.jikiu.jp/catalogue/376812"
+        },
+        {
+          "brand": "555 SANKEI",
+          "part_number": "SL-H110 / SL-H110-M",
+          "classification": "complete_stabilizer_link",
+          "status": "cross_reference_only",
+          "source": "https://www.jikiu.jp/catalogue/376812"
+        },
+        {
+          "brand": "MOOG",
+          "part_number": "K750381",
+          "classification": "complete_stabilizer_link",
+          "status": "cross_reference_only",
+          "source": "https://www.jikiu.jp/catalogue/376812"
+        },
+        {
+          "brand": "MEYLE",
+          "part_number": "31-16 060 0049/HD",
+          "classification": "complete_stabilizer_link",
+          "status": "OE cross-reference 51320-TF0-003; required quantity 2; Honda application list includes CR-Z/Jazz/Insight but not explicitly GP2 frame serial",
+          "source": "https://en.sio-automotive.com/Upload/Dosyalar/dosya-pdf/sio-catalog-pt2-25bdb960-12d8-4e76-a6a4-9bc6e8f7728f.pdf#page=548"
+        },
+        {
+          "brand": "SKF",
+          "part_number": "VKDS 843000",
+          "classification": "complete_stabilizer_link",
+          "status": "cross_reference_only",
+          "source": "https://www.jikiu.jp/catalogue/376812"
+        },
+        {
+          "brand": "FEBI BILSTEIN",
+          "part_number": "42102",
+          "classification": "complete_stabilizer_link",
+          "status": "cross_reference_only",
+          "source": "https://www.jikiu.jp/catalogue/376812"
+        }
+      ],
+      "restrictions": [
+        "This is a complete link assembly, not a stabilizer bush, bracket or stabilizer bar.",
+        "Confirm thread handedness, joint boot design and link length before substitute acceptance.",
+        "Do not infer GP2 serial-level fitment from broad Fit/Insight/Jazz cross-listings."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 8 maps to 51320TF0003 LINK COMP., FR. STABILIZER.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "source": "JIKIU",
+          "url": "https://www.jikiu.jp/catalogue/376812",
+          "claim": "LS28110 crosses Honda 51320-TF0-003; front stabilizer left/right; length 352 mm, mounting length 325 mm, M10x1.25 threads and steel construction; lists MOOG K750381, SKF VKDS 843000 and FEBI 42102 among crosses.",
+          "status": "manufacturer_aftermarket_specification_and_cross_references"
+        },
+        {
+          "source": "MEYLE catalogue",
+          "url": "https://en.sio-automotive.com/Upload/Dosyalar/dosya-pdf/sio-catalog-pt2-25bdb960-12d8-4e76-a6a4-9bc6e8f7728f.pdf#page=548",
+          "claim": "31-16 060 0049/HD references Honda 51320-TF0-003; 325 mm, M10x1.5, front left/right, required quantity 2.",
+          "status": "manufacturer_catalogue_cross_reference_other_model_applications"
+        },
+        {
+          "source": "FitInPart",
+          "url": "https://www.fitinpart.sg/v2/en/product/542799/jikiu-ls28110",
+          "claim": "Repeats JIKIU LS28110 dimensions and specifications.",
+          "status": "secondary_catalogue_specification_corroboration"
+        }
+      ],
+      "aftermarket_status": "multiple_manufacturer_cross_references_found_not_exact_frame_serial_verified"
+    },
+    {
+      "callout": 9,
+      "oem": "51350-TF0-030",
+      "description": "ARM ASSY., R. FR. LOWER",
+      "position": "Front right lower control arm, complete assembly. JIKIU subassembly list shows ball-joint boot, ball joint, suspension bushes and arm bracket as distinct subcomponents.",
+      "quantity": {
+        "gp2_catalogue_required": null,
+        "gp2_status": "not exposed as required quantity in GP2 extract",
+        "per_vehicle_position": "one RH complete arm position",
+        "status": "position-based interpretation, not explicit catalogue required quantity",
+        "package_quantity": null
+      },
+      "dimensions": {
+        "verified_GP2_engineering_dimensions": null,
+        "secondary_candidate": "SKF VKDS 823040 B lists arm length 304 mm; not validated against GP2 OEM drawing",
+        "other_market_fitment_dimensions": "Kenyan Fit retail listing quotes 17.5 mm ball-joint cone, M14x1.5 stud and approx 3.3 kg; US/GE Fit-family dimensions not accepted as GP2 engineering spec"
+      },
+      "supersessions": [],
+      "supersession_status": "no_Honda_issued_supersession_chain_verified; JIKIU cross-listings are cross-references not supersession proof",
+      "aftermarket": [
+        {
+          "brand": "JIKIU",
+          "part_number": "RA28051R",
+          "classification": "complete_RH_control_arm_assembly",
+          "status": "strongest_candidate_GP2_model_configuration_supported",
+          "source": "https://www.jikiu.com/index.php/catalogue/573730",
+          "evidence": "JIKIU lists Fit Shuttle GP2 1.3L LDA, RH lower front arm and Honda 51350-TF0-030 cross-reference."
+        },
+        {
+          "brand": "MOOG",
+          "part_number": "HO-WP-10790",
+          "classification": "complete_RH_control_arm_assembly",
+          "status": "OE_cross_reference_51350-TF0-030_but_application_page_not_GP2_specific",
+          "source": "https://www.fitinpart.sg/v2/en/product/50496095/moog-ho-wp-10790"
+        },
+        {
+          "brand": "MEYLE",
+          "part_number": "31-16 050 0134 / MCA1095",
+          "classification": "complete_RH_control_arm_with_ball_joint_and_rubber_mount",
+          "status": "OE cross-reference 51350-TF0-030; other Honda Insight/Jazz applications; GP2-specific compatibility not explicit",
+          "source": "https://spareto.com/products/meyle-track-control-arm/31-16-050-0134"
+        },
+        {
+          "brand": "SKF",
+          "part_number": "VKDS 823040 B",
+          "classification": "complete_RH_control_arm_with_ball_joint",
+          "status": "OE cross-reference 51350-TF0-030; GP2 serial fitment not established",
+          "source": "https://spareto.com/products/skf-track-control-arm/vkds-823040-b"
+        },
+        {
+          "brand": "LEMFORDER",
+          "part_number": "39638 01",
+          "classification": "complete_RH_control_arm",
+          "status": "cross-reference 51350-TF0-030; secondary equivalent cross references MOOG/MEYLE/SKF",
+          "source": "https://www.trodo.com/track-control-arm-lemforder-39638-01"
+        }
+      ],
+      "subcomponent_controls": [
+        {
+          "brand": "JIKIU",
+          "part_number": "JB28112",
+          "classification": "ball_joint_only_not_complete_arm"
+        },
+        {
+          "brand": "JIKIU",
+          "part_number": "CB28011",
+          "classification": "ball_joint_boot_only_not_complete_arm"
+        },
+        {
+          "brand": "JIKIU",
+          "part_number": "BH28139 / BH28039",
+          "classification": "suspension_bushes_only_not_complete_arm"
+        },
+        {
+          "brand": "SKF",
+          "part_number": "VKDS 833029",
+          "classification": "control_arm_bush_only_not_complete_arm",
+          "source": "https://spareto.com/products/skf-control-arm-trailing-arm-bush/vkds-833029"
+        },
+        {
+          "brand": "MEYLE",
+          "part_number": "31-14 610 0023",
+          "classification": "control_arm_bush_only_not_complete_arm"
+        },
+        {
+          "brand": "MOOG",
+          "part_number": "HO-SB-10786",
+          "classification": "control_arm_bush_only_not_complete_arm"
+        }
+      ],
+      "restrictions": [
+        "GP2 catalogue maps this exact reference to RH complete arm.",
+        "Do not substitute a bush, ball joint or boot as a complete arm.",
+        "Candidate OE cross-references include other TF0/TG0/TH9 variants; cross-reference lists do not establish Honda supersession.",
+        "No US-market Fit arm substitution accepted without GP2 OEM reference confirmation."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 9 maps 51350TF0030 to ARM ASSY., R. FR. LOWER.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "source": "JIKIU",
+          "url": "https://www.jikiu.com/index.php/catalogue/573730",
+          "claim": "RA28051R is lower right front arm, crosses Honda 51350-TF0-030, and application table explicitly includes Fit Shuttle GP2 1.3L LDA (2011–2015). Subassembly list separately identifies boot, ball joint, bushes and arm bracket.",
+          "status": "manufacturer_catalogue_GP2_model_application"
+        },
+        {
+          "source": "MOOG / FitInPart",
+          "url": "https://www.fitinpart.sg/v2/en/product/50496095/moog-ho-wp-10790",
+          "claim": "HO-WP-10790 is front lower right arm assembly.",
+          "status": "manufacturer_brand_product_listing"
+        },
+        {
+          "source": "MEYLE / Spareto",
+          "url": "https://spareto.com/products/meyle-track-control-arm/31-16-050-0134",
+          "claim": "31-16 050 0134 is front right complete control arm with ball joint and rubber mount, references 51350-TF0-030 and pairs with 0135.",
+          "status": "manufacturer_aftermarket_cross_reference"
+        },
+        {
+          "source": "SKF / Spareto",
+          "url": "https://spareto.com/products/skf-track-control-arm/vkds-823040-b",
+          "claim": "VKDS 823040 B is complete right control arm, length 304 mm, references 51350-TF0-030 and cross references MOOG HO-WP-10790 and MEYLE 31160500134.",
+          "status": "manufacturer_aftermarket_cross_reference"
+        },
+        {
+          "source": "JIKIU subassembly details",
+          "url": "https://www.jikiu.com/index.php/catalogue/573730",
+          "claim": "Ball-joint boot, ball joint, bushes and arm bracket are listed as subassemblies, not complete-arm equivalents.",
+          "status": "manufacturer_subassembly_identity"
+        },
+        {
+          "source": "SKF bush listing",
+          "url": "https://spareto.com/products/skf-control-arm-trailing-arm-bush/vkds-833029",
+          "claim": "SKF VKDS 833029 is an individual control-arm bush, OE cross-reference includes 51350/51360-TF0-030; not a complete arm.",
+          "status": "manufacturer_subcomponent_identity"
+        }
+      ],
+      "aftermarket_status": "JIKIU_GP2_model_application_supported; MOOG_MEYLE_SKF_crosses_supported_but_GP2_specificity_not_proven"
+    },
+    {
+      "callout": 10,
+      "oem": "51360-TF0-H03",
+      "description": "ARM ASSY., L. FR. LOWER (HID)",
+      "position": "Front left lower control arm, complete assembly; HID option restriction explicitly printed in target GP2 catalogue.",
+      "quantity": {
+        "gp2_catalogue_required": null,
+        "gp2_status": "not exposed as required quantity in GP2 extract",
+        "per_vehicle_position": "one LH complete arm position, HID-only restriction",
+        "status": "position-based interpretation; quantity not explicitly published",
+        "package_quantity": null
+      },
+      "dimensions": {
+        "verified_GP2_engineering_dimensions": null,
+        "secondary_candidate": "No dimensions verified for exact HID-restricted H03 complete arm"
+      },
+      "supersessions": [],
+      "supersession_status": "no_Honda_issued_supersession_chain_verified",
+      "aftermarket": [
+        {
+          "brand": "JIKIU",
+          "part_number": "RA28051L",
+          "classification": "complete_LH_control_arm_assembly",
+          "status": "Honda OE cross-reference 51360-TF0-H03 and GP2 1.3L LDA model application; HID-specific compatibility not stated, therefore conditional pending HID confirmation",
+          "source": "https://www.jikiu.com/index.php/catalogue/573731"
+        },
+        {
+          "brand": "MEYLE",
+          "part_number": "31-16 050 0135 / MCA1096",
+          "classification": "complete_LH_control_arm_with_ball_joint_and_rubber_mount",
+          "status": "NOT verified for H03 HID: manufacturer catalogue OE list includes 51360-TF0-030 but omits 51360-TF0-H03; retain as non-HID/general LH candidate only, not approved H03 substitute",
+          "source": "https://www.meyle.com/fileadmin/user_upload/service/downloads/kataloge/092016/Kat_Linie-Honda_en.pdf#page=162"
+        },
+        {
+          "brand": "SKF",
+          "part_number": "VKDS 823039 B",
+          "classification": "paired_LH_control_arm_candidate",
+          "status": "paired article to SKF right arm VKDS 823040 B, but no verified 51360-TF0-H03 cross-reference or HID-specific application found; not approved for H03",
+          "source": "https://spareto.com/products/skf-track-control-arm/vkds-823040-b"
+        },
+        {
+          "brand": "MOOG",
+          "part_number": null,
+          "classification": "LH_complete_arm_candidate_unresolved",
+          "status": "No manufacturer source located in this research that ties a MOOG LH complete arm to 51360-TF0-H03/HID. Do not infer a paired MOOG number from HO-WP-10790.",
+          "source": null
+        }
+      ],
+      "subcomponent_controls": [
+        {
+          "brand": "JIKIU",
+          "part_number": "JB28112",
+          "classification": "ball_joint_only_not_complete_arm"
+        },
+        {
+          "brand": "JIKIU",
+          "part_number": "CB28011",
+          "classification": "ball_joint_boot_only_not_complete_arm"
+        },
+        {
+          "brand": "JIKIU",
+          "part_number": "BH28139 / BH28039",
+          "classification": "suspension_bushes_only_not_complete_arm"
+        },
+        {
+          "brand": "SKF",
+          "part_number": "VKDS 833029",
+          "classification": "control_arm_bush_only_not_complete_arm"
+        },
+        {
+          "brand": "MEYLE",
+          "part_number": "31-14 610 0023",
+          "classification": "control_arm_bush_only_not_complete_arm"
+        },
+        {
+          "brand": "MOOG",
+          "part_number": "HO-SB-10787",
+          "classification": "control_arm_bush_only_not_complete_arm"
+        }
+      ],
+      "restrictions": [
+        "CRITICAL: exact Honda reference is 51360-TF0-H03 and GP2 catalogue marks it (HID).",
+        "Do not silently normalize H03 to 51360-TF0-030 or treat a general LH Fit Shuttle arm as HID-compatible.",
+        "JIKIU RA28051L crosses H03 and its application table lists Fit Shuttle GP2 LDA, but does not explicitly state HID trim; candidate remains conditional until manufacturer confirms HID-specific brake/knuckle geometry.",
+        "MEYLE 31-16 050 0135 and SKF VKDS 823039 B are not approved H03 substitutes without an explicit H03 cross-reference and HID validation.",
+        "Do not substitute US-market Fit left arms or standalone ball joints/bushes/boots for complete LH arm."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 10 maps 51360TF0H03 to ARM ASSY., L. FR. LOWER (HID).",
+          "status": "verified_GP2_configuration_and_HID_restriction"
+        },
+        {
+          "source": "JIKIU",
+          "url": "https://www.jikiu.com/index.php/catalogue/573731",
+          "claim": "RA28051L is lower left front arm; cross references Honda 51360-TF0-H03; application table explicitly includes Fit Shuttle GP2 1.3L LDA. It does not explicitly label HID trim.",
+          "status": "manufacturer_catalogue_GP2_model_application_HID_trim_unconfirmed"
+        },
+        {
+          "source": "MEYLE official catalogue",
+          "url": "https://www.meyle.com/fileadmin/user_upload/service/downloads/kataloge/092016/Kat_Linie-Honda_en.pdf#page=162",
+          "claim": "MEYLE 31-16 050 0135 is front-left complete arm; listed Honda OE references include 51360-TF0-020, -030, TG0-T02 and TH9-000 but not H03.",
+          "status": "manufacturer_catalogue_exclusion_H03_not_supported"
+        },
+        {
+          "source": "SKF",
+          "url": "https://spareto.com/products/skf-track-control-arm/vkds-823040-b",
+          "claim": "VKDS 823039 B is paired LH article for SKF right arm, but page only shows right-side OE references and no H03/HID evidence.",
+          "status": "paired_article_only_H03_unverified"
+        },
+        {
+          "source": "FEBEST",
+          "url": "https://febest.com.au/0320-ge-febest-ball-joint-front-lower-arm.html",
+          "claim": "FEBEST 0320-GE is a ball joint only and lists many OE arm references including 51360-TF0-H03; this is a subcomponent, not a complete arm.",
+          "status": "subcomponent_cross_reference_not_complete_arm"
+        }
+      ],
+      "aftermarket_status": "JIKIU_conditional_H03_candidate; MOOG_MEYLE_SKF_HID_complete_arm_equivalence_not_verified"
+    }
+  ],
+  "unresolved_gaps": [
+    "No Honda frame-serial EPC or chassis breakpoint verification for GP2-3121143.",
+    "GP2 catalogue confirms exact five callout mappings but accessible diagram text does not publish required quantities for these five parts.",
+    "Retailer required quantities for bush/bracket are other-application corroboration; no package quantity should be inferred from them.",
+    "Stabilizer bush aftermarket HSB-GP1F cross-reference conflicts with its REAR position description; require bar/bush physical verification before acceptance.",
+    "No aftermarket complete stabilizer bracket equivalent established.",
+    "Stabilizer link aftermarket references have broad cross-application fitment; exact GP2 frame/trim and thread/length verification still required.",
+    "RH complete arm: JIKIU RA28051R directly lists GP2 LDA; MOOG HO-WP-10790, MEYLE 31-16 050 0134 and SKF VKDS 823040 B cross-reference the non-HID RH OE 51350-TF0-030 but exact chassis verification remains open.",
+    "LH complete arm: JIKIU RA28051L cross-references 51360-TF0-H03 and GP2 LDA but HID trim is not explicitly confirmed by JIKIU. MEYLE 31-16 050 0135 lists 51360-TF0-030 but not H03; SKF paired LH article has no H03 cross-reference; no MOOG LH H03 candidate verified.",
+    "No Honda-issued supersession bulletins verified; cross references and multi-OE lists are not proof of supersession.",
+    "No verified engineering dimensions for the GP2 control arms; secondary retail dimensions for GE/US Fit are not adopted as GP2 specifications."
+  ],
+  "identity_controls": [
+    {
+      "oem": "51350-TF0-030 / 51360-TF0-H03",
+      "rule": "Complete lower control arm assemblies, not individual bushes, ball joints or boots."
+    },
+    {
+      "brand": "JIKIU",
+      "part_number": "JB28112",
+      "identity": "ball joint only"
+    },
+    {
+      "brand": "JIKIU",
+      "part_number": "CB28011",
+      "identity": "ball joint boot only"
+    },
+    {
+      "brand": "JIKIU",
+      "part_number": "BH28139 / BH28039",
+      "identity": "individual suspension bushes"
+    },
+    {
+      "brand": "SKF",
+      "part_number": "VKDS 833029",
+      "identity": "individual control arm bush; not a complete arm"
+    },
+    {
+      "brand": "FEBEST",
+      "part_number": "0320-GE",
+      "identity": "individual lower ball joint; not a complete arm"
+    },
+    {
+      "oem": "51360-TF0-H03",
+      "rule": "HID restriction must be retained as a mandatory fitment qualifier; do not equate to 51360-TF0-030."
+    }
+  ],
+  "stop_condition": "Exactly five callouts 6–10 researched. Stop before callout 11 or any further front suspension research.",
+  "production_changes": false,
+  "deployment": false,
+  "paid_services": false,
+  "ci": false
+}
