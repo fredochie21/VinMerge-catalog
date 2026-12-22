@@ -1,0 +1,805 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-14-065",
+  "collected_on": "2026-12-14",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "OEM Japan owner-manual maintenance references for six additional priority-1 Toyota configurations (Corolla petrol/hybrid, Yaris hybrid, Aqua hybrid, Noah hybrid, Alphard petrol)",
+  "production_eligible": false,
+  "notes": [
+    "Review-only research batch. Does not modify the frozen 825-model Git LFS master or approve production maintenance, fitment or imagery.",
+    "Engine-oil, coolant and transaxle capacities are owner-manual reference capacities, not routine drain/refill quantities. Confirm exact chassis, market, grade/equipment (including rear air-conditioning) and commercial reuse rights before approval.",
+    "All source pages are Japanese-market Toyota owner manuals. Do not transfer capacities or specifications to other markets, engines, transmissions or generations without separate documentation.",
+    "Image-coverage recheck: Wikimedia Commons exact-title/full-text searches for the 10 model IDs still lacking candidates (ASHOK_LEYLAND_BOSS, ASHOK_LEYLAND_CAPTAIN, ASHOK_LEYLAND_LYNX, ASHOK_LEYLAND_MITR, ASHOK_LEYLAND_OYSTER, ASHOK_LEYLAND_PARTNER, DFSK_C32, FORCE_MOTORS_URBANIA, MAHINDRA_SCORPIO_N, UD_TRUCKS_CRONER) produced no qualifying exact-model file in this pass; DFSK C32 returned only C35/C37/C56 siblings and Scorpio-N returned only earlier Scorpio generations. All 10 remain SOURCE_MISSING; obtain manufacturer/dealer-authorized imagery rather than substituting ambiguous siblings."
+  ],
+  "sources": {
+    "toyota-corolla-2404-cv": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/corolla/2404/cv/ja_JP/contents/vhch08se010401.php",
+      "locator": "Corolla 2024-04 petrol owner manual, Maintenance Data & Vehicle Specifications (MZEA17, M15A-FKS)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-corolla-2404-hev": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/corolla/2404/hev/ja_JP/contents/vhch08se010401.php",
+      "locator": "Corolla 2024-04 hybrid owner manual, Maintenance Data & Vehicle Specifications (ZWE219/ZWE215, 2ZR-FXE)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-yaris-2401-hev": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/yaris/2401/hev/ja_JP/contents/vhch08se010401.php",
+      "locator": "Yaris 2024-01 hybrid owner manual, Maintenance Data & Vehicle Specifications (MXPH10/MXPH15, M15A-FXE)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-aqua-2404-hev": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/aqua/2404/hev/ja_JP/contents/vhch08se010401.php",
+      "locator": "Aqua 2024-04 hybrid owner manual, Maintenance Data & Vehicle Specifications (MXPK11/MXPK16, M15A-FXE)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-noah-2404-hev": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/noah/2404/hev/ja_JP/contents/vhch08se010401.php",
+      "locator": "Noah 2024-04 hybrid owner manual, Maintenance Data & Vehicle Specifications (ZWR90W/ZWR95W, 2ZR-FXE)",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-alphard-3000-cv": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/alphard/3000/cv/ja_JP/contents/vhch08se010401.php",
+      "locator": "Alphard 2023-06 petrol owner manual, Maintenance Data & Vehicle Specifications (AGH40W/AGH45W, 2AR-FE)",
+      "kind": "OEM_OWNER_MANUAL"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-MZEA17-065",
+      "canonical_model_id_candidate": "TOYOTA_COROLLA",
+      "frame_prefix": "MZEA17",
+      "model": "Toyota Corolla",
+      "market": "JP",
+      "document_scope": "2024-04 to 2025-04 petrol owner manual maintenance data (E210, 1.5L)",
+      "engine": "M15A-FKS",
+      "fuel": "petrol",
+      "drive": "FF",
+      "transmission": "CVT",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-corolla-2404-cv"
+      ],
+      "claims": {
+        "frame_codes": [
+          "MZEA17"
+        ],
+        "displacement_l": 1.5,
+        "documented_production_window": "2024-04 to 2025-04"
+      },
+      "notes": "Scoped to Japanese-market MZEA17 M15A-FKS 1.5L petrol FF manual; do not apply to Corolla hybrid, 1.8L, Axio/Fielder or earlier E160/E170 generations.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-ZWE219-065",
+      "canonical_model_id_candidate": "TOYOTA_COROLLA",
+      "frame_prefix": "ZWE219",
+      "model": "Toyota Corolla Hybrid",
+      "market": "JP",
+      "document_scope": "2024-04 to 2025-04 hybrid owner manual maintenance data (E210, 1.8L)",
+      "engine": "2ZR-FXE",
+      "motor": "1VM / 1WM",
+      "fuel": "petrol hybrid",
+      "drive": "FF / 4WD",
+      "transmission": "Hybrid e-CVT transaxle",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-corolla-2404-hev"
+      ],
+      "claims": {
+        "frame_codes": [
+          "ZWE219",
+          "ZWE215"
+        ],
+        "displacement_l": 1.8,
+        "documented_production_window": "2024-04 to 2025-04"
+      },
+      "notes": "ZWE219 is FF and ZWE215 is 4WD under the same 2024-04 hybrid manual; do not apply to MZEA17 petrol or to 2.0L hybrid grades.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_VITZ_YARIS-MXPH10-065",
+      "canonical_model_id_candidate": "TOYOTA_VITZ_YARIS",
+      "frame_prefix": "MXPH10",
+      "model": "Toyota Yaris Hybrid",
+      "market": "JP",
+      "document_scope": "2024-01 to 2025-01 hybrid owner manual maintenance data (XP210, 1.5L)",
+      "engine": "M15A-FXE",
+      "motor": "1NM / 1MM",
+      "fuel": "petrol hybrid",
+      "drive": "FF / AWD",
+      "transmission": "Hybrid e-CVT transaxle",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-yaris-2401-hev"
+      ],
+      "claims": {
+        "frame_codes": [
+          "MXPH10",
+          "MXPH15"
+        ],
+        "displacement_l": 1.5,
+        "documented_production_window": "2024-01 to 2025-01"
+      },
+      "notes": "MXPH10 is FF and MXPH15 is AWD. Scoped to the 2024-01 revision of the XP210 Yaris hybrid; do not apply to 1KR-FE/M15A-FKS petrol, GR Yaris or the 2020-2023 pre-facelift manual.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_AQUA-MXPK11-065",
+      "canonical_model_id_candidate": "TOYOTA_AQUA",
+      "frame_prefix": "MXPK11",
+      "model": "Toyota Aqua Hybrid",
+      "market": "JP",
+      "document_scope": "2024-04 to 2025-08 hybrid owner manual maintenance data (XP210, 1.5L)",
+      "engine": "M15A-FXE",
+      "motor": "1NM / 1MM",
+      "fuel": "petrol hybrid",
+      "drive": "FF / 4WD",
+      "transmission": "Hybrid e-CVT transaxle",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-aqua-2404-hev"
+      ],
+      "claims": {
+        "frame_codes": [
+          "MXPK11",
+          "MXPK16"
+        ],
+        "displacement_l": 1.5,
+        "documented_production_window": "2024-04 to 2025-08"
+      },
+      "notes": "MXPK11 is FF and MXPK16 is 4WD. Scoped to the 2024-04 revision; do not apply to the earlier NHP10 Aqua (2011-2021).",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_NOAH-ZWR90W-065",
+      "canonical_model_id_candidate": "TOYOTA_NOAH",
+      "frame_prefix": "ZWR90W",
+      "model": "Toyota Noah Hybrid",
+      "market": "JP",
+      "document_scope": "2024-04 to 2025-08 hybrid owner manual maintenance data (90 series, 1.8L)",
+      "engine": "2ZR-FXE",
+      "motor": "1VM / 1WM",
+      "fuel": "petrol hybrid",
+      "drive": "FF / 4WD",
+      "transmission": "Hybrid e-CVT transaxle",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-noah-2404-hev"
+      ],
+      "claims": {
+        "frame_codes": [
+          "ZWR90W",
+          "ZWR95W"
+        ],
+        "displacement_l": 1.8,
+        "documented_production_window": "2024-04 to 2025-08"
+      },
+      "notes": "ZWR90W is FF and ZWR95W is 4WD. Scoped to the 90-series Noah hybrid; do not apply to MZRA90W/MZRA95W 2.0L petrol or the 80-series Noah.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_ALPHARD-AGH40W-065",
+      "canonical_model_id_candidate": "TOYOTA_ALPHARD",
+      "frame_prefix": "AGH40W",
+      "model": "Toyota Alphard",
+      "market": "JP",
+      "document_scope": "2023-06 to 2023-12 petrol owner manual maintenance data (40 series, 2.5L)",
+      "engine": "2AR-FE",
+      "fuel": "petrol",
+      "drive": "FF / 4WD",
+      "transmission": "CVT",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-alphard-3000-cv"
+      ],
+      "claims": {
+        "frame_codes": [
+          "AGH40W",
+          "AGH45W"
+        ],
+        "displacement_l": 2.5,
+        "documented_production_window": "2023-06 to 2023-12"
+      },
+      "notes": "AGH40W is FF and AGH45W is 4WD. Scoped to the 2023-06 revision of the 40-series 2.5L petrol Alphard; do not apply to AAHH40W/AAHH45W hybrid, the 2.4L turbo or the 30-series Alphard.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [],
+  "maintenance": [
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-MZEA17-065",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-corolla-2404-cv",
+      "source_locator": "Engine oil table, MZEA17 M15A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MZEA17"
+      ],
+      "engine": "M15A-FKS",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-16 (API SP/RC, ILSAC GF-6B); alternatives 0W-20, 5W-30 (API SP/RC, ILSAC GF-6A)",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.4,
+      "service_condition": "Reference capacity; check level via dipstick 5+ min after engine warm-up shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to MZEA17 M15A-FKS; confirm exact grade and commercial rights before release."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-MZEA17-065",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-corolla-2404-cv",
+      "source_locator": "Radiator table, MZEA17 M15A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MZEA17"
+      ],
+      "engine": "M15A-FKS",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacity_l": 5.8,
+      "service_condition": "Reference capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact vehicle equipment and OEM procedure before service use."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-MZEA17-065",
+      "category": "CVT_FLUID_REFERENCE",
+      "source_id": "toyota-corolla-2404-cv",
+      "source_locator": "Transmission table, MZEA17 M15A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MZEA17"
+      ],
+      "engine": "M15A-FKS",
+      "recommended_specification": "Toyota Genuine CVT Fluid FE",
+      "reference_capacity_l": 8.44,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not substitute non-specified fluid; confirm exact transaxle and OEM service procedure."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-MZEA17-065",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-corolla-2404-cv",
+      "source_locator": "Tyre and wheel table, MZEA17 M15A-FKS",
+      "market": "JP",
+      "frame_codes": [
+        "MZEA17"
+      ],
+      "engine": "M15A-FKS",
+      "tyre_size_candidates_as_reported": [
+        "195/65R15 91H",
+        "205/55R16 91V",
+        "215/45R17 87W"
+      ],
+      "cold_pressure_kpa_front_rear_by_size": {
+        "195/65R15 91H": [
+          250,
+          240
+        ],
+        "205/55R16 91V": [
+          220,
+          210
+        ]
+      },
+      "service_condition": "Grade/option dependent; 215/45R17 pressure not stated in this table; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact grade and tyre placard before fitment."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-ZWE219-065",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-corolla-2404-hev",
+      "source_locator": "Engine oil table, ZWE219/ZWE215 2ZR-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "ZWE219",
+        "ZWE215"
+      ],
+      "engine": "2ZR-FXE",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-16 (API SP/RC, ILSAC GF-6B); alternatives 0W-20, 5W-30 (API SP/RC, ILSAC GF-6A)",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to ZWE219 FF and ZWE215 4WD 2ZR-FXE hybrid."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-ZWE219-065",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-corolla-2404-hev",
+      "source_locator": "Engine and inverter coolant tables, ZWE219/ZWE215 2ZR-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "ZWE219",
+        "ZWE215"
+      ],
+      "engine": "2ZR-FXE",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacities_by_circuit_l": {
+        "engine": 5.5,
+        "inverter": 1.5
+      },
+      "service_condition": "Reference capacity; keep engine and inverter coolant loops separate",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not combine engine and power-control coolant capacities."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-ZWE219-065",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-corolla-2404-hev",
+      "source_locator": "Transmission and 4WD rear electric motor tables, ZWE219/ZWE215 2ZR-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "ZWE219",
+        "ZWE215"
+      ],
+      "engine": "2ZR-FXE",
+      "recommended_specification": "Toyota Genuine e-Transaxle Fluid TE",
+      "transaxle_reference_capacity_l": 3.0,
+      "rear_motor_reference_capacity_l": 1.2,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "4WD rear electric motor uses a separate 1.2 L fill; confirm FF/4WD before service."
+    },
+    {
+      "model_id": "TOYOTA_COROLLA",
+      "profile_key": "OEM-JP-TOYOTA_COROLLA-ZWE219-065",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-corolla-2404-hev",
+      "source_locator": "Tyre and wheel table, ZWE219/ZWE215 2ZR-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "ZWE219",
+        "ZWE215"
+      ],
+      "engine": "2ZR-FXE",
+      "tyre_size_candidates_as_reported": [
+        "195/65R15 91H",
+        "205/55R16 91V",
+        "215/45R17 87W"
+      ],
+      "cold_pressure_kpa_front_rear_by_size": {
+        "195/65R15 91H": [
+          250,
+          240
+        ],
+        "205/55R16 91V": [
+          220,
+          210
+        ]
+      },
+      "service_condition": "Grade/option dependent; 215/45R17 pressure not stated in this table; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact grade and tyre placard before fitment."
+    },
+    {
+      "model_id": "TOYOTA_VITZ_YARIS",
+      "profile_key": "OEM-JP-TOYOTA_VITZ_YARIS-MXPH10-065",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-yaris-2401-hev",
+      "source_locator": "Engine oil table, MXPH10/MXPH15 M15A-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "MXPH10",
+        "MXPH15"
+      ],
+      "engine": "M15A-FXE",
+      "recommended_specification": "Toyota Genuine Motor Oil GLV-1 0W-8 (JASO GLV-1, SAE 0W-8); alternatives SP 0W-16, 0W-20, 5W-30",
+      "oil_only_l": 3.2,
+      "oil_and_filter_l": 3.5,
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to MXPH10 FF and MXPH15 AWD Yaris hybrid."
+    },
+    {
+      "model_id": "TOYOTA_VITZ_YARIS",
+      "profile_key": "OEM-JP-TOYOTA_VITZ_YARIS-MXPH10-065",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-yaris-2401-hev",
+      "source_locator": "Engine and inverter coolant tables, MXPH10/MXPH15 M15A-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "MXPH10",
+        "MXPH15"
+      ],
+      "engine": "M15A-FXE",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacities_by_circuit_l": {
+        "engine": 5.1,
+        "inverter": 1.6
+      },
+      "service_condition": "Reference capacity; keep engine and inverter coolant loops separate",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not combine engine and power-control coolant capacities."
+    },
+    {
+      "model_id": "TOYOTA_VITZ_YARIS",
+      "profile_key": "OEM-JP-TOYOTA_VITZ_YARIS-MXPH10-065",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-yaris-2401-hev",
+      "source_locator": "Transmission and AWD rear electric motor tables, MXPH10/MXPH15 M15A-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "MXPH10",
+        "MXPH15"
+      ],
+      "engine": "M15A-FXE",
+      "recommended_specification": "Toyota Genuine ATF WS",
+      "transaxle_reference_capacity_l": 2.6,
+      "rear_motor_reference_capacity_l": 1.3,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "AWD rear electric motor uses a separate 1.3 L fill; confirm FF/AWD before service."
+    },
+    {
+      "model_id": "TOYOTA_VITZ_YARIS",
+      "profile_key": "OEM-JP-TOYOTA_VITZ_YARIS-MXPH10-065",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-yaris-2401-hev",
+      "source_locator": "Tyre and wheel table, MXPH10/MXPH15 M15A-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "MXPH10",
+        "MXPH15"
+      ],
+      "engine": "M15A-FXE",
+      "tyre_size_candidates_as_reported": [
+        "175/70R14 84S",
+        "185/60R15 84H",
+        "185/55R16 83V"
+      ],
+      "cold_pressure_kpa_front_rear_by_size": {
+        "175/70R14 84S": [
+          250,
+          240
+        ],
+        "185/60R15 84H": [
+          230,
+          220
+        ],
+        "185/55R16 83V": [
+          220,
+          210
+        ]
+      },
+      "service_condition": "Grade/option dependent; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact grade and tyre placard before fitment."
+    },
+    {
+      "model_id": "TOYOTA_AQUA",
+      "profile_key": "OEM-JP-TOYOTA_AQUA-MXPK11-065",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-aqua-2404-hev",
+      "source_locator": "Engine oil table, MXPK11/MXPK16 M15A-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "MXPK11",
+        "MXPK16"
+      ],
+      "engine": "M15A-FXE",
+      "recommended_specification": "Toyota Genuine Motor Oil GLV-1 0W-8 (JASO GLV-1, SAE 0W-8); alternatives SP 0W-16, 0W-20, 5W-30",
+      "oil_only_l": 3.3,
+      "oil_and_filter_l": 3.6,
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to MXPK11 FF and MXPK16 4WD Aqua hybrid."
+    },
+    {
+      "model_id": "TOYOTA_AQUA",
+      "profile_key": "OEM-JP-TOYOTA_AQUA-MXPK11-065",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-aqua-2404-hev",
+      "source_locator": "Engine and inverter coolant tables, MXPK11/MXPK16 M15A-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "MXPK11",
+        "MXPK16"
+      ],
+      "engine": "M15A-FXE",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacities_by_circuit_l": {
+        "engine": 4.8,
+        "inverter": 1.6
+      },
+      "service_condition": "Reference capacity; keep engine and inverter coolant loops separate",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not combine engine and power-control coolant capacities."
+    },
+    {
+      "model_id": "TOYOTA_AQUA",
+      "profile_key": "OEM-JP-TOYOTA_AQUA-MXPK11-065",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-aqua-2404-hev",
+      "source_locator": "Transmission and 4WD rear electric motor tables, MXPK11/MXPK16 M15A-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "MXPK11",
+        "MXPK16"
+      ],
+      "engine": "M15A-FXE",
+      "recommended_specification": "Toyota Genuine ATF WS",
+      "transaxle_reference_capacity_l": 2.6,
+      "rear_motor_reference_capacity_l": 1.2,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "4WD rear electric motor uses a separate 1.2 L fill; confirm FF/4WD before service."
+    },
+    {
+      "model_id": "TOYOTA_AQUA",
+      "profile_key": "OEM-JP-TOYOTA_AQUA-MXPK11-065",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-aqua-2404-hev",
+      "source_locator": "Tyre and wheel table, MXPK11/MXPK16 M15A-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "MXPK11",
+        "MXPK16"
+      ],
+      "engine": "M15A-FXE",
+      "tyre_size_candidates_as_reported": [
+        "185/65R15 88S",
+        "195/55R16 87V",
+        "205/45R17 84W"
+      ],
+      "cold_pressure_kpa_front_rear_by_size": {
+        "185/65R15 88S": [
+          230,
+          220
+        ],
+        "195/55R16 87V": [
+          220,
+          200
+        ],
+        "205/45R17 84W": [
+          220,
+          200
+        ]
+      },
+      "service_condition": "Grade/option dependent; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact grade and tyre placard before fitment."
+    },
+    {
+      "model_id": "TOYOTA_NOAH",
+      "profile_key": "OEM-JP-TOYOTA_NOAH-ZWR90W-065",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-noah-2404-hev",
+      "source_locator": "Engine oil table, ZWR90W/ZWR95W 2ZR-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "ZWR90W",
+        "ZWR95W"
+      ],
+      "engine": "2ZR-FXE",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-16 (API SP/RC, ILSAC GF-6B); alternatives 0W-20, 5W-30 (API SP/RC, ILSAC GF-6A)",
+      "oil_only_l": 3.9,
+      "oil_and_filter_l": 4.2,
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to ZWR90W FF and ZWR95W 4WD Noah hybrid."
+    },
+    {
+      "model_id": "TOYOTA_NOAH",
+      "profile_key": "OEM-JP-TOYOTA_NOAH-ZWR90W-065",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-noah-2404-hev",
+      "source_locator": "Engine and inverter coolant tables, ZWR90W/ZWR95W 2ZR-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "ZWR90W",
+        "ZWR95W"
+      ],
+      "engine": "2ZR-FXE",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacities_by_equipment_l": {
+        "engine_without_rear_ac": 5.5,
+        "engine_with_rear_ac": 6.6,
+        "inverter": 1.6
+      },
+      "service_condition": "Reference capacity; confirm rear air-conditioning fitment; keep engine and inverter loops separate",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Rear air-conditioning changes engine coolant capacity; do not apply a single value to all grades."
+    },
+    {
+      "model_id": "TOYOTA_NOAH",
+      "profile_key": "OEM-JP-TOYOTA_NOAH-ZWR90W-065",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-noah-2404-hev",
+      "source_locator": "Transmission and 4WD rear electric motor tables, ZWR90W/ZWR95W 2ZR-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "ZWR90W",
+        "ZWR95W"
+      ],
+      "engine": "2ZR-FXE",
+      "recommended_specification": "Toyota Genuine e-Transaxle Fluid TE",
+      "transaxle_reference_capacity_l": 3.0,
+      "rear_motor_reference_capacity_l": 1.2,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "4WD rear electric motor uses a separate 1.2 L fill; confirm FF/4WD before service."
+    },
+    {
+      "model_id": "TOYOTA_NOAH",
+      "profile_key": "OEM-JP-TOYOTA_NOAH-ZWR90W-065",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-noah-2404-hev",
+      "source_locator": "Tyre and wheel table, ZWR90W/ZWR95W 2ZR-FXE HEV",
+      "market": "JP",
+      "frame_codes": [
+        "ZWR90W",
+        "ZWR95W"
+      ],
+      "engine": "2ZR-FXE",
+      "tyre_size_candidates_as_reported": [
+        "205/60R16 92H",
+        "205/55R17 91V"
+      ],
+      "cold_pressure_kpa_front_rear_by_size": {
+        "205/60R16 92H": [
+          240,
+          240
+        ],
+        "205/55R17 91V": [
+          240,
+          240
+        ]
+      },
+      "service_condition": "Grade/option dependent; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact grade and tyre placard before fitment."
+    },
+    {
+      "model_id": "TOYOTA_ALPHARD",
+      "profile_key": "OEM-JP-TOYOTA_ALPHARD-AGH40W-065",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-alphard-3000-cv",
+      "source_locator": "Engine oil table, AGH40W/AGH45W 2AR-FE",
+      "market": "JP",
+      "frame_codes": [
+        "AGH40W",
+        "AGH45W"
+      ],
+      "engine": "2AR-FE",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-20 (API SP/RC, ILSAC GF-6A); alternative 5W-30 (API SP/RC, ILSAC GF-6A)",
+      "oil_only_l": 4.0,
+      "oil_and_filter_l": 4.4,
+      "service_condition": "Reference capacity; check dipstick 5+ min after shutdown",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Scoped to AGH40W FF and AGH45W 4WD 2.5L petrol Alphard."
+    },
+    {
+      "model_id": "TOYOTA_ALPHARD",
+      "profile_key": "OEM-JP-TOYOTA_ALPHARD-AGH40W-065",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-alphard-3000-cv",
+      "source_locator": "Radiator table, AGH40W/AGH45W 2AR-FE",
+      "market": "JP",
+      "frame_codes": [
+        "AGH40W",
+        "AGH45W"
+      ],
+      "engine": "2AR-FE",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant",
+      "capacity_l": 9.0,
+      "service_condition": "Reference capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact vehicle equipment and OEM procedure before service use."
+    },
+    {
+      "model_id": "TOYOTA_ALPHARD",
+      "profile_key": "OEM-JP-TOYOTA_ALPHARD-AGH40W-065",
+      "category": "CVT_FLUID_REFERENCE",
+      "source_id": "toyota-alphard-3000-cv",
+      "source_locator": "Transmission table, AGH40W/AGH45W 2AR-FE",
+      "market": "JP",
+      "frame_codes": [
+        "AGH40W",
+        "AGH45W"
+      ],
+      "engine": "2AR-FE",
+      "recommended_specification": "Toyota Genuine CVT Fluid FE",
+      "reference_capacity_l": 7.5,
+      "service_condition": "Reference capacity, not routine drain/refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not substitute non-specified fluid; confirm exact transaxle and OEM service procedure."
+    },
+    {
+      "model_id": "TOYOTA_ALPHARD",
+      "profile_key": "OEM-JP-TOYOTA_ALPHARD-AGH40W-065",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-alphard-3000-cv",
+      "source_locator": "Tyre and wheel table, AGH40W/AGH45W 2AR-FE",
+      "market": "JP",
+      "frame_codes": [
+        "AGH40W",
+        "AGH45W"
+      ],
+      "engine": "2AR-FE",
+      "tyre_size_candidates_as_reported": [
+        "225/65R17 102H",
+        "225/60R18 100H"
+      ],
+      "cold_pressure_kpa_front_rear_by_size": {
+        "225/65R17 102H": [
+          230,
+          230
+        ],
+        "225/60R18 100H": [
+          240,
+          240
+        ]
+      },
+      "service_condition": "Grade/option dependent; verify door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm exact grade and tyre placard before fitment."
+    }
+  ],
+  "images": []
+}
