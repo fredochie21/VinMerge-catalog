@@ -1,0 +1,339 @@
+{
+  "assignment_id": "VM-ACQ-020-GPT2",
+  "checkpoint": "CP-04",
+  "created_utc": "2026-12-22",
+  "branch": "research/vm-acq-020-gpt2-front-lower-arm-20261222",
+  "parent_commit": "5c4037a1a2dd0e5dca095f61c34e68f4ae48d76c",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "body_code": "DAA-GP2",
+    "engine_code": "LDA",
+    "grade": "Hybrid Smart",
+    "market": "Japan",
+    "transmission": "AT",
+    "target_chassis": "GP2-3121143",
+    "fitment_boundary": "Configuration-level GP2 catalogue match only; not exact serial-number fitment proof."
+  },
+  "assembly": {
+    "diagram": "TF91B2700",
+    "name": "Front lower arm",
+    "callout_range": [
+      16,
+      20
+    ]
+  },
+  "mapping_validation": {
+    "source_url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+    "vehicle_context": "FIT SHUTTLE HYB, DAA-GP2, LDA, HYBRID SMART, Japan, AT",
+    "mappings": [
+      {
+        "callout": 16,
+        "oem": "90306-SB2-013",
+        "description": "NUT, SELF-LOCK, 10MM (CLINCH)",
+        "status": "direct_GP2_catalogue_match"
+      },
+      {
+        "callout": 17,
+        "oem": "90363-S3V-A01",
+        "description": "NUT, CASTLE, 14MM",
+        "status": "direct_GP2_catalogue_match"
+      },
+      {
+        "callout": 18,
+        "oem": "90701-SKC-003",
+        "description": "PIN, SPLIT (M14)",
+        "status": "direct_GP2_catalogue_match"
+      },
+      {
+        "callout": 19,
+        "oem": "95701-06012-08",
+        "description": "BOLT, FLANGE, 6X12",
+        "status": "direct_GP2_catalogue_match"
+      },
+      {
+        "callout": 20,
+        "oem": "95701-08016-08",
+        "description": "BOLT, FLANGE, 8X16",
+        "status": "direct_GP2_catalogue_match"
+      }
+    ],
+    "verification_note": "Each callout and OEM number checked against GP2-specific TF91B2700 catalogue list before technical research."
+  },
+  "quantity_policy": "GP2 catalogue text does not expose required quantities for these callouts. Do not promote secondary quantities from other Honda applications, retail pack quantities, cart defaults or URL qty parameters to GP2 requirements.",
+  "records": [
+    {
+      "callout": 16,
+      "oem": "90306-SB2-013",
+      "description": "Nut, self-lock, 10 mm (clinch)",
+      "position": "Front lower arm diagram context; exact mating joint not identified in GP2 text extract.",
+      "identity": "Honda self-lock nut, nominal 10mm; retain CLINCH qualifier.",
+      "quantity": {
+        "gp2": "not exposed",
+        "required_quantity": "unknown",
+        "other_application_or_pack_data": "Honda-car-parts shows pack of 10; packaging only."
+      },
+      "physical_relationship": {
+        "supported": "Installation nut in TF91B2700.",
+        "unresolved": "Mating bolt/stud and precise attachment are not documented."
+      },
+      "restrictions": [
+        "Do not normalize as generic 10mm nut.",
+        "Do not infer its location or use from generic stabilizer-link descriptions.",
+        "Do not infer GP2 quantity from pack size."
+      ],
+      "supersessions": {
+        "status": "secondary Honda parts retailers report replacement by 90212-SA5-003",
+        "candidate": "90212-SA5-003",
+        "gp2_successor_application": "not verified in GP2 EPC; research lead only"
+      },
+      "aftermarket_equivalents": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 callout 16 and exact catalogue description.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~nut~self~lock~90306-SB2-013.html",
+          "supports": "Self-lock nut 10mm identity and replacement reference 90212-SA5-003.",
+          "status": "secondary_OEM_description_and_replacement"
+        },
+        {
+          "url": "https://www.hondaautomotiveparts.com/oem-parts/honda-suspension-stabilizer-bar-link-nut-90212sa5003",
+          "supports": "Successor retailer listing includes 90306-SB2-013; broad application metadata not GP2 proof.",
+          "status": "secondary_replacement_reference"
+        },
+        {
+          "url": "https://www.honda-car-parts.com/honda-cars/assignment_spare_parts/90306SB2013",
+          "supports": "Genuine part identity and pack-of-10 presentation.",
+          "status": "identity_packaging_only"
+        }
+      ],
+      "verification_status": "GP2 identity verified; replacement lead secondary; joint and quantity unresolved; no aftermarket equivalent approved."
+    },
+    {
+      "callout": 17,
+      "oem": "90363-S3V-A01",
+      "description": "Nut, castle, 14mm",
+      "position": "Secondary Honda parts sources identify lower ball-joint/steering-knuckle position; exact GP2 joint not confirmed.",
+      "identity": "Honda castle nut, nominal 14mm.",
+      "quantity": {
+        "gp2": "not exposed",
+        "required_quantity": "unknown",
+        "secondary": "HondaPartsNow quantity 2 on other Honda applications only."
+      },
+      "physical_relationship": {
+        "supported": "Secondary Honda sources identify lower ball-joint castle nut; front lower/left lower/right lower positions in generic applications.",
+        "unresolved": "GP2 mating point, installation sequence and torque not established.",
+        "possible_pair": "Callout 18 is a split pin M14; compatible naming suggests possible nut/pin pair, but no GP2 installation requirement asserted."
+      },
+      "restrictions": [
+        "Not a ball joint or suspension assembly.",
+        "Do not transfer quantity 2 from other Honda applications.",
+        "No torque or reuse instruction inferred."
+      ],
+      "supersessions": {
+        "status": "no Honda supersession verified"
+      },
+      "aftermarket_equivalents": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 callout 17 exact OEM mapping.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~nut~castle~90363-s3v-a01.html",
+          "supports": "Lower ball-joint castle nut identity and other-application quantity.",
+          "status": "secondary_OEM_description_not_GP2_quantity"
+        },
+        {
+          "url": "https://www.hondaautomotiveparts.com/oem-parts/honda-suspension-ball-joint-nut-washer-90363s3va01",
+          "supports": "Generic front lower/left lower/right lower positions and steering-knuckle nut descriptions.",
+          "status": "secondary_OEM_description"
+        },
+        {
+          "url": "https://hondadirectparts.co.uk/product/honda-various-models-lock-nut-14mm/",
+          "supports": "Other Honda model applications, not Fit Shuttle GP2 proof.",
+          "status": "other_vehicle_applications"
+        }
+      ],
+      "verification_status": "GP2 identity verified; generic ball-joint function corroborated; GP2 quantity and exact joint unresolved; no aftermarket equivalent approved."
+    },
+    {
+      "callout": 18,
+      "oem": "90701-SKC-003",
+      "description": "Pin, split (M14)",
+      "position": "Secondary Honda sources identify lower ball-joint retainer positions on other models; exact GP2 mating point unresolved.",
+      "identity": "Honda split/cotter pin for M14 interface.",
+      "quantity": {
+        "gp2": "not exposed",
+        "required_quantity": "unknown",
+        "secondary": "HondaPartsNow quantity 2 on other Honda applications only."
+      },
+      "physical_relationship": {
+        "supported": "Split pin is installation retainer; secondary Honda listing calls it lower ball-joint lock/cotter pin and notes inclusion with lower ball joint on listed applications.",
+        "unresolved": "No GP2-specific proof identifies exact nut/stud secured or whether supplied with another assembly.",
+        "possible_pair": "Callout 17 castle nut is a plausible pairing, not a confirmed GP2 installation instruction."
+      },
+      "restrictions": [
+        "Do not transfer other-application quantity.",
+        "Do not infer reuse or replacement procedure without GP2 workshop documentation.",
+        "Do not substitute generic pins without specification."
+      ],
+      "supersessions": {
+        "status": "no Honda supersession verified"
+      },
+      "aftermarket_equivalents": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 callout 18 exact OEM mapping.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~pin~split~90701-skc-003.html",
+          "supports": "M14 split pin identity and other-application quantity.",
+          "status": "secondary_OEM_description_not_GP2_quantity"
+        },
+        {
+          "url": "https://www.hondaautomotiveparts.com/oem-parts/honda-lower-ball-joint-cotter-pin-90701skc003",
+          "supports": "Lower ball-joint lock pin/cotter pin description; generic positions and cannot-reuse note.",
+          "status": "secondary_OEM_description_not_GP2_procedure"
+        },
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/diagram?c=Honda&number=90701SKC003&ssd=%24%2AKwEUIDE8F1dFQGFEFGZSAkxYeH9hEB8SEwEQHVZLYGIUFhATTg8fZlIAAAAAt_-H8g%24",
+          "supports": "Same part code appears in another Honda front-knuckle diagram with castle nut; not GP2-specific.",
+          "status": "other_vehicle_diagram_context_only"
+        }
+      ],
+      "verification_status": "GP2 identity verified; generic retainer function supported; exact GP2 relationship and quantity unresolved; no aftermarket equivalent approved."
+    },
+    {
+      "callout": 19,
+      "oem": "95701-06012-08",
+      "description": "Bolt, flange, 6x12",
+      "position": "Front lower arm diagram context; exact attached component unknown.",
+      "identity": "Honda flange bolt, nominal 6x12mm.",
+      "quantity": {
+        "gp2": "not exposed",
+        "required_quantity": "unknown",
+        "secondary": "Other Honda assemblies report varying quantities 1, 2 or 4; not GP2 quantities."
+      },
+      "physical_relationship": {
+        "supported": "Installation fastener listed as callout 19.",
+        "unresolved": "No evidence identifies bracket, shield, harness or other mating component."
+      },
+      "restrictions": [
+        "Do not assign a specific attachment based on neighbouring callouts or other models.",
+        "Do not substitute a generic bolt without grade/flange/thread specification.",
+        "Do not infer GP2 quantity from unrelated diagrams."
+      ],
+      "supersessions": {
+        "status": "retailer flags a supersession but successor is not exposed; other retailer replacement references are legacy cross-reference leads only",
+        "successor": "unresolved"
+      },
+      "aftermarket_equivalents": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 callout 19 exact OEM mapping.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://shop.faymyers.com/products/honda/95701-06012-08/bolt-flange-6x12",
+          "supports": "Genuine Honda 6x12 flange bolt identity.",
+          "status": "secondary_OEM_description"
+        },
+        {
+          "url": "https://www.adeptpowersports.com/oem-parts/honda-bolt-flange-6x12-95701-06012-08-part.html",
+          "supports": "Genuine Honda 6x12 bolt and retailer legacy replacement references.",
+          "status": "secondary_replacement_leads"
+        },
+        {
+          "url": "https://www.bernardiparts.com/Honda/Parts-List.aspx?area=2&assembly=26556&door=3&grade=4793&product=11&section=8&transmission=11&year=49",
+          "supports": "Supersession signal in a different Honda assembly; successor not provided in retrieved page.",
+          "status": "other_vehicle_supersession_signal"
+        }
+      ],
+      "verification_status": "GP2 identity/nominal size verified; physical attachment, GP2 quantity and successor unresolved; no aftermarket equivalent approved."
+    },
+    {
+      "callout": 20,
+      "oem": "95701-08016-08",
+      "description": "Bolt, flange, 8x16",
+      "position": "Front lower arm diagram context; exact attached component unknown.",
+      "identity": "Honda flange bolt, nominal 8x16mm.",
+      "quantity": {
+        "gp2": "not exposed",
+        "required_quantity": "unknown",
+        "secondary": "Other Honda assembly quantities not applicable to GP2."
+      },
+      "physical_relationship": {
+        "supported": "Installation fastener listed as callout 20.",
+        "unresolved": "No GP2-specific evidence identifies mating component or installation location."
+      },
+      "restrictions": [
+        "Do not assign attachment to nearby bracket, cover or harness without evidence.",
+        "PartSouq's 8x14 substitution display does not establish interchangeability; do not substitute 95701-08014-08.",
+        "Do not infer GP2 quantity from unrelated applications."
+      ],
+      "supersessions": {
+        "status": "Adept retailer lists older numbers as replaced by 95701-08016-08; no newer successor to the GP2-listed number established",
+        "legacy_references": [
+          "96500-08016-08",
+          "95900-08016-0B",
+          "95900-08016-08",
+          "95700-08016-08",
+          "95800-08016-08"
+        ],
+        "newer_successor": "not established"
+      },
+      "aftermarket_equivalents": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 callout 20 exact OEM mapping.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.partzilla.com/product/honda/95701-08016-08",
+          "supports": "Honda OEM 8x16 flange bolt identity.",
+          "status": "secondary_OEM_description"
+        },
+        {
+          "url": "https://www.adeptpowersports.com/oem-parts/honda-bolt-flange-8x16-95701-08016-08-part.html",
+          "supports": "Genuine Honda identity and retailer-listed legacy replacements.",
+          "status": "secondary_replacement_leads"
+        },
+        {
+          "url": "https://partsouq.com/en/search/all?q=957010801608&qty=2",
+          "supports": "PartSouq item identity and displayed 8x14 alternate; not equivalence or supersession proof.",
+          "status": "identity_and_unverified_alternate"
+        }
+      ],
+      "verification_status": "GP2 identity/nominal size verified; attachment, GP2 quantity and newer successor unresolved; no aftermarket equivalent approved."
+    }
+  ],
+  "unresolved_gaps": [
+    "No GP2 required quantities for callouts 16–20.",
+    "Exact GP2 mating points for callouts 16, 19 and 20 not identified.",
+    "Callouts 17 and 18 are generically associated with lower ball-joint hardware, but GP2-specific mating and installation sequence unverified.",
+    "Successor 90212-SA5-003 for callout 16 is a secondary retailer lead; its GP2 EPC application is not confirmed.",
+    "Callout 19 successor is unknown despite secondary supersession flag.",
+    "No verified aftermarket equivalents for any of these five hardware items."
+  ],
+  "identity_controls": [
+    "All five are installation hardware, not suspension assemblies.",
+    "Keep self-lock nut, castle nut, split pin, 6x12 bolt and 8x16 bolt distinct.",
+    "No inferred installation relationship, quantity, torque, reuse instruction or fitment from shared vehicle applications.",
+    "8x14 is not an approved substitute for 8x16.",
+    "No aftermarket equivalent approved without dimensional/specification and GP2 application evidence."
+  ],
+  "stop_condition": "Stop at TF91B2700 callout 20. Do not research callout 21 or later.",
+  "production_changes": false,
+  "deployment": false,
+  "paid_services": false,
+  "ci": false
+}
