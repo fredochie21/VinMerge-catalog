@@ -1,0 +1,406 @@
+{
+  "assignment_id": "VM-ACQ-020-GPT2",
+  "checkpoint": "CP-03",
+  "created_utc": "2026-12-22",
+  "branch": "research/vm-acq-020-gpt2-front-lower-arm-20261222",
+  "parent_commit": "0271b7c81bf0a49fd23ea70265b05e67639c2b77",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "body_code": "DAA-GP2",
+    "engine_code": "LDA",
+    "grade": "Hybrid Smart",
+    "market": "Japan",
+    "transmission": "AT",
+    "target_chassis": "GP2-3121143",
+    "fitment_boundary": "The GP2 catalogue selection validates model/configuration-level application only; it does not independently establish exact serial/chassis fitment for GP2-3121143."
+  },
+  "assembly": {
+    "diagram": "TF91B2700",
+    "name": "Front lower arm",
+    "callout_range": [
+      11,
+      15
+    ]
+  },
+  "mapping_validation": {
+    "source": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+    "vehicle_context": "PartSouq identifies Honda Fit Shuttle HYB, DAA-GP2, LDA, Hybrid Smart, Japan, AT.",
+    "mappings": [
+      {
+        "callout": 11,
+        "oem": "57450-TF0-003",
+        "catalogue_name": "SENSOR ASSY., R. FR.",
+        "status": "direct_GP2_catalogue_match"
+      },
+      {
+        "callout": 12,
+        "oem": "57455-TF0-003",
+        "catalogue_name": "SENSOR ASSY., L. FR.",
+        "status": "direct_GP2_catalogue_match"
+      },
+      {
+        "callout": 13,
+        "oem": "90002-S10-000",
+        "catalogue_name": "NUT, FLANGE, 10MM",
+        "status": "direct_GP2_catalogue_match"
+      },
+      {
+        "callout": 14,
+        "oem": "90118-S5A-000",
+        "catalogue_name": "BOLT, FLANGE, 14X91",
+        "status": "direct_GP2_catalogue_match"
+      },
+      {
+        "callout": 15,
+        "oem": "90119-TF0-000",
+        "catalogue_name": "BOLT, FLANGE, 14X65",
+        "status": "direct_GP2_catalogue_match"
+      }
+    ],
+    "verification_note": "The five callout numbers and exact unspaced OEM identifiers were matched to the GP2-specific PartSouq TF91B2700 Front Lower Arm list before component research."
+  },
+  "quantity_policy": "Prefer GP2 diagram quantities where explicitly displayed. The GP2 text extract exposes callout number, description and OEM code but not required quantity. A singular RH/LH component is recorded as one per named side only as a positional interpretation, not as a published GP2 quantity. Quantities published for other Honda applications are labelled secondary corroboration and are not promoted to GP2 requirements. Retail pack quantity and a page's default cart quantity are not required vehicle quantity.",
+  "records": [
+    {
+      "callout": 11,
+      "oem": "57450-TF0-003",
+      "description": "Sensor assembly, right front",
+      "position": "Front axle, right-hand side (RH)",
+      "identity": "Honda catalogue identifies SENSOR ASSY., R. FR.; HondaPartsNow describes the same OEM as a front speed sensor / ABS sensor, passenger side.",
+      "quantity": {
+        "gp2_catalogue": "not exposed",
+        "interpretation": "one RH sensor position; not a published GP2 required quantity",
+        "secondary_evidence": "HondaPartsNow page shows a default cart quantity of 1 only; not evidence of vehicle required quantity."
+      },
+      "dimensions": {
+        "gp2_engineering_dimensions": "not found",
+        "retailer_dimensions": "9.4 x 6.0 x 1.3 inches reported by HondaPartsNow; commercial listing dimensions, not engineering specifications."
+      },
+      "restrictions": [
+        "RH only; do not interchange with LH 57455-TF0-003 based solely on shared sensor family.",
+        "GP2 model-level catalogue match; exact chassis serial remains unverified.",
+        "Do not confuse this front wheel-end sensor with transmission input/output speed sensors; those are separate products and locations."
+      ],
+      "supersessions": {
+        "status": "no Honda-issued supersession verified for 57450-TF0-003",
+        "notes": "Jinzhou lists 57450-TF0-013 and 57450-T6P-H01 as OEM references on one aftermarket product page; these are cross-reference claims, not proof of Honda supersession."
+      },
+      "aftermarket": [
+        {
+          "brand": "NTK",
+          "part_number": "AB0990",
+          "type": "front RH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Delco Ribo for 57450-TF0-003; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "Standard Motor Products",
+          "part_number": "ALS2253",
+          "type": "front RH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "A.B.S.",
+          "part_number": "30826",
+          "type": "front RH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Jinzhou and Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "Herth+Buss Jakoparts",
+          "part_number": "J5914028",
+          "type": "front RH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Jinzhou and Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "Japanparts",
+          "part_number": "ABS-452",
+          "type": "front RH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Jinzhou and Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "Triscan",
+          "part_number": "8180 40721",
+          "type": "front RH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Delco Ribo; GP2-specific confirmation not established"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 DAA-GP2/LDA/Hybrid Smart/Japan/AT mapping; callout 11 -> 57450TF0003, SENSOR ASSY., R. FR.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~sensor~assy~57450-TF0-003.html",
+          "supports": "OEM identity, front speed sensor/ABS sensor naming, passenger/RH position.",
+          "status": "OEM_part_description_secondary"
+        },
+        {
+          "url": "https://jinzhouabs.com/ProductDetail.aspx?ppid=201537",
+          "supports": "Aftermarket product 82-4030, RH/front position, OEM references and brand cross-references.",
+          "status": "aftermarket_cross_reference_not_GP2_fitment"
+        },
+        {
+          "url": "https://www.delcoribo.com/p/abs2417-honda-57450tf0003%2C57450-tf0-003-abs-wheel-speed-sensor",
+          "supports": "NTK AB0990, Standard ALS2253, A.B.S. 30826, Herth+Buss J5914028, Japanparts ABS-452 and Triscan 8180 40721 cross-references.",
+          "status": "aftermarket_cross_reference_not_GP2_fitment"
+        }
+      ],
+      "verification_status": "GP2 OEM identity verified; RH position corroborated; aftermarket candidates cross-referenced but not GP2 serial-verified."
+    },
+    {
+      "callout": 12,
+      "oem": "57455-TF0-003",
+      "description": "Sensor assembly, left front",
+      "position": "Front axle, left-hand side (LH)",
+      "identity": "Honda catalogue identifies SENSOR ASSY., L. FR.; HondaPartsNow describes the same OEM as a front speed sensor / ABS sensor, driver side.",
+      "quantity": {
+        "gp2_catalogue": "not exposed",
+        "interpretation": "one LH sensor position; not a published GP2 required quantity",
+        "secondary_evidence": "HondaPartsNow page shows a default cart quantity of 1 only; not evidence of vehicle required quantity."
+      },
+      "dimensions": {
+        "gp2_engineering_dimensions": "not found",
+        "retailer_dimensions": "9.6 x 6.1 x 1.2 inches reported by HondaPartsNow; commercial listing dimensions, not engineering specifications."
+      },
+      "restrictions": [
+        "LH only; do not interchange with RH 57450-TF0-003 based solely on shared sensor family.",
+        "GP2 model-level catalogue match; exact chassis serial remains unverified.",
+        "Do not confuse this front wheel-end sensor with transmission input/output speed sensors."
+      ],
+      "supersessions": {
+        "status": "no Honda-issued supersession verified for 57455-TF0-003",
+        "notes": "Jinzhou lists 57455-TF0-013 as an OEM reference on an aftermarket product page; this is a cross-reference claim, not proof of Honda supersession."
+      },
+      "aftermarket": [
+        {
+          "brand": "NTK",
+          "part_number": "AB0993",
+          "type": "front LH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "Standard Motor Products",
+          "part_number": "ALS2256",
+          "type": "front LH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "A.B.S.",
+          "part_number": "30822",
+          "type": "front LH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Jinzhou and Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "Herth+Buss Jakoparts",
+          "part_number": "J5904028",
+          "type": "front LH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Jinzhou and Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "Japanparts",
+          "part_number": "ABS-451",
+          "type": "front LH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Jinzhou and Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "Triscan",
+          "part_number": "8180 40722",
+          "type": "front LH wheel-speed/ABS sensor",
+          "evidence_status": "OE cross-reference published by Delco Ribo; GP2-specific confirmation not established"
+        },
+        {
+          "brand": "VEMO",
+          "part_number": "V26-72-0137",
+          "type": "front LH wheel-speed/ABS sensor",
+          "evidence_status": "retailer explicitly cross-references 57455-TF0-003; application list includes Jazz/Insight/CR-Z, not Fit Shuttle GP2"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 DAA-GP2/LDA/Hybrid Smart/Japan/AT mapping; callout 12 -> 57455TF0003, SENSOR ASSY., L. FR.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~sensor~assy~57455-TF0-003.html",
+          "supports": "OEM identity, front speed sensor/ABS sensor naming, driver/LH position.",
+          "status": "OEM_part_description_secondary"
+        },
+        {
+          "url": "https://jinzhouabs.com/ProductDetail.aspx?ppid=201536",
+          "supports": "Aftermarket product 82-4029, LH/front position, OEM references and brand cross-references.",
+          "status": "aftermarket_cross_reference_not_GP2_fitment"
+        },
+        {
+          "url": "https://www.delcoribo.com/p/abs2415-honda-57455tf0003%2C57455-tf0-003-abs-wheel-speed-sensor",
+          "supports": "NTK AB0993, Standard ALS2256, A.B.S. 30822, Herth+Buss J5904028, Japanparts ABS-451 and Triscan 8180 40722 cross-references.",
+          "status": "aftermarket_cross_reference_not_GP2_fitment"
+        },
+        {
+          "url": "https://clocksprings.com.au/product/57455-tf0-003-vemo-sensor-wheel-speed/",
+          "supports": "VEMO V26-72-0137 cross-reference to 57455-TF0-003; vehicle list excludes Fit Shuttle GP2.",
+          "status": "aftermarket_cross_reference_application_gap"
+        }
+      ],
+      "verification_status": "GP2 OEM identity verified; LH position corroborated; aftermarket candidates cross-referenced but not GP2 serial-verified."
+    },
+    {
+      "callout": 13,
+      "oem": "90002-S10-000",
+      "description": "Nut, flange, 10 mm",
+      "position": "Front stabilizer link fastening hardware in the front lower arm diagram context; precise joint/location on GP2 diagram not dimensionally documented in text extract.",
+      "identity": "Installation fastener, not a stabilizer link, lower arm, sensor or other assembly.",
+      "quantity": {
+        "gp2_catalogue": "not exposed",
+        "interpretation": "unknown; do not infer two nuts from the left/right stabilizer links",
+        "secondary_evidence": "HondaPartsNow product page lists a default cart quantity of 1 but no required vehicle quantity."
+      },
+      "dimensions": {
+        "nominal": "10 mm (Honda catalogue name)",
+        "engineering_dimensions": "thread pitch, flange dimensions and torque not established"
+      },
+      "restrictions": [
+        "Do not treat as an assembly or as an aftermarket stabilizer link.",
+        "Do not infer exact joint placement solely from generic Honda parts retailer description.",
+        "Do not infer required GP2 quantity from the pack-of-10 retail listing or generic application data."
+      ],
+      "supersessions": {
+        "status": "no Honda-issued supersession verified"
+      },
+      "aftermarket": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 mapping callout 13 -> 90002S10000, NUT, FLANGE, 10MM.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~nut~flange~90002-S10-000.html",
+          "supports": "Honda flange nut identity; retailer labels it stabilizer link nut.",
+          "status": "OEM_part_description_secondary"
+        },
+        {
+          "url": "https://www.hondaautomotiveparts.com/oem-parts/honda-suspension-stabilizer-bar-link-nut-90002s10000",
+          "supports": "Honda flange nut 10mm and generic installation-use description; no GP2 quantity.",
+          "status": "OEM_part_description_secondary"
+        },
+        {
+          "url": "https://www.honda-car-parts.com/honda-cars/assignment_spare_parts/90002S10000",
+          "supports": "Retail pack-of-10 presentation only; not vehicle required quantity.",
+          "status": "packaging_only_not_fitment_quantity"
+        }
+      ],
+      "verification_status": "GP2 OEM identity verified; exact required quantity and precise joint location unresolved; no verified aftermarket replacement."
+    },
+    {
+      "callout": 14,
+      "oem": "90118-S5A-000",
+      "description": "Bolt, flange, 14 x 91",
+      "position": "Front lower control arm mounting hardware; side-specific position not specified in the GP2 text extract.",
+      "identity": "Installation fastener, not a control-arm assembly or knuckle.",
+      "quantity": {
+        "gp2_catalogue": "not exposed",
+        "interpretation": "unknown; do not assume one per side or pair quantity without GP2 diagram quantity/repair evidence",
+        "secondary_evidence": "No reliable GP2 required quantity located."
+      },
+      "dimensions": {
+        "nominal": "14 x 91 mm per Honda catalogue name",
+        "engineering_dimensions": "thread pitch, grip length tolerance, strength class and torque not established"
+      },
+      "restrictions": [
+        "Use exact 14x91 identity; do not substitute 14x65 callout 15.",
+        "Retailer identifies the bolt as a lower control arm mount bolt and says it cannot be reused/reinstalled; confirm Honda workshop procedure before reuse decisions.",
+        "No exact GP2 serial fitment confirmation beyond model-level catalogue mapping."
+      ],
+      "supersessions": {
+        "status": "documented Honda-number replacement relationship, not an inferred new supersession",
+        "current_catalogue_number": "90118-S5A-000",
+        "replaces": "90118-S6M-Z00",
+        "evidence": "HondaPartsNow lists 90118-S5A-000 as replacing 90118-S6M-Z00. GP2 catalogue already lists 90118-S5A-000."
+      },
+      "aftermarket": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 mapping callout 14 -> 90118S5A000, BOLT, FLANGE, 14X91.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.hondaautomotiveparts.com/oem-parts/honda-suspension-control-arm-bolt-90118s5a000",
+          "supports": "14x91 lower control arm mount bolt identity; Honda replacement reference 90118S6MZ00; non-reuse note.",
+          "status": "OEM_part_description_and_replacement_reference"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~90118-S5A-000.html",
+          "supports": "Lower control arm mount bolt identity and replaces 90118-S6M-Z00.",
+          "status": "OEM_part_description_and_replacement_reference"
+        }
+      ],
+      "verification_status": "GP2 OEM identity and nominal size verified; replacement relationship verified by secondary Honda parts retailers; quantity and aftermarket alternative unresolved."
+    },
+    {
+      "callout": 15,
+      "oem": "90119-TF0-000",
+      "description": "Bolt, flange, 14 x 65",
+      "position": "Front lower control arm mounting hardware; side-specific position not specified in the GP2 text extract.",
+      "identity": "Installation fastener, not a control-arm assembly or knuckle.",
+      "quantity": {
+        "gp2_catalogue": "not exposed",
+        "interpretation": "unknown for GP2",
+        "secondary_evidence": "HondaPartsNow reports required quantity 2 for its other listed Honda applications; do not transfer that value to GP2."
+      },
+      "dimensions": {
+        "nominal": "14 x 65 mm per Honda catalogue name",
+        "retailer_dimensions": "3.2 x 1.1 x 1.1 inches reported by HondaPartsNow; commercial listing dimensions, not engineering specifications",
+        "engineering_dimensions": "thread pitch, grip length tolerance, strength class and torque not established"
+      },
+      "restrictions": [
+        "Do not substitute the 14x91 bolt at callout 14.",
+        "Retailer describes it as a lower control arm mount bolt; diagram-specific exact joint placement is not separately documented in the text extract.",
+        "No exact GP2 serial fitment confirmation beyond model-level catalogue mapping."
+      ],
+      "supersessions": {
+        "status": "no Honda-issued supersession verified for 90119-TF0-000"
+      },
+      "aftermarket": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 mapping callout 15 -> 90119TF0000, BOLT, FLANGE, 14X65.",
+          "status": "direct_vehicle_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~90119-tf0-000.html",
+          "supports": "14x65 lower control arm mount bolt identity and secondary required quantity 2 on listed Honda applications; not GP2-specific.",
+          "status": "OEM_part_description_secondary_quantity_not_GP2"
+        },
+        {
+          "url": "https://www.hondaautomotiveparts.com/oem-parts/honda-lower-control-arm-mount-bolt-90119tf0000",
+          "supports": "14x65 lower control arm mount bolt identity; left/right/front lower generic position description.",
+          "status": "OEM_part_description_secondary"
+        }
+      ],
+      "verification_status": "GP2 OEM identity and nominal size verified; quantity 2 only supported for other Honda applications; GP2 quantity and aftermarket alternative unresolved."
+    }
+  ],
+  "unresolved_gaps": [
+    "PartSouq GP2 extract provides callout/OEM mapping but no required quantity column for callouts 11–15.",
+    "No Honda primary source establishing exact serial-number fitment for chassis GP2-3121143 was located.",
+    "Aftermarket wheel-speed sensor cross-references are not GP2 Fit Shuttle-specific and require connector, harness length, sensor geometry and live catalogue application confirmation before approval.",
+    "No verified aftermarket equivalents found for the flange nut or either mounting bolt.",
+    "No torque specifications, thread pitches, bolt grades or complete workshop installation procedure established."
+  ],
+  "identity_controls": [
+    "Callouts 11 and 12 are separate RH/LH front sensor assemblies; do not merge into one SKU or swap side references.",
+    "Callout 13 is a flange nut; callouts 14 and 15 are bolts. All three are installation hardware and must remain distinct from component assemblies.",
+    "The two bolt sizes 14x91 and 14x65 are not interchangeable.",
+    "Aftermarket cross-reference numbers and retailer applications are not Honda supersession evidence.",
+    "No quantity from generic/other Honda applications is promoted to a GP2 required quantity."
+  ],
+  "stop_condition": "Research ends at TF91B2700 callouts 11–15. Do not research callout 16 or any other diagram.",
+  "production_changes": false,
+  "deployment": false,
+  "paid_services": false,
+  "ci": false
+}
