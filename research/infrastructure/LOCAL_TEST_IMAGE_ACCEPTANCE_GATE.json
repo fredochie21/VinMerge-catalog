@@ -1,0 +1,46 @@
+{
+  "status": "HOLD_UNTIL_INDEPENDENT_REVIEW",
+  "default_customer_visibility": false,
+  "production_approved": false,
+  "local_test_subjects": [
+    {
+      "model": "BMW X5 E70 4.8i",
+      "checks": [
+        "pre-LCI RHD reference",
+        "N62N timing bank callouts",
+        "oil cooler configuration"
+      ]
+    },
+    {
+      "model": "Honda Fit Shuttle GP2",
+      "checks": [
+        "GP2 hybrid body",
+        "front and rear assembly mapping",
+        "no unverified product photo"
+      ]
+    },
+    {
+      "model": "BMW X1 E84",
+      "checks": [
+        "pre-LCI RHD reference",
+        "configuration-specific fitment"
+      ]
+    }
+  ],
+  "rules": {
+    "product_photo": "exact SKU actual photograph, 1000x1000 WebP pure white, rights and fitment verified",
+    "vehicle": "4:3 pure white, generation body facelift market verified, representative label where generated",
+    "diagram": "1600x1200 target, enlargeable, source-linked callouts, configuration match",
+    "unknown": "exclude from customer rendering",
+    "ai_component": "never exact SKU photo"
+  },
+  "manifest_findings": {
+    "NGK_ILZKBR7A": "candidate only",
+    "CUMMINS_3318853": "candidate only",
+    "TOYOTA_1KRFE": "hold unspecified SKU",
+    "ai_components": "exclude from exact photo",
+    "priority_ai_vehicles": "pending independent review",
+    "exploded_assemblies": "pending callout and configuration review"
+  },
+  "local_workspace_policy": "preserve untracked files; isolated staging worktree; no force checkout or production migration"
+}
