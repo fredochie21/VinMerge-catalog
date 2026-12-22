@@ -1,0 +1,130 @@
+{
+  "manifest_id": "VM-ACQ-023-COORDINATOR",
+  "checkpoint": "CP-03",
+  "created_utc": "2026-12-22",
+  "type": "adjudication_of_existing_front_OEM_evidence",
+  "vehicle": {
+    "model": "Honda Fit Shuttle Hybrid",
+    "chassis": "GP2-3121143",
+    "configuration": "DAA-GP2 LDA Hybrid Smart Japan AT",
+    "serial_fitment": "NOT_VERIFIED"
+  },
+  "assembly": {
+    "code": "TF91B2700",
+    "name": "Front lower arm"
+  },
+  "sources_in_repo": {
+    "cp01": {
+      "path": "research/intake/VM-ACQ-020-GPT2/CP-01_GP2_front_lower_arm_TF91B2700.json",
+      "blob_sha": "70c3fd76acff42e66062872801eb189252e6d8b1"
+    },
+    "cp02": {
+      "path": "research/intake/VM-ACQ-020-GPT2/CP-02_GP2_front_lower_arm_callouts_6_10.json",
+      "blob_sha": "88778e0a738c56f74236091a6d09cdc6fbdeb495"
+    },
+    "cp03": {
+      "path": "research/intake/VM-ACQ-020-GPT2/CP-03_GP2_front_lower_arm_callouts_11_15.json",
+      "blob_sha": "b18c10471d1a682bbbee5303fc0133d1d3edf404",
+      "commit": "5c4037a1a2dd0e5dca095f61c34e68f4ae48d76c"
+    },
+    "rear_master": {
+      "path": "research/intake/VM-ACQ-017-GPT2/REAR_AXLE_MASTER_EVIDENCE_REGISTER_TF91B2900.json",
+      "blob_sha": "45a680ef9a016f9c4cfe21e597f6cdf60ce3a4e8"
+    }
+  },
+  "coverage": {
+    "rear_expected": 14,
+    "rear_researched": 14,
+    "front_expected": 22,
+    "front_researched": 15,
+    "combined_expected": 36,
+    "combined_researched": 29,
+    "front_pending_callouts": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ]
+  },
+  "decisions": [
+    {
+      "callout": 11,
+      "oem": "57450-TF0-003",
+      "identity": "RH front sensor assembly",
+      "status": "CONFIGURATION_CATALOGUE_SUPPORTED",
+      "relationship": "ASSEMBLY_SIBLING",
+      "aftermarket": "CANDIDATES_ONLY_NOT_CHASSIS_VERIFIED",
+      "restriction": "Do not interchange RH and LH; do not infer cable/connector specifications."
+    },
+    {
+      "callout": 12,
+      "oem": "57455-TF0-003",
+      "identity": "LH front sensor assembly",
+      "status": "CONFIGURATION_CATALOGUE_SUPPORTED",
+      "relationship": "ASSEMBLY_SIBLING",
+      "aftermarket": "CANDIDATES_ONLY_NOT_CHASSIS_VERIFIED",
+      "restriction": "Do not interchange LH and RH; VEMO and other candidates need GP2 application evidence."
+    },
+    {
+      "callout": 13,
+      "oem": "90002-S10-000",
+      "identity": "10mm flange nut",
+      "status": "CONFIGURATION_CATALOGUE_SUPPORTED",
+      "relationship": "ASSEMBLY_SIBLING_PENDING_INSTALLATION_MATING_EVIDENCE",
+      "required_qty": null,
+      "restriction": "Cart and package quantities are not GP2 quantity evidence."
+    },
+    {
+      "callout": 14,
+      "oem": "90118-S5A-000",
+      "identity": "14x91 flange bolt",
+      "status": "CONFIGURATION_CATALOGUE_SUPPORTED",
+      "relationship": "ASSEMBLY_SIBLING_PENDING_INSTALLATION_MATING_EVIDENCE",
+      "required_qty": null,
+      "secondary_retailer_replacement": {
+        "replaces": "90118-S6M-Z00",
+        "status": "RETAILER_DOCUMENTED_NOT_HONDA_BULLETIN"
+      },
+      "restriction": "Do not substitute 14x65 callout 15; torque and reuse require GP2 service source."
+    },
+    {
+      "callout": 15,
+      "oem": "90119-TF0-000",
+      "identity": "14x65 flange bolt",
+      "status": "CONFIGURATION_CATALOGUE_SUPPORTED",
+      "relationship": "ASSEMBLY_SIBLING_PENDING_INSTALLATION_MATING_EVIDENCE",
+      "required_qty": null,
+      "restriction": "Do not substitute 14x91 callout 14; other Honda model quantity does not transfer to GP2."
+    }
+  ],
+  "preserved_controls": [
+    "LH 51360-TF0-H03 complete arm has HID restriction; no inferred MEYLE/SKF replacement.",
+    "Aftermarket wheel-speed sensors are research candidates, not exact GP2 serial approved.",
+    "No automatic REQUIRED_FOR_INSTALLATION or INCLUDED_IN_SKU inferred from appearance in exploded diagram.",
+    "CB28011/BH28039/JB28112/AB28153/AB28154 remain separate JIKIU research candidates; no additional upsells."
+  ],
+  "gap_status": {
+    "gp2_required_quantities": "UNVERIFIED_CP03",
+    "exact_mounting_mating": "NOT_VERIFIED",
+    "torque_and_reuse": "NOT_VERIFIED",
+    "honda_issued_supersession": "NOT_VERIFIED",
+    "exact_chassis_fitment": "NOT_VERIFIED",
+    "accepted_images": 0,
+    "licensed_images": 0
+  },
+  "next_scope": {
+    "research": "Front TF91B2700 callouts 16–20 only, followed by 21–22 in independent final batch; preserve existing checkpoint blobs.",
+    "integration": "HOLD until GP2-specific checks and asset rights met"
+  },
+  "changes": {
+    "research_adjudication_only": true,
+    "original_cp_files_modified": false,
+    "production_modified": false,
+    "ci_executed": false,
+    "deployed": false,
+    "paid_services": false
+  }
+}
