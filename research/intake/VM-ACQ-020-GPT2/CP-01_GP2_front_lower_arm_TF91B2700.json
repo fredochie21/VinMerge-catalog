@@ -1,0 +1,314 @@
+{
+  "assignment_id": "VM-ACQ-020-GPT2",
+  "checkpoint": "CP-01",
+  "date": "2026-12-22",
+  "branch": "research/vm-acq-020-gpt2-front-lower-arm-20261222",
+  "base_rear_axle_checkpoint": "f2d16aa8ebaa4019a02c1d26680ba2869e8d45d6",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "frame": "GP2-3121143",
+    "model_code": "DAA-GP2",
+    "engine": "LDA",
+    "grade": "HYBRID SMART",
+    "transmission": "AT",
+    "market": "Japan",
+    "applicability": "directly listed in GP2 catalogue",
+    "exact_frame_fitment": "not independently verified"
+  },
+  "assembly": {
+    "code": "TF91B2700",
+    "description": "Front lower arm diagram group",
+    "catalogue_url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063"
+  },
+  "quantity_policy": "A required/reqd quantity is a vehicle catalogue quantity. Package quantity is recorded separately. A URL query parameter qty=, a default cart quantity, or one diagram callout is not treated as required quantity.",
+  "records": [
+    {
+      "callout": 1,
+      "oem": "42533-SMG-E01",
+      "description": "GROMMET, HARNESS",
+      "position": "Front harness grommet in front lower arm diagram; secondary Honda dealer listings identify left/right ABS sensor harness grommet/retainer; exact GP2 routing not shown.",
+      "quantity": {
+        "required": 2,
+        "status": "secondary Honda dealer catalogue corroboration, not separately exposed in GP2 extract",
+        "package": 1,
+        "package_status": "retailer package quantity"
+      },
+      "dimensions": {
+        "value": "1.8 × 0.9 × 0.8 in",
+        "status": "retailer item dimensions, not engineering drawing"
+      },
+      "supersessions": [],
+      "aftermarket": [],
+      "restrictions": [
+        "GP2 catalogue callout 1 directly supports identity.",
+        "Do not infer exact harness routing or side from generic dealer fitment."
+      ],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "GP2 DAA-GP2/LDA/HYBRID SMART/Japan/AT callout 1 = GROMMET, HARNESS.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~grommet~harness~42533-smg-e01.html",
+          "claim": "Required quantity 2; package quantity 1; item dimensions 1.8 x 0.9 x 0.8 inches.",
+          "status": "secondary_retailer_qty_package_dimensions"
+        },
+        {
+          "url": "https://www.hondapartsonline.net/oem-parts/honda-abs-sensor-grommet-42533smge01",
+          "claim": "Positions left/right; described as ABS wheel-speed sensor retainer/grommet and noted included with sensor.",
+          "status": "secondary_retailer_position_and_inclusion"
+        },
+        {
+          "url": "https://partsouq.com/en/search/all?q=42533SMGE01&qty=2",
+          "claim": "Suggested catalog identity GROMMET, HARNESS; qty=2 is query parameter only and not quantity evidence.",
+          "status": "identity_only_query_qty_excluded"
+        }
+      ],
+      "supersession_status": "none_verified",
+      "aftermarket_status": "none_verified"
+    },
+    {
+      "callout": 2,
+      "oem": "51211-TM8-A10",
+      "description": "KNUCKLE, R. FR.",
+      "position": "Front right (vehicle-side RH); use RH for RHD Japanese-market vehicle, not driver/passenger labels.",
+      "quantity": {
+        "required": null,
+        "status": "not published in GP2 extract; single callout is not a quantity claim",
+        "package": null
+      },
+      "dimensions": {
+        "value": "12.2 × 11.6 × 6.7 in (AutoPartsPrime); HondaPartsNow also reports 12.0 × 11.0 × 6.8 in",
+        "status": "conflicting retailer item/package dimensions, not engineering dimensions"
+      },
+      "supersessions": [],
+      "aftermarket": [],
+      "restrictions": [
+        "GP2 callout 2 directly supports reference and RH identity.",
+        "Do not substitute US-market Fit 51211-TK6-A00 or other Fit-market knuckles.",
+        "Hub, brake, bearing and ABS mounting details need GP2-specific verification."
+      ],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "GP2 callout 2 = KNUCKLE, R. FR., 51211-TM8-A10.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "url": "https://www.hondaautomotiveparts.com/v/2012/honda/insight/steering--steering-gear-and-related-components",
+          "claim": "Cross-model catalogue confirms right-front knuckle position.",
+          "status": "cross_model_position_corroboration"
+        },
+        {
+          "url": "https://www.autopartsprime.com/honda/knuckle-right-front/oe-51211tm8a10",
+          "claim": "Retailer lists dimensions 12.2 x 11.6 x 6.7 in and right-front position.",
+          "status": "retailer_dimensions_not_engineering"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/oem-2012-honda-insight-steering_knuckle.html",
+          "claim": "Retailer lists alternate dimensions 12.0 x 11.0 x 6.8 in.",
+          "status": "conflicting_retailer_dimensions"
+        }
+      ],
+      "supersession_status": "none_verified",
+      "aftermarket_status": "no_verified_non_OE_equivalent"
+    },
+    {
+      "callout": 3,
+      "oem": "51216-TM8-A10",
+      "description": "KNUCKLE, L. FR.",
+      "position": "Front left (vehicle-side LH); use LH for RHD Japanese-market vehicle.",
+      "quantity": {
+        "required": null,
+        "status": "not published in GP2 extract; single callout is not quantity proof",
+        "package": null
+      },
+      "dimensions": {
+        "value": "12.0 × 11.3 × 7.0 in (HondaPartsNow); 11.9 × 11.0 × 6.8 in (AutoPartsPrime)",
+        "status": "retailer item/package dimensions, not engineering dimensions; values differ"
+      },
+      "supersessions": [],
+      "aftermarket": [],
+      "restrictions": [
+        "GP2 callout 3 directly supports reference and LH identity.",
+        "Do not substitute US-market Fit 51216-TK6-A00 or other Fit-market knuckles.",
+        "Confirm hub/brake/ABS mounting and chassis breakpoints before order."
+      ],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "GP2 callout 3 = KNUCKLE, L. FR., 51216-TM8-A10.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~knuckle~l~fr~51216-tm8-a10.html",
+          "claim": "Left-front/driver-side position and dimensions 12.0 x 11.3 x 7.0 in.",
+          "status": "cross_model_retailer_position_dimensions"
+        },
+        {
+          "url": "https://yoshiparts.com/parts/honda-51216TM8A10",
+          "claim": "Genuine part listing specifically references Fit Shuttle GP2 1st Gen Hybrid 2011–2014 and requires frame compatibility check.",
+          "status": "GP2_model_family_secondary_catalogue_not_frame_serial_verification"
+        },
+        {
+          "url": "https://www.autopartsprime.com/p/2012-honda-insight-steering-knuckle",
+          "claim": "Retailer lists alternate left-knuckle dimensions 11.9 x 11.0 x 6.8 in.",
+          "status": "retailer_dimensions_not_engineering"
+        }
+      ],
+      "supersession_status": "none_verified",
+      "aftermarket_status": "no_verified_non_OE_equivalent"
+    },
+    {
+      "callout": 4,
+      "oem": "51225-TF0-003",
+      "description": "BOOT, FR. LOWER ARM",
+      "position": "Front lower arm / lower ball-joint region, callout 4; exact sealing interface needs diagram artwork/measurement.",
+      "quantity": {
+        "required": 2,
+        "status": "secondary Honda catalogue required quantity corroboration, not separately exposed in GP2 extract",
+        "package": 1,
+        "package_status": "retailer package quantity"
+      },
+      "dimensions": {
+        "value": "5.2 × 4.6 × 1.6 in retailer item dimensions; FEBEST HBJB-GE packaging 4.7 × 4.7 × 3.3 cm",
+        "status": "retailer/package dimensions, not verified mating dimensions"
+      },
+      "supersessions": [],
+      "aftermarket": [
+        {
+          "brand": "FEBEST",
+          "part_number": "HBJB-GE (HBJBGE)",
+          "type": "candidate aftermarket boot cross-reference",
+          "status": "secondary cross-reference; fitment not validated",
+          "caution": "FEBEST calls it a ball-joint boot; verify boot profile/lip diameter and whether it is the same GP2 component. Not a complete ball joint or lower arm."
+        }
+      ],
+      "restrictions": [
+        "GP2 catalogue identity is BOOT, FR. LOWER ARM.",
+        "Retailers also call it lower control arm dust shield/cap; FEBEST calls its substitute ball-joint boot. Resolve identity by comparing GP2 illustration and physical part before acceptance."
+      ],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "GP2 callout 4 = BOOT, FR. LOWER ARM, 51225-TF0-003.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "url": "https://partsouq.com/en/search/all?q=51225TF0003&qty=2",
+          "claim": "PartSouq identifies BOOT,LWR ARM FR and Fit Shuttle/Fit Shuttle Hybrid family compatibility; qty=2 URL parameter is not quantity evidence.",
+          "status": "identity_and_model_family_only_query_qty_excluded"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/genuine/honda~boot~51225-tf0-003.html",
+          "claim": "Retailer description dust shield/dust cap, dimensions 5.2 x 4.6 x 1.6 in, required quantity 2, package quantity 1.",
+          "status": "secondary_retailer_qty_package_dimensions"
+        },
+        {
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/214/",
+          "claim": "Honda Jazz Hybrid catalogue reproduction shows required quantity 2 for 51225-TF0-003.",
+          "status": "other_Honda_hybrid_catalogue_quantity_corroboration"
+        },
+        {
+          "url": "https://plenty.parts/parts/febest/axle-mounting-steering-wheels/febest-hbjbge-repair-kit-supporting-ball-joint-t7451207",
+          "claim": "FEBEST HBJB-GE cross-references 51225TF0003; describes product as ball-joint boot and includes Jazz/Insight family listings.",
+          "status": "aftermarket_cross_reference_not_exact_GP2_fitment"
+        },
+        {
+          "url": "https://partsouq.com/en/search/all?q=51225TF0003&qty=2",
+          "claim": "PartSouq substitution panel suggests FEBEST HBJBGE as BALL JOINT BOOT.",
+          "status": "supplier_suggested_aftermarket_cross_reference"
+        }
+      ],
+      "supersession_status": "none_verified",
+      "aftermarket_status": "candidate_cross_reference_only"
+    },
+    {
+      "callout": 5,
+      "oem": "51300-TM8-J03",
+      "description": "SPRING, FR. STABILIZER (Honda OEM nomenclature for front stabilizer/anti-roll bar)",
+      "position": "Front axle transverse stabilizer bar; system-level position only, exact orientation/diameter not exposed in parsed GP2 text.",
+      "quantity": {
+        "required": 1,
+        "status": "Honda Jazz Hybrid catalogue reproduction shows reqd qty 1 for J03; not independently exposed in GP2 extract",
+        "package": null
+      },
+      "dimensions": {
+        "value": null,
+        "status": "bar diameter, length, bend geometry and torsion rate not verified"
+      },
+      "supersessions": [
+        {
+          "reference": "51300-TM8-A01",
+          "status": "distinct variant on other Insight applications; not verified supersession/interchange"
+        }
+      ],
+      "aftermarket": [],
+      "restrictions": [
+        "GP2 catalogue directly lists J03 at callout 5.",
+        "Jazz Hybrid catalogue shows J03 and A01 as separate application-code variants; do not infer interchange.",
+        "Do not substitute US-market Fit stabilizer 51300-TK6-A01."
+      ],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "GP2 callout 5 = SPRING, FR. STABILIZER, 51300-TM8-J03.",
+          "status": "verified_GP2_configuration_catalogue"
+        },
+        {
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/214/",
+          "claim": "J03 required quantity 1; A01 appears as separate part number under distinct application code groups.",
+          "status": "other_Honda_hybrid_catalogue_quantity_variant_corroboration"
+        },
+        {
+          "url": "https://www.parts-honda.uk/honda-cars/assignment_spare_parts/51300TM8J03",
+          "claim": "Identifies 51300TM8J03 as genuine Honda SPRING, FR. STABILIZER; other Insight catalogue applications.",
+          "status": "secondary_part_identity_cross_model"
+        },
+        {
+          "url": "https://www.hondapartsnow.com/parts-list/2012-honda-insight--5dr_dx-kl_cvt/chassis/front_lower_arm.html",
+          "claim": "Other Insight application lists 51300-TM8-A01, a distinct variant; does not prove interchange.",
+          "status": "variant_exclusion_not_supersession"
+        },
+        {
+          "url": "https://ftp.gforceparts.com/en/catalog/genuine/parts?c=Honda&gid=486&q=JHMGE87299S003162&ssd=%24%2AKwHp3czaiaqem6u7uLjk47GlhYKc7eLv7vzT4KiunYqekpSczsnZn5-TiIiOj5bMy-6Eqq6qm5CVksXJqOzo5OWI6u3ss7qipbS5pJvro63C-e6ts7OckZKQmMe0p-nj5I_r6u7utL4AAAAAplLvlg%3D%3D%24&vid=4966",
+          "claim": "US-market Honda Fit catalogue lists 51300-TK6-A01, not the GP2 J03 reference.",
+          "status": "market_exclusion_control"
+        }
+      ],
+      "supersession_status": "no_supersession_verified",
+      "aftermarket_status": "no_verified_non_OE_equivalent"
+    }
+  ],
+  "global_gaps": [
+    "No Honda frame-serial EPC breakpoint confirmation for GP2-3121143.",
+    "No engineering drawings or validated dimensions for the five GP2 parts; retailer dimensions are not design dimensions.",
+    "RH/LH knuckle required quantities not explicitly published in GP2 extract.",
+    "Grommet and boot required quantities 2 are secondary catalogue corroboration, package quantity 1 is distinct sales packaging.",
+    "Stabilizer bar quantity 1 is other Honda hybrid catalogue corroboration, not a GP2 page quantity.",
+    "No Honda-issued supersession bulletin verified for any of the five references.",
+    "FEBEST HBJB-GE remains a candidate for boot only; resolve dust-shield vs ball-joint-boot interface before import.",
+    "No verified aftermarket alternatives for grommet, knuckles or stabilizer bar."
+  ],
+  "market_exclusions": [
+    {
+      "part": "51211-TK6-A00 / 51216-TK6-A00",
+      "reason": "other Honda Fit catalogue/market, not GP2 TM8-A10 knuckles"
+    },
+    {
+      "part": "51300-TK6-A01",
+      "reason": "US-market Fit stabilizer, not GP2 J03"
+    },
+    {
+      "part": "51300-TM8-A01",
+      "reason": "separate Insight/Jazz hybrid variant; not proven J03 supersession"
+    }
+  ],
+  "stop_condition": "Exactly five requested TF91B2700 callouts completed. No additional front suspension components researched.",
+  "production_changes": false,
+  "deployment": false,
+  "paid_services": false,
+  "ci": false
+}
