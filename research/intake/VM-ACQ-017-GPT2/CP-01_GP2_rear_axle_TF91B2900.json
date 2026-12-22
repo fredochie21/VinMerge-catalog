@@ -1,0 +1,223 @@
+{
+  "assignment_id": "VM-ACQ-017-GPT2",
+  "checkpoint": "CP-01",
+  "created_utc": "2026-12-22",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "chassis": "GP2-3121143",
+    "model_code": "DAA-GP2",
+    "engine": "LDA",
+    "architecture": "IMA hybrid",
+    "transmission": "AT",
+    "grade_evidence": "HYBRID SMART",
+    "fitment_status": "configuration_supported",
+    "exact_chassis_status": "not_verified",
+    "restriction": "Do not promote model-code catalogue applicability to exact-chassis fitment."
+  },
+  "assembly": {
+    "reference": "TF91B2900",
+    "description": "Rear axle",
+    "source": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+    "evidence": "PartSouq catalogue identifies FIT SHUTTLE HYB, DAA-GP2, LDA, HYBRID SMART, Japan, AT and lists the five target references under rear axle callout positions 1–5."
+  },
+  "taxonomy": {
+    "assembly_sibling": "A separately catalogued component listed in the same assembly diagram; co-membership does not prove physical inclusion.",
+    "installation_requirement": "A separate component required to mount, locate, retain or service another component.",
+    "included_component": "A component explicitly stated by a manufacturer parts source as included with a parent assembly.",
+    "equivalent_replacement": "A replacement independently cross-referenced to the exact OEM reference with compatible application evidence; mere shared model-family listings are insufficient."
+  },
+  "records": [
+    {
+      "oem": "42100-TF9-000",
+      "callout": 1,
+      "description": "BEAM ASSY., RR. AXLE (rear axle beam assembly)",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "assembly_root",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [
+        {
+          "brand": "Tenacity",
+          "part_number": "AAMHO1094",
+          "status": "quarantined_conflicting_identity",
+          "claim": "Some seller/catalogue pages map AAMHO1094 and OE 42100-TF9-000 to a rear axle beam or beam bushing; other catalogues map the OE number to a rear axle bush. This does not establish an equivalent complete beam.",
+          "sources": [
+            "https://baza.drom.ru/g18634867743.html",
+            "https://www.autodoc.parts/car-parts/oem/42100tf9000",
+            "https://subarist.ru/catalog/index/saylentblok_rychaga_zadnego_42100_tf9_000_tenacity_aamho1094_balki_fit_gp1_fit_shuttle_gp2_insight_z/"
+          ]
+        },
+        {
+          "brand": "FEBEST",
+          "part_number": "HAB-FKR",
+          "status": "rejected_as_complete_beam_equivalent",
+          "claim": "AUTODOC lists HAB-FKR as an axle bush against 42100-TF9-000, not a complete axle beam.",
+          "sources": [
+            "https://www.autodoc.parts/car-parts/oem/42100tf9000"
+          ]
+        },
+        {
+          "brand": "YAMATO",
+          "part_number": "J54043AYMT",
+          "status": "rejected_as_complete_beam_equivalent",
+          "claim": "AUTODOC lists J54043AYMT as an axle bush against 42100-TF9-000, not a complete axle beam.",
+          "sources": [
+            "https://www.autodoc.parts/car-parts/oem/42100tf9000"
+          ]
+        }
+      ],
+      "configuration_restrictions": [
+        "GP2/DAA-GP2 LDA Hybrid catalogue applicability only; exact chassis serial not confirmed."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 1 is 42100TF9000, BEAM ASSY. RR. AXLE, in the DAA-GP2 LDA Hybrid Smart rear axle diagram."
+        },
+        {
+          "source": "Drom used-part listing",
+          "url": "https://baza.drom.ru/g18634867743.html",
+          "claim": "Seller identifies 42100-TF9-000 as a rear beam removed from Fit Shuttle GP2 LDA; listing says 2WD. Seller evidence only; not OEM confirmation."
+        }
+      ]
+    },
+    {
+      "oem": "42115-TF0-G01",
+      "callout": 2,
+      "description": "DAMPER, RR. AXLE DYNAMIC",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "assembly_sibling",
+      "parent_assembly": "42100-TF9-000",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_cross_reference_found",
+      "configuration_restrictions": [
+        "Listed in DAA-GP2 LDA Hybrid rear axle diagram; exact chassis serial not confirmed."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 2 identifies 42115TF0G01 as DAMPER, RR. AXLE DYNAMIC."
+        },
+        {
+          "source": "Honda Fit Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/",
+          "claim": "The rear axle table also lists 42115-TF0-G01; however, nearby row text is misaligned in the extracted reproduction, so it is not used to override the GP2 EPC description."
+        }
+      ]
+    },
+    {
+      "oem": "46428-TF0-000",
+      "callout": 3,
+      "description": "BRACKET, R. RR. BRAKE HOSE",
+      "position": "right rear",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "included_component",
+      "parent_assembly": "42100-TF9-000",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_aftermarket_equivalent_found",
+      "configuration_restrictions": [
+        "Right-hand rear brake-hose bracket; listed in DAA-GP2 LDA Hybrid rear axle diagram; exact chassis serial not confirmed."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 3 identifies 46428TF0000 as BRACKET, R. RR. BRAKE HOSE."
+        },
+        {
+          "source": "Honda Automotive Parts",
+          "url": "https://www.hondaautomotiveparts.com/v/2010/honda/fit/suspension--rear-suspension?assembly=1",
+          "claim": "Honda parts-site listing describes 46428-TF0-000 as the right axle beam bracket and explicitly notes 'Included with axle beam'; this inclusion statement is model-family evidence, not independently GP2-specific."
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/genuine/honda~bracket~46428-tf0-000.html",
+          "claim": "Identifies 46428-TF0-000 as right/passenger-side axle beam bracket."
+        }
+      ]
+    },
+    {
+      "oem": "46429-TF0-000",
+      "callout": 4,
+      "description": "BRACKET, L. RR. BRAKE HOSE",
+      "position": "left rear",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "included_component",
+      "parent_assembly": "42100-TF9-000",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_aftermarket_equivalent_found",
+      "configuration_restrictions": [
+        "Left-hand rear brake-hose bracket; listed in DAA-GP2 LDA Hybrid rear axle diagram; exact chassis serial not confirmed."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 4 identifies 46429TF0000 as BRACKET, L. RR. BRAKE HOSE."
+        },
+        {
+          "source": "Honda Automotive Parts",
+          "url": "https://www.hondaautomotiveparts.com/oem-parts/honda-axle-beam-bracket-46429tf0000",
+          "claim": "Identifies 46429-TF0-000 as left axle beam bracket and explicitly notes 'Included with axle beam'."
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/parts-list/2013-honda-fit--5dr_sayama_plant-ka_5mt/chassis/rear_axle.html",
+          "claim": "Lists 46429-TF0-000 as callout 4, left rear brake-hose bracket in a 2013 Fit rear axle diagram; not GP2-specific."
+        }
+      ]
+    },
+    {
+      "oem": "52315-TF0-E02",
+      "callout": 5,
+      "description": "RUBBER, RR. STABILIZER",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "installation_requirement",
+      "installed_to": "rear axle/stabilizer interface",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_cross_reference_found",
+      "configuration_restrictions": [
+        "Listed in DAA-GP2 LDA Hybrid rear axle diagram; exact chassis serial not confirmed. Do not substitute 52315-TK6-010 without GP2-specific evidence."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 5 identifies 52315TF0E02 as RUBBER, RR. STABILIZER."
+        },
+        {
+          "source": "Parts-Honda UK",
+          "url": "https://www.parts-honda.uk/diagram/211963-rear-axle?machine_id=22782",
+          "claim": "Shows 52315-TF0-E02 in a rear axle diagram as rear stabilizer rubber; vehicle application shown is a different Honda model."
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "No manufacturer-issued GP2 chassis-number breakpoint or Honda VIN-specific EPC result for GP2-3121143 was located.",
+    "Accessible GP2 EPC extract does not expose required quantities for the five references.",
+    "No verified Honda supersession chain was established for any of the five references.",
+    "No defensible aftermarket equivalent was established for 42115-TF0-G01, 46428-TF0-000, 46429-TF0-000 or 52315-TF0-E02.",
+    "42100-TF9-000 aftermarket mappings are identity-conflicted: complete beam versus beam bush. Keep all non-OE cross-references quarantined pending dimensional and application verification.",
+    "The taxonomy relationship for 46428/46429 as included components is supported by Honda parts-site notes on Fit-family catalogues, while GP2-specific EPC establishes their callouts and identities; the inclusion wording is not directly repeated on the GP2 page."
+  ],
+  "stop_condition": "Five target OEM references researched. No sixth component opened.",
+  "production_changes": false,
+  "deployment_initiated": false
+}
