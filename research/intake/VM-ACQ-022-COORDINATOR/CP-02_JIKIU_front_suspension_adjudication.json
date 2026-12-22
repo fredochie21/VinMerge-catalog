@@ -1,0 +1,231 @@
+{
+  "manifest_id": "VM-ACQ-022-COORDINATOR",
+  "checkpoint": "CP-02",
+  "created_utc": "2026-12-22",
+  "purpose": "Adjudicate Gemini VM-ACQ-021 CP-02 with verified GitHub GPT2 front CP-02 checkpoint; hold unproven fitment and imagery",
+  "vehicle": {
+    "model": "Honda Fit Shuttle Hybrid",
+    "chassis": "GP2-3121143",
+    "catalogue_configuration": "DAA-GP2 LDA Hybrid Smart Japan AT",
+    "serial_specific_fitment": "NOT_VERIFIED"
+  },
+  "base_evidence": {
+    "gpt2_front_cp01_blob": "70c3fd76acff42e66062872801eb189252e6d8b1",
+    "gpt2_front_cp02_blob": "88778e0a738c56f74236091a6d09cdc6fbdeb495",
+    "rear_axle_master_blob": "45a680ef9a016f9c4cfe21e597f6cdf60ce3a4e8",
+    "gpt2_front_cp02_commit": "0271b7c81bf0a49fd23ea70265b05e67639c2b77",
+    "prior_coordinator_checkpoint": "research/intake/VM-ACQ-021-COORDINATOR/CP-01_JIKIU_subcomponent_adjudication.json",
+    "gemini_input": "User-supplied VM-ACQ-021-GEMINI CP-02 manifest; claims not independently fetched from JIKIU in this checkpoint"
+  },
+  "confirmed_controls": {
+    "front_OEM_callouts": "1-10 recorded in independent CP-01 and CP-02",
+    "rear_OEM_callouts": "1-14 recorded in unchanged rear master",
+    "LH_HID": "OEM 51360-TF0-H03 is explicitly ARM ASSY., L. FR. LOWER (HID)",
+    "RH_standard": "OEM 51350-TF0-030 is separate RH complete lower arm",
+    "subcomponents_not_equivalents": "Boots, ball joints, suspension bushes and arm brackets are NOT equivalent to complete control arms",
+    "RA28051L": "conditional candidate only; explicit H03 cross-reference and GP2 application reported but HID-specific interchangeability not validated",
+    "RA28051R": "configuration-supported aftermarket candidate; exact chassis not validated",
+    "MEYLE_SKF_LH": "Not approved for LH H03/HID without exact OEM and trim applicability evidence"
+  },
+  "candidate_records": [
+    {
+      "sku": "CB28011",
+      "component": "BALL JOINT BOOT",
+      "relationship": "SUBCOMPONENT_OF_CANDIDATE",
+      "parent_candidates": [
+        "RA28051L",
+        "JB28112"
+      ],
+      "right_parent": "NOT_VERIFIED",
+      "source_pages": [
+        "https://www.jikiu.jp/catalogue/573713",
+        "https://www.fitinpart.sg/v2/en/product/541713/jikiu-jb28112"
+      ],
+      "oem_cross_reference": [],
+      "status": "NAMED_SKU_RESEARCH_CANDIDATE",
+      "open": [
+        "Independent official SKU page inspection",
+        "OEM refs and dimensions",
+        "RH parent and exact GP2 chassis fitment"
+      ]
+    },
+    {
+      "sku": "BH28039",
+      "component": "FRONT LOWER ARM FRONT BUSH",
+      "relationship": "SUBCOMPONENT_OF_CANDIDATE",
+      "parent_candidates": [
+        "RA28051L",
+        "RA28051R"
+      ],
+      "cross_reference_strings_not_OEM_parts": [
+        "51350-TF0-030_BHF",
+        "51360-TF0-030_BHF",
+        "51360-TF0-H03_BHF",
+        "51360-TG0-T02_BHF",
+        "51350-T5A-J01_BHF"
+      ],
+      "reported_dimensions_mm": {
+        "A": 14.14,
+        "B": 40.5,
+        "C": 34,
+        "D": 52.18
+      },
+      "source_pages": [
+        "https://www.jikiu.jp/catalogue/327091",
+        "https://www.jikiu.jp/catalogue/573713"
+      ],
+      "status": "NAMED_SKU_RESEARCH_CANDIDATE",
+      "open": [
+        "Verify official catalog SKU dimensions and each parent link",
+        "No direct Honda independent component OEM ref established",
+        "Exact serial fitment"
+      ]
+    },
+    {
+      "sku": "AB28153",
+      "component": "LH REAR LOWER ARM MOUNTING BRACKET",
+      "relationship": "SUBCOMPONENT_OF_CANDIDATE",
+      "parent_candidates": [
+        "RA28051L"
+      ],
+      "reported_cross_reference_strings": [
+        "51360-TG0-T02_AB",
+        "51360-TH9-000_AB"
+      ],
+      "aftermarket_cross_reference_candidates": [
+        "MEYLE 31146100021",
+        "MOOG HO-SB-10787",
+        "Sidem 847642"
+      ],
+      "source_pages": [
+        "https://www.jikiu.jp/catalogue/31398110"
+      ],
+      "status": "NAMED_SKU_RESEARCH_CANDIDATE",
+      "open": [
+        "Official SKU and parent validation",
+        "HID GP2 variant geometry",
+        "Dimensions and actual supply contents"
+      ]
+    },
+    {
+      "sku": "AB28154",
+      "component": "RH REAR LOWER ARM MOUNTING BRACKET",
+      "relationship": "SUBCOMPONENT_OF_CANDIDATE",
+      "parent_candidates": [
+        "RA28051R"
+      ],
+      "reported_cross_reference_strings": [
+        "51350-TG0-T02_AB"
+      ],
+      "aftermarket_cross_reference_candidates": [
+        "MOOG HO-SB-10788",
+        "NIPPARTS N4234053",
+        "Sidem 847643"
+      ],
+      "source_pages": [
+        "https://www.jikiu.jp/catalogue/545865"
+      ],
+      "status": "NAMED_SKU_RESEARCH_CANDIDATE",
+      "open": [
+        "Official SKU and parent validation",
+        "Dimensions and supply contents"
+      ]
+    },
+    {
+      "sku": "JB28112",
+      "component": "FRONT LOWER ARM BALL JOINT",
+      "relationship": "SUBCOMPONENT_OF_CANDIDATE",
+      "parent_candidates": [
+        "RA28051L",
+        "RA28051R"
+      ],
+      "reported_oem_cross_reference_strings": [
+        "51220-SYY-010",
+        "51220-TK6-A01",
+        "51350-TF0-030_JB",
+        "51360-TF0-030_JB",
+        "51360-TF0-H03_JB"
+      ],
+      "reported_specifications": {
+        "cone_pitch": "1:8",
+        "cone_size_mm": 17.7,
+        "mounting_height_mm": 53,
+        "thread": "M14x1.50",
+        "outer_diameter_mm": 36.35
+      },
+      "sources": [
+        "https://www.fitinpart.sg/v2/en/product/541713/jikiu-jb28112",
+        "https://www.jikiu.jp/catalogue/608050"
+      ],
+      "status": "NAMED_SKU_RESEARCH_CANDIDATE",
+      "open": [
+        "Resolve conflict with CP01 secondary 51220-TF0-003 reference; do not assert it as OEM interchange",
+        "Independently inspect manufacturer SKU listing",
+        "Exact serial fitment"
+      ]
+    },
+    {
+      "sku": "BH28190",
+      "component": "UNLINKED BUSH CANDIDATE",
+      "relationship": "PENDING_PARENT_VERIFICATION",
+      "parent_candidates": [],
+      "source_pages": [
+        "https://jikiu.com/catalogue/633748"
+      ],
+      "status": "UNLINKED_NOT_GP2_ACCEPTED",
+      "open": [
+        "No direct GP2 or parent link established"
+      ]
+    }
+  ],
+  "relationship_and_identity_controls": [
+    {
+      "subject": "CB28011",
+      "decision": "May be part of JB28112 and/or RA28051L, but not counted as additional required purchase or confirmed included-in-box."
+    },
+    {
+      "subject": "BH28039",
+      "decision": "Keep separate from BH28139; _BHF/_BHR suffixes are aftermarket position/cross-reference tokens, not newly confirmed Honda service OEM numbers."
+    },
+    {
+      "subject": "AB28153 vs AB28154",
+      "decision": "Two distinct LH/RH parts, not one SKU AB28153 / AB28154."
+    },
+    {
+      "subject": "JB28112",
+      "decision": "No supersession or Honda-issued confirmation of 51220-SYY-010, 51220-TK6-A01 or former 51220-TF0-003 claimed from aftermarket references."
+    },
+    {
+      "subject": "51306-TM8-G01",
+      "decision": "FEBEST HSB-GP1F rear-versus-front placement conflict remains a block."
+    },
+    {
+      "subject": "51360-TF0-H03",
+      "decision": "HID restriction cannot be discarded; RA28051L remains conditional, MEYLE 31-16 050 0135 and SKF VKDS 823039 B not approved."
+    },
+    {
+      "subject": "BH28176/BH28136",
+      "decision": "Distinct rear beam bushes, not interchangeable, neither a complete axle beam."
+    },
+    {
+      "subject": "MC28004",
+      "decision": "Upper spring mount not lower OEM 52748-TF0-020."
+    }
+  ],
+  "gate": {
+    "independent_manufacturer_claim_verification": "NOT_COMPLETED_FOR_GEMINI_RECORDS",
+    "image_direct_urls_count": 0,
+    "image_native_dimension_verified": 0,
+    "publication_rights_verified": false,
+    "serial_fitment_verified": false,
+    "production_eligible": false,
+    "production_db_modified": false,
+    "paid_services": false,
+    "ci_run": false,
+    "deployment": false
+  },
+  "next_batch": {
+    "gpt2": "Front suspension callouts 11-15 only on existing worker research branch; preserve CP01 CP02 rear master unchanged.",
+    "gemini": "Only resolve evidence gaps with exact official catalogue part URLs for CB28011 BH28039 AB28153 AB28154 JB28112, priority HID-specific applicability and parent links. Stop after five, no new broad sweep."
+  }
+}
