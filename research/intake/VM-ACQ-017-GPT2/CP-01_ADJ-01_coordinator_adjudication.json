@@ -1,0 +1,29 @@
+{
+  "assignment_id": "VM-ACQ-017-GPT2",
+  "checkpoint": "CP-01-ADJ-01",
+  "created_utc": "2026-12-22",
+  "applies_to": "CP-01_GP2_rear_axle_TF91B2900.json",
+  "coordinator_adjudication": [
+    {
+      "subject": "42100-TF9-000 aftermarket cross-references",
+      "decision": "Axle bushes must not be classified as equivalent replacements for the complete axle beam.",
+      "implementation": "FEBEST HAB-FKR and YAMATO J54043AYMT remain rejected as complete-beam equivalents. Tenacity AAMHO1094 remains quarantined while identity is conflicted.",
+      "status": "adjudicated"
+    },
+    {
+      "subject": "46428-TF0-000 and 46429-TF0-000",
+      "decision": "Brake hose bracket inclusion in the axle beam package is conditional pending GP2-specific package evidence.",
+      "implementation": "Change relationship classification from included_component to assembly_sibling_pending_package_evidence. Do not infer included supply from generic Fit parts-site notes.",
+      "status": "adjudicated"
+    },
+    {
+      "subject": "52315-TF0-E02",
+      "decision": "Rear stabilizer rubber installation requirement remains pending supporting evidence.",
+      "implementation": "Change relationship classification from installation_requirement to assembly_sibling_pending_relationship_evidence. Preserve the description and catalogue callout; do not assert required installation or included supply.",
+      "status": "adjudicated"
+    }
+  ],
+  "evidence_policy": "This adjudication changes relationship/equivalence classifications only; it does not establish quantities, supersessions, or exact GP2-3121143 fitment.",
+  "production_changes": false,
+  "deployment_initiated": false
+}
