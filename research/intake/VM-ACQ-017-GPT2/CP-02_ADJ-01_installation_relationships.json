@@ -1,0 +1,29 @@
+{
+  "assignment_id": "VM-ACQ-017-GPT2",
+  "checkpoint": "CP-02-ADJ-01",
+  "created_utc": "2026-12-22",
+  "applies_to": "CP-02_GP2_rear_axle_refs_52748_90164.json",
+  "coordinator_adjudication": [
+    {
+      "subject": "52748-TF0-020 — RUBBER, RR. SPRING MOUNTING LOWER",
+      "decision": "Installation-requirement classification remains conditional until Honda GP2-specific installation/service evidence establishes the mounting relationship.",
+      "implementation": "Reclassify from installation_requirement to assembly_sibling_pending_relationship_evidence. Preserve catalogue identity and external quantity corroboration; do not assert installation necessity.",
+      "status": "adjudicated_conditional"
+    },
+    {
+      "subject": "90115-659-003 — NUT, SELF-LOCK, 8MM (CLINCH)",
+      "decision": "Installation-requirement classification remains conditional until the exact mating component/attachment location is evidenced.",
+      "implementation": "Reclassify from installation_requirement to assembly_sibling_pending_relationship_evidence. Preserve self-lock clinch-nut identity and quantity as family-level corroboration only.",
+      "status": "adjudicated_conditional"
+    },
+    {
+      "subject": "90164-TF8-000 — BOLT, FLANGE",
+      "decision": "Installation-requirement classification remains conditional until exact mating component and GP2 installation evidence are established.",
+      "implementation": "Reclassify from installation_requirement to assembly_sibling_pending_relationship_evidence. Do not infer interchange with 90164-SMG-E00.",
+      "status": "adjudicated_conditional"
+    }
+  ],
+  "evidence_policy": "This adjudication changes relationship classification only. It does not alter OEM identities, catalogue callouts, quantities, supersession status, aftermarket status or exact chassis fitment.",
+  "production_changes": false,
+  "deployment_initiated": false
+}
