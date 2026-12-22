@@ -1,0 +1,725 @@
+{
+  "schema_version": "1.0.0",
+  "assignment_id": "GEMINI-CONT-20261214-POST-QUOTA-CONTINUATION",
+  "task_id": "task-gemini-20261214T053000Z-a1b2c3",
+  "branch": "research/gemini-continuation-20261214",
+  "coordinated_prs": [
+    "#25",
+    "#23"
+  ],
+  "updated_at": "2026-12-16T16:28:00Z",
+  "status": "BATCH_3_COMPLETED_12_OF_12_VEHICLES_ZERO_DEFECT_8_AI_COMPONENTS_COMPLETE_BATCH_4_QUEUED_AFTER_20261221_1335_EAT",
+  "earliest_execution_window": {
+    "eat": "2026-12-21T13:35:00+03:00",
+    "utc": "2026-12-21T10:35:00Z",
+    "scheduler_note": "Weekly free Gemini image generation quota reached HTTP 429 RESOURCE_EXHAUSTED at 2026-12-16T16:22:39Z (~114h10m reset -> 2026-12-21T13:35:00+03:00). Zero retries performed; execute Batch 4 (MANN-HU815-2X + next 9 canonical PR #23 component classes) strictly after 2026-12-21T13:35:00+03:00.",
+    "quota_policy": "Free Gemini image generation quota only. Zero paid services. Zero generic placeholder substitutions. No production deployment."
+  },
+  "dds_vehicle_image_standard": {
+    "target_markets": [
+      "Kenya-relevant RHD",
+      "JDM",
+      "UK/ECE"
+    ],
+    "preserve_chassis_generation_body_exterior": true,
+    "background": "#FFFFFF",
+    "aspect_ratio": "4:3",
+    "width_px": 1600,
+    "height_px": 1200,
+    "format": "webp",
+    "perspective": "consistent front three-quarter left",
+    "no_registration_plates": true,
+    "no_people": true,
+    "no_watermarks": true,
+    "no_distorted_manufacturer_badges": true,
+    "explicit_ai_vehicle_reference_label_required": true,
+    "release_approval_policy": "Images with known specification defects MUST NOT be classified as release-approved; retain as PROVISIONAL_ACCEPTANCE_CANDIDATE pending correction and independent review.",
+    "paid_services_used": false
+  },
+  "post_reset_batch_2_vehicles_10_images": [
+    {
+      "batch_slot": 1,
+      "founder_priority": 1,
+      "canonical_model_id": "TOYOTA_LAND_CRUISER",
+      "generation_code": "FJA300",
+      "action": "GENERATE_NEW",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/toyota_land_cruiser_fja300__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-TOYOTA-LAND-CRUISER-FJA300",
+      "generation_brief": "Metallic silver 2022 Toyota Land Cruiser 300 FJA300 (JDM/UK-ECE RHD spec, steering wheel on right side, no US amber markers, non-GR-Sport VX/ZX 4-slat grille, crisp non-distorted emblem, smooth blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 2,
+      "founder_priority": 2,
+      "canonical_model_id": "LAND_ROVER_DISCOVERY",
+      "generation_code": "L462",
+      "action": "GENERATE_NEW",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/land_rover_discovery_l462__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-LAND-ROVER-DISCOVERY-L462",
+      "generation_brief": "Metallic silver 2018 Land Rover Discovery 5 L462 (UK/ECE RHD spec, steering wheel on right side, no US amber markers, sleek rounded L462 fascia, clean smooth hood without garbled lettering, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 3,
+      "founder_priority": 3,
+      "canonical_model_id": "NISSAN_X_TRAIL",
+      "generation_code": "NT32",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "DISTORTED_MANUFACTURER_BADGE_TEXT",
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/nissan_x_trail_nt32__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-NISSAN-X-TRAIL-NT32",
+      "generation_brief": "Metallic silver 2015 JDM Nissan X-Trail NT32 (T32 pre-facelift, RHD steering wheel on right side, crisp legible Nissan grille emblem or clean silver emblem bar with ZERO garbled lettering, no US amber markers, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 4,
+      "founder_priority": 4,
+      "canonical_model_id": "HONDA_FIT_SHUTTLE",
+      "generation_code": "GP2",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "EXTERIOR_ROOF_RAILS_DISCREPANCY",
+        "DISTORTED_FENDER_HYBRID_BADGE_MICROTEXT"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/honda_fit_shuttle_gp2__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-HONDA-FIT-SHUTTLE-GP2",
+      "generation_brief": "Metallic silver 2012 JDM Honda Fit Shuttle Hybrid GP2 (RHD steering wheel on right side, SMOOTH roof with NO roof rails, clean smooth front fender with NO distorted micro-text badge, translucent blue-tinted GP2 hybrid grille bar and blue-accented headlights, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 5,
+      "founder_priority": 5,
+      "canonical_model_id": "BMW_X5",
+      "generation_code": "E70",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "REGIONAL_US_AMBER_REFLECTOR_DISCREPANCY",
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/bmw_x5_e70__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-BMW-X5-E70",
+      "generation_brief": "Metallic silver 2009 BMW X5 E70 (UK/ECE/JDM RHD spec, steering wheel on right side, CLEAN front bumper with NO US amber side reflector, pre-LCI E70 kidney grille and high-mounted fogs, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 6,
+      "founder_priority": 5,
+      "canonical_model_id": "MERCEDES_BENZ_GLE",
+      "generation_code": "W166",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "REGIONAL_US_AMBER_HEADLIGHT_MARKER_DISCREPANCY",
+        "RHD_SPECIFICATION_DISCREPANCY",
+        "TRIM_AERO_VARIANCE_GLE_AMG_LINE_VS_63S"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/mercedes_benz_gle_w166__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-MERCEDES-BENZ-GLE-W166",
+      "generation_brief": "Metallic silver 2016 Mercedes-Benz GLE W166 5-door SUV (UK/ECE/JDM RHD spec, steering wheel on right side, CLEAN clear ECE LED headlights with NO US amber corner reflector, W166 forward-sloping C-pillar, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 7,
+      "founder_priority": 5,
+      "canonical_model_id": "SUBARU_FORESTER",
+      "generation_code": "SH5",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/subaru_forester_sh5__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-SUBARU-FORESTER-SH5",
+      "generation_brief": "Metallic silver 2009 JDM Subaru Forester SH5 (RHD steering wheel clearly on right side, naturally aspirated smooth hood without scoop, boxy 3rd-gen SH5 SUV, no US amber markers, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 8,
+      "founder_priority": 5,
+      "canonical_model_id": "BMW_X1",
+      "generation_code": "E84",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/bmw_x1_e84__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-BMW-X1-E84",
+      "generation_brief": "Metallic silver 2011 BMW X1 E84 sDrive18i (UK/ECE/JDM RHD spec, steering wheel on right side, no US amber markers, pre-LCI E84 fender repeater and black/silver lower front lip, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 9,
+      "founder_priority": 5,
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "generation_code": "S204",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/mercedes_benz_c_class_s204__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-MERCEDES-BENZ-C-CLASS-S204",
+      "generation_brief": "Metallic silver 2009 Mercedes-Benz C-Class Estate S204 5-door station wagon (UK/ECE/JDM RHD spec, steering wheel on right side, no US amber markers, pre-facelift S204 wagon roofline and roof rails, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 10,
+      "founder_priority": 5,
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "generation_code": "W203",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/mercedes_benz_c_class_w203__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-MERCEDES-BENZ-C-CLASS-W203",
+      "generation_brief": "Metallic silver 2005 Mercedes-Benz C-Class W203 facelift 4-door sedan (UK/ECE/JDM RHD spec, steering wheel on right side, no US amber markers, clear twin-oval peanut headlights and standing hood star, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    }
+  ],
+  "post_reset_batch_3_ze2_and_8_priority_components_10_images": [
+    {
+      "batch_slot": 1,
+      "founder_priority": 5,
+      "asset_class": "VEHICLE",
+      "canonical_model_id": "HONDA_INSIGHT",
+      "generation_code": "ZE2",
+      "action": "REGENERATE_FIX_DEFECTS",
+      "fixes_defects": [
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/honda_insight_ze2__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-HONDA-INSIGHT-ZE2",
+      "generation_brief": "Metallic silver 2010 JDM Honda Insight ZE2 5-door Kammback hybrid liftback (RHD steering wheel on right side, no US amber markers, narrow blue-accented headlights, blank plate-free bumper, pure #FFFFFF 4:3 front-left 3/4 studio view)."
+    },
+    {
+      "batch_slot": 2,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 1,
+      "canonical_component_id": "MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+      "pr23_photo_benchmark_id": "MANN-HU514X",
+      "documented_reference": "MANN HU 514 x",
+      "category": "FILTERS / ENGINE_OIL_FILTER",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_oil_filter_cartridge_hu514x__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-MANN-HU514X",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Cylindrical pleated paper cartridge engine oil filter element with solid dark molded end caps, open inner bore, and accompanying black rubber O-ring gasket set arranged neatly beside the element; pure #FFFFFF white background, 1000x1000 WebP, unbranded technical reference illustration (no invented brand text or markings).",
+      "evidence_supported_model_links": [
+        "MERCEDES_BENZ_C_CLASS (W203 C180 Kompressor / M271.946 candidate in PR #23; exact VIN data card unverified)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 3,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 2,
+      "canonical_component_id": "BLUEPRINT_ADBP750041_TIMING_CHAIN_BENCHMARK",
+      "pr23_photo_benchmark_id": "BLUEPRINT-ADBP750041",
+      "documented_reference": "Blue Print ADBP750041",
+      "category": "ENGINE / TIMING_CHAIN",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_timing_chain_adbp750041__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-BLUEPRINT-ADBP750041",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Precision metallic automotive timing chain assembly (articulated steel link chain loop laid cleanly in an oval/coiled studio presentation showing machined steel plates, pins, and rollers) on pure #FFFFFF white background; 1000x1000 WebP, unbranded technical reference illustration (no invented brand markings, no fabricated SKU fitment).",
+      "evidence_supported_model_links": [
+        "PR #23 photographic-library/source-manifest-20261214.json visual benchmark only; no fabricated model fitment asserted"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 4,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 3,
+      "canonical_component_id": "KYB_333495_FRONT_STRUT_BENCHMARK",
+      "pr23_photo_benchmark_id": "KYB-333495",
+      "documented_reference": "KYB 333495",
+      "category": "SUSPENSION / STRUT",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_suspension_strut_333495__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-KYB-333495",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Twin-tube gas-charged front MacPherson suspension strut damper in matte black painted steel body with welded lower coil-spring seat perch, lower steering-knuckle twin-bolt clevis bracket, brake-hose tab, and polished chrome piston rod with threaded upper mount stud; pure #FFFFFF white background, 1000x1000 WebP, unbranded technical reference illustration (no invented manufacturer stickers or markings).",
+      "evidence_supported_model_links": [
+        "PR #23 photographic-library/source-manifest-20261214.json visual benchmark only; no fabricated model fitment asserted"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 5,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 4,
+      "canonical_component_id": "BMW_X1_E84_OIL_FILTER_11427508969",
+      "pr23_photo_benchmark_id": "MANN-HU815-2X",
+      "documented_reference": "MANN HU 815/2 x (OE 11 42 7 508 969 candidate)",
+      "category": "FILTERS / ENGINE_OIL_FILTER",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_oil_filter_cartridge_hu815_2x__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-MANN-HU815-2X",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Compact cylindrical pleated engine oil filter cartridge element with molded black end caps, black rubber housing O-rings, and copper drain-plug crush washer laid beside the cartridge; pure #FFFFFF white background, 1000x1000 WebP, unbranded.",
+      "evidence_supported_model_links": [
+        "BMW_X1 (E84 18i N46B20A candidate in PR #23; N46B20B VIN caveat documented; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 6,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 5,
+      "canonical_component_id": "MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+      "pr23_photo_benchmark_id": "MANN-C3397",
+      "documented_reference": "MANN C 3397 (322 x 135 x 46 mm)",
+      "category": "FILTERS / ENGINE_AIR_FILTER",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_air_filter_panel_c3397__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-MANN-C3397",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Elongated rectangular pleated paper panel engine air filter proportioned to documented 322 x 135 x 46 mm geometry (~2.4:1 length-to-width ratio) with flexible molded orange/amber polyurethane perimeter sealing gasket and evenly spaced yellow-cream filter pleats; pure #FFFFFF white background, 1000x1000 WebP, unbranded.",
+      "evidence_supported_model_links": [
+        "MERCEDES_BENZ_GLE (W166 166.075 / M157.982 pair application candidate in PR #23; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 7,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 6,
+      "canonical_component_id": "MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+      "pr23_photo_benchmark_id": "MANN-CUK26028-2",
+      "documented_reference": "MANN CUK 26 028-2 (254 x 115 x 40 mm, 2-piece set)",
+      "category": "FILTERS / CABIN_AIR_FILTER",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_cabin_filter_carbon_set_cuk26028_2__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-MANN-CUK26028-2",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Matched pair (two rectangular panels) of activated-carbon dark charcoal-gray pleated cabin air filters proportioned to documented 254 x 115 x 40 mm geometry with rigid nonwoven side strips; arranged cleanly side-by-side at three-quarter isometric angle on pure #FFFFFF white background, 1000x1000 WebP, unbranded.",
+      "evidence_supported_model_links": [
+        "MERCEDES_BENZ_GLE (W166 166.075 / SA P21 conditional candidate in PR #23; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 8,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 7,
+      "canonical_component_id": "MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+      "pr23_photo_benchmark_id": "BREMBO-P50102N",
+      "documented_reference": "Brembo P50102N (Teves, WVA 25531/25532)",
+      "category": "BRAKE / FRONT_BRAKE_PAD_SET",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_front_brake_pad_set_p50102n__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-BREMBO-P50102N",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Four-piece heavy-duty front disc brake pad set (Teves/WVA 25531-25532 profile) showing chamfered ceramic friction blocks with center expansion slots, curved powder-coated dark steel backing plates, and top locating ears/clips; arranged neatly showing both friction face and backing plate on pure #FFFFFF white background, 1000x1000 WebP, completely unbranded.",
+      "evidence_supported_model_links": [
+        "MERCEDES_BENZ_GLE (W166 166.075 Teves / AMG Sports Package non-carbon-ceramic candidate in PR #23; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 9,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 8,
+      "canonical_component_id": "HONDA_FIT_SHUTTLE_GG7_SPARK_PLUG_DENSO_SKJ20DRM13",
+      "pr23_photo_benchmark_id": "DENSO-SKJ20DR-M13",
+      "documented_reference": "DENSO SKJ20DR-M13 (Honda OE 12290-RB1-004 candidate)",
+      "category": "IGNITION / SPARK_PLUG",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_spark_plug_iridium_skj20dr_m13__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-DENSO-SKJ20DR-M13",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Single precision iridium long-reach automotive spark plug displayed cleanly at a 45-degree diagonal angle showing ribbed gloss white ceramic insulator, nickel-plated hex shell, crush gasket washer, fine-pitch metal threads, and fine-wire center electrode with J-shaped ground strap; pure #FFFFFF white background, 1000x1000 WebP, completely unbranded (no text on ceramic).",
+      "evidence_supported_model_links": [
+        "HONDA_FIT_SHUTTLE (GG7 / L15A 2011+ candidate in PR #23; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 10,
+      "founder_priority": 7,
+      "asset_class": "COMPONENT",
+      "canonical_component_id": "CANONICAL_IGNITION_COIL_PENCIL_PR23",
+      "pr23_photo_benchmark_id": "BOSCH-0986221023",
+      "documented_reference": "Bosch 0986221023 (PR #23 photo benchmark)",
+      "category": "ELECTRICAL / IGNITION_COIL",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_ignition_coil_pencil_0986221023__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-BOSCH-0986221023",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Coil-on-plug pencil ignition coil with black molded upper connector housing, mounting ear, metallic/ribbed stem, and rubber spark-plug boot; pure #FFFFFF 1000x1000 WebP, unbranded.",
+      "evidence_supported_model_links": [
+        "Reusable canonical coil-on-plug reference across compatible PR #23 / 825-model records; fitment_verified: false"
+      ],
+      "fitment_verified": false
+    }
+  ],
+  "progressive_825_model_expansion_policy": {
+    "founder_priority": 7,
+    "batch_size": 10,
+    "reuse_rule": "Generate one canonical AI-reference illustration per distinct component geometry class and reuse across compatible models among the 110 PR #23 products and 825-model catalogue; never duplicate identical geometry unnecessarily and never imply verified SKU fitment.",
+    "disk_hygiene": "Compress to WebP, immediately delete raw JPGs after conversion, validate and commit/push each batch incrementally."
+  },
+  "checkpoint_id": "GEMINI-CONT-20261216-CP6",
+  "batch_2_execution_summary_20261216": {
+    "executed_at_utc": "2026-12-16T09:26:00Z",
+    "priority_1_fja300": "COMPLETED_ZERO_KNOWN_DEFECTS",
+    "priority_2_l462": "COMPLETED_ZERO_KNOWN_DEFECTS",
+    "priority_3_nt32": "PARTIALLY_COMPLETED_RHD_FIXED_BADGE_QUEUED_BATCH_3_SLOT_1",
+    "priority_4_gp2": "COMPLETED_ZERO_KNOWN_DEFECTS",
+    "priority_5_e70": "COMPLETED_ZERO_KNOWN_DEFECTS",
+    "priority_5_w166": "COMPLETED_ZERO_KNOWN_DEFECTS",
+    "priority_5_sh5": "COMPLETED_ZERO_KNOWN_DEFECTS",
+    "priority_5_e84": "COMPLETED_ZERO_KNOWN_DEFECTS",
+    "priority_5_ze2": "COMPLETED_ZERO_KNOWN_DEFECTS",
+    "priority_5_s204": "DEFERRED_TO_BATCH_3_SLOT_2_HTTP_429",
+    "priority_5_w203": "DEFERRED_TO_BATCH_3_SLOT_3_HTTP_429",
+    "vehicles_with_zero_known_defects": "9/12",
+    "remaining_non_info_vehicle_defects": 3
+  },
+  "post_reset_batch_3_remaining_3_vehicles_and_7_priority_components_10_images": [
+    {
+      "batch_slot": 1,
+      "founder_priority": 3,
+      "asset_class": "VEHICLE",
+      "canonical_model_id": "NISSAN_X_TRAIL",
+      "generation_code": "NT32",
+      "action": "EDIT_EXISTING_FIX_BADGE_SINGLE_SHOT",
+      "fixes_defects": [
+        "DISTORTED_MANUFACTURER_BADGE_TEXT"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/nissan_x_trail_nt32__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-NISSAN-X-TRAIL-NT32",
+      "generation_brief": "Edit existing RHD NT32 image in ONE single attempt: keep entire car, pure #FFFFFF background, and already-correct JDM RHD steering wheel identical; ONLY erase garbled 'HESAN' text from the horizontal chrome bar inside the grille circle so it is a clean solid smooth brushed chrome/silver emblem bar with ZERO lettering."
+    },
+    {
+      "batch_slot": 2,
+      "founder_priority": 5,
+      "asset_class": "VEHICLE",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "generation_code": "S204",
+      "action": "EDIT_EXISTING_FIX_RHD_SINGLE_SHOT",
+      "fixes_defects": [
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/mercedes_benz_c_class_s204__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-MERCEDES-BENZ-C-CLASS-S204",
+      "generation_brief": "Edit existing S204 Estate image in ONE single attempt: preserve exact metallic silver 2009 Mercedes-Benz C-Class Estate S204 exterior and pure #FFFFFF studio view; ONLY convert cabin interior from LHD to UK/ECE/JDM RHD (remove near-side steering wheel, place steering wheel and binnacle on far/right side of vehicle)."
+    },
+    {
+      "batch_slot": 3,
+      "founder_priority": 5,
+      "asset_class": "VEHICLE",
+      "canonical_model_id": "MERCEDES_BENZ_C_CLASS",
+      "generation_code": "W203",
+      "action": "EDIT_EXISTING_FIX_RHD_SINGLE_SHOT",
+      "fixes_defects": [
+        "RHD_SPECIFICATION_DISCREPANCY"
+      ],
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/vehicles-ai-reference/mercedes_benz_c_class_w203__front-3q__4x3__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-VEH-MERCEDES-BENZ-C-CLASS-W203",
+      "generation_brief": "Edit existing W203 Sedan image in ONE single attempt: preserve exact metallic silver 2005 Mercedes-Benz C-Class W203 facelift exterior and pure #FFFFFF studio view; ONLY convert cabin interior from LHD to UK/ECE/JDM RHD (remove near-side steering wheel, place steering wheel and binnacle on far/right side of vehicle)."
+    },
+    {
+      "batch_slot": 4,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 1,
+      "canonical_component_id": "MERCEDES_W203_C180K_OIL_FILTER_HU514X",
+      "pr23_photo_benchmark_id": "MANN-HU514X",
+      "documented_reference": "MANN HU 514 x",
+      "category": "FILTERS / ENGINE_OIL_FILTER",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_oil_filter_cartridge_hu514x__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-MANN-HU514X",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Cylindrical pleated paper cartridge engine oil filter element with solid dark molded end caps, open inner bore, and accompanying black rubber O-ring gasket set arranged neatly beside the element; pure #FFFFFF white background, 1000x1000 WebP, unbranded technical reference illustration (no invented brand text or markings).",
+      "evidence_supported_model_links": [
+        "MERCEDES_BENZ_C_CLASS (W203 C180 Kompressor / M271.946 candidate in PR #23; exact VIN data card unverified)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 5,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 2,
+      "canonical_component_id": "BLUEPRINT_ADBP750041_TIMING_CHAIN_BENCHMARK",
+      "pr23_photo_benchmark_id": "BLUEPRINT-ADBP750041",
+      "documented_reference": "Blue Print ADBP750041",
+      "category": "ENGINE / TIMING_CHAIN",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_timing_chain_adbp750041__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-BLUEPRINT-ADBP750041",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Precision metallic automotive timing chain assembly (articulated steel link chain loop laid cleanly in an oval/coiled studio presentation showing machined steel plates, pins, and rollers) on pure #FFFFFF white background; 1000x1000 WebP, unbranded technical reference illustration (no invented brand markings, no fabricated SKU fitment).",
+      "evidence_supported_model_links": [
+        "PR #23 photographic-library/source-manifest-20261214.json visual benchmark only; no fabricated model fitment asserted"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 6,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 3,
+      "canonical_component_id": "KYB_333495_FRONT_STRUT_BENCHMARK",
+      "pr23_photo_benchmark_id": "KYB-333495",
+      "documented_reference": "KYB 333495",
+      "category": "SUSPENSION / STRUT",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_suspension_strut_333495__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-KYB-333495",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Twin-tube gas-charged front MacPherson suspension strut damper in matte black painted steel body with welded lower coil-spring seat perch, lower steering-knuckle twin-bolt clevis bracket, brake-hose tab, and polished chrome piston rod with threaded upper mount stud; pure #FFFFFF white background, 1000x1000 WebP, unbranded technical reference illustration (no invented manufacturer stickers or markings).",
+      "evidence_supported_model_links": [
+        "PR #23 photographic-library/source-manifest-20261214.json visual benchmark only; no fabricated model fitment asserted"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 7,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 4,
+      "canonical_component_id": "BMW_X1_E84_OIL_FILTER_11427508969",
+      "pr23_photo_benchmark_id": "MANN-HU815-2X",
+      "documented_reference": "MANN HU 815/2 x (OE 11 42 7 508 969 candidate)",
+      "category": "FILTERS / ENGINE_OIL_FILTER",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_oil_filter_cartridge_hu815_2x__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-MANN-HU815-2X",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Compact cylindrical pleated engine oil filter cartridge element with molded black end caps, black rubber housing O-rings, and copper drain-plug crush washer laid beside the cartridge; pure #FFFFFF white background, 1000x1000 WebP, unbranded.",
+      "evidence_supported_model_links": [
+        "BMW_X1 (E84 18i N46B20A candidate in PR #23; N46B20B VIN caveat documented; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 8,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 5,
+      "canonical_component_id": "MERCEDES_W166_GLE63S_AIR_FILTER_C3397",
+      "pr23_photo_benchmark_id": "MANN-C3397",
+      "documented_reference": "MANN C 3397 (322 x 135 x 46 mm)",
+      "category": "FILTERS / ENGINE_AIR_FILTER",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_air_filter_panel_c3397__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-MANN-C3397",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Elongated rectangular pleated paper panel engine air filter proportioned to documented 322 x 135 x 46 mm geometry (~2.4:1 length-to-width ratio) with flexible molded orange/amber polyurethane perimeter sealing gasket and evenly spaced yellow-cream filter pleats; pure #FFFFFF white background, 1000x1000 WebP, unbranded.",
+      "evidence_supported_model_links": [
+        "MERCEDES_BENZ_GLE (W166 166.075 / M157.982 pair application candidate in PR #23; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 9,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 6,
+      "canonical_component_id": "MERCEDES_W166_GLE63S_CABIN_FILTER_CUK26028_2",
+      "pr23_photo_benchmark_id": "MANN-CUK26028-2",
+      "documented_reference": "MANN CUK 26 028-2 (254 x 115 x 40 mm, 2-piece set)",
+      "category": "FILTERS / CABIN_AIR_FILTER",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_cabin_filter_carbon_set_cuk26028_2__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-MANN-CUK26028-2",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Matched pair (two rectangular panels) of activated-carbon dark charcoal-gray pleated cabin air filters proportioned to documented 254 x 115 x 40 mm geometry with rigid nonwoven side strips; arranged cleanly side-by-side at three-quarter isometric angle on pure #FFFFFF white background, 1000x1000 WebP, unbranded.",
+      "evidence_supported_model_links": [
+        "MERCEDES_BENZ_GLE (W166 166.075 / SA P21 conditional candidate in PR #23; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 10,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 7,
+      "canonical_component_id": "MERCEDES_W166_GLE63S_FRONT_BRAKE_PAD_BREMBO_P50102N",
+      "pr23_photo_benchmark_id": "BREMBO-P50102N",
+      "documented_reference": "Brembo P50102N (Teves, WVA 25531/25532)",
+      "category": "BRAKE / FRONT_BRAKE_PAD_SET",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_front_brake_pad_set_p50102n__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-BREMBO-P50102N",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Four-piece heavy-duty front disc brake pad set (Teves/WVA 25531-25532 profile) showing chamfered ceramic friction blocks with center expansion slots, curved powder-coated dark steel backing plates, and top locating ears/clips; arranged neatly showing both friction face and backing plate on pure #FFFFFF white background, 1000x1000 WebP, completely unbranded.",
+      "evidence_supported_model_links": [
+        "MERCEDES_BENZ_GLE (W166 166.075 Teves / AMG Sports Package non-carbon-ceramic candidate in PR #23; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    }
+  ],
+  "post_reset_batch_4_8th_priority_component_and_priority_7_expansion_queue": [
+    {
+      "batch_slot": 1,
+      "founder_priority": 6,
+      "asset_class": "COMPONENT",
+      "priority_rank": 8,
+      "canonical_component_id": "HONDA_FIT_SHUTTLE_GG7_SPARK_PLUG_DENSO_SKJ20DRM13",
+      "pr23_photo_benchmark_id": "DENSO-SKJ20DR-M13",
+      "documented_reference": "DENSO SKJ20DR-M13 (Honda OE 12290-RB1-004 candidate)",
+      "category": "IGNITION / SPARK_PLUG",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_spark_plug_iridium_skj20dr_m13__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-DENSO-SKJ20DR-M13",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Single precision iridium long-reach automotive spark plug displayed cleanly at a 45-degree diagonal angle showing ribbed gloss white ceramic insulator, nickel-plated hex shell, crush gasket washer, fine-pitch metal threads, and fine-wire center electrode with J-shaped ground strap; pure #FFFFFF white background, 1000x1000 WebP, completely unbranded (no text on ceramic).",
+      "evidence_supported_model_links": [
+        "HONDA_FIT_SHUTTLE (GG7 / L15A 2011+ candidate in PR #23; fitment_verified: false)"
+      ],
+      "fitment_verified": false
+    },
+    {
+      "batch_slot": 2,
+      "founder_priority": 7,
+      "asset_class": "COMPONENT",
+      "canonical_component_id": "CANONICAL_IGNITION_COIL_PENCIL_PR23",
+      "pr23_photo_benchmark_id": "BOSCH-0986221023",
+      "documented_reference": "Bosch 0986221023 (PR #23 photo benchmark)",
+      "category": "ELECTRICAL / IGNITION_COIL",
+      "target_output_path": "enrichment/research/agent-inbox/task-gemini-20261214T053000Z-a1b2c3/assets/components-ai-reference/comp_ignition_coil_pencil_0986221023__1000x1000__ai-ref.webp",
+      "dds_asset_id": "VIS-AI-COMP-BOSCH-0986221023",
+      "spec": {
+        "width_px": 1000,
+        "height_px": 1000,
+        "aspect_ratio": "1:1",
+        "format": "webp",
+        "background": "#FFFFFF",
+        "no_invented_brand_markings": true
+      },
+      "documented_geometry_brief": "Coil-on-plug pencil ignition coil with black molded upper connector housing, mounting ear, metallic/ribbed stem, and rubber spark-plug boot; pure #FFFFFF 1000x1000 WebP, unbranded.",
+      "evidence_supported_model_links": [
+        "Reusable canonical coil-on-plug reference across compatible PR #23 / 825-model records; fitment_verified: false"
+      ],
+      "fitment_verified": false
+    }
+  ],
+  "batch_3_execution_summary_20261216": {
+    "executed_at_utc": "2026-12-16T16:28:00Z",
+    "vehicles_remediated": [
+      "NT32 (clean silver emblem bar + RHD)",
+      "S204 (RHD)",
+      "W203 (RHD)"
+    ],
+    "priority_vehicles_zero_defect_total": "12/12",
+    "ai_components_generated_1000x1000_webp": [
+      "MANN-HU514X",
+      "BLUEPRINT-ADBP750041",
+      "KYB-333495",
+      "MANN-C3397",
+      "MANN-CUK26028-2",
+      "BREMBO-P50102N",
+      "DENSO-SKJ20DR-M13",
+      "BOSCH-0986221023"
+    ],
+    "deferred_to_batch_4_slot_1_http_429": [
+      "MANN-HU815-2X"
+    ]
+  }
+}
