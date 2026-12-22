@@ -1,0 +1,75 @@
+{
+  "id": "DDS-VM-INFRA-CONSOLIDATION-001",
+  "date": "2026-12-22",
+  "state": "STAGING_ONLY",
+  "sources": [
+    {
+      "path": "research/intake/VM-ACQ-025-COORDINATOR/GP2_TWO_ASSEMBLY_ACCEPTANCE_GATE.json",
+      "blob": "e359902dcc86fa5ed736cf0a9e183da4614b9fcf"
+    },
+    {
+      "path": "research/intake/VM-ACQ-026/GP2_VERIFICATION_ASSET_QUEUE.json",
+      "blob": "d5281453ab6c02017c630b48e29a181fd1ba9eae"
+    },
+    {
+      "path": "research/intake/VM-ACQ-026/CP-01_JIKIU_independent_manufacturer_evidence.json",
+      "blob": "ac73db295eb33eb8c0cc6a9bb5f1e7713e6145ee"
+    },
+    {
+      "path": "research/intake/VM-ACQ-026/CP-02_knuckle_link_verification.json",
+      "blob": "c217ab4ba5b1959398779599aab6c136a854c2b2"
+    },
+    {
+      "path": "research/intake/VM-ACQ-026/CP-03_LS28110_visual_source_inspection.json",
+      "blob": "732868de799e08c65b4076589202779573d0de4f"
+    }
+  ],
+  "authority": {
+    "VinMerge": "canonical evidence and fitment",
+    "DDS": "marketplace inventory quotations and customer presentation",
+    "local_acquisition": "asset intake and validation"
+  },
+  "gp2": {
+    "unique_oem": 34,
+    "assembly_occurrences": 36,
+    "exact_chassis_verified": 0,
+    "approved_images": 0
+  },
+  "rules": {
+    "canonical_key": "manufacturer + normalized OEM reference",
+    "occurrence_key": "vehicle configuration + assembly + callout",
+    "required_quantity": "null unless target configuration evidence; URL parameters excluded; rear callouts 11/12 require re-adjudication",
+    "relationship_types": [
+      "INCLUDED_IN_SKU",
+      "ASSEMBLY_SIBLING",
+      "REQUIRED_FOR_INSTALLATION",
+      "SERVICE_COMPANION",
+      "CONDITIONAL_REPLACEMENT",
+      "EQUIVALENT_REPLACEMENT",
+      "SUPERSEDES",
+      "SUBCOMPONENT_OF"
+    ],
+    "asset": {
+      "product": "1000x1000 WebP pure white",
+      "diagram": "1600x1200 target",
+      "identity_and_rights_required": true
+    },
+    "publication_default": false
+  },
+  "audit": {
+    "available_ram_gb": 1.79,
+    "reserve_gb": 3,
+    "local_server_8080": false,
+    "registered_commands": 36,
+    "duplicate_integration_execute": true,
+    "remote_rate_limit": true
+  },
+  "next": [
+    "Inventory current local files and adapters without starting inference",
+    "Compare research branch against current main before any merge",
+    "Reconcile all enrichment checkpoints including unverified manufacturer claims",
+    "Build deterministic normalized staging import and validate",
+    "Test DDS integration locally before release approval"
+  ],
+  "production_changes": false
+}
