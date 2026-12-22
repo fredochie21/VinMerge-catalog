@@ -1,0 +1,135 @@
+{
+  "manifest_id": "VM-ACQ-025-COORDINATOR",
+  "checkpoint": "TWO_ASSEMBLY_CATALOGUE_RESEARCH_COMPLETION",
+  "created_utc": "2026-12-22",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "chassis": "GP2-3121143",
+    "catalogue_configuration": "DAA-GP2 LDA Hybrid Smart Japan AT",
+    "exact_chassis_serial_fitment": "NOT_VERIFIED"
+  },
+  "scope": {
+    "front": {
+      "assembly": "TF91B2700",
+      "callouts": 22,
+      "blob_sha": "f569b0ec912375931d7245c245dbe2dc4dfa8c7a",
+      "path": "research/intake/VM-ACQ-020-GPT2/FRONT_SUSPENSION_MASTER_EVIDENCE_REGISTER_TF91B2700.json"
+    },
+    "rear": {
+      "assembly": "TF91B2900",
+      "callouts": 14,
+      "blob_sha": "45a680ef9a016f9c4cfe21e597f6cdf60ce3a4e8",
+      "path": "research/intake/VM-ACQ-017-GPT2/REAR_AXLE_MASTER_EVIDENCE_REGISTER_TF91B2900.json"
+    },
+    "total_callout_occurrences": 36,
+    "unique_OEM_references": 34,
+    "research_coverage": "36/36",
+    "not_equivalent_to": "customer acceptance or exact chassis fitment"
+  },
+  "verified_CP05": {
+    "path": "research/intake/VM-ACQ-020-GPT2/CP-05_GP2_front_lower_arm_callouts_21_22.json",
+    "commit": "7d1f38407b9dce459ba49d13c5b5a50b86c9b43d",
+    "blob_sha": "17e04a97b1419310cbc13cec4aae4b8abfe7ecfc",
+    "callouts": [
+      {
+        "n": 21,
+        "oem": "95701-08018-08",
+        "quantity": null,
+        "restriction": "qty=4 in URL is a query parameter, not confirmed required quantity; mounting, grade, torque unknown"
+      },
+      {
+        "n": 22,
+        "oem": "91506-SZH-003",
+        "quantity": null,
+        "restriction": "qty=2 in URL is a query parameter, not confirmed required quantity; harness route and mounting unknown"
+      }
+    ]
+  },
+  "shared_OEM_occurrences": [
+    {
+      "oem": "95701-06012-08",
+      "front": {
+        "assembly": "TF91B2700",
+        "callout": 19,
+        "required_quantity": null
+      },
+      "rear": {
+        "assembly": "TF91B2900",
+        "callout": 11,
+        "recorded_quantity": 4,
+        "quantity_status": "rear GP2 catalogue search result quantity 4"
+      },
+      "rule": "Single canonical OEM SKU possible; each assembly occurrence has independent quantity, mating position and fitment evidence."
+    },
+    {
+      "oem": "91506-SZH-003",
+      "front": {
+        "assembly": "TF91B2700",
+        "callout": 22,
+        "required_quantity": null
+      },
+      "rear": {
+        "assembly": "TF91B2900",
+        "callout": 14,
+        "required_quantity": null
+      },
+      "rule": "Single canonical OEM SKU possible; preserve separate harness locations and routing uncertainties; do not infer same physical location."
+    }
+  ],
+  "preserved_restrictions": [
+    "LH 51360-TF0-H03 is an HID-restricted complete lower arm; do not substitute generic LH arm without HID-specific confirmation.",
+    "Independent ball joints, bushes and boots are subcomponents, not equivalent complete arms or beams.",
+    "Manufacturer cross-reference is not Honda-issued supersession evidence.",
+    "Package quantities, URL qty= parameters and other vehicle-family quantities must not populate GP2 required quantities.",
+    "No relationship automatically classified as INCLUDED_IN_SKU or REQUIRED_FOR_INSTALLATION without supporting package or repair evidence."
+  ],
+  "release_gates": [
+    {
+      "id": "G1",
+      "name": "Frame-specific fitment and restrictions",
+      "status": "FAIL_PENDING_VALIDATION"
+    },
+    {
+      "id": "G2",
+      "name": "Required quantities and installation interface",
+      "status": "PARTIAL_UNVERIFIED"
+    },
+    {
+      "id": "G3",
+      "name": "OEM supersession and aftermarket equivalence",
+      "status": "PARTIAL_CANDIDATES_ONLY"
+    },
+    {
+      "id": "G4",
+      "name": "Product-specific approved pure-white 1000x1000 WEBP images",
+      "status": "FAIL_NO_ACCEPTED_ASSETS"
+    },
+    {
+      "id": "G5",
+      "name": "Correct exploded diagram, callout identifiers and rights",
+      "status": "PENDING_ASSET_INSPECTION_AND_RIGHTS"
+    },
+    {
+      "id": "G6",
+      "name": "Marketplace inventory/quotation separation and customer end-to-end acceptance",
+      "status": "NOT_TESTED_AS_PART_OF_THIS_CHECKPOINT"
+    }
+  ],
+  "decision": {
+    "research_coverage_complete": true,
+    "publication_eligible": false,
+    "production_deployment_eligible": false,
+    "integration_readiness": "HOLD",
+    "next_phase": "Targeted chassis EPC verification, installation evidence and image asset rights/quality remediation; no broad new research until gap-led work is scoped."
+  },
+  "execution": {
+    "read_only_validation_completed": true,
+    "original_checkpoint_files_modified": false,
+    "research_only_new_file": true,
+    "ci_run": false,
+    "production_modified": false,
+    "paid_services": false,
+    "deployment": false
+  }
+}
