@@ -1,0 +1,157 @@
+{
+  "manifest_id": "VM-ACQ-021-COORDINATOR",
+  "checkpoint": "CP-01",
+  "date": "2026-12-22",
+  "type": "adjudication_not_manufacturer_catalogue_export",
+  "input_manifest": "VM-ACQ-021-GEMINI",
+  "baseline": "VM-ACQ-019-GEMINI",
+  "vehicle": {
+    "model": "Honda Fit Shuttle Hybrid",
+    "chassis": "GP2-3121143",
+    "exact_serial_fitment": "not_verified"
+  },
+  "verified_git_context": {
+    "front_checkpoint_commit": "20bc594d948ed964a6286ebbdd410f3645e743e4",
+    "front_checkpoint_blob_sha": "70c3fd76acff42e66062872801eb189252e6d8b1",
+    "rear_master_blob_sha": "45a680ef9a016f9c4cfe21e597f6cdf60ce3a4e8"
+  },
+  "source_scope": "Submitted Gemini CP-021 report; independent web verification of JIKIU claims not completed in this checkpoint",
+  "decisions": [
+    {
+      "sku": "JB28112",
+      "record_type": "named_manufacturer_sku_candidate",
+      "component": "BALL JOINT",
+      "relationship": "SUBCOMPONENT_OF",
+      "parent_skus": [
+        "RA28051R",
+        "RA28051L"
+      ],
+      "oem_ref_candidate": "51220-TF0-003",
+      "status": "research_candidate_pending_source_validation",
+      "published_dimensions_unverified": {
+        "thread": "M14x1.50",
+        "outer_diameter_mm": 36.35,
+        "overall_height_mm": 84,
+        "cone_size_mm": 17.7,
+        "cone_pitch": "1:8",
+        "mounting_height_mm": 53
+      },
+      "evidence_urls": [
+        "https://jikiu.jp/catalogue/608050",
+        "https://www.jikiu.jp/catalogue/10451326",
+        "https://jikiu.com/catalogue/573731"
+      ],
+      "restrictions": [
+        "Do not promote exact chassis GP2-3121143 fitment",
+        "Do not assume this subcomponent is separately supplied or required with an arm"
+      ]
+    },
+    {
+      "candidate_key": "UNEXPOSED_SUBASSEMBLY_BALL_JOINT_BOOT",
+      "record_type": "unresolved_subassembly_slot_not_product_sku",
+      "component": "BALL JOINT BOOT",
+      "status": "hold_pending_exact_sku",
+      "parent_skus": [
+        "RA28051R",
+        "RA28051L"
+      ],
+      "source_urls": [
+        "https://www.jikiu.jp/catalogue/10451326",
+        "https://jikiu.com/catalogue/573731"
+      ],
+      "restrictions": [
+        "Do not create manufacturer product record with placeholder SKU"
+      ]
+    },
+    {
+      "candidate_key": "UNEXPOSED_SUBASSEMBLY_FRONT_BUSH",
+      "record_type": "unresolved_subassembly_slot_not_product_sku",
+      "component": "BUSH, SUSPENSION (front)",
+      "status": "hold_pending_exact_sku",
+      "parent_skus": [
+        "RA28051R",
+        "RA28051L"
+      ],
+      "source_urls": [
+        "https://www.jikiu.jp/catalogue/10451326",
+        "https://jikiu.com/catalogue/573731"
+      ],
+      "restrictions": [
+        "Do not substitute known rear bush BH28139"
+      ]
+    },
+    {
+      "candidate_key": "UNEXPOSED_SUBASSEMBLY_ARM_BRACKET",
+      "record_type": "unresolved_subassembly_slot_not_product_sku",
+      "component": "ARM BRACKET",
+      "status": "hold_pending_exact_sku",
+      "parent_skus": [
+        "RA28051R",
+        "RA28051L"
+      ],
+      "source_urls": [
+        "https://www.jikiu.jp/catalogue/10451326",
+        "https://jikiu.com/catalogue/573731"
+      ],
+      "restrictions": [
+        "Do not create manufacturer product record with placeholder SKU"
+      ]
+    },
+    {
+      "sku": "BH28190",
+      "record_type": "named_manufacturer_sku_unlinked_candidate",
+      "component": "BUSH, SUSPENSION (rear position of front lower arm)",
+      "status": "hold_parent_and_gp2_fitment_unverified",
+      "relationship": "PENDING_PARENT_VERIFICATION",
+      "parent_skus": [],
+      "published_dimensions_unverified": {
+        "a_mm": 14.1,
+        "b_mm": 64.2,
+        "c_mm": 30,
+        "d_mm": 56
+      },
+      "source_urls": [
+        "https://jikiu.com/catalogue/633748"
+      ],
+      "restrictions": [
+        "Do not link to RA28051R or RA28051L",
+        "Do not merge with BH28139"
+      ]
+    },
+    {
+      "sku": "BH28139",
+      "record_type": "prior_checkpoint_identity_control",
+      "component": "Front lower arm rear bush",
+      "status": "preserved",
+      "relationship": "SUBCOMPONENT_OF_candidate",
+      "restriction": "Not a complete control arm"
+    },
+    {
+      "skus": [
+        "BH28176",
+        "BH28136"
+      ],
+      "record_type": "prior_checkpoint_identity_control",
+      "component": "Rear axle beam bushes",
+      "status": "distinct_identity_preserved",
+      "restriction": "No interchangeability assumed"
+    },
+    {
+      "sku": "MC28004",
+      "record_type": "prior_checkpoint_identity_control",
+      "component": "Upper spring mounting",
+      "status": "not_equivalent_to_52748-TF0-020",
+      "restriction": "Different position than lower rear spring mounting rubber"
+    }
+  ],
+  "gate": {
+    "approved_product_images": 0,
+    "manufacturer_reuse_rights": "not_verified",
+    "exact_chassis_fitment": "not_verified",
+    "production_eligible": false,
+    "production_db_modified": false,
+    "ci_requested": false,
+    "deploy_requested": false
+  },
+  "next_action": "Resolve exact JIKIU BB/BH/AB subassembly SKUs from official product pages; validate JB28112 identity and candidate fitment; continue OEM front lower arm callouts 6-10 independently"
+}
