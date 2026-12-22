@@ -1,0 +1,148 @@
+{
+  "assignment_id": "VM-ACQ-020-GPT2",
+  "checkpoint": "CP-05",
+  "date": "2026-12-22",
+  "branch": "research/vm-acq-020-gpt2-front-lower-arm-20261222",
+  "parent_commit": "ac1128f4c781cccfc59b6d995766a603aaa4f994",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "frame": "GP2-3121143",
+    "model_code": "DAA-GP2",
+    "engine": "LDA",
+    "grade": "HYBRID SMART",
+    "transmission": "AT",
+    "market": "Japan",
+    "configuration_applicability": "directly listed in GP2 configuration catalogue",
+    "exact_frame_fitment": "not independently verified"
+  },
+  "assembly": {
+    "code": "TF91B2700",
+    "description": "Front lower arm diagram group",
+    "catalogue_url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063"
+  },
+  "quantity_policy": "Only a required quantity explicitly supported for the target GP2 configuration is recorded as such. Search URL qty parameters, cart defaults, package quantities and other Honda application quantities are not GP2 required quantities.",
+  "mapping_validation": {
+    "source": "PartSouq GP2 DAA-GP2 catalogue",
+    "status": "verified_configuration_catalogue",
+    "callouts": [
+      {
+        "callout": 21,
+        "oem": "95701-08018-08",
+        "description": "BOLT, FLANGE, 8X18"
+      },
+      {
+        "callout": 22,
+        "oem": "91506-SZH-003",
+        "description": "CLIP, WIRE HARNESS"
+      }
+    ]
+  },
+  "records": [
+    {
+      "callout": 21,
+      "oem": "95701-08018-08",
+      "description": "BOLT, FLANGE, 8X18",
+      "identity": "Honda flange bolt; nominal dimensions 8 × 18 mm as stated in catalogue description.",
+      "position": "Front lower arm TF91B2700 diagram context; exact mating component and physical fastening location not identified by the accessible catalogue text.",
+      "quantity": {
+        "gp2_required": null,
+        "status": "not published/independently established from target GP2 catalogue; PartSouq item URL query qty=4 is not quantity evidence",
+        "package": null
+      },
+      "physical_relationship": {
+        "supported": "Installation fastener is listed as callout 21 in the GP2 front lower arm diagram.",
+        "unresolved": "No GP2-specific evidence identifies the component(s) it joins or the installation location."
+      },
+      "configuration_restrictions": [
+        "Directly listed in the DAA-GP2/LDA/HYBRID SMART/Japan/AT configuration catalogue at TF91B2700 callout 21.",
+        "Exact frame GP2-3121143 applicability remains unverified.",
+        "Do not infer thread pitch beyond the catalogue's 8X18 description, bolt grade, coating, torque, reuse policy or mating location.",
+        "Do not infer quantity from the PartSouq search URL qty=4 parameter or other Honda applications."
+      ],
+      "supersessions": {
+        "status": "none verified for the GP2-listed reference; no successor established",
+        "references": []
+      },
+      "aftermarket_equivalents": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 DAA-GP2 front lower arm callout 21 maps 957010801808 to BOLT, FLANGE, 8X18.",
+          "status": "direct_GP2_configuration_catalogue"
+        },
+        {
+          "url": "https://partsouq.com/en/search/all?q=957010801808&qty=4",
+          "supports": "PartSouq item page identifies Honda 957010801808 as BOLT, FLANGE, 8X18; qty=4 is a URL query parameter, not GP2 required-quantity evidence.",
+          "status": "secondary_identity_description_only_query_quantity_excluded"
+        }
+      ],
+      "verification_status": {
+        "oem_identity": "verified_GP2_configuration_catalogue",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_established",
+        "physical_relationship": "callout_role_as_fastener_supported_mating_location_unresolved",
+        "supersession": "none_verified",
+        "aftermarket": "none_verified"
+      }
+    },
+    {
+      "callout": 22,
+      "oem": "91506-SZH-003",
+      "description": "CLIP, WIRE HARNESS",
+      "identity": "Honda wire-harness retaining clip.",
+      "position": "Front lower arm TF91B2700 diagram context; exact side, routing path and attachment point are not established by accessible catalogue text.",
+      "quantity": {
+        "gp2_required": null,
+        "status": "not published/independently established from target GP2 catalogue; PartSouq item URL query qty=2 is not quantity evidence",
+        "package": null
+      },
+      "physical_relationship": {
+        "supported": "Wire-harness clip is listed as callout 22 in the GP2 front lower arm diagram.",
+        "unresolved": "No GP2-specific evidence identifies the harness retained, routing, attachment point, side or clip orientation."
+      },
+      "configuration_restrictions": [
+        "Directly listed in the DAA-GP2/LDA/HYBRID SMART/Japan/AT configuration catalogue at TF91B2700 callout 22.",
+        "Exact frame GP2-3121143 applicability remains unverified.",
+        "Do not infer ABS sensor harness routing or identify the retained harness from adjacent diagram callouts or other Honda models.",
+        "Do not infer quantity from the PartSouq search URL qty=2 parameter or other Honda applications."
+      ],
+      "supersessions": {
+        "status": "none verified",
+        "references": []
+      },
+      "aftermarket_equivalents": [],
+      "evidence": [
+        {
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=494&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "supports": "GP2 DAA-GP2 front lower arm callout 22 maps 91506SZH003 to CLIP, WIRE HARNESS.",
+          "status": "direct_GP2_configuration_catalogue"
+        },
+        {
+          "url": "https://partsouq.com/en/search/all?q=91506SZH003&qty=2",
+          "supports": "PartSouq suggested catalogue identifies Honda 91506-SZH-003 as CLIP, WIRE HARNESS; qty=2 is a URL query parameter and not required-quantity evidence.",
+          "status": "secondary_identity_description_only_query_quantity_excluded"
+        }
+      ],
+      "verification_status": {
+        "oem_identity": "verified_GP2_configuration_catalogue",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_established",
+        "physical_relationship": "clip_function_supported_exact_harness_route_and_attachment_unresolved",
+        "supersession": "none_verified",
+        "aftermarket": "none_verified"
+      }
+    }
+  ],
+  "unresolved_gaps": [
+    "No VIN/frame-specific Honda EPC result for GP2-3121143 was available; evidence supports configuration-level catalogue application only.",
+    "Callout 21 exact mating location, engineering specifications, torque, grade, coating, reuse policy and GP2 required quantity remain unknown.",
+    "Callout 22 exact harness identity, route, side, attachment point, orientation and GP2 required quantity remain unknown.",
+    "No verified Honda supersession or aftermarket equivalent established for either callout."
+  ],
+  "stop_condition": "TF91B2700 final two callouts 21–22 only; CP-05 complete.",
+  "production_changes": false,
+  "deployment": false,
+  "paid_services": false,
+  "ci": false
+}
