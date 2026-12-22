@@ -1,0 +1,232 @@
+{
+  "assignment_id": "VM-ACQ-017-GPT2",
+  "checkpoint": "CP-02",
+  "created_utc": "2026-12-22",
+  "branch": "research/vm-acq-017-gpt2-gp2-rear-axle-20261222",
+  "parent_checkpoint": "CP-01_GP2_rear_axle_TF91B2900.json",
+  "coordinator_adjudication_file": "research/intake/VM-ACQ-017-GPT2/CP-01_ADJ-01_coordinator_adjudication.json",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "chassis": "GP2-3121143",
+    "model_code": "DAA-GP2",
+    "engine": "LDA",
+    "architecture": "IMA hybrid",
+    "transmission": "AT",
+    "grade": "HYBRID SMART",
+    "configuration_status": "configuration_supported_by_GP2_catalogue",
+    "exact_chassis_status": "not_verified",
+    "restriction": "Catalogue application is model/configuration-level. No Honda VIN-specific EPC or chassis breakpoint evidence for GP2-3121143."
+  },
+  "assembly": {
+    "reference": "TF91B2900",
+    "description": "Rear axle",
+    "source": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+    "claim": "GP2 DAA-GP2 LDA Hybrid Smart catalogue lists the five new references at rear axle callouts 6–10."
+  },
+  "taxonomy": {
+    "assembly_sibling": "Separate item shown in the same assembly diagram; co-location does not prove inclusion or required installation.",
+    "installation_requirement": "Separate fastener or mounting/retention item with evidence of its installation function.",
+    "included_component": "Only when GP2-specific package or manufacturer evidence explicitly establishes supply included with parent assembly.",
+    "equivalent_replacement": "Only when exact OEM cross-reference and compatible application are independently supported."
+  },
+  "records": [
+    {
+      "oem": "52748-TF0-020",
+      "callout": 6,
+      "description": "RUBBER, RR. SPRING MOUNTING LOWER",
+      "quantity": 2,
+      "quantity_status": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "relationship": "installation_requirement",
+      "function": "Lower rear coil spring mounting isolator; catalogue description supports spring-mounting role, but installation relationship is inferred from component name and diagram, not a GP2 service procedure.",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "GP2 DAA-GP2 LDA Hybrid rear axle diagram lists this exact OEM reference.",
+        "Quantity 2 is shown in a Honda Jazz Hybrid 2012–2015 catalogue reproduction and in 2009/2012/2013 Honda Fit family rear axle listings; quantity is not exposed in the GP2 PartSouq extract.",
+        "YoshiParts lists the OEM item for Fit, Fit Shuttle, CR-Z and Insight families, but asks buyers to check frame-number compatibility; this is not exact GP2 chassis verification."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 6 identifies 52748TF0020 as RUBBER, RR. SPRING MOUNTING LOWER."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 52748-TF0-020 as lower rear spring mounting rubber with required quantity 2 across the displayed 2012–2015 hybrid catalogue years."
+        },
+        {
+          "source": "HondaPartsNow 2013 Fit rear axle",
+          "url": "https://www.hondapartsnow.com/parts-list/2013-honda-fit--5dr_sayama_plant-ka_5mt/chassis/rear_axle.html",
+          "claim": "Lists 52748-TF0-020 as lower rear spring mounting rubber and required quantity 2; this is non-GP2 Fit family evidence."
+        },
+        {
+          "source": "YoshiParts",
+          "url": "https://yoshiparts.com/parts/honda-52748TF0020",
+          "claim": "Identifies OEM 52748-TF0-020 as lower rear spring mounting rubber and lists Fit/Fit Shuttle/CR-Z/Insight families, while requiring frame-number compatibility checking."
+        }
+      ]
+    },
+    {
+      "oem": "57470-TF0-013",
+      "callout": 7,
+      "description": "SENSOR ASSY., R. RR.",
+      "position": "right rear",
+      "quantity": 1,
+      "quantity_status": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "relationship": "assembly_sibling",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "Right-rear position is explicit in the GP2 catalogue description.",
+        "Do not assume interchangeability with 57475-TF0-003; left/right are distinct OEM identities.",
+        "The catalogue description says sensor assembly but does not itself specify sensor technology or prove ABS/wheel-speed function.",
+        "Exact chassis serial GP2-3121143 remains unverified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 7 identifies 57470TF0013 as SENSOR ASSY., R. RR."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 57470-TF0-013 as right rear sensor assembly, required quantity 1 in displayed hybrid model years."
+        },
+        {
+          "source": "MegaZip Honda Jazz rear axle",
+          "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/honda/jazz-8559/ge8-17662/tf0a2yj8-545692/rear-axle-7063132",
+          "claim": "Lists 57470-TF0-013 as right rear sensor assembly in a 2009 Jazz L15A 5AT application; this is cross-model family evidence only."
+        }
+      ]
+    },
+    {
+      "oem": "57475-TF0-003",
+      "callout": 8,
+      "description": "SENSOR ASSY., L. RR.",
+      "position": "left rear",
+      "quantity": 1,
+      "quantity_status": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "relationship": "assembly_sibling",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "Left-rear position is explicit in the GP2 catalogue description.",
+        "Do not assume interchangeability with 57470-TF0-013; left/right are distinct OEM identities.",
+        "The catalogue description says sensor assembly but does not itself specify sensor technology or prove ABS/wheel-speed function.",
+        "Exact chassis serial GP2-3121143 remains unverified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 8 identifies 57475TF0003 as SENSOR ASSY., L. RR."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 57475-TF0-003 as left rear sensor assembly, required quantity 1 in displayed hybrid model years."
+        },
+        {
+          "source": "MegaZip Honda Jazz rear axle",
+          "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/honda/jazz-8559/ge8-17662/tf0a2yj8-545692/rear-axle-7063132",
+          "claim": "Lists 57475-TF0-003 as left rear sensor assembly in a 2009 Jazz L15A 5AT application; this is cross-model family evidence only."
+        }
+      ]
+    },
+    {
+      "oem": "90115-659-003",
+      "callout": 9,
+      "description": "NUT, SELF-LOCK, 8MM (CLINCH)",
+      "quantity": 2,
+      "quantity_status": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "relationship": "installation_requirement",
+      "installation_function": "Self-locking clinch nut; exact mating fastener and attachment location are not established by the accessible GP2 extract.",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "Exact OEM reference appears in GP2 rear axle callout 9.",
+        "Quantity 2 is shown in the Honda Jazz Hybrid 2012–2015 catalogue reproduction, not the accessible GP2 extract.",
+        "Do not infer thread pitch, prevailing torque specification or reuse policy from the part number alone.",
+        "Exact chassis serial GP2-3121143 remains unverified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 9 identifies 90115659003 as NUT, SELF-LOCK, 8MM (CLINCH)."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 90115-659-003 as an 8 mm self-locking clinch nut, required quantity 2 in displayed hybrid model years."
+        },
+        {
+          "source": "MegaZip Honda Jazz rear axle",
+          "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/honda/jazz-8559/ge8-17662/tf0a2yj8-545692/rear-axle-7063132",
+          "claim": "Lists the same OEM nut in a 2009 Jazz rear axle diagram; application is not GP2-specific."
+        }
+      ]
+    },
+    {
+      "oem": "90164-TF8-000",
+      "callout": 10,
+      "description": "BOLT, FLANGE",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "installation_requirement",
+      "installation_function": "Flange bolt shown in the GP2 rear axle diagram; exact mating component, bolt dimensions and torque are not stated in the accessible extract.",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "GP2-specific catalogue lists 90164TF8000 at rear axle callout 10.",
+        "Do not substitute 90164-SMG-E00: that different reference appears in other Fit/Jazz diagrams and no Honda supersession chain or interchange statement was found.",
+        "Do not infer bolt dimensions from the similar callout or another model's diagram.",
+        "Exact chassis serial GP2-3121143 remains unverified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 10 identifies 90164TF8000 as BOLT, FLANGE."
+        },
+        {
+          "source": "HondaPartsNow 2013 Fit rear axle",
+          "url": "https://www.hondapartsnow.com/parts-list/2013-honda-fit--5dr_sayama_plant-ka_5mt/chassis/rear_axle.html",
+          "claim": "A different 2013 Fit application lists 90164-SMG-E00 as a 14X128 flange bolt, required quantity 2; this is not evidence that it supersedes or replaces 90164-TF8-000."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 90164-SMG-E00 as a 14X128 flange bolt quantity 2 in the displayed hybrid catalogue, but does not list target 90164-TF8-000; retained only as a non-equivalence comparison."
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "No manufacturer-issued GP2-3121143 chassis breakpoint or VIN-specific Honda EPC evidence found.",
+    "GP2 PartSouq extract gives no quantities for these five references. Quantities 2/1/1/2 for 52748/57470/57475/90115 are corroborated by related Honda hybrid/Fit catalogues only and must not be marked exact-GP2 verified.",
+    "No Honda supersession chain verified for any CP-02 reference.",
+    "No aftermarket equivalent replacement verified for any CP-02 reference.",
+    "90164-TF8-000 is listed by the GP2 catalogue as a flange bolt without dimensions or quantity; other catalogues use 90164-SMG-E00. Relationship between these references is unknown.",
+    "The sensor assemblies are labelled right and left rear, but the accessible source does not specify sensor technology, electrical connector, harness interface or calibration details.",
+    "The exact attachment location and mating fastener for 90115-659-003 and 90164-TF8-000 remain unverified."
+  ],
+  "stop_condition": "Exactly five new OEM references researched. No sixth component opened.",
+  "production_changes": false,
+  "deployment_initiated": false,
+  "unnecessary_ci_execution": false
+}
