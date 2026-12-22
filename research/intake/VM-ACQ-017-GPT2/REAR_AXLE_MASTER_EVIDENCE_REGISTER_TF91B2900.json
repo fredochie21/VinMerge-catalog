@@ -1,0 +1,808 @@
+{
+  "assignment_id": "VM-ACQ-017-GPT2",
+  "artifact": "Rear axle master evidence register",
+  "created_utc": "2026-12-22",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Fit Shuttle Hybrid",
+    "chassis": "GP2-3121143",
+    "model_code": "DAA-GP2",
+    "engine": "LDA",
+    "architecture": "IMA hybrid",
+    "transmission": "AT",
+    "grade_evidence": "HYBRID SMART",
+    "fitment_status": "configuration_supported",
+    "exact_chassis_status": "not_verified",
+    "restriction": "Do not promote model-code catalogue applicability to exact-chassis fitment."
+  },
+  "assembly": {
+    "reference": "TF91B2900",
+    "description": "Rear axle",
+    "diagram_source": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+    "diagram_identity": "Honda Fit Shuttle Hybrid DAA-GP2 / LDA / HYBRID SMART / Japan / AT",
+    "exact_chassis_fitment": "not_verified"
+  },
+  "source_policy": {
+    "claim_level_statuses": [
+      "verified_configuration_catalogue",
+      "verified_part_description_and_catalogue_quantity",
+      "secondary_retailer_cross_reference",
+      "secondary_retailer_dimensions_not_GP2_validated",
+      "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "not_verified",
+      "conditional"
+    ],
+    "rule": "Every claim retains its own source URL and status. GP2 catalogue support is not exact chassis verification. Retailer supersession/replacement lists are not treated as Honda-issued supersession bulletins."
+  },
+  "relationship_adjudications": [
+    {
+      "checkpoint": "CP-01-ADJ-01",
+      "subject": "46428-TF0-000 and 46429-TF0-000",
+      "classification": "assembly_sibling_pending_package_evidence",
+      "decision": "Brake-hose bracket inclusion in the axle beam package remains conditional; do not infer included supply from generic Fit-family notes."
+    },
+    {
+      "checkpoint": "CP-01-ADJ-01",
+      "subject": "52315-TF0-E02",
+      "classification": "assembly_sibling_pending_relationship_evidence",
+      "decision": "Rear stabilizer rubber installation requirement remains conditional pending supporting evidence."
+    },
+    {
+      "checkpoint": "CP-02-ADJ-01",
+      "subject": "52748-TF0-020, 90115-659-003, 90164-TF8-000",
+      "classification": "assembly_sibling_pending_relationship_evidence",
+      "decision": "All installation-requirement classifications remain conditional until GP2-specific installation/mating-point evidence is available."
+    }
+  ],
+  "callout_coverage": {
+    "expected": 14,
+    "observed": 14,
+    "callouts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "complete": true,
+    "missing": [],
+    "duplicates": []
+  },
+  "records": [
+    {
+      "oem": "42100-TF9-000",
+      "callout": 1,
+      "description": "BEAM ASSY., RR. AXLE (rear axle beam assembly)",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "assembly_root",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [
+        {
+          "brand": "Tenacity",
+          "part_number": "AAMHO1094",
+          "status": "quarantined_conflicting_identity",
+          "claim": "Some seller/catalogue pages map AAMHO1094 and OE 42100-TF9-000 to a rear axle beam or beam bushing; other catalogues map the OE number to a rear axle bush. This does not establish an equivalent complete beam.",
+          "sources": [
+            "https://baza.drom.ru/g18634867743.html",
+            "https://www.autodoc.parts/car-parts/oem/42100tf9000",
+            "https://subarist.ru/catalog/index/saylentblok_rychaga_zadnego_42100_tf9_000_tenacity_aamho1094_balki_fit_gp1_fit_shuttle_gp2_insight_z/"
+          ]
+        },
+        {
+          "brand": "FEBEST",
+          "part_number": "HAB-FKR",
+          "status": "rejected_as_complete_beam_equivalent",
+          "claim": "AUTODOC lists HAB-FKR as an axle bush against 42100-TF9-000, not a complete axle beam.",
+          "sources": [
+            "https://www.autodoc.parts/car-parts/oem/42100tf9000"
+          ]
+        },
+        {
+          "brand": "YAMATO",
+          "part_number": "J54043AYMT",
+          "status": "rejected_as_complete_beam_equivalent",
+          "claim": "AUTODOC lists J54043AYMT as an axle bush against 42100-TF9-000, not a complete axle beam.",
+          "sources": [
+            "https://www.autodoc.parts/car-parts/oem/42100tf9000"
+          ]
+        }
+      ],
+      "configuration_restrictions": [
+        "GP2/DAA-GP2 LDA Hybrid catalogue applicability only; exact chassis serial not confirmed."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 1 is 42100TF9000, BEAM ASSY. RR. AXLE, in the DAA-GP2 LDA Hybrid Smart rear axle diagram."
+        },
+        {
+          "source": "Drom used-part listing",
+          "url": "https://baza.drom.ru/g18634867743.html",
+          "claim": "Seller identifies 42100-TF9-000 as a rear beam removed from Fit Shuttle GP2 LDA; listing says 2WD. Seller evidence only; not OEM confirmation."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_published_in_accessible_GP2_catalogue_extract",
+        "supersession": "none_verified",
+        "aftermarket": "not_verified"
+      }
+    },
+    {
+      "oem": "42115-TF0-G01",
+      "callout": 2,
+      "description": "DAMPER, RR. AXLE DYNAMIC",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "assembly_sibling",
+      "parent_assembly": "42100-TF9-000",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_cross_reference_found",
+      "configuration_restrictions": [
+        "Listed in DAA-GP2 LDA Hybrid rear axle diagram; exact chassis serial not confirmed."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 2 identifies 42115TF0G01 as DAMPER, RR. AXLE DYNAMIC."
+        },
+        {
+          "source": "Honda Fit Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/",
+          "claim": "The rear axle table also lists 42115-TF0-G01; however, nearby row text is misaligned in the extracted reproduction, so it is not used to override the GP2 EPC description."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_published_in_accessible_GP2_catalogue_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_cross_reference_found"
+      }
+    },
+    {
+      "oem": "46428-TF0-000",
+      "callout": 3,
+      "description": "BRACKET, R. RR. BRAKE HOSE",
+      "position": "right rear",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "assembly_sibling_pending_package_evidence",
+      "parent_assembly": "42100-TF9-000",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_aftermarket_equivalent_found",
+      "configuration_restrictions": [
+        "Right-hand rear brake-hose bracket; listed in DAA-GP2 LDA Hybrid rear axle diagram; exact chassis serial not confirmed."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 3 identifies 46428TF0000 as BRACKET, R. RR. BRAKE HOSE."
+        },
+        {
+          "source": "Honda Automotive Parts",
+          "url": "https://www.hondaautomotiveparts.com/v/2010/honda/fit/suspension--rear-suspension?assembly=1",
+          "claim": "Honda parts-site listing describes 46428-TF0-000 as the right axle beam bracket and explicitly notes 'Included with axle beam'; this inclusion statement is model-family evidence, not independently GP2-specific."
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/genuine/honda~bracket~46428-tf0-000.html",
+          "claim": "Identifies 46428-TF0-000 as right/passenger-side axle beam bracket."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_published_in_accessible_GP2_catalogue_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_aftermarket_equivalent_found"
+      }
+    },
+    {
+      "oem": "46429-TF0-000",
+      "callout": 4,
+      "description": "BRACKET, L. RR. BRAKE HOSE",
+      "position": "left rear",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "assembly_sibling_pending_package_evidence",
+      "parent_assembly": "42100-TF9-000",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_aftermarket_equivalent_found",
+      "configuration_restrictions": [
+        "Left-hand rear brake-hose bracket; listed in DAA-GP2 LDA Hybrid rear axle diagram; exact chassis serial not confirmed."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 4 identifies 46429TF0000 as BRACKET, L. RR. BRAKE HOSE."
+        },
+        {
+          "source": "Honda Automotive Parts",
+          "url": "https://www.hondaautomotiveparts.com/oem-parts/honda-axle-beam-bracket-46429tf0000",
+          "claim": "Identifies 46429-TF0-000 as left axle beam bracket and explicitly notes 'Included with axle beam'."
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/parts-list/2013-honda-fit--5dr_sayama_plant-ka_5mt/chassis/rear_axle.html",
+          "claim": "Lists 46429-TF0-000 as callout 4, left rear brake-hose bracket in a 2013 Fit rear axle diagram; not GP2-specific."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_published_in_accessible_GP2_catalogue_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_aftermarket_equivalent_found"
+      }
+    },
+    {
+      "oem": "52315-TF0-E02",
+      "callout": 5,
+      "description": "RUBBER, RR. STABILIZER",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "assembly_sibling_pending_relationship_evidence",
+      "installed_to": "rear axle/stabilizer interface",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_cross_reference_found",
+      "configuration_restrictions": [
+        "Listed in DAA-GP2 LDA Hybrid rear axle diagram; exact chassis serial not confirmed. Do not substitute 52315-TK6-010 without GP2-specific evidence."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 5 identifies 52315TF0E02 as RUBBER, RR. STABILIZER."
+        },
+        {
+          "source": "Parts-Honda UK",
+          "url": "https://www.parts-honda.uk/diagram/211963-rear-axle?machine_id=22782",
+          "claim": "Shows 52315-TF0-E02 in a rear axle diagram as rear stabilizer rubber; vehicle application shown is a different Honda model."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_published_in_accessible_GP2_catalogue_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_cross_reference_found"
+      }
+    },
+    {
+      "oem": "52748-TF0-020",
+      "callout": 6,
+      "description": "RUBBER, RR. SPRING MOUNTING LOWER",
+      "quantity": 2,
+      "quantity_status": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "relationship": "assembly_sibling_pending_relationship_evidence",
+      "function": "Lower rear coil spring mounting isolator; catalogue description supports spring-mounting role, but installation relationship is inferred from component name and diagram, not a GP2 service procedure.",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "GP2 DAA-GP2 LDA Hybrid rear axle diagram lists this exact OEM reference.",
+        "Quantity 2 is shown in a Honda Jazz Hybrid 2012–2015 catalogue reproduction and in 2009/2012/2013 Honda Fit family rear axle listings; quantity is not exposed in the GP2 PartSouq extract.",
+        "YoshiParts lists the OEM item for Fit, Fit Shuttle, CR-Z and Insight families, but asks buyers to check frame-number compatibility; this is not exact GP2 chassis verification."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 6 identifies 52748TF0020 as RUBBER, RR. SPRING MOUNTING LOWER."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 52748-TF0-020 as lower rear spring mounting rubber with required quantity 2 across the displayed 2012–2015 hybrid catalogue years."
+        },
+        {
+          "source": "HondaPartsNow 2013 Fit rear axle",
+          "url": "https://www.hondapartsnow.com/parts-list/2013-honda-fit--5dr_sayama_plant-ka_5mt/chassis/rear_axle.html",
+          "claim": "Lists 52748-TF0-020 as lower rear spring mounting rubber and required quantity 2; this is non-GP2 Fit family evidence."
+        },
+        {
+          "source": "YoshiParts",
+          "url": "https://yoshiparts.com/parts/honda-52748TF0020",
+          "claim": "Identifies OEM 52748-TF0-020 as lower rear spring mounting rubber and lists Fit/Fit Shuttle/CR-Z/Insight families, while requiring frame-number compatibility checking."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_equivalent_replacement_established"
+      }
+    },
+    {
+      "oem": "57470-TF0-013",
+      "callout": 7,
+      "description": "SENSOR ASSY., R. RR.",
+      "position": "right rear",
+      "quantity": 1,
+      "quantity_status": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "relationship": "assembly_sibling",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "Right-rear position is explicit in the GP2 catalogue description.",
+        "Do not assume interchangeability with 57475-TF0-003; left/right are distinct OEM identities.",
+        "The catalogue description says sensor assembly but does not itself specify sensor technology or prove ABS/wheel-speed function.",
+        "Exact chassis serial GP2-3121143 remains unverified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 7 identifies 57470TF0013 as SENSOR ASSY., R. RR."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 57470-TF0-013 as right rear sensor assembly, required quantity 1 in displayed hybrid model years."
+        },
+        {
+          "source": "MegaZip Honda Jazz rear axle",
+          "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/honda/jazz-8559/ge8-17662/tf0a2yj8-545692/rear-axle-7063132",
+          "claim": "Lists 57470-TF0-013 as right rear sensor assembly in a 2009 Jazz L15A 5AT application; this is cross-model family evidence only."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_equivalent_replacement_established"
+      }
+    },
+    {
+      "oem": "57475-TF0-003",
+      "callout": 8,
+      "description": "SENSOR ASSY., L. RR.",
+      "position": "left rear",
+      "quantity": 1,
+      "quantity_status": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "relationship": "assembly_sibling",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "Left-rear position is explicit in the GP2 catalogue description.",
+        "Do not assume interchangeability with 57470-TF0-013; left/right are distinct OEM identities.",
+        "The catalogue description says sensor assembly but does not itself specify sensor technology or prove ABS/wheel-speed function.",
+        "Exact chassis serial GP2-3121143 remains unverified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 8 identifies 57475TF0003 as SENSOR ASSY., L. RR."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 57475-TF0-003 as left rear sensor assembly, required quantity 1 in displayed hybrid model years."
+        },
+        {
+          "source": "MegaZip Honda Jazz rear axle",
+          "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/honda/jazz-8559/ge8-17662/tf0a2yj8-545692/rear-axle-7063132",
+          "claim": "Lists 57475-TF0-003 as left rear sensor assembly in a 2009 Jazz L15A 5AT application; this is cross-model family evidence only."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_equivalent_replacement_established"
+      }
+    },
+    {
+      "oem": "90115-659-003",
+      "callout": 9,
+      "description": "NUT, SELF-LOCK, 8MM (CLINCH)",
+      "quantity": 2,
+      "quantity_status": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+      "relationship": "assembly_sibling_pending_relationship_evidence",
+      "installation_function": "Self-locking clinch nut; exact mating fastener and attachment location are not established by the accessible GP2 extract.",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "Exact OEM reference appears in GP2 rear axle callout 9.",
+        "Quantity 2 is shown in the Honda Jazz Hybrid 2012–2015 catalogue reproduction, not the accessible GP2 extract.",
+        "Do not infer thread pitch, prevailing torque specification or reuse policy from the part number alone.",
+        "Exact chassis serial GP2-3121143 remains unverified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 9 identifies 90115659003 as NUT, SELF-LOCK, 8MM (CLINCH)."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 90115-659-003 as an 8 mm self-locking clinch nut, required quantity 2 in displayed hybrid model years."
+        },
+        {
+          "source": "MegaZip Honda Jazz rear axle",
+          "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/honda/jazz-8559/ge8-17662/tf0a2yj8-545692/rear-axle-7063132",
+          "claim": "Lists the same OEM nut in a 2009 Jazz rear axle diagram; application is not GP2-specific."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "corroborated_in_Honda_hybrid_catalogue_family_not_confirmed_by_GP2_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_equivalent_replacement_established"
+      }
+    },
+    {
+      "oem": "90164-TF8-000",
+      "callout": 10,
+      "description": "BOLT, FLANGE",
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "relationship": "assembly_sibling_pending_relationship_evidence",
+      "installation_function": "Flange bolt shown in the GP2 rear axle diagram; exact mating component, bolt dimensions and torque are not stated in the accessible extract.",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_equivalent_replacement_established",
+      "configuration_restrictions": [
+        "GP2-specific catalogue lists 90164TF8000 at rear axle callout 10.",
+        "Do not substitute 90164-SMG-E00: that different reference appears in other Fit/Jazz diagrams and no Honda supersession chain or interchange statement was found.",
+        "Do not infer bolt dimensions from the similar callout or another model's diagram.",
+        "Exact chassis serial GP2-3121143 remains unverified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Rear axle callout 10 identifies 90164TF8000 as BOLT, FLANGE."
+        },
+        {
+          "source": "HondaPartsNow 2013 Fit rear axle",
+          "url": "https://www.hondapartsnow.com/parts-list/2013-honda-fit--5dr_sayama_plant-ka_5mt/chassis/rear_axle.html",
+          "claim": "A different 2013 Fit application lists 90164-SMG-E00 as a 14X128 flange bolt, required quantity 2; this is not evidence that it supersedes or replaces 90164-TF8-000."
+        },
+        {
+          "source": "Honda Jazz Hybrid catalogue reproduction",
+          "url": "https://fliphtml5.com/yeqpr/hnbn/jazz_hybrid_-_2012_-_2015/216/",
+          "claim": "Lists 90164-SMG-E00 as a 14X128 flange bolt quantity 2 in the displayed hybrid catalogue, but does not list target 90164-TF8-000; retained only as a non-equivalence comparison."
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "recorded_in_prior_checkpoint",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_published_in_accessible_GP2_catalogue_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_equivalent_replacement_established"
+      }
+    },
+    {
+      "oem": "95701-06012-08",
+      "callout": 11,
+      "description": "BOLT, FLANGE, 6X12",
+      "dimensions": {
+        "nominal": "M6 × 12 mm",
+        "status": "catalogue_description_supported"
+      },
+      "quantity": 4,
+      "quantity_status": "GP2_catalogue_search_result_quantity_4",
+      "position": "Rear axle diagram callout 11; exact physical fastening point not established from available diagram text.",
+      "relationship": "assembly_sibling_pending_mating_location_evidence",
+      "supersessions": [
+        {
+          "reference": "95700-06012-08",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-06012-08.html"
+        },
+        {
+          "reference": "95700-06012-0B",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-06012-08.html"
+        },
+        {
+          "reference": "95701-06012-18",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-06012-08.html"
+        },
+        {
+          "reference": "91582-371-980",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-06012-08.html"
+        },
+        {
+          "reference": "95900-06012-08",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-06012-08.html"
+        }
+      ],
+      "supersession_status": "retailer_cross_reference_only_not_verified_against_Honda_supersession_bulletin",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_non_OE_equivalent_found",
+      "configuration_restrictions": [
+        "Listed in GP2 DAA-GP2 LDA Hybrid Smart rear axle diagram at callout 11.",
+        "Quantity 4 is exposed by PartSouq's part-number lookup linked from the GP2 catalogue; this is stronger than family-only corroboration but not VIN-specific EPC validation.",
+        "Do not assume the bolt's exact mating component, torque, coating or reuse policy."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 11 maps 957010601208 to BOLT, FLANGE, 6X12 in the target GP2 rear axle diagram.",
+          "status": "verified_configuration_catalogue"
+        },
+        {
+          "source": "PartSouq OEM lookup",
+          "url": "https://partsouq.com/en/search/all?q=957010601208&qty=4",
+          "claim": "PartSouq identifies BOLT, FLANGE, 6X12 and lookup query quantity 4.",
+          "status": "verified_part_description_and_catalogue_quantity"
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-06012-08.html",
+          "claim": "Retailer describes flange bolt 6X12 and lists historical/replaced references.",
+          "status": "secondary_retailer_cross_reference"
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "verified_in_GP2_configuration_catalogue",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "GP2_catalogue_search_result_quantity_4",
+        "supersession": "retailer_cross_reference_only_not_verified_against_Honda_supersession_bulletin",
+        "aftermarket": "no_verified_non_OE_equivalent_found"
+      }
+    },
+    {
+      "oem": "95701-10020-08",
+      "callout": 12,
+      "description": "BOLT, FLANGE, 10X20",
+      "dimensions": {
+        "nominal": "M10 × 20 mm",
+        "status": "catalogue_description_supported"
+      },
+      "quantity": 2,
+      "quantity_status": "GP2_catalogue_search_result_quantity_2",
+      "position": "Rear axle diagram callout 12; exact physical fastening point not established from available diagram text.",
+      "relationship": "assembly_sibling_pending_mating_location_evidence",
+      "supersessions": [
+        {
+          "reference": "95700-10020-08",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-10020-08.html"
+        },
+        {
+          "reference": "95800-10020-08",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-10020-08.html"
+        },
+        {
+          "reference": "95900-10020-08",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-10020-08.html"
+        },
+        {
+          "reference": "95701-10020-18",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-10020-08.html"
+        },
+        {
+          "reference": "90025-SE0-000",
+          "status": "retailer_lists_as_replaced_by_current_reference",
+          "source": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-10020-08.html"
+        }
+      ],
+      "supersession_status": "retailer_cross_reference_only_not_verified_against_Honda_supersession_bulletin",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_non_OE_equivalent_found",
+      "configuration_restrictions": [
+        "Listed in GP2 DAA-GP2 LDA Hybrid Smart rear axle diagram at callout 12.",
+        "Quantity 2 is exposed by PartSouq's part-number lookup linked from the GP2 catalogue.",
+        "Do not infer torque or exact mating location from nominal dimensions."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 12 maps 957011002008 to BOLT, FLANGE, 10X20 in the target GP2 rear axle diagram.",
+          "status": "verified_configuration_catalogue"
+        },
+        {
+          "source": "PartSouq OEM lookup",
+          "url": "https://partsouq.com/en/search/all?q=957011002008&qty=2",
+          "claim": "PartSouq identifies BOLT, FLANGE, 10X20 and lookup query quantity 2.",
+          "status": "verified_part_description_and_catalogue_quantity"
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/genuine/honda~bolt~flange~95701-10020-08.html",
+          "claim": "Retailer describes flange bolt 10X20 and lists historical/replaced references.",
+          "status": "secondary_retailer_cross_reference"
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "verified_in_GP2_configuration_catalogue",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "GP2_catalogue_search_result_quantity_2",
+        "supersession": "retailer_cross_reference_only_not_verified_against_Honda_supersession_bulletin",
+        "aftermarket": "no_verified_non_OE_equivalent_found"
+      }
+    },
+    {
+      "oem": "91506-SNA-003",
+      "callout": 13,
+      "description": "CLIP, HARNESS BAND",
+      "colour": "Dark blue (PartSouq suggested catalogue text); exact GP2 colour applicability not independently established.",
+      "dimensions": null,
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "position": "Rear axle diagram callout 13; exact harness routing/attachment point not identified.",
+      "relationship": "assembly_sibling_pending_harness_routing_evidence",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_non_OE_equivalent_found",
+      "configuration_restrictions": [
+        "Exact reference listed in target GP2 rear axle diagram.",
+        "Do not assume clip retains a particular sensor harness until the GP2 diagram image or service routing procedure is reviewed.",
+        "No GP2-specific clip dimensions or quantity verified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 13 identifies 91506SNA003 as CLIP, HARNESS BAND.",
+          "status": "verified_configuration_catalogue"
+        },
+        {
+          "source": "PartSouq OEM lookup",
+          "url": "https://partsouq.com/en/search/all?q=91506SNA003&qty=1",
+          "claim": "Suggested catalogue identifies Honda 91506-SNA-003 as CLIP, HARNESS BAND; no quantity assertion taken from the default qty=1 query parameter.",
+          "status": "verified_identity_secondary_lookup"
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "verified_in_GP2_configuration_catalogue",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_published_in_accessible_GP2_catalogue_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_non_OE_equivalent_found"
+      }
+    },
+    {
+      "oem": "91506-SZH-003",
+      "callout": 14,
+      "description": "CLIP, WIRE HARNESS",
+      "dimensions": null,
+      "quantity": null,
+      "quantity_status": "not_published_in_accessible_GP2_catalogue_extract",
+      "position": "Rear axle diagram callout 14; exact side and harness routing/attachment point not established by GP2 catalogue text.",
+      "relationship": "assembly_sibling_pending_harness_routing_evidence",
+      "supersessions": [],
+      "supersession_status": "none_verified",
+      "aftermarket": [],
+      "aftermarket_status": "no_verified_non_OE_equivalent_found",
+      "configuration_restrictions": [
+        "Exact reference listed in target GP2 rear axle diagram.",
+        "Do not assign right/left or wheel-speed-sensor harness function from other model diagrams.",
+        "No GP2-specific clip dimensions or quantity verified."
+      ],
+      "evidence": [
+        {
+          "source": "PartSouq GP2 catalogue",
+          "url": "https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=503&q=&ssd=%24DRcYX1ZaWnIABAZZUk8DTUZ1WE1aUhMlTUxVRlRfVnRxO1cHbXNtQlFDTlMSAx9ECxU%24&vid=371063",
+          "claim": "Callout 14 identifies 91506SZH003 as CLIP, WIRE HARNESS.",
+          "status": "verified_configuration_catalogue"
+        },
+        {
+          "source": "PartSouq OEM lookup",
+          "url": "https://partsouq.com/en/search/all?q=91506SZH003&qty=1",
+          "claim": "Suggested catalogue identifies Honda 91506-SZH-003 as CLIP, WIRE HARNESS; default qty=1 query parameter is not treated as required quantity.",
+          "status": "verified_identity_secondary_lookup"
+        },
+        {
+          "source": "HondaPartsNow",
+          "url": "https://www.hondapartsnow.com/genuine/honda~clip~wire~harness~91506-szh-003.html",
+          "claim": "Retailer gives clip dimensions 1.1 x 0.6 x 0.4 inches for the listed part, but these are not a GP2 fitment/dimensional drawing.",
+          "status": "secondary_retailer_dimensions_not_GP2_validated"
+        }
+      ],
+      "claim_verification": {
+        "oem_identity": "verified_in_GP2_configuration_catalogue",
+        "exact_chassis_fitment": "not_verified",
+        "quantity": "not_published_in_accessible_GP2_catalogue_extract",
+        "supersession": "none_verified",
+        "aftermarket": "no_verified_non_OE_equivalent_found"
+      }
+    }
+  ],
+  "aftermarket_identity_controls": [
+    {
+      "oem": "42100-TF9-000",
+      "brand": "FEBEST",
+      "part_number": "HAB-FKR",
+      "classification": "axle_bush_subcomponent_not_complete_beam_equivalent",
+      "status": "rejected_as_complete_beam_equivalent",
+      "source": "https://www.autodoc.parts/car-parts/oem/42100tf9000"
+    },
+    {
+      "oem": "42100-TF9-000",
+      "brand": "YAMATO",
+      "part_number": "J54043AYMT",
+      "classification": "axle_bush_subcomponent_not_complete_beam_equivalent",
+      "status": "rejected_as_complete_beam_equivalent",
+      "source": "https://www.autodoc.parts/car-parts/oem/42100tf9000"
+    },
+    {
+      "oem": "42100-TF9-000",
+      "brand": "Tenacity",
+      "part_number": "AAMHO1094",
+      "classification": "identity_conflicted_beam_vs_bush",
+      "status": "quarantined_do_not_treat_as_complete_beam_equivalent",
+      "sources": [
+        "https://baza.drom.ru/g18634867743.html",
+        "https://www.autodoc.parts/car-parts/oem/42100tf9000",
+        "https://subarist.ru/catalog/index/saylentblok_rychaga_zadnego_42100_tf9_000_tenacity_aamho1094_balki_fit_gp1_fit_shuttle_gp2_insight_z/"
+      ]
+    },
+    {
+      "oem": "All CP-03 references",
+      "brand": null,
+      "part_number": null,
+      "classification": "no verified non-OE equivalent",
+      "status": "none_established"
+    }
+  ],
+  "unresolved_evidence_gaps": [
+    "No Honda VIN-specific EPC/chassis-number breakpoint evidence for GP2-3121143.",
+    "CP-01 accessible GP2 catalogue extract does not expose quantities for callouts 1–5.",
+    "CP-02 quantities 2/1/1/2 for callouts 6–9 are family-level corroboration only; callout 10 quantity is unknown.",
+    "CP-03 clips 91506-SNA-003 and 91506-SZH-003 have no verified GP2 quantity, engineering dimensions or exact routing/attachment location.",
+    "CP-03 flange bolt mating positions and torque specifications remain unknown.",
+    "Retailer-published historical replacement lists for 95701-06012-08 and 95701-10020-08 are secondary cross-references, not verified Honda-issued supersession bulletins.",
+    "No supersession chain verified for CP-01, CP-02, or either CP-03 clip.",
+    "No aftermarket replacement equivalence verified for CP-02 or CP-03; do not use shared model-family listing alone.",
+    "Tenacity AAMHO1094 remains identity-conflicted; FEBEST HAB-FKR and YAMATO J54043AYMT are axle bushes and cannot be treated as complete axle beam replacements.",
+    "Right/left rear sensor labels are established for callouts 7 and 8, but sensor technology/function and connector details are not established.",
+    "Exact physical relationships for spring rubber, stabilizer rubber, fasteners and harness clips require GP2 diagram image/service procedure evidence."
+  ],
+  "stop_condition": "Rear axle TF91B2900 callouts 1–14 only. Front suspension not researched.",
+  "production_changes": false,
+  "deployment_initiated": false,
+  "paid_services": false,
+  "ci_executed": false
+}
