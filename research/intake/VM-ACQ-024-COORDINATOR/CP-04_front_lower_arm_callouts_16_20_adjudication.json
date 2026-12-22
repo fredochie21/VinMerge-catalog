@@ -1,0 +1,163 @@
+{
+  "manifest_id": "VM-ACQ-024-COORDINATOR",
+  "checkpoint": "CP-04",
+  "created_utc": "2026-12-22",
+  "vehicle": {
+    "model": "Honda Fit Shuttle Hybrid",
+    "chassis": "GP2-3121143",
+    "configuration": "DAA-GP2 LDA Hybrid Smart Japan AT",
+    "serial_fitment": "NOT_VERIFIED"
+  },
+  "assembly": {
+    "code": "TF91B2700",
+    "name": "Front lower arm",
+    "coverage": {
+      "researched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "pending": [
+        21,
+        22
+      ]
+    }
+  },
+  "verified_sources": [
+    {
+      "checkpoint": "front_CP01",
+      "sha": "70c3fd76acff42e66062872801eb189252e6d8b1"
+    },
+    {
+      "checkpoint": "front_CP02",
+      "sha": "88778e0a738c56f74236091a6d09cdc6fbdeb495"
+    },
+    {
+      "checkpoint": "front_CP03",
+      "sha": "b18c10471d1a682bbbee5303fc0133d1d3edf404"
+    },
+    {
+      "checkpoint": "front_CP04",
+      "sha": "79e9026ccf37f65e683584b116740c4d98d0b8ae",
+      "commit": "ac1128f4c781cccfc59b6d995766a603aaa4f994"
+    },
+    {
+      "checkpoint": "rear_axle_master",
+      "sha": "45a680ef9a016f9c4cfe21e597f6cdf60ce3a4e8"
+    }
+  ],
+  "decisions": [
+    {
+      "callout": 16,
+      "oem": "90306-SB2-013",
+      "description": "Self-lock nut, 10mm clinch",
+      "status": "GP2_CONFIGURATION_CANDIDATE",
+      "replacement": {
+        "sku": "90212-SA5-003",
+        "status": "SECONDARY_RETAILER_LEAD_NOT_GP2_EPC_VERIFIED"
+      },
+      "gp2_required_quantity": null,
+      "relationship": "ASSEMBLY_SIBLING_PENDING_MATING_EVIDENCE",
+      "gates": [
+        "No automatic equivalence",
+        "No generic 10mm substitution"
+      ]
+    },
+    {
+      "callout": 17,
+      "oem": "90363-S3V-A01",
+      "description": "Castle nut, 14mm",
+      "status": "GP2_CONFIGURATION_CANDIDATE",
+      "gp2_required_quantity": null,
+      "relationship": "ASSEMBLY_SIBLING_PENDING_MATING_EVIDENCE",
+      "gates": [
+        "Possible ball joint fastening link not GP2 service verified",
+        "No torque/reuse assumptions"
+      ]
+    },
+    {
+      "callout": 18,
+      "oem": "90701-SKC-003",
+      "description": "Split pin, M14",
+      "status": "GP2_CONFIGURATION_CANDIDATE",
+      "gp2_required_quantity": null,
+      "relationship": "ASSEMBLY_SIBLING_PENDING_MATING_EVIDENCE",
+      "gates": [
+        "Possible pairing with castle nut not confirmed by GP2 workshop procedure",
+        "No assumed required quantity"
+      ]
+    },
+    {
+      "callout": 19,
+      "oem": "95701-06012-08",
+      "description": "Flange bolt, 6x12",
+      "status": "GP2_CONFIGURATION_CANDIDATE",
+      "gp2_required_quantity": null,
+      "relationship": "ASSEMBLY_SIBLING_PENDING_MATING_EVIDENCE",
+      "gates": [
+        "Shared OEM SKU with rear axle callout 11; keep distinct assembly-context relationship",
+        "Rear axle quantity four does not transfer to front",
+        "No Honda-issued successor established"
+      ]
+    },
+    {
+      "callout": 20,
+      "oem": "95701-08016-08",
+      "description": "Flange bolt, 8x16",
+      "status": "GP2_CONFIGURATION_CANDIDATE",
+      "gp2_required_quantity": null,
+      "relationship": "ASSEMBLY_SIBLING_PENDING_MATING_EVIDENCE",
+      "gates": [
+        "8x14 shown as alternate is not evidence of interchangeability",
+        "Historical retailer cross-refs not manufacturer-issued successor evidence"
+      ]
+    }
+  ],
+  "coverage": {
+    "front_researched": 20,
+    "front_total": 22,
+    "rear_researched": 14,
+    "rear_total": 14,
+    "combined_researched": 34,
+    "combined_total": 36
+  },
+  "gates": {
+    "exact_chassis_fitment": false,
+    "explicit_GP2_required_quantities_CP04": false,
+    "installation_torques": false,
+    "retailer_replacement_approved": false,
+    "verified_aftermarket_CP04": false,
+    "approved_images": 0,
+    "publication_rights_verified": false,
+    "production_eligible": false
+  },
+  "next_scope": {
+    "gpt2": "Finish TF91B2700 front lower arm callouts 21-22 only. Check exact catalogue references, specs, quantities, assembly relations, claim URLs; preserve CP01-04 and rear master blobs. Commit CP05 separately, fetch and validate. Do not deploy.",
+    "coordinator": "After CP05, consolidate all 22 front records with claim-level status and compare dual-assembly 95701-06012-08 context. Do not promote to serial fitment without evidence."
+  },
+  "changes": {
+    "research_only": true,
+    "original_records_modified": false,
+    "production_modified": false,
+    "ci_run": false,
+    "deployed": false,
+    "paid_services": false
+  }
+}
