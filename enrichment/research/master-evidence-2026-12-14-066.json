@@ -1,0 +1,516 @@
+{
+  "batch_id": "MASTER-EVIDENCE-2026-12-14-066",
+  "collected_on": "2026-12-14",
+  "baseline_lfs_sha256": "21a46da56c155f904be93b2062c09a2df2a667b307efd98c16862fe50faf0969",
+  "scope": "OEM Japan owner-manual fluid and pressure references for two of the twelve DDS priority sample families (Nissan X-Trail T32/NT32 MR20DD, Toyota Land Cruiser 300 FJA300W/VJA300W), adding only maintenance categories not already covered by the 923 reconciled records",
+  "production_eligible": false,
+  "notes": [
+    "Review-only research batch. Does not modify the frozen 825-model Git LFS master and does not approve production maintenance, fitment or imagery.",
+    "Every value below is transcribed from a Japanese-market owner manual table. Capacities are owner-manual reference quantities (規定量 / 参考値), not routine drain-and-refill quantities or dry-fill values. Confirm exact grade, equipment and OEM service procedure before any commercial use.",
+    "No existing maintenance record was duplicated. NISSAN_X_TRAIL already carries an ENGINE_OIL_REFILL_REFERENCE of 3.6 L / 3.8 L (batch 031, archived T32 service manual); the owner-manual engine-oil table publishes the same 3.6 / 3.8 figures and is therefore recorded here only as corroboration in the reconciliation report, not as a second record.",
+    "Tyre sizes and cold pressures for the Land Cruiser 300 are included because the existing TAS approval record (batch 027, approval 3TA724) carries sizing data but no placard pressures.",
+    "Not covered in this pass: Honda GG7/GG8/GP2/ZE2, Mercedes-Benz W203/S204/W166, Land Rover L462, BMW E84/E70. Those Japanese owner manuals are published only as CID-encoded PDFs that yield no extractable text, and the manufacturer manual portals for Mercedes-Benz, BMW and Land Rover returned HTTP 403, HTTP 000 or a VIN-gated document API. See the batch 066 reconciliation report for the per-family gap statement."
+  ],
+  "sources": {
+    "nissan-xtrail-t32-om-jp": {
+      "publisher": "Nissan",
+      "url": "https://www.nissan.co.jp/OPTIONAL-PARTS/SMARTPHONE_OM/X-TRAIL_1403/VEHICLE/t32j130619-9aeaffcd-6cde-40b0-b619-fbc86f4e26e6_1_ja.html",
+      "locator": "Nissan X-TRAIL (T32) Japanese-market owner manual, 交換油脂類 (fluid and lubricant capacities) page, document id t32j130619; engine-oil, CVT, rear differential, transfer, brake-fluid, coolant and washer tables",
+      "kind": "OEM_OWNER_MANUAL"
+    },
+    "toyota-landcruiser-2404-cv": {
+      "publisher": "Toyota",
+      "url": "https://manual.toyota.jp/landcruiser/mm/2404/cv/ja_JP/contents/vhch08se010401.php",
+      "locator": "LAND CRUISER 2024-04 owner manual, メンテナンスデータ（指定燃料・オイル量など）, engine oil / radiator / automatic transmission / differential / transfer / power steering / brake / washer / tyre tables for VJA300W V35A-FTS and FJA300W F33A-FTV",
+      "kind": "OEM_OWNER_MANUAL"
+    }
+  },
+  "profiles": [
+    {
+      "profile_key": "OEM-JP-NISSAN_X_TRAIL-NT32-066",
+      "canonical_model_id_candidate": "NISSAN_X_TRAIL",
+      "frame_prefix": "NT32",
+      "model": "Nissan X-Trail",
+      "market": "JP",
+      "document_scope": "Japanese-market X-TRAIL (T32) owner-manual fluid capacities, document id t32j130619 (MR20DD petrol, CVT, 2WD and 4WD)",
+      "engine": "MR20DD",
+      "fuel": "petrol",
+      "drive": "2WD / 4WD",
+      "transmission": "CVT",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "nissan-xtrail-t32-om-jp"
+      ],
+      "claims": {
+        "frame_codes": [
+          "NT32"
+        ],
+        "displacement_l": 2.0,
+        "documented_engine": "MR20DD"
+      },
+      "notes": "Scoped to Japanese-market T32 X-TRAIL with MR20DD and CVT. Rear-differential and transfer rows apply to 4WD only. Do not apply to T31/TNT31 (QR25DE), to hybrid variants or to e-4ORCE, and do not transfer Japanese capacities to other markets without a market-specific manual.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-VJA300W-066",
+      "canonical_model_id_candidate": "TOYOTA_LAND_CRUISER",
+      "frame_prefix": "VJA300W",
+      "model": "Toyota Land Cruiser 300 (petrol)",
+      "market": "JP",
+      "document_scope": "LAND CRUISER 2024-04 owner-manual maintenance data, VJA300W V35A-FTS 3.5L petrol 4WD",
+      "engine": "V35A-FTS",
+      "fuel": "petrol",
+      "drive": "4WD",
+      "transmission": "Automatic transmission (Toyota ATF WS)",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-landcruiser-2404-cv"
+      ],
+      "claims": {
+        "frame_codes": [
+          "VJA300W"
+        ],
+        "displacement_l": 3.5,
+        "documented_engine": "V35A-FTS"
+      },
+      "notes": "300-series petrol Land Cruiser only. Do not apply to FJA300W diesel, to the 200-series (URJ202/UZJ202) or to 70-series models.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-FJA300W-066",
+      "canonical_model_id_candidate": "TOYOTA_LAND_CRUISER",
+      "frame_prefix": "FJA300W",
+      "model": "Toyota Land Cruiser 300 (diesel)",
+      "market": "JP",
+      "document_scope": "LAND CRUISER 2024-04 owner-manual maintenance data, FJA300W F33A-FTV 3.3L diesel 4WD",
+      "engine": "F33A-FTV",
+      "fuel": "diesel",
+      "drive": "4WD",
+      "transmission": "Automatic transmission (Toyota ATF WS)",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-landcruiser-2404-cv"
+      ],
+      "claims": {
+        "frame_codes": [
+          "FJA300W"
+        ],
+        "displacement_l": 3.3,
+        "documented_engine": "F33A-FTV"
+      },
+      "notes": "DDS family chassis:TOYOTA/FJA300 maps to this profile. 300-series diesel only; do not apply to VJA300W petrol, 200-series or 70-series models. AdBlue consumption and DPF service are out of scope of this batch.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    },
+    {
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-LC300-SHARED-066",
+      "canonical_model_id_candidate": "TOYOTA_LAND_CRUISER",
+      "frame_prefix": "FJA300W+VJA300W",
+      "model": "Toyota Land Cruiser 300 (chassis-wide tables)",
+      "market": "JP",
+      "document_scope": "LAND CRUISER 2024-04 owner-manual maintenance data, tables published chassis-wide without an engine split (differential, transfer, power steering, brake fluid, washer, tyre)",
+      "engine": "F33A-FTV / V35A-FTS",
+      "fuel": "diesel / petrol",
+      "drive": "4WD",
+      "transmission": "Automatic transmission",
+      "scope_level": "DOCUMENTED_CONFIGURATION",
+      "source_ids": [
+        "toyota-landcruiser-2404-cv"
+      ],
+      "claims": {
+        "frame_codes": [
+          "FJA300W",
+          "VJA300W"
+        ],
+        "documented_engines": [
+          "F33A-FTV",
+          "V35A-FTS"
+        ]
+      },
+      "notes": "These rows appear in the owner manual as a single chassis-wide table, so they are recorded once under this shared profile instead of being duplicated per engine. Chrome/model-year trim differences (diff lock, LSD, 18-inch vs 20-inch wheels) remain grade-dependent.",
+      "source_fact_status": "DOCUMENTED",
+      "publication_status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "exact_serial": null,
+      "exact_build_date": null,
+      "exact_trim": null
+    }
+  ],
+  "fitments": [],
+  "maintenance": [
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "OEM-JP-NISSAN_X_TRAIL-NT32-066",
+      "category": "CVT_FLUID_REFERENCE",
+      "source_id": "nissan-xtrail-t32-om-jp",
+      "source_locator": "交換油脂類, CVTフルード row (適用: 全車)",
+      "market": "JP",
+      "frame_codes": [
+        "NT32"
+      ],
+      "engine": "MR20DD",
+      "recommended_specification": "Nissan Genuine CVT Fluid NS-3",
+      "reference_capacity_l": 7.9,
+      "service_condition": "Owner-manual reference quantity (規定量), all vehicles; not a drain-and-refill quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Manual warns that any fluid other than Genuine CVT Fluid NS-3 can damage the transmission. Confirm exact transmission and OEM level-check procedure before service use."
+    },
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "OEM-JP-NISSAN_X_TRAIL-NT32-066",
+      "category": "DIFFERENTIAL_FLUID_CAPACITY_REFERENCE",
+      "source_id": "nissan-xtrail-t32-om-jp",
+      "source_locator": "交換油脂類, リヤディファレンシャルオイル row (適用: 4WD)",
+      "market": "JP",
+      "frame_codes": [
+        "NT32"
+      ],
+      "engine": "MR20DD",
+      "position": "rear",
+      "recommended_specification": "Nissan Genuine Differential Oil Hypoid Super (API GL-5, SAE 80W-90)",
+      "capacity_l": 0.55,
+      "service_condition": "Owner-manual reference quantity; 4WD vehicles only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Rear differential only; the T32 table lists no front differential row. Confirm axle type and fill/level procedure."
+    },
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "OEM-JP-NISSAN_X_TRAIL-NT32-066",
+      "category": "TRANSFER_FLUID_CAPACITY_REFERENCE",
+      "source_id": "nissan-xtrail-t32-om-jp",
+      "source_locator": "交換油脂類, トランスファーオイル row (適用: 4WD)",
+      "market": "JP",
+      "frame_codes": [
+        "NT32"
+      ],
+      "engine": "MR20DD",
+      "recommended_specification": "Nissan Genuine Differential Oil Hypoid Super (API GL-5, SAE 80W-90)",
+      "capacity_l": 0.31,
+      "service_condition": "Owner-manual reference quantity; 4WD vehicles only",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Same specified lubricant as the rear differential. Confirm transfer type and OEM fill procedure."
+    },
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "OEM-JP-NISSAN_X_TRAIL-NT32-066",
+      "category": "BRAKE_FLUID_SPECIFICATION_REFERENCE",
+      "source_id": "nissan-xtrail-t32-om-jp",
+      "source_locator": "交換油脂類, ブレーキフルード row (適用: 全車, 規定量: —)",
+      "market": "JP",
+      "frame_codes": [
+        "NT32"
+      ],
+      "engine": "MR20DD",
+      "recommended_specification": "Nissan Genuine Brake Fluid No.2500 (DOT3)",
+      "capacity_l": null,
+      "service_condition": "Specification only; the owner manual publishes no capacity for this item",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Specification row only. Do not infer a fill volume; use the OEM bleed procedure and reservoir level."
+    },
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "OEM-JP-NISSAN_X_TRAIL-NT32-066",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "nissan-xtrail-t32-om-jp",
+      "source_locator": "交換油脂類, 冷却水 row (適用: 全車, 規定量: 8.6, 注記4: リザーバータンクMAX 0.85 l を含む)",
+      "market": "JP",
+      "frame_codes": [
+        "NT32"
+      ],
+      "engine": "MR20DD",
+      "recommended_specification": "Nissan Genuine Super Long Life Coolant (engine coolant)",
+      "capacity_l": 8.6,
+      "includes_reservoir_max_l": 0.85,
+      "service_condition": "Owner-manual reference quantity including 0.85 L reservoir MAX level",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Manual prohibits adding leak-stop or other additives. Confirm coolant type and dilution for the target market."
+    },
+    {
+      "model_id": "NISSAN_X_TRAIL",
+      "profile_key": "OEM-JP-NISSAN_X_TRAIL-NT32-066",
+      "category": "WASHER_FLUID_CAPACITY_REFERENCE",
+      "source_id": "nissan-xtrail-t32-om-jp",
+      "source_locator": "交換油脂類, ウォッシャー液 row (適用: 全車)",
+      "market": "JP",
+      "frame_codes": [
+        "NT32"
+      ],
+      "engine": "MR20DD",
+      "recommended_specification": "Nissan Genuine Window Washer Fluid; adjust concentration to ambient temperature",
+      "capacity_l": 5.0,
+      "service_condition": "Owner-manual reference quantity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm washer reservoir variant (with/without headlamp washer) before quoting a fill quantity."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-VJA300W-066",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, エンジンオイル ガソリン車 table (VJA300W, V35A-FTS)",
+      "market": "JP",
+      "frame_codes": [
+        "VJA300W"
+      ],
+      "engine": "V35A-FTS",
+      "recommended_specification": "Toyota Genuine Motor Oil SP 0W-20 (API SP/RC, ILSAC GF-6A, SAE 0W-20); suitable alternative Toyota Genuine Motor Oil SN 5W-30 (API SN/RC, SAE 5W-30)",
+      "oil_only_l": 7.0,
+      "oil_and_filter_l": 7.3,
+      "service_condition": "Reference capacity; check level with the dipstick 5+ minutes after warming up and stopping the engine",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Petrol 300-series only. Confirm exact grade, market and commercial reuse rights before release."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-VJA300W-066",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, ラジエーター ガソリン車 table (engine 12.4 / 14.6 by rear air-conditioning, intercooler 3.8)",
+      "market": "JP",
+      "frame_codes": [
+        "VJA300W"
+      ],
+      "engine": "V35A-FTS",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant (30% concentration freeze protection -12 C, 50% concentration -35 C)",
+      "capacity_l": 12.4,
+      "capacity_with_rear_air_conditioning_l": 14.6,
+      "intercooler_capacity_l": 3.8,
+      "service_condition": "Reference capacity; engine volume depends on rear air-conditioning equipment",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Two engine volumes are published for this engine (rear A/C not fitted 12.4 L, fitted 14.6 L). Confirm vehicle equipment before quoting."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-VJA300W-066",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, オートマチックトランスミッション ガソリン車 table",
+      "market": "JP",
+      "frame_codes": [
+        "VJA300W"
+      ],
+      "engine": "V35A-FTS",
+      "recommended_specification": "Toyota Genuine ATF WS",
+      "reference_capacity_l": 11.4,
+      "service_condition": "Reference capacity, not a routine drain/refill quantity; the manual directs transmission service to a Toyota dealer",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not substitute non-WS fluid. Confirm the exact transmission and OEM service procedure."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-FJA300W-066",
+      "category": "ENGINE_OIL_REFILL_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, エンジンオイル ディーゼル車 table (FJA300W, F33A-FTV)",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W"
+      ],
+      "engine": "F33A-FTV",
+      "recommended_specification": "Toyota Genuine Motor Oil C5 0W-20 (ACEA C5, SAE 0W-20); suitable alternatives Toyota Genuine Motor Oil DL-1 0W-30 and DL-1 5W-30 (JASO DL-1)",
+      "oil_only_l": 6.2,
+      "oil_and_filter_l": 6.6,
+      "service_condition": "Reference capacity; check level with the dipstick 5+ minutes after warming up and stopping the engine",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Diesel 300-series only. DPF/AdBlue related service items are not covered here."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-FJA300W-066",
+      "category": "COOLANT_CAPACITY_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, ラジエーター ディーゼル車 table (engine 16.0, intercooler 4.0)",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W"
+      ],
+      "engine": "F33A-FTV",
+      "recommended_specification": "Toyota Genuine Super Long Life Coolant (30% concentration freeze protection -12 C, 50% concentration -35 C)",
+      "capacity_l": 16.0,
+      "intercooler_capacity_l": 4.0,
+      "service_condition": "Reference capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "The diesel table publishes a single engine volume without the rear air-conditioning split shown for petrol."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-FJA300W-066",
+      "category": "AUTOMATIC_TRANSMISSION_CAPACITY_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, オートマチックトランスミッション ディーゼル車 table",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W"
+      ],
+      "engine": "F33A-FTV",
+      "recommended_specification": "Toyota Genuine ATF WS",
+      "reference_capacity_l": 12.5,
+      "service_condition": "Reference capacity, not a routine drain/refill quantity; the manual directs transmission service to a Toyota dealer",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Do not substitute non-WS fluid. Confirm the exact transmission and OEM service procedure."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-LC300-SHARED-066",
+      "category": "DIFFERENTIAL_FLUID_CAPACITY_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, ディファレンシャル table (フロント: デフロック非装着車 1.16 / 装着車 1.32; リヤ: デフロック・LSD非装着車 5.45 / デフロック装着車 5.18 / LSD装着車 5.25)",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W",
+        "VJA300W"
+      ],
+      "engine": "F33A-FTV / V35A-FTS",
+      "front_recommended_specification": "Toyota Genuine Differential Gear Oil LT (API GL-5, SAE 75W-85)",
+      "front_capacity_l": 1.16,
+      "front_capacity_with_diff_lock_l": 1.32,
+      "rear_recommended_specification": "Toyota Genuine Differential Gear Oil LT (API GL-5, SAE 75W-85); LSD vehicles use Toyota Genuine Differential Gear Oil LX (API GL-5, SAE 75W-85)",
+      "rear_capacity_l": 5.45,
+      "rear_capacity_with_diff_lock_l": 5.18,
+      "rear_capacity_with_lsd_l": 5.25,
+      "service_condition": "Reference capacities; variant depends on diff lock and LSD equipment",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Rear volume is 5.45 L open, 5.18 L with diff lock and 5.25 L with LSD, and the LSD uses LX rather than LT fluid. Confirm the exact axle configuration before quoting."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-LC300-SHARED-066",
+      "category": "TRANSFER_FLUID_CAPACITY_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, トランスファー table",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W",
+        "VJA300W"
+      ],
+      "engine": "F33A-FTV / V35A-FTS",
+      "recommended_specification": "Toyota Genuine Transfer Gear Oil LF (SAE 75W)",
+      "capacity_l": 1.79,
+      "service_condition": "Reference capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Use only the specified LF 75W transfer lubricant; confirm OEM fill/level procedure."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-LC300-SHARED-066",
+      "category": "POWER_STEERING_FLUID_CAPACITY_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, パワーステアリング table",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W",
+        "VJA300W"
+      ],
+      "engine": "F33A-FTV / V35A-FTS",
+      "recommended_specification": "Toyota Genuine Power Steering Fluid",
+      "capacity_l": 1.1,
+      "service_condition": "Reference capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "The owner manual publishes a hydraulic power-steering fluid quantity for this chassis. Confirm the fitted steering system before use."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-LC300-SHARED-066",
+      "category": "BRAKE_FLUID_SPECIFICATION_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, ブレーキ table (ブレーキフルード 指定銘柄)",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W",
+        "VJA300W"
+      ],
+      "engine": "F33A-FTV / V35A-FTS",
+      "recommended_specification": "Toyota Genuine Brake Fluid 2500H-A",
+      "capacity_l": null,
+      "service_condition": "Specification only; the owner manual publishes no brake-fluid capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Specification row only. The same table also lists brake-pedal free play 1-6 mm and minimum clearance to the floor 145 mm at 300 N pedal force."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-LC300-SHARED-066",
+      "category": "WASHER_FLUID_CAPACITY_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, ウォッシャータンク table",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W",
+        "VJA300W"
+      ],
+      "engine": "F33A-FTV / V35A-FTS",
+      "recommended_specification": "Toyota Genuine Windshield Washer Fluid",
+      "capacity_l": 4.8,
+      "service_condition": "Reference capacity",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Confirm washer reservoir variant and any headlamp-washer option before quoting a fill quantity."
+    },
+    {
+      "model_id": "TOYOTA_LAND_CRUISER",
+      "profile_key": "OEM-JP-TOYOTA_LAND_CRUISER-LC300-SHARED-066",
+      "category": "TYRE_SIZE_REFERENCE",
+      "source_id": "toyota-landcruiser-2404-cv",
+      "source_locator": "メンテナンスデータ, タイヤ・ホイール table (サイズ・空気圧)",
+      "market": "JP",
+      "frame_codes": [
+        "FJA300W",
+        "VJA300W"
+      ],
+      "engine": "F33A-FTV / V35A-FTS",
+      "tyre_size_candidates_as_reported": [
+        "265/65R18 114V",
+        "265/55R20 109V"
+      ],
+      "wheel_size_by_tyre": {
+        "265/65R18 114V": "18 x 7 1/2J",
+        "265/55R20 109V": "20 x 8J"
+      },
+      "cold_pressure_kpa_front_rear_by_size": {
+        "265/65R18 114V": [
+          230,
+          230
+        ],
+        "265/55R20 109V": [
+          230,
+          230
+        ]
+      },
+      "wheel_nut_tightening_torque_nm": 131,
+      "service_condition": "Grade/option dependent; verify the door placard",
+      "status": "PENDING_REVIEW",
+      "production_eligible": false,
+      "notes": "Complements the existing TAS approval record (batch 027, approval 3TA724) with owner-manual placard pressures and wheel nut torque. Confirm exact grade and tyre placard before fitment."
+    }
+  ],
+  "images": []
+}
